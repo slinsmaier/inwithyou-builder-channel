@@ -1,0 +1,274 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "07",
+  "slug": "data_first_not_ui_first",
+  "format": "core_course",
+  "phase": "Phase 2 · Directing the General Contractor",
+  "title": "Data Model First, Pretty Screens Second",
+  "youtube_title": "S02 Ep 07: Data Model First, Pretty Screens Second | AI Building",
+  "mental_model": "Pouring Plumbing Before Drywall",
+  "accent": "moss",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Sales Ops team spends four days perfecting a gorgeous deal-desk React dashboard with an AI tool before defining the database tables. When they finally add multi-tier approvals and historical audit snapshots, every single screen breaks and takes two weeks to rewrite.",
+  "tags": [
+    "data model first",
+    "database schema AI coding",
+    "Postgres schema design",
+    "non technical builders",
+    "vibe coding database mistakes",
+    "enterprise internal apps",
+    "context engineering",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 07",
+    "phase_tag": "DIRECTING THE CONTRACTOR",
+    "headline": "Data Before Screens",
+    "graphic_kicker": "PLUMBING FIRST",
+    "graphic_big": "SCHEMA",
+    "graphic_sub": "LOCK TABLES DAY ONE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "AI builders jump straight into prompting visual layouts and colors, letting the agent invent flat, denormalized browser objects that collide violently with real enterprise reporting and audit needs.",
+    "production_fix": "Lock your 3 to 6 core business nouns, relationships, status transitions, and audit columns in plain English before generating any UI component.",
+    "prompt_to_probe_ai": "Before building any UI screen, design our PostgreSQL tables in plain English: list the core nouns, foreign keys, allowed status states, and audit columns. Wait for my approval before scaffolding screens.",
+    "arb_infosec_question": "Are your core entities normalized with enforced foreign keys and immutable audit timestamps, or were database tables bolted on after the UI?",
+    "agent_rule": "Define and obtain builder sign-off on the normalized database schema, foreign keys, and status enum transitions before generating frontend UI components."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Gorgeous Dashboard Built on Sand",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Two Weeks Rewriting UI",
+        "stat": "2 WK",
+        "stat_label": "Lost Rewiring Screens",
+        "sub": "PRETTY FIRST · SCHEMA LAST",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "relatable, opening with a classic builder temptation",
+          "trigger_word": "gorgeous",
+          "pause_after_ms": 400,
+          "text": "A Sales Ops team spent four days prompting an AI tool until their new deal-desk dashboard looked gorgeous. Warm typography, slick status pills, drag-and-drop cards. Executives loved the screenshots."
+        },
+        {
+          "speaker": "Sam",
+          "style": "dry, revealing the collision with reality",
+          "trigger_word": "broke",
+          "pause_after_ms": 750,
+          "text": "Then they connected real Postgres tables for multi-step legal approvals and historical price snapshots. Almost every screen broke because the frontend assumed one flat deal object with a single status text field."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp, giving the construction rule",
+          "trigger_word": "drywall",
+          "pause_after_ms": 750,
+          "text": "That is painting drywall before laying the plumbing pipes. Paint is fun to admire on day one, and heartbreaking to smash open with a crowbar on day five."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Pouring Plumbing Before Drywall",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Plumbing Before Paint",
+        "left_tag": "LOCK FIRST",
+        "left_text": "Nouns · Links · States",
+        "wall_text": "DATA MODEL",
+        "right_tag": "BUILD SECOND",
+        "right_text": "Clean UI Screens",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, clarifying what a data model actually is",
+          "trigger_word": "nouns",
+          "pause_after_ms": 750,
+          "text": "Non-engineers hear the phrase data modeling and assume it requires advanced math. <short pause> It is actually just listing the real business nouns on your drafting table and drawing lines showing how they connect."
+        },
+        {
+          "speaker": "Sam",
+          "style": "testing with the deal-desk example",
+          "trigger_word": "core",
+          "pause_after_ms": 400,
+          "text": "Okay, for that Sales deal-desk app, what are the core business nouns before we design a single screen?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, naming the clean tables",
+          "trigger_word": "decisions",
+          "pause_after_ms": 1100,
+          "text": "Just four crisp nouns: Customers, Quotes, Quote Line Items, and Approval Decisions. Notice Approval Decisions gets its own separate table so one quote can have three sequential sign-offs from Sales, Finance, and Legal without overwriting history."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting to effortless audit trails",
+          "trigger_word": "discount",
+          "pause_after_ms": 400,
+          "text": "And suddenly Finance's audit question, who approved that twenty percent discount on Tuesday, becomes a single clean query instead of an emergency rewrite."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Three Questions That Lock Any Data Model",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Three Schema Questions",
+        "rungs": [
+          "1. Core Nouns & Links",
+          "2. Allowed Status Flow",
+          "3. Must Survive Forever"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, wanting a fast template",
+          "trigger_word": "questions",
+          "pause_after_ms": 400,
+          "text": "What three plain-English questions should I answer before letting an AI scaffold screens?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "clear, ticking off the three questions",
+          "trigger_word": "states",
+          "pause_after_ms": 750,
+          "text": "Question one: what are our three to six core nouns, and can one parent own many children? Question two: what exact status states can a record move through, like Draft to Pending to Approved or Rejected?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "authoritative, landing question three",
+          "trigger_word": "archive",
+          "pause_after_ms": 750,
+          "text": "Question three: what records must never be hard-deleted? For anything involving money, compliance, or approvals, require soft archive timestamps and immutable decision logs from hour one."
+        },
+        {
+          "speaker": "Sam",
+          "style": "nodding, underlining why status enums prevent chaos",
+          "trigger_word": "strings",
+          "pause_after_ms": 400,
+          "text": "Locking allowed status states also stops three different screens from saving approved, Approved, and OK as three separate text strings that break every executive report and dashboard filter."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, reinforcing database enforcement",
+          "trigger_word": "enum",
+          "pause_after_ms": 750,
+          "text": "Put that status enum straight into the database column constraint so no broken screen or hasty AI edit can ever insert garbage text."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Flat Spreadsheet Object vs. Normalized Tables",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Tables Beat Flat Blobs",
+        "bad_tag": "UI-DRIVEN BLOB",
+        "bad_text": "One Giant Deal Object",
+        "bad_meta": "OVERWRITES AUDIT",
+        "good_tag": "DATA-FIRST TABLES",
+        "good_text": "Linked Quotes + Decisions",
+        "good_meta": "CLEAN REPORTING",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "curious, noticing how fast UI gets once tables exist",
+          "trigger_word": "faster",
+          "pause_after_ms": 400,
+          "text": "Here is what surprised me the first time I locked tables before UI: the AI actually builds the frontend screens faster and cleaner afterward."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, explaining why",
+          "trigger_word": "stone",
+          "pause_after_ms": 750,
+          "text": "Because every column name, data type, and status enum is already fixed in stone. The agent stops guessing field names across six files and generates matching forms, API routes, and tables automatically."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Review the Schema in Plain English",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Plain-English Schema Check",
+        "nodes": [
+          "List Nouns",
+          "Draw Links",
+          "Verify States",
+          "Build UI"
+        ],
+        "highlight_index": 2,
+        "sub": "15 MINUTES SAVES 2 WEEKS",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, asking how non-engineers read SQL schemas",
+          "trigger_word": "sql",
+          "pause_after_ms": 400,
+          "text": "Wait. If the agent prints a hundred lines of PostgreSQL schema code, how do I verify it without reading raw SQL?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, offering the exact review trick",
+          "trigger_word": "sample",
+          "pause_after_ms": 750,
+          "text": "Tell the agent to explain every table in a plain-English Markdown table plus three realistic sample rows. Look at the sample rows like a spreadsheet. If a real business scenario does not fit cleanly into those columns, fix the table right now."
+        },
+        {
+          "speaker": "Sam",
+          "style": "appreciative, imagining the Finance handoff",
+          "trigger_word": "spreadsheet",
+          "pause_after_ms": 400,
+          "text": "Every Ops and Finance lead already knows how to spot a missing column on a spreadsheet in ten seconds. Asking for sample rows turns raw SQL into your native language."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "The Data-First Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Lock Schema Before UI",
+        "slip_title": "DATA-FIRST PROMPT",
+        "lines": [
+          "Design core tables first.",
+          "Show links + status flow",
+          "plus 3 sample rows."
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "before",
+          "pause_after_ms": 1100,
+          "text": "Run this prompt before generating your first button. <short pause> Design our core Postgres tables in plain English with foreign keys, allowed status transitions, audit columns, and three sample rows per table. Wait for my approval before scaffolding any UI screen."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, teeing up Episode 08",
+          "trigger_word": "diff",
+          "pause_after_ms": 400,
+          "text": "Pour the plumbing first and every screen snaps into place. Next in Episode Eight, we show you how to read an AI code diff in sixty seconds even if you have never written a line of code."
+        }
+      ]
+    }
+  ]
+}

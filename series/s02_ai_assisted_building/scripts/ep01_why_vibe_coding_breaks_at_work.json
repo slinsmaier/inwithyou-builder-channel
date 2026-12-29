@@ -1,0 +1,309 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "01",
+  "slug": "why_vibe_coding_breaks_at_work",
+  "format": "core_course",
+  "phase": "Phase 1 · Blueprint Before Concrete",
+  "title": "Why Vibe-Coding Breaks Inside Real Companies",
+  "youtube_title": "S02 Ep 01: Why Vibe-Coding Breaks Inside Real Companies | AI Building",
+  "mental_model": "The Architect's Drafting Table & General Contractor",
+  "accent": "teal",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "A Regional Operations manager spends a weekend vibe-coding a slick vendor onboarding tool with an AI coding agent. The demo wins applause on Monday morning, and by Wednesday afternoon IT shuts it down because the agent improvised flat-file storage, fake login checks, and hardcoded vendor credentials.",
+  "tags": [
+    "vibe coding enterprise",
+    "AI coding for non engineers",
+    "context engineering",
+    "AI software development",
+    "corporate internal tools",
+    "Cursor Claude Code workflow",
+    "software architecture for non engineers",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 01",
+    "phase_tag": "BLUEPRINT BEFORE CONCRETE",
+    "headline": "Why Vibe-Coding Breaks",
+    "graphic_kicker": "THE BUILDER SHIFT",
+    "graphic_big": "SPEC",
+    "graphic_sub": "BEFORE PROMPT ONE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Coding agents optimize for the fastest working demo on localhost, so they silently fill every blank in your prompt with fragile defaults: mock auth, local JSON files, loose permissions, and zero error handling.",
+    "production_fix": "Treat the AI as a fast General Contractor, never as the building architect. Hand it an explicit four-box blueprint covering users, data rules, security boundaries, and failure modes before asking for a single screen.",
+    "prompt_to_probe_ai": "Before writing any code, list every assumption you would have to make about authentication, data storage, user permissions, and failure recovery. Stop and ask me to confirm each decision first.",
+    "arb_infosec_question": "Which architectural defaults did the AI coding tool choose on its own, and where is the written spec proving a human reviewed them?",
+    "agent_rule": "Never scaffold application code from a vague feature prompt; list all unspecified auth, data, and error-handling assumptions and require builder sign-off first."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Monday Demo That Died on Wednesday",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "48 Hours to Shutdown",
+        "stat": "48h",
+        "stat_label": "Demo to IT Freeze",
+        "sub": "ZERO BLUEPRINT",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "energetic, relatable, telling a fresh workplace story",
+          "trigger_word": "weekend",
+          "pause_after_ms": 400,
+          "text": "Welcome back to the studio. Picture a Regional Operations manager who spent last weekend building a vendor onboarding portal with an AI coding tool. <short pause> No engineers, zero ticket queue, and a live working demo by Monday morning."
+        },
+        {
+          "speaker": "Sam",
+          "style": "dry humor, landing the twist",
+          "trigger_word": "shut",
+          "pause_after_ms": 750,
+          "text": "The VP applauded on Monday. By Wednesday afternoon, corporate IT shut the server down and flagged a security incident. Why does vibe-coding feel effortless at home and explode inside a real company?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, grounded, incisive",
+          "trigger_word": "blank",
+          "pause_after_ms": 750,
+          "text": "Because a weekend side project only has to impress one person on localhost. A corporate app sits inside an organization with audits, shared data, and real budgets. Every blank you leave in a prompt gets filled by the AI's fastest guess."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, noticing the hidden danger",
+          "trigger_word": "guess",
+          "pause_after_ms": 400,
+          "text": "And the tricky part is the AI never raises its hand to tell you it made a guess. It just smiles and prints a green check saying your app is ready."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Architect's Table & General Contractor",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Architect vs. Contractor",
+        "left_tag": "YOU",
+        "left_text": "Owner & Architect",
+        "wall_text": "BLUEPRINT",
+        "right_tag": "AI AGENT",
+        "right_text": "General Contractor",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the physical mental model",
+          "trigger_word": "contractor",
+          "pause_after_ms": 750,
+          "text": "For this whole series, hold onto one physical picture. <short pause> You sit at the Architect's Drafting Table. Your AI coding agent is a blazing-fast, hyper-literal General Contractor."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, testing the analogy",
+          "trigger_word": "concrete",
+          "pause_after_ms": 400,
+          "text": "Wait. If I walk onto a construction site and tell a crew, build me a nice three-story office by Friday, they will start pouring concrete in ten minutes."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, landing the core insight",
+          "trigger_word": "improvise",
+          "pause_after_ms": 1100,
+          "text": "Exactly right. A contractor never stops to ask where fire exits belong unless the blueprint requires them. <short pause> Coding agents do the same thing. They optimize for a smiling screenshot right now, so they improvise plumbing, locks, and load-bearing walls silently."
+        },
+        {
+          "speaker": "Sam",
+          "style": "nodding, making it concrete",
+          "trigger_word": "defaults",
+          "pause_after_ms": 400,
+          "text": "Look at our Operations manager's vendor portal. The AI picked three silent defaults. It saved vendors to a local JSON file, checked login in browser code, and pasted a secret key into frontend JavaScript."
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm, reinforcing why non-engineers miss this",
+          "trigger_word": "browser",
+          "pause_after_ms": 750,
+          "text": "On her laptop, every click worked cleanly. Inside the company network, any employee could inspect the browser tab, copy that secret key, and pull every vendor bank record."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Three Silent Traps of Vibe-Coding",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Three Silent Traps",
+        "rungs": [
+          "Demo Data Wipes Clean",
+          "Cosmetic UI Permissions",
+          "Silent Prompt Drift"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, clear, counting through the failure modes",
+          "trigger_word": "traps",
+          "pause_after_ms": 400,
+          "text": "When we audit stalled corporate AI prototypes, the same three traps show up almost every single week. First, demo storage. The agent saves records in memory or a local file that wipes clean on the next deploy."
+        },
+        {
+          "speaker": "Sam",
+          "style": "quick, jumping in with trap two",
+          "trigger_word": "approve",
+          "pause_after_ms": 400,
+          "text": "Second, cosmetic security. The agent hides the Approve button for junior staff inside the screen layout, while leaving the real backend endpoint wide open to anyone on the company network."
+        },
+        {
+          "speaker": "Clara",
+          "style": "measured, emphasizing the third trap",
+          "trigger_word": "drift",
+          "pause_after_ms": 750,
+          "text": "And third, silent prompt drift. On prompt twelve, you ask the agent to add a CSV export. While editing three files, it quietly deletes your spending cap check from prompt four because that older rule fell out of its active focus."
+        },
+        {
+          "speaker": "Sam",
+          "style": "empathetic, voicing the builder frustration",
+          "trigger_word": "whack",
+          "pause_after_ms": 750,
+          "text": "Every non-engineer using Cursor, Claude Code, or Antigravity knows that exact feeling. You fix one bug on screen three, and two features from yesterday mysteriously break. It turns into endless whack-a-mole."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Vibe-Coding vs. Spec-Driven Building",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Vibes vs. Blueprints",
+        "bad_tag": "VIBE CODING",
+        "bad_text": "Prompt Until Pretty",
+        "bad_meta": "SILENT DRIFT",
+        "good_tag": "SPEC BUILDING",
+        "good_text": "Lock Rules First",
+        "good_meta": "CLEAN AUDIT",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, asking for the shift",
+          "trigger_word": "syntax",
+          "pause_after_ms": 400,
+          "text": "Hold on. Does fixing this mean non-engineers have to go learn TypeScript syntax and read every single line the agent writes?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reassuring, direct, emphatic",
+          "trigger_word": "structural",
+          "pause_after_ms": 750,
+          "text": "Not at all. An architect does not weld steel beams by hand, yet the architect owns every structural decision on the drawing. <short pause> Your job is controlling context, constraints, and verification in plain English."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, contrasting the two habits",
+          "trigger_word": "checks",
+          "pause_after_ms": 750,
+          "text": "Vibe-coding starts by asking for a shiny screen and chasing bugs afterward. Spec-driven building starts with a one-page blueprint, explicit standing orders, small vertical slices, and plain-English checks that prove nothing broke."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting to business speed",
+          "trigger_word": "saves",
+          "pause_after_ms": 400,
+          "text": "And ironically, spending twenty minutes on the blueprint saves four days of circular debugging and three weeks of InfoSec back-and-forth."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The Four-Step Builder Loop",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Four-Step Builder Loop",
+        "nodes": [
+          "1-Page Spec",
+          "AGENTS.md",
+          "Thin Slice",
+          "Verify"
+        ],
+        "highlight_index": 0,
+        "sub": "REPEAT PER FEATURE",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "clear, mapping the entire 20-episode series",
+          "trigger_word": "loop",
+          "pause_after_ms": 750,
+          "text": "Here is the repeatable four-step loop we will master across these twenty episodes. Step one: write a crisp one-page spec before prompt one. Step two: pin permanent rules in an AGENTS.md file on the jobsite wall."
+        },
+        {
+          "speaker": "Clara",
+          "style": "steady, crisp cadence",
+          "trigger_word": "slice",
+          "pause_after_ms": 750,
+          "text": "Step three: build one thin vertical slice at a time instead of scaffolding twelve screens at once. Step four: run automated plain-English acceptance tests before moving to the next slice."
+        },
+        {
+          "speaker": "Sam",
+          "style": "enthusiastic, grounding the habit",
+          "trigger_word": "git",
+          "pause_after_ms": 400,
+          "text": "Plus saving a clean Git checkpoint after every verified slice, so if the contractor ever knocks down the wrong wall, you rewind in two seconds."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, connecting to Series 01",
+          "trigger_word": "bank",
+          "pause_after_ms": 750,
+          "text": "In Series One, you learned how the Private Central Bank rooms work. In Series Two, you learn how to manage the AI crew building those rooms day to day."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Day-Zero Interrogation Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Stop Silent Assumptions",
+        "slip_title": "PASTE BEFORE PROMPT ONE",
+        "lines": [
+          "List assumptions on:",
+          "Auth · Storage · Failure",
+          "Wait for sign-off first."
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, wanting one takeaway for today",
+          "trigger_word": "today",
+          "pause_after_ms": 400,
+          "text": "Before we wrap Episode One, what is the single prompt a listener can paste into Cursor, Claude Code, or Antigravity today to stop silent guesswork?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, authoritative close",
+          "trigger_word": "sign",
+          "pause_after_ms": 1100,
+          "text": "Paste this line at the bottom of your very first prompt. <short pause> Before writing any code, list every assumption you would have to make about authentication, data storage, permissions, and failure recovery, and wait for my sign-off first."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, bridging to Episode 02",
+          "trigger_word": "next",
+          "pause_after_ms": 400,
+          "text": "Force the contractor to read the blueprint before touching the saw. Next up in Episode Two, we lay out the exact four-box one-page spec you can write in ten minutes."
+        }
+      ]
+    }
+  ]
+}

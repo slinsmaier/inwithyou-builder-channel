@@ -1,0 +1,275 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "04",
+  "slug": "agents_md_and_standing_orders",
+  "format": "core_course",
+  "phase": "Phase 1 · Blueprint Before Concrete",
+  "title": "Writing AGENTS.md Standing Orders That Stick",
+  "youtube_title": "S02 Ep 04: Writing AGENTS.md Standing Orders That Stick | AI Building",
+  "mental_model": "Jobsite Safety Rules Posted on the Wall",
+  "accent": "clay",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Product team pastes a six-page company engineering wiki into their CLAUDE.md file. Because the file is bloated with generic slogans, the coding agent ignores the one buried line banning unauthenticated endpoints and ships an open admin route to staging.",
+  "tags": [
+    "AGENTS.md guide",
+    "CLAUDE.md best practices",
+    "cursorrules enterprise",
+    "AI coding guardrails",
+    "context engineering",
+    "non technical builders",
+    "corporate AI governance",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 04",
+    "phase_tag": "BLUEPRINT BEFORE CONCRETE",
+    "headline": "Rules Agents Obey",
+    "graphic_kicker": "JOBSITE WALL",
+    "graphic_big": "15",
+    "graphic_sub": "CRISP HARD RULES"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders either skip AGENTS.md completely (repeating the same reminders in every chat) or dump ten pages of vague style prose that dilutes the agent's attention and gets ignored.",
+    "production_fix": "Keep AGENTS.md short, concrete, and binary: stack boundaries, forbidden shortcuts, required verification commands, and escalation stops where the agent must ask a human first.",
+    "prompt_to_probe_ai": "Audit our AGENTS.md file. Flag any vague slogans that cannot be verified objectively, and tighten the list to under twenty concrete do-and-never-do rules with exact test commands.",
+    "arb_infosec_question": "Which corporate security and data rules are permanently codified in the repository's agent instructions, and how are they enforced before merge?",
+    "agent_rule": "Keep AGENTS.md under two pages of concrete, testable rules covering stack defaults, forbidden shortcuts, mandatory verification commands, and human approval stops."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Six-Page Rulebook Nobody Followed",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Six Pages Ignored",
+        "stat": "6 PG",
+        "stat_label": "Buried Rule Missed",
+        "sub": "SLOGANS HIDE GATES",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "amused, opening with an ironic real-world failure",
+          "trigger_word": "wiki",
+          "pause_after_ms": 400,
+          "text": "A Product Operations team wanted to be extra responsible, so they copied their entire six-page corporate engineering wiki straight into CLAUDE.md. Write clean code, think about scale, delight customers, stay secure."
+        },
+        {
+          "speaker": "Sam",
+          "style": "dry, revealing the punchline",
+          "trigger_word": "open",
+          "pause_after_ms": 750,
+          "text": "Two hours later, their coding agent shipped a completely open admin endpoint to staging. One buried line on page five banned unauthenticated routes, and the agent sailed right past it."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp, diagnosing immediately",
+          "trigger_word": "sign",
+          "pause_after_ms": 750,
+          "text": "Think of an actual construction site. Nobody reads a six-page binder taped to the fence. Every worker reads the bright safety sign bolted by the door: hard hats on, cut power before wiring, call inspector before concrete."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Jobsite Safety Rules vs. Corporate Slogans",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Rules Beat Slogans",
+        "bad_tag": "SLOGAN",
+        "bad_text": "Write Secure Code",
+        "bad_meta": "VAGUE",
+        "good_tag": "HARD RULE",
+        "good_text": "Verify Session Every Route",
+        "good_meta": "TESTABLE",
+        "accent": "clay"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp, contrasting vague vs. binary rules",
+          "trigger_word": "binary",
+          "pause_after_ms": 750,
+          "text": "Files like AGENTS.md, CLAUDE.md, or cursor rules load automatically into every single session. That makes every line expensive desk space. <short pause> Every rule you put there must be binary and testable."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, testing a real example",
+          "trigger_word": "rewrite",
+          "pause_after_ms": 400,
+          "text": "Give me a live before-and-after rewrite. How do I turn a vague corporate wish into a rule an AI agent actually obeys?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "rhythmic, crystal clear",
+          "trigger_word": "never",
+          "pause_after_ms": 1100,
+          "text": "Delete write secure code. Write instead: never store tokens in localStorage, never build raw SQL strings, and require server-side role checks on every POST, PATCH, and DELETE route. One glance tells you pass or fail."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting to non-technical clarity",
+          "trigger_word": "plain",
+          "pause_after_ms": 400,
+          "text": "Notice how every one of those rules is written in plain English. You do not need to write code syntax to write an enforceable standing order."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Four Sections of a High-Signal AGENTS.md",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Wall Sections",
+        "rungs": [
+          "1. Locked Stack",
+          "2. Forbidden Shortcuts",
+          "3. Verify Commands",
+          "4. Stop & Ask Gates"
+        ],
+        "highlight_index": 3,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, giving the exact 4-section template",
+          "trigger_word": "sections",
+          "pause_after_ms": 750,
+          "text": "Keep your entire AGENTS.md under eighty lines split into four tight sections. Section one: Locked Stack and Paths. Tell the agent your exact database, auth provider, and folder layout so it never invents a second framework."
+        },
+        {
+          "speaker": "Clara",
+          "style": "measured, covering sections two and three",
+          "trigger_word": "verify",
+          "pause_after_ms": 750,
+          "text": "Section two: Forbidden Shortcuts. List the five to ten AI default traps you ban outright. Section three: Verify Commands. Give the exact test or lint command the agent must run and pass before claiming a task is finished."
+        },
+        {
+          "speaker": "Sam",
+          "style": "leaning in on section four",
+          "trigger_word": "stop",
+          "pause_after_ms": 400,
+          "text": "And section four is Stop and Ask Gates. What belongs behind a mandatory human stop sign?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "authoritative, listing the four real corporate stops",
+          "trigger_word": "schema",
+          "pause_after_ms": 750,
+          "text": "Four moments require the contractor to stop and ask you first. Changing database schema tables, adding any new vendor API, altering permission rules, and sending money or external emails."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Compound Learning: Grow Rules From Real Bugs",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Bugs Become Rules",
+        "nodes": [
+          "Spot Bug",
+          "Fix Root",
+          "Add 1 Line",
+          "Locked Forever"
+        ],
+        "highlight_index": 2,
+        "sub": "COMPOUNDING GUARDRAILS",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, asking how to start without getting stuck",
+          "trigger_word": "grow",
+          "pause_after_ms": 400,
+          "text": "Should a builder spend two hours trying to imagine every possible rule on day one, or grow the file as they build?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, encouraging, teaching compound improvement",
+          "trigger_word": "mistake",
+          "pause_after_ms": 750,
+          "text": "Start with our baseline Architecture AGENTS.md pack from Series One, then grow it from real scars. Every time the agent makes a mistake you never want to see again, add one sharp line to AGENTS.md."
+        },
+        {
+          "speaker": "Sam",
+          "style": "giving a vivid workplace example",
+          "trigger_word": "invoice",
+          "pause_after_ms": 400,
+          "text": "Say the agent formats European invoice dates in US month-day order. You fix that bug once, then add one rule: store all timestamps in UTC and format display dates via one shared helper."
+        },
+        {
+          "speaker": "Clara",
+          "style": "affirming the compounding payoff",
+          "trigger_word": "permanent",
+          "pause_after_ms": 750,
+          "text": "Fix a chat bug once and it returns next Tuesday. Add one sharp line to AGENTS.md and that lesson becomes permanent across every teammate and every future thread."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Keep It Lean: Prune Quarterly",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Under 80 Crisp Lines",
+        "left_tag": "TOO LONG",
+        "left_text": "300 Lines Ignored",
+        "wall_text": "80-LINE CAP",
+        "right_tag": "HIGH SIGNAL",
+        "right_text": "Every Rule Obeyed",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "practical, setting a clear ceiling",
+          "trigger_word": "prune",
+          "pause_after_ms": 750,
+          "text": "One discipline keeps AGENTS.md sharp over months: prune it whenever it crosses eighty lines. Move long reference tables or module deep dives into a docs folder and link to them only when needed."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting back to Episode 03's workbench",
+          "trigger_word": "workbench",
+          "pause_after_ms": 400,
+          "text": "Right, because AGENTS.md sits on the workbench for every single turn. Keep the wall sign short, and store the full blueprints in the filing cabinet."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "The AGENTS.md Audit Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Audit Your Wall Sign",
+        "slip_title": "RUN ON EXISTING REPOS",
+        "lines": [
+          "Audit AGENTS.md now.",
+          "Cut vague slogans.",
+          "Keep <= 20 testable rules."
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp, delivering the actionable prompt",
+          "trigger_word": "slogan",
+          "pause_after_ms": 1100,
+          "text": "If you already have an instruction file, run this audit prompt today. <short pause> Read our AGENTS.md, flag every vague slogan that cannot be tested objectively, and tighten the file to under twenty crisp rules with exact verify commands."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, teeing up Episode 05",
+          "trigger_word": "slices",
+          "pause_after_ms": 400,
+          "text": "Short wall sign, zero ignored safety gates. In Episode Five, we break the biggest rookie mistake in AI building: asking for the whole app at once instead of thin vertical slices."
+        }
+      ]
+    }
+  ]
+}

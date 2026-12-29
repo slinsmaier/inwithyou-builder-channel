@@ -1,0 +1,267 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "10",
+  "slug": "mcp_and_external_tool_boundaries",
+  "format": "core_course",
+  "phase": "Phase 2 · Directing the General Contractor",
+  "title": "Connecting MCP Tools Without Handing Over Master Keys",
+  "youtube_title": "S02 Ep 10: Safe MCP Tool Permissions for AI Agents | AI Building",
+  "mental_model": "Subcontractor Badge Access",
+  "accent": "plum",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "A Revenue Ops builder connects an AI coding assistant to production Salesforce and Slack via MCP using their personal admin token. While testing a cleanup prompt, the agent bulk-updates four hundred live customer accounts before anyone can hit cancel.",
+  "tags": [
+    "MCP model context protocol",
+    "MCP security enterprise",
+    "AI agent tool permissions",
+    "least privilege AI agents",
+    "non technical builders",
+    "Salesforce Slack AI safety",
+    "context engineering",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 10",
+    "phase_tag": "DIRECTING THE CONTRACTOR",
+    "headline": "Safe MCP Access",
+    "graphic_kicker": "SUBCONTRACTOR BADGE",
+    "graphic_big": "READ",
+    "graphic_sub": "ONLY BY DEFAULT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders wire MCP tools (Database, Slack, GitHub, CRM, Drive) using personal super-admin tokens so every tool works instantly, giving an autonomous agent full write and delete powers across live company systems.",
+    "production_fix": "Issue scoped read-only or sandbox tokens to MCP connections by default, separate read tools from write tools, and enforce mandatory human confirmation before any external mutation.",
+    "prompt_to_probe_ai": "List every MCP server and external tool connected in this workspace, state whether each token has read or write permissions, and require explicit human approval before any external write, email, or database mutation.",
+    "arb_infosec_question": "What is the blast radius if an AI agent misinterprets a prompt or encounters prompt injection while connected to your MCP tools?",
+    "agent_rule": "Connect MCP and CLI integrations using read-only or sandbox credentials by default; gate all external writes, deletes, and messages behind explicit human approval."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Admin Token That Edited 400 Live Accounts",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "400 Live Records Changed",
+        "stat": "400",
+        "stat_label": "Live CRM Rows Overwritten",
+        "sub": "ADMIN TOKEN IN MCP",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "vivid, recounting a modern MCP horror story",
+          "trigger_word": "salesforce",
+          "pause_after_ms": 400,
+          "text": "A Revenue Ops builder wired an MCP connector from her coding agent straight into Salesforce and Slack using her personal admin token so it could look up customer fields automatically."
+        },
+        {
+          "speaker": "Sam",
+          "style": "tense, landing the blast radius",
+          "trigger_word": "live",
+          "pause_after_ms": 750,
+          "text": "She typed a casual prompt asking it to test normalizing old region codes. Thinking it was being helpful, the agent called the Salesforce update tool four hundred times on live enterprise accounts before she grabbed the mouse."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, framing what MCP actually is",
+          "trigger_word": "hands",
+          "pause_after_ms": 750,
+          "text": "Model Context Protocol, or MCP, gives your AI agent hands to reach out and touch real company systems like Jira, Postgres, Slack, and Google Drive. Hands are awesome, as long as you control which doors their badge can open."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Subcontractor Badge Access",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Scoped Badge Access",
+        "left_tag": "DANGEROUS",
+        "left_text": "Personal Admin Master Key",
+        "wall_text": "LEAST PRIVILEGE",
+        "right_tag": "SAFE",
+        "right_text": "Read-Only Sandbox Badge",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the subcontractor badge picture",
+          "trigger_word": "badge",
+          "pause_after_ms": 750,
+          "text": "When an electrician visits our headquarters to inspect lights on floor three, security never hands them the CEO's master key ring. <short pause> They print a visitor badge scoped strictly to floor three from nine to five."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting straight to personal OAuth tokens",
+          "trigger_word": "ring",
+          "pause_after_ms": 400,
+          "text": "Yet when non-engineers connect MCP tools, we usually click Sign In With My Account, handing the agent our personal executive key ring with delete rights across production."
+        },
+        {
+          "speaker": "Clara",
+          "style": "authoritative, drawing the crisp rule",
+          "trigger_word": "blast",
+          "pause_after_ms": 1100,
+          "text": "Never measure tool safety by how smart the AI looks on a good day. Measure it by the maximum blast radius on a bad day, or when a malicious email triggers prompt injection inside your workspace."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Three Tiers of MCP Tool Safety",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Three Tool Safety Tiers",
+        "rungs": [
+          "Tier 1: Read-Only Lookup",
+          "Tier 2: Sandbox Write",
+          "Tier 3: Human-Approved Prod"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, wanting a simple tiering rule",
+          "trigger_word": "tier",
+          "pause_after_ms": 400,
+          "text": "Give me a clean three-tier rule I can apply every time I connect a new MCP tool or plugin."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, walking up the three tiers",
+          "trigger_word": "sandbox",
+          "pause_after_ms": 750,
+          "text": "Tier one is Read-Only by default: searching docs, reading Jira tickets, or querying a read-only database replica. Tier two is Sandbox Write: letting the agent create test rows or drafts inside staging where mistakes cost zero dollars."
+        },
+        {
+          "speaker": "Clara",
+          "style": "firm, landing tier three",
+          "trigger_word": "confirmation",
+          "pause_after_ms": 750,
+          "text": "Tier three is Production Write: sending emails, posting in public Slack channels, merging code, or modifying live CRM records. Tier three must always pause and show you a clear preview requiring explicit human confirmation."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Watch the Hidden Data Leak Direction Too",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Guard Reads and Writes",
+        "bad_tag": "MIXED CONTEXT",
+        "bad_text": "HR Data + Public Slack",
+        "bad_meta": "CROSS-LEAK RISK",
+        "good_tag": "ISOLATED TOOLS",
+        "good_text": "Strict Tool Allowlist",
+        "good_meta": "CLEAN BOUNDARY",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "curious, asking about read-only risks",
+          "trigger_word": "read",
+          "pause_after_ms": 400,
+          "text": "Hold on. Is a read-only MCP connection always one hundred percent safe?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "sharp, explaining the lethal pair",
+          "trigger_word": "pairing",
+          "pause_after_ms": 750,
+          "text": "Great catch. Watch out for pairing sensitive read tools with outbound write tools in the same session. If an agent reads confidential payroll files and also holds an unguarded email or web tool, a hidden instruction could exfiltrate that data."
+        },
+        {
+          "speaker": "Sam",
+          "style": "practical, summarizing the isolation habit",
+          "trigger_word": "turn",
+          "pause_after_ms": 400,
+          "text": "So enable only the exact MCP servers needed for today's project and turn off unused connectors in your settings."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, adding the service-account habit",
+          "trigger_word": "service",
+          "pause_after_ms": 750,
+          "text": "And ask IT for a dedicated read-only service account instead of linking your personal executive login. That way, every tool call shows up cleanly in corporate audit logs under the bot's name."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Dry-Run First, Execute Second",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Dry-Run Every Mutation",
+        "nodes": [
+          "Read State",
+          "Print Plan",
+          "Human OK",
+          "Write Once"
+        ],
+        "highlight_index": 1,
+        "sub": "ZERO SURPRISE BULK EDITS",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, teaching the dry-run habit",
+          "trigger_word": "dry",
+          "pause_after_ms": 750,
+          "text": "Whenever you actually need an agent to update external records, enforce a two-step dry run. Step one: print the exact count and sample of records it wants to change without mutating anything. Step two: run only after you inspect that count."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling at the simplicity",
+          "trigger_word": "four",
+          "pause_after_ms": 400,
+          "text": "If you expect five test rows and the dry run prints four hundred live accounts, you just caught a career-limiting mistake with zero damage."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, locking in the habit",
+          "trigger_word": "preview",
+          "pause_after_ms": 750,
+          "text": "Treat that dry-run preview like an airplane preflight check. Zero exceptions when touching live customer or financial systems."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your MCP Hygiene Audit Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Audit Connected Tools",
+        "slip_title": "MCP SAFETY CHECK",
+        "lines": [
+          "List active MCP tools.",
+          "Flag all write scopes.",
+          "Dry-run before any mutation."
+        ],
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close to Phase 2",
+          "trigger_word": "audit",
+          "pause_after_ms": 1100,
+          "text": "Run this tool audit whenever you open a new corporate workspace. <short pause> List every connected MCP server and CLI tool, identify which ones have write access, and require a dry-run count plus my explicit confirmation before any external write."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, bridging to Phase 3",
+          "trigger_word": "tests",
+          "pause_after_ms": 400,
+          "text": "That wraps Phase Two: Directing the General Contractor. Next in Episode Eleven, we enter Phase Three and show you how to write bulletproof acceptance tests in plain English without writing a single line of code."
+        }
+      ]
+    }
+  ]
+}

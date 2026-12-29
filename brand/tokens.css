@@ -1,0 +1,117 @@
+/* ==========================================================================
+   System Architecture for Non-Engineers (v2) — Brand & Visual Tokens
+   Aligned 1:1 with InWithYou (https://inwithyou.com) brand identity.
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+:root,
+[data-theme="light"] {
+  /* ---- Core InWithYou Light Palette (Exact Extracted Tokens) ---- */
+  --paper: #faf7f1;         /* Primary warm architectural paper canvas */
+  --surface: #fffdf8;       /* Elevated warm ivory card / panel */
+  --ink: #1f2a24;           /* Deep forest-charcoal primary text & headings */
+  --muted: #665e55;         /* Warm taupe/umber secondary copy & captions */
+  --teal: #1f5c54;          /* Primary interactive accent, links, active borders */
+  --teal-deep: #174a44;     /* Filled primary buttons & active chips */
+  --clay: #a5572f;          /* Terracotta editorial kicker, progress bar, 3px top rules */
+  --sage: #e7f0ec;          /* Soft sage-mint tint for callouts, pills & visual frames */
+  --oat: #dfd4c2;           /* Warm sand/oat structural fill & blueprint tracks */
+  --line: #d9cfbf;          /* Warm stone 1px architectural hairlines & dividers */
+  --shadow: 0 10px 32px rgba(31, 42, 36, 0.09);
+  --shadow-subtle: 0 1px 2px rgba(31, 42, 36, 0.04);
+
+  /* ---- Harmonized Semantic Architecture Extensions (Botanical / Mineral) ---- */
+  --moss: #2f6647;          /* Confirmed ledger commit / 200 OK / GET / Production Fix */
+  --moss-soft: #e6f1ea;     /* Soft tint for positive / verified states */
+  --ochre: #9f6f20;         /* Brass vault / latency / PATCH / 401 / caution */
+  --ochre-soft: #f7efe0;    /* Soft tint for caution / brass callouts */
+  --slate: #2f5568;         /* Network / transport / POST / blueprint conduits */
+  --slate-soft: #e7eff3;    /* Soft tint for transport / request states */
+  --brick: #9c3d35;         /* Errors / DELETE / 403 / 500 / Vibe-Coded Trap */
+  --brick-soft: #f7e9e7;    /* Soft tint for failure / anti-pattern callouts */
+  --plum: #634666;          /* Async queues / background jobs / AI analyst */
+  --plum-soft: #f1ebf2;     /* Soft tint for async / AI modules */
+
+  /* ---- Typography ---- */
+  --font-display: 'Fraunces', Georgia, 'Iowan Old Style', serif;
+  --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* ---- Geometry & Radii (Exact InWithYou Signature Scale) ---- */
+  --radius-pill: 999px;
+  --radius-hero: 28px 28px 8px 28px; /* Signature asymmetric editorial corner */
+  --radius-lg: 14px;
+  --radius-md: 12px;
+  --radius-sm: 10px;
+  --radius-xs: 6px;
+
+  /* ---- Editorial Rules & Layout ---- */
+  --rule-editorial: 3px solid var(--clay);
+  --rule-hairline: 1px solid var(--line);
+  --measure-prose: 720px;
+  --measure-shell: 1180px;
+
+  /* ---- Motion Curves (Tactile Architectural Easing — Zero Bounce Clutter) ---- */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-stamp: cubic-bezier(0.34, 1.45, 0.64, 1);
+  --dur-fast: 180ms;
+  --dur-med: 420ms;
+  --dur-slow: 720ms;
+}
+
+/* ---- Core InWithYou Dark Mode ("Forest Cinema" — Exact Extracted Tokens) ---- */
+[data-theme="dark"] {
+  --paper: #111815;
+  --surface: #17211d;
+  --ink: #f3eee5;
+  --muted: #c4bdb2;
+  --teal: #75c2b6;
+  --teal-deep: #9bd4cb;
+  --clay: #e09a70;
+  --sage: #1c302b;
+  --oat: #403b34;
+  --line: #3b443f;
+  --shadow: 0 12px 34px rgba(0, 0, 0, 0.28);
+  --shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.18);
+
+  /* ---- Harmonized Semantic Architecture Extensions (Dark Cinema) ---- */
+  --moss: #7ec799;
+  --moss-soft: #1a2f24;
+  --ochre: #e3b566;
+  --ochre-soft: #2e2618;
+  --slate: #84b4cc;
+  --slate-soft: #192932;
+  --brick: #e4837a;
+  --brick-soft: #311d1c;
+  --plum: #c39ec7;
+  --plum-soft: #281f2a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #111815;
+    --surface: #17211d;
+    --ink: #f3eee5;
+    --muted: #c4bdb2;
+    --teal: #75c2b6;
+    --teal-deep: #9bd4cb;
+    --clay: #e09a70;
+    --sage: #1c302b;
+    --oat: #403b34;
+    --line: #3b443f;
+    --shadow: 0 12px 34px rgba(0, 0, 0, 0.28);
+    --shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.18);
+
+    --moss: #7ec799;
+    --moss-soft: #1a2f24;
+    --ochre: #e3b566;
+    --ochre-soft: #2e2618;
+    --slate: #84b4cc;
+    --slate-soft: #192932;
+    --brick: #e4837a;
+    --brick-soft: #311d1c;
+    --plum: #c39ec7;
+    --plum-soft: #281f2a;
+  }
+}

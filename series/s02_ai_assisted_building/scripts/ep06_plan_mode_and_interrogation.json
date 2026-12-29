@@ -1,0 +1,268 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "06",
+  "slug": "plan_mode_and_interrogation",
+  "format": "core_course",
+  "phase": "Phase 2 · Directing the General Contractor",
+  "title": "Plan Mode: Make the AI Interview You First",
+  "youtube_title": "S02 Ep 06: Plan Mode — Make Your AI Interview You First | AI Building",
+  "mental_model": "Pre-Construction Permit Sign-Off",
+  "accent": "teal",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Marketing Ops director asks a coding agent to add customer export to a campaign portal. Without pausing to plan, the agent edits nineteen files, rewrites the user table, and breaks SSO login across the entire staging environment.",
+  "tags": [
+    "plan mode AI coding",
+    "Cursor plan mode",
+    "Claude Code planning",
+    "AI interrogation workflow",
+    "context engineering",
+    "non technical builders",
+    "enterprise AI coding",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 06",
+    "phase_tag": "DIRECTING THE CONTRACTOR",
+    "headline": "Plan Before Editing",
+    "graphic_kicker": "PERMIT SIGN-OFF",
+    "graphic_big": "PLAN",
+    "graphic_sub": "APPROVE DIFF FIRST"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Coding agents jump straight into editing files on the first message, silently refactoring unrelated modules and making irreversible schema guesses before the builder sees the plan.",
+    "production_fix": "Force Plan Mode on every non-trivial change: require the agent to list exact files it will touch, schema impacts, risk checks, and clarifying questions before writing a single line of code.",
+    "prompt_to_probe_ai": "Stay in read-only Plan Mode. Propose the exact files you will edit, any database or auth changes, three clarifying questions for me, and how we will verify the change. Do not edit files until I reply APPROVED.",
+    "arb_infosec_question": "Did a human builder review the change scope, affected files, and security impacts before the AI agent modified production code?",
+    "agent_rule": "Start every feature or bug fix in read-only Plan Mode; list exact target files, assumptions, and test checks, and wait for explicit builder approval before editing."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Nineteen-File Export Surprise",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Nineteen Files Changed",
+        "stat": "19",
+        "stat_label": "Files Edited Unasked",
+        "sub": "ONE SMALL EXPORT REQUEST",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "amazed, telling a sharp workplace mishap",
+          "trigger_word": "export",
+          "pause_after_ms": 400,
+          "text": "A Marketing Ops director asked her coding agent for one tiny feature: add a CSV export button to the campaign table. She hit enter, stepped away for coffee, and came back to nineteen edited files."
+        },
+        {
+          "speaker": "Sam",
+          "style": "wry, landing the collateral damage",
+          "trigger_word": "login",
+          "pause_after_ms": 750,
+          "text": "The CSV button worked, and somehow the agent also upgraded two packages, renamed a user column, and broke company SSO login across staging. Why do agents touch so much extra stuff?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, grounded, diagnosing the impulse",
+          "trigger_word": "action",
+          "pause_after_ms": 750,
+          "text": "Because coding agents have an action bias. The moment you ask for an export, the contractor grabs a sledgehammer and starts opening walls it thinks look tidy to clean up along the way."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Pre-Construction Permit Sign-Off",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Permit Before Sawdust",
+        "left_tag": "READ ONLY",
+        "left_text": "Written Edit Plan",
+        "wall_text": "SIGN-OFF",
+        "right_tag": "EXECUTION",
+        "right_text": "Scoped Code Edits",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the permit mental model",
+          "trigger_word": "permit",
+          "pause_after_ms": 750,
+          "text": "On a commercial jobsite, nobody starts cutting pipes until the architect signs the work permit. <short pause> In AI coding tools, that permit check is Plan Mode."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, asking what Plan Mode actually outputs",
+          "trigger_word": "look",
+          "pause_after_ms": 400,
+          "text": "When I keep the agent in read-only Plan Mode, what should a good plan actually look like to a non-engineer?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, naming the four exact plain-English items",
+          "trigger_word": "four",
+          "pause_after_ms": 1100,
+          "text": "Look for four short items in plain English. First, the exact list of files the agent intends to touch. Second, any database or permission changes. Third, two or three questions where your intent was ambiguous. Fourth, how we will verify the change works."
+        },
+        {
+          "speaker": "Sam",
+          "style": "spotting the instant warning sign",
+          "trigger_word": "nineteen",
+          "pause_after_ms": 400,
+          "text": "So if I asked for a CSV export button and the plan lists nineteen files including the login folder, I spot the blast radius in five seconds and say stop."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Turn the Agent Into an Interviewer",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Questions Beat Guesses",
+        "bad_tag": "SILENT GUESS",
+        "bad_text": "Assumes All Filters",
+        "bad_meta": "WRONG EXPORT",
+        "good_tag": "INTERROGATION",
+        "good_text": "Asks 3 Sharp Questions",
+        "good_meta": "EXACT FIT",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, teaching the reverse-interview technique",
+          "trigger_word": "interview",
+          "pause_after_ms": 750,
+          "text": "The best non-technical builders flip the table: they tell the AI to interview them before writing code. <short pause> Ask it to surface the three sharpest business decisions hiding inside your request."
+        },
+        {
+          "speaker": "Sam",
+          "style": "giving a vivid CSV example",
+          "trigger_word": "rows",
+          "pause_after_ms": 400,
+          "text": "For our CSV export, a sharp agent immediately asks: should the export include only the active filter or all ten thousand rows? Should customer email columns be scrubbed for non-admins? Should large exports run in a background job?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "smiling, validating the payoff",
+          "trigger_word": "saved",
+          "pause_after_ms": 750,
+          "text": "Answering those three questions takes twenty seconds in English and just saved you an accidental PII leak and a server timeout."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Four Red Flags Inside Any AI Plan",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Plan Red Flags",
+        "rungs": [
+          "Touches Unrelated Folders",
+          "Adds Unasked Packages",
+          "Skips Automated Tests",
+          "Drops Database Columns"
+        ],
+        "highlight_index": 0,
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, wanting a fast visual checklist",
+          "trigger_word": "flags",
+          "pause_after_ms": 400,
+          "text": "Even if I cannot read TypeScript, what are the four red flags I can spot instantly when scanning an AI's written plan?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, ticking off the four non-negotiable flags",
+          "trigger_word": "packages",
+          "pause_after_ms": 750,
+          "text": "Red flag one: it edits folders unrelated to your slice, like touching auth during a reporting tweak. Red flag two: it installs new npm or Python packages you never approved. Red flag three: it has no verification step. Red flag four: it drops or renames live database columns."
+        },
+        {
+          "speaker": "Sam",
+          "style": "confident, noticing how easy that scan is",
+          "trigger_word": "reply",
+          "pause_after_ms": 400,
+          "text": "Any PM or Ops lead can scan for those four red flags in fifteen seconds and reply: remove the auth edits and drop the extra library, then proceed."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The Two-Step Approve Gate",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Two-Step Approve Gate",
+        "nodes": [
+          "Read Only",
+          "Answer Qs",
+          "Reply APPROVED",
+          "Execute"
+        ],
+        "highlight_index": 2,
+        "sub": "HUMAN IN COMMAND",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "steady, showing the clean cadence",
+          "trigger_word": "reflex",
+          "pause_after_ms": 750,
+          "text": "Make this a reflex on every task larger than a typo fix. Turn one is strictly read-only planning and questions. You answer the questions, trim any bloat, and reply with one clear word: APPROVED."
+        },
+        {
+          "speaker": "Sam",
+          "style": "appreciative, linking back to context discipline",
+          "trigger_word": "fast",
+          "pause_after_ms": 400,
+          "text": "Once the plan is locked, execution runs super fast and rarely wanders off track because every ambiguity is already settled."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, highlighting the audit trail bonus",
+          "trigger_word": "change",
+          "pause_after_ms": 750,
+          "text": "Plus that written plan doubles as your change record. When InfoSec or a senior engineer asks why three files changed, you have the exact plain-English reasoning already written down."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Copy-Paste Plan Mode Wrapper",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Lock Plan Mode Now",
+        "slip_title": "PLAN MODE PROMPT",
+        "lines": [
+          "Stay read-only first.",
+          "List files + 3 questions.",
+          "Wait for APPROVED."
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "wait",
+          "pause_after_ms": 1100,
+          "text": "Keep this three-line wrapper ready for every feature request. <short pause> Stay in read-only Plan Mode first. List the exact files you will edit, ask three clarifying questions, state how we will test it, and wait for my reply APPROVED before editing."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 07",
+          "trigger_word": "permit",
+          "pause_after_ms": 400,
+          "text": "Sign the permit before the saw turns on. Next in Episode Seven, we tackle why great builders lock their data model before asking the AI to draw a single pretty screen."
+        }
+      ]
+    }
+  ]
+}

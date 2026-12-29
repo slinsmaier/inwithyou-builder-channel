@@ -1,0 +1,229 @@
+{
+  "series_id": "s02",
+  "ep_num": "02",
+  "slug": "one_page_spec_before_first_prompt",
+  "title": "The One-Page Spec Before Prompt One",
+  "voices": {
+    "Clara": "en-US-AvaMultilingualNeural",
+    "Sam": "en-US-BrianMultilingualNeural"
+  },
+  "duration_sec": 272.542,
+  "act_starts": [
+    0.35,
+    51.946,
+    114.71,
+    160.402,
+    204.738,
+    240.046
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Three-Sentence Prompt That Cost Three Rewrites",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Four-Box Blueprint Sheet",
+      "start_sec": 51.946
+    },
+    {
+      "act_num": 3,
+      "label": "Box Four: Plain-English Done Checks",
+      "start_sec": 114.71
+    },
+    {
+      "act_num": 4,
+      "label": "Make the AI Stress-Test Your Spec First",
+      "start_sec": 160.402
+    },
+    {
+      "act_num": 5,
+      "label": "Chat Memory vs. Living File in the Repo",
+      "start_sec": 204.738
+    },
+    {
+      "act_num": 6,
+      "label": "The Spec Lock-In Rule",
+      "start_sec": 240.046
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "ninety",
+      "start": 0.35,
+      "end": 12.686,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "rebuilt",
+      "start": 13.086,
+      "end": 27.822,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "chat",
+      "start": 28.572,
+      "end": 42.396,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "heavy",
+      "start": 43.146,
+      "end": 51.546,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "four",
+      "start": 51.946,
+      "end": 62.554,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "roles",
+      "start": 63.304,
+      "end": 74.008,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "rules",
+      "start": 74.408,
+      "end": 88.976,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "non",
+      "start": 89.726,
+      "end": 98.558,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "invent",
+      "start": 98.958,
+      "end": 113.61,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "checks",
+      "start": 114.71,
+      "end": 125.534,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "own",
+      "start": 126.284,
+      "end": 139.82,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "tests",
+      "start": 140.22,
+      "end": 150.948,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "auditor",
+      "start": 151.698,
+      "end": 160.002,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "miss",
+      "start": 160.402,
+      "end": 168.25,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "critic",
+      "start": 168.65,
+      "end": 182.174,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "minutes",
+      "start": 182.924,
+      "end": 191.732,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "backup",
+      "start": 192.132,
+      "end": 203.988,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "file",
+      "start": 204.738,
+      "end": 216.594,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "messy",
+      "start": 217.344,
+      "end": 227.688,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "update",
+      "start": 228.088,
+      "end": 239.296,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 240.046,
+      "end": 250.654,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "refuse",
+      "start": 251.054,
+      "end": 270.842,
+      "pause_after_ms": 1100
+    }
+  ]
+}

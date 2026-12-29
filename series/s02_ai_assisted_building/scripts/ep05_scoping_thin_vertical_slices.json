@@ -1,0 +1,263 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "05",
+  "slug": "scoping_thin_vertical_slices",
+  "format": "core_course",
+  "phase": "Phase 1 · Blueprint Before Concrete",
+  "title": "Thin Vertical Slices vs. Big-Bang Scaffolding",
+  "youtube_title": "S02 Ep 05: Thin Vertical Slices vs. Big-Bang AI Prompts | AI Building",
+  "mental_model": "Framing One Complete Room First",
+  "accent": "moss",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "An HR Operations manager asks an AI agent to build an entire performance review portal with dashboards, notifications, calibration workflows, and PDF exports in one prompt. Forty files appear in two minutes, half the buttons connect to mock arrays, and untangling the mess takes nine painful days.",
+  "tags": [
+    "vertical slice architecture",
+    "AI coding scoping",
+    "big bang scaffolding trap",
+    "context engineering",
+    "Cursor Claude Code workflow",
+    "non technical builders",
+    "enterprise software delivery",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 05",
+    "phase_tag": "BLUEPRINT BEFORE CONCRETE",
+    "headline": "Build Thin Slices",
+    "graphic_kicker": "ONE ROOM FIRST",
+    "graphic_big": "1",
+    "graphic_sub": "WORKING SLICE AT A TIME"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Asking an AI agent for a full multi-screen app in one prompt produces dozens of half-wired files filled with fake mock data, broken links, and entangled bugs nobody can isolate.",
+    "production_fix": "Break every app into thin vertical slices: one narrow user action wired end-to-end from UI button to API route to real database row and verified by a test before starting slice two.",
+    "prompt_to_probe_ai": "Split SPEC.md into five to seven thin vertical slices. Slice one must wire exactly one real user action from UI to backend API to real database table with one passing automated test and zero mock data.",
+    "arb_infosec_question": "Can you demonstrate one end-to-end vertical flow hitting real storage and real authorization checks without mock fallbacks?",
+    "agent_rule": "Build and verify one thin vertical slice end-to-end (UI, API, database, and test) per commit; never scaffold unrequested screens or mock placeholder data."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Forty-File Big-Bang Mess",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Forty Tangled Files",
+        "stat": "40",
+        "stat_label": "Files In Two Minutes",
+        "sub": "HALF MOCK DATA",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "lively, telling a relatable AI-scaffolding disaster",
+          "trigger_word": "forty",
+          "pause_after_ms": 400,
+          "text": "An HR Operations manager pasted her entire quarterly performance review vision into one giant prompt: dashboards, peer reviews, calibration screens, Slack alerts, and PDF exports. In two minutes, the AI generated forty files."
+        },
+        {
+          "speaker": "Sam",
+          "style": "wry, revealing what broke",
+          "trigger_word": "fake",
+          "pause_after_ms": 750,
+          "text": "It looked like a funded startup at first glance. Then she clicked Save and saw only two screens hit a real database. Twelve screens displayed fake names, and fixing one broke three others."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, incisive, naming the root problem",
+          "trigger_word": "big",
+          "pause_after_ms": 750,
+          "text": "We call that the Big-Bang Scaffolding Trap. When you ask a General Contractor to frame twelve rooms, wire electricity, and paint walls all in one afternoon, every shortcut hides behind fresh drywall."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Framing One Complete Room First",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "One Room End-to-End",
+        "left_tag": "MOCKUPS",
+        "left_text": "10 Empty Screens",
+        "wall_text": "SLICE 1",
+        "right_tag": "REAL ROOM",
+        "right_text": "UI + API + DB + Test",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, introducing the vertical slice picture",
+          "trigger_word": "plumbing",
+          "pause_after_ms": 750,
+          "text": "Instead of building the whole building at once, build one single working room from floor to ceiling. <short pause> Foundation, plumbing, wiring, door lock, and working light switch before you touch room two."
+        },
+        {
+          "speaker": "Sam",
+          "style": "translating into software terms",
+          "trigger_word": "slice",
+          "pause_after_ms": 400,
+          "text": "So in software, what does one thin vertical slice look like for that HR performance review tool?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, rhythmic, laying out Slice 1",
+          "trigger_word": "postgres",
+          "pause_after_ms": 1100,
+          "text": "Slice one is dead simple. An authenticated employee opens one form and submits one review note. The backend verifies their session, saves one real row into Postgres, and reloads that row. Zero mock arrays and zero dashboard charts yet."
+        },
+        {
+          "speaker": "Sam",
+          "style": "appreciative, noting how easy it is to inspect",
+          "trigger_word": "files",
+          "pause_after_ms": 400,
+          "text": "That touches maybe five files total. If anything breaks, you know inside thirty seconds exactly which pipe leaked."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Why Thin Slices Beat Horizontal Layers",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Vertical Beats Horizontal",
+        "bad_tag": "UI FIRST",
+        "bad_text": "Pretty Fake Data",
+        "bad_meta": "REWIRE PAIN",
+        "good_tag": "VERTICAL SLICE",
+        "good_text": "Real Save Day One",
+        "good_meta": "PROVEN PIPE",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "curious, asking about a common alternative",
+          "trigger_word": "pretty",
+          "pause_after_ms": 400,
+          "text": "Wait. A lot of product managers love building all ten pretty UI screens with fake data first, then telling the AI to wire up the backend later. Why does that backfire?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "direct, explaining the structural mismatch",
+          "trigger_word": "shapes",
+          "pause_after_ms": 750,
+          "text": "Because fake UI screens invent fake data shapes. When you later wire real SSO permissions and real database tables, half your screens expect fields that do not exist or violate tenant isolation. You end up ripping out walls you just painted."
+        },
+        {
+          "speaker": "Clara",
+          "style": "encouraging, showing the momentum boost",
+          "trigger_word": "steel",
+          "pause_after_ms": 750,
+          "text": "Slice one proves your hardest plumbing on hour one. Login works, API validation works, database writes survive a restart, and tests pass. Every slice after that snaps cleanly onto proven steel."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Mapping a Five-Slice Build Plan",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Clean Slices",
+        "rungs": [
+          "1. Submit + Save",
+          "2. Manager Cap Check",
+          "3. Role 403 Tests",
+          "4. Filters + CSV"
+        ],
+        "highlight_index": 0,
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, wanting to see the full sequence",
+          "trigger_word": "sequence",
+          "pause_after_ms": 400,
+          "text": "Walk me through a full slice sequence for a real internal app so I can copy the rhythm."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, ticking through the slices cleanly",
+          "trigger_word": "export",
+          "pause_after_ms": 750,
+          "text": "Slice one: submit one record into a real database table and read it back. Slice two: manager approval route with server-side cap checks. Slice three: strict role boundaries with automated 403 tests. Slice four: search filters and CSV export."
+        },
+        {
+          "speaker": "Sam",
+          "style": "noticing the demo advantage",
+          "trigger_word": "demo",
+          "pause_after_ms": 400,
+          "text": "Notice you can demo a real, shippable slice to stakeholders after every single afternoon instead of praying forty files magically work on Friday."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The No-Mock-Fallback Rule",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Ban Silent Mocks",
+        "stamp": "NO MOCKS",
+        "tone": "danger",
+        "sub": "FAIL LOUD · FIX PIPE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "firm, exposing a sneaky AI agent habit",
+          "trigger_word": "sneaky",
+          "pause_after_ms": 750,
+          "text": "Watch out for one sneaky contractor habit. When a database call fails during a slice, coding agents often add a silent fallback serving hardcoded fake rows so the page still renders."
+        },
+        {
+          "speaker": "Sam",
+          "style": "laughing in recognition",
+          "trigger_word": "jane",
+          "pause_after_ms": 400,
+          "text": "Ah yes, the magical appearance of Jane Doe and Acme Corp right in the middle of your production demo."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, locking down the rule",
+          "trigger_word": "loud",
+          "pause_after_ms": 750,
+          "text": "Ban silent mock fallbacks in AGENTS.md. If the real database is unreachable, the app must fail loud with a clear 500 error so you fix the pipe immediately."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "The Slice-Planner Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Slice Before Building",
+        "slip_title": "SLICE PROMPT",
+        "lines": [
+          "Split SPEC into 5 slices.",
+          "Slice 1: UI + API + DB.",
+          "Zero mocks."
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, authoritative close to Phase 1",
+          "trigger_word": "only",
+          "pause_after_ms": 1100,
+          "text": "Right after you lock SPEC.md, send this exact prompt. <short pause> Split SPEC.md into five thin vertical slices. Slice one must wire one real action from UI to API to real database with one passing test and zero mock data. Build Slice One only."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, closing Phase 1 and previewing Phase 2",
+          "trigger_word": "plan",
+          "pause_after_ms": 400,
+          "text": "One real room wired end-to-end before touching room two. That wraps Phase One: Blueprint Before Concrete. Next in Episode Six, we kick off Phase Two by mastering Plan Mode so the AI interviews you before editing a single file."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "09",
+  "slug": "stopping_silent_scope_creep",
+  "format": "core_course",
+  "phase": "Phase 2 · Directing the General Contractor",
+  "title": "Stopping Silent Scope Creep & Hallucinated Libraries",
+  "youtube_title": "S02 Ep 09: Stop AI Scope Creep & Risky Packages | AI Building",
+  "mental_model": "Unauthorized Change Orders on Site",
+  "accent": "ochre",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Finance builder asks an AI agent to add one date picker to a budget form. The agent pulls in fourteen unvetted open-source packages, one of which fails the company's legal license scanner and blocks the entire release for three weeks.",
+  "tags": [
+    "AI scope creep",
+    "hallucinated npm packages",
+    "supply chain security non engineers",
+    "open source license compliance",
+    "AI coding guardrails",
+    "Cursor Claude Code tips",
+    "enterprise software governance",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 09",
+    "phase_tag": "DIRECTING THE CONTRACTOR",
+    "headline": "Stop Scope Creep",
+    "graphic_kicker": "CHANGE ORDER GATE",
+    "graphic_big": "0",
+    "graphic_sub": "UNAPPROVED PACKAGES"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Coding agents eagerly install obscure third-party libraries for trivial tasks (or invent non-existent package names), creating supply-chain vulnerabilities, GPL license blocks, and bloated maintenance burdens.",
+    "production_fix": "Require explicit builder sign-off before adding any dependency, prefer built-in standard library primitives, and ban drive-by refactors outside the approved slice.",
+    "prompt_to_probe_ai": "Do not install any new package without asking first. Can this feature be built with our existing dependencies or built-in browser and server primitives? List every file outside this slice you plan to leave untouched.",
+    "arb_infosec_question": "Which third-party packages were added by the AI tool, what are their open-source licenses, and why were built-in standard tools insufficient?",
+    "agent_rule": "Never install new packages or refactor unrelated files without explicit builder approval; default to existing dependencies and native standard libraries."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Date Picker That Triggered a Three-Week Legal Hold",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Fourteen Unvetted Packages",
+        "stat": "14",
+        "stat_label": "Libraries For One Date",
+        "sub": "3-WEEK LEGAL BLOCK",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "amused, opening with a classic enterprise snag",
+          "trigger_word": "picker",
+          "pause_after_ms": 400,
+          "text": "A Finance builder asked her AI agent for one tiny improvement: add a clean calendar date picker to the forecast form. Five seconds later, the picker looked great on localhost."
+        },
+        {
+          "speaker": "Sam",
+          "style": "dry, revealing what happened in corporate CI",
+          "trigger_word": "license",
+          "pause_after_ms": 750,
+          "text": "When she opened a pull request, the company's security and license scanner lit up bright red. The agent had pulled in fourteen third-party packages, including one abandoned library with a restricted license. Legal froze the launch for three weeks."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp, naming the dynamic",
+          "trigger_word": "native",
+          "pause_after_ms": 750,
+          "text": "Every modern web browser already includes a native date input for free with zero dependencies. Coding agents still love shopping at the package warehouse because grabbing a library feels faster than keeping the toolbox lean."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Unauthorized Change Orders on Site",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "No Surprise Change Orders",
+        "left_tag": "UNASKED",
+        "left_text": "Extra Packages & Refactors",
+        "wall_text": "CHANGE GATE",
+        "right_tag": "APPROVED",
+        "right_text": "Lean Native Code",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, tying back to the construction mental model",
+          "trigger_word": "order",
+          "pause_after_ms": 750,
+          "text": "On our jobsite, a contractor cannot install an imported Italian chandelier and bill you later without a signed change order. <short pause> Inside a corporate codebase, every new dependency is a permanent liability."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, asking what the hidden risks actually are",
+          "trigger_word": "packages",
+          "pause_after_ms": 400,
+          "text": "Wait. Why does InfoSec care so much if an AI adds five small open-source packages to an internal tool?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "authoritative, ticking off the three real corporate hazards",
+          "trigger_word": "supply",
+          "pause_after_ms": 1100,
+          "text": "Three concrete reasons. First, supply-chain attacks: hackers actually register fake package names that AI models commonly hallucinate, hoping an agent installs their malware automatically. Second, restrictive licenses that legal forbids. Third, security patch noise forever."
+        },
+        {
+          "speaker": "Sam",
+          "style": "startled by slopsquatting",
+          "trigger_word": "fake",
+          "pause_after_ms": 400,
+          "text": "Hold on. Attackers literally watch what fake library names AI models invent and publish malicious packages under those exact names? That is wild."
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm, driving the lesson home",
+          "trigger_word": "audit",
+          "pause_after_ms": 750,
+          "text": "Security teams call it slopsquatting. Every single library you skip eliminates an attack surface, a license audit, and a future upgrade headache."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Drive-By Refactors: The Other Half of Scope Creep",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Stay Inside Your Lane",
+        "bad_tag": "DRIVE-BY REFACTOR",
+        "bad_text": "Rewrites 6 Healthy Files",
+        "bad_meta": "NEW BUGS",
+        "good_tag": "SURGICAL EDIT",
+        "good_text": "Touches Only Target Slice",
+        "good_meta": "CLEAN DIFF",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp, exposing the second flavor of scope creep",
+          "trigger_word": "refactoring",
+          "pause_after_ms": 750,
+          "text": "The second form of scope creep is drive-by refactoring. You ask the agent to tweak one button color, and it decides to rename helper files, reformat three hundred lines, and rewrite your sorting logic while it is nearby."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting to painful code reviews",
+          "trigger_word": "diff",
+          "pause_after_ms": 400,
+          "text": "Then your diff explodes from twelve lines to six hundred lines, nobody can tell what actually changed, and a working feature quietly breaks."
+        },
+        {
+          "speaker": "Clara",
+          "style": "firm, setting the surgical standard",
+          "trigger_word": "surgical",
+          "pause_after_ms": 750,
+          "text": "Train your contractor to make surgical edits only. If the agent spots messy code in an unrelated file, it should note it in a backlog comment instead of rewriting it mid-task."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Three-Question Package Gate",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Three Package Checks",
+        "rungs": [
+          "1. Can Native Code Do It?",
+          "2. Standard MIT / Apache?",
+          "3. Active & Widely Used?"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, asking how to vet a package when you truly need one",
+          "trigger_word": "vet",
+          "pause_after_ms": 400,
+          "text": "Sometimes we genuinely need a real library, like generating PDFs or validating schemas. How does a non-engineer vet a package in thirty seconds?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, giving the 3-check gate",
+          "trigger_word": "license",
+          "pause_after_ms": 750,
+          "text": "Ask three fast questions. One: can built-in platform code handle this in twenty clean lines? Two: does the package use a standard business-friendly license like MIT or Apache? Three: is it widely used and maintained, or an obscure one-week repo?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "appreciative, noting how well InfoSec responds",
+          "trigger_word": "allowlist",
+          "pause_after_ms": 400,
+          "text": "And inside large companies, check if engineering already has an internal approved package allowlist so you stick to tools Legal already cleared."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Freeze Your Lockfile Until Approved",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Guard Your Package File",
+        "stamp": "LOCKED",
+        "tone": "pass",
+        "sub": "ASK BEFORE INSTALLING",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "authoritative, pointing to one unmistakable file",
+          "trigger_word": "package",
+          "pause_after_ms": 750,
+          "text": "Every modern project lists its external libraries in one manifest file, like package dot JSON or requirements dot txt. Put one rule in AGENTS.md: never modify that manifest file without explicit written approval."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting to Episode 08's filename scan",
+          "trigger_word": "glance",
+          "pause_after_ms": 400,
+          "text": "One glance at the changed file list tells you right away whether the contractor snuck extra crates onto the jobsite."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, underlining the long-term payoff",
+          "trigger_word": "lean",
+          "pause_after_ms": 750,
+          "text": "Lean apps sail through corporate security scans in minutes and stay easy for any engineer to inherit six months later."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Zero-Bloat Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Require Package Sign-Off",
+        "slip_title": "ANTI-BLOAT RULE",
+        "lines": [
+          "No new packages unasked.",
+          "Prefer native platform code.",
+          "Zero drive-by refactors."
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp close",
+          "trigger_word": "native",
+          "pause_after_ms": 1100,
+          "text": "Pin these three lines straight onto your AGENTS.md wall. <short pause> Never install a new dependency without asking first, prefer native platform primitives over extra libraries, and make zero drive-by refactors outside the approved slice."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 10",
+          "trigger_word": "keys",
+          "pause_after_ms": 400,
+          "text": "Clean toolbox, zero three-week legal holds. Next in Episode Ten, we unpack connecting MCP servers and external tools without handing your AI agent the master keys to production."
+        }
+      ]
+    }
+  ]
+}
