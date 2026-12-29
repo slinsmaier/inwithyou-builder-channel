@@ -1,0 +1,189 @@
+{
+  "series_id": "s03",
+  "ep_num": "16",
+  "slug": "ten_minute_threat_model",
+  "title": "The 10-Minute Threat Model Any Builder Can Run",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 252.8,
+  "act_starts": [
+    0.35,
+    40.434,
+    87.264,
+    133.982,
+    184.602,
+    217.952
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Ten Minutes That Caught a File-Overwrite Bug",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Four Plain-English Questions (No Security PhD Needed)",
+      "start_sec": 40.434
+    },
+    {
+      "act_num": 3,
+      "label": "The Five Classic Ways Apps Get Abused",
+      "start_sec": 87.264
+    },
+    {
+      "act_num": 4,
+      "label": "The One-Page Five-Row Threat Table",
+      "start_sec": 133.982
+    },
+    {
+      "act_num": 5,
+      "label": "When to Re-Run the 10-Minute Check",
+      "start_sec": 184.602
+    },
+    {
+      "act_num": 6,
+      "label": "Your 10-Minute Threat Model Prompt",
+      "start_sec": 217.952
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "dispute",
+      "start": 0.35,
+      "end": 12.494,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "overwrote",
+      "start": 12.894,
+      "end": 31.23,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "burglar",
+      "start": 31.98,
+      "end": 39.684,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "four",
+      "start": 40.434,
+      "end": 59.31,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "talks",
+      "start": 60.06,
+      "end": 70.164,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "actors",
+      "start": 70.564,
+      "end": 86.164,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "verbs",
+      "start": 87.264,
+      "end": 95.64,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "pretend",
+      "start": 96.04,
+      "end": 122.752,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "whiteboard",
+      "start": 123.502,
+      "end": 133.582,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "table",
+      "start": 133.982,
+      "end": 148.598,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "uuid",
+      "start": 149.348,
+      "end": 168.98,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "collaboration",
+      "start": 169.38,
+      "end": 183.852,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "fresh",
+      "start": 184.602,
+      "end": 192.546,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "triggers",
+      "start": 192.946,
+      "end": 209.77,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "boundary",
+      "start": 210.52,
+      "end": 217.552,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "mitigating",
+      "start": 217.952,
+      "end": 237.26,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "dependencies",
+      "start": 238.36,
+      "end": 251.8,
+      "pause_after_ms": 400
+    }
+  ]
+}

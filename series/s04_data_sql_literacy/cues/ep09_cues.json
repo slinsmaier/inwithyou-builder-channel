@@ -1,0 +1,165 @@
+{
+  "series_id": "s04",
+  "ep_num": "09",
+  "slug": "aggregations_and_window_functions",
+  "title": "Grouping, Running Totals & Cohorts in Plain English",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 251.37,
+  "act_starts": [
+    0.35,
+    43.77,
+    96.648,
+    141.094,
+    175.748,
+    211.146
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Fragile Excel Sheet Running Ten VLOOKUP Macros",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "GROUP BY (Collapse Stack) vs. Window Function (Margin Note)",
+      "start_sec": 43.77
+    },
+    {
+      "act_num": 3,
+      "label": "Three Corporate Jobs Window Functions Solve Effortlessly",
+      "start_sec": 96.648
+    },
+    {
+      "act_num": 4,
+      "label": "Cohort Retention Tables Without Spreadsheet Nightmares",
+      "start_sec": 141.094
+    },
+    {
+      "act_num": 5,
+      "label": "The Hidden Tie-Breaker Rule Every Builder Must Check",
+      "start_sec": 175.748
+    },
+    {
+      "act_num": 6,
+      "label": "Your Clean Window Function Prompt",
+      "start_sec": 211.146
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "excel",
+      "start": 0.35,
+      "end": 14.03,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "partition",
+      "start": 14.43,
+      "end": 25.494,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "margin",
+      "start": 26.244,
+      "end": 43.02,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "collapses",
+      "start": 43.77,
+      "end": 67.566,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "bucket",
+      "start": 68.316,
+      "end": 79.452,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "read",
+      "start": 79.852,
+      "end": 95.548,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "deduplicate",
+      "start": 96.648,
+      "end": 124.416,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "newest",
+      "start": 125.166,
+      "end": 140.694,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "cohort",
+      "start": 141.094,
+      "end": 151.942,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "first",
+      "start": 152.342,
+      "end": 174.998,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "tie",
+      "start": 175.748,
+      "end": 198.86,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "deterministic",
+      "start": 199.61,
+      "end": 210.746,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "comment",
+      "start": 211.146,
+      "end": 235.158,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "crashing",
+      "start": 236.258,
+      "end": 250.37,
+      "pause_after_ms": 400
+    }
+  ]
+}

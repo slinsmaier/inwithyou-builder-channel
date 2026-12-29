@@ -1,0 +1,173 @@
+{
+  "series_id": "s04",
+  "ep_num": "06",
+  "slug": "reading_ai_generated_sql",
+  "title": "How to Read Any AI-Generated SQL Query in 60 Seconds",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 234.49,
+  "act_starts": [
+    0.35,
+    44.634,
+    98.016,
+    136.094,
+    165.804,
+    197.842
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The One Hidden WHERE Line That Erased Enterprise Renewals",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Why Reading SQL Top-to-Bottom Confuses Beginners",
+      "start_sec": 44.634
+    },
+    {
+      "act_num": 3,
+      "label": "Ban Nested Subqueries: Demand Named CTE Recipes Instead",
+      "start_sec": 98.016
+    },
+    {
+      "act_num": 4,
+      "label": "WHERE vs. HAVING: Filtering Before vs. After Grouping",
+      "start_sec": 136.094
+    },
+    {
+      "act_num": 5,
+      "label": "Ask Your AI to Narrate Every Filter in Plain English",
+      "start_sec": 165.804
+    },
+    {
+      "act_num": 6,
+      "label": "Your 60-Second SQL Audit Prompt",
+      "start_sec": 197.842
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "pasted",
+      "start": 0.35,
+      "end": 16.07,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "monthly",
+      "start": 16.47,
+      "end": 31.566,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "sixty",
+      "start": 32.316,
+      "end": 43.884,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "middle",
+      "start": 44.634,
+      "end": 59.382,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "stop",
+      "start": 60.132,
+      "end": 82.524,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "five",
+      "start": 82.924,
+      "end": 96.916,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "parentheses",
+      "start": 98.016,
+      "end": 105.48,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "recipe",
+      "start": 105.88,
+      "end": 126.52,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "labeled",
+      "start": 127.27,
+      "end": 135.694,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "having",
+      "start": 136.094,
+      "end": 142.262,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "totals",
+      "start": 142.662,
+      "end": 165.054,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "excludes",
+      "start": 165.804,
+      "end": 186.444,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "bullets",
+      "start": 187.194,
+      "end": 197.442,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "readable",
+      "start": 197.842,
+      "end": 218.182,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "joins",
+      "start": 219.282,
+      "end": 233.49,
+      "pause_after_ms": 400
+    }
+  ]
+}

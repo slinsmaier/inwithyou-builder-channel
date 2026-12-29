@@ -1,0 +1,173 @@
+{
+  "series_id": "s04",
+  "ep_num": "08",
+  "slug": "nulls_timezones_and_currency",
+  "title": "NULLs, Timezones & Currency Rounding: Silent Math Killers",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 251.784,
+  "act_starts": [
+    0.35,
+    50.418,
+    103.488,
+    144.43,
+    190.202,
+    220.8
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "How NULL Turned a 5% Average Discount Into 20%",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Killer 1: NULLs & The One-Word Shield Called COALESCE",
+      "start_sec": 50.418
+    },
+    {
+      "act_num": 3,
+      "label": "Killer 2: The Midnight UTC Quarter-Close Trap",
+      "start_sec": 103.488
+    },
+    {
+      "act_num": 4,
+      "label": "Killer 3: Floating-Point Pennies & Currency Conversion Dates",
+      "start_sec": 144.43
+    },
+    {
+      "act_num": 5,
+      "label": "Three Quick Checks Before Trusting Any Financial Chart",
+      "start_sec": 190.202
+    },
+    {
+      "act_num": 6,
+      "label": "Your Silent Math Killers Audit Prompt",
+      "start_sec": 220.8
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "thousand",
+      "start": 0.35,
+      "end": 17.798,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "twenty",
+      "start": 18.198,
+      "end": 32.55,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "missing",
+      "start": 33.3,
+      "end": 49.668,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "coalesce",
+      "start": 50.418,
+      "end": 72.99,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "survey",
+      "start": 73.74,
+      "end": 85.044,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "judgment",
+      "start": 85.444,
+      "end": 102.388,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "california",
+      "start": 103.488,
+      "end": 119.376,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "utc",
+      "start": 119.776,
+      "end": 143.68,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "float",
+      "start": 144.43,
+      "end": 166.27,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "euro",
+      "start": 167.02,
+      "end": 180.94,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "ledger",
+      "start": 181.34,
+      "end": 189.452,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "blanks",
+      "start": 190.202,
+      "end": 203.834,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "accounting",
+      "start": 204.234,
+      "end": 220.05,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "drift",
+      "start": 220.8,
+      "end": 237.828,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "cohorts",
+      "start": 238.928,
+      "end": 250.784,
+      "pause_after_ms": 400
+    }
+  ]
+}

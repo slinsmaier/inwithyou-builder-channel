@@ -1,0 +1,267 @@
+{
+  "series_id": "s03",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "ep_num": "05",
+  "slug": "data_minimization_and_retention",
+  "format": "core_course",
+  "phase": "Phase 1 · Data Passports & Classification",
+  "title": "The Cheapest Data to Protect Is Data You Never Store",
+  "youtube_title": "S03 Ep 05: Data Minimization & Retention Policies Made Simple | InfoSec",
+  "mental_model": "Empty Customs Warehouse vs. Hoarder Attic",
+  "accent": "moss",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Recruiting Operations tool keeps every rejected candidate's full resume PDF and interview notes forever with zero expiration rule. Three years later, a European privacy audit flags twelve thousand stale applicant profiles stored past the legal retention window, resulting in a painful manual purge.",
+  "tags": [
+    "data minimization privacy",
+    "data retention policy",
+    "GDPR storage limitation",
+    "InfoSec for non engineers",
+    "corporate compliance database",
+    "TTL auto expiration",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S03 · EP 05",
+    "phase_tag": "DATA PASSPORTS & INFOSEC",
+    "headline": "Store Less, Risk Less",
+    "graphic_kicker": "MINIMIZATION RULE",
+    "graphic_big": "TTL",
+    "graphic_sub": "EXPIRE STALE DATA AUTO"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders collect extra form fields 'might be nice later' and keep uploaded files and personal rows forever with zero retention schedule, turning small internal apps into permanent breach and GDPR liabilities.",
+    "production_fix": "Collect strictly the minimum fields required for the workflow, separate long-term financial audit ledgers from short-lived personal uploads, and wire automated retention expiration (TTL) from day one.",
+    "prompt_to_probe_ai": "Review every table and file bucket in our app. Flag any collected field not strictly needed by core workflows, assign an explicit retention window to every table (e.g., 90 days vs. 7 years for finance), and write a scheduled cleanup job for expired records.",
+    "arb_infosec_question": "Why are you storing each personal field, how long are you legally required to keep it, and what automated job purges or anonymizes it once that clock expires?",
+    "agent_rule": "Document an explicit purpose and retention window for every table and file bucket in SPEC.md; implement automated expiration or anonymization for temporary personal data while keeping financial audit rows intact."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Three-Year Attic of Twelve Thousand Resumes",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Twelve Thousand Stale Files",
+        "stat": "12K",
+        "stat_label": "Expired Resumes Kept Forever",
+        "sub": "GDPR STORAGE VIOLATION",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "relatable, opening with a classic hoarding habit",
+          "trigger_word": "recruiting",
+          "pause_after_ms": 400,
+          "text": "A Recruiting Ops team built an internal interview scheduler that saved every candidate's full PDF resume, phone number, and feedback score. Nobody ever thought about deleting old records because cloud storage costs pennies."
+        },
+        {
+          "speaker": "Sam",
+          "style": "dry, revealing the audit reckoning three years later",
+          "trigger_word": "twelve",
+          "pause_after_ms": 750,
+          "text": "Three years later, a European privacy audit checked the bucket and found twelve thousand rejected candidate profiles sitting well past the six-month legal retention cap. Cheap storage turned into an expensive legal scramble."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, delivering the core privacy law in one line",
+          "trigger_word": "liability",
+          "pause_after_ms": 750,
+          "text": "Data is not free gold sitting in a vault. Every personal row you keep longer than necessary is an unexploded liability waiting for an audit or a breach."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Empty Customs Warehouse vs. Hoarder Attic",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Lean vs. Hoarder Attic",
+        "left_tag": "HOARDER ATTIC",
+        "left_text": "Collect All · Keep Forever",
+        "wall_text": "MINIMIZE",
+        "right_tag": "LEAN CUSTOMS",
+        "right_text": "Collect Min · Auto-Expire",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the warehouse mental model",
+          "trigger_word": "airport",
+          "pause_after_ms": 750,
+          "text": "At a well-run Airport Customs warehouse, nobody keeps unclaimed suitcases stacked to the ceiling for a decade just in case. <short pause> Every crate enters with a stamped reason and a stamped departure date."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, noticing the AI temptation to collect extra fields",
+          "trigger_word": "fields",
+          "pause_after_ms": 400,
+          "text": "When we ask an AI to build an intake form, it loves adding bonus fields. It tosses in phone numbers, birth dates, and street addresses just to look thorough."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, setting the ruthless pruning standard",
+          "trigger_word": "delete",
+          "pause_after_ms": 1100,
+          "text": "Be ruthless before prompt one. If your internal workflow only needs a corporate email and department code, delete phone, address, and birthday from the form and database. A hacker can never steal a column you never collected."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Know the Two Opposite Clocks: Keep vs. Expire",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Two Different Clocks",
+        "bad_tag": "EXPIRE FAST",
+        "bad_text": "Uploads · Logs · Drafts",
+        "bad_meta": "30 TO 180 DAYS",
+        "good_tag": "KEEP LONG",
+        "good_text": "Tax · Invoices · Approvals",
+        "good_meta": "7-YEAR LEDGER",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sharp, spotting a tension from Series One",
+          "trigger_word": "series",
+          "pause_after_ms": 400,
+          "text": "Hold on! In Series One you told us Finance needs seven-year retention on expense approvals. Now Privacy says delete personal data quickly. How do both rules live inside the same app?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, praising the exact question every architect loves",
+          "trigger_word": "separate",
+          "pause_after_ms": 750,
+          "text": "Brilliant question. You separate them cleanly by table. Keep lean financial ledger rows for seven years as tax law requires. At the same time, set short ninety-day or six-month expiration clocks on temporary uploads, debug logs, and rejected applicant files."
+        },
+        {
+          "speaker": "Clara",
+          "style": "measured, introducing anonymization cleanly",
+          "trigger_word": "anonymize",
+          "pause_after_ms": 750,
+          "text": "Even better: for analytics reports, you can anonymize old rows after one year, stripping names and emails while keeping aggregate counts and dollar totals intact forever."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Automate Expiration, Never Promise Manual Cleanup",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Automate Every Clock",
+        "nodes": [
+          "Set TTL Rule",
+          "S3 Lifecycle",
+          "Nightly Job",
+          "Zero Backlog"
+        ],
+        "highlight_index": 1,
+        "sub": "HUMANS FORGET · CLOCKS NEVER DO",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "laughing at a classic empty corporate promise",
+          "trigger_word": "calendar",
+          "pause_after_ms": 400,
+          "text": "Every time a team tells Legal, 'we will put a quarterly calendar reminder to delete old files by hand', we all know that reminder gets snoozed until 2029."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, naming the two easy automated levers",
+          "trigger_word": "lifecycle",
+          "pause_after_ms": 750,
+          "text": "Wire expiration into infrastructure on day one. For Object Storage buckets like S3 or R2, turn on a built-in Lifecycle Rule that auto-deletes temporary uploads after ninety days. For database tables, add one tiny nightly cleanup job tied to your retention column."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, noting how fast cleanup keeps databases fast too",
+          "trigger_word": "smaller",
+          "pause_after_ms": 750,
+          "text": "Automated retention has a quiet engineering bonus too: smaller tables mean faster search indexes, faster backups, and lower cloud bills every single month."
+        },
+        {
+          "speaker": "Sam",
+          "style": "appreciative, liking the double win",
+          "trigger_word": "faster",
+          "pause_after_ms": 400,
+          "text": "Lower legal risk AND a faster, cheaper database. That is one of the best trade-offs in software."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The Three-Column Retention Table Privacy Officers Love",
+      "visual": {
+        "layout": "ladder",
+        "headline": "One-Page Retention Table",
+        "rungs": [
+          "Table / Bucket Name",
+          "Exact Business Purpose",
+          "Retention Clock & Auto-Job"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, giving a concrete deliverable for Privacy reviews",
+          "trigger_word": "table",
+          "pause_after_ms": 750,
+          "text": "Put a simple three-column retention table at the bottom of SPEC.md: every table or file bucket, why it exists, and its exact expiration clock plus the automated job enforcing it."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, visualizing the Privacy Officer's face",
+          "trigger_word": "privacy",
+          "pause_after_ms": 400,
+          "text": "Data Privacy Officers almost never see a non-technical builder show up with an automated retention table already wired. That single table cuts weeks off a Privacy Impact Assessment."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, reinforcing ownership clarity",
+          "trigger_word": "owner",
+          "pause_after_ms": 750,
+          "text": "Put a real human owner email next to each retention clock so Compliance always knows who owns that table if legal rules ever shift."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Minimization & Retention Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Cut Fields, Set Clocks",
+        "slip_title": "RETENTION PROMPT",
+        "lines": [
+          "Flag unneeded user fields.",
+          "Assign TTL to every table.",
+          "Wire S3 & nightly cleanup."
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close to Phase 1 of Series 03",
+          "trigger_word": "unneeded",
+          "pause_after_ms": 1100,
+          "text": "Run this check before launching any app holding personal records. <short pause> Audit every database column and file bucket, flag any unneeded personal fields we can cut, write our three-column retention table, and wire automated lifecycle expiration."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, closing Phase 1 and previewing Phase 2",
+          "trigger_word": "identity",
+          "pause_after_ms": 400,
+          "text": "That wraps Phase One: Data Passports and Classification. Next in Episode Six, we enter Phase Two on Identity, Access, and Secrets, starting with designing clean least-privilege role matrices."
+        }
+      ]
+    }
+  ]
+}

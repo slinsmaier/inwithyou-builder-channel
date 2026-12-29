@@ -1,0 +1,247 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "08",
+  "slug": "nulls_timezones_and_currency",
+  "format": "core_course",
+  "phase": "Phase 2 · Reading & Probing SQL Without Being an Analyst",
+  "title": "NULLs, Timezones & Currency Rounding: Silent Math Killers",
+  "youtube_title": "S04 Ep 08: SQL NULLs, Timezones & Currency Rounding Bugs Explained",
+  "mental_model": "Empty Blanks, Global Clocks & Penny Ledgers",
+  "accent": "ochre",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "A global SaaS dashboard reports average customer discount as 20 percent instead of 5 percent because SQL AVG() silently skipped 750 customers whose discount column was NULL instead of zero, while UTC midnight pushed late California deals into next quarter.",
+  "tags": [
+    "SQL NULL AVG bug COALESCE",
+    "UTC vs local timezone SQL",
+    "currency rounding BIGINT cents",
+    "silent SQL math errors",
+    "data literacy for non engineers",
+    "corporate finance SQL accuracy",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 08",
+    "phase_tag": "READ AI SQL FAST",
+    "headline": "3 Silent Math Killers",
+    "graphic_kicker": "SQL EDGE TRAPS",
+    "graphic_big": "NULL≠0",
+    "graphic_sub": "BLANKS · CLOCKS · PENNIES"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders let SQL `AVG()` ignore NULL rows silently, compare dates without explicit corporate timezone conversion, and store money as floating-point decimals (`FLOAT`) that drift by pennies across thousands of invoices.",
+    "production_fix": "Wrap nullable numeric fields with `COALESCE(col, 0)` when blanks mean zero, store all timestamps in UTC (`TIMESTAMPTZ`) and convert explicitly at report boundaries, and store money strictly in integer cents (`BIGINT`) or exact `NUMERIC(12,2)`.",
+    "prompt_to_probe_ai": "Audit our schema and reporting SQL for three silent math killers: (1) nullable columns inside AVG/SUM/NOT IN missing COALESCE, (2) timestamp filters missing explicit UTC-to-business-timezone conversion, and (3) any FLOAT column storing currency instead of BIGINT cents or NUMERIC.",
+    "arb_infosec_question": "Are all timestamps stored in UTC with explicit reporting timezone rules, all currency stored without floating-point drift, and NULLs handled explicitly in averages?",
+    "agent_rule": "Store timestamps strictly as TIMESTAMPTZ (UTC), store money strictly as BIGINT cents or exact NUMERIC (never FLOAT), and explicitly handle NULL values with COALESCE in all analytics math."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "How NULL Turned a 5% Average Discount Into 20%",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "NULL Quadrupled Avg",
+        "stat": "20% vs 5%",
+        "stat_label": "SQL AVG() Skipped Blank Rows",
+        "sub": "NULL IS NOT ZERO",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wry, introducing the sneakiest math trap in SQL",
+          "trigger_word": "thousand",
+          "pause_after_ms": 400,
+          "text": "Picture one thousand customer contracts. Two hundred fifty received a twenty percent discount. The other seven hundred fifty paid full price, so their discount column was left blank, NULL. What does SQL's AVG function report for average discount?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "shocked at the fourfold error",
+          "trigger_word": "twenty",
+          "pause_after_ms": 750,
+          "text": "Instead of five percent across all thousand customers, SQL calmly outputs TWENTY percent! The VP of Sales panics thinking reps gave away the store. Why did SQL ignore 750 full-price customers?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, explaining NULL vs zero clearly",
+          "trigger_word": "missing",
+          "pause_after_ms": 750,
+          "text": "Because in databases, NULL never means zero. NULL means missing or unknown. SQL's AVG function skips NULL rows completely from both numerator and denominator, quietly shrinking your sample size by seventy-five percent."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Killer 1: NULLs & The One-Word Shield Called COALESCE",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Tame NULL With COALESCE",
+        "bad_tag": "RAW AVG",
+        "bad_text": "AVG(discount)",
+        "bad_meta": "SKIPS 750 BLANKS",
+        "good_tag": "EXPLICIT ZERO",
+        "good_text": "AVG(COALESCE(disc, 0))",
+        "good_meta": "TRUE 5% AVERAGE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "practical, introducing the easiest SQL safety word to remember",
+          "trigger_word": "coalesce",
+          "pause_after_ms": 750,
+          "text": "Whenever a blank genuinely means zero, like discount, refund amount, or bonus paid, wrap it in one clean SQL word: COALESCE. <short pause> Writing COALESCE(discount, 0) tells Postgres: if discount is blank, substitute zero before taking the average. Instantly twenty percent drops back to the true five percent."
+        },
+        {
+          "speaker": "Sam",
+          "style": "spotting when NULL actually SHOULD be skipped",
+          "trigger_word": "survey",
+          "pause_after_ms": 400,
+          "text": "Wait: what about customer satisfaction survey scores where half the customers never replied? There, leaving NULL blank is RIGHT because non-respondents did not rate us zero stars!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "enthusiastic nod",
+          "trigger_word": "judgment",
+          "pause_after_ms": 1100,
+          "text": "Exact business judgment! Blank discount equals zero, use COALESCE. Unanswered survey score equals unknown, leave NULL and report response rate alongside the average. Never let an AI guess which business meaning you intended."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Killer 2: The Midnight UTC Quarter-Close Trap",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Store UTC, Report Local",
+        "left_tag": "DATABASE",
+        "left_text": "Always TIMESTAMPTZ UTC",
+        "wall_text": "CONVERT",
+        "right_tag": "QBR REPORT",
+        "right_text": "Company Close Clock",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "telling the classic September 30 at 6 PM California deal story",
+          "trigger_word": "california",
+          "pause_after_ms": 400,
+          "text": "Now for Killer Two: timezones. A California enterprise rep closes a two-hundred-thousand-dollar deal at six PM Pacific Time on September thirtieth, the last day of Q3. Why did the Finance dashboard put that deal into Q4 instead?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "clear, resolving timezone headaches permanently",
+          "trigger_word": "utc",
+          "pause_after_ms": 750,
+          "text": "Because six PM Pacific Time is one AM on October first in UTC, Coordinated Universal Time! Every database MUST store raw timestamps in UTC using TIMESTAMPTZ so global events stay in exact chronological order. Then, at the reporting layer, convert explicitly to Finance's official corporate close timezone before grouping by day or quarter."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Killer 3: Floating-Point Pennies & Currency Conversion Dates",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Exact Money Rules",
+        "rungs": [
+          "1. Ban FLOAT Money",
+          "2. Use BIGINT Cents",
+          "3. Save Currency Code",
+          "4. Freeze FX At Sale"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharp, explaining why computers botch decimal pennies in FLOAT",
+          "trigger_word": "float",
+          "pause_after_ms": 750,
+          "text": "Killer Three hits international apps and financial sums: storing money as FLOAT. In computer binary math, zero point one plus zero point two literally equals zero point three zero zero zero zero zero zero four! Across ten thousand invoices, floating-point drift makes your ledger fail penny reconciliation."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting straight to corporate multi-currency invoices",
+          "trigger_word": "euro",
+          "pause_after_ms": 400,
+          "text": "So store money strictly as integer BIGINT cents or exact NUMERIC, and save the three-letter currency code like EUR or USD. Also snapshot the exchange rate on the sale date so Euro swings never rewrite past USD totals!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "nodding firmly",
+          "trigger_word": "ledger",
+          "pause_after_ms": 750,
+          "text": "Exact integer math plus frozen exchange rates guarantees your app ledger ties out to the last penny during Finance close."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Three Quick Checks Before Trusting Any Financial Chart",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "3-Point Math Check",
+        "nodes": [
+          "Check NULLs",
+          "Pin Timezone",
+          "Check Cents/FX",
+          "Audit Clean"
+        ],
+        "highlight_index": 3,
+        "sub": "ZERO PENNY DRIFT",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "summarizing the three-point pre-meeting audit",
+          "trigger_word": "blanks",
+          "pause_after_ms": 400,
+          "text": "Before any quarterly dashboard hits a VP's inbox, run three quick checks. Check how blanks enter averages, verify which clock draws midnight quarter cutoffs, and confirm money lives in exact cents with frozen exchange rates."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm approval",
+          "trigger_word": "accounting",
+          "pause_after_ms": 750,
+          "text": "Those three checks catch more real-world accounting bugs than any fancy BI visualization library ever will, saving you from awkward executive revisions. Run them once before launch and lock them into your automated CI regression tests forever."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Silent Math Killers Audit Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Kill Math Bugs",
+        "slip_title": "MATH PROMPT",
+        "lines": [
+          "Use COALESCE on zeros.",
+          "Store UTC; group close TZ.",
+          "Ban FLOAT; use BIGINT."
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "drift",
+          "pause_after_ms": 1100,
+          "text": "Paste this audit check onto every schema and reporting pull request. <short pause> Audit our database columns and SQL queries for NULL average bias, missing corporate timezone conversion on UTC timestamps, and any FLOAT money columns that could cause penny drift."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 9",
+          "trigger_word": "cohorts",
+          "pause_after_ms": 400,
+          "text": "Blanks, clocks, and pennies locked down tight for Finance close. Next in Episode Nine, we decode Grouping, Running Totals, and Retention Cohorts using window functions in plain English."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# AGENTS.md — Data Modeling, SQL & Analytics Literacy for Builders Guardrails Pack
+
+Drop these rules into your project's `AGENTS.md`, `CLAUDE.md`, or `.cursorrules` so your coding agent probes you on every Data Modeling, SQL & Analytics Literacy for Builders risk before writing code.
+
+## Mandatory Pre-Flight Checklist
+
+- [ ] **S04-01 (Why Two Executive Dashboards Never Show the Same Number):** Never build a dashboard metric without documenting its source table, timestamp timezone, status filters, and grain in METRICS.md and verifying it reconciles against Finance's numbers.
+- [ ] **S04-02 (Operational Databases (OLTP) vs. Data Warehouses (OLAP)):** Never point BI tools or heavy multi-year aggregation scans directly at the primary operational OLTP database; isolate analytics on a read replica or synced data warehouse with strict statement timeouts.
+- [ ] **S04-03 (Grain: The One Concept That Stops Double-Counted Revenue):** Document the exact single-sentence grain of every database table in SCHEMA.md, never repeat parent-level dollar amounts on child-grain rows, and assert uniqueness on grain keys before running aggregate SUM queries.
+- [ ] **S04-04 (Facts vs. Dimensions Without BI Consultant Jargon):** Separate numeric event Fact tables from descriptive reference Dimension tables using foreign keys so renaming a region, product, or department updates cleanly in one place.
+- [ ] **S04-05 (Historical Snapshots: What Price Did We Quote in Q2?):** Never compute historical invoice totals, taxes, or commissions by joining current mutable prices; snapshot point-in-time prices on transaction rows and use effective-dated version rows when historical dimension states matter.
+- [ ] **S04-06 (How to Read Any AI-Generated SQL Query in 60 Seconds):** Write all analytical SQL queries using readable named CTEs (WITH blocks) with plain-English step comments instead of deeply nested subqueries, and explicitly explain every WHERE filter and JOIN.
+- [ ] **S04-07 (Inner vs. Left Joins and the Fan-Out Inflation Bug):** Prefer LEFT JOIN from the base anchor table to prevent silently dropping zero-match rows, aggregate 1-to-many child tables in a CTE before joining, and verify row counts before and after every join.
+- [ ] **S04-08 (NULLs, Timezones & Currency Rounding: Silent Math Killers):** Store timestamps strictly as TIMESTAMPTZ (UTC), store money strictly as BIGINT cents or exact NUMERIC (never FLOAT), and explicitly handle NULL values with COALESCE in all analytics math.
+- [ ] **S04-09 (Grouping, Running Totals & Cohorts in Plain English):** Use SQL window functions inside named CTEs for deduplication (`ROW_NUMBER() = 1`), rankings, and running totals, always specifying a deterministic tie-breaker in `ORDER BY`.
+- [ ] **S04-10 (Running Heavy Reports Without Crashing Your Live App):** Never share primary read-write database credentials with analysts or BI tools; issue dedicated read-only roles restricted to non-PII reporting views with strict statement_timeout caps and replica isolation.
+- [ ] **S04-11 (ETL, ELT & Why Yesterday's Warehouse Is Always Lagging):** Default to scheduled incremental ELT synced by updated_at rather than complex real-time streaming unless sub-minute operational action requires it, and always display a visible data-freshness timestamp on reporting screens.
+- [ ] **S04-12 (Surviving Real Corporate Spreadsheets & Dirty CSV Uploads):** Never stream raw CSV rows directly into production tables row by row; validate the entire upload in dry-run staging first, sanitize Excel formula prefixes (`=`, `+`, `-`, `@`), surface downloadable row-level errors, and commit idempotently inside one ACID transaction.

@@ -1,0 +1,197 @@
+{
+  "series_id": "s02",
+  "ep_num": "05",
+  "slug": "scoping_thin_vertical_slices",
+  "title": "Thin Vertical Slices vs. Big-Bang Scaffolding",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 241.118,
+  "act_starts": [
+    0.35,
+    43.338,
+    91.528,
+    136.868,
+    172.018,
+    204.302
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Forty-File Big-Bang Mess",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Framing One Complete Room First",
+      "start_sec": 43.338
+    },
+    {
+      "act_num": 3,
+      "label": "Why Thin Slices Beat Horizontal Layers",
+      "start_sec": 91.528
+    },
+    {
+      "act_num": 4,
+      "label": "Mapping a Five-Slice Build Plan",
+      "start_sec": 136.868
+    },
+    {
+      "act_num": 5,
+      "label": "The No-Mock-Fallback Rule",
+      "start_sec": 172.018
+    },
+    {
+      "act_num": 6,
+      "label": "The Slice-Planner Prompt",
+      "start_sec": 204.302
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "forty",
+      "start": 0.35,
+      "end": 15.686,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "fake",
+      "start": 16.086,
+      "end": 28.446,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "big",
+      "start": 29.196,
+      "end": 42.588,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "plumbing",
+      "start": 43.338,
+      "end": 56.43,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "slice",
+      "start": 57.18,
+      "end": 63.396,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "postgres",
+      "start": 63.796,
+      "end": 82.06,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "files",
+      "start": 83.16,
+      "end": 91.128,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "pretty",
+      "start": 91.528,
+      "end": 103.216,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "shapes",
+      "start": 103.616,
+      "end": 120.632,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "steel",
+      "start": 121.382,
+      "end": 136.118,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "sequence",
+      "start": 136.868,
+      "end": 142.196,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "export",
+      "start": 142.596,
+      "end": 162.564,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "demo",
+      "start": 163.314,
+      "end": 171.618,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "sneaky",
+      "start": 172.018,
+      "end": 184.882,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "jane",
+      "start": 185.632,
+      "end": 191.464,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "loud",
+      "start": 191.864,
+      "end": 203.552,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "only",
+      "start": 204.302,
+      "end": 224.186,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "plan",
+      "start": 225.286,
+      "end": 240.118,
+      "pause_after_ms": 400
+    }
+  ]
+}

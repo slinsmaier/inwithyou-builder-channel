@@ -1,0 +1,254 @@
+{
+  "series_id": "s03",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "ep_num": "19",
+  "slug": "passing_security_questionnaires",
+  "format": "core_course",
+  "phase": "Phase 4 · Threat Modeling & Incident Readiness",
+  "title": "Answering the 15 Classic InfoSec Intake Questions Cleanly",
+  "youtube_title": "S03 Ep 19: Answer Any Corporate InfoSec Questionnaire Cleanly",
+  "mental_model": "Pre-Filled Airport Customs Fast-Track Form",
+  "accent": "teal",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Finance Ops builder opens a forty-row corporate InfoSec intake spreadsheet packed with intimidating terms like authn mechanism, data residency, RBAC granularity, and RPO/RTO. Halfway through guessing answers, she sends back vague replies that trigger three extra weeks of follow-up emails.",
+  "tags": [
+    "InfoSec intake questionnaire",
+    "security review questions answered",
+    "corporate app security form",
+    "RPO RTO RBAC plain english",
+    "passing security review fast",
+    "non technical builders",
+    "enterprise AI apps",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S03 · EP 19",
+    "phase_tag": "THREAT MODEL & INCIDENTS",
+    "headline": "Ace InfoSec Forms",
+    "graphic_kicker": "FAST-TRACK ANSWERS",
+    "graphic_big": "15 Qs",
+    "graphic_sub": "CRISP · HONEST · FAST"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders leave security intake cells blank, write vague guesses like 'handled by cloud', or exaggerate controls not yet wired in code, triggering immediate follow-up holds.",
+    "production_fix": "Translate every InfoSec intake form into four predictable clusters (Data & Privacy, Auth & Access, Infrastructure & Recovery, Vendors & AI), answer strictly from verified repo facts, and mark any missing gap transparently with a fix date.",
+    "prompt_to_probe_ai": "Read our repository code, schema, and config files and draft crisp, strictly verified answers to the 15 classic corporate InfoSec intake questions. Flag any control that is NOT yet implemented in code as GAP instead of guessing.",
+    "arb_infosec_question": "Are your questionnaire answers backed directly by live code, tests, and cloud settings you can demonstrate today?",
+    "agent_rule": "Never exaggerate or guess security questionnaire responses; derive every answer directly from verified repository code and cloud configs, labeling unimplemented controls explicitly as open gaps."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Forty-Row Spreadsheet That Freezes Builders",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Forty Intimidating Rows",
+        "stat": "40",
+        "stat_label": "Rows Boils Down To 4 Clusters",
+        "sub": "NEVER GUESS ON FORMS",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "relatable, painting the exact moment the spreadsheet lands in inbox",
+          "trigger_word": "spreadsheet",
+          "pause_after_ms": 400,
+          "text": "You finish building an awesome internal tool, file your launch request, and an email drops a forty-row InfoSec intake spreadsheet onto your desk. AuthN protocol, encryption ciphers, data residency, RBAC matrix, RPO and RTO."
+        },
+        {
+          "speaker": "Sam",
+          "style": "wry, showing why guessing backfires",
+          "trigger_word": "guesses",
+          "pause_after_ms": 750,
+          "text": "Most non-technical builders panic and type vague guesses like 'handled by AWS' or 'standard login'. InfoSec immediately bounces the spreadsheet back with twenty follow-up questions and three weeks of delay."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, demystifying the entire form",
+          "trigger_word": "clusters",
+          "pause_after_ms": 750,
+          "text": "Here is the reassuring secret. Whether a corporate security form has fifteen rows or eighty rows, almost every question falls into four repeating clusters. You have already mastered every single one across this series."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Cluster 1 & 2: Data Passports and Identity Locks",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Clusters One & Two",
+        "left_tag": "DATA & PRIVACY",
+        "left_text": "Tier · PII · Region · TTL",
+        "wall_text": "HALF DONE",
+        "right_tag": "AUTH & ACCESS",
+        "right_text": "SSO · Roles · 403 · Revoke",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp, decoding Cluster One (questions 1–4)",
+          "trigger_word": "one",
+          "pause_after_ms": 750,
+          "text": "Cluster one covers Data and Privacy. Name your High-Watermark tier and state whether PII, PHI, or PCI enters. Pin the exact US or EU storage region, and state your automated retention clock. Four crisp sentences settle ten rows."
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic, stepping through Cluster Two (questions 5–8)",
+          "trigger_word": "two",
+          "pause_after_ms": 400,
+          "text": "Cluster two covers Auth and Access. State corporate OIDC SSO via Okta or Entra, plus HttpOnly Secure cookies with fifteen-minute revocation. Add your four-role RBAC matrix with Default Deny and your automated 403 IDOR tests."
+        },
+        {
+          "speaker": "Clara",
+          "style": "encouraging, underscoring why concrete numbers beat buzzwords",
+          "trigger_word": "buzzwords",
+          "pause_after_ms": 750,
+          "text": "Notice how zero buzzwords appear there. Concrete facts like fifteen-minute expiry and four named roles save reviewers an hour of back-and-forth."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Cluster 3 & 4: Infrastructure Recovery and Vendors/AI",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Clusters Three & Four",
+        "rungs": [
+          "Infra: TLS + Private DB",
+          "Recovery: PITR + Logs",
+          "Vendors: DPAs + Scans",
+          "AI: ZDR + Gate"
+        ],
+        "highlight_index": 3,
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, decoding Cluster Three (questions 9–12)",
+          "trigger_word": "recovery",
+          "pause_after_ms": 750,
+          "text": "Cluster three covers Infrastructure and Recovery. State TLS in transit, AES-256 at rest, and a private database with zero public ports. Point to your append-only audit_events table. Finally, cite managed Point-in-Time Recovery backups giving a five-minute RPO and one-hour RTO."
+        },
+        {
+          "speaker": "Sam",
+          "style": "confident, finishing Cluster Four (questions 13–15)",
+          "trigger_word": "four",
+          "pause_after_ms": 400,
+          "text": "Cluster four covers Vendors and AI. List your complete third-party Vendor Inventory with existing corporate DPAs and automated GitHub Dependabot scanning. Confirm enterprise Zero Data Retention AI endpoints with zero training, plus deterministic code gates capping any AI writes."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, connecting all four clusters together",
+          "trigger_word": "rows",
+          "pause_after_ms": 750,
+          "text": "Look how clean that is. Four plain-English paragraphs cover ninety percent of the security rows every Fortune 500 intake team asks."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Never Exaggerate: How 'Honest Gap' Answers Win Faster",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Honesty Beats Bluffing",
+        "bad_tag": "BLUFFING",
+        "bad_text": "Checks Yes Without Wiring",
+        "bad_meta": "INSTANT TRUST LOSS",
+        "good_tag": "CANDID GAP",
+        "good_text": "Open Gap · Fixing Friday",
+        "good_meta": "CONDITIONAL GREEN",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "firm, sharing the #1 trust rule in corporate InfoSec",
+          "trigger_word": "bluff",
+          "pause_after_ms": 1100,
+          "text": "One rule matters more than every acronym combined: NEVER bluff a Yes on a security form. <short pause> If SCIM sync or rate limiting is not wired yet, write clearly: Open Gap, planned before pilot launch, tracked in issue twelve. Reviewers grant fast conditional approvals to honest owners and freeze bluffers permanently."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, seeing why code-grounded answers are unbeatable",
+          "trigger_word": "verify",
+          "pause_after_ms": 400,
+          "text": "Even better: make your coding agent read the actual repository before drafting answers. Give strict orders to verify every claim against live code and mark anything missing as GAP."
+        },
+        {
+          "speaker": "Clara",
+          "style": "reassuring, noting how quickly an honest gap gets resolved",
+          "trigger_word": "honest",
+          "pause_after_ms": 750,
+          "text": "An honest gap with a real target date signals maturity. Reviewers often help you close it in ten minutes instead of rejecting your ticket."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Save Your Answers Once, Reuse on Every Future Review",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Reuse All Year",
+        "nodes": [
+          "Verify In Code",
+          "Fill 4 Clusters",
+          "Attach Proofs",
+          "Fast Sign-Off"
+        ],
+        "highlight_index": 2,
+        "sub": "LINK TESTS + SCHEMA DIRECTLY",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "curious, asking how to skip the endless follow-up emails",
+          "trigger_word": "emails",
+          "pause_after_ms": 400,
+          "text": "What turns a good intake spreadsheet into an instant approval with zero follow-up emails?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, showing how linking proof skips follow-ups",
+          "trigger_word": "evidence",
+          "pause_after_ms": 750,
+          "text": "Attach direct links to your passing 403 tests, schema summary, and Trust Center PDFs right beside your answers. When a reviewer clicks one link and sees live evidence, they mark Approved immediately without delay. Save that master sheet once and reuse it cleanly on every annual renewal and new stakeholder review."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Code-Verified Questionnaire Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Answer From Real Code",
+        "slip_title": "INTAKE FORM PROMPT",
+        "lines": [
+          "Answer all 15 InfoSec Qs",
+          "strictly from real code.",
+          "Mark anything missing GAP."
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "verified",
+          "pause_after_ms": 1100,
+          "text": "Next time an intake spreadsheet lands in your inbox, paste it alongside this prompt. <short pause> Draft concise answers strictly verified against our live repo code and configs. Cite the exact file proving each control, and explicitly flag anything unimplemented as GAP."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing the Series 03 finale",
+          "trigger_word": "finale",
+          "pause_after_ms": 400,
+          "text": "Forty scary rows reduced to four calm clusters. Next up is our Series Three finale, Episode Twenty: assembling the Two-Page InfoSec Launch Packet that gets fast sign-off on the very first pass."
+        }
+      ]
+    }
+  ]
+}

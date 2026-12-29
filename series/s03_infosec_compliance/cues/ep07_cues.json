@@ -1,0 +1,197 @@
+{
+  "series_id": "s03",
+  "ep_num": "07",
+  "slug": "sso_scim_and_offboarding",
+  "title": "SSO, SCIM & Why HR Offboarding Must Kill Access in Seconds",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 248.212,
+  "act_starts": [
+    0.35,
+    40.458,
+    87.576,
+    139.1,
+    179.376,
+    215.668
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Four Ex-Employees Still Downloading Q3 Pricing",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Central Airport Badge Deactivation Desk",
+      "start_sec": 40.458
+    },
+    {
+      "act_num": 3,
+      "label": "OIDC vs. SAML Without Getting Lost in Acronyms",
+      "start_sec": 87.576
+    },
+    {
+      "act_num": 4,
+      "label": "The Session Revocation Catch After SSO Login",
+      "start_sec": 139.1
+    },
+    {
+      "act_num": 5,
+      "label": "Sync Roles From SSO Groups Automatically",
+      "start_sec": 179.376
+    },
+    {
+      "act_num": 6,
+      "label": "Your SSO-Only Enforcement Prompt",
+      "start_sec": 215.668
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "commission",
+      "start": 0.35,
+      "end": 12.11,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "competitor",
+      "start": 12.51,
+      "end": 25.254,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "orphan",
+      "start": 26.004,
+      "end": 39.708,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "badge",
+      "start": 40.458,
+      "end": 60.606,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "scim",
+      "start": 61.356,
+      "end": 70.548,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "checks",
+      "start": 70.948,
+      "end": 86.476,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "saml",
+      "start": 87.576,
+      "end": 97.68,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "json",
+      "start": 98.08,
+      "end": 116.728,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "magic",
+      "start": 117.478,
+      "end": 123.406,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "mfa",
+      "start": 123.806,
+      "end": 138.35,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "cookie",
+      "start": 139.1,
+      "end": 151.964,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "fifteen",
+      "start": 152.714,
+      "end": 165.122,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "test",
+      "start": 165.522,
+      "end": 178.626,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "nobody",
+      "start": 179.376,
+      "end": 196.56,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "zero",
+      "start": 197.31,
+      "end": 203.718,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "contractors",
+      "start": 204.118,
+      "end": 214.918,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "paste",
+      "start": 215.668,
+      "end": 234.544,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "secrets",
+      "start": 235.644,
+      "end": 247.212,
+      "pause_after_ms": 400
+    }
+  ]
+}

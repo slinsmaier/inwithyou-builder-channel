@@ -1,0 +1,325 @@
+{
+  "series_id": "s08",
+  "ep_num": "01",
+  "slug": "expense_approval_portal",
+  "title": "Blueprint 01: Multi-Tier Expense & Travel Approval Portal",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 629.026,
+  "act_starts": [
+    0.35,
+    68.758,
+    127.84,
+    177.294,
+    257.34,
+    317.114,
+    380.156,
+    461.224,
+    519.548,
+    574.45
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Replacing a $48K Legacy Expense Tool",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: The One-Page SPEC.md & Hard Out-of-Scope Fence",
+      "start_sec": 68.758
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: The Stack Decision (Boring Modular Monolith + Postgres)",
+      "start_sec": 127.84
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: Five Normalized Postgres Tables (Zero FLOAT, Zero Cascade)",
+      "start_sec": 177.294
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Identity, Four RBAC Roles & Server-Side Approval Caps",
+      "start_sec": 257.34
+    },
+    {
+      "act_num": 6,
+      "label": "Layer 5: Idempotent Approvals & Atomic Double-Click Protection",
+      "start_sec": 317.114
+    },
+    {
+      "act_num": 7,
+      "label": "Layer 6: Private S3 Receipt Vault & Supervised AI OCR Proposer",
+      "start_sec": 380.156
+    },
+    {
+      "act_num": 8,
+      "label": "Layer 7: Async ERP Batch Export, Structured Logs & Golden Tests",
+      "start_sec": 461.224
+    },
+    {
+      "act_num": 9,
+      "label": "Thin Vertical Build Plan: Ship Safely in Four Clean Slices",
+      "start_sec": 519.548
+    },
+    {
+      "act_num": 10,
+      "label": "Your Day-0 Expense Portal Starter Prompt",
+      "start_sec": 574.45
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 19.442,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "legacy",
+      "start": 20.192,
+      "end": 38.192,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "money",
+      "start": 38.592,
+      "end": 59.256,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "spec",
+      "start": 60.006,
+      "end": 68.358,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "fence",
+      "start": 68.758,
+      "end": 97.51,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "bank",
+      "start": 98.26,
+      "end": 114.316,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "payroll",
+      "start": 114.716,
+      "end": 126.74,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "kubernetes",
+      "start": 127.84,
+      "end": 139.0,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "stateless",
+      "start": 139.4,
+      "end": 166.976,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "restarts",
+      "start": 167.726,
+      "end": 176.894,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "five",
+      "start": 177.294,
+      "end": 200.706,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "grain",
+      "start": 201.456,
+      "end": 227.904,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "restrict",
+      "start": 228.304,
+      "end": 256.24,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "okta",
+      "start": 257.34,
+      "end": 272.748,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "approve",
+      "start": 273.148,
+      "end": 304.54,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "recomputes",
+      "start": 305.29,
+      "end": 316.714,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "airport",
+      "start": 317.114,
+      "end": 335.042,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "transaction",
+      "start": 335.792,
+      "end": 362.528,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "slack",
+      "start": 362.928,
+      "end": 379.056,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "photo",
+      "start": 380.156,
+      "end": 392.9,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "presigned",
+      "start": 393.3,
+      "end": 417.228,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "proposer",
+      "start": 417.978,
+      "end": 447.882,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "receipt",
+      "start": 448.632,
+      "end": 460.824,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "queue",
+      "start": 461.224,
+      "end": 483.52,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "automated",
+      "start": 484.27,
+      "end": 503.302,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "logs",
+      "start": 503.702,
+      "end": 518.798,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "slices",
+      "start": 519.548,
+      "end": 528.428,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 9,
+      "speaker": "Clara",
+      "trigger_word": "slice",
+      "start": 528.828,
+      "end": 563.22,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "hours",
+      "start": 563.97,
+      "end": 574.05,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 10,
+      "speaker": "Clara",
+      "trigger_word": "paste",
+      "start": 574.45,
+      "end": 612.814,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 10,
+      "speaker": "Sam",
+      "trigger_word": "copilot",
+      "start": 613.914,
+      "end": 628.026,
+      "pause_after_ms": 400
+    }
+  ]
+}

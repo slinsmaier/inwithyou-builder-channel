@@ -1,0 +1,197 @@
+{
+  "series_id": "s03",
+  "ep_num": "11",
+  "slug": "soc2_type1_vs_type2_for_builders",
+  "title": "SOC2 Type I vs. Type II: What Auditors Actually Check",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 249.004,
+  "act_starts": [
+    0.35,
+    43.794,
+    80.928,
+    127.204,
+    174.888,
+    212.092
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Five Random Pull Requests That Failed Audit",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "One-Day Photo vs. Six-Month Security Camera",
+      "start_sec": 43.794
+    },
+    {
+      "act_num": 3,
+      "label": "The Four Everyday Habits Auditors Actually Sample",
+      "start_sec": 80.928
+    },
+    {
+      "act_num": 4,
+      "label": "Automated Receipts vs. End-of-Year Screenshot Panic",
+      "start_sec": 127.204
+    },
+    {
+      "act_num": 5,
+      "label": "The One-Time 10-Minute Repo Hardening Setup",
+      "start_sec": 174.888
+    },
+    {
+      "act_num": 6,
+      "label": "Your SOC2 Readiness Check Prompt",
+      "start_sec": 212.092
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "auditor",
+      "start": 0.35,
+      "end": 15.95,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "main",
+      "start": 16.35,
+      "end": 27.702,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "receipts",
+      "start": 28.452,
+      "end": 43.044,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "entire",
+      "start": 43.794,
+      "end": 56.79,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "camera",
+      "start": 57.54,
+      "end": 66.54,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "enterprise",
+      "start": 66.94,
+      "end": 79.828,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 80.928,
+      "end": 89.4,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "reviewed",
+      "start": 89.8,
+      "end": 108.976,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "restore",
+      "start": 109.726,
+      "end": 126.454,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "notice",
+      "start": 127.204,
+      "end": 139.276,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "vanta",
+      "start": 139.676,
+      "end": 152.036,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "solo",
+      "start": 152.786,
+      "end": 159.17,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "business",
+      "start": 159.57,
+      "end": 174.138,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "spend",
+      "start": 174.888,
+      "end": 192.936,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "minutes",
+      "start": 193.686,
+      "end": 200.598,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "evidence",
+      "start": 200.998,
+      "end": 211.342,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "evidence",
+      "start": 212.092,
+      "end": 233.152,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "gdpr",
+      "start": 234.252,
+      "end": 248.004,
+      "pause_after_ms": 400
+    }
+  ]
+}

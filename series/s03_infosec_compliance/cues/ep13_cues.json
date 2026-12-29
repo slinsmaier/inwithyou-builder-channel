@@ -1,0 +1,197 @@
+{
+  "series_id": "s03",
+  "ep_num": "13",
+  "slug": "immutable_audit_trails",
+  "title": "Designing Tamper-Evident Audit Logs Finance Loves",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 243.494,
+  "act_starts": [
+    0.35,
+    39.546,
+    84.72,
+    109.822,
+    159.042,
+    208.742
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Missing Paper Trail Behind a $50,000 Cap Bump",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Numbered Ink Customs Ledger (No Eraser)",
+      "start_sec": 39.546
+    },
+    {
+      "act_num": 3,
+      "label": "The Six Columns Every Audit Row Must Capture",
+      "start_sec": 84.72
+    },
+    {
+      "act_num": 4,
+      "label": "Write the Audit Row Inside the Same Transaction",
+      "start_sec": 109.822
+    },
+    {
+      "act_num": 5,
+      "label": "What Events to Log (Without Drowning in Noise)",
+      "start_sec": 159.042
+    },
+    {
+      "act_num": 6,
+      "label": "Your Immutable Audit Prompt",
+      "start_sec": 208.742
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "auditor",
+      "start": 0.35,
+      "end": 13.502,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "overwrote",
+      "start": 13.902,
+      "end": 26.526,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "pencil",
+      "start": 27.276,
+      "end": 38.796,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "numbered",
+      "start": 39.546,
+      "end": 58.398,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "append",
+      "start": 59.148,
+      "end": 71.916,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "tamper",
+      "start": 72.316,
+      "end": 83.62,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "columns",
+      "start": 84.72,
+      "end": 92.088,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "before",
+      "start": 92.488,
+      "end": 109.072,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "subtle",
+      "start": 109.822,
+      "end": 125.542,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "envelope",
+      "start": 126.292,
+      "end": 137.572,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "clock",
+      "start": 137.972,
+      "end": 150.236,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "server",
+      "start": 150.986,
+      "end": 158.642,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "mouse",
+      "start": 159.042,
+      "end": 166.41,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "exports",
+      "start": 166.81,
+      "end": 185.17,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "viewer",
+      "start": 185.92,
+      "end": 195.448,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "index",
+      "start": 195.848,
+      "end": 207.992,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "revoke",
+      "start": 208.742,
+      "end": 228.746,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "vendor",
+      "start": 229.846,
+      "end": 242.494,
+      "pause_after_ms": 400
+    }
+  ]
+}

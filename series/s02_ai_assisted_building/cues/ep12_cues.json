@@ -1,0 +1,197 @@
+{
+  "series_id": "s02",
+  "ep_num": "12",
+  "slug": "golden_datasets_and_edge_cases",
+  "title": "Seed Data & Edge Cases That Expose AI Lies",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 243.256,
+  "act_starts": [
+    0.35,
+    41.706,
+    82.236,
+    124.432,
+    170.364,
+    209.296
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Five-Row Alice-and-Bob Illusion",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Stress-Testing Plumbing at Peak Load",
+      "start_sec": 41.706
+    },
+    {
+      "act_num": 3,
+      "label": "The Five Ugly Inputs Every Seed Script Must Include",
+      "start_sec": 82.236
+    },
+    {
+      "act_num": 4,
+      "label": "What Breaks Immediately (And Saves Your Launch)",
+      "start_sec": 124.432
+    },
+    {
+      "act_num": 5,
+      "label": "Keep One Repeatable Seed Command in Your Repo",
+      "start_sec": 170.364
+    },
+    {
+      "act_num": 6,
+      "label": "Your Synthetic Stress-Seed Prompt",
+      "start_sec": 209.296
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "alice",
+      "start": 0.35,
+      "end": 11.39,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 11.79,
+      "end": 27.054,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "toy",
+      "start": 27.804,
+      "end": 40.956,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "pressure",
+      "start": 41.706,
+      "end": 54.918,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "should",
+      "start": 55.668,
+      "end": 63.036,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "never",
+      "start": 63.436,
+      "end": 81.136,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "ugly",
+      "start": 82.236,
+      "end": 88.476,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "volume",
+      "start": 88.876,
+      "end": 105.46,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "blank",
+      "start": 106.21,
+      "end": 123.682,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "seconds",
+      "start": 124.432,
+      "end": 136.72,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "fixing",
+      "start": 137.12,
+      "end": 149.024,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "check",
+      "start": 149.774,
+      "end": 159.23,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "right",
+      "start": 159.63,
+      "end": 169.614,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "script",
+      "start": 170.364,
+      "end": 184.74,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "synthetic",
+      "start": 185.49,
+      "end": 194.394,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "excel",
+      "start": 194.794,
+      "end": 208.546,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "pagination",
+      "start": 209.296,
+      "end": 230.044,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "pressure",
+      "start": 231.144,
+      "end": 242.256,
+      "pause_after_ms": 400
+    }
+  ]
+}

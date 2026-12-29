@@ -1,0 +1,239 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "11",
+  "slug": "etl_vs_elt_and_sync_cadence",
+  "format": "core_course",
+  "phase": "Phase 3 · Pipelines, Search & Modern AI Data",
+  "title": "ETL, ELT & Why Yesterday's Warehouse Is Always Lagging",
+  "youtube_title": "S04 Ep 11: ETL vs ELT & Data Warehouse Sync Lag Explained | Data Literacy",
+  "mental_model": "Nightly Armored Mail Truck vs. Live Conveyor Belt",
+  "accent": "teal",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "A Sales VP closes a $300,000 deal in Salesforce at 9:15 AM, refreshes the executive BI dashboard at 9:16 AM, and panics when the deal is missing. Nothing is broken: the company's ELT warehouse sync runs every six hours.",
+  "tags": [
+    "ETL vs ELT plain english",
+    "data warehouse sync lag",
+    "Fivetran dbt Airflow explained",
+    "batch vs streaming data pipelines",
+    "why BI dashboard is behind",
+    "data literacy for non engineers",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 11",
+    "phase_tag": "PIPELINES & AI DATA",
+    "headline": "ETL, ELT & Lag",
+    "graphic_kicker": "SYNC CADENCE EXPLAINED",
+    "graphic_big": "6h LAG",
+    "graphic_sub": "BATCH VS REAL-TIME COST"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders promise executives 'real-time streaming analytics' on every dashboard, triggering 10x cloud complexity and fragile pipelines when a calm hourly or nightly ELT batch sync is all the business truly needs.",
+    "production_fix": "Default to simple scheduled ELT (Extract + Load raw tables via Fivetran/Airflow, then Transform cleanly in SQL/dbt), match sync cadence to actual decision speed (nightly, hourly, or 15-min), and always display a visible 'Last Synced At' badge on every dashboard.",
+    "prompt_to_probe_ai": "Design the simplest data sync pipeline for our reporting needs: choose between nightly batch, hourly incremental ELT (using updated_at), or true streaming based on real business decision speed, and display an explicit 'Data as of <UTC/Local timestamp>' freshness banner in the UI.",
+    "arb_infosec_question": "What is your required data freshness SLA for this report, and does your UI explicitly show stakeholders the last successful sync timestamp?",
+    "agent_rule": "Default to scheduled incremental ELT synced by updated_at rather than complex real-time streaming unless sub-minute operational action requires it, and always display a visible data-freshness timestamp on reporting screens."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 9:15 AM Deal Missing From the 9:16 AM Dashboard",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Missing One Minute Later",
+        "stat": "6h",
+        "stat_label": "Normal Warehouse Sync Cadence",
+        "sub": "NOT BROKEN · JUST BATCHED",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "energetic, kicking off Phase 3 with a classic executive Slack message",
+          "trigger_word": "slack",
+          "pause_after_ms": 400,
+          "text": "Welcome to Phase Three: Pipelines, Search, and Modern AI Data. At nine fifteen AM, a Sales VP closes a three-hundred-thousand-dollar renewal in Salesforce. At nine sixteen AM she refreshes the company BI dashboard, sees nothing changed, and fires off an urgent Slack: 'The dashboard is broken!'"
+        },
+        {
+          "speaker": "Sam",
+          "style": "grinning, asking what Data Engineering really means by ETL and ELT",
+          "trigger_word": "lagging",
+          "pause_after_ms": 750,
+          "text": "Data Engineering replies calmly: 'Not broken, just lagging until the noon ELT run.' What do ETL and ELT actually mean, and why is the corporate warehouse almost never instant?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, painting the armored mail truck mental model",
+          "trigger_word": "truck",
+          "pause_after_ms": 750,
+          "text": "Think of a nightly armored mail truck driving paper receipts from every branch office to the National Archive. It is safe, cheap, and rock-solid, yet it only arrives on a schedule."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "ETL vs. ELT in Twenty Seconds (Why Modern Teams Flipped the Order)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "ETL vs. Modern ELT",
+        "left_tag": "OLD ETL",
+        "left_text": "Clean Before Loading",
+        "wall_text": "FLIP",
+        "right_tag": "MODERN ELT",
+        "right_text": "Load Raw -> SQL Clean",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp, decoding the three letters in seconds",
+          "trigger_word": "three",
+          "pause_after_ms": 750,
+          "text": "Both acronyms stand for the exact same three steps: Extract data from source apps like Postgres or Salesforce, Transform it into clean business tables, and Load it into the warehouse. <short pause> In old ETL, storage was expensive, so engineers transformed data BEFORE loading, throwing away raw details forever."
+        },
+        {
+          "speaker": "Sam",
+          "style": "spotting why ELT won the modern cloud era",
+          "trigger_word": "raw",
+          "pause_after_ms": 400,
+          "text": "In modern ELT, cloud warehouse storage is dirt cheap! So tools like Fivetran Load the raw tables first, and then tools like dbt Transform them using clean version-controlled SQL inside Snowflake or BigQuery."
+        },
+        {
+          "speaker": "Clara",
+          "style": "landing the huge practical win of keeping raw history",
+          "trigger_word": "replay",
+          "pause_after_ms": 1100,
+          "text": "Exact hit! Suppose Finance changes how revenue is defined next quarter. With ELT, you rewrite one SQL model and replay five years of raw archive history in ten minutes without re-calling Salesforce APIs."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Picking Your Sync Cadence Without Burning Cloud Budgets",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Three Sync Speeds",
+        "rungs": [
+          "Nightly (24h): Exec QBRs ($)",
+          "Hourly / 15m: Ops Queues ($$)",
+          "Real-Time (<5s): Fraud ($$$$)"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, pushing back on automatic 'real-time' requests",
+          "trigger_word": "real",
+          "pause_after_ms": 400,
+          "text": "Every executive instinctively asks for 'real-time data'. Why do staff engineers push back so hard against real-time streaming?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "firm, framing the real cost trade-off",
+          "trigger_word": "decision",
+          "pause_after_ms": 750,
+          "text": "Always match sync speed to actual decision speed! Board decks reviewed weekly need calm nightly syncs costing pennies. Support queues or daily sales blitzes thrive on fifteen-minute or hourly incremental batches. True sub-second streaming using Kafka costs ten times more to build and maintain, and belongs strictly to live fraud detection or active checkout inventory."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Incremental Syncs vs. Full Table Reloads",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Incremental Beats Full",
+        "bad_tag": "FULL LOAD",
+        "bad_text": "Copies 10M Hourly",
+        "bad_meta": "SLOW + EXPENSIVE",
+        "good_tag": "INCREMENTAL",
+        "good_text": "Changed Rows Only",
+        "good_meta": "FAST + CHEAP",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "connecting straight back to our Episode 2 updated_at lesson",
+          "trigger_word": "cursor",
+          "pause_after_ms": 750,
+          "text": "Remember that updated_at UTC timestamp we added to every table in Episode Two? That single column acts as an incremental sync cursor. Instead of hauling ten million unchanged rows across the network every hour, your ELT connector grabs ONLY the three hundred rows modified since the last run."
+        },
+        {
+          "speaker": "Sam",
+          "style": "catching one subtle edge case with hard deletes",
+          "trigger_word": "deletes",
+          "pause_after_ms": 400,
+          "text": "And remember soft deletes too! If an app runs a hard SQL DELETE, an updated_at incremental sync never sees the vanished row. Setting an archived_at timestamp instead keeps your warehouse 100 percent in sync!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The One UI Badge That Stops 90% of 'Is It Broken?' Slacks",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Show Sync Freshness",
+        "nodes": [
+          "Sync Runs",
+          "Save Timestamp",
+          "Render UI Badge",
+          "Zero Panic"
+        ],
+        "highlight_index": 2,
+        "sub": "DATA AS OF 09:00 AM PT",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "smiling at the dead-simple UX fix for that 9:16 AM Slack",
+          "trigger_word": "panicked",
+          "pause_after_ms": 400,
+          "text": "Think back to our Sales VP refreshing her screen at nine sixteen AM. What single tiny UI element prevents that panicked Slack message completely?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp UX wisdom",
+          "trigger_word": "freshness",
+          "pause_after_ms": 750,
+          "text": "Put a crisp freshness badge right in the corner of every reporting screen: 'Data synced at 9:00 AM PT, next refresh 12:00 PM PT.' If the sync fails, turn that badge amber automatically so executives see staleness honestly instead of making big bets on yesterday's stale numbers."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Sync Architecture Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Right-Size Syncs",
+        "slip_title": "ELT PROMPT",
+        "lines": [
+          "Sync via updated_at.",
+          "Pick nightly or hourly.",
+          "Show Last Synced badge."
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "cadence",
+          "pause_after_ms": 1100,
+          "text": "Use this prompt whenever connecting an internal app to BI or external SaaS data. <short pause> Design an incremental ELT sync using updated_at and soft-delete timestamps matched to our real decision cadence. Display a visible Last Synced timestamp badge on every dashboard screen, turning amber if sync lag exceeds our SLA."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 12",
+          "trigger_word": "spreadsheets",
+          "pause_after_ms": 400,
+          "text": "Right-sized syncs, calm budgets, and zero fake-broken Slacks from leadership. Next in Episode Twelve, we tackle every corporate Ops builder's worst real-world nightmare: surviving messy spreadsheets and dirty CSV uploads without corrupting your Postgres database."
+        }
+      ]
+    }
+  ]
+}

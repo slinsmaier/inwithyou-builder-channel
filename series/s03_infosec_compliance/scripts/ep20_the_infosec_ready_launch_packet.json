@@ -1,0 +1,249 @@
+{
+  "series_id": "s03",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "ep_num": "20",
+  "slug": "the_infosec_ready_launch_packet",
+  "format": "core_course",
+  "phase": "Phase 4 · Threat Modeling & Incident Readiness",
+  "title": "The 2-Page InfoSec Launch Packet That Gets Fast Sign-Off",
+  "youtube_title": "S03 Ep 20: The 2-Page InfoSec Launch Packet (Series Finale)",
+  "mental_model": "Global Entry Diplomatic Clearance Dossier",
+  "accent": "moss",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "Instead of waiting in a six-week InfoSec queue, an Operations director attaches one calm two-page clearance dossier to her intake ticket covering architecture, data passports, threat table, ZDR proofs, and passing 403 tests, earning full launch approval in thirty-six hours.",
+  "tags": [
+    "InfoSec launch packet template",
+    "fast corporate security approval",
+    "security review checklist",
+    "SOC2 GDPR AI readiness",
+    "Global Entry InfoSec",
+    "non technical builders",
+    "enterprise AI governance",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S03 · EP 20",
+    "phase_tag": "SERIES FINALE · CLEARANCE",
+    "headline": "Fast InfoSec Sign-Off",
+    "graphic_kicker": "2-PAGE DOSSIER",
+    "graphic_big": "36h",
+    "graphic_sub": "CLEARED ON PASS ONE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders scatter security answers across ten Slack threads, stale slides, and verbal promises, forcing InfoSec reviewers to chase basic facts over weeks of meetings.",
+    "production_fix": "Assemble one crisp two-page `SECURITY_SUMMARY.md` dossier uniting all four Series 03 phases: Data Passport & Retention, Identity & Zero Trust, Vendor/AI ZDR Inventory, and Threat Table + Passing Tests + Incident Runbook.",
+    "prompt_to_probe_ai": "Compile our final 2-page InfoSec Launch Packet in SECURITY_SUMMARY.md uniting: 1-paragraph architecture map, Data Tier + Retention table, SSO/RBAC/Encryption proof, Vendor + AI ZDR inventory, 5-row Threat Model, raw passing 403 test output, and Incident Runbook link.",
+    "arb_infosec_question": "Where is your consolidated clearance dossier showing data scope, access boundaries, vendor contracts, threat mitigations, and live test verification?",
+    "agent_rule": "Generate and verify a complete 2-page SECURITY_SUMMARY.md clearance packet backed by passing automated security tests before submitting any corporate InfoSec review ticket."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Approved in Thirty-Six Hours Flat",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Cleared In 36 Hours",
+        "stat": "36h",
+        "stat_label": "Ticket Filed To Full Launch OK",
+        "sub": "GLOBAL ENTRY DOSSIER",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "upbeat, opening the Series 03 finale with a benchmark win",
+          "trigger_word": "thirty",
+          "pause_after_ms": 400,
+          "text": "Welcome to Episode Twenty, our finale for Corporate InfoSec, Privacy, and Compliance. Remember that six-week security freeze from Episode One? Last quarter an Operations director filed a new launch ticket and got full InfoSec sign-off in thirty-six hours."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, setting up the punchline",
+          "trigger_word": "favors",
+          "pause_after_ms": 750,
+          "text": "She had no special favors and no extra headcount. She simply attached one crisp two-page clearance dossier answering every single customs check upfront."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, proud, tying all twenty episodes together",
+          "trigger_word": "dossier",
+          "pause_after_ms": 750,
+          "text": "Today we assemble that exact two-page Global Entry Dossier so every future app you build glides cleanly past Security, Privacy, Legal, and Compliance."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Page One: Architecture, Data Passports & Access Locks",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Page One: Data & Locks",
+        "left_tag": "TOP HALF",
+        "left_text": "Map · Tier · Retention TTL",
+        "wall_text": "PAGE 1",
+        "right_tag": "BOTTOM HALF",
+        "right_text": "SSO · 4 Roles · TLS + AES",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, laying out Page One cleanly",
+          "trigger_word": "page",
+          "pause_after_ms": 750,
+          "text": "Page One carries three razor-sharp blocks. Block one: a three-sentence system summary naming users, business goal, and private network architecture. Block two: your Data Passport declaration naming High-Watermark tier, PII/PHI/PCI scope, and your three-column retention clock table."
+        },
+        {
+          "speaker": "Sam",
+          "style": "crisp, completing Page One's bottom half",
+          "trigger_word": "identity",
+          "pause_after_ms": 400,
+          "text": "Block three on Page One covers Identity and Encryption. List corporate OIDC SSO, fifteen-minute revocable sessions, and your four-role RBAC matrix with Default Deny. Confirm zero hardcoded secrets, TLS in transit, and managed AES-256 at rest."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, emphasizing the fast-read effect",
+          "trigger_word": "minutes",
+          "pause_after_ms": 750,
+          "text": "A security architect reads Page One in two minutes and immediately knows your blast radius is small, bounded, and built on approved corporate rails."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Page Two: Vendors, AI ZDR, Threat Table & Proof Links",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Page Two: Proof",
+        "rungs": [
+          "1. Vendor + AI ZDR",
+          "2. 5-Row Threat Table",
+          "3. Passing 403 Proof",
+          "4. Incident Runbook"
+        ],
+        "highlight_index": 2,
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "authoritative, walking cleanly down Page Two",
+          "trigger_word": "evidence",
+          "pause_after_ms": 750,
+          "text": "Page Two gives reviewers hard evidence. Block four holds your Third-Party Vendor Inventory plus Enterprise AI Zero Data Retention proof and region pin. Block five is your five-row Threat Model table. Block six links directly to passing 403 tests, append-only audit logs, automated backups, and your one-page INCIDENT_RUNBOOK.md."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, spotting why reviewers fly through it",
+          "trigger_word": "tennis",
+          "pause_after_ms": 400,
+          "text": "Every single question that normally stretches into four weeks of calendar tennis is answered with verifiable links on two clean pages. Nothing gets lost inside Slack threads or stale pitch decks."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "How to Open Your InfoSec Review Meeting Like a Pro",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Lead With Risk Clarity",
+        "bad_tag": "DEFENSIVE",
+        "bad_text": "Please Rubber-Stamp Today",
+        "bad_meta": "STALLS REVIEW",
+        "good_tag": "PARTNER",
+        "good_text": "Here Are Risks + Proofs",
+        "good_meta": "FAST APPROVAL",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, coaching the exact 30-second opening sentence",
+          "trigger_word": "frame",
+          "pause_after_ms": 1100,
+          "text": "Open your review call with this calm thirty-second frame. <short pause> Thanks for reviewing. This is a Tier Two Internal tool on pre-approved corporate SSO and Postgres rails, using our enterprise ZDR AI gateway. We ran a hostile red-team pass, all 403 tests pass, and here is the one small open gap we would love your guidance on."
+        },
+        {
+          "speaker": "Sam",
+          "style": "impressed, imagining the security team's relief",
+          "trigger_word": "relief",
+          "pause_after_ms": 400,
+          "text": "You can literally hear the relief in the CISO's voice. Security stops feeling like an enemy gate and becomes your fastest design partner."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, reinforcing the partnership mindset",
+          "trigger_word": "early",
+          "pause_after_ms": 750,
+          "text": "Bring that exact two-page packet early in your build cycle, and reviewers will champion your launch across every executive committee."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Download All 20 Series 03 Guardrails Free",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Global Entry Cleared",
+        "stamp": "CLEARED",
+        "tone": "pass",
+        "sub": "20 INFOSEC RULES READY",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "celebratory, summarizing the free companion pack",
+          "trigger_word": "twenty",
+          "pause_after_ms": 400,
+          "text": "Every single lesson across all twenty episodes of Series Three is packaged in our free drop-in InfoSec AGENTS.md pack and twenty plain-English study guides linked right below."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, encouraging builders forward",
+          "trigger_word": "habits",
+          "pause_after_ms": 750,
+          "text": "Compliance, privacy, and security are never magic barriers reserved for engineers. They are clear, sensible business habits anyone can master."
+        },
+        {
+          "speaker": "Sam",
+          "style": "proud, congratulating learners on completing Series 03",
+          "trigger_word": "customs",
+          "pause_after_ms": 400,
+          "text": "Drop those twenty rules into your project root today and walk straight into your next corporate security review like you own the entire customs desk. Fast sign-off becomes your default operating rhythm."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Launch Packet Assembly Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Generate Launch Dossier",
+        "slip_title": "2-PAGE CLEARANCE PACKET",
+        "lines": [
+          "Compile SECURITY_SUMMARY.md:",
+          "Data · Auth · ZDR Vendors",
+          "Threat Table + 403 Proof."
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive series close",
+          "trigger_word": "dossier",
+          "pause_after_ms": 1100,
+          "text": "Run this finale prompt before opening your next corporate review ticket. <short pause> Compile our complete two-page SECURITY_SUMMARY.md clearance dossier. Unite architecture, Data Passport and retention clocks, SSO and RBAC checks, Vendor and ZDR inventory, our threat table, raw 403 proof, and our incident runbook."
+        },
+        {
+          "speaker": "Sam",
+          "style": "excited, bridging cleanly to Series 04 (Data & SQL Literacy)",
+          "trigger_word": "dashboards",
+          "pause_after_ms": 400,
+          "text": "Airport Customs cleared on pass one! Up next in Series Four, we dive into Data Modeling, SQL, and Analytics Literacy. You will learn why two executive dashboards disagree and how to audit any AI-written SQL query in sixty seconds."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "series_id": "s02",
+  "ep_num": "11",
+  "slug": "acceptance_tests_in_plain_english",
+  "title": "Writing Acceptance Tests in Plain English",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 236.542,
+  "act_starts": [
+    0.35,
+    39.522,
+    84.744,
+    140.564,
+    176.736,
+    203.158
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Manual Click-Test That Missed Payroll",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Building Inspector's Punch List",
+      "start_sec": 39.522
+    },
+    {
+      "act_num": 3,
+      "label": "The Three Buckets Every Punch List Needs",
+      "start_sec": 84.744
+    },
+    {
+      "act_num": 4,
+      "label": "Real Integration Tests vs. Fake Mock Tests",
+      "start_sec": 140.564
+    },
+    {
+      "act_num": 5,
+      "label": "Run the Full Punch List After Every Edit",
+      "start_sec": 176.736
+    },
+    {
+      "act_num": 6,
+      "label": "Your Given-When-Then Prompt",
+      "start_sec": 203.158
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 13.526,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "zero",
+      "start": 13.926,
+      "end": 25.35,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "clicking",
+      "start": 26.1,
+      "end": 38.772,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "inspector",
+      "start": 39.522,
+      "end": 54.246,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "technical",
+      "start": 54.996,
+      "end": 65.148,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "three",
+      "start": 65.548,
+      "end": 83.644,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "write",
+      "start": 84.744,
+      "end": 93.96,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "buckets",
+      "start": 94.36,
+      "end": 112.576,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "forbidden",
+      "start": 113.326,
+      "end": 130.174,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "clawback",
+      "start": 130.924,
+      "end": 140.164,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "mock",
+      "start": 140.564,
+      "end": 154.292,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "green",
+      "start": 155.042,
+      "end": 160.802,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "real",
+      "start": 161.202,
+      "end": 175.986,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "drift",
+      "start": 176.736,
+      "end": 190.2,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "fearless",
+      "start": 190.6,
+      "end": 202.408,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "raw",
+      "start": 203.158,
+      "end": 222.394,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "seed",
+      "start": 223.494,
+      "end": 235.542,
+      "pause_after_ms": 400
+    }
+  ]
+}

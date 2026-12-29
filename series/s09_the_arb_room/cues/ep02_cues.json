@@ -1,0 +1,453 @@
+{
+  "series_id": "s09",
+  "ep_num": "02",
+  "slug": "internal_rag_bot_privacy_review",
+  "title": "Defending an HR Policy RAG Bot at Privacy Review",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 896.554,
+  "act_starts": [
+    0.35,
+    88.492,
+    204.542,
+    307.698,
+    400.116,
+    508.15,
+    597.722,
+    688.244,
+    734.738,
+    845.074
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Begins: The AskHR Demo Pitch",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Trap 1: The Shared Vector Table That Leaks Exec Docs",
+      "start_sec": 88.492
+    },
+    {
+      "act_num": 3,
+      "label": "Trap 2: Stray PII Hidden Inside 'Policy' Folders",
+      "start_sec": 204.542
+    },
+    {
+      "act_num": 4,
+      "label": "Trap 3: Consumer AI Keys & Berlin GDPR Transfers",
+      "start_sec": 307.698
+    },
+    {
+      "act_num": 5,
+      "label": "Trap 4: Hidden Health Data Inside Employee Chat Logs",
+      "start_sec": 400.116
+    },
+    {
+      "act_num": 6,
+      "label": "Trap 5: Prompt Injection & Unbounded Tool Actions",
+      "start_sec": 508.15
+    },
+    {
+      "act_num": 7,
+      "label": "Trap 6: Hallucinated Leave Policy & Legal Liability",
+      "start_sec": 597.722
+    },
+    {
+      "act_num": 8,
+      "label": "Pass One Verdict: Conditional Hold With a 48-Hour Fix Plan",
+      "start_sec": 688.244
+    },
+    {
+      "act_num": 9,
+      "label": "Pass Two: The Calm Six-Point Defense That Clears Privacy",
+      "start_sec": 734.738
+    },
+    {
+      "act_num": 10,
+      "label": "Your DPO Pre-Flight Prompt Before Any Internal RAG Bot",
+      "start_sec": 845.074
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 22.946,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "tickets",
+      "start": 23.696,
+      "end": 47.936,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "boundaries",
+      "start": 48.336,
+      "end": 70.656,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "policy",
+      "start": 71.406,
+      "end": 79.374,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "surprises",
+      "start": 79.774,
+      "end": 87.742,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "sharepoint",
+      "start": 88.492,
+      "end": 111.484,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "admin",
+      "start": 112.234,
+      "end": 127.906,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "intern",
+      "start": 128.656,
+      "end": 154.852,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "yikes",
+      "start": 155.952,
+      "end": 162.912,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "prompt",
+      "start": 163.312,
+      "end": 193.36,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "curated",
+      "start": 194.11,
+      "end": 204.142,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "inspect",
+      "start": 204.542,
+      "end": 221.222,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "grabbed",
+      "start": 221.972,
+      "end": 230.996,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "appendix",
+      "start": 231.396,
+      "end": 261.432,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "template",
+      "start": 262.532,
+      "end": 274.724,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "quarantine",
+      "start": 275.124,
+      "end": 306.948,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "endpoint",
+      "start": 307.698,
+      "end": 322.602,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "credit",
+      "start": 323.352,
+      "end": 337.8,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "germany",
+      "start": 338.55,
+      "end": 370.002,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "endpoint",
+      "start": 371.102,
+      "end": 377.198,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "frankfurt",
+      "start": 377.598,
+      "end": 399.366,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "chat",
+      "start": 400.116,
+      "end": 411.828,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "save",
+      "start": 412.578,
+      "end": 425.274,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "diagnosed",
+      "start": 426.024,
+      "end": 458.244,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "never",
+      "start": 459.344,
+      "end": 469.784,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "analytics",
+      "start": 470.184,
+      "end": 495.504,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "policies",
+      "start": 496.254,
+      "end": 507.75,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "tools",
+      "start": 508.15,
+      "end": 523.15,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "workday",
+      "start": 523.9,
+      "end": 534.988,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "parameter",
+      "start": 535.388,
+      "end": 560.984,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "session",
+      "start": 562.084,
+      "end": 575.476,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "phase",
+      "start": 575.876,
+      "end": 596.972,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "hallucination",
+      "start": 597.722,
+      "end": 621.386,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "country",
+      "start": 622.136,
+      "end": 634.856,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "written",
+      "start": 635.606,
+      "end": 665.81,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "golden",
+      "start": 666.91,
+      "end": 677.182,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "accuracy",
+      "start": 677.582,
+      "end": 687.494,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "hold",
+      "start": 688.244,
+      "end": 706.244,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "checklist",
+      "start": 706.994,
+      "end": 719.93,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "forty",
+      "start": 720.33,
+      "end": 733.638,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "dossier",
+      "start": 734.738,
+      "end": 748.898,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "quarantined",
+      "start": 749.648,
+      "end": 775.136,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "ephemeral",
+      "start": 775.886,
+      "end": 795.998,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "abstained",
+      "start": 796.748,
+      "end": 823.112,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 9,
+      "speaker": "Clara",
+      "trigger_word": "approved",
+      "start": 824.212,
+      "end": 844.324,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 10,
+      "speaker": "Clara",
+      "trigger_word": "audit",
+      "start": 845.074,
+      "end": 877.822,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 10,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 878.922,
+      "end": 895.554,
+      "pause_after_ms": 400
+    }
+  ]
+}

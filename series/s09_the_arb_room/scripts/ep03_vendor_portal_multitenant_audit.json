@@ -1,0 +1,519 @@
+{
+  "series_id": "s09",
+  "series_title": "The ARB Room: Mock InfoSec & Architecture Reviews",
+  "ep_num": "03",
+  "slug": "vendor_portal_multitenant_audit",
+  "format": "arb_room",
+  "phase": "Season 1 · Boardroom Stress-Tests",
+  "title": "When Two Suppliers Almost Saw Each Other's Bids",
+  "youtube_title": "The ARB Room Ep 03: Multi-Tenant Vendor Portal Isolation Audit (Mock ARB Review)",
+  "mental_model": "The Boardroom Stress-Test",
+  "accent": "brick",
+  "clara_label": "CLARA · STAFF DATABASE ARCHITECT",
+  "sam_label": "SAM · PROCUREMENT OPS BUILDER",
+  "estimated_duration_sec": 960,
+  "corporate_hook": "During a dry run of BidRoom, an AI-built supplier bidding portal for sixty external contractors, Supplier B refreshes their dashboard and briefly sees Supplier A's confidential pricing bid. Sam walks into The ARB Room thinking he missed one WHERE clause; Clara plays the Staff Database Architect who exposes six hidden multi-tenant leaks across client IDs, missing Postgres RLS, PgBouncer session bleed, Redis cache collisions, S3 paths, and cross-tenant foreign keys.",
+  "tags": [
+    "multi tenant isolation audit",
+    "Postgres Row Level Security RLS",
+    "PgBouncer SET LOCAL tenant",
+    "Redis cache tenant prefix",
+    "S3 presigned URL security",
+    "external vendor portal InfoSec",
+    "architecture review board mock",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "ARB · EP 03",
+    "phase_tag": "MULTI-TENANT AUDIT",
+    "headline": "Stop Rival Bid Leaks",
+    "graphic_kicker": "DATABASE STRESS-TEST",
+    "graphic_big": "0 LEAK",
+    "graphic_sub": "POSTGRES RLS + REDIS + S3"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders rely on manual `WHERE vendor_id = req.params.id` filters scattered across routes while connecting as a Postgres superuser, sharing un-prefixed Redis keys, and storing supplier PDFs under predictable filenames.",
+    "production_fix": "Enforce tenant isolation in depth across six walls: derive `tenant_id` solely from verified server sessions, enable `ENABLE` + `FORCE ROW LEVEL SECURITY` under a `NOBYPASSRLS` Postgres role, use `SET LOCAL` inside transactions for PgBouncer safety, prefix all Redis and S3 keys with `tenant_id`, enforce composite foreign keys, and run automated two-tenant cross-access tests in CI.",
+    "prompt_to_probe_ai": "Audit our multi-tenant vendor portal as a Staff Database Architect across six isolation walls: (1) zero client-supplied tenant_id trust, (2) Postgres ENABLE + FORCE ROW LEVEL SECURITY with a NOBYPASSRLS role, (3) transaction-scoped SET LOCAL safe for PgBouncer pooling, (4) tenant-prefixed Redis keys and private no-store cache headers, (5) tenant-scoped UUID S3 paths with short-lived presigned URLs, and (6) automated two-tenant zero-leak integration tests.",
+    "arb_infosec_question": "If an engineer forgets a WHERE tenant_id filter on a brand-new route tomorrow morning, what technical wall stops Supplier B from reading Supplier A's confidential bid?",
+    "agent_rule": "Never rely on manual route-level WHERE filters for multi-tenant isolation; enforce Postgres ENABLE + FORCE ROW LEVEL SECURITY via a NOBYPASSRLS role with transaction-scoped SET LOCAL, tenant-prefixed Redis/S3 keys, and automated cross-tenant zero-leak CI tests."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Begins: The UAT Refresh That Froze Procurement",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Rival Bid Seen",
+        "left_role": "SAM · OPS",
+        "left_text": "Missed One Filter",
+        "right_role": "CLARA · DB ARCH",
+        "right_text": "Six Walls Missing",
+        "active_side": "right",
+        "sub": "60 EXTERNAL SUPPLIERS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm narrator intro opening Episode Three of The ARB Room",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome back to The ARB Room, Episode Three. Today we tackle one of the highest-stakes reviews any builder faces: letting outside customers or suppliers share one app. <short pause> Sam is a Procurement Operations lead who built BidRoom, a bidding portal for sixty external contractors. I am chairing this emergency audit as Staff Database Architect."
+        },
+        {
+          "speaker": "Sam",
+          "style": "flustered, honest, trying to downplay yesterday's UAT scare",
+          "trigger_word": "refresh",
+          "pause_after_ms": 400,
+          "text": "Thanks for jumping in fast, Clara. Yesterday during user acceptance testing, two test supplier accounts logged in at the same time. When Supplier B hit refresh on their dashboard, Supplier A's confidential pricing summary flashed on screen for two seconds. Procurement slammed the brakes. Good news though: I already found the missing WHERE clause on that summary query and fixed it last night."
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm, serious, reframing the root cause immediately",
+          "trigger_word": "antitrust",
+          "pause_after_ms": 750,
+          "text": "I am very glad you caught that in testing, Sam, instead of during a live ten-million-dollar RFP. Exposing one supplier's confidential bid to a competing bidder triggers immediate NDA breaches, legal claims, and antitrust scrutiny. <short pause> Fixing one missing WHERE clause does not make BidRoom safe. Let us inspect all six multi-tenant isolation walls right now."
+        },
+        {
+          "speaker": "Sam",
+          "style": "humbled, sitting forward ready to learn",
+          "trigger_word": "walls",
+          "pause_after_ms": 400,
+          "text": "Six walls? I thought keeping tenant_id on every table was basically all multi-tenancy meant. Walk me through every single gap."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Wall 1: Never Trust Tenant IDs Sent From the Browser",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Wall 1: Client IDs",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Read vendor_id URL",
+        "right_role": "CLARA · DB ARCH",
+        "right_text": "Spoofed Fast",
+        "active_side": "right",
+        "sub": "SESSION ONLY",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "clinical, starting at the front door of the API",
+          "trigger_word": "route",
+          "pause_after_ms": 750,
+          "text": "Wall one: where does your backend learn which supplier is making a request? Open your bid-submission API route and tell me where vendor_id comes from."
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking his code notes, sounding unsure",
+          "trigger_word": "state",
+          "pause_after_ms": 400,
+          "text": "When a contractor logs in, React saves their vendor_id in page state. When they view quotes or submit a bid, the browser sends GET slash api slash vendors slash 104 slash quotes, or passes vendor_id inside the JSON body."
+        },
+        {
+          "speaker": "Clara",
+          "style": "calmly exposing a classic five-second exploit",
+          "trigger_word": "devtools",
+          "pause_after_ms": 1100,
+          "text": "Watch how fast a rival bidder breaks that. <short pause> Supplier 105 opens Chrome DevTools, changes 105 to 104 in the fetch request, and presses Enter. Because your backend trusts the vendor_id sent by the browser instead of the verified server session, Postgres dutifully returns Supplier 104's entire bid history."
+        },
+        {
+          "speaker": "Sam",
+          "style": "groaning softly, seeing how glaring that mistake is",
+          "trigger_word": "number",
+          "pause_after_ms": 400,
+          "text": "Oh man. Even when the login screen works, trusting a URL number hands out rival bids for free."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp architectural mandate",
+          "trigger_word": "ignore",
+          "pause_after_ms": 750,
+          "text": "Exact rule for Wall One: completely ignore any tenant_id or vendor_id coming from the browser URL, query string, or JSON body. Derive tenant_id strictly on the server from the signed, HttpOnly session record linked to that authenticated user. If a route takes a bid_id, verify ownership against the session tenant_id every time."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Wall 2: Postgres Row-Level Security & The Superuser Trap",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Wall 2: Postgres RLS",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Manual WHERE Filters",
+        "right_role": "CLARA · DB ARCH",
+        "right_text": "Enable + Force RLS",
+        "active_side": "right",
+        "sub": "NOBYPASSRLS ROLE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "pressing into the heart of database isolation",
+          "trigger_word": "forty",
+          "pause_after_ms": 750,
+          "text": "Wall two: the human-error safety net inside Postgres. BidRoom already has forty API routes, and next quarter your AI coding agent will add twenty more. If the agent forgets WHERE vendor_id on just one export route next month, what stops Supplier B from downloading all sixty suppliers' bids?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "pausing honestly",
+          "trigger_word": "review",
+          "pause_after_ms": 400,
+          "text": "Right now? Honestly, only hoping I catch it during code review. I did not know Postgres itself could enforce supplier walls."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, painting the physical safe-deposit box mental model",
+          "trigger_word": "vault",
+          "pause_after_ms": 1100,
+          "text": "Think of a bank vault where every customer gets a locked steel safe-deposit box. Even if a distracted teller reaches into the wrong cabinet, their key physically refuses to turn anyone else's lock. <short pause> Inside Postgres, that steel wall is called Row-Level Security, or RLS. You turn on ENABLE ROW LEVEL SECURITY and FORCE ROW LEVEL SECURITY on every single tenant table."
+        },
+        {
+          "speaker": "Sam",
+          "style": "eager, asking about the sneaky AI default trap",
+          "trigger_word": "superuser",
+          "pause_after_ms": 400,
+          "text": "Wait: I read a warning in our AGENTS.md file about connecting as a Postgres superuser. Why does that break RLS?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "impressed Sam remembered, sharpening the exact database setup",
+          "trigger_word": "bypass",
+          "pause_after_ms": 750,
+          "text": "Great catch! Most cloud Postgres dashboards hand you a default admin or owner connection string on day one. Superusers and table owners silently bypass RLS by default unless you run FORCE ROW LEVEL SECURITY and connect your live app using a restricted role created with NOBYPASSRLS. Use the admin role ONLY for migrations, never inside your running web app."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Wall 3: PgBouncer Pooling & The Session-Bleed Bug",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Wall 3: Pool Bleed",
+        "left_role": "SAM · PASS 1",
+        "left_text": "SET app.tenant_id",
+        "right_role": "CLARA · DB ARCH",
+        "right_text": "Use SET LOCAL Only",
+        "active_side": "right",
+        "sub": "SAFE WITH PGBOUNCER",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "revealing a subtle production failure that bites even senior engineers",
+          "trigger_word": "pooler",
+          "pause_after_ms": 750,
+          "text": "Wall three catches teams who DID turn on RLS and still leaked data under load. Tell me: does your managed Postgres use a connection pooler like PgBouncer or Supabase Supavisor?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking his cloud dashboard config",
+          "trigger_word": "pooled",
+          "pause_after_ms": 400,
+          "text": "Yes, our cloud Postgres uses a pooled transaction connection URL by default so we do not run out of database sockets."
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm, clear explanation of SET vs SET LOCAL",
+          "trigger_word": "sticky",
+          "pause_after_ms": 1100,
+          "text": "Listen closely, because coding agents get this wrong all the time. If your app runs SET app.current_tenant_id = '104' outside a transaction, that value sticks to the underlying pooled database connection. <short pause> Two milliseconds later, PgBouncer hands that exact same connection to Supplier 105. If Supplier 105's request hits an edge case before resetting the variable, the sticky connection runs as Supplier 104!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "eyes widening, finally grasping how eerie intermittent leaks happen",
+          "trigger_word": "pooling",
+          "pause_after_ms": 400,
+          "text": "That explains why pooling leaks only happen when two people click at the same exact second! How do we make the tenant tag vanish automatically?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "authoritative, crisp database pattern",
+          "trigger_word": "local",
+          "pause_after_ms": 750,
+          "text": "Wrap every authenticated database operation in one middleware helper that opens a transaction, executes SET LOCAL app.current_tenant_id using a parameterized query, runs your SQL, and commits. The word LOCAL guarantees Postgres wipes that tenant tag automatically the instant the transaction ends. Zero bleed, ever."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Wall 4: Shared Redis Keys & Edge Caching Collisions",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Wall 4: Cache Bleed",
+        "left_role": "SAM · PASS 1",
+        "left_text": "key: rfp_summary",
+        "right_role": "CLARA · DB ARCH",
+        "right_text": "Tenant Prefix",
+        "active_side": "right",
+        "sub": "YESTERDAY'S BUG",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "detective moment uncovering what actually caused yesterday's UAT flash",
+          "trigger_word": "flash",
+          "pause_after_ms": 750,
+          "text": "Now for Wall four, and I suspect this is what ACTUALLY caused Supplier A's summary to flash on Supplier B's screen yesterday. Did you add Redis caching or CDN caching to make the supplier dashboard load faster?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "freezing mid-sentence as the lightbulb explodes",
+          "trigger_word": "redis",
+          "pause_after_ms": 750,
+          "text": "Wait a second. Yes! Last Friday the dashboard took two seconds to calculate bid totals, so I asked my agent to cache it in Redis for thirty seconds. Let me check the key name in code... oh no. The key is literally 'rfp_dashboard_summary_2026'."
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm nod, case solved immediately",
+          "trigger_word": "mystery",
+          "pause_after_ms": 1100,
+          "text": "Mystery solved in ten seconds! Even with perfect Postgres Row-Level Security, Redis has zero built-in tenant awareness. <short pause> Supplier A opened the dashboard at 10:00:01, filling key 'rfp_dashboard_summary_2026' with Supplier A's confidential margins. Supplier B hit refresh at 10:00:03 and Redis handed them Supplier A's cached JSON instantly."
+        },
+        {
+          "speaker": "Sam",
+          "style": "shocked at how clean that diagnosis was",
+          "trigger_word": "cdn",
+          "pause_after_ms": 400,
+          "text": "Postgres was not even the only leak! And what about Cloudflare or Vercel CDN caching in front of the app?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp two-part cache defense",
+          "trigger_word": "prepends",
+          "pause_after_ms": 750,
+          "text": "Lock both down together. Rule one: NEVER call raw Redis directly; wrap it in a tenantCache helper that forcibly prepends tenant colon tenant_id colon to every single key. Better yet, do not cache live confidential bid figures at all unless proven slow. Rule two: return Cache-Control: private, no-store on every authenticated API and HTML route so CDNs never store supplier screens at the edge."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Wall 5: Supplier PDF Buckets & Presigned URL Locks",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Wall 5: PDF Storage",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Public S3 Filename",
+        "right_role": "CLARA · DB ARCH",
+        "right_text": "UUID + 60s Presigned",
+        "active_side": "right",
+        "sub": "PRIVATE ENCRYPTED BUCKET",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "checking binary file storage where sensitive pricing sheets live",
+          "trigger_word": "attachments",
+          "pause_after_ms": 750,
+          "text": "Wall five: uploaded files. Suppliers upload technical proposals and confidential price schedules as PDFs and Excel sheets. Where do those attachments live, and what does the download link look like?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "wincing slightly as he inspects his S3 bucket config",
+          "trigger_word": "public",
+          "pause_after_ms": 400,
+          "text": "Good news: I remembered Series One and put them in S3 instead of local disk! The agent stored them under slash bids slash rfp-42 slash original-filename dot pdf. It also turned on public read URLs so the browser viewer loaded easily."
+        },
+        {
+          "speaker": "Clara",
+          "style": "gentle yet firm warning on guessable public links",
+          "trigger_word": "guessable",
+          "pause_after_ms": 1100,
+          "text": "Any public-read bucket turns every confidential supplier quote into a guessable internet link. Worse, if two suppliers both upload a file named '2026_Pricing_Sheet.pdf', the second upload silently overwrites the first contractor's legal bid! <short pause> Forwarded links also stay alive forever even after a vendor drops out of the RFP."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting straight to the secure object-storage pattern",
+          "trigger_word": "presigned",
+          "pause_after_ms": 400,
+          "text": "So lock S3 to Block All Public Access and store files under tenants slash tenant_id slash bids slash random-UUID dot pdf. Then mint sixty-second presigned download URLs on demand?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "nodding enthusiastically",
+          "trigger_word": "verify",
+          "pause_after_ms": 750,
+          "text": "Spot on! Before your backend mints that sixty-second presigned URL, it checks Postgres under RLS to verify the logged-in supplier owns that exact file record. And set Content-Disposition to attachment so malicious scripts inside uploaded files never execute inside your app domain."
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Wall 6: Composite Foreign Keys & Automated Red-Team CI Tests",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Wall 6: Zero-Leak CI",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Manual Spot Check",
+        "right_role": "CLARA · DB ARCH",
+        "right_text": "2-Tenant CI Test",
+        "active_side": "right",
+        "sub": "PROVE 0 BYTES LEAKED",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "locking down relational integrity and automated proof",
+          "trigger_word": "comment",
+          "pause_after_ms": 750,
+          "text": "Final check, Wall six: relational integrity and automated proof. Suppose Supplier B crafts an API call posting a clarifying comment linked to bid_id 901, which actually belongs to Supplier A. How does your database block cross-tenant joins, and how will we PROVE isolation never regresses next month?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "thinking carefully",
+          "trigger_word": "foreign",
+          "pause_after_ms": 400,
+          "text": "Right now our comments table has a plain foreign key to bid_id, which does not check whether both rows share the same tenant_id. And we do not have an automated two-supplier test yet."
+        },
+        {
+          "speaker": "Clara",
+          "style": "teaching the composite foreign key trick cleanly",
+          "trigger_word": "composite",
+          "pause_after_ms": 1100,
+          "text": "Two surgical upgrades finish your vault. First, use composite foreign keys on child tables: reference BOTH tenant_id AND bid_id together. Postgres makes it mathematically impossible for a Supplier B comment to attach to a Supplier A bid. <short pause> Second, write one automated two-tenant red-team test that runs on every single GitHub pull request."
+        },
+        {
+          "speaker": "Sam",
+          "style": "sketching out the exact test flow excitedly",
+          "trigger_word": "red",
+          "pause_after_ms": 400,
+          "text": "The test spins up two fake competing vendors: Apex Corp and Cedar LLC. Apex uploads a secret four-hundred-thousand-dollar bid and PDF. Then Cedar tries every API route, URL guess, Redis read, and S3 link. The build fails bright red if a single Apex byte leaks!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "beaming approval",
+          "trigger_word": "sleep",
+          "pause_after_ms": 750,
+          "text": "When that automated red-team test runs green on every merge, Procurement, Legal, and I can all sleep soundly during live multi-million-dollar RFPs."
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Pass One Verdict: Stop-Ship Until All Six Walls Stand",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Pass One Verdict",
+        "stamp": "HOLD · 6 WALLS",
+        "tone": "fail",
+        "sub": "RE-TEST IN 72 HOURS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, decisive architect verdict",
+          "trigger_word": "paused",
+          "pause_after_ms": 750,
+          "text": "Pass One verdict: external supplier invites stay paused until all six isolation walls stand together. Not one of these requires rewriting your UI or abandoning Postgres. Give yourself seventy-two hours to wire all six locks cleanly and bring me the raw CI test log."
+        },
+        {
+          "speaker": "Sam",
+          "style": "grateful, completely clear on why the hold saved his career",
+          "trigger_word": "redis",
+          "pause_after_ms": 400,
+          "text": "If you had not caught that unscoped Redis key and superuser connection, we would have leaked real bids to competitors on launch day. I will wire all six walls cleanly and be back Friday morning."
+        },
+        {
+          "speaker": "Clara",
+          "style": "narrator bridge moving smoothly to Pass Two",
+          "trigger_word": "seventy",
+          "pause_after_ms": 1100,
+          "text": "Let us jump ahead seventy-two hours. <short pause> Notice how crisp, calm, and indisputable Sam's Pass Two walkthrough sounds when database engines and automated tests carry the burden instead of human memory."
+        }
+      ]
+    },
+    {
+      "act_num": 9,
+      "label": "Pass Two: Six Steel Walls & Zero-Leak CI Proof",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Six Walls Verified",
+        "rungs": [
+          "Session Tenant Only",
+          "FORCE RLS + NOBYPASS",
+          "SET LOCAL + No Cache",
+          "Private S3 + 2-Tenant CI"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "calm, poised, presenting verified evidence like a seasoned builder",
+          "trigger_word": "report",
+          "pause_after_ms": 750,
+          "text": "Morning, Clara. Our updated Security Summary and raw GitHub Actions CI report are linked in the ticket. Here are all six isolation walls verified live in staging."
+        },
+        {
+          "speaker": "Sam",
+          "style": "methodical, walking through walls 1, 2, and 3",
+          "trigger_word": "force",
+          "pause_after_ms": 750,
+          "text": "Walls one through three: we stripped every client-supplied vendor_id from routes and JSON payloads so the server derives tenant_id solely from verified HttpOnly SSO sessions. Every tenant table now has ENABLE and FORCE ROW LEVEL SECURITY active, plus composite tenant foreign keys. Our live app connects via a restricted bidroom_app role with NOBYPASSRLS, and our single transaction middleware executes parameterized SET LOCAL on every request so PgBouncer never bleeds state."
+        },
+        {
+          "speaker": "Sam",
+          "style": "crisp, covering walls 4, 5, and 6 cleanly",
+          "trigger_word": "attachment",
+          "pause_after_ms": 750,
+          "text": "Walls four through six: we removed shared Redis dashboard caching and set Cache-Control private no-store on all authenticated routes. Our S3 bucket enforces Block All Public Access. Supplier PDFs upload to random UUID paths under tenant prefixes and download solely through sixty-second RLS-verified presigned URLs forced as attachment."
+        },
+        {
+          "speaker": "Sam",
+          "style": "landing the automated test punchline",
+          "trigger_word": "cedar",
+          "pause_after_ms": 1100,
+          "text": "Finally, our automated two-tenant CI suite runs on every pull request. <short pause> It attempts twenty-four hostile cross-tenant attacks from Cedar LLC against Apex Corp across REST endpoints, intentional bug queries, cache reads, and S3 keys. All twenty-four assertions pass with zero bytes leaked, even if a developer deliberately omits a WHERE clause."
+        },
+        {
+          "speaker": "Clara",
+          "style": "genuinely impressed, granting full launch approval",
+          "trigger_word": "cleared",
+          "pause_after_ms": 750,
+          "text": "Even an intentionally buggy query returns zero rival rows under NOBYPASSRLS, backed by twenty-four automated isolation tests in CI. That is enterprise-grade multi-tenancy, Sam. BidRoom is officially Cleared for all sixty suppliers."
+        }
+      ]
+    },
+    {
+      "act_num": 10,
+      "label": "Your Multi-Tenant Isolation Pre-Flight Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Audit Multi-Tenant Walls",
+        "slip_title": "ISOLATION PROMPT",
+        "lines": [
+          "Verify 6 tenant walls:",
+          "FORCE RLS + SET LOCAL",
+          "Private S3 + 2-Tenant CI."
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm narrator close giving builders an immediate shield",
+          "trigger_word": "shield",
+          "pause_after_ms": 1100,
+          "text": "Whenever two outside customers, suppliers, or walled-off corporate divisions share one app, run this shield prompt before launch. <short pause> Audit our repo across six multi-tenant isolation walls. Verify session-only tenant derivation, Postgres ENABLE and FORCE RLS with NOBYPASSRLS, and transaction-scoped SET LOCAL for pooler safety. Confirm tenant-prefixed caches with no-store headers, private UUID S3 presigned URLs, and a two-tenant zero-leak CI test suite."
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic close teasing Episode Four",
+          "trigger_word": "quarter",
+          "pause_after_ms": 400,
+          "text": "Grab the full Multi-Tenant Defense Guide and drop-in AGENTS.md rules right below. Next in Episode Four of The ARB Room, a Site Reliability Architect grills our quarter-end Sales Pricing app on traffic spikes, connection pools, and stale discount caches."
+        }
+      ]
+    }
+  ]
+}

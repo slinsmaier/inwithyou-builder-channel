@@ -1,0 +1,189 @@
+{
+  "series_id": "s02",
+  "ep_num": "19",
+  "slug": "handing_off_ai_code_to_engineering",
+  "title": "Handing an AI Prototype to Engineering Cleanly",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 227.47,
+  "act_starts": [
+    0.35,
+    39.978,
+    83.328,
+    126.628,
+    173.424,
+    196.726
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Slack Zip-File Handoff That Burned Bridges",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Delivering As-Built Blueprints",
+      "start_sec": 39.978
+    },
+    {
+      "act_num": 3,
+      "label": "The Five-Item Engineering Handoff Packet",
+      "start_sec": 83.328
+    },
+    {
+      "act_num": 4,
+      "label": "The Right Framing: Validation, Not '90% Done'",
+      "start_sec": 126.628
+    },
+    {
+      "act_num": 5,
+      "label": "The Ten-Minute Clone Test Before You Hand It Over",
+      "start_sec": 173.424
+    },
+    {
+      "act_num": 6,
+      "label": "Your As-Built Handoff Prompt",
+      "start_sec": 196.726
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "zip",
+      "start": 0.35,
+      "end": 12.998,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "months",
+      "start": 13.398,
+      "end": 23.694,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "pager",
+      "start": 24.444,
+      "end": 39.228,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "blueprints",
+      "start": 39.978,
+      "end": 59.358,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "fifteen",
+      "start": 60.108,
+      "end": 67.908,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "respect",
+      "start": 68.308,
+      "end": 82.228,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "five",
+      "start": 83.328,
+      "end": 88.632,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "setup",
+      "start": 89.032,
+      "end": 108.52,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "honest",
+      "start": 109.27,
+      "end": 125.878,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "ninety",
+      "start": 126.628,
+      "end": 139.828,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "keep",
+      "start": 140.228,
+      "end": 152.78,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "record",
+      "start": 153.53,
+      "end": 164.042,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "minute",
+      "start": 164.442,
+      "end": 172.674,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "clone",
+      "start": 173.424,
+      "end": 187.08,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "five",
+      "start": 187.83,
+      "end": 196.326,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "shortcuts",
+      "start": 196.726,
+      "end": 213.994,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "finale",
+      "start": 215.094,
+      "end": 226.47,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "series_id": "s03",
+  "ep_num": "08",
+  "slug": "secrets_management_and_rotation",
+  "title": "Secrets Vaults, Environment Variables & Key Rotation",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 244.838,
+  "act_starts": [
+    0.35,
+    46.098,
+    91.344,
+    120.982,
+    163.89,
+    213.014
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Forty-Second GitHub Bot Scrape",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Locked Key Safe vs. Sticky Note on Glass",
+      "start_sec": 46.098
+    },
+    {
+      "act_num": 3,
+      "label": "The Four Places Secrets Quietly Leak",
+      "start_sec": 91.344
+    },
+    {
+      "act_num": 4,
+      "label": "Separate Dev, Staging, and Production Keys",
+      "start_sec": 120.982
+    },
+    {
+      "act_num": 5,
+      "label": "The Five-Minute Leak Response Drill: Rotate First",
+      "start_sec": 163.89
+    },
+    {
+      "act_num": 6,
+      "label": "Your Zero-Secret Audit Prompt",
+      "start_sec": 213.014
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "builder",
+      "start": 0.35,
+      "end": 13.214,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "overnight",
+      "start": 13.614,
+      "end": 29.094,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "forever",
+      "start": 29.844,
+      "end": 45.348,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "combination",
+      "start": 46.098,
+      "end": 59.646,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "variables",
+      "start": 60.396,
+      "end": 72.54,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "example",
+      "start": 72.94,
+      "end": 90.244,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "beyond",
+      "start": 91.344,
+      "end": 97.68,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "watch",
+      "start": 98.08,
+      "end": 120.232,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "isolated",
+      "start": 120.982,
+      "end": 136.438,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "laptop",
+      "start": 137.188,
+      "end": 144.316,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "rotating",
+      "start": 144.716,
+      "end": 156.452,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "downtime",
+      "start": 157.202,
+      "end": 163.49,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "should",
+      "start": 163.89,
+      "end": 170.898,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "revoke",
+      "start": 171.298,
+      "end": 193.738,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "blocks",
+      "start": 194.488,
+      "end": 203.128,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "commit",
+      "start": 203.528,
+      "end": 212.264,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "placeholder",
+      "start": 213.014,
+      "end": 230.762,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "encryption",
+      "start": 231.862,
+      "end": 243.838,
+      "pause_after_ms": 400
+    }
+  ]
+}

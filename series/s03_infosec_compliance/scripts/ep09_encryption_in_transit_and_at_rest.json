@@ -1,0 +1,260 @@
+{
+  "series_id": "s03",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "ep_num": "09",
+  "slug": "encryption_in_transit_and_at_rest",
+  "format": "core_course",
+  "phase": "Phase 2 · Identity, Access & Secrets",
+  "title": "Encryption in Transit vs. At Rest (What Actually Protects You)",
+  "youtube_title": "S03 Ep 09: Encryption in Transit vs. At Rest Explained Simply | InfoSec",
+  "mental_model": "Armored Truck vs. Locked Warehouse Safe",
+  "accent": "slate",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A builder proudly tells InfoSec 'do not worry, our database is encrypted with AES-256 at rest!' The reviewer smiles and points out that an SQL injection bug or stolen app password still reads every single row in clear text because disk encryption only stops stolen physical hard drives.",
+  "tags": [
+    "encryption in transit vs at rest",
+    "TLS HTTPS AES256 explained",
+    "envelope encryption plain english",
+    "InfoSec for non engineers",
+    "database security myths",
+    "SOC2 encryption requirements",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S03 · EP 09",
+    "phase_tag": "IDENTITY, ACCESS & SECRETS",
+    "headline": "Transit vs. At Rest",
+    "graphic_kicker": "TWO ENCRYPTION LAYERS",
+    "graphic_big": "TLS",
+    "graphic_sub": "+ AES-256 · NOT AUTHZ"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders repeat 'we have HTTPS and AES-256 encryption' as a magic security blanket while leaving broken authorization, unencrypted internal webhooks, or plaintext sensitive tokens exposed inside app queries.",
+    "production_fix": "Verify TLS 1.2+ in transit across every external and database hop, AES-256 encryption at rest on managed Postgres and Object Storage, and understand that encryption protects wires and disks while AuthZ protects active app requests.",
+    "prompt_to_probe_ai": "Verify our app enforces HTTPS with HSTS for clients, requires SSL/TLS on the Postgres connection string, uses encrypted cloud Object Storage, and encrypts ultra-sensitive third-party OAuth tokens at the application column level.",
+    "arb_infosec_question": "Is traffic encrypted end-to-end including internal database hops, is storage encrypted at rest, and what protects sensitive rows against a compromised app query?",
+    "agent_rule": "Enforce HTTPS/HSTS on all public routes, require SSL/TLS on database connections, enable managed AES-256 encryption at rest, and use application-level encryption for stored third-party OAuth tokens."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The AES-256 Blanket That Didn't Stop an IDOR Bug",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Encrypted Disk, Open Door",
+        "stat": "AES-256",
+        "stat_label": "Protects Disks · Not Bad Queries",
+        "sub": "COMMON ARB MISCONCEPTION",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "candid, bringing up the sentence everyone says in security questionnaires",
+          "trigger_word": "corporate",
+          "pause_after_ms": 400,
+          "text": "Every corporate security questionnaire asks: is data encrypted in transit and at rest? So a builder checked both boxes proudly, walked into review, and said, do not worry, Postgres encrypts everything with AES-256!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, sharing the reviewer's sharp follow-up",
+          "trigger_word": "infosec",
+          "pause_after_ms": 750,
+          "text": "The InfoSec architect smiled and said: awesome, now what happens if a bug lets an intern query another department's salary row? Does AES-256 stop them? And the builder realized he had no idea."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, clear, stripping away encryption mystique",
+          "trigger_word": "two",
+          "pause_after_ms": 750,
+          "text": "Encryption is essential baseline hygiene, never a replacement for access control. Understanding the exact two jobs encryption actually does takes sixty seconds and prevents embarrassing ARB answers."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Armored Truck vs. Locked Warehouse Safe",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Armored Truck vs. Safe",
+        "left_tag": "IN TRANSIT · TLS",
+        "left_text": "Protects Wire & Wi-Fi",
+        "wall_text": "TWO SHIELDS",
+        "right_tag": "AT REST · AES",
+        "right_text": "Protects Disks & Backups",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the physical customs transport picture",
+          "trigger_word": "truck",
+          "pause_after_ms": 750,
+          "text": "Picture moving diplomatic pouches from our airport terminal to the central vault. <short pause> Encryption in transit, called HTTPS or TLS, is the armored truck locking the pouch while it travels over coffee-shop Wi-Fi and internet cables."
+        },
+        {
+          "speaker": "Sam",
+          "style": "completing the second half cleanly",
+          "trigger_word": "warehouse",
+          "pause_after_ms": 400,
+          "text": "And encryption at rest, like AES-256, is locking those boxes inside a steel safe once they sit on hard drives and backup tapes in the cloud warehouse."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, landing the crucial limit",
+          "trigger_word": "limit",
+          "pause_after_ms": 1100,
+          "text": "Now see the limit instantly: once your own application server uses its valid database password to open the vault, Postgres automatically unlocks and hands back clean readable text. So disk encryption stops a thief stealing a physical drive from a data center; it NEVER stops a broken API route or weak RBAC."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Don't Forget the Hidden Internal Hop: App to Database",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Encrypt Every Network Hop",
+        "nodes": [
+          "Browser",
+          "HTTPS / TLS",
+          "App Server",
+          "SSL Postgres"
+        ],
+        "highlight_index": 3,
+        "sub": "REQUIRE SSLMODE=REQUIRE",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, spotting an overlooked connection string detail",
+          "trigger_word": "hop",
+          "pause_after_ms": 400,
+          "text": "Wait. Most modern cloud hosts give us HTTPS between the user's browser and our app automatically. What hop do coding agents forget to encrypt?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "sharp, pinpointing the exact config switch",
+          "trigger_word": "sslmode",
+          "pause_after_ms": 750,
+          "text": "The hop between your backend server and your database or Redis cache. AI templates often generate a Postgres connection string with SSL turned off for convenience. Require sslmode equal to require or verify-full on every staging and production database connection."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "When Do You Need Extra Field-Level Encryption?",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Disk vs. Field Encryption",
+        "bad_tag": "OVERKILL",
+        "bad_text": "Encrypt All Columns",
+        "bad_meta": "NO SEARCH",
+        "good_tag": "SURGICAL",
+        "good_text": "Encrypt OAuth Keys",
+        "good_meta": "SAFE DUMP",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "curious, asking when regular disk encryption is not enough",
+          "trigger_word": "column",
+          "pause_after_ms": 400,
+          "text": "Is there ever a case where a corporate app needs a third layer, encrypting one specific column before saving it into Postgres?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "authoritative, naming the exact two use cases",
+          "trigger_word": "tokens",
+          "pause_after_ms": 750,
+          "text": "Yes, for two ultra-sensitive items: third-party OAuth refresh tokens stored for users, and government tax IDs if legally required. Encrypting those specific columns with a separate cloud KMS key means even a stolen SQL backup dump cannot read them."
+        },
+        {
+          "speaker": "Sam",
+          "style": "practical, warning against over-encrypting everything",
+          "trigger_word": "leave",
+          "pause_after_ms": 400,
+          "text": "And leave normal columns like status, amounts, and department names unencrypted inside Postgres so sorting, filtering, and B-Tree indexes keep running at full speed."
+        },
+        {
+          "speaker": "Clara",
+          "style": "practical, reminding builders about automated TLS certificate renewal",
+          "trigger_word": "certificates",
+          "pause_after_ms": 750,
+          "text": "Also rely on managed automatic TLS certificate renewal from Cloudflare, AWS, or your cloud host. Expired manual certificates cause preventable Monday morning browser warnings."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The Three-Line Encryption Checklist",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Three Encryption Checks",
+        "rungs": [
+          "1. HTTPS + HSTS Browser Hop",
+          "2. TLS Required To Database",
+          "3. Managed AES-256 + KMS"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp, ticking off the three clean proofs",
+          "trigger_word": "managed",
+          "pause_after_ms": 750,
+          "text": "On managed cloud platforms like AWS, GCP, Azure, or Cloudflare, you never invent your own encryption math. Never roll custom crypto. Just turn on three managed switches: HTTPS with HSTS at the edge, TLS required to Postgres and Redis, and managed AES-256 encryption at rest on databases and S3 buckets."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, recalling the ARB phrasing",
+          "trigger_word": "infosec",
+          "pause_after_ms": 400,
+          "text": "And when InfoSec asks what protects active requests, you answer calmly: TLS and AES-256 protect transit and storage, while SSO, RBAC, and Postgres RLS protect active queries."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, closing the encryption nuance",
+          "trigger_word": "backups",
+          "pause_after_ms": 750,
+          "text": "Confirm your automated database backups and S3 log archives inherit that exact same AES-256 encryption automatically with zero manual scripts required."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Encryption Hygiene Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Verify Every Shield",
+        "slip_title": "ENCRYPTION CHECK PROMPT",
+        "lines": [
+          "Enforce HTTPS + HSTS edge.",
+          "Require DB SSL connection.",
+          "KMS-encrypt stored tokens."
+        ],
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "hsts",
+          "pause_after_ms": 1100,
+          "text": "Run this fast verification before your next security intake. <short pause> Verify HTTPS with HSTS on all routes and enforce SSL on our database connection string. Confirm managed encryption at rest on storage buckets, and encrypt stored OAuth refresh tokens separately."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 10",
+          "trigger_word": "zero",
+          "pause_after_ms": 400,
+          "text": "Armored truck, locked safe, and clear boundaries. Next in Episode Ten, we finish Phase Two by decoding VPNs, firewalls, and Zero Trust networking in plain English."
+        }
+      ]
+    }
+  ]
+}

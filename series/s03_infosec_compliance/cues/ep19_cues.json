@@ -1,0 +1,181 @@
+{
+  "series_id": "s03",
+  "ep_num": "19",
+  "slug": "passing_security_questionnaires",
+  "title": "Answering the 15 Classic InfoSec Intake Questions Cleanly",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 248.622,
+  "act_starts": [
+    0.35,
+    44.658,
+    91.534,
+    143.45,
+    187.616,
+    215.478
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Forty-Row Spreadsheet That Freezes Builders",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Cluster 1 & 2: Data Passports and Identity Locks",
+      "start_sec": 44.658
+    },
+    {
+      "act_num": 3,
+      "label": "Cluster 3 & 4: Infrastructure Recovery and Vendors/AI",
+      "start_sec": 91.534
+    },
+    {
+      "act_num": 4,
+      "label": "Never Exaggerate: How 'Honest Gap' Answers Win Faster",
+      "start_sec": 143.45
+    },
+    {
+      "act_num": 5,
+      "label": "Save Your Answers Once, Reuse on Every Future Review",
+      "start_sec": 187.616
+    },
+    {
+      "act_num": 6,
+      "label": "Your Code-Verified Questionnaire Prompt",
+      "start_sec": 215.478
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "spreadsheet",
+      "start": 0.35,
+      "end": 15.158,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "guesses",
+      "start": 15.558,
+      "end": 28.038,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "clusters",
+      "start": 28.788,
+      "end": 43.908,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "one",
+      "start": 44.658,
+      "end": 63.162,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "two",
+      "start": 63.912,
+      "end": 80.616,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "buzzwords",
+      "start": 81.016,
+      "end": 90.784,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "recovery",
+      "start": 91.534,
+      "end": 113.782,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 114.532,
+      "end": 132.58,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "rows",
+      "start": 132.98,
+      "end": 142.7,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "bluff",
+      "start": 143.45,
+      "end": 164.846,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "verify",
+      "start": 165.946,
+      "end": 177.178,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "honest",
+      "start": 177.578,
+      "end": 186.866,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "emails",
+      "start": 187.616,
+      "end": 193.04,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "evidence",
+      "start": 193.44,
+      "end": 214.728,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "verified",
+      "start": 215.478,
+      "end": 234.234,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "finale",
+      "start": 235.334,
+      "end": 247.622,
+      "pause_after_ms": 400
+    }
+  ]
+}

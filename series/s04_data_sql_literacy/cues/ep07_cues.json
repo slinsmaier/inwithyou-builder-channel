@@ -1,0 +1,173 @@
+{
+  "series_id": "s04",
+  "ep_num": "07",
+  "slug": "joins_and_fanout_bugs",
+  "title": "Inner vs. Left Joins and the Fan-Out Inflation Bug",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 232.354,
+  "act_starts": [
+    0.35,
+    41.106,
+    79.056,
+    121.526,
+    157.932,
+    196.258
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The One INNER JOIN That Erased 400 Happy Customers",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "INNER JOIN vs. LEFT JOIN in Twenty Seconds",
+      "start_sec": 41.106
+    },
+    {
+      "act_num": 3,
+      "label": "Disaster Two: The Fan-Out Inflation Bug (1 Row Becomes 5)",
+      "start_sec": 79.056
+    },
+    {
+      "act_num": 4,
+      "label": "The Universal Fix: Roll Up Before You Staple",
+      "start_sec": 121.526
+    },
+    {
+      "act_num": 5,
+      "label": "The Row-Count Invariant Check on Every Single Join",
+      "start_sec": 157.932
+    },
+    {
+      "act_num": 6,
+      "label": "Your Join Safety Audit Prompt",
+      "start_sec": 196.258
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "happy",
+      "start": 0.35,
+      "end": 15.518,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "inner",
+      "start": 15.918,
+      "end": 25.398,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "stapling",
+      "start": 26.148,
+      "end": 40.356,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "match",
+      "start": 41.106,
+      "end": 54.51,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "left",
+      "start": 55.26,
+      "end": 67.188,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "anchor",
+      "start": 67.588,
+      "end": 77.956,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "five",
+      "start": 79.056,
+      "end": 91.824,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "photocopies",
+      "start": 92.224,
+      "end": 110.272,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "fans",
+      "start": 111.022,
+      "end": 121.126,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "cte",
+      "start": 121.526,
+      "end": 144.974,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "grain",
+      "start": 145.724,
+      "end": 157.532,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "thousand",
+      "start": 157.932,
+      "end": 184.404,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "radar",
+      "start": 185.154,
+      "end": 195.858,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "verify",
+      "start": 196.258,
+      "end": 216.214,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "nulls",
+      "start": 217.314,
+      "end": 231.354,
+      "pause_after_ms": 400
+    }
+  ]
+}

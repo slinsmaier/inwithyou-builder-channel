@@ -1,0 +1,261 @@
+{
+  "series_id": "s03",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "ep_num": "17",
+  "slug": "supply_chain_and_dependency_risk",
+  "format": "core_course",
+  "phase": "Phase 4 · Threat Modeling & Incident Readiness",
+  "title": "Open-Source Dependencies & Supply-Chain Attacks",
+  "youtube_title": "S03 Ep 17: Open-Source Dependencies & Supply-Chain Safety | InfoSec",
+  "mental_model": "Inspecting Every Crate Entering the Terminal",
+  "accent": "ochre",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "An internal web app pulls in six hundred indirect npm sub-packages from just twelve top-level dependencies. When a critical remote vulnerability hits one buried PDF helper library, nobody notices for four months because automated security alerts were never turned on.",
+  "tags": [
+    "software supply chain security",
+    "open source dependencies explained",
+    "Dependabot lockfile CVE",
+    "SBOM plain english",
+    "InfoSec for non engineers",
+    "AI coding package risk",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S03 · EP 17",
+    "phase_tag": "THREAT MODEL & INCIDENTS",
+    "headline": "Guard Your Packages",
+    "graphic_kicker": "SUPPLY CHAIN CHECK",
+    "graphic_big": "12→600",
+    "graphic_sub": "HIDDEN SUB-PACKAGES"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Coding agents install heavy convenience libraries without checking transitive dependencies, leaving unpinned versions and unpatched CVEs sitting quietly in production for months.",
+    "production_fix": "Commit your lockfile (`package-lock.json` / `poetry.lock`), keep direct dependencies minimal and mainstream, enable automated GitHub Dependabot or Snyk alerts, and patch critical CVEs within corporate SLA windows.",
+    "prompt_to_probe_ai": "Audit our package manifest and lockfile: list direct dependencies, flag any unused or unmaintained libraries we can remove, run npm audit or pip-audit, and verify lockfiles are committed cleanly.",
+    "arb_infosec_question": "How are third-party open-source vulnerabilities detected in this repository, and what is your process for patching critical CVEs?",
+    "agent_rule": "Commit exact dependency lockfiles, run vulnerability audits before release, minimize new libraries, and patch critical CVEs promptly."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Twelve Packages That Quietly Imported Six Hundred",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Twelve Became Six Hundred",
+        "stat": "12 → 600",
+        "stat_label": "Hidden Sub-Packages Pulled In",
+        "sub": "CRITICAL CVE MISSED 4 MONTHS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "surprised, revealing a hidden truth about modern software",
+          "trigger_word": "twelve",
+          "pause_after_ms": 400,
+          "text": "An internal Operations web app listed only twelve clean libraries in its package file. When Security ran a dependency scan four months after launch, they found six hundred hidden sub-packages sitting inside the build. One buried PDF parser had a critical security flaw."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, asking how twelve turned into six hundred",
+          "trigger_word": "stranger",
+          "pause_after_ms": 750,
+          "text": "Wait: how did twelve normal packages quietly drag in six hundred pieces of stranger code nobody even typed into a prompt?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, clear, explaining transitive dependencies simply",
+          "trigger_word": "transitive",
+          "pause_after_ms": 750,
+          "text": "Because each library you install imports ten helper libraries of its own, which import ten more. Security engineers call those transitive dependencies, and watching them is what software supply-chain security is all about."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Inspecting Every Crate Entering the Terminal",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Manifest & Lockfile",
+        "left_tag": "UNPINNED",
+        "left_text": "Grabs Random New Versions",
+        "wall_text": "LOCKFILE",
+        "right_tag": "PINNED + SCANNED",
+        "right_text": "Exact Checked Versions",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, tying back to Airport Customs manifests",
+          "trigger_word": "manifest",
+          "pause_after_ms": 750,
+          "text": "At Airport Customs, every cargo plane hands over a complete manifest listing every single crate and inner box onboard. <short pause> In software, your package lockfile and SBOM, Software Bill of Materials, act as that exact cargo manifest."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting straight to lockfiles",
+          "trigger_word": "lockfile",
+          "pause_after_ms": 400,
+          "text": "So committing your lockfile, like package-lock dot JSON or uv dot lock, pins every sub-package. Staging, production, and every teammate install the exact tested versions, never a surprise update pushed last night."
+        },
+        {
+          "speaker": "Clara",
+          "style": "authoritative, explaining why unpinned installs are dangerous",
+          "trigger_word": "hijack",
+          "pause_after_ms": 1100,
+          "text": "Hackers frequently hijack a maintainer's open-source account and slip malware into a minor Tuesday patch release. A committed lockfile plus automated vulnerability alerts stop silent poisoned updates cold."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Understanding CVEs & Patch SLAs Without Panic",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Severity Tiers",
+        "rungs": [
+          "Critical: Patch In 24-72h",
+          "High: Patch Within 7-14d",
+          "Medium: Monthly Sprint",
+          "Low: Routine Upgrade"
+        ],
+        "highlight_index": 0,
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "relatable, voicing the alert-fatigue worry",
+          "trigger_word": "dependabot",
+          "pause_after_ms": 400,
+          "text": "Wait: the moment I turn on Dependabot in GitHub, sometimes twenty warning badges pop up at once. How do I tell a real five-alarm fire from low-priority noise?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, teaching severity triage cleanly",
+          "trigger_word": "critical",
+          "pause_after_ms": 750,
+          "text": "Every known vulnerability carries a standard ID called a CVE and a severity rating: Critical, High, Medium, or Low. Drop everything for Critical flaws inside live server packages. Fix High flaws within one to two weeks, and bundle Medium warnings into monthly cleanups."
+        },
+        {
+          "speaker": "Sam",
+          "style": "relieved, checking build-only tools",
+          "trigger_word": "production",
+          "pause_after_ms": 400,
+          "text": "And check whether the flagged package actually runs on our live production server or only formats text on my laptop. That single question cuts alert panic in half."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Three Habits That Keep Your Supply Chain Clean",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Lean Beats Bloated",
+        "bad_tag": "BLOATED",
+        "bad_text": "80 Packages",
+        "bad_meta": "ALERTS OFF",
+        "good_tag": "LEAN REPO",
+        "good_text": "10 Mainstream",
+        "good_meta": "ALERTS ON",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, giving the three effortless habits",
+          "trigger_word": "habits",
+          "pause_after_ms": 750,
+          "text": "Three habits keep supply-chain maintenance tiny. Habit one: keep your direct dependency list lean and mainstream, refusing random one-maintainer libraries. Habit two: always commit your lockfile. Habit three: turn on GitHub Dependabot security alerts and automatic patch pull requests."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, seeing how easy monthly patching becomes",
+          "trigger_word": "green",
+          "pause_after_ms": 400,
+          "text": "When Dependabot opens a one-line security upgrade PR and your automated tests turn green in thirty seconds, you click Merge and stay compliant in under a minute."
+        },
+        {
+          "speaker": "Clara",
+          "style": "practical, noting AI agent tendencies",
+          "trigger_word": "install",
+          "pause_after_ms": 750,
+          "text": "Remember: coding agents love to install a whole library just to format one date string. Telling your agent to use built-in standard features eliminates dozens of risky packages up front."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Watch License Risk Inside Open-Source Crates Too",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Check Security + License",
+        "nodes": [
+          "Audit CVEs",
+          "Check Licenses",
+          "Pin Lockfile",
+          "Auto Alerts"
+        ],
+        "highlight_index": 1,
+        "sub": "MIT / APACHE / BSD SAFE",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "connecting back to Series Two Ep 09",
+          "trigger_word": "licenses",
+          "pause_after_ms": 400,
+          "text": "Quick reminder for corporate Legal teams too: open source does not always mean free for commercial software. Stick to permissive licenses like MIT, Apache 2.0, and BSD. Avoid restrictive copyleft licenses like AGPL unless Legal signs off."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, confirming",
+          "trigger_word": "scanner",
+          "pause_after_ms": 750,
+          "text": "A two-second automated license scanner in your pull request workflow catches restricted crates before they ever merge into main. Your Legal team will thank you on launch day."
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic, locking in the double check",
+          "trigger_word": "checked",
+          "pause_after_ms": 400,
+          "text": "Security vulnerabilities and software licenses checked automatically on every pull request. Zero surprise last-minute blockers from Legal or Security."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Supply-Chain Hygiene Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Audit Packages & CVEs",
+        "slip_title": "SUPPLY CHAIN PROMPT",
+        "lines": [
+          "Run npm/pip security audit.",
+          "Cut unused packages.",
+          "Verify lockfile + MIT/Apache."
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "unused",
+          "pause_after_ms": 1100,
+          "text": "Run this check once a month and before every release. <short pause> Audit our dependency manifest and lockfile, run the security vulnerability scanner, flag any unused or non-MIT/Apache packages, and propose minimal safe patches."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 18",
+          "trigger_word": "thirty",
+          "pause_after_ms": 400,
+          "text": "Inspect every crate at the dock. Next in Episode Eighteen, we run the playbook nobody hopes to use yet every owner must know: what to do in the first thirty minutes of a real security incident."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "series_id": "s03",
+  "ep_num": "06",
+  "slug": "least_privilege_and_rbac_design",
+  "title": "Least Privilege & Designing Clean Role Matrices",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 245.222,
+  "act_starts": [
+    0.35,
+    43.842,
+    87.072,
+    132.278,
+    178.282,
+    214.19
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Forty-Admin Procurement Disaster",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Airport Terminal Zone Badges",
+      "start_sec": 43.842
+    },
+    {
+      "act_num": 3,
+      "label": "The Four-Role Matrix That Fits 90% of Internal Apps",
+      "start_sec": 87.072
+    },
+    {
+      "act_num": 4,
+      "label": "Default Deny Beats Default Allow",
+      "start_sec": 132.278
+    },
+    {
+      "act_num": 5,
+      "label": "Quarterly Access Reviews Keep Admins Rare",
+      "start_sec": 178.282
+    },
+    {
+      "act_num": 6,
+      "label": "Your RBAC Matrix Prompt",
+      "start_sec": 214.19
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "buyers",
+      "start": 0.35,
+      "end": 16.262,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "phished",
+      "start": 16.662,
+      "end": 29.502,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "boolean",
+      "start": 30.252,
+      "end": 43.092,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "picture",
+      "start": 43.842,
+      "end": 61.83,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "minimum",
+      "start": 62.58,
+      "end": 70.572,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "contained",
+      "start": 70.972,
+      "end": 85.972,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "thirty",
+      "start": 87.072,
+      "end": 97.608,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "crisp",
+      "start": 98.008,
+      "end": 121.072,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "separation",
+      "start": 121.822,
+      "end": 131.878,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "deny",
+      "start": 132.278,
+      "end": 145.142,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "forgets",
+      "start": 145.892,
+      "end": 156.884,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "plain",
+      "start": 157.284,
+      "end": 169.932,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "anyone",
+      "start": 170.682,
+      "end": 177.882,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "groups",
+      "start": 178.282,
+      "end": 192.106,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "minutes",
+      "start": 192.856,
+      "end": 202.96,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "break",
+      "start": 203.36,
+      "end": 213.44,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "matrix",
+      "start": 214.19,
+      "end": 232.058,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "offboarding",
+      "start": 233.158,
+      "end": 244.222,
+      "pause_after_ms": 400
+    }
+  ]
+}

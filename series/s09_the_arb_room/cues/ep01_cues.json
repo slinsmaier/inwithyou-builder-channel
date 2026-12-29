@@ -1,0 +1,321 @@
+{
+  "series_id": "s09",
+  "ep_num": "01",
+  "slug": "expense_app_infosec_grilling",
+  "title": "Pitching an AI-Built Expense Portal to InfoSec",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 521.788,
+  "act_starts": [
+    0.35,
+    65.11,
+    132.262,
+    199.996,
+    242.998,
+    287.296,
+    365.954,
+    460.686
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Begins: The Confident Five-Minute Demo",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Question 1: Offboarding & Token Storage",
+      "start_sec": 65.11
+    },
+    {
+      "act_num": 3,
+      "label": "Question 2 & 3: URL Tampering (IDOR) & Spending Caps",
+      "start_sec": 132.262
+    },
+    {
+      "act_num": 4,
+      "label": "Question 4: Double-Click Payouts & Race Conditions",
+      "start_sec": 199.996
+    },
+    {
+      "act_num": 5,
+      "label": "Question 5 & 6: Receipt Files & Audit Deletion",
+      "start_sec": 242.998
+    },
+    {
+      "act_num": 6,
+      "label": "Coaching Debrief: Fixing All Six in One Afternoon",
+      "start_sec": 287.296
+    },
+    {
+      "act_num": 7,
+      "label": "Pass Two: The Calm, Evidence-Backed Defense",
+      "start_sec": 365.954
+    },
+    {
+      "act_num": 8,
+      "label": "The Verdict & Your Pre-ARB Rehearsal Prompt",
+      "start_sec": 460.686
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 21.386,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "days",
+      "start": 22.136,
+      "end": 43.304,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "money",
+      "start": 43.704,
+      "end": 60.24,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "shoot",
+      "start": 60.99,
+      "end": 64.71,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "question",
+      "start": 65.11,
+      "end": 79.294,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "localstorage",
+      "start": 80.044,
+      "end": 92.956,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "immediate",
+      "start": 93.706,
+      "end": 115.018,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "ouch",
+      "start": 116.118,
+      "end": 131.862,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "receipt",
+      "start": 132.262,
+      "end": 147.91,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "list",
+      "start": 148.66,
+      "end": 155.14,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "five",
+      "start": 155.54,
+      "end": 173.348,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "honestly",
+      "start": 174.098,
+      "end": 184.682,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "idor",
+      "start": 185.432,
+      "end": 198.896,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "question",
+      "start": 199.996,
+      "end": 216.916,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "spinner",
+      "start": 217.666,
+      "end": 223.858,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "browser",
+      "start": 224.258,
+      "end": 241.898,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "receipts",
+      "start": 242.998,
+      "end": 259.102,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "uploads",
+      "start": 259.852,
+      "end": 266.86,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "local",
+      "start": 267.26,
+      "end": 286.196,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "brutal",
+      "start": 287.296,
+      "end": 302.224,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "afternoon",
+      "start": 302.624,
+      "end": 319.688,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "presigned",
+      "start": 320.438,
+      "end": 352.358,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "tuesday",
+      "start": 353.108,
+      "end": 365.204,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "thanks",
+      "start": 365.954,
+      "end": 377.546,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "revocation",
+      "start": 377.946,
+      "end": 404.826,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "restrict",
+      "start": 405.576,
+      "end": 430.272,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "quarter",
+      "start": 431.022,
+      "end": 448.506,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "managed",
+      "start": 449.606,
+      "end": 460.286,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "approved",
+      "start": 460.686,
+      "end": 470.358,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "notice",
+      "start": 471.108,
+      "end": 482.604,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "before",
+      "start": 483.004,
+      "end": 506.872,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "privacy",
+      "start": 507.972,
+      "end": 520.788,
+      "pause_after_ms": 400
+    }
+  ]
+}

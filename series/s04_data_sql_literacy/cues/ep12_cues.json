@@ -1,0 +1,157 @@
+{
+  "series_id": "s04",
+  "ep_num": "12",
+  "slug": "csv_imports_and_dirty_data",
+  "title": "Surviving Real Corporate Spreadsheets & Dirty CSV Uploads",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 246.72,
+  "act_starts": [
+    0.35,
+    50.586,
+    94.372,
+    139.826,
+    175.682,
+    202.728
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Half-Imported 5,000-Row Pricing CSV That Broke Production",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Six Horrors Hidden Inside Real Corporate Excel Files",
+      "start_sec": 50.586
+    },
+    {
+      "act_num": 3,
+      "label": "The Two-Phase Safe Importer: Dry-Run Preview Then Atomic Commit",
+      "start_sec": 94.372
+    },
+    {
+      "act_num": 4,
+      "label": "The Hidden Security Risk: CSV Formula Injection on Exports",
+      "start_sec": 139.826
+    },
+    {
+      "act_num": 5,
+      "label": "Give Users a Downloadable Template With Sample Rows",
+      "start_sec": 175.682
+    },
+    {
+      "act_num": 6,
+      "label": "Your Bulletproof CSV Importer Prompt",
+      "start_sec": 202.728
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "pricing",
+      "start": 0.35,
+      "end": 17.486,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "duplicate",
+      "start": 17.886,
+      "end": 36.846,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "quarantine",
+      "start": 37.596,
+      "end": 49.836,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "horrors",
+      "start": 50.586,
+      "end": 75.39,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "zeros",
+      "start": 76.14,
+      "end": 93.972,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "preview",
+      "start": 94.372,
+      "end": 121.828,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "commit",
+      "start": 122.578,
+      "end": 139.426,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "formula",
+      "start": 139.826,
+      "end": 166.118,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "review",
+      "start": 167.218,
+      "end": 175.282,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "dropzone",
+      "start": 175.682,
+      "end": 189.578,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "support",
+      "start": 189.978,
+      "end": 201.978,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "staging",
+      "start": 202.728,
+      "end": 229.428,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "vector",
+      "start": 230.528,
+      "end": 245.72,
+      "pause_after_ms": 400
+    }
+  ]
+}

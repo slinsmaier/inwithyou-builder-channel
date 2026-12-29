@@ -1,0 +1,165 @@
+{
+  "series_id": "s04",
+  "ep_num": "01",
+  "slug": "why_two_dashboards_disagree",
+  "title": "Why Two Executive Dashboards Never Show the Same Number",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 245.61,
+  "act_starts": [
+    0.35,
+    52.002,
+    105.624,
+    135.934,
+    173.9,
+    208.65
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Two Vice Presidents, One Database, Half a Million Apart",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Four Silent Causes of Metric Drift",
+      "start_sec": 52.002
+    },
+    {
+      "act_num": 3,
+      "label": "Why Every Internal App Becomes a Reporting Source in 30 Days",
+      "start_sec": 105.624
+    },
+    {
+      "act_num": 4,
+      "label": "The Four-Line Metric Card Before Any SQL Runs",
+      "start_sec": 135.934
+    },
+    {
+      "act_num": 5,
+      "label": "What You Will Master Across Series Four",
+      "start_sec": 173.9
+    },
+    {
+      "act_num": 6,
+      "label": "Your First Metric Audit Prompt",
+      "start_sec": 208.65
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "monday",
+      "start": 0.35,
+      "end": 20.102,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "broken",
+      "start": 20.502,
+      "end": 32.91,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "archive",
+      "start": 33.66,
+      "end": 51.252,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "culprits",
+      "start": 52.002,
+      "end": 75.726,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "three",
+      "start": 76.476,
+      "end": 85.788,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "freshness",
+      "start": 86.188,
+      "end": 104.524,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "chart",
+      "start": 105.624,
+      "end": 117.408,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "invents",
+      "start": 117.808,
+      "end": 135.184,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "card",
+      "start": 135.934,
+      "end": 160.678,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "tooltip",
+      "start": 161.428,
+      "end": 173.5,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "eighteen",
+      "start": 173.9,
+      "end": 197.036,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "audit",
+      "start": 197.786,
+      "end": 208.25,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "assumption",
+      "start": 208.65,
+      "end": 230.406,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "warehouse",
+      "start": 231.506,
+      "end": 244.61,
+      "pause_after_ms": 400
+    }
+  ]
+}

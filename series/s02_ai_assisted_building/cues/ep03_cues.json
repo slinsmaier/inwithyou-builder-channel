@@ -1,0 +1,221 @@
+{
+  "series_id": "s02",
+  "ep_num": "03",
+  "slug": "context_windows_and_amnesia",
+  "title": "Context Windows, Compaction & Agent Amnesia",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 258.328,
+  "act_starts": [
+    0.35,
+    43.386,
+    98.032,
+    142.32,
+    189.86,
+    229.696
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Hour-Three Security Disappearance",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Workbench Desk Surface Limit",
+      "start_sec": 43.386
+    },
+    {
+      "act_num": 3,
+      "label": "Signal vs. Noise on the Desk",
+      "start_sec": 98.032
+    },
+    {
+      "act_num": 4,
+      "label": "The Fresh-Thread Reset Habit",
+      "start_sec": 142.32
+    },
+    {
+      "act_num": 5,
+      "label": "When to Clear Mid-Task",
+      "start_sec": 189.86
+    },
+    {
+      "act_num": 6,
+      "label": "The Three-Rule Read-Back Prompt",
+      "start_sec": 229.696
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "marathon",
+      "start": 0.35,
+      "end": 14.438,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "vanished",
+      "start": 14.838,
+      "end": 26.046,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "memory",
+      "start": 26.796,
+      "end": 42.636,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "workbench",
+      "start": 43.386,
+      "end": 58.806,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "buried",
+      "start": 59.556,
+      "end": 71.292,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "compaction",
+      "start": 71.692,
+      "end": 87.892,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "summary",
+      "start": 88.992,
+      "end": 97.632,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "bigger",
+      "start": 98.032,
+      "end": 110.26,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "belongs",
+      "start": 111.01,
+      "end": 116.074,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "three",
+      "start": 116.474,
+      "end": 134.402,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "logs",
+      "start": 135.152,
+      "end": 141.92,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "scary",
+      "start": 142.32,
+      "end": 150.888,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "repository",
+      "start": 151.288,
+      "end": 163.864,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "handoff",
+      "start": 164.614,
+      "end": 180.382,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "faster",
+      "start": 181.132,
+      "end": 189.46,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "signals",
+      "start": 189.86,
+      "end": 195.356,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "twice",
+      "start": 195.756,
+      "end": 210.276,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "eyes",
+      "start": 211.026,
+      "end": 219.954,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "paste",
+      "start": 220.354,
+      "end": 228.946,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "summarize",
+      "start": 229.696,
+      "end": 244.876,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "wall",
+      "start": 245.976,
+      "end": 257.328,
+      "pause_after_ms": 400
+    }
+  ]
+}

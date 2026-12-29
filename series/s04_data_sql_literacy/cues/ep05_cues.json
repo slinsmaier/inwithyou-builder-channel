@@ -1,0 +1,173 @@
+{
+  "series_id": "s04",
+  "ep_num": "05",
+  "slug": "slowly_changing_dimensions_history",
+  "title": "Historical Snapshots: What Price Did We Quote in Q2?",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 245.65,
+  "act_starts": [
+    0.35,
+    45.834,
+    91.824,
+    135.806,
+    177.732,
+    210.034
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The October Price Hike That Rewrote Q1 Revenue",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Type 1 (Overwrite Typo) vs. Type 2 (Dated Archive History)",
+      "start_sec": 45.834
+    },
+    {
+      "act_num": 3,
+      "label": "The Easiest App Builder Rule: Freeze Prices on the Receipt",
+      "start_sec": 91.824
+    },
+    {
+      "act_num": 4,
+      "label": "How Type Two Effective Dates Actually Look in a Table",
+      "start_sec": 135.806
+    },
+    {
+      "act_num": 5,
+      "label": "The Five Fields You Must NEVER Overwrite Silently",
+      "start_sec": 177.732
+    },
+    {
+      "act_num": 6,
+      "label": "Your Historical Integrity Prompt",
+      "start_sec": 210.034
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "october",
+      "start": 0.35,
+      "end": 17.054,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "linked",
+      "start": 17.454,
+      "end": 30.27,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "fork",
+      "start": 31.02,
+      "end": 45.084,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "overwrite",
+      "start": 45.834,
+      "end": 62.022,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "dated",
+      "start": 62.772,
+      "end": 74.508,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "owned",
+      "start": 74.908,
+      "end": 90.724,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "operational",
+      "start": 91.824,
+      "end": 100.056,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "snapshot",
+      "start": 100.456,
+      "end": 128.368,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "paper",
+      "start": 129.118,
+      "end": 135.406,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "pro",
+      "start": 135.806,
+      "end": 144.614,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "null",
+      "start": 145.014,
+      "end": 176.982,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "watchlist",
+      "start": 177.732,
+      "end": 197.508,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "closed",
+      "start": 198.258,
+      "end": 209.634,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "rewrites",
+      "start": 210.034,
+      "end": 231.502,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "sixty",
+      "start": 232.602,
+      "end": 244.65,
+      "pause_after_ms": 400
+    }
+  ]
+}

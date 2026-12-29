@@ -28,11 +28,11 @@ ROOT = Path(__file__).resolve().parent.parent
 SERIES_DIR = ROOT / "series"
 BUILD_DIR = ROOT / "build"
 
-VOICE_CLARA = "en-US-AvaMultilingualNeural"
-VOICE_SAM = "en-US-BrianMultilingualNeural"
+VOICE_CLARA = "en-US-AriaNeural"
+VOICE_SAM = "en-US-GuyNeural"
 VOICE_FALLBACKS = {
-    VOICE_CLARA: [VOICE_CLARA, "en-US-AvaNeural", "en-US-EmmaMultilingualNeural"],
-    VOICE_SAM: [VOICE_SAM, "en-US-BrianNeural", "en-US-GuyNeural"],
+    VOICE_CLARA: [VOICE_CLARA, "en-US-JennyNeural"],
+    VOICE_SAM: [VOICE_SAM, "en-US-BrianNeural"],
 }
 
 ANGLE_TAG_RE = re.compile(r"<[^>]+>")
@@ -198,8 +198,8 @@ async def synthesize_episode(series_name: str, script_path: Path) -> dict:
 
         plan.append({"kind": "silence", "ms": 600, "wav": tmp_dir / "tail.wav", "meta": None})
 
-        # Synthesize speech segments gently (2-way avoids Edge TTS burst throttling)
-        sem = asyncio.Semaphore(2)
+        # Fast standard neural voices handle 4-way concurrency cleanly
+        sem = asyncio.Semaphore(4)
         tasks = [
             synth_segment_mp3(item["text"], item["voice"], item["mp3"], sem)
             for item in plan if item["kind"] == "speech"

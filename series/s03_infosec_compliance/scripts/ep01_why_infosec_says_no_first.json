@@ -1,0 +1,261 @@
+{
+  "series_id": "s03",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "ep_num": "01",
+  "slug": "why_infosec_says_no_first",
+  "format": "core_course",
+  "phase": "Phase 1 · Data Passports & Classification",
+  "title": "Why InfoSec Says No First (And How to Flip It)",
+  "youtube_title": "S03 Ep 01: Why Corporate InfoSec Says No First (And How to Flip It)",
+  "mental_model": "International Airport Customs & Cleared Checkpoints",
+  "accent": "brick",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Marketing director asks InfoSec on Thursday afternoon to rubber-stamp an AI-built customer analytics app launching Monday morning. Security immediately rejects the ticket, stalling the launch for six weeks, not because the app was malicious, but because nobody brought a basic customs declaration.",
+  "tags": [
+    "working with InfoSec",
+    "corporate security review tips",
+    "InfoSec for non engineers",
+    "enterprise AI governance",
+    "security intake checklist",
+    "SOC2 compliance basics",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S03 · EP 01",
+    "phase_tag": "DATA PASSPORTS & INFOSEC",
+    "headline": "Flip InfoSec to Yes",
+    "graphic_kicker": "CUSTOMS CHECKPOINT",
+    "graphic_big": "4 Qs",
+    "graphic_sub": "ANSWER BEFORE ASKING"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders treat InfoSec as a rubber stamp at the very end of a sprint and show up with zero data map, zero auth summary, and zero vendor list, forcing security engineers to block the release by default.",
+    "production_fix": "Treat InfoSec like Airport Customs: bring a clean one-page Data & Access Declaration two weeks before pilot launch answering four exact questions (what data enters, who can touch it, where it leaves, and how access dies).",
+    "prompt_to_probe_ai": "Draft a one-page InfoSec Pre-Review Declaration for this repository answering four questions: data classification tier, SSO and role boundaries, every external API or LLM vendor receiving data, and offboarding/audit log mechanics.",
+    "arb_infosec_question": "What data classification tier enters this tool, which external services receive it, and what is your blast radius if one employee account is compromised?",
+    "agent_rule": "Maintain a living SECURITY_SUMMARY.md file in every corporate repo documenting data classification tier, SSO/RBAC boundaries, third-party data flows, and audit retention before requesting InfoSec review."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Thursday Ticket That Froze Launch for Six Weeks",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Six Weeks Frozen Cold",
+        "stat": "6 WK",
+        "stat_label": "Delayed Over Missing Paperwork",
+        "sub": "FRIDAY TICKET · MONDAY LAUNCH",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "energetic, launching Series 03 with a familiar corporate clash",
+          "trigger_word": "thursday",
+          "pause_after_ms": 400,
+          "text": "Welcome to Series Three: Corporate InfoSec, Privacy, and Compliance. Picture a Marketing director who builds a slick internal campaign tool with an AI agent and files an InfoSec review ticket on Thursday afternoon for a Monday launch."
+        },
+        {
+          "speaker": "Sam",
+          "style": "dry, landing the instant rejection",
+          "trigger_word": "rejected",
+          "pause_after_ms": 750,
+          "text": "InfoSec rejected the ticket in twenty minutes and put the launch on hold for six weeks. Business teams walk away thinking security hates innovation. Why does InfoSec default to NO so fast?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, empathetic to both builders and CISOs",
+          "trigger_word": "risk",
+          "pause_after_ms": 750,
+          "text": "InfoSec does not hate speed. InfoSec hates invisible risk. When you drop a mystery app in their queue forty-eight hours before launch, saying NO is the only responsible answer until they know what data lives inside."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "International Airport Customs & Cleared Checkpoints",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Airport Customs Mental Model",
+        "left_tag": "NO PAPERWORK",
+        "left_text": "Mystery Bag · Secondary Hold",
+        "wall_text": "CUSTOMS",
+        "right_tag": "GLOBAL ENTRY",
+        "right_text": "Declared · Fast Lane",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, introducing Series 03's signature mental model",
+          "trigger_word": "customs",
+          "pause_after_ms": 750,
+          "text": "Across all twenty episodes of Series Three, hold onto one clear physical picture: International Airport Customs. <short pause> Every byte of company data carries a passport tier, crosses inspected borders, and passes cleared security checkpoints."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, seeing the Global Entry parallel immediately",
+          "trigger_word": "suitcase",
+          "pause_after_ms": 400,
+          "text": "Aha. Walk up to customs with an unlabeled locked suitcase saying trust me, my flight leaves in ten minutes, and officers pull you into a two-hour secondary search."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, landing the Global Entry flip",
+          "trigger_word": "declaration",
+          "pause_after_ms": 1100,
+          "text": "Walk up with a clean passport, a pre-filled customs declaration, and zero prohibited goods, and you breeze straight through the Global Entry lane in sixty seconds. Corporate InfoSec works the exact same way."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Four Questions Every Security Reviewer Asks First",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Customs Questions",
+        "rungs": [
+          "1. Data Enters?",
+          "2. Who Touches?",
+          "3. Where Leaves?",
+          "4. Access Dies?"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, asking for the exact declaration form",
+          "trigger_word": "four",
+          "pause_after_ms": 400,
+          "text": "What are the exact four questions inside an InfoSec Global Entry declaration?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "structured, ticking off questions one and two",
+          "trigger_word": "passport",
+          "pause_after_ms": 750,
+          "text": "Question one: what data enters, and what is its passport tier? Public brochures, internal ops metrics, customer PII, or regulated financial records? Question two: who logs in, and how are role boundaries enforced on the server?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "authoritative, landing questions three and four",
+          "trigger_word": "vendor",
+          "pause_after_ms": 750,
+          "text": "Question three: where does data leave the building? List every external API, cloud host, and AI model vendor receiving payloads. Question four: how fast does access die when an employee leaves, and where are audit logs stored?"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Late Surprise vs. Early Partnership",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Engage Early, Ship Fast",
+        "bad_tag": "SURPRISE TICKET",
+        "bad_text": "Ask 2 Days Pre-Launch",
+        "bad_meta": "6-WEEK FREEZE",
+        "good_tag": "DAY-1 BRIEF",
+        "good_text": "Share 1-Page Spec Early",
+        "good_meta": "48-HOUR SIGN-OFF",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "curious, asking when to loop InfoSec in",
+          "trigger_word": "sweet",
+          "pause_after_ms": 400,
+          "text": "When is the sweet spot to share that one-page declaration without getting bogged down in meetings before I even know if the tool is useful?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, giving the pragmatic corporate rule",
+          "trigger_word": "real",
+          "pause_after_ms": 750,
+          "text": "Prototype freely with fake synthetic data on your own. The exact day you plan to connect a single real employee record, real customer email, or real company API, send your one-page declaration to InfoSec before wiring production credentials."
+        },
+        {
+          "speaker": "Sam",
+          "style": "nodding, appreciating how cleanly that separates play from prod",
+          "trigger_word": "security",
+          "pause_after_ms": 400,
+          "text": "Security teams are shocked in the best way when a non-technical builder shows up early with a one-page data map. They stop playing traffic cop and start helping you pick pre-approved building blocks."
+        },
+        {
+          "speaker": "Clara",
+          "style": "practical, noting how fast InfoSec loves clear architecture links",
+          "trigger_word": "link",
+          "pause_after_ms": 750,
+          "text": "Include a direct link to your repository's SECURITY_SUMMARY.md and passing test log right at the top of your intake ticket. Reviewers read clear tables in two minutes instead of chasing answers over five meetings."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The Pre-Approved Shortcut: Use Company Rails",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Ride Pre-Cleared Rails",
+        "nodes": [
+          "Corp SSO",
+          "Approved DB",
+          "Approved AI",
+          "Fast Sign-Off"
+        ],
+        "highlight_index": 3,
+        "sub": "ZERO NEW VENDOR REVIEWS",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp, revealing the biggest time-saver in large enterprises",
+          "trigger_word": "rails",
+          "pause_after_ms": 750,
+          "text": "Want to cut an eight-week review down to forty-eight hours? Ride your company's already-approved rails. Use corporate Okta or Entra SSO, your company's approved cloud database, and your company's contracted zero-data-retention AI endpoint."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting to vendor review friction",
+          "trigger_word": "contract",
+          "pause_after_ms": 400,
+          "text": "Every shiny new startup SaaS tool you introduce triggers a six-week Legal and Third-Party Risk contract review. Sticking to cleared rails skips that queue entirely."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your InfoSec Declaration Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Draft Your Declaration",
+        "slip_title": "SECURITY_SUMMARY.MD",
+        "lines": [
+          "Document 4 customs items:",
+          "Data tier · Auth & roles",
+          "Outbound APIs · Offboarding."
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "prompt",
+          "pause_after_ms": 1100,
+          "text": "Drop this prompt into your repository before filing any corporate security ticket. <short pause> Draft a crisp one-page SECURITY_SUMMARY.md covering our data classification tier, SSO and role boundaries, every external vendor or LLM API receiving data, and how access revokes on offboarding."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, teeing up Episode 02",
+          "trigger_word": "bring",
+          "pause_after_ms": 400,
+          "text": "Bring the customs form and walk right through Global Entry. Next in Episode Two, we decode the four corporate data classification tiers so you immediately know which passport every column wears."
+        }
+      ]
+    }
+  ]
+}

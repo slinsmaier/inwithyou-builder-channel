@@ -1,0 +1,197 @@
+{
+  "series_id": "s02",
+  "ep_num": "17",
+  "slug": "managing_multi_agent_workflows",
+  "title": "Parallel Agents Without Merge Chaos",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 237.566,
+  "act_starts": [
+    0.35,
+    43.362,
+    81.072,
+    121.766,
+    174.994,
+    208.094
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Three-Agent Traffic Jam",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Separate Crews, Separate Floors",
+      "start_sec": 43.362
+    },
+    {
+      "act_num": 3,
+      "label": "Best Tasks to Run in Parallel vs. Strictly Sequential",
+      "start_sec": 81.072
+    },
+    {
+      "act_num": 4,
+      "label": "Lock Shared Contracts First, Merge One by One",
+      "start_sec": 121.766
+    },
+    {
+      "act_num": 5,
+      "label": "The Read-Only Verifier Superpower",
+      "start_sec": 174.994
+    },
+    {
+      "act_num": 6,
+      "label": "Your Parallel Lane-Check Prompt",
+      "start_sec": 208.094
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "three",
+      "start": 0.35,
+      "end": 14.678,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "overwrote",
+      "start": 15.078,
+      "end": 29.046,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "parallel",
+      "start": 29.796,
+      "end": 42.612,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "picture",
+      "start": 43.362,
+      "end": 58.038,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "software",
+      "start": 58.788,
+      "end": 64.644,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "overlap",
+      "start": 65.044,
+      "end": 79.972,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "pairs",
+      "start": 81.072,
+      "end": 87.624,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "agent",
+      "start": 88.024,
+      "end": 110.416,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "human",
+      "start": 111.166,
+      "end": 121.366,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "spine",
+      "start": 121.766,
+      "end": 142.646,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "two",
+      "start": 143.396,
+      "end": 154.052,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "worktrees",
+      "start": 154.452,
+      "end": 161.388,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "folder",
+      "start": 161.788,
+      "end": 174.244,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "verifier",
+      "start": 174.994,
+      "end": 191.434,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "merge",
+      "start": 192.184,
+      "end": 199.12,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "steady",
+      "start": 199.52,
+      "end": 207.344,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "disjoint",
+      "start": 208.094,
+      "end": 223.994,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "separate",
+      "start": 225.094,
+      "end": 236.566,
+      "pause_after_ms": 400
+    }
+  ]
+}

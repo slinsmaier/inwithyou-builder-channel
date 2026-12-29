@@ -1,0 +1,268 @@
+{
+  "series_id": "s03",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "ep_num": "03",
+  "slug": "pii_phi_pci_plain_english",
+  "format": "core_course",
+  "phase": "Phase 1 · Data Passports & Classification",
+  "title": "PII, PHI & PCI Without Legal Jargon",
+  "youtube_title": "S03 Ep 03: PII, PHI & PCI Explained in Plain English | InfoSec",
+  "mental_model": "Three Special Diplomatic Seals",
+  "accent": "brick",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Customer Success lead builds an AI support triage helper that reads customer tickets and logs full payloads for debugging. Because three tickets contained customer credit card numbers and one mentioned a medical accommodation, the plain log file suddenly triggered both PCI and PHI incident rules.",
+  "tags": [
+    "PII PHI PCI explained",
+    "data privacy for non engineers",
+    "PCI DSS plain english",
+    "HIPAA PHI basics",
+    "corporate compliance AI apps",
+    "PII redaction logging",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S03 · EP 03",
+    "phase_tag": "DATA PASSPORTS & INFOSEC",
+    "headline": "PII, PHI & PCI",
+    "graphic_kicker": "THREE SPECIAL SEALS",
+    "graphic_big": "3",
+    "graphic_sub": "RULES THAT STOP FINES"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "AI-generated apps dump raw user payloads into debug logs, store credit card digits locally instead of delegating to a payment processor, and treat indirect identifiers (IP + zip + job title) as non-PII.",
+    "production_fix": "Know the exact trigger for all three seals: minimize and scrub PII from logs, never touch raw PCI card numbers (use hosted Stripe/Adyen iframes), and isolate any health-linked PHI into dedicated approved vaults.",
+    "prompt_to_probe_ai": "Audit our schemas, logs, and API handlers for PII, PHI, and PCI exposure. Ensure zero raw payment card data touches our server, scrub emails/names from application logs, and list every table holding personal identifiers.",
+    "arb_infosec_question": "Does your system store or log any direct or indirect PII, health information, or payment card numbers, and how do you keep raw card data completely out of scope?",
+    "agent_rule": "Never log raw PII payloads, never accept or store raw payment card numbers on application servers (delegate strictly to PCI-certified hosted elements), and explicitly document every personal-data column."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Innocent Debug Log That Triggered Two Audits",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "One Log, Two Breaches",
+        "stat": "2×",
+        "stat_label": "PCI + Privacy Incident Fired",
+        "sub": "RAW TICKETS IN DEBUG LOGS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "candid, telling a super common support-tool trap",
+          "trigger_word": "tickets",
+          "pause_after_ms": 400,
+          "text": "A Customer Success lead built an AI support ticket sorter that logged the full text of every incoming email so her team could debug misclassified tickets. Seemed totally harmless."
+        },
+        {
+          "speaker": "Sam",
+          "style": "wry, revealing what customers actually type into support boxes",
+          "trigger_word": "credit",
+          "pause_after_ms": 750,
+          "text": "On week two, a frustrated customer typed their sixteen-digit credit card number straight into a ticket, and another mentioned a hospital stay for a refund request. Suddenly a casual log file triggered both PCI and health privacy incident rules."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, clear, demystifying the three scary acronyms",
+          "trigger_word": "seals",
+          "pause_after_ms": 750,
+          "text": "Three acronyms freeze non-technical builders inside corporate reviews: PII, PHI, and PCI. Think of them as three special diplomatic seals at Airport Customs, each carrying its own strict legal border."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "PII: Direct AND Indirect Personal Clues",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Direct & Indirect PII",
+        "left_tag": "DIRECT PII",
+        "left_text": "Name · Email · Phone",
+        "wall_text": "LINKABLE",
+        "right_tag": "INDIRECT PII",
+        "right_text": "IP + Zip + Role + Device",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, defining PII clearly without legal fog",
+          "trigger_word": "identify",
+          "pause_after_ms": 750,
+          "text": "Seal one: PII, Personally Identifiable Information. That is any piece of data that can identify a specific human being, either directly or when combined with two other clues. <short pause> Direct PII is obvious: full name, email, phone number, home address, or government ID."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, asking about the sneaky indirect trap",
+          "trigger_word": "indirect",
+          "pause_after_ms": 400,
+          "text": "What catches builders off guard on indirect PII?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, giving an unforgettable concrete example",
+          "trigger_word": "delete",
+          "pause_after_ms": 1100,
+          "text": "Even if you delete someone's name, combining their office city, hire date, and job title uniquely identifies the exact person in a two-hundred-person company. Under GDPR, IP addresses and browser cookie IDs count as personal data too."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "PHI & PCI: The Two High-Voltage Fences",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "PHI vs. PCI Boundaries",
+        "bad_tag": "PHI · HEALTH",
+        "bad_text": "Medical + Identity",
+        "bad_meta": "SPECIAL VAULT",
+        "good_tag": "PCI · CARDS",
+        "good_text": "Zero Card Digits",
+        "good_meta": "HOSTED STRIPE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "measured, explaining PHI cleanly",
+          "trigger_word": "health",
+          "pause_after_ms": 750,
+          "text": "Seal two: PHI, Protected Health Information. Anytime a person's identity connects to a medical diagnosis, prescription, disability leave, or insurance claim, health privacy rules like HIPAA kick in. Keep health data completely out of general internal apps unless IT provides a certified health enclave."
+        },
+        {
+          "speaker": "Sam",
+          "style": "emphatic, jumping onto PCI",
+          "trigger_word": "three",
+          "pause_after_ms": 400,
+          "text": "And Seal three: PCI, Payment Card Industry rules. What is the single golden rule for every corporate builder touching payments?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "firm, crystal clear",
+          "trigger_word": "touch",
+          "pause_after_ms": 750,
+          "text": "Never let a raw credit card number touch your server, your database, or your logs for even one millisecond. Use a certified payment processor's hosted form like Stripe or Adyen so card digits flow straight from the user's browser to them, returning only a harmless token."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Where PII Quietly Leaks Inside AI-Built Apps",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Silent PII Leaks",
+        "rungs": [
+          "1. Raw Debug Logs",
+          "2. LLM Prompts",
+          "3. URLs & Trackers",
+          "4. CSV Downloads"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, pointing out where builders accidentally spill PII",
+          "trigger_word": "spill",
+          "pause_after_ms": 400,
+          "text": "Even when my database is locked down tight, where does PII quietly spill sideways inside AI-built tools?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, ticking off the four hidden pipes",
+          "trigger_word": "urls",
+          "pause_after_ms": 750,
+          "text": "Four leaky pipes. First, raw server console logs dumping full request JSON. Second, sending customer names or emails inside prompts to unapproved AI APIs. Third, putting emails inside page URLs that land in browser history and analytics. Fourth, unencrypted CSV downloads sitting on laptops."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting straight to a tiny effortless fix",
+          "trigger_word": "logging",
+          "pause_after_ms": 400,
+          "text": "Logging user ID 4821 instead of Jane Smith's email gives engineers the exact same debugging trail with zero PII sitting in log storage."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, reminding builders about browser analytics scripts too",
+          "trigger_word": "analytics",
+          "pause_after_ms": 750,
+          "text": "Also check session replay and analytics tools before enabling them on internal HR or finance pages. Recording screen inputs can silently capture confidential employee data unless masked."
+        },
+        {
+          "speaker": "Sam",
+          "style": "nodding, underlining the clean habit",
+          "trigger_word": "session",
+          "pause_after_ms": 400,
+          "text": "Turn off session replay on sensitive forms and stick to clean server-side error metrics with opaque user IDs."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Scrub Before You Log or Prompt",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Redaction At The Door",
+        "nodes": [
+          "User Input",
+          "PII Scrubber",
+          "Safe Logs",
+          "Safe LLM"
+        ],
+        "highlight_index": 1,
+        "sub": "LOG OPAQUE IDS ONLY",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "authoritative, giving the architectural pattern",
+          "trigger_word": "deterministic",
+          "pause_after_ms": 750,
+          "text": "Put a deterministic redaction filter right at the customs door. Before writing any log line or sending support text to an LLM, strip credit card patterns, SSN patterns, emails, and phone numbers automatically."
+        },
+        {
+          "speaker": "Sam",
+          "style": "appreciative, tying back to the opening story",
+          "trigger_word": "lines",
+          "pause_after_ms": 400,
+          "text": "Ten lines of redaction middleware would have turned our Customer Success team's two-audit compliance fire into a complete non-event."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your PII/PHI/PCI Scope Check Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Keep Regulated Data Out",
+        "slip_title": "PRIVACY CHECK",
+        "lines": [
+          "Audit PII, PHI, PCI.",
+          "Zero raw card digits.",
+          "Log opaque IDs only."
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "opaque",
+          "pause_after_ms": 1100,
+          "text": "Run this audit before pushing any app to staging. <short pause> Inspect every table, URL parameter, log statement, and LLM prompt for PII, PHI, and PCI exposure. Verify zero card numbers touch our server and replace logged personal fields with opaque internal IDs."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 04",
+          "trigger_word": "shadow",
+          "pause_after_ms": 400,
+          "text": "Three seals mastered without a law degree. Next in Episode Four, we spotlight the number-one worry sitting on every CISO's desk this year: Shadow AI and where company data quietly leaks."
+        }
+      ]
+    }
+  ]
+}

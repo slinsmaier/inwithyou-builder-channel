@@ -1,0 +1,189 @@
+{
+  "series_id": "s03",
+  "ep_num": "15",
+  "slug": "ai_model_zero_data_retention",
+  "title": "Enterprise AI Contracts: Zero Data Retention & Training Opt-Outs",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 239.854,
+  "act_starts": [
+    0.35,
+    41.682,
+    85.032,
+    111.19,
+    165.498,
+    205.798
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Paid API Key That Still Cached Prompts for 30 Days",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Shred-On-Read Diplomatic Pouch",
+      "start_sec": 41.682
+    },
+    {
+      "act_num": 3,
+      "label": "How Big Companies Get ZDR Fast: Cloud Model Hosting",
+      "start_sec": 85.032
+    },
+    {
+      "act_num": 4,
+      "label": "Watch Regional Residency & Stateful API Features",
+      "start_sec": 111.19
+    },
+    {
+      "act_num": 5,
+      "label": "When Is Standard 30-Day API Fine vs. Strict ZDR Mandatory?",
+      "start_sec": 165.498
+    },
+    {
+      "act_num": 6,
+      "label": "Your Enterprise AI Endpoint Audit Prompt",
+      "start_sec": 205.798
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "paid",
+      "start": 0.35,
+      "end": 14.27,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "thirty",
+      "start": 14.67,
+      "end": 31.278,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "different",
+      "start": 32.028,
+      "end": 40.932,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "picture",
+      "start": 41.682,
+      "end": 55.926,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "drawer",
+      "start": 56.676,
+      "end": 66.732,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "shred",
+      "start": 67.132,
+      "end": 83.932,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "negotiate",
+      "start": 85.032,
+      "end": 91.608,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "bedrock",
+      "start": 92.008,
+      "end": 110.44,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "stateful",
+      "start": 111.19,
+      "end": 133.054,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "stateless",
+      "start": 133.804,
+      "end": 144.532,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "double",
+      "start": 144.932,
+      "end": 157.028,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "right",
+      "start": 157.778,
+      "end": 165.098,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "public",
+      "start": 165.498,
+      "end": 173.778,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "confidential",
+      "start": 174.178,
+      "end": 193.162,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "screenshot",
+      "start": 193.912,
+      "end": 205.048,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "pin",
+      "start": 205.798,
+      "end": 223.834,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "threat",
+      "start": 224.934,
+      "end": 238.854,
+      "pause_after_ms": 400
+    }
+  ]
+}

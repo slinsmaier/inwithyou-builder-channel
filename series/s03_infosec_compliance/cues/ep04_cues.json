@@ -1,0 +1,197 @@
+{
+  "series_id": "s03",
+  "ep_num": "04",
+  "slug": "shadow_ai_and_data_leak_paths",
+  "title": "Shadow AI: Where Company Data Quietly Leaks",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 254.846,
+  "act_starts": [
+    0.35,
+    47.802,
+    95.16,
+    126.334,
+    184.162,
+    220.358
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Sunday Night Pricing Upload",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Unmarked Courier Vans at the Loading Dock",
+      "start_sec": 47.802
+    },
+    {
+      "act_num": 3,
+      "label": "The Four Quiet Leak Paths Nobody Thinks About",
+      "start_sec": 95.16
+    },
+    {
+      "act_num": 4,
+      "label": "How to Build Fast Without Ever Triggering Shadow AI",
+      "start_sec": 126.334
+    },
+    {
+      "act_num": 5,
+      "label": "Audit Every Outbound Domain in Your App",
+      "start_sec": 184.162
+    },
+    {
+      "act_num": 6,
+      "label": "Your Outbound-Domain Audit Prompt",
+      "start_sec": 220.358
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "sunday",
+      "start": 0.35,
+      "end": 15.758,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "breach",
+      "start": 16.158,
+      "end": 33.486,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "because",
+      "start": 34.236,
+      "end": 47.052,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "picture",
+      "start": 47.802,
+      "end": 61.902,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "unmarked",
+      "start": 62.652,
+      "end": 74.028,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "same",
+      "start": 74.428,
+      "end": 94.06,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 95.16,
+      "end": 100.416,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "personal",
+      "start": 100.816,
+      "end": 125.584,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "genuinely",
+      "start": 126.334,
+      "end": 135.574,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "synthetic",
+      "start": 135.974,
+      "end": 153.398,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "swap",
+      "start": 154.148,
+      "end": 163.82,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "profile",
+      "start": 164.22,
+      "end": 176.964,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "minutes",
+      "start": 177.714,
+      "end": 183.762,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "watch",
+      "start": 184.162,
+      "end": 198.706,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "thirty",
+      "start": 199.456,
+      "end": 208.216,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "allowlist",
+      "start": 208.616,
+      "end": 219.608,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "destination",
+      "start": 220.358,
+      "end": 240.29,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "cheapest",
+      "start": 241.39,
+      "end": 253.846,
+      "pause_after_ms": 400
+    }
+  ]
+}

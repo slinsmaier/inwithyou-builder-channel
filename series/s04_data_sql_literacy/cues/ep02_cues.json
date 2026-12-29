@@ -1,0 +1,173 @@
+{
+  "series_id": "s04",
+  "ep_num": "02",
+  "slug": "oltp_vs_warehouse_plain_english",
+  "title": "Operational Databases (OLTP) vs. Data Warehouses (OLAP)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 250.042,
+  "act_starts": [
+    0.35,
+    42.186,
+    100.392,
+    142.334,
+    184.38,
+    214.018
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The One Tableau Refresh That Froze Three Hundred Staff",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Live Intake Counter vs. National Archive Reading Room",
+      "start_sec": 42.186
+    },
+    {
+      "act_num": 3,
+      "label": "Row Storage vs. Column Storage in Ten Seconds",
+      "start_sec": 100.392
+    },
+    {
+      "act_num": 4,
+      "label": "The Three-Step Analytics Ladder for Internal App Builders",
+      "start_sec": 142.334
+    },
+    {
+      "act_num": 5,
+      "label": "Design Your Operational Tables So Warehouse Sync Is Effortless",
+      "start_sec": 184.38
+    },
+    {
+      "act_num": 6,
+      "label": "Your OLTP Protection Prompt",
+      "start_sec": 214.018
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "tableau",
+      "start": 0.35,
+      "end": 14.774,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "freezes",
+      "start": 15.174,
+      "end": 27.942,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "buildings",
+      "start": 28.692,
+      "end": 41.436,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "intake",
+      "start": 42.186,
+      "end": 64.758,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "archive",
+      "start": 65.508,
+      "end": 80.796,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "snowflake",
+      "start": 81.196,
+      "end": 99.292,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "bigquery",
+      "start": 100.392,
+      "end": 107.472,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "column",
+      "start": 107.872,
+      "end": 132.376,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "checkout",
+      "start": 133.126,
+      "end": 141.934,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "pipeline",
+      "start": 142.334,
+      "end": 149.558,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "replica",
+      "start": 149.958,
+      "end": 183.63,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "updated",
+      "start": 184.38,
+      "end": 203.436,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "fivetran",
+      "start": 204.186,
+      "end": 213.618,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "timeouts",
+      "start": 214.018,
+      "end": 236.326,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "grain",
+      "start": 237.426,
+      "end": 249.042,
+      "pause_after_ms": 400
+    }
+  ]
+}

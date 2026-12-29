@@ -1,0 +1,165 @@
+{
+  "series_id": "s04",
+  "ep_num": "11",
+  "slug": "etl_vs_elt_and_sync_cadence",
+  "title": "ETL, ELT & Why Yesterday's Warehouse Is Always Lagging",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 237.93,
+  "act_starts": [
+    0.35,
+    44.61,
+    96.984,
+    131.542,
+    168.164,
+    197.562
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 9:15 AM Deal Missing From the 9:16 AM Dashboard",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "ETL vs. ELT in Twenty Seconds (Why Modern Teams Flipped the Order)",
+      "start_sec": 44.61
+    },
+    {
+      "act_num": 3,
+      "label": "Picking Your Sync Cadence Without Burning Cloud Budgets",
+      "start_sec": 96.984
+    },
+    {
+      "act_num": 4,
+      "label": "Incremental Syncs vs. Full Table Reloads",
+      "start_sec": 131.542
+    },
+    {
+      "act_num": 5,
+      "label": "The One UI Badge That Stops 90% of 'Is It Broken?' Slacks",
+      "start_sec": 168.164
+    },
+    {
+      "act_num": 6,
+      "label": "Your Sync Architecture Prompt",
+      "start_sec": 197.562
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "slack",
+      "start": 0.35,
+      "end": 19.406,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "lagging",
+      "start": 19.806,
+      "end": 31.59,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "truck",
+      "start": 32.34,
+      "end": 43.86,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "three",
+      "start": 44.61,
+      "end": 65.886,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "raw",
+      "start": 66.636,
+      "end": 79.956,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "replay",
+      "start": 80.356,
+      "end": 95.884,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "real",
+      "start": 96.984,
+      "end": 105.552,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "decision",
+      "start": 105.952,
+      "end": 130.792,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "cursor",
+      "start": 131.542,
+      "end": 151.918,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "deletes",
+      "start": 152.668,
+      "end": 167.764,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "panicked",
+      "start": 168.164,
+      "end": 177.908,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "freshness",
+      "start": 178.308,
+      "end": 196.812,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "cadence",
+      "start": 197.562,
+      "end": 220.086,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "spreadsheets",
+      "start": 221.186,
+      "end": 236.93,
+      "pause_after_ms": 400
+    }
+  ]
+}

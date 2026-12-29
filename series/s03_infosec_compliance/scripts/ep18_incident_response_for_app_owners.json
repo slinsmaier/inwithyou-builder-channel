@@ -1,0 +1,258 @@
+{
+  "series_id": "s03",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "ep_num": "18",
+  "slug": "incident_response_for_app_owners",
+  "format": "core_course",
+  "phase": "Phase 4 · Threat Modeling & Incident Readiness",
+  "title": "What to Do in the First 30 Minutes of a Security Incident",
+  "youtube_title": "S03 Ep 18: First 30 Minutes of a Security Incident Playbook | InfoSec",
+  "mental_model": "Airport Fire Pull-Station & Preserve the Scene",
+  "accent": "brick",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "An Operations app owner notices weird unauthorized CSV downloads in her dashboard at 4 PM on Friday. Panicking, she tries to quietly fix the bug and wipe the server logs before telling InfoSec, destroying the forensic trail Security needed to determine whether customer data leaked.",
+  "tags": [
+    "security incident response non engineers",
+    "first 30 minutes breach playbook",
+    "preserve forensic logs",
+    "corporate InfoSec escalation",
+    "GDPR 72 hour breach notice",
+    "app owner incident checklist",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S03 · EP 18",
+    "phase_tag": "THREAT MODEL & INCIDENTS",
+    "headline": "First 30 Minutes",
+    "graphic_kicker": "INCIDENT PLAYBOOK",
+    "graphic_big": "30m",
+    "graphic_sub": "CONTAIN · PRESERVE · PAGE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Panicked app owners try to quietly debug and clean up a suspected leak alone for hours, accidentally destroying audit logs and burning legal breach-notification clocks (like GDPR's 72-hour rule).",
+    "production_fix": "Follow the calm 30-Minute Playbook: (1) Pull the InfoSec fire alarm immediately (zero shame, zero delay), (2) Contain active bleeding (revoke keys / pause public route / kill sessions), (3) Preserve every log untouched for forensics, (4) Keep comms strictly inside the incident channel.",
+    "prompt_to_probe_ai": "Write a crisp 1-page INCIDENT_RUNBOOK.md for this app showing exact one-click steps to pause traffic, revoke API keys, rotate database passwords, export immutable audit logs, and page corporate InfoSec.",
+    "arb_infosec_question": "If you spot suspicious data access in this tool at 4 PM Friday, who do you page, how do you cut off bleeding in two minutes, and where are the preserved logs?",
+    "agent_rule": "Include a 1-page INCIDENT_RUNBOOK.md in every production repo documenting emergency kill switches, key rotation paths, preserved log locations, and corporate InfoSec escalation contacts."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Quiet Cleanup That Destroyed Forensic Proof",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Never Cover Up Quietly",
+        "stat": "72h",
+        "stat_label": "Legal Breach Clock Starts Fast",
+        "sub": "WIPED LOGS = WORST OUTCOME",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "serious, telling a deeply human panic mistake",
+          "trigger_word": "friday",
+          "pause_after_ms": 400,
+          "text": "Picture four PM on a Friday. An internal app owner spots fifty strange bulk CSV downloads from an employee account who is currently on vacation in Italy. Her stomach drops."
+        },
+        {
+          "speaker": "Sam",
+          "style": "empathetic, showing what panic makes people do",
+          "trigger_word": "quietly",
+          "pause_after_ms": 750,
+          "text": "Afraid of getting in trouble, she spends three hours trying to fix the route quietly, restarts the containers, and clears the error logs before finally messaging Security. Why is trying to hide and clean up alone the worst possible move?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, steady, reassuring yet firm",
+          "trigger_word": "forensic",
+          "pause_after_ms": 750,
+          "text": "Because Security teams NEVER fire someone for pulling the fire alarm fast. They get deeply worried when forensic logs vanish. Without logs proving what actually leaked, Legal must assume the worst and notify every customer under GDPR's seventy-two-hour clock."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Airport Fire Pull-Station & Preserve the Scene",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "First 30-Min Playbook",
+        "nodes": [
+          "Page InfoSec",
+          "Contain Bleed",
+          "Freeze Logs",
+          "Private Channel"
+        ],
+        "highlight_index": 0,
+        "sub": "CALM · FAST · TRANSPARENT",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the airport emergency protocol",
+          "trigger_word": "alarm",
+          "pause_after_ms": 750,
+          "text": "At an airport, if you smell smoke near a baggage chute, you do not grab a mop and hide the soot. <short pause> You pull the red alarm in ten seconds, close the fire door to contain the spread, and step back so investigators see the intact scene."
+        },
+        {
+          "speaker": "Sam",
+          "style": "crisp, walking step by step through the four moves",
+          "trigger_word": "order",
+          "pause_after_ms": 400,
+          "text": "Walk me through the exact four moves in order during minutes zero to thirty."
+        },
+        {
+          "speaker": "Clara",
+          "style": "measured, calm commander tone",
+          "trigger_word": "contain",
+          "pause_after_ms": 1100,
+          "text": "Minute one: page corporate InfoSec or your security-incident Slack alias immediately with plain facts, zero speculation. Minute five: contain active bleeding with InfoSec's okay. Disable the compromised account, revoke a leaked API key, or flip into maintenance mode. Minute ten: preserve every database audit log, cloud access log, and screenshot untouched."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Three Things NEVER to Do During an Active Incident",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Do vs Never Do",
+        "bad_tag": "NEVER DO",
+        "bad_text": "Wipe Logs",
+        "bad_meta": "DESTROYS PROOF",
+        "good_tag": "ALWAYS DO",
+        "good_text": "Page Fast",
+        "good_meta": "KEEPS FACTS",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "curious, asking about communication traps",
+          "trigger_word": "communication",
+          "pause_after_ms": 400,
+          "text": "What communication mistake catches business leaders off guard during an incident?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "firm, clear legal hygiene",
+          "trigger_word": "guesses",
+          "pause_after_ms": 750,
+          "text": "Three strict nevers. Never post guesses like 'I think we got hacked badly' inside wide public Slack channels. Keep all facts inside the private Legal-and-InfoSec incident channel. Never delete logs or force-push Git history, and never email external customers before Legal approves the exact notice."
+        },
+        {
+          "speaker": "Sam",
+          "style": "nodding, realizing why public Slack guesses create legal risk",
+          "trigger_word": "discovery",
+          "pause_after_ms": 400,
+          "text": "Right: speculative Slack messages can be pulled into legal discovery years later. Sticking to timestamped, verified facts inside the private incident channel protects the company, your customers, and your own team."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Build Your Emergency Kill Switches Before Launch Day",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Three Pre-Built Switches",
+        "rungs": [
+          "1. Maintenance Mode Toggle",
+          "2. Instant Session Revoke",
+          "3. Fast Secret Rotation Path"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, connecting preparedness to calm speed",
+          "trigger_word": "valves",
+          "pause_after_ms": 400,
+          "text": "It is way easier to stay calm at four PM Friday when you already know where the shutoff valves live."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, naming the three simple shutoff valves",
+          "trigger_word": "runbook",
+          "pause_after_ms": 750,
+          "text": "Wire three shutoff valves into your one-page INCIDENT_RUNBOOK.md before launch. Document how to flip your app into read-only maintenance mode in thirty seconds. Include how to force-expire active user sessions and exact links to rotate your cloud API keys."
+        },
+        {
+          "speaker": "Sam",
+          "style": "practical, emphasizing keeping the runbook accessible",
+          "trigger_word": "bookmark",
+          "pause_after_ms": 400,
+          "text": "Bookmark that single page right beside your dashboard URL so you never hunt through old Slack threads while your pulse is racing."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Blameless Postmortems Turn Scares Into Stronger Steel",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Fix Systems, Not People",
+        "stamp": "BLAMELESS",
+        "tone": "pass",
+        "sub": "ADD GUARDRAIL + TEST",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, ending on healthy engineering culture",
+          "trigger_word": "postmortem",
+          "pause_after_ms": 750,
+          "text": "Once InfoSec closes the incident, write a crisp one-page blameless postmortem. Record the exact timeline, root cause, what worked, and two permanent guardrails added to code and AGENTS.md so that leak can never repeat."
+        },
+        {
+          "speaker": "Sam",
+          "style": "reassured, noting how CISOs actually reward early reporters",
+          "trigger_word": "credibility",
+          "pause_after_ms": 400,
+          "text": "Inside mature organizations, raising your hand in minute five with preserved logs and a ready kill switch earns massive executive credibility."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, sealing the lesson",
+          "trigger_word": "systems",
+          "pause_after_ms": 750,
+          "text": "Strong teams never punish fast reporting. They fix the underlying systems and automated tests so the next app owner stays even safer. Calm transparency beats silent panic every single time."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Incident Runbook Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Write Your 1-Page Runbook",
+        "slip_title": "INCIDENT_RUNBOOK.MD",
+        "lines": [
+          "Document 3 shutoff valves:",
+          "Maintenance · Revoke · Rotate",
+          "+ InfoSec page & log links."
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "runbook",
+          "pause_after_ms": 1100,
+          "text": "Add this file to every production repo today. <short pause> Generate a crisp one-page INCIDENT_RUNBOOK.md showing exact steps to pause traffic, revoke active sessions, rotate all external API keys, locate preserved audit logs, and contact corporate InfoSec."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 19",
+          "trigger_word": "fifteen",
+          "pause_after_ms": 400,
+          "text": "Stay calm, pull the alarm early, preserve the scene. Next in Episode Nineteen, we walk straight through the fifteen classic InfoSec intake questionnaire items so you answer every single one effortlessly."
+        }
+      ]
+    }
+  ]
+}

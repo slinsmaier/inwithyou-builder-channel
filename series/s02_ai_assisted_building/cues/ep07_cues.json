@@ -1,0 +1,205 @@
+{
+  "series_id": "s02",
+  "ep_num": "07",
+  "slug": "data_first_not_ui_first",
+  "title": "Data Model First, Pretty Screens Second",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 231.294,
+  "act_starts": [
+    0.35,
+    39.018,
+    86.488,
+    140.418,
+    164.2,
+    200.502
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Gorgeous Dashboard Built on Sand",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Pouring Plumbing Before Drywall",
+      "start_sec": 39.018
+    },
+    {
+      "act_num": 3,
+      "label": "Three Questions That Lock Any Data Model",
+      "start_sec": 86.488
+    },
+    {
+      "act_num": 4,
+      "label": "Flat Spreadsheet Object vs. Normalized Tables",
+      "start_sec": 140.418
+    },
+    {
+      "act_num": 5,
+      "label": "Review the Schema in Plain English",
+      "start_sec": 164.2
+    },
+    {
+      "act_num": 6,
+      "label": "The Data-First Prompt",
+      "start_sec": 200.502
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "gorgeous",
+      "start": 0.35,
+      "end": 13.814,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "broke",
+      "start": 14.214,
+      "end": 26.982,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "drywall",
+      "start": 27.732,
+      "end": 38.268,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "nouns",
+      "start": 39.018,
+      "end": 51.894,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "core",
+      "start": 52.644,
+      "end": 58.932,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "decisions",
+      "start": 59.332,
+      "end": 76.132,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "discount",
+      "start": 77.232,
+      "end": 86.088,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "questions",
+      "start": 86.488,
+      "end": 91.768,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "states",
+      "start": 92.168,
+      "end": 105.464,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "archive",
+      "start": 106.214,
+      "end": 119.366,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "strings",
+      "start": 120.116,
+      "end": 130.46,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "enum",
+      "start": 130.86,
+      "end": 139.668,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "faster",
+      "start": 140.418,
+      "end": 148.41,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "stone",
+      "start": 148.81,
+      "end": 163.45,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "sql",
+      "start": 164.2,
+      "end": 172.552,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "sample",
+      "start": 172.952,
+      "end": 189.104,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "spreadsheet",
+      "start": 189.854,
+      "end": 200.102,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "before",
+      "start": 200.502,
+      "end": 218.25,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "diff",
+      "start": 219.35,
+      "end": 230.294,
+      "pause_after_ms": 400
+    }
+  ]
+}

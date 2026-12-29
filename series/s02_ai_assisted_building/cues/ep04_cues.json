@@ -1,0 +1,205 @@
+{
+  "series_id": "s02",
+  "ep_num": "04",
+  "slug": "agents_md_and_standing_orders",
+  "title": "Writing AGENTS.md Standing Orders That Stick",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 249.764,
+  "act_starts": [
+    0.35,
+    41.898,
+    93.544,
+    149.138,
+    195.766,
+    219.98
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Six-Page Rulebook Nobody Followed",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Jobsite Safety Rules vs. Corporate Slogans",
+      "start_sec": 41.898
+    },
+    {
+      "act_num": 3,
+      "label": "The Four Sections of a High-Signal AGENTS.md",
+      "start_sec": 93.544
+    },
+    {
+      "act_num": 4,
+      "label": "Compound Learning: Grow Rules From Real Bugs",
+      "start_sec": 149.138
+    },
+    {
+      "act_num": 5,
+      "label": "Keep It Lean: Prune Quarterly",
+      "start_sec": 195.766
+    },
+    {
+      "act_num": 6,
+      "label": "The AGENTS.md Audit Prompt",
+      "start_sec": 219.98
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "wiki",
+      "start": 0.35,
+      "end": 12.854,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "open",
+      "start": 13.254,
+      "end": 24.702,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "sign",
+      "start": 25.452,
+      "end": 41.148,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "binary",
+      "start": 41.898,
+      "end": 57.774,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "rewrite",
+      "start": 58.524,
+      "end": 66.564,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "never",
+      "start": 66.964,
+      "end": 83.26,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "plain",
+      "start": 84.36,
+      "end": 93.144,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "sections",
+      "start": 93.544,
+      "end": 109.0,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "verify",
+      "start": 109.75,
+      "end": 126.958,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "stop",
+      "start": 127.708,
+      "end": 134.644,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "schema",
+      "start": 135.044,
+      "end": 148.388,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "grow",
+      "start": 149.138,
+      "end": 155.714,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "mistake",
+      "start": 156.114,
+      "end": 170.202,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "invoice",
+      "start": 170.952,
+      "end": 182.952,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "permanent",
+      "start": 183.352,
+      "end": 195.016,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "prune",
+      "start": 195.766,
+      "end": 208.966,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "workbench",
+      "start": 209.716,
+      "end": 219.58,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "slogan",
+      "start": 219.98,
+      "end": 236.216,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "slices",
+      "start": 237.316,
+      "end": 248.764,
+      "pause_after_ms": 400
+    }
+  ]
+}

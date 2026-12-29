@@ -1,0 +1,249 @@
+{
+  "series_id": "s10",
+  "ep_num": "01",
+  "slug": "why_simple_changes_take_three_weeks",
+  "title": "Why 'Simple Two-Day Changes' Take Engineering Three Weeks",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 404.78,
+  "act_starts": [
+    0.35,
+    71.124,
+    142.762,
+    191.836,
+    239.696,
+    273.248,
+    327.982,
+    364.844
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Ten-Minute AI Dropdown vs. The Three-Week Estimate",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Underground Utility Grid Beneath One 'Simple' Field",
+      "start_sec": 71.124
+    },
+    {
+      "act_num": 3,
+      "label": "Layers 3 & 4: Downstream Consumers & Legacy API Contracts",
+      "start_sec": 142.762
+    },
+    {
+      "act_num": 4,
+      "label": "Layers 5 & 6: Permissions, Audit Logs & Safe Rollback",
+      "start_sec": 191.836
+    },
+    {
+      "act_num": 5,
+      "label": "Why Engineers Often Sound Defensive (And How to Disarm It)",
+      "start_sec": 239.696
+    },
+    {
+      "act_num": 6,
+      "label": "Four Executive Questions That Cut Three Weeks Down to Four Days",
+      "start_sec": 273.248
+    },
+    {
+      "act_num": 7,
+      "label": "Where Your 10-Minute AI Prototype Actually Shines",
+      "start_sec": 327.982
+    },
+    {
+      "act_num": 8,
+      "label": "Your Pre-Meeting Scoping Brief Prompt",
+      "start_sec": 364.844
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 21.818,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "dropdown",
+      "start": 22.568,
+      "end": 38.384,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "minutes",
+      "start": 38.784,
+      "end": 50.976,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "pavement",
+      "start": 51.726,
+      "end": 70.374,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "six",
+      "start": 71.124,
+      "end": 89.256,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "walk",
+      "start": 90.006,
+      "end": 97.662,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "backfill",
+      "start": 98.062,
+      "end": 119.278,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "past",
+      "start": 120.028,
+      "end": 142.012,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "netsuite",
+      "start": 142.762,
+      "end": 160.09,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "required",
+      "start": 160.84,
+      "end": 172.72,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "contract",
+      "start": 173.12,
+      "end": 190.736,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "who",
+      "start": 191.836,
+      "end": 213.868,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "friday",
+      "start": 214.618,
+      "end": 223.762,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "ten",
+      "start": 224.162,
+      "end": 238.946,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "just",
+      "start": 239.696,
+      "end": 252.32,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "flips",
+      "start": 252.72,
+      "end": 272.148,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 273.248,
+      "end": 281.312,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "levers",
+      "start": 281.712,
+      "end": 313.008,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "days",
+      "start": 313.758,
+      "end": 327.582,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "weapon",
+      "start": 327.982,
+      "end": 352.462,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "partner",
+      "start": 353.212,
+      "end": 364.444,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "underground",
+      "start": 364.844,
+      "end": 387.416,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "buy",
+      "start": 388.516,
+      "end": 403.78,
+      "pause_after_ms": 400
+    }
+  ]
+}

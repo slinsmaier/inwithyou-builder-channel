@@ -4,17 +4,17 @@
   "slug": "why_vibe_coding_breaks_at_work",
   "title": "Why Vibe-Coding Breaks Inside Real Companies",
   "voices": {
-    "Clara": "en-US-AvaMultilingualNeural",
-    "Sam": "en-US-BrianMultilingualNeural"
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
   },
-  "duration_sec": 307.556,
+  "duration_sec": 323.06,
   "act_starts": [
     0.35,
-    53.974,
-    120.59,
-    178.042,
-    224.274,
-    271.756
+    56.446,
+    127.838,
+    187.354,
+    236.082,
+    286.036
   ],
   "acts": [
     {
@@ -25,27 +25,27 @@
     {
       "act_num": 2,
       "label": "The Architect's Table & General Contractor",
-      "start_sec": 53.974
+      "start_sec": 56.446
     },
     {
       "act_num": 3,
       "label": "The Three Silent Traps of Vibe-Coding",
-      "start_sec": 120.59
+      "start_sec": 127.838
     },
     {
       "act_num": 4,
       "label": "Vibe-Coding vs. Spec-Driven Building",
-      "start_sec": 178.042
+      "start_sec": 187.354
     },
     {
       "act_num": 5,
       "label": "The Four-Step Builder Loop",
-      "start_sec": 224.274
+      "start_sec": 236.082
     },
     {
       "act_num": 6,
       "label": "Your Day-Zero Interrogation Prompt",
-      "start_sec": 271.756
+      "start_sec": 286.036
     }
   ],
   "turns": [
@@ -54,191 +54,191 @@
       "speaker": "Sam",
       "trigger_word": "weekend",
       "start": 0.35,
-      "end": 14.906,
+      "end": 15.602,
       "pause_after_ms": 400
     },
     {
       "act_num": 1,
       "speaker": "Sam",
       "trigger_word": "shut",
-      "start": 15.306,
-      "end": 28.53,
+      "start": 16.002,
+      "end": 29.298,
       "pause_after_ms": 750
     },
     {
       "act_num": 1,
       "speaker": "Clara",
       "trigger_word": "blank",
-      "start": 29.28,
-      "end": 44.472,
+      "start": 30.048,
+      "end": 46.392,
       "pause_after_ms": 750
     },
     {
       "act_num": 1,
       "speaker": "Sam",
       "trigger_word": "guess",
-      "start": 45.222,
-      "end": 53.574,
+      "start": 47.142,
+      "end": 56.046,
       "pause_after_ms": 400
     },
     {
       "act_num": 2,
       "speaker": "Clara",
       "trigger_word": "contractor",
-      "start": 53.974,
-      "end": 65.746,
+      "start": 56.446,
+      "end": 69.466,
       "pause_after_ms": 750
     },
     {
       "act_num": 2,
       "speaker": "Sam",
       "trigger_word": "concrete",
-      "start": 66.496,
-      "end": 75.952,
+      "start": 70.216,
+      "end": 79.72,
       "pause_after_ms": 400
     },
     {
       "act_num": 2,
       "speaker": "Clara",
       "trigger_word": "improvise",
-      "start": 76.352,
-      "end": 93.476,
+      "start": 80.12,
+      "end": 99.38,
       "pause_after_ms": 1100
     },
     {
       "act_num": 2,
       "speaker": "Sam",
       "trigger_word": "defaults",
-      "start": 94.576,
-      "end": 108.76,
+      "start": 100.48,
+      "end": 114.832,
       "pause_after_ms": 400
     },
     {
       "act_num": 2,
       "speaker": "Clara",
       "trigger_word": "browser",
-      "start": 109.16,
-      "end": 119.84,
+      "start": 115.232,
+      "end": 127.088,
       "pause_after_ms": 750
     },
     {
       "act_num": 3,
       "speaker": "Clara",
       "trigger_word": "traps",
-      "start": 120.59,
-      "end": 134.318,
+      "start": 127.838,
+      "end": 142.982,
       "pause_after_ms": 400
     },
     {
       "act_num": 3,
       "speaker": "Sam",
       "trigger_word": "approve",
-      "start": 134.718,
-      "end": 146.43,
+      "start": 143.382,
+      "end": 154.998,
       "pause_after_ms": 400
     },
     {
       "act_num": 3,
       "speaker": "Clara",
       "trigger_word": "drift",
-      "start": 146.83,
-      "end": 162.214,
+      "start": 155.398,
+      "end": 171.766,
       "pause_after_ms": 750
     },
     {
       "act_num": 3,
       "speaker": "Sam",
       "trigger_word": "whack",
-      "start": 162.964,
-      "end": 177.292,
+      "start": 172.516,
+      "end": 186.604,
       "pause_after_ms": 750
     },
     {
       "act_num": 4,
       "speaker": "Sam",
       "trigger_word": "syntax",
-      "start": 178.042,
-      "end": 185.578,
+      "start": 187.354,
+      "end": 195.586,
       "pause_after_ms": 400
     },
     {
       "act_num": 4,
       "speaker": "Clara",
       "trigger_word": "structural",
-      "start": 185.978,
-      "end": 199.958,
+      "start": 195.986,
+      "end": 211.262,
       "pause_after_ms": 750
     },
     {
       "act_num": 4,
       "speaker": "Clara",
       "trigger_word": "checks",
-      "start": 200.708,
-      "end": 215.276,
+      "start": 212.012,
+      "end": 227.132,
       "pause_after_ms": 750
     },
     {
       "act_num": 4,
       "speaker": "Sam",
       "trigger_word": "saves",
-      "start": 216.026,
-      "end": 223.874,
+      "start": 227.882,
+      "end": 235.682,
       "pause_after_ms": 400
     },
     {
       "act_num": 5,
       "speaker": "Clara",
       "trigger_word": "loop",
-      "start": 224.274,
-      "end": 239.274,
+      "start": 236.082,
+      "end": 251.898,
       "pause_after_ms": 750
     },
     {
       "act_num": 5,
       "speaker": "Clara",
       "trigger_word": "slice",
-      "start": 240.024,
-      "end": 252.12,
+      "start": 252.648,
+      "end": 265.56,
       "pause_after_ms": 750
     },
     {
       "act_num": 5,
       "speaker": "Sam",
       "trigger_word": "git",
-      "start": 252.87,
-      "end": 260.694,
+      "start": 266.31,
+      "end": 274.518,
       "pause_after_ms": 400
     },
     {
       "act_num": 5,
       "speaker": "Clara",
       "trigger_word": "bank",
-      "start": 261.094,
-      "end": 271.006,
+      "start": 274.918,
+      "end": 285.286,
       "pause_after_ms": 750
     },
     {
       "act_num": 6,
       "speaker": "Sam",
       "trigger_word": "today",
-      "start": 271.756,
-      "end": 280.924,
+      "start": 286.036,
+      "end": 294.988,
       "pause_after_ms": 400
     },
     {
       "act_num": 6,
       "speaker": "Clara",
       "trigger_word": "sign",
-      "start": 281.324,
-      "end": 295.736,
+      "start": 295.388,
+      "end": 310.52,
       "pause_after_ms": 1100
     },
     {
       "act_num": 6,
       "speaker": "Sam",
       "trigger_word": "next",
-      "start": 296.836,
-      "end": 306.556,
+      "start": 311.62,
+      "end": 322.06,
       "pause_after_ms": 400
     }
   ]

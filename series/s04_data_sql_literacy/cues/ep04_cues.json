@@ -1,0 +1,181 @@
+{
+  "series_id": "s04",
+  "ep_num": "04",
+  "slug": "facts_vs_dimensions_for_builders",
+  "title": "Facts vs. Dimensions Without BI Consultant Jargon",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 248.128,
+  "act_starts": [
+    0.35,
+    37.026,
+    84.816,
+    126.014,
+    173.994,
+    211.384
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Region Rename That Broke Twelve Q3 Charts",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Receipts (Events) vs. Reference Cards (Who, What & Where)",
+      "start_sec": 37.026
+    },
+    {
+      "act_num": 3,
+      "label": "Why Engineers Call This a Star Schema",
+      "start_sec": 84.816
+    },
+    {
+      "act_num": 4,
+      "label": "The Secret Weapon Nobody Builds: A Calendar Date Table",
+      "start_sec": 126.014
+    },
+    {
+      "act_num": 5,
+      "label": "Keep Fact Tables Narrow and Dimension Tables Descriptive",
+      "start_sec": 173.994
+    },
+    {
+      "act_num": 6,
+      "label": "Your Star Schema Check Prompt",
+      "start_sec": 211.384
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "reorg",
+      "start": 0.35,
+      "end": 15.926,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "scary",
+      "start": 16.326,
+      "end": 23.358,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "receipts",
+      "start": 24.108,
+      "end": 36.276,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "numbers",
+      "start": 37.026,
+      "end": 55.398,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "nouns",
+      "start": 56.148,
+      "end": 65.988,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "by",
+      "start": 66.388,
+      "end": 83.716,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "star",
+      "start": 84.816,
+      "end": 95.76,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "textbook",
+      "start": 96.16,
+      "end": 116.152,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "fast",
+      "start": 116.902,
+      "end": 125.614,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "calendar",
+      "start": 126.014,
+      "end": 140.942,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "february",
+      "start": 141.692,
+      "end": 158.276,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "holidays",
+      "start": 158.676,
+      "end": 173.244,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "small",
+      "start": 173.994,
+      "end": 184.89,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "clean",
+      "start": 185.29,
+      "end": 210.634,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "mutable",
+      "start": 211.384,
+      "end": 230.908,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "overwrites",
+      "start": 232.008,
+      "end": 247.128,
+      "pause_after_ms": 400
+    }
+  ]
+}

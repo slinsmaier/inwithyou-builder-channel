@@ -1,0 +1,189 @@
+{
+  "series_id": "s03",
+  "ep_num": "12",
+  "slug": "gdpr_ccpa_and_right_to_delete",
+  "title": "GDPR, CCPA & The Right-to-Delete Audit Log Paradox",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 249.416,
+  "act_starts": [
+    0.35,
+    46.578,
+    101.352,
+    131.11,
+    170.316,
+    215.816
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Thirty-Day Erasure Clock That Broke Reporting",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Shredding the Passport While Keeping the Receipt",
+      "start_sec": 46.578
+    },
+    {
+      "act_num": 3,
+      "label": "Lawful Basis: Tax Law Actually Overrides Erasure on Legal Invoices",
+      "start_sec": 101.352
+    },
+    {
+      "act_num": 4,
+      "label": "The Three Forgotten Places PII Hides During Deletion",
+      "start_sec": 131.11
+    },
+    {
+      "act_num": 5,
+      "label": "Build One Tested Erase-User Button Before Launch",
+      "start_sec": 170.316
+    },
+    {
+      "act_num": 6,
+      "label": "Your GDPR Architecture Prompt",
+      "start_sec": 215.816
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "thirty",
+      "start": 0.35,
+      "end": 15.254,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "contradiction",
+      "start": 15.654,
+      "end": 35.214,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "paradox",
+      "start": 35.964,
+      "end": 45.828,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "passport",
+      "start": 46.578,
+      "end": 64.83,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "postgres",
+      "start": 65.58,
+      "end": 80.388,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "deletion",
+      "start": 80.788,
+      "end": 100.252,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "actually",
+      "start": 101.352,
+      "end": 109.056,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "statutory",
+      "start": 109.456,
+      "end": 130.36,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "profile",
+      "start": 131.11,
+      "end": 136.558,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "backups",
+      "start": 136.958,
+      "end": 158.75,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "keeping",
+      "start": 159.5,
+      "end": 169.916,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "workflow",
+      "start": 170.316,
+      "end": 186.564,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "instead",
+      "start": 187.314,
+      "end": 196.122,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "export",
+      "start": 196.522,
+      "end": 205.618,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "requests",
+      "start": 206.368,
+      "end": 215.416,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "canonical",
+      "start": 215.816,
+      "end": 236.42,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "tamper",
+      "start": 237.52,
+      "end": 248.416,
+      "pause_after_ms": 400
+    }
+  ]
+}

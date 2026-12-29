@@ -1,0 +1,189 @@
+{
+  "series_id": "s03",
+  "ep_num": "18",
+  "slug": "incident_response_for_app_owners",
+  "title": "What to Do in the First 30 Minutes of a Security Incident",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 242.192,
+  "act_starts": [
+    0.35,
+    45.834,
+    94.824,
+    135.542,
+    168.796,
+    208.52
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Quiet Cleanup That Destroyed Forensic Proof",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Airport Fire Pull-Station & Preserve the Scene",
+      "start_sec": 45.834
+    },
+    {
+      "act_num": 3,
+      "label": "Three Things NEVER to Do During an Active Incident",
+      "start_sec": 94.824
+    },
+    {
+      "act_num": 4,
+      "label": "Build Your Emergency Kill Switches Before Launch Day",
+      "start_sec": 135.542
+    },
+    {
+      "act_num": 5,
+      "label": "Blameless Postmortems Turn Scares Into Stronger Steel",
+      "start_sec": 168.796
+    },
+    {
+      "act_num": 6,
+      "label": "Your Incident Runbook Prompt",
+      "start_sec": 208.52
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "friday",
+      "start": 0.35,
+      "end": 12.614,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "quietly",
+      "start": 13.014,
+      "end": 26.598,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "forensic",
+      "start": 27.348,
+      "end": 45.084,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "alarm",
+      "start": 45.834,
+      "end": 61.278,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "order",
+      "start": 62.028,
+      "end": 66.852,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "contain",
+      "start": 67.252,
+      "end": 93.724,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "communication",
+      "start": 94.824,
+      "end": 99.84,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "guesses",
+      "start": 100.24,
+      "end": 121.36,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "discovery",
+      "start": 122.11,
+      "end": 135.142,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "valves",
+      "start": 135.542,
+      "end": 141.278,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "runbook",
+      "start": 141.678,
+      "end": 160.518,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "bookmark",
+      "start": 161.268,
+      "end": 168.396,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "postmortem",
+      "start": 168.796,
+      "end": 184.372,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "credibility",
+      "start": 185.122,
+      "end": 193.378,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "systems",
+      "start": 193.778,
+      "end": 207.77,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "runbook",
+      "start": 208.52,
+      "end": 227.804,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "fifteen",
+      "start": 228.904,
+      "end": 241.192,
+      "pause_after_ms": 400
+    }
+  ]
+}

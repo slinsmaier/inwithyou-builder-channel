@@ -1,0 +1,268 @@
+{
+  "series_id": "s03",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "ep_num": "04",
+  "slug": "shadow_ai_and_data_leak_paths",
+  "format": "core_course",
+  "phase": "Phase 1 · Data Passports & Classification",
+  "title": "Shadow AI: Where Company Data Quietly Leaks",
+  "youtube_title": "S03 Ep 04: Shadow AI Risks & Safe Enterprise AI Habits | InfoSec",
+  "mental_model": "Unmarked Courier Vans at the Loading Dock",
+  "accent": "ochre",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A well-meaning Sales director pastes an unreleased enterprise customer list and pricing sheet into a personal free AI coding site on a Sunday night to build a quick quota chart. That personal account had model-training opt-in turned on and zero corporate DPA, triggering a major customer contract breach.",
+  "tags": [
+    "shadow AI enterprise risk",
+    "corporate AI data leaks",
+    "zero data retention AI",
+    "safe AI coding at work",
+    "InfoSec AI policy",
+    "DPA enterprise AI",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S03 · EP 04",
+    "phase_tag": "DATA PASSPORTS & INFOSEC",
+    "headline": "Stop Shadow AI Leaks",
+    "graphic_kicker": "LOADING DOCK CHECK",
+    "graphic_big": "ZDR",
+    "graphic_sub": "APPROVED ENDPOINTS ONLY"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders paste confidential spreadsheets, customer exports, or internal source code into personal consumer AI chat accounts or unvetted browser plugins that log prompts and train on inputs.",
+    "production_fix": "Use only enterprise-contracted AI workspaces and Zero Data Retention (ZDR) API endpoints for real company data, keep personal accounts strictly synthetic, and audit every browser extension and third-party AI SDK.",
+    "prompt_to_probe_ai": "Scan this repository for every outbound HTTP call, AI SDK client, telemetry hook, and third-party analytics snippet. List the exact destination domains so InfoSec can verify corporate DPA coverage.",
+    "arb_infosec_question": "Which AI model providers and third-party tools receive user prompts or company files from this workflow, and are all of them covered by an enterprise Zero Data Retention agreement?",
+    "agent_rule": "Route all AI API calls strictly through company-approved enterprise endpoints with Zero Data Retention enabled; never paste real corporate data into personal consumer AI accounts."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Sunday Night Pricing Upload",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "One Personal Login Breach",
+        "stat": "1",
+        "stat_label": "Consumer AI Upload Violated NDA",
+        "sub": "NO CORPORATE DPA · TRAINING ON",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "candid, opening with the most common 2026 corporate security incident",
+          "trigger_word": "sunday",
+          "pause_after_ms": 400,
+          "text": "On a quiet Sunday night, a Sales director wanted a clean territory heatmap for Monday's forecast call. Because his corporate AI seat was still pending IT approval, he uploaded the real enterprise customer pricing spreadsheet into a personal free AI builder site."
+        },
+        {
+          "speaker": "Sam",
+          "style": "sober, landing the contract fallout",
+          "trigger_word": "breach",
+          "pause_after_ms": 750,
+          "text": "His personal account had model training turned on by default and zero enterprise data protection agreement. When Security spotted the outbound upload Monday morning, Legal had to evaluate a customer NDA breach. Why does Shadow AI terrify CISOs more than almost anything else?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp, framing the scale of the leak",
+          "trigger_word": "because",
+          "pause_after_ms": 750,
+          "text": "Because Shadow AI looks completely harmless from a builder's desk while silently copying your company's crown jewels onto external servers outside corporate visibility, legal contracts, and deletion control."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Unmarked Courier Vans at the Loading Dock",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Check Every Outbound Van",
+        "left_tag": "SHADOW AI",
+        "left_text": "Personal Login · No DPA",
+        "wall_text": "DOCK GATE",
+        "right_tag": "CLEARED AI",
+        "right_text": "Enterprise ZDR · Contracted",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the loading dock customs picture",
+          "trigger_word": "picture",
+          "pause_after_ms": 750,
+          "text": "Picture our Airport Customs loading dock. <short pause> Approved enterprise AI providers are bonded armored trucks with signed Data Processing Agreements, encryption guarantees, and Zero Data Retention seals."
+        },
+        {
+          "speaker": "Sam",
+          "style": "completing the contrast",
+          "trigger_word": "unmarked",
+          "pause_after_ms": 400,
+          "text": "Pasting real customer contracts into a personal AI web app or free Chrome extension creates huge risk. You are tossing company boxes into an unmarked van with no license plate."
+        },
+        {
+          "speaker": "Clara",
+          "style": "authoritative, drawing the exact enterprise distinction",
+          "trigger_word": "same",
+          "pause_after_ms": 1100,
+          "text": "Notice something critical: the exact same AI vendor often sells two totally different products. Their consumer plan may log prompts for human review or training, while their enterprise API workspace guarantees zero training and zero retention. The contract tier matters as much as the brand name."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Four Quiet Leak Paths Nobody Thinks About",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Shadow Leak Paths",
+        "rungs": [
+          "1. Personal AI Chat",
+          "2. Browser Plugins",
+          "3. Prod Data in IDE",
+          "4. Personal API Keys"
+        ],
+        "highlight_index": 1,
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, wanting to check his own daily workflow",
+          "trigger_word": "four",
+          "pause_after_ms": 400,
+          "text": "Where are the four places well-meaning builders accidentally create Shadow AI leaks?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, ticking off all four leak paths",
+          "trigger_word": "personal",
+          "pause_after_ms": 750,
+          "text": "Path one: personal consumer chat logins used for real work memos or spreadsheets. Path two: unvetted browser extensions that silently read every open Salesforce or Gmail tab. Path three: pasting real customer exports into an unapproved AI coding editor. Path four: wiring a personal credit-card API key into an internal app."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "How to Build Fast Without Ever Triggering Shadow AI",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Fast AND Cleared",
+        "bad_tag": "RISKY",
+        "bad_text": "Personal Key + CSV",
+        "bad_meta": "NDA BREACH",
+        "good_tag": "CLEARED",
+        "good_text": "Synthetic -> Corp Key",
+        "good_meta": "SAFE SPEED",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "curious, asking what to do while waiting on IT approval",
+          "trigger_word": "genuinely",
+          "pause_after_ms": 400,
+          "text": "Hold on. What if my team genuinely wants to prototype a new idea this week while our enterprise AI API key is still moving through procurement?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, giving the golden builder rule",
+          "trigger_word": "synthetic",
+          "pause_after_ms": 750,
+          "text": "Prototype freely with one hundred percent fake synthetic data and public non-confidential patterns. Never let a single real customer name, real employee record, or proprietary pricing sheet touch any tool until IT issues your contracted enterprise workspace key."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling at how simple the boundary is",
+          "trigger_word": "swap",
+          "pause_after_ms": 400,
+          "text": "And because we store API endpoints and keys inside environment variables, switching from your sandbox key to the approved corporate gateway takes one ten-second config swap."
+        },
+        {
+          "speaker": "Clara",
+          "style": "practical, noting one quick browser hygiene step",
+          "trigger_word": "profile",
+          "pause_after_ms": 750,
+          "text": "Keep a separate clean Chrome profile strictly for corporate work with zero personal consumer AI extensions installed. One clean browser profile eliminates accidental tab scraping overnight."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, calling it the easiest five-minute upgrade",
+          "trigger_word": "minutes",
+          "pause_after_ms": 400,
+          "text": "Five minutes to separate browser profiles, zero accidental leaks from a weekend extension."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Audit Every Outbound Domain in Your App",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "List Every Outbound Door",
+        "nodes": [
+          "Scan Code",
+          "List Domains",
+          "Check DPA",
+          "Block Rest"
+        ],
+        "highlight_index": 2,
+        "sub": "NO SURPRISE TELEMETRY",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharp, catching a subtle hidden leak",
+          "trigger_word": "watch",
+          "pause_after_ms": 750,
+          "text": "Watch out for hidden outbound doors inside third-party packages too. Some open-source templates ship with built-in analytics, error trackers, or unapproved AI wrappers sending prompts to outside domains you never noticed."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting straight to a fast repo scan",
+          "trigger_word": "thirty",
+          "pause_after_ms": 400,
+          "text": "One thirty-second scan listing every external domain your app talks to gives InfoSec total confidence that zero mystery vans are parked at your loading dock."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, naming the zero-surprise win",
+          "trigger_word": "allowlist",
+          "pause_after_ms": 750,
+          "text": "Keep an explicit outbound domain allowlist right inside SECURITY_SUMMARY.md so any new third-party API jumps out during pull requests immediately."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Outbound-Domain Audit Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Map Every External Door",
+        "slip_title": "SHADOW AI AUDIT",
+        "lines": [
+          "List every outbound domain,",
+          "AI SDK & analytics hook.",
+          "Confirm enterprise ZDR only."
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "destination",
+          "pause_after_ms": 1100,
+          "text": "Run this scan on every AI-assisted repo before connecting live data. <short pause> Scan our codebase for every outbound HTTP call, AI SDK client, and telemetry script. List every destination domain, and verify each maps to an approved Zero Data Retention endpoint."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 05",
+          "trigger_word": "cheapest",
+          "pause_after_ms": 400,
+          "text": "Zero unmarked vans at the dock. Next in Episode Five, we close Phase One with the ultimate privacy superpower: data minimization, because the cheapest data to protect is data you never store."
+        }
+      ]
+    }
+  ]
+}

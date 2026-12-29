@@ -1,0 +1,246 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "03",
+  "slug": "understanding_table_grain",
+  "format": "core_course",
+  "phase": "Phase 1 · Operational Tables vs. Analytical Archives",
+  "title": "Grain: The One Concept That Stops Double-Counted Revenue",
+  "youtube_title": "S04 Ep 03: Table Grain Explained — Stop Double-Counted Revenue | SQL",
+  "mental_model": "One Manifest Row = One Box, Never Mixed With Pallets",
+  "accent": "ochre",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "An Operations dashboard reports $1.8 million in quarterly shipping fees when actual invoices total $600,000. One table mixed pallet-level shipping totals onto three box-level rows per order, tripling the sum silently.",
+  "tags": [
+    "table grain data modeling",
+    "double counted revenue SQL",
+    "data grain plain english",
+    "avoiding fan out bugs",
+    "SQL analytics for non engineers",
+    "corporate BI accuracy",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 03",
+    "phase_tag": "DATA MODELING CORE",
+    "headline": "Master Table Grain",
+    "graphic_kicker": "STOP 3X INFLATION",
+    "graphic_big": "1 ROW =",
+    "graphic_sub": "ONE CLEAR UNIT ONLY"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "AI coding agents build wide 'convenience' tables mixing parent totals (like order_shipping_fee) onto child line-item rows, causing every SUM() query to silently multiply revenue by the number of items.",
+    "production_fix": "Declare the exact Grain of every table in one sentence inside SCHEMA.md ('One row represents one...'), never store parent-level dollar totals on child-level rows, and verify `COUNT(*) == COUNT(DISTINCT primary_key)` before summing.",
+    "prompt_to_probe_ai": "State the exact row grain of every table in our schema in one plain sentence ('One row = ...'). Flag any table mixing two grains (such as order-level totals repeated on line-item rows) and verify every dashboard SUM runs at the matching grain.",
+    "arb_infosec_question": "What does a single row represent in your core reporting table, and how do you guarantee summing a dollar column never double-counts parent totals?",
+    "agent_rule": "Document the exact single-sentence grain of every database table in SCHEMA.md, never repeat parent-level dollar amounts on child-grain rows, and assert uniqueness on grain keys before running aggregate SUM queries."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $600,000 Shipping Bill Reported as $1.8 Million",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Tripled By One Table",
+        "stat": "3×",
+        "stat_label": "Inflated Shipping Total In QBR",
+        "sub": "MIXED PALLET & BOX ROWS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "amazed, sharing the most common silent math error in corporate apps",
+          "trigger_word": "triple",
+          "pause_after_ms": 400,
+          "text": "An Operations manager built a crisp fulfillment dashboard. On Friday, the CFO stared at one card in shock: quarterly shipping fees showed one point eight million dollars, triple the actual six-hundred-thousand-dollar freight bill."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, pointing straight to the hidden cause",
+          "trigger_word": "formula",
+          "pause_after_ms": 750,
+          "text": "Nobody typed a wrong math formula. The SQL query literally just said SUM of order_shipping_fee. How can a simple SUM function triple a real number?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, revealing the #1 concept in all of data modeling",
+          "trigger_word": "grain",
+          "pause_after_ms": 750,
+          "text": "Because that table violated the single most sacred law of data modeling: Table Grain. Each order had three line-item rows, and the fifty-dollar order shipping fee was copied onto all three rows. Summing it counted fifty dollars three times."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "One Manifest Row = One Box, Never Mixed With Pallets",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "One Row = One Unit",
+        "left_tag": "ORDER GRAIN",
+        "left_text": "1 Row Per Invoice",
+        "wall_text": "NEVER MIX",
+        "right_tag": "ITEM GRAIN",
+        "right_text": "1 Row Per Line Item",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "clear, anchoring grain in our Shipping Manifest mental model",
+          "trigger_word": "manifest",
+          "pause_after_ms": 750,
+          "text": "Picture a warehouse shipping manifest. One clipboard lists pallets: one row per pallet, with pallet freight weight. A second clipboard lists individual boxes inside each pallet: one row per box, with box SKU and item price. <short pause> You NEVER copy the whole pallet's freight charge onto every individual box row, or weighing the boxes invents phantom freight."
+        },
+        {
+          "speaker": "Sam",
+          "style": "clicking instantly, translating it to one crisp sentence",
+          "trigger_word": "sentence",
+          "pause_after_ms": 400,
+          "text": "So Table Grain simply answers one plain-English sentence for any table: 'One row in this table represents exactly one BLANK.'"
+        },
+        {
+          "speaker": "Clara",
+          "style": "emphatic agreement",
+          "trigger_word": "invoices",
+          "pause_after_ms": 1100,
+          "text": "Exactly! One row in invoices represents one customer invoice. One row in invoice_items represents one product SKU on one invoice. One row in daily_active_users represents one employee on one calendar day. If you cannot finish that sentence cleanly, your table is mixing two grains and will corrupt every dashboard built on it."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Three Grain Traps AI Agents Create Silently",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Three Grain Traps",
+        "rungs": [
+          "1. Repeating Parent Totals",
+          "2. Mixing Daily & Monthly",
+          "3. Un-Deduplicated Sync Rows"
+        ],
+        "highlight_index": 0,
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, asking where mixed grains sneak into AI-built apps",
+          "trigger_word": "sneak",
+          "pause_after_ms": 400,
+          "text": "Where do mixed grains usually sneak into an AI-built app without us noticing?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, naming the three exact traps",
+          "trigger_word": "traps",
+          "pause_after_ms": 750,
+          "text": "Watch for three traps. Trap one: copying parent-level numbers like order_discount or contract_total onto child line-item rows. Trap two: stacking summary rows, like monthly subtotals, inside the same table as daily transactions. Trap three: webhook retries inserting two duplicate rows for the same invoice without a UNIQUE constraint. Every one of those quietly corrupts executive sums."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 10-Second Grain Sanity Test Anyone Can Run",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Check Uniqueness First",
+        "bad_tag": "BLIND SUM",
+        "bad_text": "SUM(fee) Directly",
+        "bad_meta": "SILENT 3X BUG",
+        "good_tag": "GRAIN CHECK",
+        "good_text": "COUNT(*) = DISTINCT ID",
+        "good_meta": "VERIFIED 1-TO-1",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "empowering builders with a dead-simple audit test",
+          "trigger_word": "sanity",
+          "pause_after_ms": 750,
+          "text": "Before trusting ANY big dollar sum from an AI-written report, run one ten-second sanity check. Compare total row count, COUNT star, against COUNT DISTINCT of the grain key, like invoice_id."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, spotting the mismatch instantly",
+          "trigger_word": "distinct",
+          "pause_after_ms": 400,
+          "text": "Suppose my table claims one row per invoice. If COUNT star returns three thousand rows while COUNT DISTINCT invoice_id returns one thousand, I caught a 3x inflation bug in ten seconds!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm approval",
+          "trigger_word": "automated",
+          "pause_after_ms": 750,
+          "text": "Make that an automated test in your app too. Every reporting query should assert grain uniqueness before rendering big executive totals on screen or exporting Finance CSVs cleanly every morning."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Roll Up Cleanly Instead of Mixing Downward",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Roll Up First",
+        "nodes": [
+          "Line Items",
+          "SUM To Order",
+          "Join Order Fee",
+          "True Total"
+        ],
+        "highlight_index": 1,
+        "sub": "AGGREGATE BEFORE JOINING",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking the clean fix when a chart needs both item spend and order shipping",
+          "trigger_word": "both",
+          "pause_after_ms": 400,
+          "text": "Wait: what if my VP's chart legitimately needs BOTH item revenue AND order shipping fees side by side on one screen?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teaching the golden rule of rolling up before joining",
+          "trigger_word": "aggregate",
+          "pause_after_ms": 750,
+          "text": "Always roll UP to the coarser grain before joining. First aggregate line items into one subtotal per order_id. Now both tables share the exact same grain, one row per order, so joining them preserves exact penny-for-penny truth without multiplying a single fee."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Grain Declaration Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Declare Every Grain",
+        "slip_title": "GRAIN PROMPT",
+        "lines": [
+          "Write 1-row grain per table.",
+          "Ban parent totals on children.",
+          "Assert COUNT(*) = DISTINCT."
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "grain",
+          "pause_after_ms": 1100,
+          "text": "Run this check on every schema and reporting PR. <short pause> State the exact grain of every table in one sentence inside SCHEMA.md. Flag any parent-level dollar column stored on child rows, and add a uniqueness test proving COUNT star matches COUNT DISTINCT on the grain key."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 4",
+          "trigger_word": "facts",
+          "pause_after_ms": 400,
+          "text": "One row, one clear unit, zero phantom tripling on the CFO's dashboard. Next in Episode Four, we decode Facts versus Dimensions so you can organize any analytics database cleanly without BI consultant jargon."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "series_id": "s03",
+  "ep_num": "03",
+  "slug": "pii_phi_pci_plain_english",
+  "title": "PII, PHI & PCI Without Legal Jargon",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 255.134,
+  "act_starts": [
+    0.35,
+    42.93,
+    85.728,
+    135.268,
+    197.248,
+    220.574
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Innocent Debug Log That Triggered Two Audits",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "PII: Direct AND Indirect Personal Clues",
+      "start_sec": 42.93
+    },
+    {
+      "act_num": 3,
+      "label": "PHI & PCI: The Two High-Voltage Fences",
+      "start_sec": 85.728
+    },
+    {
+      "act_num": 4,
+      "label": "Where PII Quietly Leaks Inside AI-Built Apps",
+      "start_sec": 135.268
+    },
+    {
+      "act_num": 5,
+      "label": "Scrub Before You Log or Prompt",
+      "start_sec": 197.248
+    },
+    {
+      "act_num": 6,
+      "label": "Your PII/PHI/PCI Scope Check Prompt",
+      "start_sec": 220.574
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "tickets",
+      "start": 0.35,
+      "end": 11.486,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "credit",
+      "start": 11.886,
+      "end": 26.574,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "seals",
+      "start": 27.324,
+      "end": 42.18,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "identify",
+      "start": 42.93,
+      "end": 63.03,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "indirect",
+      "start": 63.78,
+      "end": 67.5,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "delete",
+      "start": 67.9,
+      "end": 84.628,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "health",
+      "start": 85.728,
+      "end": 106.968,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "three",
+      "start": 107.718,
+      "end": 116.79,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "touch",
+      "start": 117.19,
+      "end": 134.518,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "spill",
+      "start": 135.268,
+      "end": 141.844,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "urls",
+      "start": 142.244,
+      "end": 166.388,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "logging",
+      "start": 167.138,
+      "end": 175.898,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "analytics",
+      "start": 176.298,
+      "end": 189.498,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "session",
+      "start": 190.248,
+      "end": 196.848,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "deterministic",
+      "start": 197.248,
+      "end": 212.008,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "lines",
+      "start": 212.758,
+      "end": 220.174,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "opaque",
+      "start": 220.574,
+      "end": 241.298,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "shadow",
+      "start": 242.398,
+      "end": 254.134,
+      "pause_after_ms": 400
+    }
+  ]
+}

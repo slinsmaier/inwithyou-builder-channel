@@ -1,0 +1,429 @@
+{
+  "series_id": "s09",
+  "ep_num": "03",
+  "slug": "vendor_portal_multitenant_audit",
+  "title": "When Two Suppliers Almost Saw Each Other's Bids",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 851.294,
+  "act_starts": [
+    0.35,
+    86.434,
+    174.182,
+    268.458,
+    355.894,
+    460.264,
+    551.972,
+    644.544,
+    690.702,
+    798.878
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Begins: The UAT Refresh That Froze Procurement",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Wall 1: Never Trust Tenant IDs Sent From the Browser",
+      "start_sec": 86.434
+    },
+    {
+      "act_num": 3,
+      "label": "Wall 2: Postgres Row-Level Security & The Superuser Trap",
+      "start_sec": 174.182
+    },
+    {
+      "act_num": 4,
+      "label": "Wall 3: PgBouncer Pooling & The Session-Bleed Bug",
+      "start_sec": 268.458
+    },
+    {
+      "act_num": 5,
+      "label": "Wall 4: Shared Redis Keys & Edge Caching Collisions",
+      "start_sec": 355.894
+    },
+    {
+      "act_num": 6,
+      "label": "Wall 5: Supplier PDF Buckets & Presigned URL Locks",
+      "start_sec": 460.264
+    },
+    {
+      "act_num": 7,
+      "label": "Wall 6: Composite Foreign Keys & Automated Red-Team CI Tests",
+      "start_sec": 551.972
+    },
+    {
+      "act_num": 8,
+      "label": "Pass One Verdict: Stop-Ship Until All Six Walls Stand",
+      "start_sec": 644.544
+    },
+    {
+      "act_num": 9,
+      "label": "Pass Two: Six Steel Walls & Zero-Leak CI Proof",
+      "start_sec": 690.702
+    },
+    {
+      "act_num": 10,
+      "label": "Your Multi-Tenant Isolation Pre-Flight Prompt",
+      "start_sec": 798.878
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 24.122,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "refresh",
+      "start": 24.872,
+      "end": 49.208,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "antitrust",
+      "start": 49.608,
+      "end": 74.868,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "walls",
+      "start": 75.618,
+      "end": 86.034,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "route",
+      "start": 86.434,
+      "end": 97.042,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "state",
+      "start": 97.792,
+      "end": 112.96,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "devtools",
+      "start": 113.36,
+      "end": 137.492,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "number",
+      "start": 138.592,
+      "end": 146.176,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "ignore",
+      "start": 146.576,
+      "end": 173.432,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "forty",
+      "start": 174.182,
+      "end": 195.518,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "review",
+      "start": 196.268,
+      "end": 205.844,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "vault",
+      "start": 206.244,
+      "end": 231.552,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "superuser",
+      "start": 232.652,
+      "end": 241.172,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "bypass",
+      "start": 241.572,
+      "end": 267.708,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "pooler",
+      "start": 268.458,
+      "end": 280.65,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "pooled",
+      "start": 281.4,
+      "end": 288.768,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "sticky",
+      "start": 289.168,
+      "end": 321.364,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "pooling",
+      "start": 322.464,
+      "end": 331.536,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "local",
+      "start": 331.936,
+      "end": 355.144,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "flash",
+      "start": 355.894,
+      "end": 369.91,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "redis",
+      "start": 370.66,
+      "end": 390.964,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "mystery",
+      "start": 391.714,
+      "end": 420.958,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "cdn",
+      "start": 422.058,
+      "end": 429.69,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "prepends",
+      "start": 430.09,
+      "end": 459.514,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "attachments",
+      "start": 460.264,
+      "end": 474.64,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "public",
+      "start": 475.39,
+      "end": 491.494,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "guessable",
+      "start": 491.894,
+      "end": 516.626,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "presigned",
+      "start": 517.726,
+      "end": 530.614,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "verify",
+      "start": 531.014,
+      "end": 551.222,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "comment",
+      "start": 551.972,
+      "end": 574.1,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "foreign",
+      "start": 574.85,
+      "end": 586.994,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "composite",
+      "start": 587.394,
+      "end": 612.798,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "red",
+      "start": 613.898,
+      "end": 633.314,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "sleep",
+      "start": 633.714,
+      "end": 643.794,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "paused",
+      "start": 644.544,
+      "end": 663.6,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "redis",
+      "start": 664.35,
+      "end": 675.438,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "seventy",
+      "start": 675.838,
+      "end": 689.602,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "report",
+      "start": 690.702,
+      "end": 702.678,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "force",
+      "start": 703.428,
+      "end": 733.932,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "attachment",
+      "start": 734.682,
+      "end": 755.874,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "cedar",
+      "start": 756.624,
+      "end": 778.572,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 9,
+      "speaker": "Clara",
+      "trigger_word": "cleared",
+      "start": 779.672,
+      "end": 798.128,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 10,
+      "speaker": "Clara",
+      "trigger_word": "shield",
+      "start": 798.878,
+      "end": 833.738,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 10,
+      "speaker": "Sam",
+      "trigger_word": "quarter",
+      "start": 834.838,
+      "end": 850.294,
+      "pause_after_ms": 400
+    }
+  ]
+}

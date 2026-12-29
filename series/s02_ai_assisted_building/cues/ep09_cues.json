@@ -1,0 +1,205 @@
+{
+  "series_id": "s02",
+  "ep_num": "09",
+  "slug": "stopping_silent_scope_creep",
+  "title": "Stopping Silent Scope Creep & Hallucinated Libraries",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 245.516,
+  "act_starts": [
+    0.35,
+    42.834,
+    109.246,
+    145.394,
+    183.088,
+    215.18
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Date Picker That Triggered a Three-Week Legal Hold",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Unauthorized Change Orders on Site",
+      "start_sec": 42.834
+    },
+    {
+      "act_num": 3,
+      "label": "Drive-By Refactors: The Other Half of Scope Creep",
+      "start_sec": 109.246
+    },
+    {
+      "act_num": 4,
+      "label": "The Three-Question Package Gate",
+      "start_sec": 145.394
+    },
+    {
+      "act_num": 5,
+      "label": "Freeze Your Lockfile Until Approved",
+      "start_sec": 183.088
+    },
+    {
+      "act_num": 6,
+      "label": "Your Zero-Bloat Prompt",
+      "start_sec": 215.18
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "picker",
+      "start": 0.35,
+      "end": 11.534,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "license",
+      "start": 11.934,
+      "end": 27.27,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "native",
+      "start": 28.02,
+      "end": 42.084,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "order",
+      "start": 42.834,
+      "end": 56.67,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "packages",
+      "start": 57.42,
+      "end": 64.956,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "supply",
+      "start": 65.356,
+      "end": 85.924,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "fake",
+      "start": 87.024,
+      "end": 97.776,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "audit",
+      "start": 98.176,
+      "end": 108.496,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "refactoring",
+      "start": 109.246,
+      "end": 123.694,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "diff",
+      "start": 124.444,
+      "end": 132.436,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "surgical",
+      "start": 132.836,
+      "end": 144.644,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "vet",
+      "start": 145.394,
+      "end": 155.306,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "license",
+      "start": 155.706,
+      "end": 173.922,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "allowlist",
+      "start": 174.672,
+      "end": 182.688,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "package",
+      "start": 183.088,
+      "end": 199.168,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "glance",
+      "start": 199.918,
+      "end": 206.374,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "lean",
+      "start": 206.774,
+      "end": 214.43,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "native",
+      "start": 215.18,
+      "end": 231.512,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "keys",
+      "start": 232.612,
+      "end": 244.516,
+      "pause_after_ms": 400
+    }
+  ]
+}

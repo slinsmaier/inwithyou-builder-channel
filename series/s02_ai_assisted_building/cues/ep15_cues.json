@@ -1,0 +1,197 @@
+{
+  "series_id": "s02",
+  "ep_num": "15",
+  "slug": "git_checkpoints_and_safe_rollbacks",
+  "title": "Git Commits as Safe Jobsite Checkpoints",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 237.23,
+  "act_starts": [
+    0.35,
+    40.434,
+    82.752,
+    124.574,
+    169.282,
+    205.766
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Twelve Hours Lost to One Unsaved Refactor",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Photographing Each Inspection Stage",
+      "start_sec": 40.434
+    },
+    {
+      "act_num": 3,
+      "label": "The Only Four Git Words You Need",
+      "start_sec": 82.752
+    },
+    {
+      "act_num": 4,
+      "label": "One Verified Slice Equals One Small Commit",
+      "start_sec": 124.574
+    },
+    {
+      "act_num": 5,
+      "label": "Two Hard Safety Rules on Shared Branches",
+      "start_sec": 169.282
+    },
+    {
+      "act_num": 6,
+      "label": "Your Checkpoint Habit Prompt",
+      "start_sec": 205.766
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "operations",
+      "start": 0.35,
+      "end": 11.846,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "asked",
+      "start": 12.246,
+      "end": 26.478,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "save",
+      "start": 27.228,
+      "end": 39.684,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "snapshot",
+      "start": 40.434,
+      "end": 52.95,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "suppose",
+      "start": 53.7,
+      "end": 65.796,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "rewind",
+      "start": 66.196,
+      "end": 81.652,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "strip",
+      "start": 82.752,
+      "end": 90.696,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "branch",
+      "start": 91.096,
+      "end": 110.944,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "memorize",
+      "start": 111.694,
+      "end": 124.174,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "rhythm",
+      "start": 124.574,
+      "end": 138.566,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "auditors",
+      "start": 139.316,
+      "end": 150.596,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "push",
+      "start": 150.996,
+      "end": 160.764,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "backup",
+      "start": 161.164,
+      "end": 168.532,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "force",
+      "start": 169.282,
+      "end": 185.794,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "overwrite",
+      "start": 186.544,
+      "end": 196.384,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "protected",
+      "start": 196.784,
+      "end": 205.016,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "green",
+      "start": 205.766,
+      "end": 220.682,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "throw",
+      "start": 221.782,
+      "end": 236.23,
+      "pause_after_ms": 400
+    }
+  ]
+}

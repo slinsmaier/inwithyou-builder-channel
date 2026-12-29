@@ -1,0 +1,266 @@
+{
+  "series_id": "s03",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "ep_num": "13",
+  "slug": "immutable_audit_trails",
+  "format": "core_course",
+  "phase": "Phase 3 · Compliance, Audits & Privacy Laws",
+  "title": "Designing Tamper-Evident Audit Logs Finance Loves",
+  "youtube_title": "S03 Ep 13: Immutable Audit Logs Explained for Builders | InfoSec",
+  "mental_model": "Numbered Ink Customs Ledger (No Eraser)",
+  "accent": "teal",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "During a quarterly financial review, an auditor asks who raised a vendor's payout cap from ten thousand to fifty thousand dollars last month. The team checks their database and finds only a single `updated_at` timestamp because the AI overwrote the row in place with zero audit trail.",
+  "tags": [
+    "immutable audit logs explained",
+    "append only audit table",
+    "SOX financial audit trail",
+    "who changed what database",
+    "InfoSec logging for non engineers",
+    "Postgres audit log design",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S03 · EP 13",
+    "phase_tag": "COMPLIANCE & PRIVACY",
+    "headline": "Build Real Audit Logs",
+    "graphic_kicker": "APPEND-ONLY INK",
+    "graphic_big": "5 W's",
+    "graphic_sub": "WHO · WHAT · BEFORE · AFTER"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Coding agents add only `created_at` and `updated_at` columns, overwriting previous values in place so nobody can ever answer who changed a price, approval, or permission two weeks ago.",
+    "production_fix": "Create an append-only `audit_events` table written inside the same ACID transaction as every sensitive state change, recording actor ID, action, target ID, before/after JSON diff, and UTC timestamp, with UPDATE and DELETE revoked on that table.",
+    "prompt_to_probe_ai": "Create an append-only audit_events table recording actor_id, action, target_type, target_id, before_json, after_json, request_id, and UTC created_at inside the same Postgres transaction as every approval, permission edit, or export. Revoke UPDATE and DELETE on audit_events.",
+    "arb_infosec_question": "Can an admin or bug silently alter or delete historical approval records, and does your audit log capture exact before-and-after values?",
+    "agent_rule": "Log every sensitive write, role change, approval, and bulk export into an append-only audit_events table inside the same DB transaction, capturing actor, target, before/after values, and UTC timestamp."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Missing Paper Trail Behind a $50,000 Cap Bump",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Only One Timestamp Left",
+        "stat": "$50K",
+        "stat_label": "Cap Raised · Zero Who/Before",
+        "sub": "UPDATED_AT IS NOT AN AUDIT LOG",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "direct, opening with a real Finance audit freeze",
+          "trigger_word": "auditor",
+          "pause_after_ms": 400,
+          "text": "During quarterly close, a Finance auditor spots a vendor's auto-payout cap sitting at fifty thousand dollars instead of ten thousand. She asks one simple question: who raised that cap, when, and what was the old value?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "wry, revealing the empty answer",
+          "trigger_word": "overwrote",
+          "pause_after_ms": 750,
+          "text": "The builder opens the database and sees only one column: updated_at Tuesday at 2 PM. Because the AI overwrote the row in place, the old cap and the person who changed it vanished without a trace."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp, busting the updated_at myth",
+          "trigger_word": "pencil",
+          "pause_after_ms": 750,
+          "text": "An updated_at column is a pencil ledger with an eraser. For regulated approvals, permissions, and money, Finance and InfoSec require permanent ink."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Numbered Ink Customs Ledger (No Eraser)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Permanent Ink Only",
+        "left_tag": "OVERWRITE ROW",
+        "left_text": "Erases Past · Hides Actor",
+        "wall_text": "APPEND ONLY",
+        "right_tag": "AUDIT LEDGER",
+        "right_text": "Every Change Stamped Forever",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the numbered customs book picture",
+          "trigger_word": "numbered",
+          "pause_after_ms": 750,
+          "text": "Picture an official customs inspection book with numbered pages written in permanent ink. <short pause> Nobody ever erases line forty-two. If a value changes, an inspector writes a brand-new line forty-three showing the old value, the new value, their badge number, and the exact minute."
+        },
+        {
+          "speaker": "Sam",
+          "style": "translating straight to Postgres",
+          "trigger_word": "append",
+          "pause_after_ms": 400,
+          "text": "In Postgres, that is one clean append-only table called audit_events. Your app user gets INSERT and SELECT permissions on that table, while UPDATE and DELETE permissions are revoked at the database level."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, emphasizing why database-level append-only matters",
+          "trigger_word": "tamper",
+          "pause_after_ms": 1100,
+          "text": "Revoking UPDATE and DELETE means even a buggy script or a compromised admin button cannot quietly rewrite last Tuesday's history. It becomes genuinely tamper-evident."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Six Columns Every Audit Row Must Capture",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Six Exact Audit Columns",
+        "slip_title": "AUDIT_EVENTS ROW",
+        "lines": [
+          "actor_id · action · target_id",
+          "before: { cap: 10000 }",
+          "after:  { cap: 50000 } · utc"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, wanting the exact column list",
+          "trigger_word": "columns",
+          "pause_after_ms": 400,
+          "text": "What exact columns belong on every audit_events row so we answer every possible auditor question on the first try?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "rhythmic, naming all six crisp fields",
+          "trigger_word": "before",
+          "pause_after_ms": 750,
+          "text": "Six fields cover everything cleanly. Record actor_id from SSO, action name, and target record ID. Add before_json, after_json, and an exact UTC timestamp plus trace ID."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Write the Audit Row Inside the Same Transaction",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Same ACID Transaction",
+        "bad_tag": "SEPARATE WRITE",
+        "bad_text": "Cap Changes · Log Fails",
+        "bad_meta": "UNLOGGED CHANGE",
+        "good_tag": "ATOMIC COMMIT",
+        "good_text": "Cap + Audit Commit Together",
+        "good_meta": "ZERO GAPS",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharp, catching a classic AI sequencing bug",
+          "trigger_word": "subtle",
+          "pause_after_ms": 750,
+          "text": "Here is the subtle bug coding agents introduce: they update the vendor cap first, then write the audit row in a second separate step. If the server hiccups between step one and step two, the fifty-thousand-dollar change happens with zero audit trail."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting straight back to Series One Mod 13",
+          "trigger_word": "envelope",
+          "pause_after_ms": 400,
+          "text": "Wrap both the business update and the audit_events insert inside the exact same Postgres ACID transaction envelope. Either both commit together, or both roll back together."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, pointing out another subtle log trap",
+          "trigger_word": "clock",
+          "pause_after_ms": 750,
+          "text": "Always stamp audit timestamps on the database server in UTC, never trusting a browser clock from a user's laptop. That keeps global incident timelines accurate to the millisecond."
+        },
+        {
+          "speaker": "Sam",
+          "style": "nodding, liking the clean forensic proof",
+          "trigger_word": "server",
+          "pause_after_ms": 400,
+          "text": "Server-generated UTC timestamps plus actor IDs from SSO turn every financial dispute into a ten-second lookup."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "What Events to Log (Without Drowning in Noise)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Must-Log Events",
+        "rungs": [
+          "1. Approvals & Money",
+          "2. Role Edits",
+          "3. Bulk Exports",
+          "4. 403 Denials"
+        ],
+        "highlight_index": 2,
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, avoiding noisy junk logs",
+          "trigger_word": "mouse",
+          "pause_after_ms": 400,
+          "text": "We do not want to log every mouse hover or harmless page load. Which exact events deserve permanent ink?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, naming the four high-value categories",
+          "trigger_word": "exports",
+          "pause_after_ms": 750,
+          "text": "Log four categories cleanly: money or approval state changes, user role and setting edits, bulk CSV exports or sensitive document views, and failed 403 authorization denials. Note that logging bulk exports catches insider data theft immediately."
+        },
+        {
+          "speaker": "Sam",
+          "style": "pointing out the bonus UI tab for auditors",
+          "trigger_word": "viewer",
+          "pause_after_ms": 400,
+          "text": "And exposing one clean read-only Audit Log viewer tab for Finance and Compliance means they can self-serve answers in five seconds without ever emailing you for database dumps."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, adding a simple retention reminder",
+          "trigger_word": "index",
+          "pause_after_ms": 750,
+          "text": "Add a database index on target_id and created_at inside audit_events too, so pulling a complete six-month timeline for any invoice takes two milliseconds."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Immutable Audit Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Wire Append-Only Audits",
+        "slip_title": "AUDIT LEDGER PROMPT",
+        "lines": [
+          "Add append-only audit_events.",
+          "Revoke UPDATE and DELETE.",
+          "Commit inside same ACID tx."
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "revoke",
+          "pause_after_ms": 1100,
+          "text": "Add this prompt to every financial or operational workflow. <short pause> Build an append-only audit_events table inside the same ACID transaction as every sensitive write. Capture actor, action, target, before and after JSON, and UTC timestamp, then revoke UPDATE and DELETE."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 14",
+          "trigger_word": "vendor",
+          "pause_after_ms": 400,
+          "text": "Permanent ink, zero mystery cap hikes. Next in Episode Fourteen, we demystify Third-Party Vendor Risk reviews and Data Processing Agreements so onboarding a new cloud or AI tool never stalls for months."
+        }
+      ]
+    }
+  ]
+}

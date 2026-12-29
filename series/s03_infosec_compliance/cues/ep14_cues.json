@@ -1,0 +1,197 @@
+{
+  "series_id": "s03",
+  "ep_num": "14",
+  "slug": "third_party_vendor_risk_reviews",
+  "title": "Passing Third-Party Vendor Risk & DPA Questionnaires",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 238.118,
+  "act_starts": [
+    0.35,
+    42.93,
+    80.952,
+    117.542,
+    171.202,
+    204.782
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $49 SaaS API That Stalled Launch for Nine Weeks",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Customs Clearance for Sub-Contracted Carriers",
+      "start_sec": 42.93
+    },
+    {
+      "act_num": 3,
+      "label": "The Five-Minute Trust Center Pre-Check",
+      "start_sec": 80.952
+    },
+    {
+      "act_num": 4,
+      "label": "The Zero-Queue Superpower: Reuse Existing Approved Vendors",
+      "start_sec": 117.542
+    },
+    {
+      "act_num": 5,
+      "label": "Maintain One Clean Vendor Inventory Table",
+      "start_sec": 171.202
+    },
+    {
+      "act_num": 6,
+      "label": "Your Vendor Inventory Prompt",
+      "start_sec": 204.782
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "forty",
+      "start": 0.35,
+      "end": 11.27,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "nine",
+      "start": 11.67,
+      "end": 28.086,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "blame",
+      "start": 28.836,
+      "end": 42.18,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "airport",
+      "start": 42.93,
+      "end": 60.174,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "dpa",
+      "start": 60.924,
+      "end": 66.228,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "promise",
+      "start": 66.628,
+      "end": 79.852,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "minutes",
+      "start": 80.952,
+      "end": 88.224,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "trust",
+      "start": 88.624,
+      "end": 108.424,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "startup",
+      "start": 109.174,
+      "end": 117.142,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "catalog",
+      "start": 117.542,
+      "end": 137.606,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "already",
+      "start": 138.356,
+      "end": 150.38,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "download",
+      "start": 150.78,
+      "end": 162.948,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "procurement",
+      "start": 163.698,
+      "end": 170.802,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "inventory",
+      "start": 171.202,
+      "end": 186.802,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "hidden",
+      "start": 187.552,
+      "end": 193.504,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "subscribe",
+      "start": 193.904,
+      "end": 204.032,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "inventory",
+      "start": 204.782,
+      "end": 222.794,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "retention",
+      "start": 223.894,
+      "end": 237.118,
+      "pause_after_ms": 400
+    }
+  ]
+}

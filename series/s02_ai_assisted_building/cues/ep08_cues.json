@@ -1,0 +1,205 @@
+{
+  "series_id": "s02",
+  "ep_num": "08",
+  "slug": "reading_diffs_without_coding",
+  "title": "How to Read an AI Code Diff Without Knowing Syntax",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 231.68,
+  "act_starts": [
+    0.35,
+    36.474,
+    72.97,
+    119.72,
+    166.156,
+    202.736
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Accept-All Trap",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Pass One: Check Only the File List",
+      "start_sec": 36.474
+    },
+    {
+      "act_num": 3,
+      "label": "Pass Two: Inspect the Red Deleted Lines",
+      "start_sec": 72.97
+    },
+    {
+      "act_num": 4,
+      "label": "Pass Three: Hunt Hardcoded Secrets & Mocks",
+      "start_sec": 119.72
+    },
+    {
+      "act_num": 5,
+      "label": "Use a Second Prompt as Your Translator",
+      "start_sec": 166.156
+    },
+    {
+      "act_num": 6,
+      "label": "Your Pre-Accept Flashlight Prompt",
+      "start_sec": 202.736
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "accept",
+      "start": 0.35,
+      "end": 13.046,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "removed",
+      "start": 13.446,
+      "end": 24.558,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "flashlight",
+      "start": 25.308,
+      "end": 35.724,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "filenames",
+      "start": 36.474,
+      "end": 46.374,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "middleware",
+      "start": 47.124,
+      "end": 56.724,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "filename",
+      "start": 57.124,
+      "end": 72.22,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "red",
+      "start": 72.97,
+      "end": 88.894,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "words",
+      "start": 89.994,
+      "end": 98.61,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "why",
+      "start": 99.01,
+      "end": 108.658,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "apologizes",
+      "start": 109.408,
+      "end": 119.32,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "hunting",
+      "start": 119.72,
+      "end": 127.088,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "skip",
+      "start": 127.488,
+      "end": 145.464,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "cheat",
+      "start": 146.214,
+      "end": 155.07,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "search",
+      "start": 155.47,
+      "end": 165.406,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "translator",
+      "start": 166.156,
+      "end": 178.564,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "pull",
+      "start": 179.314,
+      "end": 188.146,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "owner",
+      "start": 188.546,
+      "end": 201.986,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "bullets",
+      "start": 202.736,
+      "end": 218.036,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "creep",
+      "start": 219.136,
+      "end": 230.68,
+      "pause_after_ms": 400
+    }
+  ]
+}

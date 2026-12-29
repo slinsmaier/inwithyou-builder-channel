@@ -1,0 +1,189 @@
+{
+  "series_id": "s02",
+  "ep_num": "14",
+  "slug": "security_prompting_and_red_teaming",
+  "title": "Making Your AI Red-Team Its Own Code",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 238.438,
+  "act_starts": [
+    0.35,
+    43.554,
+    85.032,
+    133.732,
+    179.376,
+    202.366
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Forty-Second Catch That Saved a Supplier Launch",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Hiring an Independent Home Inspector",
+      "start_sec": 43.554
+    },
+    {
+      "act_num": 3,
+      "label": "The Five-Attack Corporate Red-Team Sweep",
+      "start_sec": 85.032
+    },
+    {
+      "act_num": 4,
+      "label": "Demand Concrete Exploits, Not Vague Advice",
+      "start_sec": 133.732
+    },
+    {
+      "act_num": 5,
+      "label": "Close Every Red-Team Finding With a Guardrail Test",
+      "start_sec": 179.376
+    },
+    {
+      "act_num": 6,
+      "label": "Your Hostile Inspector Prompt",
+      "start_sec": 202.366
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "supplier",
+      "start": 0.35,
+      "end": 10.91,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "rival",
+      "start": 11.31,
+      "end": 27.63,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "fixed",
+      "start": 28.38,
+      "end": 42.804,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "inspector",
+      "start": 43.554,
+      "end": 56.046,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "thread",
+      "start": 56.796,
+      "end": 64.884,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "because",
+      "start": 65.284,
+      "end": 83.932,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "five",
+      "start": 85.032,
+      "end": 90.72,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "ownership",
+      "start": 91.12,
+      "end": 107.8,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "secrets",
+      "start": 108.55,
+      "end": 132.982,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "generic",
+      "start": 133.732,
+      "end": 144.46,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "force",
+      "start": 144.86,
+      "end": 158.996,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "should",
+      "start": 159.746,
+      "end": 167.138,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "strongest",
+      "start": 167.538,
+      "end": 178.626,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "inspector",
+      "start": 179.376,
+      "end": 192.36,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "walking",
+      "start": 193.11,
+      "end": 201.966,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "trust",
+      "start": 202.366,
+      "end": 224.914,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "checkpoints",
+      "start": 226.014,
+      "end": 237.438,
+      "pause_after_ms": 400
+    }
+  ]
+}

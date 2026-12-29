@@ -1,0 +1,267 @@
+{
+  "series_id": "s03",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "ep_num": "07",
+  "slug": "sso_scim_and_offboarding",
+  "format": "core_course",
+  "phase": "Phase 2 · Identity, Access & Secrets",
+  "title": "SSO, SCIM & Why HR Offboarding Must Kill Access in Seconds",
+  "youtube_title": "S03 Ep 07: SSO, SCIM & Instant HR Offboarding Explained | InfoSec",
+  "mental_model": "Central Airport Badge Deactivation Desk",
+  "accent": "brick",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Sales Operations lead builds a commission portal with local email-and-password login because setting up corporate SSO felt slow. Six months later, an audit discovers four ex-employees who joined a competitor still have active logins downloading quarterly territory sheets.",
+  "tags": [
+    "SSO and SCIM explained",
+    "HR offboarding security",
+    "OIDC SAML plain english",
+    "SOC2 termination audit",
+    "orphan accounts risk",
+    "InfoSec for non engineers",
+    "enterprise internal tools",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S03 · EP 07",
+    "phase_tag": "IDENTITY, ACCESS & SECRETS",
+    "headline": "Kill Orphan Logins",
+    "graphic_kicker": "CENTRAL BADGE DESK",
+    "graphic_big": "SSO",
+    "graphic_sub": "+ SCIM INSTANT REVOKE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Coding agents scaffold a local `users` table with custom passwords or magic links in 30 seconds, creating shadow orphan accounts that stay active forever after HR offboards an employee.",
+    "production_fix": "Delegate login strictly to corporate SSO (OIDC/SAML via Okta, Entra ID, or Google Workspace), keep sessions short or centrally revocable, and use SCIM or group claims so HR termination kills access automatically.",
+    "prompt_to_probe_ai": "Remove any local password or signup table. Wire authentication exclusively through corporate OIDC SSO with HttpOnly Secure SameSite cookies, map roles from SSO group claims, and document how HR deprovisioning revokes active sessions within minutes.",
+    "arb_infosec_question": "When HR terminates an employee in Workday and Okta, how do we prove their access to this tool is revoked automatically without anyone remembering a manual checklist?",
+    "agent_rule": "Never build local email/password auth for internal corporate apps; wire corporate OIDC/SAML SSO with short-lived revocable sessions and SSO-driven role sync."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Four Ex-Employees Still Downloading Q3 Pricing",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Four Ghost Logins Live",
+        "stat": "4",
+        "stat_label": "Ex-Staff Still Logged In",
+        "sub": "CUSTOM PASSWORD TABLE TRAP",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sober, opening with one of the top SOC2 audit failures in corporate America",
+          "trigger_word": "commission",
+          "pause_after_ms": 400,
+          "text": "A Sales Ops lead built a handy commission portal with a coding agent. Because wiring corporate Okta looked slow, she let the AI build a simple email-and-password login screen in thirty seconds."
+        },
+        {
+          "speaker": "Sam",
+          "style": "wry, revealing the audit nightmare six months later",
+          "trigger_word": "competitor",
+          "pause_after_ms": 750,
+          "text": "Six months later, an internal audit checked active accounts and found four departed reps still holding live logins. Two of them now worked at a direct competitor, and nobody had remembered to manually delete their rows."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, direct, explaining why custom passwords are an instant InfoSec red card",
+          "trigger_word": "orphan",
+          "pause_after_ms": 750,
+          "text": "Security teams call those orphan accounts, and they are the single fastest way to fail a SOC2 audit. Every separate password table you invent is one more door HR does not know exists when someone leaves."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Central Airport Badge Deactivation Desk",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "One Central Kill Switch",
+        "left_tag": "LOCAL AUTH",
+        "left_text": "12 Keys To Chase",
+        "wall_text": "SSO + SCIM",
+        "right_tag": "CENTRAL",
+        "right_text": "1 Click Kills All",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the central airport security desk picture",
+          "trigger_word": "badge",
+          "pause_after_ms": 750,
+          "text": "Imagine an airport where every single gate had its own separate brass padlock. When an employee quit, security would have to jog to forty gates changing locks by hand. <short pause> Instead, one central badge desk clicks Deactivate once, and every card reader across the airport flashes red immediately."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, separating SSO and SCIM cleanly",
+          "trigger_word": "scim",
+          "pause_after_ms": 400,
+          "text": "Okay, everyone has heard of SSO, Single Sign-On. What is SCIM, and why do InfoSec engineers bring up both words together?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, giving the clearest two-sentence distinction",
+          "trigger_word": "checks",
+          "pause_after_ms": 1100,
+          "text": "SSO checks your badge at the front door when you walk in. SCIM is the automated phone line from HR's badge desk to your app. It signals when Maya switches teams or David leaves at nine AM, disabling his profile right away."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "OIDC vs. SAML Without Getting Lost in Acronyms",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "OIDC vs. SAML Simply",
+        "bad_tag": "SAML XML",
+        "bad_text": "Older Standard",
+        "bad_meta": "HEAVIER",
+        "good_tag": "OIDC JSON",
+        "good_text": "Modern OAuth 2.0",
+        "good_meta": "DEFAULT",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, cutting through protocol jargon",
+          "trigger_word": "saml",
+          "pause_after_ms": 400,
+          "text": "When I open an IT ticket asking for corporate SSO, they ask whether my app speaks OIDC or SAML. Which one should a modern AI builder request?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, giving the effortless default",
+          "trigger_word": "json",
+          "pause_after_ms": 750,
+          "text": "Ask for OIDC, OpenID Connect, first. It speaks clean modern JSON over HTTPS, every modern web framework supports it cleanly, and Okta, Microsoft Entra ID, and Google Workspace all issue OIDC client credentials in five minutes."
+        },
+        {
+          "speaker": "Sam",
+          "style": "double-checking passwordless links too",
+          "trigger_word": "magic",
+          "pause_after_ms": 400,
+          "text": "And what about emailing six-digit magic login codes to work emails as a quick substitute?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "measured, noting the exact catch",
+          "trigger_word": "mfa",
+          "pause_after_ms": 750,
+          "text": "Better than local passwords, yet still weaker than corporate SSO because it bypasses company MFA hardware keys, device posture checks, and central sign-in logs. Stick to real OIDC SSO."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Session Revocation Catch After SSO Login",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Close The Session Gap",
+        "nodes": [
+          "HR Disables",
+          "SSO Blocks New",
+          "Short 15m Token",
+          "Session Dead"
+        ],
+        "highlight_index": 2,
+        "sub": "NO 30-DAY IMMORTAL COOKIES",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharp, tying directly back to Series One Mod 15",
+          "trigger_word": "cookie",
+          "pause_after_ms": 750,
+          "text": "Watch one subtle gap: SSO blocks a fired employee from signing in again. However, an already-open browser session stays alive until the cookie expires or hits a server revocation check."
+        },
+        {
+          "speaker": "Sam",
+          "style": "recalling the exact clean fix",
+          "trigger_word": "fifteen",
+          "pause_after_ms": 400,
+          "text": "Keep access tokens capped at fifteen minutes max, or back sessions with server-side Redis state plus an instant admin revoke button. Within minutes of HR clicking offboard, every active tab locks out."
+        },
+        {
+          "speaker": "Clara",
+          "style": "practical, noting how to test offboarding cleanly",
+          "trigger_word": "test",
+          "pause_after_ms": 750,
+          "text": "Ask IT for one test SSO user during staging, log in, deactivate that test user, and confirm your app kicks them out within fifteen minutes. Screenshot that proof for InfoSec."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Sync Roles From SSO Groups Automatically",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Three Offboarding Proofs",
+        "rungs": [
+          "1. Zero Local Password Table",
+          "2. Roles Mapped From SSO",
+          "3. Session Dies <= 15 Min"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, giving the clean role-change pattern",
+          "trigger_word": "nobody",
+          "pause_after_ms": 750,
+          "text": "Even when nobody quits, employees switch teams every month. When your app reads roles directly from corporate SSO group claims on login and refresh, transferring from Finance to Marketing removes Finance approval rights automatically with zero manual admin clicks."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling at how little maintenance that creates",
+          "trigger_word": "zero",
+          "pause_after_ms": 400,
+          "text": "Zero password resets, zero orphan accounts, zero manual role chasing when people switch teams."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, reinforcing contractor hygiene",
+          "trigger_word": "contractors",
+          "pause_after_ms": 750,
+          "text": "And insist that external contractors and agencies also log in through your corporate guest SSO directory, never through shared team accounts or personal Gmail addresses."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your SSO-Only Enforcement Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Enforce Corporate SSO",
+        "slip_title": "SSO-ONLY PROMPT",
+        "lines": [
+          "Delete local password auth.",
+          "Wire corporate OIDC SSO.",
+          "Map roles from SSO groups."
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "paste",
+          "pause_after_ms": 1100,
+          "text": "Paste this straight into your repo rules for every internal tool. <short pause> Remove any local signup or password table and wire corporate OIDC SSO with HttpOnly Secure cookies. Cap access tokens at fifteen minutes, and sync roles from SSO group claims."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 08",
+          "trigger_word": "secrets",
+          "pause_after_ms": 400,
+          "text": "One badge desk, zero ghost accounts. Next in Episode Eight, we lock down secrets management, environment variables, and key rotation so an API key never leaks into GitHub."
+        }
+      ]
+    }
+  ]
+}

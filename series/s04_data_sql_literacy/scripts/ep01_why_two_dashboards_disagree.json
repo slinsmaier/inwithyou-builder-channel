@@ -1,0 +1,240 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "01",
+  "slug": "why_two_dashboards_disagree",
+  "format": "core_course",
+  "phase": "Phase 1 · Operational Tables vs. Analytical Archives",
+  "title": "Why Two Executive Dashboards Never Show the Same Number",
+  "youtube_title": "S04 Ep 01: Why Two Executive Dashboards Never Show the Same Number",
+  "mental_model": "The National Archive & Shipping Manifests",
+  "accent": "teal",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "At Monday's executive QBR, the Sales VP's dashboard reports $4.2 million in Q3 bookings while Finance's slide reports $3.7 million from the exact same company database. Neither team lied: they counted different timestamps, refund rules, and duplicate line items.",
+  "tags": [
+    "why two dashboards disagree",
+    "metric drift corporate analytics",
+    "data literacy for non engineers",
+    "SQL analytics for business builders",
+    "bookings vs revenue definition",
+    "data modeling plain english",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 01",
+    "phase_tag": "DATA & SQL LITERACY",
+    "headline": "Why Dashboards Disagree",
+    "graphic_kicker": "SAME DATABASE",
+    "graphic_big": "$4.2M?",
+    "graphic_sub": "VS $3.7M IN ONE MEETING"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders ask an AI coding agent to add a 'Revenue Dashboard' straight on top of live app tables without defining grain, timezone cutoffs, refunds, or cancelled statuses, creating instant metric drift against Finance.",
+    "production_fix": "Before building any executive metric card, write a four-line Metric Card Definition inside METRICS.md locking down: exact source table, timestamp column + timezone, included/excluded statuses, and reconciliation match against Finance.",
+    "prompt_to_probe_ai": "Before writing any dashboard SQL, list the four hidden assumptions inside our 'Total Revenue' metric: exact table grain, date/timezone column, treatment of refunds and cancelled orders, and any join that could multiply row counts.",
+    "arb_infosec_question": "Does your app's executive dashboard tie out penny-for-penny with Finance's source-of-truth definition, and where are the exact SQL rules documented?",
+    "agent_rule": "Never build a dashboard metric without documenting its source table, timestamp timezone, status filters, and grain in METRICS.md and verifying it reconciles against Finance's numbers."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Two Vice Presidents, One Database, Half a Million Apart",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Same DB, Two Totals",
+        "stat": "$500K",
+        "stat_label": "Gap Between Two QBR Slides",
+        "sub": "NEITHER TEAM LIED",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "relatable, kicking off Series 04 with a classic boardroom scene",
+          "trigger_word": "monday",
+          "pause_after_ms": 400,
+          "text": "Welcome to Series Four: Data Modeling, SQL, and Analytics Literacy for Builders. Picture Monday morning's QBR. Slide four from Sales shows four point two million dollars in Q3 bookings. Slide seven from Finance shows three point seven million dollars from the EXACT same company database."
+        },
+        {
+          "speaker": "Sam",
+          "style": "wry, painting the awkward twenty-minute derailment",
+          "trigger_word": "broken",
+          "pause_after_ms": 750,
+          "text": "Instantly the whole meeting stalls for twenty-five minutes arguing over whose dashboard is broken. Nobody made up numbers. So how do two honest teams pull totals half a million dollars apart?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, unveiling our Series 04 physical mental model",
+          "trigger_word": "archive",
+          "pause_after_ms": 750,
+          "text": "Welcome to the National Archive and Shipping Manifests. Every internal app you build becomes an executive reporting request within thirty days. Dashboards almost never break because of bad math. They disagree because of four silent definition mismatches."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Four Silent Causes of Metric Drift",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Drift Causes",
+        "rungs": [
+          "1. Which Date & Timezone",
+          "2. Refunds & Cancellations",
+          "3. Duplicate Join Fan-Out",
+          "4. Live vs. Nightly Sync"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, revealing the four universal culprits",
+          "trigger_word": "culprits",
+          "pause_after_ms": 750,
+          "text": "When two corporate dashboards disagree, check four culprits in sixty seconds. <short pause> Culprit one: date and timezone. Sales counted contracts signed by midnight Pacific Time, while Finance counted invoices paid in UTC. Culprit two: status filters. Sales included pending renewals and ignored partial refunds."
+        },
+        {
+          "speaker": "Sam",
+          "style": "nodding fast, recognizing culprits three and four",
+          "trigger_word": "three",
+          "pause_after_ms": 400,
+          "text": "And culprit three is the sneakiest bug AI coding agents write: joining an orders table to a three-line-item table and accidentally counting the order total three times!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming cleanly",
+          "trigger_word": "freshness",
+          "pause_after_ms": 1100,
+          "text": "Exact hit! Plus culprit four: data freshness. Your internal app queries live production rows from two seconds ago, while the company BI warehouse synced at three AM last night. Four tiny silent choices easily swing a total by half a million dollars."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Why Every Internal App Becomes a Reporting Source in 30 Days",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "App Turns Into BI",
+        "nodes": [
+          "Build App",
+          "Team Uses It",
+          "VP Wants Chart",
+          "Numbers Clash"
+        ],
+        "highlight_index": 2,
+        "sub": "INEVITABLE AT DAY 30",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "smiling, describing what happens to every builder right after launch",
+          "trigger_word": "chart",
+          "pause_after_ms": 400,
+          "text": "You build a simple vendor approval tool just to save Ops time. Three weeks later, your VP says, 'Love this tool! Can you add a quick chart showing quarterly spend by region?'"
+        },
+        {
+          "speaker": "Clara",
+          "style": "practical, warning against the quick AI dashboard prompt",
+          "trigger_word": "invents",
+          "pause_after_ms": 750,
+          "text": "If you tell your AI agent 'add a quarterly spend chart', the agent happily invents its own status filters, timezone cutoffs, and SQL joins without asking Finance. One Monday morning later, your beautiful app dashboard clashes publicly with the CFO's deck."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Four-Line Metric Card Before Any SQL Runs",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Define Before Querying",
+        "bad_tag": "VAGUE PROMPT",
+        "bad_text": "Show Total Revenue",
+        "bad_meta": "INSTANT DRIFT",
+        "good_tag": "METRIC CARD",
+        "good_text": "Table · Clock · Filter",
+        "good_meta": "TIES TO FINANCE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp, introducing the repeatable builder habit",
+          "trigger_word": "card",
+          "pause_after_ms": 750,
+          "text": "Stop metric drift before writing one line of SQL using a four-line Metric Card inside METRICS.md. Line one: exact source table and unit per row. Line two: exact timestamp column and timezone. Line three: explicit included and excluded statuses. Line four: Finance or BI contact who verified the match."
+        },
+        {
+          "speaker": "Sam",
+          "style": "relieved, picturing how fast a QBR question gets settled now",
+          "trigger_word": "tooltip",
+          "pause_after_ms": 400,
+          "text": "Even better: put a tiny info tooltip right beside every big number on the dashboard showing that exact definition and last-synced timestamp. Executives stop arguing instantly and trust the screen."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "What You Will Master Across Series Four",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Fluent Data Builder",
+        "left_tag": "BEFORE S04",
+        "left_text": "Trusts AI SQL Blindly",
+        "wall_text": "18 EPS",
+        "right_tag": "AFTER S04",
+        "right_text": "Audits Any Query Fast",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "energetic, mapping out the 18-episode roadmap",
+          "trigger_word": "eighteen",
+          "pause_after_ms": 750,
+          "text": "Across eighteen crisp episodes, we turn you into a fluent corporate data builder without turning you into a full-time analyst. We decode operational tables versus warehouses, table grain, and reading AI SQL in sixty seconds. Then we tackle join fan-out traps, dirty corporate CSV imports, hybrid vector search, and PII masking."
+        },
+        {
+          "speaker": "Sam",
+          "style": "enthusiastic, reinforcing the practical payoff",
+          "trigger_word": "audit",
+          "pause_after_ms": 400,
+          "text": "You do not need to memorize complex SQL syntax from scratch. You just need sharp eyes to audit what your AI coding agent wrote before a VP puts it on a board slide."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your First Metric Audit Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Lock Metric Rules",
+        "slip_title": "METRICS.MD PROMPT",
+        "lines": [
+          "Before writing chart SQL:",
+          "State table, timezone, filters",
+          "and test against Finance."
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "assumption",
+          "pause_after_ms": 1100,
+          "text": "Use this prompt before adding any KPI card to an internal app. <short pause> Before generating dashboard SQL, write a four-line Metric Card in METRICS.md listing exact source table, row grain, timestamp timezone, and status exclusions. Flag any hidden assumption that could drift from Finance's official numbers."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, bridging into Episode 2",
+          "trigger_word": "warehouse",
+          "pause_after_ms": 400,
+          "text": "Define the metric first, chart second, and eliminate Monday QBR math battles for good. Next in Episode Two, we unpack why your live app database and your company's data warehouse are two totally different buildings."
+        }
+      ]
+    }
+  ]
+}

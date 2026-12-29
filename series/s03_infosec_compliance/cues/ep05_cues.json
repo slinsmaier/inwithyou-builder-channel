@@ -1,0 +1,197 @@
+{
+  "series_id": "s03",
+  "ep_num": "05",
+  "slug": "data_minimization_and_retention",
+  "title": "The Cheapest Data to Protect Is Data You Never Store",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 239.5,
+  "act_starts": [
+    0.35,
+    39.258,
+    79.488,
+    125.74,
+    174.528,
+    208.564
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Three-Year Attic of Twelve Thousand Resumes",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Empty Customs Warehouse vs. Hoarder Attic",
+      "start_sec": 39.258
+    },
+    {
+      "act_num": 3,
+      "label": "Know the Two Opposite Clocks: Keep vs. Expire",
+      "start_sec": 79.488
+    },
+    {
+      "act_num": 4,
+      "label": "Automate Expiration, Never Promise Manual Cleanup",
+      "start_sec": 125.74
+    },
+    {
+      "act_num": 5,
+      "label": "The Three-Column Retention Table Privacy Officers Love",
+      "start_sec": 174.528
+    },
+    {
+      "act_num": 6,
+      "label": "Your Minimization & Retention Prompt",
+      "start_sec": 208.564
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "recruiting",
+      "start": 0.35,
+      "end": 13.742,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "twelve",
+      "start": 14.142,
+      "end": 27.174,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "liability",
+      "start": 27.924,
+      "end": 38.508,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "airport",
+      "start": 39.258,
+      "end": 52.47,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "fields",
+      "start": 53.22,
+      "end": 62.844,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "delete",
+      "start": 63.244,
+      "end": 78.388,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "series",
+      "start": 79.488,
+      "end": 93.0,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "separate",
+      "start": 93.4,
+      "end": 112.96,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "anonymize",
+      "start": 113.71,
+      "end": 124.99,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "calendar",
+      "start": 125.74,
+      "end": 135.124,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "lifecycle",
+      "start": 135.524,
+      "end": 154.748,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "smaller",
+      "start": 155.498,
+      "end": 166.25,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "faster",
+      "start": 167.0,
+      "end": 174.128,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "table",
+      "start": 174.528,
+      "end": 186.6,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "privacy",
+      "start": 187.35,
+      "end": 198.966,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "owner",
+      "start": 199.366,
+      "end": 207.814,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "unneeded",
+      "start": 208.564,
+      "end": 225.064,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "identity",
+      "start": 226.164,
+      "end": 238.5,
+      "pause_after_ms": 400
+    }
+  ]
+}

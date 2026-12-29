@@ -1,0 +1,260 @@
+{
+  "series_id": "s03",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "ep_num": "15",
+  "slug": "ai_model_zero_data_retention",
+  "format": "core_course",
+  "phase": "Phase 3 · Compliance, Audits & Privacy Laws",
+  "title": "Enterprise AI Contracts: Zero Data Retention & Training Opt-Outs",
+  "youtube_title": "S03 Ep 15: Enterprise AI Zero Data Retention & Training Opt-Outs | InfoSec",
+  "mental_model": "Shred-On-Read Diplomatic Pouch",
+  "accent": "plum",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Legal Ops team switches from consumer AI chat to a paid API key assuming 'paid API means zero retention.' During an enterprise review, Privacy points out the default API tier still caches prompts for thirty days for abuse monitoring unless Zero Data Retention (ZDR) is explicitly contracted.",
+  "tags": [
+    "zero data retention ZDR AI",
+    "enterprise LLM privacy",
+    "AI model training opt out",
+    "abuse monitoring logs LLM",
+    "Vertex AI Bedrock Azure OpenAI",
+    "corporate AI governance",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S03 · EP 15",
+    "phase_tag": "COMPLIANCE & PRIVACY",
+    "headline": "Zero Data Retention",
+    "graphic_kicker": "SHRED-ON-READ AI",
+    "graphic_big": "0 DAYS",
+    "graphic_sub": "NO LOGS · NO TRAINING"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders assume any paid AI API key automatically guarantees zero logging, overlooking default 30-day abuse-monitoring retention caches or regional data transfers that fail Legal and Privacy sign-off.",
+    "production_fix": "Understand all three enterprise AI contract layers (No-Training Guarantee, Zero Data Retention / ZDR, and Regional Processing via Vertex AI, Bedrock, Azure, or contracted ZDR endpoints) and verify which tier your key actually activates.",
+    "prompt_to_probe_ai": "Inspect every LLM API call in this repository: verify our base URL routes exclusively through our company's approved enterprise ZDR endpoint (Vertex/Bedrock/Azure or contracted ZDR gateway), disable optional provider prompt logging headers, and document our data region.",
+    "arb_infosec_question": "Does your AI model endpoint disable both model training AND 30-day abuse-monitoring prompt logs under an active Zero Data Retention addendum?",
+    "agent_rule": "Configure all production LLM clients to hit company-approved enterprise ZDR endpoints with explicit data residency and zero optional prompt logging."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Paid API Key That Still Cached Prompts for 30 Days",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Paid Key, 30-Day Cache",
+        "stat": "30d",
+        "stat_label": "Default Abuse-Monitoring Logs",
+        "sub": "NO TRAINING != ZERO RETENTION",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "surprised, busting a misconception almost every builder believes",
+          "trigger_word": "paid",
+          "pause_after_ms": 400,
+          "text": "A Legal Ops team built an internal contract clause reviewer using a paid commercial LLM API key. In their privacy review, they proudly wrote: paid API calls are never trained on, so zero contract data is ever stored."
+        },
+        {
+          "speaker": "Sam",
+          "style": "intrigued, revealing the fine print Privacy caught",
+          "trigger_word": "thirty",
+          "pause_after_ms": 750,
+          "text": "Their Privacy Officer pointed straight to paragraph four of standard API terms. Even without training, standard paid APIs cache prompts on vendor disks for up to thirty days for abuse monitoring. Wait: training opt-out and Zero Data Retention are NOT the same thing?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, incisive, clarifying the exact gap",
+          "trigger_word": "different",
+          "pause_after_ms": 750,
+          "text": "Totally different! Mixing those two guarantees up is the number-one reason enterprise Legal teams slow down AI apps today."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Shred-On-Read Diplomatic Pouch",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Three AI Privacy Tiers",
+        "rungs": [
+          "1. Consumer: Trains On You",
+          "2. Standard API: 30d Logs",
+          "3. Enterprise ZDR: 0d RAM"
+        ],
+        "highlight_index": 2,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, laying out the three distinct tiers crystal clear",
+          "trigger_word": "picture",
+          "pause_after_ms": 750,
+          "text": "Picture three different ways a customs translator handles a confidential contract. <short pause> Tier one, Consumer Free or Personal Plus: the translator photocopies your contract to study and improve their future training."
+        },
+        {
+          "speaker": "Sam",
+          "style": "tracking cleanly to Tier Two",
+          "trigger_word": "drawer",
+          "pause_after_ms": 400,
+          "text": "Tier two, Standard Paid API: the translator promises never to train on your contract, yet locks a temporary copy in a security drawer for thirty days to audit for abuse."
+        },
+        {
+          "speaker": "Clara",
+          "style": "authoritative, landing Tier Three ZDR",
+          "trigger_word": "shred",
+          "pause_after_ms": 1100,
+          "text": "Tier three, Enterprise Zero Data Retention, or ZDR: shred-on-read. The model reads your prompt purely in volatile RAM, returns the answer over TLS, and discards every token instantly with zero disk logging and zero human reviewers."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "How Big Companies Get ZDR Fast: Cloud Model Hosting",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Use Cloud AI Gateways",
+        "left_tag": "DIRECT KEY",
+        "left_text": "Default 30-Day Logs",
+        "wall_text": "CLOUD ZDR",
+        "right_tag": "VERTEX / BEDROCK",
+        "right_text": "Existing Cloud DPA + Region",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, asking how regular teams actually access ZDR without negotiating custom deals",
+          "trigger_word": "negotiate",
+          "pause_after_ms": 400,
+          "text": "Do we have to negotiate a giant custom contract directly with every model lab just to get Zero Data Retention?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, naming the enterprise fast lane",
+          "trigger_word": "bedrock",
+          "pause_after_ms": 750,
+          "text": "Usually not! Call frontier models through your existing cloud platform like Vertex AI, AWS Bedrock, or Azure AI Foundry. You inherit your company's signed cloud DPA, pin US or EU regions, and unlock Zero Data Retention cleanly."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Watch Regional Residency & Stateful API Features",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Check Hidden State Flags",
+        "bad_tag": "SAVES DATA",
+        "bad_text": "store: true · Global",
+        "bad_meta": "BREAKS ZDR",
+        "good_tag": "STATELESS",
+        "good_text": "Pinned Region · 0d",
+        "good_meta": "LEGAL OK",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharp, exposing two sneaky code-level flags that break ZDR",
+          "trigger_word": "stateful",
+          "pause_after_ms": 750,
+          "text": "Watch two code-level traps even when your company DOES have a ZDR contract. Trap one: stateful assistant APIs or `store: true` flags that explicitly ask the vendor to save conversation threads or uploaded PDFs on their servers. Trap two: hitting a global endpoint when EU customers require Frankfurt-only processing."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting straight to our coding agent check",
+          "trigger_word": "stateless",
+          "pause_after_ms": 400,
+          "text": "Keep production LLM calls stateless, store conversation history inside your own company Postgres database instead of the AI vendor's cloud, and pin the exact regional endpoint URL."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, adding a fast logging check",
+          "trigger_word": "double",
+          "pause_after_ms": 750,
+          "text": "Double-check your own backend logs too. Buying a Zero Data Retention AI contract does zero good if your own app prints raw legal contracts into third-party log aggregators."
+        },
+        {
+          "speaker": "Sam",
+          "style": "laughing at how real that irony is",
+          "trigger_word": "right",
+          "pause_after_ms": 400,
+          "text": "Right: enforce ZDR at the model vendor AND scrub sensitive text from your own server logs so the whole chain stays airtight."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "When Is Standard 30-Day API Fine vs. Strict ZDR Mandatory?",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Match AI To Data",
+        "nodes": [
+          "T1/T2 Docs",
+          "Standard API OK",
+          "T3/T4 PII/Legal",
+          "Strict ZDR Only"
+        ],
+        "highlight_index": 3,
+        "sub": "MATCH PASSPORT TO PLANE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "pragmatic, balancing safety with simplicity",
+          "trigger_word": "public",
+          "pause_after_ms": 400,
+          "text": "Wait: does a Tier One public marketing blog helper need strict Legal ZDR, or should we match the AI tier to our Data Passport tier?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, affirming risk-based architecture",
+          "trigger_word": "confidential",
+          "pause_after_ms": 750,
+          "text": "Always match the plane to the passport! Public or low-risk Internal drafts can run on any standard company-approved API. Confidential customer data, M and A documents, legal contracts, and Restricted records must strictly require enterprise ZDR and pinned regional endpoints."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, reinforcing documentation for Legal",
+          "trigger_word": "screenshot",
+          "pause_after_ms": 750,
+          "text": "Save one screenshot of your cloud console showing ZDR active and your pinned region right inside SECURITY_SUMMARY.md so Legal signs off on the first read."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Enterprise AI Endpoint Audit Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Pin Enterprise ZDR Routes",
+        "slip_title": "AI PRIVACY",
+        "lines": [
+          "Use enterprise ZDR URL.",
+          "Pin US or EU region.",
+          "Zero vendor storage."
+        ],
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close to Phase 3 of Series 03",
+          "trigger_word": "pin",
+          "pause_after_ms": 1100,
+          "text": "Run this check on every AI-powered tool before Legal review. <short pause> Audit all LLM client configs in this repo and verify base URLs route through our enterprise ZDR gateway. Pin our cloud region and confirm zero stateful vendor storage flags are active."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, closing Phase 3 and previewing Phase 4",
+          "trigger_word": "threat",
+          "pause_after_ms": 400,
+          "text": "That wraps Phase Three: Compliance, Audits, and Privacy Laws. Next in Episode Sixteen, we kick off our final Phase Four on Threat Modeling and Incident Readiness with the Ten-Minute Threat Model any non-technical builder can run."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "series_id": "s02",
+  "ep_num": "06",
+  "slug": "plan_mode_and_interrogation",
+  "title": "Plan Mode: Make the AI Interview You First",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 229.442,
+  "act_starts": [
+    0.35,
+    38.706,
+    87.664,
+    125.336,
+    164.158,
+    199.706
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Nineteen-File Export Surprise",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Pre-Construction Permit Sign-Off",
+      "start_sec": 38.706
+    },
+    {
+      "act_num": 3,
+      "label": "Turn the Agent Into an Interviewer",
+      "start_sec": 87.664
+    },
+    {
+      "act_num": 4,
+      "label": "Four Red Flags Inside Any AI Plan",
+      "start_sec": 125.336
+    },
+    {
+      "act_num": 5,
+      "label": "The Two-Step Approve Gate",
+      "start_sec": 164.158
+    },
+    {
+      "act_num": 6,
+      "label": "Your Copy-Paste Plan Mode Wrapper",
+      "start_sec": 199.706
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "export",
+      "start": 0.35,
+      "end": 12.734,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "login",
+      "start": 13.134,
+      "end": 25.254,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "action",
+      "start": 26.004,
+      "end": 37.956,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "permit",
+      "start": 38.706,
+      "end": 49.854,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "look",
+      "start": 50.604,
+      "end": 56.7,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "four",
+      "start": 57.1,
+      "end": 76.78,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "nineteen",
+      "start": 77.88,
+      "end": 87.264,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "interview",
+      "start": 87.664,
+      "end": 100.012,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "rows",
+      "start": 100.762,
+      "end": 116.386,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "saved",
+      "start": 116.786,
+      "end": 124.586,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "flags",
+      "start": 125.336,
+      "end": 132.344,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "packages",
+      "start": 132.744,
+      "end": 154.2,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "reply",
+      "start": 154.95,
+      "end": 163.758,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "reflex",
+      "start": 164.158,
+      "end": 178.246,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "fast",
+      "start": 178.996,
+      "end": 186.58,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "change",
+      "start": 186.98,
+      "end": 198.956,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "wait",
+      "start": 199.706,
+      "end": 216.566,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "permit",
+      "start": 217.666,
+      "end": 228.442,
+      "pause_after_ms": 400
+    }
+  ]
+}

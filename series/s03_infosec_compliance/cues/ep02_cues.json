@@ -1,0 +1,189 @@
+{
+  "series_id": "s03",
+  "ep_num": "02",
+  "slug": "four_data_classification_tiers",
+  "title": "Public, Internal, Confidential, Restricted: Data Passports",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 242.23,
+  "act_starts": [
+    0.35,
+    41.922,
+    91.752,
+    121.99,
+    167.946,
+    209.686
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "One Trailing Column Triggered a Full Lockdown",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Four Color-Coded Data Passports",
+      "start_sec": 41.922
+    },
+    {
+      "act_num": 3,
+      "label": "How Your Tier Dictates Your Review Speed",
+      "start_sec": 91.752
+    },
+    {
+      "act_num": 4,
+      "label": "The CSV Dump Trap vs. Strict Allowlist Import",
+      "start_sec": 121.99
+    },
+    {
+      "act_num": 5,
+      "label": "Watch Free-Text Notes Boxes Too",
+      "start_sec": 167.946
+    },
+    {
+      "act_num": 6,
+      "label": "Your Schema Classification Prompt",
+      "start_sec": 209.686
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "roster",
+      "start": 0.35,
+      "end": 11.966,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "column",
+      "start": 12.366,
+      "end": 25.59,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "watermark",
+      "start": 26.34,
+      "end": 41.172,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "tiers",
+      "start": 41.922,
+      "end": 55.878,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "internal",
+      "start": 56.628,
+      "end": 67.764,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "confidential",
+      "start": 68.164,
+      "end": 90.652,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "notice",
+      "start": 91.752,
+      "end": 108.576,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "before",
+      "start": 108.976,
+      "end": 121.24,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "coding",
+      "start": 121.99,
+      "end": 137.806,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "instruct",
+      "start": 138.556,
+      "end": 147.22,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "better",
+      "start": 147.62,
+      "end": 160.052,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "simpler",
+      "start": 160.802,
+      "end": 167.546,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "notes",
+      "start": 167.946,
+      "end": 185.394,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "simple",
+      "start": 186.144,
+      "end": 196.92,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "header",
+      "start": 197.32,
+      "end": 208.936,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "classify",
+      "start": 209.686,
+      "end": 227.554,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "acronyms",
+      "start": 228.654,
+      "end": 241.23,
+      "pause_after_ms": 400
+    }
+  ]
+}

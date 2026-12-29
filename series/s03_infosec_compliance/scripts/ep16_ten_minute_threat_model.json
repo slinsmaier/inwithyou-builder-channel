@@ -1,0 +1,261 @@
+{
+  "series_id": "s03",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "ep_num": "16",
+  "slug": "ten_minute_threat_model",
+  "format": "core_course",
+  "phase": "Phase 4 · Threat Modeling & Incident Readiness",
+  "title": "The 10-Minute Threat Model Any Builder Can Run",
+  "youtube_title": "S03 Ep 16: The 10-Minute Threat Model for Non-Engineers | InfoSec",
+  "mental_model": "Walking the Perimeter Like a Burglar",
+  "accent": "brick",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "Before shipping an internal vendor dispute portal, an Ops manager spends ten minutes asking four simple threat-modeling questions with her team and discovers that an unverified email attachment upload could overwrite another vendor's claim file.",
+  "tags": [
+    "threat modeling for non engineers",
+    "Adam Shostack four questions",
+    "STRIDE plain english",
+    "InfoSec threat model workshop",
+    "AI app security design",
+    "corporate risk assessment",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S03 · EP 16",
+    "phase_tag": "THREAT MODEL & INCIDENTS",
+    "headline": "10-Min Threat Model",
+    "graphic_kicker": "4 SIMPLE QUESTIONS",
+    "graphic_big": "10m",
+    "graphic_sub": "THINK LIKE AN ATTACKER"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders think threat modeling requires a formal security architect and a two-week diagramming workshop, so they skip it altogether and miss obvious abuse cases until staging.",
+    "production_fix": "Run Adam Shostack's Four Questions in ten minutes on one page: (1) What are we working on? (2) What can go wrong? (3) What are we going to do about it? (4) Did we do a good job?",
+    "prompt_to_probe_ai": "Run a 10-minute plain-English threat model on SPEC.md using four questions: map our trust boundaries, list the top five realistic abuse scenarios (spoofing, tampering, data leak, denial of service, privilege escalation), assign one concrete code control to each, and name the test proving it.",
+    "arb_infosec_question": "Walk me through your top five realistic abuse scenarios for this tool and the specific control mitigating each one.",
+    "agent_rule": "Include a concise 5-row Threat Model table inside SECURITY_SUMMARY.md mapping top realistic abuse paths to concrete server controls and automated tests before launch."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Ten Minutes That Caught a File-Overwrite Bug",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Ten Minutes Beat Weeks",
+        "stat": "10m",
+        "stat_label": "Tabletop Exercise Caught Exploit",
+        "sub": "ZERO JARGON REQUIRED",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "energetic, kicking off Phase 4 with an accessible win",
+          "trigger_word": "dispute",
+          "pause_after_ms": 400,
+          "text": "Welcome to Phase Four: Threat Modeling and Incident Readiness. Right before launching a vendor dispute portal, an Operations manager paused for ten minutes and ran a whiteboard threat model with two teammates."
+        },
+        {
+          "speaker": "Sam",
+          "style": "impressed, landing the catch",
+          "trigger_word": "overwrote",
+          "pause_after_ms": 750,
+          "text": "They asked one blunt question: how would a dishonest vendor abuse this upload form? In three minutes they spotted a major bug. Uploading a PDF with the same filename as another claim silently overwrote the original evidence file. Nobody needed a security degree to spot that."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, demystifying threat modeling completely",
+          "trigger_word": "burglar",
+          "pause_after_ms": 750,
+          "text": "Threat modeling is simply walking around your finished building for ten minutes thinking like a clever burglar before you hand out keys."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Four Plain-English Questions (No Security PhD Needed)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Simple Questions",
+        "rungs": [
+          "1. What We Build",
+          "2. What Goes Wrong",
+          "3. How We Block",
+          "4. Did Fix Hold"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, introducing the industry's cleanest framework",
+          "trigger_word": "four",
+          "pause_after_ms": 750,
+          "text": "The gold standard across corporate InfoSec comes down to just four plain-English questions popularized by Adam Shostack. <short pause> One: what are we building? Two: what can go wrong? Three: what are we going to do about it? Four: did we do a good enough job?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, checking question one",
+          "trigger_word": "talks",
+          "pause_after_ms": 400,
+          "text": "Question one is already done if you drew our five Bank Rooms or wrote SPEC.md. Who talks to the app, where does data live, and which outside APIs touch it?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, unlocking question two cleanly",
+          "trigger_word": "actors",
+          "pause_after_ms": 1100,
+          "text": "Question two is where real clarity happens. Pick three specific actors: a busy employee making a typo, a curious insider poking URLs, and a hostile outsider with a stolen link. Ask what each one could break."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Five Classic Ways Apps Get Abused",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Five Realistic Abuses",
+        "left_tag": "THREAT PATHS",
+        "left_text": "Spoof · Tamper · Peek · Flood",
+        "wall_text": "CONTROLS",
+        "right_tag": "DEFENSE",
+        "right_text": "SSO · Lock · 403 · Limit",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, translating STRIDE into plain human verbs",
+          "trigger_word": "verbs",
+          "pause_after_ms": 400,
+          "text": "Security teams throw around acronyms like STRIDE. Can you translate that into five plain human verbs I can actually remember?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "rhythmic, crystal clear",
+          "trigger_word": "pretend",
+          "pause_after_ms": 750,
+          "text": "Five crisp verbs. One: Pretend, someone impersonates another employee or vendor. Two: Tamper, someone edits a price, filename, or status in flight. Three: Peek, someone views a rival tenant's or exec's record. Four: Flood, a loop or bot overwhelms your API or AI bill. Five: Escalate, a Viewer triggers an Approver action."
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic, realizing how fast those five verbs work",
+          "trigger_word": "whiteboard",
+          "pause_after_ms": 400,
+          "text": "Pretend, Tamper, Peek, Flood, and Escalate. Write those five verbs across a whiteboard and any business team spots real risks in ten minutes flat."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The One-Page Five-Row Threat Table",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Table Beats Long Doc",
+        "bad_tag": "THEATER",
+        "bad_text": "40-Page PDF",
+        "bad_meta": "STALE DAY ONE",
+        "good_tag": "5-ROW TABLE",
+        "good_text": "Threat · Fix · Test",
+        "good_meta": "INFOSEC FAVORITE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, showing the exact artifact to save",
+          "trigger_word": "table",
+          "pause_after_ms": 750,
+          "text": "Capture your entire ten-minute workshop in one five-row Markdown table inside SECURITY_SUMMARY.md. List three columns: Realistic Threat, Concrete Server Control, and Automated Test Proving It."
+        },
+        {
+          "speaker": "Sam",
+          "style": "giving the vendor-upload row live",
+          "trigger_word": "uuid",
+          "pause_after_ms": 400,
+          "text": "For that dispute portal, row one is crystal clear. Threat: duplicate filename overwrites a rival claim PDF. Control: store every upload under a random UUID key scoped by tenant_id. Test: upload two files named invoice.pdf and confirm both stay isolated."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, highlighting why security reviewers love builders who bring this",
+          "trigger_word": "collaboration",
+          "pause_after_ms": 750,
+          "text": "When a non-technical builder brings a crisp five-row threat table to InfoSec, the entire conversation shifts from skepticism to high-trust collaboration. Reviewers immediately see that you think about abuse paths before shipping."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "When to Re-Run the 10-Minute Check",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Re-Run On Big Shifts",
+        "nodes": [
+          "New Data Tier",
+          "External Users",
+          "Money / AI Tools",
+          "10m Update"
+        ],
+        "highlight_index": 3,
+        "sub": "LIGHTWEIGHT · LIVING HABIT",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, asking when to refresh the table",
+          "trigger_word": "fresh",
+          "pause_after_ms": 400,
+          "text": "We do not need to threat-model every CSS tweak or button color. When does a change justify ten fresh minutes?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, naming the three triggers",
+          "trigger_word": "triggers",
+          "pause_after_ms": 750,
+          "text": "Three clear triggers. Re-run whenever you open an internal tool to external partners or customers. Re-run whenever you store a higher data classification tier. And re-run whenever you connect a new AI write tool or money payout route."
+        },
+        {
+          "speaker": "Sam",
+          "style": "reassured, summarizing the habit",
+          "trigger_word": "boundary",
+          "pause_after_ms": 400,
+          "text": "If the trust boundary moves, spend ten minutes updating the five rows. Otherwise keep shipping."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your 10-Minute Threat Model Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Build Your Threat Table",
+        "slip_title": "THREAT PROMPT",
+        "lines": [
+          "Run 4-question model.",
+          "List 5 realistic abuses.",
+          "Map control plus test."
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "mitigating",
+          "pause_after_ms": 1100,
+          "text": "Run this workshop prompt right after locking SPEC.md. <short pause> Run a plain-English threat model on SPEC.md across Pretend, Tamper, Peek, Flood, and Escalate. Output a five-row table mapping each realistic threat to its mitigating server control and automated test."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 17",
+          "trigger_word": "dependencies",
+          "pause_after_ms": 400,
+          "text": "Ten minutes thinking like a burglar catches bugs before code exists. Next in Episode Seventeen, we examine open-source dependencies and software supply-chain security so one poisoned package never compromises your repo."
+        }
+      ]
+    }
+  ]
+}

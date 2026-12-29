@@ -1,0 +1,268 @@
+{
+  "series_id": "s03",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "ep_num": "06",
+  "slug": "least_privilege_and_rbac_design",
+  "format": "core_course",
+  "phase": "Phase 2 · Identity, Access & Secrets",
+  "title": "Least Privilege & Designing Clean Role Matrices",
+  "youtube_title": "S03 Ep 06: Least Privilege & Clean RBAC Role Matrices | InfoSec",
+  "mental_model": "Airport Terminal Zone Badges",
+  "accent": "teal",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Procurement tool ships with only two roles, User and Admin, so the team grants Admin to forty regional buyers just so they can approve invoices. One hacked buyer account instantly exports all global vendor contracts and alters bank routing numbers.",
+  "tags": [
+    "least privilege explained",
+    "RBAC role matrix design",
+    "role based access control non engineers",
+    "InfoSec authorization",
+    "enterprise internal app roles",
+    "SOC2 access control",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S03 · EP 06",
+    "phase_tag": "IDENTITY, ACCESS & SECRETS",
+    "headline": "Design Clean Roles",
+    "graphic_kicker": "LEAST PRIVILEGE",
+    "graphic_big": "4",
+    "graphic_sub": "ROLES BEAT 200 ADMIN KEYS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Coding agents create a binary `isAdmin` boolean flag by default, forcing teams to hand super-admin powers to dozens of normal managers just to unlock one approval or export button.",
+    "production_fix": "Design a clean four-role matrix on one grid (Viewer, Contributor, Approver, System Admin) mapping every role against Read, Create, Approve, Export, and Admin actions, plus explicit row-level ownership.",
+    "prompt_to_probe_ai": "Replace any binary isAdmin flag with an explicit RBAC permission matrix covering Viewer, Contributor, Approver, and Admin roles. Enforce exact role and object-ownership checks on every backend endpoint with automated 403 tests.",
+    "arb_infosec_question": "Show me your role-action matrix: why does each role exist, who can grant Admin access, and how do you prevent privilege bloat over time?",
+    "agent_rule": "Never model enterprise authorization as a single isAdmin boolean; define an explicit role-permission matrix in SPEC.md and verify every route against server-side role and ownership checks."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Forty-Admin Procurement Disaster",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Forty Accidental Super-Admins",
+        "stat": "40",
+        "stat_label": "Buyers Given Full Admin Keys",
+        "sub": "ONLY NEEDED 1 APPROVE BUTTON",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "energetic, kicking off Phase 2 with a super common corporate shortcut",
+          "trigger_word": "buyers",
+          "pause_after_ms": 400,
+          "text": "Welcome to Phase Two: Identity, Access, and Secrets. A Procurement team launched a clean internal portal with just two roles the AI created: normal User and Admin. Forty regional buyers needed to approve supplier invoices, so the team made all forty of them Admins."
+        },
+        {
+          "speaker": "Sam",
+          "style": "sober, revealing the blast radius",
+          "trigger_word": "phished",
+          "pause_after_ms": 750,
+          "text": "Two months later, one regional buyer got phished on a travel laptop. Because that single account carried full Admin power, the attacker exported every global contract and attempted to edit supplier bank details."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp, diagnosing binary auth immediately",
+          "trigger_word": "boolean",
+          "pause_after_ms": 750,
+          "text": "That happens every time a team lets an AI coding tool create one lazy isAdmin boolean flag. Binary roles force you to hand out nuclear launch codes just so a manager can click Approve."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Airport Terminal Zone Badges",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Scoped Terminal Badges",
+        "left_tag": "BINARY ADMIN",
+        "left_text": "One Master Key For 40 Staff",
+        "wall_text": "LEAST PRIVILEGE",
+        "right_tag": "ZONE BADGES",
+        "right_text": "Exact Doors Needed Only",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, tying back to the Airport Customs model",
+          "trigger_word": "picture",
+          "pause_after_ms": 750,
+          "text": "Picture badges inside an international airport. <short pause> Gate agents open boarding doors, baggage crews reach the tarmac, mechanics enter the hangar, and only two directors open the security control room. Nobody hands the gate agent a tarmac fuel key."
+        },
+        {
+          "speaker": "Sam",
+          "style": "putting a crisp name on the principle",
+          "trigger_word": "minimum",
+          "pause_after_ms": 400,
+          "text": "That is Least Privilege in one plain sentence: every role gets the strict minimum permissions needed to do today's job and zero extra doors."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, connecting least privilege to blast radius",
+          "trigger_word": "contained",
+          "pause_after_ms": 1100,
+          "text": "When one phished account holds only Regional Approver rights, the damage stays strictly contained to one region's pending approvals. Global exports, user role changes, and bank wiring settings stay locked behind steel doors."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Four-Role Matrix That Fits 90% of Internal Apps",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Clean Default Roles",
+        "rungs": [
+          "1. Viewer: Read",
+          "2. Contributor: Own",
+          "3. Approver: Team",
+          "4. Admin: Config"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, avoiding over-engineered 30-role permission nightmares",
+          "trigger_word": "thirty",
+          "pause_after_ms": 400,
+          "text": "Wait. I also do not want thirty confusing custom roles nobody understands. What is the cleanest starting role set for almost any internal app?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "structured, ticking off the four standard roles",
+          "trigger_word": "crisp",
+          "pause_after_ms": 750,
+          "text": "Four crisp roles cover ninety percent of corporate apps. Viewer reads approved dashboards or audit logs with zero edits. Contributor creates and edits only their own drafts. Approver reviews and signs off requests inside their own department up to their dollar cap. System Admin manages settings and never self-approves payouts."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, spotting Separation of Duties right there",
+          "trigger_word": "separation",
+          "pause_after_ms": 400,
+          "text": "Wait, catch what you just snuck in on Admin: Separation of Duties! Even a System Admin should not be able to submit an invoice AND approve their own payout."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Default Deny Beats Default Allow",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Always Default Deny",
+        "bad_tag": "ALLOW",
+        "bad_text": "Block Listed Only",
+        "bad_meta": "OPEN",
+        "good_tag": "DENY",
+        "good_text": "Allow Explicit Only",
+        "good_meta": "SAFE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "authoritative, stating one of security's oldest laws",
+          "trigger_word": "deny",
+          "pause_after_ms": 750,
+          "text": "Enforce Default Deny across your entire backend. Every new API route starts locked returning 403 Forbidden unless a developer explicitly declares which roles are permitted to call it."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting to AI coding mistakes",
+          "trigger_word": "forgets",
+          "pause_after_ms": 400,
+          "text": "Suppose your coding agent adds a new export route on prompt nineteen and forgets a permission check. With Default Deny, that route fails closed instead of exposing company data."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, adding a real-world role naming tip",
+          "trigger_word": "plain",
+          "pause_after_ms": 750,
+          "text": "Name your roles after plain business jobs like finance_approver and regional_viewer instead of mystery numbers like level_3. Clear names stop mistakes during audits."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, agreeing",
+          "trigger_word": "anyone",
+          "pause_after_ms": 400,
+          "text": "Anyone opening the permission matrix six months later knows immediately who can touch what without decoding secret level numbers."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Quarterly Access Reviews Keep Admins Rare",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Keep Admin Counts Tiny",
+        "nodes": [
+          "1-Page Matrix",
+          "Map SSO Groups",
+          "2-3 Admins Max",
+          "Quarterly Trim"
+        ],
+        "highlight_index": 2,
+        "sub": "SOC2 AUDIT FAVORITE",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "clear, tying roles straight to corporate SSO groups",
+          "trigger_word": "groups",
+          "pause_after_ms": 750,
+          "text": "Tie those four roles directly to Okta or Entra ID security groups instead of editing database flags by hand. Keep System Admins to two or three named owners, and review that tiny list once a quarter."
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting the SOC2 payoff",
+          "trigger_word": "minutes",
+          "pause_after_ms": 400,
+          "text": "SOC2 auditors specifically ask for quarterly admin access reviews. With SSO groups and three admins, that entire audit task takes two minutes."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, adding a break-glass reminder",
+          "trigger_word": "break",
+          "pause_after_ms": 750,
+          "text": "Document a clear break-glass procedure too, so if your main admin is on vacation, a designated backup can grant emergency access with an audit log entry."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your RBAC Matrix Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Kill Binary isAdmin Flags",
+        "slip_title": "RBAC PROMPT",
+        "lines": [
+          "Replace isAdmin flag.",
+          "Default Deny server.",
+          "Test 403 every route."
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "matrix",
+          "pause_after_ms": 1100,
+          "text": "Drop this prompt into your repo before adding a second user. <short pause> Replace any binary isAdmin boolean with a four-role RBAC matrix covering Viewer, Contributor, Approver, and Admin. Enforce Default Deny on every route and write automated 403 tests."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 07",
+          "trigger_word": "offboarding",
+          "pause_after_ms": 400,
+          "text": "Clean badges, zero accidental super-admins. Next in Episode Seven, we unpack SSO, SCIM, and why HR offboarding must kill employee access in seconds."
+        }
+      ]
+    }
+  ]
+}

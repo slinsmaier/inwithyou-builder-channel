@@ -1,0 +1,205 @@
+{
+  "series_id": "s02",
+  "ep_num": "18",
+  "slug": "cost_and_token_budgets_for_builders",
+  "title": "Controlling Token Burn & Model Tier Selection",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 241.604,
+  "act_starts": [
+    0.35,
+    43.482,
+    87.504,
+    120.734,
+    178.048,
+    210.836
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Four-Day Quota Wipeout",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Master Carpenter vs. Apprentice Rates",
+      "start_sec": 43.482
+    },
+    {
+      "act_num": 3,
+      "label": "The Three Hidden Token Leaks",
+      "start_sec": 87.504
+    },
+    {
+      "act_num": 4,
+      "label": "Controlling Runtime AI Costs Inside Apps You Build",
+      "start_sec": 120.734
+    },
+    {
+      "act_num": 5,
+      "label": "The Simple Unit-Economics Check",
+      "start_sec": 178.048
+    },
+    {
+      "act_num": 6,
+      "label": "Your FinOps Budget-Check Prompt",
+      "start_sec": 210.836
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "quota",
+      "start": 0.35,
+      "end": 12.11,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "button",
+      "start": 12.51,
+      "end": 24.102,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "hidden",
+      "start": 24.852,
+      "end": 42.732,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "architect",
+      "start": 43.482,
+      "end": 60.342,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "frontier",
+      "start": 61.092,
+      "end": 71.436,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "fast",
+      "start": 71.836,
+      "end": 86.404,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "beyond",
+      "start": 87.504,
+      "end": 92.736,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "dumps",
+      "start": 93.136,
+      "end": 110.824,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "reset",
+      "start": 111.574,
+      "end": 120.334,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "weekend",
+      "start": 120.734,
+      "end": 134.87,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "locks",
+      "start": 135.62,
+      "end": 140.612,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "alerts",
+      "start": 141.012,
+      "end": 158.58,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "caching",
+      "start": 159.33,
+      "end": 169.05,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "percent",
+      "start": 169.45,
+      "end": 177.298,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "napkin",
+      "start": 178.048,
+      "end": 192.424,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "greenlight",
+      "start": 192.824,
+      "end": 201.08,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "dashboard",
+      "start": 201.83,
+      "end": 210.086,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "estimate",
+      "start": 210.836,
+      "end": 228.464,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "builds",
+      "start": 229.564,
+      "end": 240.604,
+      "pause_after_ms": 400
+    }
+  ]
+}

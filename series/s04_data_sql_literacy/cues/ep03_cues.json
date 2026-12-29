@@ -1,0 +1,173 @@
+{
+  "series_id": "s04",
+  "ep_num": "03",
+  "slug": "understanding_table_grain",
+  "title": "Grain: The One Concept That Stops Double-Counted Revenue",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 242.64,
+  "act_starts": [
+    0.35,
+    44.466,
+    104.832,
+    139.966,
+    180.914,
+    207.744
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $600,000 Shipping Bill Reported as $1.8 Million",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "One Manifest Row = One Box, Never Mixed With Pallets",
+      "start_sec": 44.466
+    },
+    {
+      "act_num": 3,
+      "label": "The Three Grain Traps AI Agents Create Silently",
+      "start_sec": 104.832
+    },
+    {
+      "act_num": 4,
+      "label": "The 10-Second Grain Sanity Test Anyone Can Run",
+      "start_sec": 139.966
+    },
+    {
+      "act_num": 5,
+      "label": "Roll Up Cleanly Instead of Mixing Downward",
+      "start_sec": 180.914
+    },
+    {
+      "act_num": 6,
+      "label": "Your Grain Declaration Prompt",
+      "start_sec": 207.744
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "triple",
+      "start": 0.35,
+      "end": 14.054,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "formula",
+      "start": 14.454,
+      "end": 26.406,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "grain",
+      "start": 27.156,
+      "end": 43.716,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "manifest",
+      "start": 44.466,
+      "end": 69.414,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "sentence",
+      "start": 70.164,
+      "end": 77.796,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "invoices",
+      "start": 78.196,
+      "end": 103.732,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "sneak",
+      "start": 104.832,
+      "end": 109.728,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "traps",
+      "start": 110.128,
+      "end": 139.216,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "sanity",
+      "start": 139.966,
+      "end": 153.862,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "distinct",
+      "start": 154.612,
+      "end": 166.876,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "automated",
+      "start": 167.276,
+      "end": 180.164,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "both",
+      "start": 180.914,
+      "end": 188.066,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "aggregate",
+      "start": 188.466,
+      "end": 206.994,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "grain",
+      "start": 207.744,
+      "end": 226.98,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "facts",
+      "start": 228.08,
+      "end": 241.64,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "series_id": "s02",
+  "ep_num": "13",
+  "slug": "debugging_loops_and_root_cause",
+  "title": "Escaping Infinite AI Bug-Fix Loops",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 229.702,
+  "act_starts": [
+    0.35,
+    42.282,
+    86.952,
+    123.172,
+    169.632,
+    195.934
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Three-Hour Apology Spiral",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Stop Patching Drywall Over a Leak",
+      "start_sec": 42.282
+    },
+    {
+      "act_num": 3,
+      "label": "The Two-Strike Reset Rule",
+      "start_sec": 86.952
+    },
+    {
+      "act_num": 4,
+      "label": "How to Grab Raw Evidence in Ten Seconds",
+      "start_sec": 123.172
+    },
+    {
+      "act_num": 5,
+      "label": "Prove the Bug With a Failing Test First",
+      "start_sec": 169.632
+    },
+    {
+      "act_num": 6,
+      "label": "Your Circuit-Breaker Prompt",
+      "start_sec": 195.934
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "apologize",
+      "start": 0.35,
+      "end": 14.966,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "nine",
+      "start": 15.366,
+      "end": 28.47,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "guessing",
+      "start": 29.22,
+      "end": 41.532,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "drywall",
+      "start": 42.282,
+      "end": 57.438,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "button",
+      "start": 58.188,
+      "end": 69.468,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "evidence",
+      "start": 69.868,
+      "end": 85.852,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "circuit",
+      "start": 86.952,
+      "end": 92.4,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "revert",
+      "start": 92.8,
+      "end": 109.384,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "brand",
+      "start": 110.134,
+      "end": 122.422,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "network",
+      "start": 123.172,
+      "end": 136.9,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "terminal",
+      "start": 137.3,
+      "end": 149.06,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "console",
+      "start": 149.81,
+      "end": 159.194,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "paraphrase",
+      "start": 159.594,
+      "end": 168.882,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "fastest",
+      "start": 169.632,
+      "end": 186.672,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "forever",
+      "start": 187.422,
+      "end": 195.534,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "hypotheses",
+      "start": 195.934,
+      "end": 215.29,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "inspector",
+      "start": 216.39,
+      "end": 228.702,
+      "pause_after_ms": 400
+    }
+  ]
+}

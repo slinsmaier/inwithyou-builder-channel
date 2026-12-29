@@ -128,7 +128,8 @@ def main() -> None:
                 g_big=th["graphic_big"],
                 g_sub=th["graphic_sub"],
             )
-            page.set_content(doc, wait_until="domcontentloaded")
+            page.set_content(doc, wait_until="load")
+            page.evaluate("() => Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 3000))])")
             page.wait_for_timeout(120)
             page.screenshot(path=str(out_png), type="png")
             print(f"[THUMB] {out_png.name} ({out_png.stat().st_size // 1024} KB)")

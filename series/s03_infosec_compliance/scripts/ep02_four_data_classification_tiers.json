@@ -1,0 +1,256 @@
+{
+  "series_id": "s03",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "ep_num": "02",
+  "slug": "four_data_classification_tiers",
+  "format": "core_course",
+  "phase": "Phase 1 · Data Passports & Classification",
+  "title": "Public, Internal, Confidential, Restricted: Data Passports",
+  "youtube_title": "S03 Ep 02: The 4 Corporate Data Classification Tiers Explained",
+  "mental_model": "Four Color-Coded Data Passports",
+  "accent": "slate",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "An HR analyst uploads a clean training roster into an internal workshop app, not noticing one trailing column contains employee home addresses and performance ratings. That single column bumps the entire app from Tier 2 Internal up to Tier 4 Restricted and triggers an immediate compliance lockdown.",
+  "tags": [
+    "data classification tiers",
+    "public internal confidential restricted",
+    "corporate data governance",
+    "InfoSec for non engineers",
+    "data handling policy",
+    "high watermark rule security",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S03 · EP 02",
+    "phase_tag": "DATA PASSPORTS & INFOSEC",
+    "headline": "Four Data Passports",
+    "graphic_kicker": "HIGH WATERMARK RULE",
+    "graphic_big": "T1→T4",
+    "graphic_sub": "1 COLUMN RAISES WHOLE APP"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders import entire spreadsheet exports containing extra HR, financial, or customer fields 'just in case', accidentally dragging a simple internal tool into the highest regulatory compliance tier.",
+    "production_fix": "Classify every table column against the four corporate tiers (Public, Internal, Confidential, Restricted) and strip any Restricted or Confidential column you do not strictly need before storing a single row.",
+    "prompt_to_probe_ai": "Inspect every field in our database schema and CSV import spec. Classify each column as Public, Internal, Confidential, or Restricted, flag which single column sets our app's High-Watermark tier, and recommend fields we can drop to stay in a lower risk tier.",
+    "arb_infosec_question": "What is the highest data classification tier present in any column or uploaded file of this system, and can you drop any sensitive columns before ingestion?",
+    "agent_rule": "Classify every schema column and file upload by corporate data tier (Public/Internal/Confidential/Restricted) in SPEC.md and reject unrequested high-tier columns at ingestion."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "One Trailing Column Triggered a Full Lockdown",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "One Column Changed Everything",
+        "stat": "1 COL",
+        "stat_label": "Pulled Whole App To Tier 4",
+        "sub": "HIGH-WATERMARK RULE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "relatable, opening with a tiny spreadsheet habit that causes huge headaches",
+          "trigger_word": "roster",
+          "pause_after_ms": 400,
+          "text": "An HR program manager built a simple internal workshop attendance tracker. She imported a standard Workday roster CSV, and ten minutes later Compliance locked the database down."
+        },
+        {
+          "speaker": "Sam",
+          "style": "surprised, revealing the hidden culprit",
+          "trigger_word": "column",
+          "pause_after_ms": 750,
+          "text": "She only displayed names and departments on screen. Hidden in column eighteen of the raw CSV were home addresses and annual performance ratings. Why did one unused column trigger a full security alert?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, introducing the High-Watermark Rule",
+          "trigger_word": "watermark",
+          "pause_after_ms": 750,
+          "text": "Because every corporate security team follows the High-Watermark Rule. One single Restricted column sitting inside your database elevates the security requirements for the entire application, every backup, and every log file."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Four Color-Coded Data Passports",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Data Passports",
+        "rungs": [
+          "T1 Public: Marketing Site",
+          "T2 Internal: Team Wikis",
+          "T3 Confidential: Pricing & PII",
+          "T4 Restricted: SSN & Payroll"
+        ],
+        "highlight_index": 2,
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, walking cleanly up all four tiers",
+          "trigger_word": "tiers",
+          "pause_after_ms": 750,
+          "text": "Almost every large company classifies data into four simple passport tiers. <short pause> Tier One is Public: press releases, public help docs, and marketing pages anyone on earth can read without harm."
+        },
+        {
+          "speaker": "Sam",
+          "style": "engaged, covering Tier Two",
+          "trigger_word": "internal",
+          "pause_after_ms": 400,
+          "text": "Tier Two is Internal: employee directories, office lunch menus, team project trackers. Not meant for public Twitter, yet low damage if someone inside the company sees it."
+        },
+        {
+          "speaker": "Clara",
+          "style": "measured, clearly separating Tier Three and Tier Four",
+          "trigger_word": "confidential",
+          "pause_after_ms": 1100,
+          "text": "Tier Three is Confidential: customer contact PII, unreleased pricing, M and A decks, and source code. Leaks hurt revenue and break contracts. Tier Four is Restricted: payroll, health records, credit cards, tax IDs, and encryption keys. Leaks trigger lawsuits and regulatory fines."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "How Your Tier Dictates Your Review Speed",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Lower Tier, Faster Launch",
+        "left_tag": "TIER 2",
+        "left_text": "SSO + Backups",
+        "wall_text": "TRIM COLS",
+        "right_tag": "TIER 4",
+        "right_text": "DPO + Pen Test",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "connecting dots straight to launch timelines",
+          "trigger_word": "notice",
+          "pause_after_ms": 400,
+          "text": "Notice the huge strategic trick here for non-technical builders. A Tier Two Internal app clears InfoSec in days with standard SSO and backups. A Tier Four Restricted app rightly demands legal privacy reviews, penetration testing, and quarterly access audits."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, teaching tier-trimming",
+          "trigger_word": "before",
+          "pause_after_ms": 750,
+          "text": "Before building anything, inspect every column carefully. Ask whether you can cut the one Tier Four field and solve ninety-five percent of the workflow cleanly inside Tier Two or Tier Three."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The CSV Dump Trap vs. Strict Allowlist Import",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Allowlist Every Import",
+        "bad_tag": "BLIND IMPORT",
+        "bad_text": "All 28 Columns",
+        "bad_meta": "TIER 4",
+        "good_tag": "ALLOWLIST",
+        "good_text": "4 Needed Columns",
+        "good_meta": "CLEAN TIER 2",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharp, calling out the exact AI coding trap",
+          "trigger_word": "coding",
+          "pause_after_ms": 750,
+          "text": "When you ask a coding agent to build a CSV importer, its default shortcut is storing the entire raw uploaded row as a JSON blob. Next month, when Workday adds a new sensitive column to its export, your app silently ingests it."
+        },
+        {
+          "speaker": "Sam",
+          "style": "practical, locking down the fix",
+          "trigger_word": "instruct",
+          "pause_after_ms": 400,
+          "text": "So instruct your agent to parse only an explicit allowlist of approved columns and discard every extra column in memory before anything touches your database."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, adding a practical Workday/CRM export habit",
+          "trigger_word": "better",
+          "pause_after_ms": 750,
+          "text": "Better yet, ask HR or RevOps for a dedicated minimal export view containing only those four columns from the start. Then sensitive fields never even cross the network to your app."
+        },
+        {
+          "speaker": "Sam",
+          "style": "appreciative, noting the double benefit",
+          "trigger_word": "simpler",
+          "pause_after_ms": 400,
+          "text": "Fewer columns means simpler code, faster queries, and a lower compliance tier all at the exact same time."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Watch Free-Text Notes Boxes Too",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Warn Free-Text Boxes",
+        "stamp": "NO PII",
+        "tone": "danger",
+        "sub": "USERS PASTE ANYTHING",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "knowing, flagging a sneaky real-world leak",
+          "trigger_word": "notes",
+          "pause_after_ms": 750,
+          "text": "One more customs warning: watch open Comments and Notes text boxes. Watch out even in a clean Tier Two tool. Busy employees will paste credit card numbers or medical notes into open text boxes unless you label them clearly and run basic pattern checks."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling at how relatable that is",
+          "trigger_word": "simple",
+          "pause_after_ms": 400,
+          "text": "A simple helper hint under the input box, 'Do not paste SSNs, credit cards, or personal health info here', plus a regex check blocking card numbers saves real compliance fires."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, adding a quick labeling win",
+          "trigger_word": "header",
+          "pause_after_ms": 750,
+          "text": "Stamp your app's exact tier right inside the README header too. When an auditor opens the repo and sees Tier Two Internal verified on line two, review speed doubles."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Schema Classification Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Classify Every Column",
+        "slip_title": "TIER AUDIT PROMPT",
+        "lines": [
+          "Tag each column T1 to T4.",
+          "Flag High-Watermark field.",
+          "Suggest drops to lower risk."
+        ],
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "classify",
+          "pause_after_ms": 1100,
+          "text": "Run this check right after locking your schema. <short pause> Classify every column in our database and CSV imports as Public, Internal, Confidential, or Restricted. Identify which column sets our High-Watermark tier, and list fields we can drop to lower risk."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 03",
+          "trigger_word": "acronyms",
+          "pause_after_ms": 400,
+          "text": "Never smuggle a Tier Four column inside a Tier Two app. Next in Episode Three, we strip the legal jargon off the three big acronyms that scare every corporate builder: PII, PHI, and PCI."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "series_id": "s02",
+  "ep_num": "16",
+  "slug": "throwaway_prototype_vs_durable_app",
+  "title": "When to Throw a Prototype Away vs. Harden It",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 234.43,
+  "act_starts": [
+    0.35,
+    43.914,
+    85.632,
+    130.804,
+    175.08,
+    199.246
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Duct-Taped Weekend Demo",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Cardboard Model vs. Steel Frame",
+      "start_sec": 43.914
+    },
+    {
+      "act_num": 3,
+      "label": "Three Signals That Say Rebuild Cleanly",
+      "start_sec": 85.632
+    },
+    {
+      "act_num": 4,
+      "label": "What You Always Keep When You Rebuild",
+      "start_sec": 130.804
+    },
+    {
+      "act_num": 5,
+      "label": "When Hardening in Place Actually Works",
+      "start_sec": 175.08
+    },
+    {
+      "act_num": 6,
+      "label": "Your Honest Keep-or-Rebuild Audit Prompt",
+      "start_sec": 199.246
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "weekend",
+      "start": 0.35,
+      "end": 12.302,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "weeks",
+      "start": 12.702,
+      "end": 28.806,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "throwing",
+      "start": 29.556,
+      "end": 43.164,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "cardboard",
+      "start": 43.914,
+      "end": 59.814,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "real",
+      "start": 60.564,
+      "end": 70.956,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "solve",
+      "start": 71.356,
+      "end": 84.532,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "decide",
+      "start": 85.632,
+      "end": 95.04,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "check",
+      "start": 95.44,
+      "end": 113.752,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "those",
+      "start": 114.502,
+      "end": 130.054,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "notice",
+      "start": 130.804,
+      "end": 142.564,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "asset",
+      "start": 142.964,
+      "end": 154.076,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "excited",
+      "start": 154.826,
+      "end": 161.954,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "validated",
+      "start": 162.354,
+      "end": 174.33,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "harden",
+      "start": 175.08,
+      "end": 179.952,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "thin",
+      "start": 180.352,
+      "end": 198.496,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "honestly",
+      "start": 199.246,
+      "end": 220.714,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "parallel",
+      "start": 221.814,
+      "end": 233.43,
+      "pause_after_ms": 400
+    }
+  ]
+}

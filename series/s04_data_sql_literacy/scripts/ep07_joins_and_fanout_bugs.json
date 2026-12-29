@@ -1,0 +1,247 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "07",
+  "slug": "joins_and_fanout_bugs",
+  "format": "core_course",
+  "phase": "Phase 2 · Reading & Probing SQL Without Being an Analyst",
+  "title": "Inner vs. Left Joins and the Fan-Out Inflation Bug",
+  "youtube_title": "S04 Ep 07: INNER vs LEFT JOIN & The SQL Fan-Out Bug Explained",
+  "mental_model": "Stapling Two Clipboards Together — Dropping or Multiplying Pages",
+  "accent": "brick",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "A Customer Success builder writes an INNER JOIN between Accounts and Support Tickets to measure account health, silently deleting 400 happy zero-ticket enterprise customers from the renewal forecast and inflating ticket-rate averages.",
+  "tags": [
+    "INNER JOIN vs LEFT JOIN plain english",
+    "SQL fan out bug explained",
+    "data inflation join error",
+    "missing rows inner join",
+    "SQL analytics for non engineers",
+    "audit AI SQL joins",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 07",
+    "phase_tag": "READ AI SQL FAST",
+    "headline": "Spot Join Fan-Out",
+    "graphic_kicker": "2 SILENT JOIN BUGS",
+    "graphic_big": "1 → N",
+    "graphic_sub": "DROPPED OR MULTIPLIED ROWS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "AI agents write casual `INNER JOIN` clauses that silently erase unmatched customers (zero-activity accounts) or join 1-to-many child tables before summing, fanning out row counts and multiplying revenue.",
+    "production_fix": "Default to `LEFT JOIN` from your primary entity table so zero-activity accounts never vanish, aggregate 1-to-many child tables inside a CTE BEFORE joining, and always compare row count before versus after every join.",
+    "prompt_to_probe_ai": "Audit every JOIN in this SQL query: confirm whether INNER JOIN silently drops valid zero-activity records, check if any 1-to-many join fans out our base row count before aggregation, and print row counts before and after each join.",
+    "arb_infosec_question": "Does joining your secondary tables preserve the exact row count of your base entity table, or can a join silently drop valid accounts or multiply totals?",
+    "agent_rule": "Prefer LEFT JOIN from the base anchor table to prevent silently dropping zero-match rows, aggregate 1-to-many child tables in a CTE before joining, and verify row counts before and after every join."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The One INNER JOIN That Erased 400 Happy Customers",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "400 Accounts Vanished",
+        "stat": "-400",
+        "stat_label": "Zero-Ticket Accounts Dropped",
+        "sub": "SILENT INNER JOIN BUG",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "amazed, sharing a deceptively simple SQL disaster",
+          "trigger_word": "happy",
+          "pause_after_ms": 400,
+          "text": "A Customer Success lead built an executive renewal health dashboard combining Accounts and Support Tickets. The chart suddenly showed 100 percent of customers opening urgent tickets, and four hundred happy customers vanished completely from the total account count!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "pointing straight to the one-word bug",
+          "trigger_word": "inner",
+          "pause_after_ms": 750,
+          "text": "Nobody deleted a single customer from the database. One single word in the AI-written SQL query caused the entire mess: INNER JOIN."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, setting up the two opposite join disasters",
+          "trigger_word": "stapling",
+          "pause_after_ms": 750,
+          "text": "Think of a SQL JOIN as stapling two paper clipboards together by a shared ID. Staple carelessly and you trigger one of two silent disasters: dropping pages you needed, or photocopying pages ten times over."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "INNER JOIN vs. LEFT JOIN in Twenty Seconds",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "INNER vs. LEFT JOIN",
+        "left_tag": "INNER JOIN",
+        "left_text": "Keeps Matches Only",
+        "wall_text": "ZERO MATCH",
+        "right_tag": "LEFT JOIN",
+        "right_text": "Keeps All Base Rows",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crystal clear distinction anyone remembers forever",
+          "trigger_word": "match",
+          "pause_after_ms": 750,
+          "text": "Here is the entire difference in two sentences. <short pause> INNER JOIN keeps ONLY rows that have a match on BOTH clipboards. Any happy customer with zero support tickets gets tossed straight in the shredder!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "contrasting with LEFT JOIN cleanly",
+          "trigger_word": "left",
+          "pause_after_ms": 400,
+          "text": "Whereas LEFT JOIN treats your left-hand base table, Accounts, as sacred. Every single customer stays on the final report, and customers with zero tickets simply show zero or blank on the right."
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the clean default habit",
+          "trigger_word": "anchor",
+          "pause_after_ms": 1100,
+          "text": "Always start your query FROM your primary anchor entity, like Customers or Employees, and default to LEFT JOIN unless you explicitly want unmatched rows deleted."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Disaster Two: The Fan-Out Inflation Bug (1 Row Becomes 5)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "1-to-Many Fan-Out",
+        "nodes": [
+          "1 Account ($100K)",
+          "JOIN 5 Tickets",
+          "5 Cloned Rows",
+          "SUM = $500K!"
+        ],
+        "highlight_index": 3,
+        "sub": "SILENT 5X REVENUE LIE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "shifting to the even scarier opposite bug",
+          "trigger_word": "five",
+          "pause_after_ms": 400,
+          "text": "Okay, so I switch to LEFT JOIN on Accounts and Tickets. Now Acme Corp pays us one hundred thousand dollars a year and opened five support tickets. What happens when I SUM annual contract value?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "dramatic reveal of the Fan-Out Inflation Bug",
+          "trigger_word": "photocopies",
+          "pause_after_ms": 750,
+          "text": "Boom! You just hit the Fan-Out Inflation Bug. Because Acme matches five rows on the Tickets clipboard, SQL photocopies Acme's one-hundred-thousand-dollar contract five times! Your SUM now reports half a million dollars from one single customer!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "groaning in recognition",
+          "trigger_word": "fans",
+          "pause_after_ms": 400,
+          "text": "No wonder so many AI-built dashboards look wildly optimistic until Finance audits them! A one-to-many join fans out every dollar column on the left table."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Universal Fix: Roll Up Before You Staple",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Aggregate First",
+        "bad_tag": "RAW JOIN",
+        "bad_text": "Accounts + Tickets",
+        "bad_meta": "1:N FAN-OUT",
+        "good_tag": "CTE ROLL-UP",
+        "good_text": "1 Row Per Account",
+        "good_meta": "SAFE 1:1 MATCH",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, giving the rock-solid one-step fix",
+          "trigger_word": "cte",
+          "pause_after_ms": 750,
+          "text": "The cure takes five lines of SQL: aggregate the many-side inside a CTE BEFORE you join. First write a CTE called ticket_counts that groups Tickets by account_id into ONE summary row per account. Now joining Accounts to ticket_counts is a safe one-to-one match. Zero fanning out, zero multiplied revenue."
+        },
+        {
+          "speaker": "Sam",
+          "style": "appreciating how Episodes 3, 6, and 7 connect into one habit",
+          "trigger_word": "grain",
+          "pause_after_ms": 400,
+          "text": "Look how clean that is: shrink the right clipboard down to the exact same grain as the left clipboard BEFORE stapling them together. Every dollar stays rock-solid and every customer stays accounted for."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The Row-Count Invariant Check on Every Single Join",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Row-Count Radar",
+        "rungs": [
+          "Base: 1,000 Rows",
+          "< 1,000? Dropped!",
+          "> 1,000? Fan-Out!",
+          "= 1,000? Safe Sum"
+        ],
+        "highlight_index": 3,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "teaching the quickest debugging radar in analytics",
+          "trigger_word": "thousand",
+          "pause_after_ms": 750,
+          "text": "Memorize this two-second join radar. Suppose your base Accounts table has one thousand rows. Run COUNT star right after each JOIN. Less than one thousand? An INNER JOIN silently dropped valid accounts. More than one thousand? A one-to-many join fanned out and duplicated your revenue. Exactly one thousand? You are safe to sum."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, loving the simplicity",
+          "trigger_word": "radar",
+          "pause_after_ms": 400,
+          "text": "Less means dropped, more means multiplied, equal means clean. Even a non-engineer spots broken joins in five seconds flat with that radar before sharing any slide."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Join Safety Audit Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Prove Zero Fan-Out",
+        "slip_title": "JOIN PROMPT",
+        "lines": [
+          "Use LEFT JOIN anchor.",
+          "Roll up 1:N in CTEs.",
+          "Print row counts."
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "verify",
+          "pause_after_ms": 1100,
+          "text": "Run this check whenever an AI query joins two or more tables. <short pause> Audit every JOIN in this SQL query carefully. Default to LEFT JOIN from our base anchor table, pre-aggregate every one-to-many child table inside a CTE first, and verify row counts stay identical after each join."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 8",
+          "trigger_word": "nulls",
+          "pause_after_ms": 400,
+          "text": "Zero dropped customers and zero fanned-out dollars on your executive dashboard. Next in Episode Eight, we hunt down the three silent math killers that ruin averages and end-of-quarter close numbers: NULLs, timezones, and currency rounding."
+        }
+      ]
+    }
+  ]
+}

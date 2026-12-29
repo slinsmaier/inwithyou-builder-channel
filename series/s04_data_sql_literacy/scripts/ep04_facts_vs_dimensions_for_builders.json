@@ -1,0 +1,254 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "04",
+  "slug": "facts_vs_dimensions_for_builders",
+  "format": "core_course",
+  "phase": "Phase 1 · Operational Tables vs. Analytical Archives",
+  "title": "Facts vs. Dimensions Without BI Consultant Jargon",
+  "youtube_title": "S04 Ep 04: Facts vs Dimensions Explained in Plain English | Data Modeling",
+  "mental_model": "Receipts (Events) vs. Reference Cards (Who & What)",
+  "accent": "teal",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "When a company renames its 'Enterprise West' sales region to 'North America Strategic', an internal app that typed the region string directly onto fifty thousand invoice rows suddenly splits Q3 history across two mismatched chart bars.",
+  "tags": [
+    "facts vs dimensions plain english",
+    "star schema for non engineers",
+    "dimensional modeling explained",
+    "BI data modeling basics",
+    "SQL reporting tables",
+    "data literacy for builders",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 04",
+    "phase_tag": "DATA MODELING CORE",
+    "headline": "Facts vs. Dimensions",
+    "graphic_kicker": "ZERO BI JARGON",
+    "graphic_big": "F + D",
+    "graphic_sub": "RECEIPTS VS REFERENCE CARDS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders let AI coding agents cram mutable descriptive labels (like department_name, region_label, or vendor_category) directly onto event rows as raw strings instead of linking a clean reference dimension table.",
+    "production_fix": "Separate tall, numeric Event tables (Facts: orders, approvals, logins) from wide, descriptive Reference tables (Dimensions: customers, products, departments, calendar dates) linked by foreign keys.",
+    "prompt_to_probe_ai": "Classify every table in our reporting schema as either a Fact (tall numeric business event) or Dimension (descriptive reference entity). Replace repeated mutable text labels on Fact tables with foreign keys pointing to Dimension tables.",
+    "arb_infosec_question": "When Finance reorganizes cost centers or renames regions next quarter, can you update one reference table cleanly without rewriting fifty thousand historical event rows?",
+    "agent_rule": "Separate numeric event Fact tables from descriptive reference Dimension tables using foreign keys so renaming a region, product, or department updates cleanly in one place."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Region Rename That Broke Twelve Q3 Charts",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "One Rename Split Charts",
+        "stat": "50K",
+        "stat_label": "Rows Stuck With Old Region Text",
+        "sub": "BROKEN QBR BAR CHARTS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "relatable, opening with an everyday corporate reorg headache",
+          "trigger_word": "reorg",
+          "pause_after_ms": 400,
+          "text": "Every January, corporate leadership announces a quick reorg. Last winter, 'Enterprise West' got renamed 'North America Strategic'. Instantly, twelve charts inside an internal Ops app shattered into two separate bars for the exact same team."
+        },
+        {
+          "speaker": "Sam",
+          "style": "confused, asking why renaming one label broke 50,000 rows",
+          "trigger_word": "scary",
+          "pause_after_ms": 750,
+          "text": "Why did renaming one sales region force engineers to run a scary update across fifty thousand past invoice rows?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, demystifying classic dimensional modeling in one sentence",
+          "trigger_word": "receipts",
+          "pause_after_ms": 750,
+          "text": "Because the app stamped changeable labels directly onto receipts instead of linking a clean reference card. In analytics, separating those two concepts is called Facts versus Dimensions."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Receipts (Events) vs. Reference Cards (Who, What & Where)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Receipts vs. Cards",
+        "left_tag": "FACTS (EVENTS)",
+        "left_text": "Tall · Numbers · Dates",
+        "wall_text": "ID LINK",
+        "right_tag": "DIMENSIONS (WHO/WHAT)",
+        "right_text": "Wide · Names · Groups",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "clear, painting the simplest mental model in BI",
+          "trigger_word": "numbers",
+          "pause_after_ms": 750,
+          "text": "Drop all consultant jargon. <short pause> A Fact table is a tall stack of business receipts: verbs and numbers you sum or count, like invoices, payouts, support tickets, or logins. Every row holds amounts, quantities, timestamps, and tiny ID pointers."
+        },
+        {
+          "speaker": "Sam",
+          "style": "finishing the pair effortlessly",
+          "trigger_word": "nouns",
+          "pause_after_ms": 400,
+          "text": "And a Dimension table is your drawer of crisp reference cards: the nouns you slice and filter by, like Customers, Employees, Products, Cost Centers, and Calendar Dates."
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing straight to the golden question trick",
+          "trigger_word": "by",
+          "pause_after_ms": 1100,
+          "text": "Here is the two-second rule you will never forget. Listen to any executive question: 'Show me Total Spend BY Department BY Quarter.' Everything before the word BY lives in a Fact table. Everything after the word BY lives in a Dimension table."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Why Engineers Call This a Star Schema",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Center Fact, Outer Cards",
+        "nodes": [
+          "Dim Customer",
+          "Fact Invoices",
+          "Dim Product",
+          "Dim Date"
+        ],
+        "highlight_index": 1,
+        "sub": "STAR SCHEMA EXPLAINED",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "smiling, unlocking a buzzword heard in every Data Engineering meeting",
+          "trigger_word": "star",
+          "pause_after_ms": 400,
+          "text": "Wait: is THAT all a Star Schema is? One Fact receipt table sitting in the middle with Customer, Product, Region, and Date reference cards pointing inward like star rays?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm laugh, confirming cleanly",
+          "trigger_word": "textbook",
+          "pause_after_ms": 750,
+          "text": "Yes! That is literally the entire BI textbook in thirty seconds. When leadership renames 'Enterprise West' to 'North America Strategic', you edit ONE single cell on the Region dimension card. Every single chart across five years of invoices updates cleanly in one millisecond."
+        },
+        {
+          "speaker": "Sam",
+          "style": "appreciating how clean the queries become",
+          "trigger_word": "fast",
+          "pause_after_ms": 400,
+          "text": "Plus every BI tool like Tableau, Power BI, and Looker expects a Star Schema, so dashboards run super fast with zero confusing joins."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Secret Weapon Nobody Builds: A Calendar Date Table",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Add A Date Table",
+        "bad_tag": "RAW DATES",
+        "bad_text": "Manual Math",
+        "bad_meta": "BREAKS Q4",
+        "good_tag": "DIM_DATE",
+        "good_text": "Fiscal + Holidays",
+        "good_meta": "1 CLEAN JOIN",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharing an insider corporate analytics secret",
+          "trigger_word": "calendar",
+          "pause_after_ms": 750,
+          "text": "One dimension table surprises non-engineers every single time: dim_date, a simple 3,650-row Calendar table covering ten years. Why bother when Postgres already has built-in timestamps?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "lightbulb turning on about corporate fiscal calendars",
+          "trigger_word": "february",
+          "pause_after_ms": 400,
+          "text": "Because real companies have weird fiscal years starting February first, custom 4-4-5 retail weeks, and regional bank holidays! Storing fiscal_quarter and is_business_day once in dim_date stops fifty charts from writing buggy date math."
+        },
+        {
+          "speaker": "Clara",
+          "style": "nodding firmly",
+          "trigger_word": "holidays",
+          "pause_after_ms": 750,
+          "text": "Whenever Finance asks for daily revenue per working day excluding US and German holidays, one simple join to dim_date answers it cleanly in two seconds. Zero custom date bugs across twelve different charts."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Keep Fact Tables Narrow and Dimension Tables Descriptive",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Clean Design Rules",
+        "rungs": [
+          "1. Facts: IDs + Numbers",
+          "2. Dims: Clean Labels",
+          "3. No Raw Strings",
+          "4. Join By FK"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "checking how this applies inside small Postgres apps too",
+          "trigger_word": "small",
+          "pause_after_ms": 400,
+          "text": "Even inside a small internal Postgres app, this simply means storing region_id and vendor_id on my invoices table instead of typing vendor names as raw strings, right?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming cleanly",
+          "trigger_word": "clean",
+          "pause_after_ms": 750,
+          "text": "Exactly! Clean normalized tables in your app map effortlessly into Facts and Dimensions when Data Engineering connects your warehouse later. Zero messy rewrites, zero duplicated spellings like 'Acme' versus 'ACME Corp', and zero split bars after a January reorg. Your schema stays calm, consistent, and executive-ready even as your entire company scales."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Star Schema Check Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Separate Facts & Cards",
+        "slip_title": "STAR PROMPT",
+        "lines": [
+          "Label Fact vs Dim.",
+          "Replace raw text FKs.",
+          "Add fiscal dim_date."
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "mutable",
+          "pause_after_ms": 1100,
+          "text": "Run this check before finalizing any reporting schema. <short pause> Label every table in SCHEMA.md as Fact or Dimension. Replace repeated mutable text labels on Fact tables with foreign keys to Dimension tables, and confirm fiscal quarter grouping uses one shared calendar lookup."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, bridging straight into Episode 5's twist",
+          "trigger_word": "overwrites",
+          "pause_after_ms": 400,
+          "text": "Wait: what if updating a reference card OVERWRITES history you actually needed to keep, like what price we quoted a client back in Q2? Next in Episode Five, we unpack Slowly Changing Dimensions and historical snapshots so past quarters stay untouched."
+        }
+      ]
+    }
+  ]
+}

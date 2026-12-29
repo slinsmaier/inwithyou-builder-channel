@@ -1,0 +1,240 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "09",
+  "slug": "aggregations_and_window_functions",
+  "format": "core_course",
+  "phase": "Phase 2 · Reading & Probing SQL Without Being an Analyst",
+  "title": "Grouping, Running Totals & Cohorts in Plain English",
+  "youtube_title": "S04 Ep 09: GROUP BY, Running Totals & SQL Window Functions Explained",
+  "mental_model": "Collapsing Folders Into Totals vs. Writing Rank & Running Sums in the Margin",
+  "accent": "teal",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "A Strategy director asks for a table showing every enterprise customer's monthly spend right beside their cumulative year-to-date total and top-three rank inside their region. Instead of ten brittle Excel macros, one clean SQL window function computes all three reliably in milliseconds.",
+  "tags": [
+    "SQL window functions plain english",
+    "GROUP BY vs OVER PARTITION BY",
+    "running totals cohorts SQL",
+    "ROW_NUMBER deduplication SQL",
+    "data literacy for non engineers",
+    "executive retention cohorts",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 09",
+    "phase_tag": "READ AI SQL FAST",
+    "headline": "Master Window Math",
+    "graphic_kicker": "GROUP BY VS WINDOW",
+    "graphic_big": "OVER()",
+    "graphic_sub": "RANK · RUNNING SUM · COHORT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders export raw tables to Excel and build fragile VLOOKUPs for rankings, deduplication, and running totals because SQL `OVER (PARTITION BY ... ORDER BY ...)` syntax looks intimidating when coding agents suggest it.",
+    "production_fix": "Read `OVER (PARTITION BY group ORDER BY sort)` as 'write a margin note without collapsing rows': use it for running totals, deduplicating the latest record per ID (`ROW_NUMBER() = 1`), and monthly retention cohorts.",
+    "prompt_to_probe_ai": "Use a readable CTE with SQL window functions (`ROW_NUMBER() OVER (PARTITION BY ...)` or `SUM() OVER (...)`) instead of nested self-joins for latest-record deduplication, regional rankings, and running totals, and comment the exact partition and sort order.",
+    "arb_infosec_question": "When deduplicating synced records or computing running totals, is your sort tie-breaker deterministic so the query returns the exact same answer every time it runs?",
+    "agent_rule": "Use SQL window functions inside named CTEs for deduplication (`ROW_NUMBER() = 1`), rankings, and running totals, always specifying a deterministic tie-breaker in `ORDER BY`."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Fragile Excel Sheet Running Ten VLOOKUP Macros",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Replace Fragile Macros",
+        "stat": "1 CTE",
+        "stat_label": "Replaces 10 Manual Excel Formulas",
+        "sub": "REPEATABLE EVERY MONDAY",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "relatable, painting the Monday morning spreadsheet grind",
+          "trigger_word": "excel",
+          "pause_after_ms": 400,
+          "text": "Every Monday morning, an Ops analyst exports twenty thousand rows from an internal app into Excel. She sorts by region, drags a running-total formula down twenty thousand cells, ranks top vendors, and prays nothing shifts."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, noticing strange SQL syntax from his AI coding agent",
+          "trigger_word": "partition",
+          "pause_after_ms": 750,
+          "text": "When I asked my AI agent to automate that report in Postgres, it printed scary words like OVER, PARTITION BY, and ROW_NUMBER. What on earth do those actually do?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, making SQL's coolest superpower feel totally obvious",
+          "trigger_word": "margin",
+          "pause_after_ms": 750,
+          "text": "You just met SQL Window Functions, the cleanest superpower in modern analytics. GROUP BY collapses a stack of receipts into one summary line. A Window Function writes a neat calculation right in the margin of EVERY receipt without collapsing the stack."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "GROUP BY (Collapse Stack) vs. Window Function (Margin Note)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Collapse vs. Margin",
+        "left_tag": "GROUP BY",
+        "left_text": "1,000 Rows -> 4 Totals",
+        "wall_text": "OVER()",
+        "right_tag": "WINDOW",
+        "right_text": "Keeps All 1,000 Rows",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crystal clear visual distinction",
+          "trigger_word": "collapses",
+          "pause_after_ms": 750,
+          "text": "Picture one thousand customer orders across four regions. <short pause> Run GROUP BY region, and Postgres collapses all one thousand rows down into four summary rows, hiding every individual customer. Run SUM(amount) OVER (PARTITION BY region), and Postgres keeps all one thousand rows intact while writing that region's total right beside each customer!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "decoding PARTITION BY and ORDER BY in five seconds",
+          "trigger_word": "bucket",
+          "pause_after_ms": 400,
+          "text": "Wait: so PARTITION BY simply means restart the calculation inside each bucket, like each region or customer? And ORDER BY means walk down the rows in date or dollar order?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "enthusiastic agreement",
+          "trigger_word": "read",
+          "pause_after_ms": 1100,
+          "text": "Exactly! Next time you see OVER (PARTITION BY region ORDER BY created_at) in AI SQL, read it aloud cleanly. Inside each region, walking in chronological order, calculate this margin column."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Three Corporate Jobs Window Functions Solve Effortlessly",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Window Jobs",
+        "rungs": [
+          "1. YTD Running Totals",
+          "2. Top 3 Per Region",
+          "3. Keep Latest (Dedup)",
+          "4. Month-Over-Month"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "practical, listing the real corporate use cases",
+          "trigger_word": "deduplicate",
+          "pause_after_ms": 750,
+          "text": "Four daily corporate tasks become effortless with window functions. First: running year-to-date revenue curves. Second: Top Three accounts inside each sales territory. Third: month-over-month percent change using LAG to peek at the previous month's row. Fourth, and most useful for builders: ROW_NUMBER equals one to deduplicate messy tables and keep only the single newest row per customer."
+        },
+        {
+          "speaker": "Sam",
+          "style": "lighting up at ROW_NUMBER deduplication",
+          "trigger_word": "newest",
+          "pause_after_ms": 400,
+          "text": "Oh! Every time a CRM sync drops three copies of one customer status update, ROW_NUMBER saves us. Partition by customer_id, order by updated_at descending, and grab the single newest record cleanly!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Cohort Retention Tables Without Spreadsheet Nightmares",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Build Clean Cohorts",
+        "nodes": [
+          "First Buy Month",
+          "Label Cohort",
+          "Track Month 1..12",
+          "% Still Active"
+        ],
+        "highlight_index": 0,
+        "sub": "MIN(DATE) OVER CUSTOMER",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how SaaS retention cohorts use the same trick",
+          "trigger_word": "cohort",
+          "pause_after_ms": 400,
+          "text": "Executives constantly ask for retention cohort triangles: 'Of customers who joined in January, what percent still paid in April?' Does a window function power that too?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing the one-line magic behind every cohort table",
+          "trigger_word": "first",
+          "pause_after_ms": 750,
+          "text": "Yes! MIN(invoice_month) OVER (PARTITION BY customer_id) stamps every customer's first-ever purchase month onto all their later invoices. Subtracting cohort month from invoice month gives Month Zero, Month One, Month Two, Month Three automatically. Zero manual Excel pivot stitching."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The Hidden Tie-Breaker Rule Every Builder Must Check",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Add A Tie-Breaker",
+        "bad_tag": "NON-DETERMINISTIC",
+        "bad_text": "ORDER BY updated_at",
+        "bad_meta": "RANDOM ON TIES",
+        "good_tag": "LOCKED ORDER",
+        "good_text": "ORDER BY updated_at, id",
+        "good_meta": "100% REPEATABLE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharing one sharp pro audit detail",
+          "trigger_word": "tie",
+          "pause_after_ms": 750,
+          "text": "One audit check catches subtle flaky dashboards immediately. Whenever your AI uses ROW_NUMBER to pick the latest row, verify ORDER BY includes a unique tie-breaker like updated_at DESC, id DESC. If two updates land in the exact same millisecond without a tie-breaker, Postgres picks a random winner every time you refresh!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "impressed, locking in the habit",
+          "trigger_word": "deterministic",
+          "pause_after_ms": 400,
+          "text": "Adding comma id descending guarantees the exact same deterministic row wins every single Monday morning, eliminating mysterious one-row dashboard flips forever across every region and team."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Clean Window Function Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Use Deterministic Windows",
+        "slip_title": "WINDOW PROMPT",
+        "lines": [
+          "Use OVER(PARTITION BY).",
+          "Dedup via ROW_NUMBER=1.",
+          "Add unique id tie-breaker."
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "comment",
+          "pause_after_ms": 1100,
+          "text": "Use this prompt whenever a stakeholder asks for rankings, running totals, latest-status dedup, or retention cohorts. <short pause> Implement this inside a readable named CTE using SQL window functions. Add a plain-English comment explaining the partition bucket and sort order, and include a unique ID tie-breaker so results stay 100 percent deterministic."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 10",
+          "trigger_word": "crashing",
+          "pause_after_ms": 400,
+          "text": "Window functions decoded without fear. Next in Episode Ten, we finish Phase Two with Read-Only Analytics Safety. Learn how executives can explore reports freely without crashing or leaking data from your live app."
+        }
+      ]
+    }
+  ]
+}

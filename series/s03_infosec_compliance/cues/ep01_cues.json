@@ -1,0 +1,189 @@
+{
+  "series_id": "s03",
+  "ep_num": "01",
+  "slug": "why_infosec_says_no_first",
+  "title": "Why InfoSec Says No First (And How to Flip It)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 242.59,
+  "act_starts": [
+    0.35,
+    44.274,
+    86.736,
+    127.252,
+    179.52,
+    207.478
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Thursday Ticket That Froze Launch for Six Weeks",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "International Airport Customs & Cleared Checkpoints",
+      "start_sec": 44.274
+    },
+    {
+      "act_num": 3,
+      "label": "The Four Questions Every Security Reviewer Asks First",
+      "start_sec": 86.736
+    },
+    {
+      "act_num": 4,
+      "label": "Late Surprise vs. Early Partnership",
+      "start_sec": 127.252
+    },
+    {
+      "act_num": 5,
+      "label": "The Pre-Approved Shortcut: Use Company Rails",
+      "start_sec": 179.52
+    },
+    {
+      "act_num": 6,
+      "label": "Your InfoSec Declaration Prompt",
+      "start_sec": 207.478
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "thursday",
+      "start": 0.35,
+      "end": 14.534,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "rejected",
+      "start": 14.934,
+      "end": 27.822,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "risk",
+      "start": 28.572,
+      "end": 43.524,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "customs",
+      "start": 44.274,
+      "end": 60.63,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "suitcase",
+      "start": 61.38,
+      "end": 71.46,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "declaration",
+      "start": 71.86,
+      "end": 85.636,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 86.736,
+      "end": 91.92,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "passport",
+      "start": 92.32,
+      "end": 109.432,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "vendor",
+      "start": 110.182,
+      "end": 126.502,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "sweet",
+      "start": 127.252,
+      "end": 134.668,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "real",
+      "start": 135.068,
+      "end": 151.508,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "security",
+      "start": 152.258,
+      "end": 163.586,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "link",
+      "start": 163.986,
+      "end": 178.77,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "rails",
+      "start": 179.52,
+      "end": 196.344,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "contract",
+      "start": 197.094,
+      "end": 207.078,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "prompt",
+      "start": 207.478,
+      "end": 228.85,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "bring",
+      "start": 229.95,
+      "end": 241.59,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "10",
+  "slug": "read_only_analytics_safety",
+  "format": "core_course",
+  "phase": "Phase 2 · Reading & Probing SQL Without Being an Analyst",
+  "title": "Running Heavy Reports Without Crashing Your Live App",
+  "youtube_title": "S04 Ep 10: Safe Read-Only Analytics & Query Guardrails | SQL Safety",
+  "mental_model": "Glass Viewing Gallery Over the Vault Floor",
+  "accent": "brick",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "An eager Finance analyst receives direct database credentials to test an ad-hoc query, accidentally omits a WHERE clause on a write-enabled connection, and triggers a full-table lock while running an unindexed five-way join during peak lunch traffic.",
+  "tags": [
+    "read only Postgres role analytics",
+    "statement_timeout query safety",
+    "prevent heavy reports crashing app",
+    "read replica BI security",
+    "data literacy for non engineers",
+    "database guardrails internal apps",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 10",
+    "phase_tag": "READ AI SQL FAST",
+    "headline": "Safe Analytics Access",
+    "graphic_kicker": "4 DB GUARDRAILS",
+    "graphic_big": "RO + 5s",
+    "graphic_sub": "NEVER CRASH LIVE APPS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders hand analysts or BI tools their app's main read-write admin database password with zero row limits, zero query timeouts, and no materialized rollups, exposing live production to accidental edits and CPU meltdowns.",
+    "production_fix": "Create a dedicated `SELECT`-only Postgres role (`analytics_reader`) pointed at a Read Replica (or curated views), enforce `statement_timeout = '5s'`, cap export row counts, and pre-compute heavy daily rollups overnight.",
+    "prompt_to_probe_ai": "Set up safe analytics access for our app: define a dedicated read-only Postgres role scoped solely to curated reporting views (zero write privileges, zero PII columns), enforce a 5-second statement_timeout, and move heavy CSV exports to async background jobs.",
+    "arb_infosec_question": "If an analyst connects a SQL client or BI dashboard to your app, what enforces read-only permissions, row-level masking, and maximum query duration?",
+    "agent_rule": "Never share primary read-write database credentials with analysts or BI tools; issue dedicated read-only roles restricted to non-PII reporting views with strict statement_timeout caps and replica isolation."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Shared Admin Password That Locked Production at Noon",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Shared Admin Lockout",
+        "stat": "42 min",
+        "stat_label": "Outage From One Ad-Hoc Query",
+        "sub": "WRITE ROLE + NO TIMEOUT",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "cautioning, sharing a classic internal-tool growing pain",
+          "trigger_word": "connection",
+          "pause_after_ms": 400,
+          "text": "Your internal app succeeds, so a Finance analyst asks, 'Hey, can I run a quick SQL query to pull Q3 numbers?' Trying to be helpful, the builder slacks over the app's main Postgres connection string."
+        },
+        {
+          "speaker": "Sam",
+          "style": "wincing at the twin risks",
+          "trigger_word": "lunch",
+          "pause_after_ms": 750,
+          "text": "Ten minutes later, a runaway five-way join with no WHERE clause locks up the live database for forty-two minutes during peak lunch traffic. Even scarier: that password had full DELETE and DROP privileges!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, introducing the Glass Viewing Gallery mental model",
+          "trigger_word": "gallery",
+          "pause_after_ms": 750,
+          "text": "Think of a glass viewing gallery overlooking a busy factory floor. Visitors observe every production metric clearly through thick glass, yet nobody can lean over and hit the emergency stop button."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Four Glass Walls of Safe Corporate Analytics",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Safety Guardrails",
+        "rungs": [
+          "1. Read-Only DB Role",
+          "2. Curated SQL Views",
+          "3. Hard 5s Timeout",
+          "4. Replica Or Async"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp, laying out all four guardrails clearly",
+          "trigger_word": "guardrails",
+          "pause_after_ms": 750,
+          "text": "Build that glass viewing gallery in ten minutes using four standard Postgres guardrails. <short pause> Wall one: create a dedicated read-only role, analytics_reader, granted ONLY SELECT permissions. Wall two: grant access strictly to curated SQL Views that hide sensitive raw columns like password hashes, tokens, and personal emails."
+        },
+        {
+          "speaker": "Sam",
+          "style": "stepping smoothly into walls three and four",
+          "trigger_word": "timeout",
+          "pause_after_ms": 400,
+          "text": "Wall three: set statement_timeout to five seconds directly on the analytics_reader role. If someone writes a monster accidental cross-join, Postgres politely cancels it at second five instead of melting your server for forty minutes!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "finishing with wall four",
+          "trigger_word": "replica",
+          "pause_after_ms": 1100,
+          "text": "And Wall four: point heavy BI connections strictly at a Read Replica or synced warehouse. Route huge user CSV downloads through an async background worker instead of blocking live web handlers."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Curated Reporting Views: Protect Analysts From Schema Changes",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Expose Clean Views Only",
+        "left_tag": "RAW APP TABLES",
+        "left_text": "PII · Internal IDs · Churn",
+        "wall_text": "SQL VIEW",
+        "right_tag": "BI / ANALYSTS",
+        "right_text": "Masked · Stable Contract",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "curious, asking why exposing SQL Views beats raw tables",
+          "trigger_word": "view",
+          "pause_after_ms": 400,
+          "text": "Wait: what exactly is a SQL View, and why do senior engineers prefer handing analysts views instead of raw app tables?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "clear, showing the double win of security plus stability",
+          "trigger_word": "virtual",
+          "pause_after_ms": 750,
+          "text": "A SQL View is simply a saved, read-only SELECT query that looks like a neat virtual table. It solves two corporate headaches at once. First, it hides restricted columns like employee SSNs and session tokens automatically. Second, if you rename an internal app column next month, you update the View once and zero executive Tableau dashboards break!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Materialized Views: Instant Dashboards Without Heavy CPU",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Pre-Compute Rollups",
+        "bad_tag": "LIVE SCAN",
+        "bad_text": "Sums 2M Rows Live",
+        "bad_meta": "MELTS AT 9 AM",
+        "good_tag": "MATERIALIZED",
+        "good_text": "Refresh Every 15m",
+        "good_meta": "LOADS IN 8ms",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "spotting the Monday 9 AM executive dashboard stampede",
+          "trigger_word": "executives",
+          "pause_after_ms": 400,
+          "text": "What if fifty executives all open my app's QBR overview page at nine AM Monday, and that page has to sum two million order rows?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing Materialized Views in plain English",
+          "trigger_word": "disk",
+          "pause_after_ms": 750,
+          "text": "Use a Materialized View! Unlike a regular View, a Materialized View saves the pre-computed summary table on disk and refreshes cleanly every fifteen minutes. All fifty executives get an eight-millisecond dashboard load with a crisp 'Updated 4 minutes ago' label, and your live database barely notices."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Never Let AI Text-to-SQL Run Unconstrained on Production",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Guard Text-To-SQL",
+        "nodes": [
+          "User Question",
+          "AI Drafts SQL",
+          "RO + 5s + Limit",
+          "Safe Result"
+        ],
+        "highlight_index": 2,
+        "sub": "ZERO WRITE RIGHTS EVER",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "connecting straight to AI-powered 'Chat With Your Data' features",
+          "trigger_word": "text",
+          "pause_after_ms": 750,
+          "text": "Bonus warning for AI builders: if you ever build a Chat With Your Database text-to-SQL feature, these exact four glass walls become mandatory InfoSec law. Run AI-generated queries EXCLUSIVELY under your read-only role, strictly against safe tenant-isolated views, with a five-second timeout and hard 1,000-row cap."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, realizing even a prompt injection cannot DROP TABLE now",
+          "trigger_word": "delete",
+          "pause_after_ms": 400,
+          "text": "Even if someone tries a sneaky prompt injection telling the bot to DELETE all rows, Postgres physically rejects every write under the read-only role. Real safety lives inside the database engine, never inside fragile prompt instructions or hopeful wishes."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Read-Only Analytics Setup Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Build Glass Gallery",
+        "slip_title": "RO ANALYTICS PROMPT",
+        "lines": [
+          "Create SELECT-only DB role.",
+          "Restrict to masked SQL Views.",
+          "Set 5s statement_timeout."
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "views",
+          "pause_after_ms": 1100,
+          "text": "Run this setup before granting any BI tool, analyst, or AI chat box SQL access. <short pause> Create a dedicated read-only Postgres role scoped solely to curated non-PII reporting views. Enforce a five-second statement_timeout, add a materialized view for heavy rollups, and queue large CSV exports asynchronously."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, wrapping up Phase 2 and teasing Phase 3",
+          "trigger_word": "lagging",
+          "pause_after_ms": 400,
+          "text": "Phase Two complete! You can now read, audit, and protect SQL like a seasoned owner. Up next in Phase Three, Episode Eleven: ETL, ELT, and why yesterday's corporate data warehouse is always slightly lagging behind your live app."
+        }
+      ]
+    }
+  ]
+}

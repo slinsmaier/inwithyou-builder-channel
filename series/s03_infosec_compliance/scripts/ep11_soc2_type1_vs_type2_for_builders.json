@@ -1,0 +1,268 @@
+{
+  "series_id": "s03",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "ep_num": "11",
+  "slug": "soc2_type1_vs_type2_for_builders",
+  "format": "core_course",
+  "phase": "Phase 3 · Compliance, Audits & Privacy Laws",
+  "title": "SOC2 Type I vs. Type II: What Auditors Actually Check",
+  "youtube_title": "S03 Ep 11: SOC2 Type I vs. Type II Explained Simply | InfoSec",
+  "mental_model": "One-Day Photo vs. Six-Month Security Camera",
+  "accent": "moss",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A business unit launches an AI customer portal right before the company's annual SOC2 Type II audit. When the external auditor asks for six months of Git pull request approvals and quarterly access reviews, the team realizes they pushed directly to main with zero PR trail.",
+  "tags": [
+    "SOC2 Type 1 vs Type 2",
+    "SOC2 compliance for non engineers",
+    "what SOC2 auditors check",
+    "change management audit",
+    "enterprise AI compliance",
+    "pull request approval SOC2",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S03 · EP 11",
+    "phase_tag": "COMPLIANCE & PRIVACY",
+    "headline": "SOC2 Made Simple",
+    "graphic_kicker": "PHOTO VS VIDEO",
+    "graphic_big": "T1 / T2",
+    "graphic_sub": "4 EVIDENCE HABITS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "AI builders push straight to the main branch, grant access via ad-hoc Slack DMs, and skip change tickets, failing SOC2 Type II's continuous operating-effectiveness checks months later.",
+    "production_fix": "Bake four effortless SOC2 evidence trails into normal work from day one: branch protection with peer PR review, SSO group access logs, automated cloud backups with tested restores, and structured security alerts.",
+    "prompt_to_probe_ai": "Audit our repository and deployment setup against the four core SOC2 Type II engineering controls: peer-reviewed pull requests on main, SSO group access control, automated backups and monitoring alerts, and dependency vulnerability scanning.",
+    "arb_infosec_question": "If an external SOC2 Type II auditor samples five random production changes from the last six months, can you prove every change was reviewed, tested, and authorized?",
+    "agent_rule": "Enforce branch protection on main (all changes via peer-reviewed PR with passing CI checks), manage access via corporate SSO groups, and retain automated backup and dependency-scan evidence."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Five Random Pull Requests That Failed Audit",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Five Sampled Deploys",
+        "stat": "5",
+        "stat_label": "Random Changes Audited",
+        "sub": "DIRECT PUSHES TO MAIN FAILED",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "energetic, kicking off Phase 3 with a real audit surprise",
+          "trigger_word": "auditor",
+          "pause_after_ms": 400,
+          "text": "Welcome to Phase Three: Compliance, Audits, and Privacy Laws. An Operations team launched a helpful partner portal that ran cleanly for six months. Then the external SOC2 auditor arrived and asked for five random production deployments."
+        },
+        {
+          "speaker": "Sam",
+          "style": "wry, revealing why the portal failed despite zero hacks",
+          "trigger_word": "main",
+          "pause_after_ms": 750,
+          "text": "The portal had zero bugs and zero hacks. Yet it triggered an audit finding because the builder had pushed every AI edit straight to the main branch with no pull request review and no test record."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, demystifying SOC2 right away",
+          "trigger_word": "receipts",
+          "pause_after_ms": 750,
+          "text": "SOC2 sounds intimidating until you realize its core secret. Auditors are not grading your code elegance. They simply check whether you wrote down sensible security rules and kept clean receipts proving you followed them."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "One-Day Photo vs. Six-Month Security Camera",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Photo vs. Security Tape",
+        "left_tag": "SOC2 TYPE I",
+        "left_text": "Point-In-Time Snapshot",
+        "wall_text": "6-12 MONTHS",
+        "right_tag": "SOC2 TYPE II",
+        "right_text": "Proven Continuous Habit",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, giving the unforgettable visual distinction",
+          "trigger_word": "entire",
+          "pause_after_ms": 750,
+          "text": "Here is the entire difference between SOC2 Type One and Type Two. <short pause> Type One is a single photograph taken on Tuesday afternoon proving your airport security checkpoints exist and are switched on."
+        },
+        {
+          "speaker": "Sam",
+          "style": "completing the contrast cleanly",
+          "trigger_word": "camera",
+          "pause_after_ms": 400,
+          "text": "And Type Two is reviewing six to twelve months of continuous security camera footage to prove your team actually used those checkpoints on busy Friday afternoons too."
+        },
+        {
+          "speaker": "Clara",
+          "style": "authoritative, connecting to enterprise customers",
+          "trigger_word": "enterprise",
+          "pause_after_ms": 1100,
+          "text": "That is why enterprise buyers demand SOC2 Type Two reports. Anyone can tidy a room for one photograph; Type Two proves your security habits run automatically every single day."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Four Everyday Habits Auditors Actually Sample",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Core SOC2 Checks",
+        "rungs": [
+          "1. Peer-Reviewed PRs",
+          "2. SSO + Quarterly Access",
+          "3. Tested DB Backups",
+          "4. Auto Vulnerability Scans"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, cutting through hundreds of compliance pages",
+          "trigger_word": "four",
+          "pause_after_ms": 400,
+          "text": "Strip away the two-hundred-page auditor binder. What are the exact four engineering receipts an auditor asks an app owner for?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, ticking through all four cleanly",
+          "trigger_word": "reviewed",
+          "pause_after_ms": 750,
+          "text": "Receipt one, Change Management: every change merged to main went through a pull request approved by someone other than the author, with passing automated tests. Receipt two, Access Control: logins run through SSO, departed staff lose access fast, and admin lists get reviewed quarterly."
+        },
+        {
+          "speaker": "Clara",
+          "style": "steady, finishing receipts three and four",
+          "trigger_word": "restore",
+          "pause_after_ms": 750,
+          "text": "Receipt three, Availability: automated daily database backups plus one documented backup restore drill per year. Receipt four, Vulnerability Management: automated dependency alerts like Dependabot turned on, patching critical flaws on schedule."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Automated Receipts vs. End-of-Year Screenshot Panic",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Automate Audit Proof",
+        "bad_tag": "MANUAL PANIC",
+        "bad_text": "Hunt Slack Screenshots",
+        "bad_meta": "2 WEEKS LOST",
+        "good_tag": "BUILT-IN RAILS",
+        "good_text": "GitHub + SSO Auto-Logs",
+        "good_meta": "5-MINUTE EXPORT",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "smiling, seeing how painless SOC2 becomes with GitHub settings",
+          "trigger_word": "notice",
+          "pause_after_ms": 400,
+          "text": "Notice you do not have to manually write compliance binders! Checking 'Require a pull request and passing checks before merging' in GitHub automatically creates audit-grade receipts for the entire year."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, highlighting compliance automation tools too",
+          "trigger_word": "vanta",
+          "pause_after_ms": 750,
+          "text": "And if your company uses Vanta, Drata, or Sprinto, those tools pull your GitHub branch rules, SSO logs, and cloud backup status automatically with zero manual screenshots."
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking solo builders inside a small team",
+          "trigger_word": "solo",
+          "pause_after_ms": 400,
+          "text": "Wait: what if I am a solo Ops builder without another coder on my team to approve my pull requests?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pragmatic, giving the real corporate answer",
+          "trigger_word": "business",
+          "pause_after_ms": 750,
+          "text": "Pair with one business teammate or partner engineer who reviews your plain-English PR summary, diff file list, and passing test output before clicking Approve. Auditors care about independent review and separation of duties."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The One-Time 10-Minute Repo Hardening Setup",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Ten-Minute SOC2 Setup",
+        "nodes": [
+          "Protect Main",
+          "Enable CI",
+          "Turn On Alerts",
+          "Log Backups"
+        ],
+        "highlight_index": 0,
+        "sub": "SET ONCE · PASS ALL YEAR",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, reinforcing the day-one setup",
+          "trigger_word": "spend",
+          "pause_after_ms": 750,
+          "text": "Spend ten minutes on day one protecting main, enabling automated test runs on pull requests, turning on Dependabot security alerts, and verifying cloud backup retention. Those four switches cover eighty percent of SOC2 Type Two engineering evidence automatically."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, appreciating the low overhead",
+          "trigger_word": "minutes",
+          "pause_after_ms": 400,
+          "text": "Ten minutes of setup on day one beats two weeks of frantic screenshot hunting when the external auditors book your calendar."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, highlighting the audit calm",
+          "trigger_word": "evidence",
+          "pause_after_ms": 750,
+          "text": "When your evidence lives natively inside GitHub and corporate SSO logs, annual SOC2 renewal becomes a routine export instead of an engineering fire drill."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your SOC2 Readiness Check Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Audit Your Four Rails",
+        "slip_title": "SOC2 READINESS CHECK",
+        "lines": [
+          "Verify PR + CI checks.",
+          "Confirm SSO + backup drills.",
+          "Enable dependency scans."
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "evidence",
+          "pause_after_ms": 1100,
+          "text": "Run this check before any production app enters SOC2 scope. <short pause> Audit our repository and deployment pipeline against the four core SOC2 Type Two controls: peer-reviewed pull requests, SSO access sync, tested automated backups, and vulnerability scanning. List any missing evidence gaps."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 12",
+          "trigger_word": "gdpr",
+          "pause_after_ms": 400,
+          "text": "Turn on four switches once, sail through audit week calmly. Next in Episode Twelve, we solve one of the trickiest puzzles in modern compliance: GDPR and CCPA Right to Delete without corrupting your financial audit logs."
+        }
+      ]
+    }
+  ]
+}

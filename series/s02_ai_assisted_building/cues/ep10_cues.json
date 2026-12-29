@@ -1,0 +1,197 @@
+{
+  "series_id": "s02",
+  "ep_num": "10",
+  "slug": "mcp_and_external_tool_boundaries",
+  "title": "Connecting MCP Tools Without Handing Over Master Keys",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 232.156,
+  "act_starts": [
+    0.35,
+    41.202,
+    80.4,
+    119.956,
+    164.832,
+    200.548
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Admin Token That Edited 400 Live Accounts",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Subcontractor Badge Access",
+      "start_sec": 41.202
+    },
+    {
+      "act_num": 3,
+      "label": "The Three Tiers of MCP Tool Safety",
+      "start_sec": 80.4
+    },
+    {
+      "act_num": 4,
+      "label": "Watch the Hidden Data Leak Direction Too",
+      "start_sec": 119.956
+    },
+    {
+      "act_num": 5,
+      "label": "Dry-Run First, Execute Second",
+      "start_sec": 164.832
+    },
+    {
+      "act_num": 6,
+      "label": "Your MCP Hygiene Audit Prompt",
+      "start_sec": 200.548
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "salesforce",
+      "start": 0.35,
+      "end": 10.742,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "live",
+      "start": 11.142,
+      "end": 23.886,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "hands",
+      "start": 24.636,
+      "end": 40.452,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "badge",
+      "start": 41.202,
+      "end": 55.302,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "ring",
+      "start": 56.052,
+      "end": 65.916,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "blast",
+      "start": 66.316,
+      "end": 79.3,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "tier",
+      "start": 80.4,
+      "end": 86.064,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "sandbox",
+      "start": 86.464,
+      "end": 102.88,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "confirmation",
+      "start": 103.63,
+      "end": 119.206,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "read",
+      "start": 119.956,
+      "end": 126.196,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "pairing",
+      "start": 126.596,
+      "end": 143.18,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "turn",
+      "start": 143.93,
+      "end": 150.89,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "service",
+      "start": 151.29,
+      "end": 164.082,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "dry",
+      "start": 164.832,
+      "end": 181.944,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 182.694,
+      "end": 190.446,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "preview",
+      "start": 190.846,
+      "end": 199.798,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "audit",
+      "start": 200.548,
+      "end": 217.744,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "tests",
+      "start": 218.844,
+      "end": 231.156,
+      "pause_after_ms": 400
+    }
+  ]
+}

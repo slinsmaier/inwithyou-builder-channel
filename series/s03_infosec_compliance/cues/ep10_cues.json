@@ -1,0 +1,189 @@
+{
+  "series_id": "s03",
+  "ep_num": "10",
+  "slug": "network_boundaries_vpn_zero_trust",
+  "title": "VPNs, Firewalls & Zero Trust Explained Simply",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 242.038,
+  "act_starts": [
+    0.35,
+    46.602,
+    87.0,
+    118.246,
+    168.066,
+    206.446
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 'It's Behind the VPN' Trap",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Castle Moat vs. Every-Door Airport Check",
+      "start_sec": 46.602
+    },
+    {
+      "act_num": 3,
+      "label": "Firewalls & Private Subnets: Hide Your Vault From the Street",
+      "start_sec": 87.0
+    },
+    {
+      "act_num": 4,
+      "label": "Modern Identity-Aware Proxies Beat Clunky VPNs",
+      "start_sec": 118.246
+    },
+    {
+      "act_num": 5,
+      "label": "One Quiet Network Config AI Tools Get Wrong: Wildcard CORS",
+      "start_sec": 168.066
+    },
+    {
+      "act_num": 6,
+      "label": "Your Zero-Trust Boundary Audit Prompt",
+      "start_sec": 206.446
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "vpn",
+      "start": 0.35,
+      "end": 11.078,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "contractor",
+      "start": 11.478,
+      "end": 27.87,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "moat",
+      "start": 28.62,
+      "end": 45.852,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "cockpit",
+      "start": 46.602,
+      "end": 62.55,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "never",
+      "start": 63.3,
+      "end": 73.62,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "device",
+      "start": 74.02,
+      "end": 85.9,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "trust",
+      "start": 87.0,
+      "end": 95.352,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "port",
+      "start": 95.752,
+      "end": 117.496,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "modern",
+      "start": 118.246,
+      "end": 134.854,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "still",
+      "start": 135.254,
+      "end": 146.486,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "staging",
+      "start": 147.236,
+      "end": 159.836,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "preview",
+      "start": 160.586,
+      "end": 167.666,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "watch",
+      "start": 168.066,
+      "end": 183.114,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "exact",
+      "start": 183.864,
+      "end": 193.392,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "headers",
+      "start": 193.792,
+      "end": 205.696,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "wildcard",
+      "start": 206.446,
+      "end": 224.698,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "auditors",
+      "start": 225.798,
+      "end": 241.038,
+      "pause_after_ms": 400
+    }
+  ]
+}

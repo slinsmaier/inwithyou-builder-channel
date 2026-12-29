@@ -1,0 +1,189 @@
+{
+  "series_id": "s03",
+  "ep_num": "17",
+  "slug": "supply_chain_and_dependency_risk",
+  "title": "Open-Source Dependencies & Supply-Chain Attacks",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 244.232,
+  "act_starts": [
+    0.35,
+    41.73,
+    87.792,
+    129.686,
+    173.922,
+    214.112
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Twelve Packages That Quietly Imported Six Hundred",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Inspecting Every Crate Entering the Terminal",
+      "start_sec": 41.73
+    },
+    {
+      "act_num": 3,
+      "label": "Understanding CVEs & Patch SLAs Without Panic",
+      "start_sec": 87.792
+    },
+    {
+      "act_num": 4,
+      "label": "The Three Habits That Keep Your Supply Chain Clean",
+      "start_sec": 129.686
+    },
+    {
+      "act_num": 5,
+      "label": "Watch License Risk Inside Open-Source Crates Too",
+      "start_sec": 173.922
+    },
+    {
+      "act_num": 6,
+      "label": "Your Supply-Chain Hygiene Prompt",
+      "start_sec": 214.112
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "twelve",
+      "start": 0.35,
+      "end": 17.534,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "stranger",
+      "start": 17.934,
+      "end": 25.374,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "transitive",
+      "start": 26.124,
+      "end": 40.98,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "manifest",
+      "start": 41.73,
+      "end": 58.446,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "lockfile",
+      "start": 59.196,
+      "end": 72.636,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "hijack",
+      "start": 73.036,
+      "end": 86.692,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "dependabot",
+      "start": 87.792,
+      "end": 98.28,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "critical",
+      "start": 98.68,
+      "end": 118.192,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "production",
+      "start": 118.942,
+      "end": 129.286,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "habits",
+      "start": 129.686,
+      "end": 150.494,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "green",
+      "start": 151.244,
+      "end": 160.316,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "install",
+      "start": 160.716,
+      "end": 173.172,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "licenses",
+      "start": 173.922,
+      "end": 191.13,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "scanner",
+      "start": 191.53,
+      "end": 202.618,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "checked",
+      "start": 203.368,
+      "end": 213.712,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "unused",
+      "start": 214.112,
+      "end": 230.612,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "thirty",
+      "start": 231.712,
+      "end": 243.232,
+      "pause_after_ms": 400
+    }
+  ]
+}

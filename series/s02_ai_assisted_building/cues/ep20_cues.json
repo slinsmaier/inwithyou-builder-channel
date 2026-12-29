@@ -1,0 +1,181 @@
+{
+  "series_id": "s02",
+  "ep_num": "20",
+  "slug": "the_30_minute_production_readiness_audit",
+  "title": "The 30-Minute Pre-Launch Builder Audit",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 237.22,
+  "act_starts": [
+    0.35,
+    43.554,
+    88.26,
+    122.866,
+    173.91,
+    200.044
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Calm Friday Audit That Prevented a Monday Outage",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Gate 1 & Gate 2: Blueprint Integrity and Hostile Security",
+      "start_sec": 43.554
+    },
+    {
+      "act_num": 3,
+      "label": "Gate 3 & Gate 4: Real Pressure, Recovery & Cost Caps",
+      "start_sec": 88.26
+    },
+    {
+      "act_num": 4,
+      "label": "Go vs. No-Go: Zero Guessing on Launch Day",
+      "start_sec": 122.866
+    },
+    {
+      "act_num": 5,
+      "label": "Your Complete Builder Toolkit in One Repo",
+      "start_sec": 173.91
+    },
+    {
+      "act_num": 6,
+      "label": "Your Final Launch-Gate Prompt",
+      "start_sec": 200.044
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "finale",
+      "start": 0.35,
+      "end": 13.766,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "instead",
+      "start": 14.166,
+      "end": 28.422,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "occupancy",
+      "start": 29.172,
+      "end": 42.804,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "one",
+      "start": 43.554,
+      "end": 62.322,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "two",
+      "start": 63.072,
+      "end": 71.76,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "confirm",
+      "start": 72.16,
+      "end": 87.16,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "pressure",
+      "start": 88.26,
+      "end": 106.884,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 107.634,
+      "end": 122.466,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "red",
+      "start": 122.866,
+      "end": 137.482,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "without",
+      "start": 138.232,
+      "end": 152.128,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "better",
+      "start": 152.528,
+      "end": 162.728,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "silent",
+      "start": 163.128,
+      "end": 173.16,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "four",
+      "start": 173.91,
+      "end": 189.726,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "complete",
+      "start": 190.476,
+      "end": 199.644,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "scorecard",
+      "start": 200.044,
+      "end": 219.256,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "customs",
+      "start": 220.356,
+      "end": 236.22,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "12",
+  "slug": "csv_imports_and_dirty_data",
+  "format": "core_course",
+  "phase": "Phase 3 · Pipelines, Search & Modern AI Data",
+  "title": "Surviving Real Corporate Spreadsheets & Dirty CSV Uploads",
+  "youtube_title": "S04 Ep 12: Surviving Dirty Corporate CSV Uploads & Excel Imports | Data",
+  "mental_model": "Quarantine Inspection Table Before Entering the Vault",
+  "accent": "ochre",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "A regional manager uploads a 5,000-row vendor pricing CSV exported from Excel. Halfway through, row 2,412 crashes on a European comma decimal and trailing space, leaving 2,411 half-imported rows polluting live pricing with zero rollback.",
+  "tags": [
+    "CSV upload validation best practices",
+    "dirty corporate spreadsheet imports",
+    "staging table quarantine pattern",
+    "Excel encoding UTF-8 date bugs",
+    "idempotent CSV upsert",
+    "data literacy for non engineers",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 12",
+    "phase_tag": "PIPELINES & AI DATA",
+    "headline": "Tame Dirty CSVs",
+    "graphic_kicker": "STAGING TABLE PATTERN",
+    "graphic_big": "ROW 2412",
+    "graphic_sub": "NEVER HALF-IMPORT DATA"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "AI coding agents write naive row-by-row CSV loops straight into live Postgres tables with zero encoding checks, zero dry-run preview, and zero transaction rollback, leaving half-corrupted tables whenever row 2,412 has a weird date or currency symbol.",
+    "production_fix": "Parse uploads through a strict Staging & Dry-Run pipeline: validate UTF-8/headers/types across every row first, show an exact downloadable Error CSV for bad rows, require explicit human confirmation, and commit cleanly inside one idempotent ACID transaction.",
+    "prompt_to_probe_ai": "Build our CSV importer using a two-phase Dry-Run + Atomic Commit flow: normalize UTF-8 BOM and whitespace, validate every row against strict typed schemas (dates, currencies, enums) BEFORE touching live tables, return a downloadable row-level error report, and commit valid batches idempotently inside one transaction.",
+    "arb_infosec_question": "What happens if an uploaded corporate spreadsheet crashes at row 2,412, contains Excel formula injection (`=CMD`), or gets uploaded twice by mistake?",
+    "agent_rule": "Never stream raw CSV rows directly into production tables row by row; validate the entire upload in dry-run staging first, sanitize Excel formula prefixes (`=`, `+`, `-`, `@`), surface downloadable row-level errors, and commit idempotently inside one ACID transaction."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Half-Imported 5,000-Row Pricing CSV That Broke Production",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Crashed Mid-Import",
+        "stat": "2,411",
+        "stat_label": "Half-Imported Rows Stuck Live",
+        "sub": "ZERO DRY RUN · ZERO ROLLBACK",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "groaning in deep familiarity with corporate Excel chaos",
+          "trigger_word": "pricing",
+          "pause_after_ms": 400,
+          "text": "Every internal corporate app eventually gets one request: 'Can we bulk-upload a spreadsheet?' A regional manager drops a five-thousand-row vendor pricing CSV into an AI-built uploader. At row 2,412, a European comma decimal crashes the import."
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing the messy aftermath",
+          "trigger_word": "duplicate",
+          "pause_after_ms": 750,
+          "text": "Worse: the first 2,411 rows ALREADY saved into live Postgres! The manager fixes row 2,412 and uploads the whole file again, creating 2,411 duplicate pricing rows! Why do naive AI CSV importers fail so reliably in real companies?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, introducing the Quarantine Inspection Table mental model",
+          "trigger_word": "quarantine",
+          "pause_after_ms": 750,
+          "text": "Because real corporate spreadsheets are NEVER clean like textbook demo files. Every uploaded CSV must pass through a Quarantine Inspection Table BEFORE a single row enters your live vault."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Six Horrors Hidden Inside Real Corporate Excel Files",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Classic Excel Traps",
+        "rungs": [
+          "1. US vs. EU Dates",
+          "2. Comma Money",
+          "3. Spaces + BOM",
+          "4. Lost Zeros"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "amused veteran listing real Excel disasters everyone has lived through",
+          "trigger_word": "horrors",
+          "pause_after_ms": 750,
+          "text": "Test every CSV uploader against six real corporate horrors before launch. <short pause> Horror one: ambiguous dates like 04/05/2026 where US means April fifth and Germany means May fourth. Horror two: currency signs, commas, and EU decimal swaps. Horror three: invisible trailing spaces so 'Acme ' fails to match 'Acme'."
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding the three classics that bite Ops teams weekly",
+          "trigger_word": "zeros",
+          "pause_after_ms": 400,
+          "text": "Horror four: Excel silently stripping leading zeros off Boston zip codes like 02138 or SKU codes! Horror five: weird UTF-8 Byte Order Marks on column one. And Horror six: blank subtotal rows someone left sitting at the bottom of the Excel sheet by pure habit!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Two-Phase Safe Importer: Dry-Run Preview Then Atomic Commit",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Two-Phase Safe Import",
+        "nodes": [
+          "1. Upload & Parse",
+          "2. Dry-Run Preview",
+          "3. Fix Bad Rows",
+          "4. Atomic Commit"
+        ],
+        "highlight_index": 1,
+        "sub": "ALL OR NOTHING TRANSACTION",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp, laying out the bulletproof corporate CSV UX",
+          "trigger_word": "preview",
+          "pause_after_ms": 750,
+          "text": "Eliminate half-imported messes permanently with a Two-Phase Importer. Phase one is a Dry-Run Preview: parse and validate ALL five thousand rows in staging without touching production. Show a crisp summary card: '4,992 valid rows ready to upsert, 8 rows failed validation.' Give the user a one-click Download Errors CSV listing exact row numbers and plain-English fix messages."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, seeing how much Operations users love that screen",
+          "trigger_word": "commit",
+          "pause_after_ms": 400,
+          "text": "Then Phase two: once the preview is clean and the human clicks Confirm Import, commit all five thousand rows inside ONE Postgres ACID transaction using idempotent UPSERT keys. If anything fails, zero partial rows remain, and uploading the same file twice creates zero duplicates!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Hidden Security Risk: CSV Formula Injection on Exports",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Block Excel Formulas",
+        "left_tag": "HOSTILE CELL",
+        "left_text": "=HYPERLINK / =CMD",
+        "wall_text": "ESCAPE",
+        "right_tag": "SAFE EXPORT",
+        "right_text": "Neutralized Plain Text",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharp InfoSec bonus catch that delights security reviewers",
+          "trigger_word": "formula",
+          "pause_after_ms": 1100,
+          "text": "One InfoSec check almost every builder misses on CSV exports: Formula Injection. <short pause> Suppose an external vendor types a company name starting with equals, plus, minus, or an at-symbol. Opening that exported CSV inside Excel can execute live spreadsheet formulas on a Finance employee's laptop! Always sanitize exported cells starting with those four characters."
+        },
+        {
+          "speaker": "Sam",
+          "style": "impressed by how small and important that guard is",
+          "trigger_word": "review",
+          "pause_after_ms": 400,
+          "text": "Five lines of export sanitization code that check off a classic InfoSec security review box immediately and protect Finance laptops."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Give Users a Downloadable Template With Sample Rows",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Ship A Template",
+        "bad_tag": "BLANK BOX",
+        "bad_text": "Guess Headers",
+        "bad_meta": "SUPPORT TICKETS",
+        "good_tag": "TEMPLATE",
+        "good_text": "Exact ISO Sample",
+        "good_meta": "90% CLEAN PASS 1",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical UX tip every Ops builder swears by",
+          "trigger_word": "dropzone",
+          "pause_after_ms": 400,
+          "text": "And put a Download Sample CSV Template button right above the upload dropzone with exact column headers and two ISO-dated sample rows like 2026-04-05. That single button cuts bad uploads by ninety percent."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm confirmation",
+          "trigger_word": "support",
+          "pause_after_ms": 750,
+          "text": "Clear templates plus downloadable error CSVs turn self-service bulk uploads from your #1 support ticket into a calm two-minute ritual for every regional team across the entire enterprise."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Bulletproof CSV Importer Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Safe CSV Imports",
+        "slip_title": "CSV PROMPT",
+        "lines": [
+          "Dry-run + Error CSV.",
+          "Strip BOM, trim, ISO.",
+          "1 ACID UPSERT + escape."
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "staging",
+          "pause_after_ms": 1100,
+          "text": "Use this prompt on every bulk spreadsheet importer you build. <short pause> Implement a two-phase Dry-Run plus Atomic Commit CSV pipeline. Strip UTF-8 BOMs and whitespace, and validate every row in staging with a downloadable row-level Error CSV. Commit idempotently via UPSERT inside one ACID transaction, and sanitize formula characters on CSV exports."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 13",
+          "trigger_word": "vector",
+          "pause_after_ms": 400,
+          "text": "Real corporate spreadsheets tamed without a single half-imported mess or duplicate pricing bug. Next in Episode Thirteen, we compare Keyword Search, Vector Embeddings, and Hybrid Search so your AI search bars actually find exact SKU codes AND plain-English concepts."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "series_id": "s03",
+  "ep_num": "09",
+  "slug": "encryption_in_transit_and_at_rest",
+  "title": "Encryption in Transit vs. At Rest (What Actually Protects You)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 255.046,
+  "act_starts": [
+    0.35,
+    43.914,
+    91.728,
+    121.99,
+    171.738,
+    221.902
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The AES-256 Blanket That Didn't Stop an IDOR Bug",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Armored Truck vs. Locked Warehouse Safe",
+      "start_sec": 43.914
+    },
+    {
+      "act_num": 3,
+      "label": "Don't Forget the Hidden Internal Hop: App to Database",
+      "start_sec": 91.728
+    },
+    {
+      "act_num": 4,
+      "label": "When Do You Need Extra Field-Level Encryption?",
+      "start_sec": 121.99
+    },
+    {
+      "act_num": 5,
+      "label": "The Three-Line Encryption Checklist",
+      "start_sec": 171.738
+    },
+    {
+      "act_num": 6,
+      "label": "Your Encryption Hygiene Prompt",
+      "start_sec": 221.902
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "corporate",
+      "start": 0.35,
+      "end": 14.342,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "infosec",
+      "start": 14.742,
+      "end": 28.734,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "two",
+      "start": 29.484,
+      "end": 43.164,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "truck",
+      "start": 43.914,
+      "end": 60.054,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "warehouse",
+      "start": 60.804,
+      "end": 69.9,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "limit",
+      "start": 70.3,
+      "end": 90.628,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "hop",
+      "start": 91.728,
+      "end": 102.888,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "sslmode",
+      "start": 103.288,
+      "end": 121.24,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "column",
+      "start": 121.99,
+      "end": 129.07,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "tokens",
+      "start": 129.47,
+      "end": 146.822,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "leave",
+      "start": 147.572,
+      "end": 157.292,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "certificates",
+      "start": 157.692,
+      "end": 170.988,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "managed",
+      "start": 171.738,
+      "end": 196.77,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "infosec",
+      "start": 197.52,
+      "end": 209.4,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "backups",
+      "start": 209.8,
+      "end": 221.152,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "hsts",
+      "start": 221.902,
+      "end": 241.81,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "zero",
+      "start": 242.91,
+      "end": 254.046,
+      "pause_after_ms": 400
+    }
+  ]
+}

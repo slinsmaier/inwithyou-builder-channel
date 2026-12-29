@@ -1,0 +1,181 @@
+{
+  "series_id": "s03",
+  "ep_num": "20",
+  "slug": "the_infosec_ready_launch_packet",
+  "title": "The 2-Page InfoSec Launch Packet That Gets Fast Sign-Off",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 245.944,
+  "act_starts": [
+    0.35,
+    39.162,
+    89.686,
+    127.58,
+    170.354,
+    204.088
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Approved in Thirty-Six Hours Flat",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Page One: Architecture, Data Passports & Access Locks",
+      "start_sec": 39.162
+    },
+    {
+      "act_num": 3,
+      "label": "Page Two: Vendors, AI ZDR, Threat Table & Proof Links",
+      "start_sec": 89.686
+    },
+    {
+      "act_num": 4,
+      "label": "How to Open Your InfoSec Review Meeting Like a Pro",
+      "start_sec": 127.58
+    },
+    {
+      "act_num": 5,
+      "label": "Download All 20 Series 03 Guardrails Free",
+      "start_sec": 170.354
+    },
+    {
+      "act_num": 6,
+      "label": "Your Launch Packet Assembly Prompt",
+      "start_sec": 204.088
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "thirty",
+      "start": 0.35,
+      "end": 17.03,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "favors",
+      "start": 17.43,
+      "end": 27.198,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "dossier",
+      "start": 27.948,
+      "end": 38.412,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "page",
+      "start": 39.162,
+      "end": 60.378,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "identity",
+      "start": 61.128,
+      "end": 78.792,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "minutes",
+      "start": 79.192,
+      "end": 88.936,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "evidence",
+      "start": 89.686,
+      "end": 114.766,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "tennis",
+      "start": 115.516,
+      "end": 127.18,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "frame",
+      "start": 127.58,
+      "end": 151.184,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "relief",
+      "start": 152.284,
+      "end": 161.116,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "early",
+      "start": 161.516,
+      "end": 169.604,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "twenty",
+      "start": 170.354,
+      "end": 180.098,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "habits",
+      "start": 180.498,
+      "end": 191.154,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "customs",
+      "start": 191.904,
+      "end": 203.688,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "dossier",
+      "start": 204.088,
+      "end": 228.028,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "dashboards",
+      "start": 229.128,
+      "end": 244.944,
+      "pause_after_ms": 400
+    }
+  ]
+}

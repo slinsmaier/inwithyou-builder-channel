@@ -1,0 +1,246 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "02",
+  "slug": "oltp_vs_warehouse_plain_english",
+  "format": "core_course",
+  "phase": "Phase 1 · Operational Tables vs. Analytical Archives",
+  "title": "Operational Databases (OLTP) vs. Data Warehouses (OLAP)",
+  "youtube_title": "S04 Ep 02: OLTP vs Data Warehouse (OLAP) in Plain English | Data Literacy",
+  "mental_model": "Live Intake Counter vs. National Archive Reading Room",
+  "accent": "teal",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "A Strategy analyst connects Tableau straight to the live Postgres database powering an internal ordering portal and triggers a five-year revenue aggregation query. CPU spikes to 100 percent and freezes order entry for three hundred employees during peak afternoon hours.",
+  "tags": [
+    "OLTP vs OLAP plain english",
+    "operational database vs data warehouse",
+    "Postgres vs Snowflake BigQuery",
+    "analytics queries crashing production",
+    "data literacy for non engineers",
+    "internal app reporting architecture",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 02",
+    "phase_tag": "OPERATIONAL VS ARCHIVE",
+    "headline": "Live App vs. Warehouse",
+    "graphic_kicker": "TWO DIFFERENT BUILDINGS",
+    "graphic_big": "OLTP/AP",
+    "graphic_sub": "NEVER FREEZE LIVE APPS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders let BI dashboards (Tableau, Looker, Power BI) query the live operational Postgres database directly, locking rows and starving live app users whenever someone runs a multi-year report.",
+    "production_fix": "Keep your live operational Postgres (OLTP) tuned for fast single-record reads and writes; route heavy multi-year analytics (OLAP) to a read replica or corporate data warehouse (Snowflake, BigQuery, Databricks) synced on a schedule.",
+    "prompt_to_probe_ai": "Separate operational routes from analytical reporting in our architecture: verify which queries run on live Postgres, add read-only replica or scheduled CSV/warehouse export paths for heavy multi-year BI queries, and enforce query timeouts.",
+    "arb_infosec_question": "If an executive connects Power BI to your app's data and runs a three-year trend report, what stops that query from slowing down live employee workflows?",
+    "agent_rule": "Never point BI tools or heavy multi-year aggregation scans directly at the primary operational OLTP database; isolate analytics on a read replica or synced data warehouse with strict statement timeouts."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The One Tableau Refresh That Froze Three Hundred Staff",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "One Query Froze Ops",
+        "stat": "100%",
+        "stat_label": "Primary DB CPU From BI Scan",
+        "sub": "LIVE ORDERS STALLED 18 MIN",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "energetic, painting a painfully real corporate incident",
+          "trigger_word": "tableau",
+          "pause_after_ms": 400,
+          "text": "Picture Tuesday at two PM. A Strategy analyst wants five-year regional order trends from your brand-new internal portal. She asks for your Postgres read password, connects Tableau directly to production, and hits Refresh."
+        },
+        {
+          "speaker": "Sam",
+          "style": "wide-eyed, landing the crash",
+          "trigger_word": "freezes",
+          "pause_after_ms": 750,
+          "text": "Within ten seconds, database CPU spikes to 100 percent and the live ordering portal freezes solid for three hundred employees. Why did one innocent analytics chart knock over a healthy Postgres database?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, introducing the two-building mental model",
+          "trigger_word": "buildings",
+          "pause_after_ms": 750,
+          "text": "Because she asked a fast shipping-intake counter to act like a multi-decade historical library. In corporate data architecture, those are two totally different buildings: OLTP and OLAP."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Live Intake Counter vs. National Archive Reading Room",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Two Purpose-Built Rooms",
+        "left_tag": "OLTP · LIVE APP",
+        "left_text": "Fast Single-Row Edits",
+        "wall_text": "SYNC",
+        "right_tag": "OLAP · WAREHOUSE",
+        "right_text": "Millions Of History Rows",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, translating intimidating acronyms into vivid physical pictures",
+          "trigger_word": "intake",
+          "pause_after_ms": 750,
+          "text": "OLTP stands for Online Transaction Processing. Think of a busy hospital intake counter or parcel clerk. <short pause> It handles thousands of tiny, instant single-record updates every minute: insert one order, update one approval status, look up one employee by ID. Postgres shines brilliantly at OLTP."
+        },
+        {
+          "speaker": "Sam",
+          "style": "contrasting with the reading room cleanly",
+          "trigger_word": "archive",
+          "pause_after_ms": 400,
+          "text": "And OLAP, Online Analytical Processing, is the National Archive reading room. Nobody edits individual live receipts there. Analysts scan five million historical rows across four years to calculate quarterly churn and margins."
+        },
+        {
+          "speaker": "Clara",
+          "style": "connecting straight to corporate tool names builders hear daily",
+          "trigger_word": "snowflake",
+          "pause_after_ms": 1100,
+          "text": "When engineers mention Snowflake, BigQuery, Redshift, or Databricks, they are naming your company's OLAP Data Warehouse. Warehouses store data by columns instead of rows, letting them sum fifty million invoice amounts in two seconds without slowing a single live employee screen."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Row Storage vs. Column Storage in Ten Seconds",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Rows vs. Columns",
+        "bad_tag": "ROW DB",
+        "bad_text": "Reads Full Folder",
+        "bad_meta": "FAST 1-ROW LOOKUP",
+        "good_tag": "COLUMN DB",
+        "good_text": "Scans 1 Column",
+        "good_meta": "FAST 5-YEAR SUM",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "curious, asking why warehouses sum huge numbers so fast",
+          "trigger_word": "bigquery",
+          "pause_after_ms": 400,
+          "text": "Wait: why is BigQuery or Snowflake ten times faster at summing five years of revenue than my live Postgres database?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp physical analogy anyone grasps instantly",
+          "trigger_word": "column",
+          "pause_after_ms": 750,
+          "text": "Imagine one million paper order folders. Postgres stores every detail of Order 104 together in one folder so pulling up Order 104 takes one millisecond. A warehouse rips out every single 'Total Amount' strip and stacks them in one narrow column box. To sum five years of sales, it scans just that one strip without opening a single full folder."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, seeing the exact trade-off",
+          "trigger_word": "checkout",
+          "pause_after_ms": 400,
+          "text": "And conversely, you would NEVER build a live checkout or approval app straight on Snowflake because updating one single row inside a column warehouse is slow and clunky."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Three-Step Analytics Ladder for Internal App Builders",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Safe Reporting Ladder",
+        "rungs": [
+          "1. Small App: Indexed Views",
+          "2. Growing: Read Replica",
+          "3. Enterprise: Sync To Warehouse"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, checking whether small apps need Snowflake on day one",
+          "trigger_word": "pipeline",
+          "pause_after_ms": 400,
+          "text": "So if my team app only has ten thousand rows today, do I need to beg Data Engineering for a Snowflake pipeline on day one?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pragmatic, giving the exact right-sized scaling ladder",
+          "trigger_word": "replica",
+          "pause_after_ms": 750,
+          "text": "Never over-engineer early. Climb three clean rungs. Rung one: under a hundred thousand rows, simple indexed summary cards inside your Postgres app work fine, guarded by a five-second query timeout. Rung two: when BI tools like Looker or Power BI ask for direct SQL access, point them strictly to a Postgres Read Replica, NEVER the live primary. Rung three: when Finance wants your app joined with Salesforce and NetSuite, sync your tables nightly into the corporate Data Warehouse."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Design Your Operational Tables So Warehouse Sync Is Effortless",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Sync-Ready Tables",
+        "nodes": [
+          "Primary ID",
+          "created_at UTC",
+          "updated_at UTC",
+          "Clean Sync"
+        ],
+        "highlight_index": 2,
+        "sub": "DATA ENG WILL LOVE YOU",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "insider tip that makes Data Engineers love a builder instantly",
+          "trigger_word": "updated",
+          "pause_after_ms": 750,
+          "text": "Want to become Data Engineering's favorite person in the company? Put three tiny columns on every single table from day one. Add a stable primary key ID, a UTC created_at timestamp, and a UTC updated_at timestamp that refreshes on every edit."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting why updated_at makes warehouse sync trivial",
+          "trigger_word": "fivetran",
+          "pause_after_ms": 400,
+          "text": "Because with an updated_at column, tools like Fivetran or Airflow only sync rows changed since the last hour instead of copying the entire database every night!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your OLTP Protection Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Protect Live Postgres",
+        "slip_title": "OLTP SAFETY PROMPT",
+        "lines": [
+          "Keep BI off primary DB.",
+          "Add updated_at UTC columns.",
+          "Enforce 5s query timeouts."
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "timeouts",
+          "pause_after_ms": 1100,
+          "text": "Add this guardrail before sharing database credentials with any reporting team. <short pause> Verify every core Postgres table includes UTC created_at and updated_at timestamps for incremental sync. Enforce five-second timeouts on reporting endpoints, and isolate BI traffic on a read replica or warehouse."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 3",
+          "trigger_word": "grain",
+          "pause_after_ms": 400,
+          "text": "Keep the intake counter separate from the archive reading room. Next in Episode Three, we unpack Table Grain, the single data-modeling concept that eliminates double-counted revenue forever."
+        }
+      ]
+    }
+  ]
+}

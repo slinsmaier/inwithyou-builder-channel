@@ -1,0 +1,165 @@
+{
+  "series_id": "s04",
+  "ep_num": "10",
+  "slug": "read_only_analytics_safety",
+  "title": "Running Heavy Reports Without Crashing Your Live App",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 234.306,
+  "act_starts": [
+    0.35,
+    39.45,
+    93.12,
+    125.998,
+    155.66,
+    193.458
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Shared Admin Password That Locked Production at Noon",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Four Glass Walls of Safe Corporate Analytics",
+      "start_sec": 39.45
+    },
+    {
+      "act_num": 3,
+      "label": "Curated Reporting Views: Protect Analysts From Schema Changes",
+      "start_sec": 93.12
+    },
+    {
+      "act_num": 4,
+      "label": "Materialized Views: Instant Dashboards Without Heavy CPU",
+      "start_sec": 125.998
+    },
+    {
+      "act_num": 5,
+      "label": "Never Let AI Text-to-SQL Run Unconstrained on Production",
+      "start_sec": 155.66
+    },
+    {
+      "act_num": 6,
+      "label": "Your Read-Only Analytics Setup Prompt",
+      "start_sec": 193.458
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "connection",
+      "start": 0.35,
+      "end": 12.95,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "lunch",
+      "start": 13.35,
+      "end": 25.518,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "gallery",
+      "start": 26.268,
+      "end": 38.7,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "guardrails",
+      "start": 39.45,
+      "end": 62.742,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "timeout",
+      "start": 63.492,
+      "end": 78.444,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "replica",
+      "start": 78.844,
+      "end": 92.02,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "view",
+      "start": 93.12,
+      "end": 100.848,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "virtual",
+      "start": 101.248,
+      "end": 125.248,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "executives",
+      "start": 125.998,
+      "end": 133.966,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "disk",
+      "start": 134.366,
+      "end": 154.91,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "text",
+      "start": 155.66,
+      "end": 177.452,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "delete",
+      "start": 178.202,
+      "end": 193.058,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "views",
+      "start": 193.458,
+      "end": 216.966,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "lagging",
+      "start": 218.066,
+      "end": 233.306,
+      "pause_after_ms": 400
+    }
+  ]
+}

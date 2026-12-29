@@ -5,3 +5,5 @@ Drop these rules into your project's `AGENTS.md`, `CLAUDE.md`, or `.cursorrules`
 ## Mandatory Pre-Flight Checklist
 
 - [ ] **S09-01 (Pitching an AI-Built Expense Portal to InfoSec):** Before scheduling any corporate ARB or InfoSec review, verify and document evidence for all six review pillars: SSO revocation, server-side RBAC + IDOR 403 tests, atomic idempotent writes, encrypted object storage, and immutable audit logs.
+- [ ] **S09-02 (Defending an HR Policy RAG Bot at Privacy Review):** Never index wildcard corporate folders into flat vector tables; enforce pre-search document ACL filters, ingestion PII scanning, Enterprise ZDR with regional pinning, zero raw PII/health prompt logging, and mandatory citations with abstention.
+- [ ] **S09-03 (When Two Suppliers Almost Saw Each Other's Bids):** Never rely on manual route-level WHERE filters for multi-tenant isolation; enforce Postgres ENABLE + FORCE ROW LEVEL SECURITY via a NOBYPASSRLS role with transaction-scoped SET LOCAL, tenant-prefixed Redis/S3 keys, and automated cross-tenant zero-leak CI tests.

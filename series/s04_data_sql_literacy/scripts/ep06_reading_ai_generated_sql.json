@@ -1,0 +1,247 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "06",
+  "slug": "reading_ai_generated_sql",
+  "format": "core_course",
+  "phase": "Phase 2 · Reading & Probing SQL Without Being an Analyst",
+  "title": "How to Read Any AI-Generated SQL Query in 60 Seconds",
+  "youtube_title": "S04 Ep 06: Read Any AI-Generated SQL Query in 60 Seconds | Data Literacy",
+  "mental_model": "Reading a Shipping Manifest From Bottom Filter to Top Summary",
+  "accent": "teal",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "A Product Manager pastes an AI-generated forty-line SQL query into her retention dashboard without reading the middle WHERE clause. One tiny line quietly filtered out all annual enterprise contracts, reporting 40 percent lower renewal revenue to the board.",
+  "tags": [
+    "read SQL for non engineers",
+    "audit AI generated SQL",
+    "SQL execution order explained",
+    "SELECT FROM WHERE GROUP BY",
+    "CTE plain english",
+    "corporate analytics literacy",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 06",
+    "phase_tag": "READ AI SQL FAST",
+    "headline": "Audit SQL In 60s",
+    "graphic_kicker": "5-LINE SCAN METHOD",
+    "graphic_big": "60s",
+    "graphic_sub": "SPOT HIDDEN SQL BUGS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Non-technical builders treat AI-generated SQL as an unreadable black box and paste 60-line nested subqueries straight into dashboards without auditing tables, joins, or hidden WHERE filters.",
+    "production_fix": "Audit every AI-written SQL query in 60 seconds using the 5-Stop Scan (FROM tables -> JOIN keys -> WHERE filters -> GROUP BY grain -> SELECT math) and insist your agent write readable named CTE blocks instead of nested subqueries.",
+    "prompt_to_probe_ai": "Rewrite this SQL query using clear named CTE blocks (one logical step per WITH block), add a 1-line plain-English comment above each CTE, and explicitly list every table, join type, and filter exclusion.",
+    "arb_infosec_question": "Can a business stakeholder verify in sixty seconds which rows this SQL query includes, excludes, and sums without deciphering deeply nested subqueries?",
+    "agent_rule": "Write all analytical SQL queries using readable named CTEs (WITH blocks) with plain-English step comments instead of deeply nested subqueries, and explicitly explain every WHERE filter and JOIN."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The One Hidden WHERE Line That Erased Enterprise Renewals",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "One Line Hid 40%",
+        "stat": "-40%",
+        "stat_label": "Renewal Revenue Vanished In SQL",
+        "sub": "UNREAD WHERE CLAUSE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "opening Phase 2 with a super relatable AI coding moment",
+          "trigger_word": "pasted",
+          "pause_after_ms": 400,
+          "text": "Welcome to Phase Two: Reading and Probing SQL Without Being an Analyst. Last month a Product Manager asked an AI agent for a quarterly renewal query. She pasted forty dense lines into her dashboard and showed the board a scary forty percent drop."
+        },
+        {
+          "speaker": "Sam",
+          "style": "wincing as he reveals the tiny culprit",
+          "trigger_word": "monthly",
+          "pause_after_ms": 750,
+          "text": "Turns out line twenty-two quietly said WHERE billing_cycle equals monthly. It threw away every single annual enterprise contract in silence! Yet staring at forty lines of SQL feels intimidating when you are not an engineer."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, demystifying SQL completely",
+          "trigger_word": "sixty",
+          "pause_after_ms": 750,
+          "text": "Good news: you never need to write complex SQL from scratch. Reading and auditing ANY AI-generated SQL query takes sixty seconds once you learn the five-stop scan."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Why Reading SQL Top-to-Bottom Confuses Beginners",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Five-Stop SQL Scan",
+        "rungs": [
+          "1. FROM: Which Tables?",
+          "2. JOIN: How Linked?",
+          "3. WHERE: Who Cut?",
+          "4. GROUP BY: Grain?"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "clear, unlocking the secret of SQL execution order",
+          "trigger_word": "middle",
+          "pause_after_ms": 750,
+          "text": "SQL looks weird to beginners because it puts the final output at the top with SELECT, even though the database actually starts in the middle with FROM! <short pause> So skip line one completely and scan five stops in exact database order."
+        },
+        {
+          "speaker": "Sam",
+          "style": "walking rapidly down the five stops",
+          "trigger_word": "stop",
+          "pause_after_ms": 400,
+          "text": "Stop one: FROM, which raw cabinet are we pulling rows from? Stop two: JOIN, which second table are we stapling on? Stop three: WHERE, which rows did the AI silently throw in the trash? Stop four: GROUP BY, what bucket are we rolling up into? Stop five: jump back up to SELECT and check the SUM or COUNT math."
+        },
+        {
+          "speaker": "Clara",
+          "style": "applauding the clarity",
+          "trigger_word": "five",
+          "pause_after_ms": 1100,
+          "text": "On that renewal dashboard, scanning Stop Three immediately spots WHERE billing_cycle equals monthly in five seconds flat. Ninety percent of executive reporting bugs hide right inside Stops Two and Three."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Ban Nested Subqueries: Demand Named CTE Recipes Instead",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "CTEs Beat Nesting",
+        "bad_tag": "NESTED",
+        "bad_text": "SELECT (SELECT)",
+        "bad_meta": "HARD TO AUDIT",
+        "good_tag": "CTES",
+        "good_text": "WITH Step 1 -> 2",
+        "good_meta": "CLEAN RECIPE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "voicing the classic frustration with ugly AI SQL",
+          "trigger_word": "parentheses",
+          "pause_after_ms": 400,
+          "text": "Wait: what happens when the AI spits out a horrible Russian-doll query with five SELECT statements nested inside parentheses?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "firm, introducing CTEs in plain English",
+          "trigger_word": "recipe",
+          "pause_after_ms": 750,
+          "text": "Reject it immediately and tell your agent: rewrite this using named CTEs, Common Table Expressions. A CTE uses the word WITH at the top to break scary SQL into clean recipe blocks. Step one paid_invoices, Step two active_customers, Step three final_summary."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, seeing how anyone can read step-by-step recipe blocks",
+          "trigger_word": "labeled",
+          "pause_after_ms": 400,
+          "text": "Any PM or Finance partner can read three labeled recipe blocks top to bottom in thirty seconds and verify every single business rule without guessing!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "WHERE vs. HAVING: Filtering Before vs. After Grouping",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "WHERE vs. HAVING",
+        "left_tag": "WHERE",
+        "left_text": "Cuts Raw Rows First",
+        "wall_text": "GROUP BY",
+        "right_tag": "HAVING",
+        "right_text": "Cuts Totals After",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "curious, decoding two clauses that constantly show up together",
+          "trigger_word": "having",
+          "pause_after_ms": 400,
+          "text": "One quick vocabulary check: why do AI queries sometimes have both a WHERE line AND a HAVING line?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp two-sentence distinction",
+          "trigger_word": "totals",
+          "pause_after_ms": 750,
+          "text": "Super simple. WHERE filters individual raw receipts BEFORE you add them up, like removing cancelled orders or test accounts. HAVING filters the grouped totals AFTER you add them up, like keeping only regions with total sales above one hundred thousand dollars. Once you picture raw rows versus totals, you never confuse them again."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Ask Your AI to Narrate Every Filter in Plain English",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Verify Every Filter",
+        "nodes": [
+          "Read FROM",
+          "Check JOINs",
+          "Audit WHERE",
+          "Sign Off"
+        ],
+        "highlight_index": 2,
+        "sub": "NEVER PASTE BLIND SQL",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "practical, showing how to pair human judgment with AI explanation",
+          "trigger_word": "excludes",
+          "pause_after_ms": 750,
+          "text": "Whenever an agent hands you SQL for a dashboard or CSV export, ask one follow-up question before merging: list every single row category this query EXCLUDES in plain bullets. Seeing 'excludes annual contracts' or 'excludes zero-dollar trials' written in plain English exposes silent blind spots immediately."
+        },
+        {
+          "speaker": "Sam",
+          "style": "nodding firmly",
+          "trigger_word": "bullets",
+          "pause_after_ms": 400,
+          "text": "Five-stop scan plus plain-English exclusion bullets. You never paste black-box SQL into an executive screen again, and board meetings stay completely calm."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your 60-Second SQL Audit Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Demand Readable SQL",
+        "slip_title": "SQL AUDIT PROMPT",
+        "lines": [
+          "Rewrite using named CTEs.",
+          "Comment every step clearly.",
+          "List every excluded row type."
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "readable",
+          "pause_after_ms": 1100,
+          "text": "Keep this prompt pinned in AGENTS.md for every analytics query. <short pause> Write all dashboard SQL using readable named CTE blocks with a one-line business comment above each block. Never nest deep subqueries, and explicitly list every row category excluded by WHERE or JOIN clauses."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 7",
+          "trigger_word": "joins",
+          "pause_after_ms": 400,
+          "text": "Sixty seconds to read any query with confidence and catch silent filter traps early. Next in Episode Seven, we zoom into Stop Two, Inner versus Left Joins, and the infamous Fan-Out Inflation Bug that breaks half of corporate reporting."
+        }
+      ]
+    }
+  ]
+}
