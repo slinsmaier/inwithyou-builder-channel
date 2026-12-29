@@ -1,0 +1,17 @@
+{
+  "folder_id": "1YNZOVa7wYLH17XhGtkV0ovAInxiF-t5L",
+  "files": {
+    "video/ep01_why_two_dashboards_disagree_v3_1080p.mp4": "1JZpOx1sEjRR_5pPUcmhGuEQXf8oUhABB",
+    "video/ep02_oltp_vs_warehouse_plain_english_v3_1080p.mp4": "1sX6fK6yFX5UzHIRfkl6ptpMX_0vhBaj2",
+    "video/ep03_understanding_table_grain_v3_1080p.mp4": "1D5DRkxmfowZvxrk9SoJDmLp7G_ICbg30",
+    "video/ep04_facts_vs_dimensions_for_builders_v3_1080p.mp4": "1dPH2dPXm0pNm64VW5WYTAot3HNMA1Exf",
+    "video/ep05_slowly_changing_dimensions_history_v3_1080p.mp4": "16cVQnNEtzq5kJ0ElyJae3YIZTo_OYMic",
+    "video/ep06_reading_ai_generated_sql_v3_1080p.mp4": "1b5sVwLQQabaYmiDO946i9KDRcA4B_rG_",
+    "video/ep07_joins_and_fanout_bugs_v3_1080p.mp4": "1zbtnEC_BI8xjAet6yrjcHLXJvxRzHm4O",
+    "video/ep08_nulls_timezones_and_currency_v3_1080p.mp4": "1hiJQADYJABkfcyV6k_7UC2ZPT6VMhbdo",
+    "video/ep09_aggregations_and_window_functions_v3_1080p.mp4": "18HwO3b0wbBNI3cOKmEn9CJZAFCjy2S9j",
+    "video/ep10_read_only_analytics_safety_v3_1080p.mp4": "1ExB_u7ZaPD0DUHNi0u4X3lxO9a8AmRfy",
+    "video/ep11_etl_vs_elt_and_sync_cadence_v3_1080p.mp4": "19JPup6lrwOk_rKb3txQbqHNeGMiRJAor",
+    "video/ep12_csv_imports_and_dirty_data_v3_1080p.mp4": "1CchvIXoBT79ubIHtqKwA4iifnKqKna2t"
+  }
+}

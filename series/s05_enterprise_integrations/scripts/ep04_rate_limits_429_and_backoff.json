@@ -1,0 +1,205 @@
+{
+  "series_id": "s05",
+  "series_title": "Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue",
+  "ep_num": "04",
+  "slug": "rate_limits_429_and_backoff",
+  "format": "core_course",
+  "phase": "Phase 1 · Postal Protocols & Auth Contracts",
+  "title": "Rate Limits, HTTP 429 & Exponential Backoff With Jitter",
+  "youtube_title": "S05 Ep 04: API Rate Limits, HTTP 429 & Exponential Backoff With Jitter Explained",
+  "mental_model": "The Highway Speed Camera & Staggered Toll Lanes",
+  "accent": "ochre",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A marketing ops sync script uses Promise.all to blast 500 simultaneous contact updates into HubSpot at once, triggering HTTP 429 rate-limit blocks, retrying instantaneously in a tight loop, and getting the company's API token throttled for an hour.",
+  "tags": [
+    "HTTP 429 rate limit explained",
+    "exponential backoff with jitter",
+    "Retry-After header API",
+    "Promise.all API rate limit bug",
+    "enterprise API throttling fix",
+    "non technical builders integrations",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S05 · EP 04",
+    "phase_tag": "ENTERPRISE INTEGRATIONS",
+    "headline": "Handle HTTP 429",
+    "graphic_kicker": "API SPEED LIMITS",
+    "graphic_big": "429 + JITTER",
+    "graphic_sub": "STOP RETRY STORMS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "AI agents fire unbounded parallel loops (Promise.all over 500 rows) against HubSpot, Slack, or Jira and either crash on HTTP 429 or retry instantly in a tight loop creating a self-inflicted thundering herd.",
+    "production_fix": "Cap outbound concurrency with a bounded worker pool or token bucket, honor the vendor's Retry-After HTTP header, and use capped exponential backoff with random jitter on 429 and 5xx errors (never retrying 400/401/403).",
+    "prompt_to_probe_ai": "Audit every external API client in our codebase: verify bounded concurrency (never unbounded Promise.all over variable row arrays), verify HTTP 429 honors Retry-After headers, verify capped exponential backoff with jitter applies strictly to 429 and 5xx responses, and verify 400/401/403 errors fail loudly to the dead-letter queue without retrying.",
+    "arb_infosec_question": "What happens in your integration when Slack or HubSpot returns HTTP 429 Too Many Requests during a large campaign sync?",
+    "agent_rule": "Never fire unbounded parallel API calls against SaaS vendors; bound outbound concurrency, obey Retry-After headers, apply capped exponential backoff with random jitter on 429/5xx, and never retry non-transient 4xx errors."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "How Promise.all Got Our HubSpot Sync Throttled For An Hour",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "The 429 Traffic Jam",
+        "stat": "HTTP 429",
+        "stat_label": "500 Parallel Calls Hit HubSpot At Once",
+        "sub": "RETRY LOOP MADE IT WORSE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "energetic, describing a bug AI coding tools write almost automatically",
+          "trigger_word": "parallel",
+          "pause_after_ms": 400,
+          "text": "Watch how easily an innocent AI speedup breaks a corporate SaaS integration! Last week I told my AI agent: 'Updating five hundred HubSpot contacts one by one is slow, make it parallel.' The agent wrapped all five hundred calls inside Promise.all and fired all five hundred requests in the exact same ten milliseconds!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "smiling knowingly at the classic speed-limit collision",
+          "trigger_word": "camera",
+          "pause_after_ms": 750,
+          "text": "And HubSpot's API allows roughly ten requests per second! Picture a highway toll gate with a strict speed camera. Throwing five hundred trucks at one toll booth simultaneously triggers an instant HTTP 429 Too Many Requests flag. Worse yet, if your code immediately retries all five hundred trucks one second later, you launch a retry storm that extends your penalty ban!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Obey Retry-After & Cap Outbound Concurrency First",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Polite API Pacing",
+        "nodes": [
+          "Max 5 Workers",
+          "Hit 429?",
+          "Read Retry-After",
+          "Backoff + Jitter"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how fast we can safely sync without hitting walls",
+          "trigger_word": "enough",
+          "pause_after_ms": 400,
+          "text": "So how do we sync fast enough for Marketing Ops without tripping HubSpot, Slack, or Jira speed cameras?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teaching the two polite pacing mechanisms clearly",
+          "trigger_word": "header",
+          "pause_after_ms": 750,
+          "text": "Rule one: NEVER use unbounded Promise.all on dynamic business lists! Put outbound calls behind a bounded concurrency cap, like five workers at a time. Or a simple token-bucket rate limiter matching eighty percent of the vendor's published speed limit. <short pause> Rule two: when an HTTP 429 arrives, ALWAYS inspect the response's Retry-After header first. Vendors literally print 'Wait twelve seconds and try again' right inside that header!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting pacing to shared company limits cleanly",
+          "trigger_word": "shared",
+          "pause_after_ms": 400,
+          "text": "Wait: remember that rate limits on Salesforce, Slack, and HubSpot are often SHARED across the whole company! Even if your script stays just under ten calls per second, three other teams might also be running syncs at noon. Aiming for sixty to seventy percent of the published cap leaves polite headroom for everyone else."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Exponential Backoff With Random Jitter (Stopping The Thundering Herd)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Backoff Plus Jitter",
+        "rungs": [
+          "1s + Jitter",
+          "2s + Jitter",
+          "4s + Jitter",
+          "DLQ + Alert"
+        ],
+        "highlight_index": 3,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking about the word 'jitter' that engineers drop into architecture reviews",
+          "trigger_word": "jitter",
+          "pause_after_ms": 400,
+          "text": "I keep hearing senior engineers say 'exponential backoff with jitter.' I get doubling the wait time: one second, two seconds, four seconds, eight seconds. Why on earth do we add random jitter?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving an unforgettable stadium exit visual",
+          "trigger_word": "synchronized",
+          "pause_after_ms": 1100,
+          "text": "Imagine fifty background workers all hit a brief vendor hiccup at exactly twelve noon. Without randomness, all fifty wait exactly two point zero seconds and slam the door together again at twelve-oh-two, then again at twelve-oh-six! That synchronized wave is called a thundering herd. <short pause> Adding random jitter spreads each worker across a smooth window like one point four, two point three, or two point eight seconds. Traffic glides cleanly back through the toll lane."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Which HTTP Codes To Retry vs. Fail Loudly Immediately",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Retry Smart Only",
+        "bad_tag": "NEVER RETRY",
+        "bad_text": "400 · 401 · 403",
+        "bad_meta": "SEND TO DLQ",
+        "good_tag": "SAFE RETRY",
+        "good_text": "429 · 502 · 503",
+        "good_meta": "JITTER BACKOFF",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "catching another classic naive retry mistake",
+          "trigger_word": "subtle",
+          "pause_after_ms": 400,
+          "text": "One subtle bug I have seen AI agents write: retrying EVERY non-200 error! If Salesforce returns HTTP 400 because a required email field is invalid, or HTTP 401 because our token expired, retrying five times just wastes quota!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "locking down the clean transient vs. permanent rule",
+          "trigger_word": "transient",
+          "pause_after_ms": 750,
+          "text": "Exact distinction! Retry ONLY transient network hiccups: HTTP 429 rate limits, HTTP 502, 503, 504 gateway errors. And socket timeouts, capped at five attempts before routing to the Dead-Letter Queue. Permanent 400, 401, 403, and 404 errors will NEVER magically heal ten seconds later; fail them immediately to the DLQ and alert Ops!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting idempotency alongside retries so retries never duplicate writes",
+          "trigger_word": "retries",
+          "pause_after_ms": 400,
+          "text": "And pair retries with an idempotency key on any write call! If a timeout occurred right AFTER the vendor created the invoice, retrying safely returns the original invoice instead of charging a customer twice."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The Polite Courier Checklist",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Drive Under The Limit",
+        "stamp": "BOUND + JITTER",
+        "sub": "CAP WORKERS · READ RETRY-AFTER",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "locking in the quick audit check for any AI-written API loop",
+          "trigger_word": "whenever",
+          "pause_after_ms": 400,
+          "text": "Whenever an AI coding agent writes an external sync script, scan for Promise.all or unrestricted threads immediately. Replace it with a bounded worker pool, honor Retry-After, and add jittered backoff strictly on 429 and 5xx errors."
+        },
+        {
+          "speaker": "Clara",
+          "style": "smooth handoff to Episode Five on Pagination and missing records",
+          "trigger_word": "courier",
+          "pause_after_ms": 750,
+          "text": "Your courier now cruises smoothly under every speed limit. Next in Episode Five: why fetching 'Page 2' with naive OFFSET pagination silently drops and duplicates live Salesforce records!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "series_id": "s10",
+  "series_title": "Decode Engineering: Executive Tech Fluency",
+  "ep_num": "03",
+  "slug": "how_to_read_an_engineering_rfc",
+  "format": "executive_briefing",
+  "phase": "Season 1 · Bridging Business & Engineering",
+  "title": "How to Read an Engineering RFC & PR Without Coding",
+  "youtube_title": "Decode Engineering Ep 03: How to Read an Engineering RFC & GitHub PR Without Coding",
+  "mental_model": "The Building Permit & Site Inspection Walkthrough",
+  "accent": "teal",
+  "clara_label": "CLARA · VP ARCHITECTURE",
+  "sam_label": "SAM · PRODUCT & OPS LEAD",
+  "estimated_duration_sec": 740,
+  "corporate_hook": "A Product Manager or Ops Director gets tagged on a 12-page Engineering RFC or a GitHub Pull Request packed with code diffs and unfamiliar jargon. Most non-engineers either click Approve blindly or stay quiet until a bad business assumption ships three months later. Clara shows how to inspect any RFC or PR in ten minutes without knowing syntax, and gives six plain-English questions senior engineers genuinely respect.",
+  "tags": [
+    "how to read engineering RFC",
+    "non engineer code review PR",
+    "product manager engineering alignment",
+    "reading github pull requests non technical",
+    "executive tech fluency",
+    "working with software engineers",
+    "software design doc review",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "DECODE · 03",
+    "phase_tag": "EXECUTIVE BRIEFING",
+    "headline": "Read RFCs Fast",
+    "graphic_kicker": "NO CODING REQUIRED",
+    "graphic_big": "4 AREAS",
+    "graphic_sub": "SPOT RISKS IN 10 MIN"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Non-technical stakeholders either rubber-stamp long Engineering RFCs and AI-generated Pull Requests with 'LGTM!' because the code syntax looks intimidating, or stall reviews by nitpicking low-value cosmetic labels.",
+    "production_fix": "Audit every RFC and Pull Request across four high-impact business boundaries without reading raw syntax: Non-Goals and Scope Assumptions, Core Data Entities and Deletion Rules, Failure Modes and Rollback Behavior, and Automated Test Names covering edge cases.",
+    "prompt_to_probe_ai": "Summarize this Engineering RFC or GitHub Pull Request in plain English for a business owner across four exact lenses: (1) explicit scope and non-goals, (2) database tables, states, and deletion rules changed, (3) what fails and how we roll back if an external dependency breaks, and (4) which real business edge cases are proven by automated tests.",
+    "arb_infosec_question": "Before approving this RFC or PR, did both the business owner and engineering lead explicitly verify the non-goals, data retention behavior, rollback path, and edge-case test matrix?",
+    "agent_rule": "When reviewing or generating Engineering RFCs and PRs for non-technical stakeholders, always surface four plain-English sections up top: Scope & Non-Goals, Data Entities & State Changes, Failure/Rollback Behavior, and Plain-English Edge-Case Test Coverage."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 12-Page RFC Tag That Makes Business Leaders Freeze",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Tagged On An RFC",
+        "stat": "12 Pages",
+        "stat_label": "Design Doc Full Of Diagrams & Acronyms",
+        "sub": "STOP RUBBER-STAMPING LGTM",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp intro launching Episode Three of Decode Engineering",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Three of Decode Engineering. Today we decode two artifacts that sit at the heart of every serious engineering team: the Engineering RFC, short for Request for Comments, and the GitHub Pull Request. <short pause> You do not need to write a single line of Python or TypeScript to catch million-dollar mistakes in both."
+        },
+        {
+          "speaker": "Sam",
+          "style": "honest and relatable, describing the silent panic of being tagged to review",
+          "trigger_word": "honest",
+          "pause_after_ms": 400,
+          "text": "Be honest, how many of us have done this? A staff engineer tags you in Slack saying: 'Hey Sam, dropped the RFC for the new billing migration, please review by Thursday!' You open a twelve-page doc filled with sequence diagrams, Redis keys, and Kafka topics. You feel totally out of your depth, leave two polite thumbs-up emojis, and type 'Looks great to me!'"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing the painful consequence three months later",
+          "trigger_word": "shocked",
+          "pause_after_ms": 400,
+          "text": "Then three months later it ships. And Finance is shocked to discover partial refunds are no longer supported because line fourteen of the Non-Goals section quietly cut them out! Nobody caught it when it was free to fix!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing the clear physical mental model",
+          "trigger_word": "permit",
+          "pause_after_ms": 750,
+          "text": "Picture an Engineering RFC as a Building Permit and Blueprint Review before concrete gets poured. As the business owner, you are NOT inspecting electrical wire gauges! You are checking whether the loading dock fits our delivery trucks, whether emergency exits exist, and whether the contractor accidentally removed the second floor!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Four Sections Of An RFC That Belong To You",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four RFC Checkpoints",
+        "rungs": [
+          "1. Goals & Explicit Non-Goals",
+          "2. Data Model & Lifecycle States",
+          "3. Failure Modes & Rollback",
+          "4. Rejected Alternatives"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "eager to learn the exact 10-minute reading playbook",
+          "trigger_word": "minute",
+          "pause_after_ms": 400,
+          "text": "Give me the ten-minute blueprint scan. When a twelve-page RFC lands in my inbox, which sections can I safely skim, and which four sections demand my sharp attention?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "breaking down Checkpoints one and two crisply",
+          "trigger_word": "non",
+          "pause_after_ms": 750,
+          "text": "Skim low-level library comparisons and internal class diagrams first. Go straight to Checkpoint one: Problem Statement, Goals, and especially NON-GOALS. Every unspoken assumption hides inside Non-Goals! Check whether anything Finance, Legal, or Sales actually expects in launch month got parked out of scope."
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining Checkpoint two: reading data models like a business ledger",
+          "trigger_word": "nouns",
+          "pause_after_ms": 750,
+          "text": "Checkpoint two: Data Model and Lifecycle States. Ignore column syntax and read the plain nouns! If a table links one Customer to one Contract, ask immediately: 'Wait, our enterprise customers sign THREE separate contracts across subsidiaries! Does this schema block multi-contract accounts?' Catching one cardinality mistake in an RFC saves six weeks of painful refactoring."
+        },
+        {
+          "speaker": "Sam",
+          "style": "walking into Checkpoints three and four enthusiastically",
+          "trigger_word": "checkpoints",
+          "pause_after_ms": 400,
+          "text": "What about Checkpoints three and four? How does a non-engineer evaluate Failure Modes and Alternatives Rejected?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving exact plain-English questions for failure modes and trade-offs",
+          "trigger_word": "down",
+          "pause_after_ms": 750,
+          "text": "Checkpoint three is Failure Modes and Rollback: ask what our customer or employee sees on screen when Stripe, NetSuite, or the AI vendor goes down for twenty minutes. And how fast Engineering can flip back to the old version if launch day breaks. <short pause> Checkpoint four is Alternatives Rejected: read why the simpler option was rejected. Sometimes an engineer built a complex rocket ship solely because they assumed a product requirement was rigid when you would happily flex it!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Five-Minute Non-Coder GitHub Pull Request Inspection",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "5-Minute PR Scan",
+        "nodes": [
+          "PR Summary",
+          "Migrations",
+          "Test Names",
+          "Config / Rules"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "shifting from RFC design docs to live code Pull Requests, including AI-authored PRs",
+          "trigger_word": "github",
+          "pause_after_ms": 400,
+          "text": "Now move from pre-build RFCs to actual code delivery: GitHub Pull Requests. Today, both engineers AND AI coding agents open Pull Requests asking for approval. When I open a PR with four hundred green and red code lines, where on earth do I even look?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing the exact four files anyone can read in five minutes",
+          "trigger_word": "four",
+          "pause_after_ms": 750,
+          "text": "Skip ninety percent of the boilerplate syntax and inspect four specific spots in five minutes flat. Spot one: the PR Description and Screenshots. Does it clearly state what changed, why, and how it was tested? If a PR touching money or UI has a blank description, ask for two sentences before approving."
+        },
+        {
+          "speaker": "Sam",
+          "style": "discovering Spot two and Spot three — the two highest-signal files in any repo",
+          "trigger_word": "migrations",
+          "pause_after_ms": 400,
+          "text": "Spot two: database migration files, usually inside a folder named migrations or schema. Look for scary words like DROP TABLE, DROP COLUMN, or ON DELETE CASCADE! Even without coding, spotting ON DELETE CASCADE on an invoices table catches a compliance disaster instantly."
+        },
+        {
+          "speaker": "Clara",
+          "style": "revealing Spot three: reading automated test descriptions in plain English",
+          "trigger_word": "tests",
+          "pause_after_ms": 750,
+          "text": "Spot three is my personal favorite: scroll straight to the test files and read ONLY the English test titles! Good tests read like plain business sentences. 'rejects manager approval above one thousand dollars', 'returns 403 when user requests another department report', 'blocks duplicate payout on retried Idempotency-Key'. If all tests only check happy paths, you just caught a massive gap!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding Spot four: checking env config and copy/permissions",
+          "trigger_word": "secrets",
+          "pause_after_ms": 400,
+          "text": "And Spot four: config files and user-facing strings. Make sure zero API keys or NEXT_PUBLIC private secrets slipped in, and check that error messages actually tell users what to do instead of 'Error 500 undefined'."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Six Questions That Make Senior Engineers Respect Your Review",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Six Respect Questions",
+        "slip_title": "RFC REVIEW PROMPTS",
+        "lines": [
+          "Historical rows impact?",
+          "Downstream ERP / BI?",
+          "Vendor timeout UX?",
+          "Simpler Slice 1?"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how to phrase comments so engineers feel supported, never micromanaged",
+          "trigger_word": "tone",
+          "pause_after_ms": 400,
+          "text": "Tone matters hugely here. Some business leaders worry that commenting on an RFC or PR makes them look clueless or annoying to senior engineers. What exact questions make engineers genuinely glad you read their doc?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "sharing six golden questions straight from senior engineering culture",
+          "trigger_word": "historical",
+          "pause_after_ms": 750,
+          "text": "Senior engineers LOVE reviewers who protect them from surprise business edge cases. Keep six golden questions ready. One: 'What happens to existing historical records created before launch day?' Two: 'Which Finance dashboards, ERP syncs, or external partners consume this data downstream?' Three: 'What does a user see if that third-party API stalls for thirty seconds?'"
+        },
+        {
+          "speaker": "Sam",
+          "style": "completing Questions four, five, and six with high executive polish",
+          "trigger_word": "relax",
+          "pause_after_ms": 400,
+          "text": "Four: 'If we relax requirement X for Version One, does this shrink from three weeks to four days?' Engineers almost NEVER hear a stakeholder proactively offer to simplify scope! Five: 'How will we know in production if this starts failing quietly?' Six: 'What is our clean rollback button if launch morning goes sideways?'"
+        },
+        {
+          "speaker": "Clara",
+          "style": "underscoring how Question Four builds instant executive credibility",
+          "trigger_word": "ally",
+          "pause_after_ms": 1100,
+          "text": "Ask Question Four just once in an RFC review. And every staff engineer in the room stops seeing you as a ticket-filer and starts treating you as a strategic engineering ally."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Three Review Anti-Patterns That Destroy Trust",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Avoid Three Traps",
+        "bad_tag": "TRUST KILLERS",
+        "bad_text": "Blind LGTM · Creep",
+        "bad_meta": "LATE FRICTION",
+        "good_tag": "STRONG PARTNER",
+        "good_text": "Scope · Edge Cases",
+        "good_meta": "FAST ALIGNMENT",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "calling out the three mistakes to avoid cleanly",
+          "trigger_word": "three",
+          "pause_after_ms": 400,
+          "text": "Now give us the flip side: what are the three review habits that frustrate engineers instantly?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp and candid, naming all three anti-patterns",
+          "trigger_word": "bikeshedding",
+          "pause_after_ms": 750,
+          "text": "Anti-pattern one: rubber-stamping LGTM without reading, then raising major objections two days before release. Anti-pattern two: sneaking brand-new feature requests into the comment section of a finished Pull Request instead of opening a follow-up ticket. Anti-pattern three: bikeshedding tiny cosmetic button labels while ignoring the core data model and rollback risks."
+        },
+        {
+          "speaker": "Sam",
+          "style": "offering one graceful phrasing habit for minor versus blocking comments",
+          "trigger_word": "borrowed",
+          "pause_after_ms": 400,
+          "text": "Pro tip borrowed straight from engineering teams. Prefix minor optional comments with 'Nit:' or 'Non-blocking:' and reserve 'Blocking question:' strictly for real customer, financial, or compliance risks!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Using AI As Your Private RFC & PR Translator",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "AI As Translator",
+        "left_tag": "RAW RFC OR PR",
+        "left_text": "400 Lines · Acronyms",
+        "wall_text": "4-LENS",
+        "right_tag": "PLAIN BRIEF",
+        "right_text": "Scope · Data · Failures · Tests",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "bringing in modern AI tooling responsibly for corporate leaders",
+          "trigger_word": "translator",
+          "pause_after_ms": 750,
+          "text": "Here is one huge superpower you already hold inside your approved enterprise AI tool. Whenever a dense twelve-page RFC or massive Pull Request lands on your desk, NEVER use public consumer AI. Yet inside your company's approved Enterprise AI workspace, use it as a private four-lens translator!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "reciting the exact four-lens summary prompt",
+          "trigger_word": "four",
+          "pause_after_ms": 400,
+          "text": "Paste the RFC or PR diff inside your approved enterprise workspace and ask: 'Translate this for a business owner across four bullets. Explicit non-goals, every database table or deletion rule changed, what happens when external dependencies fail. And which business edge cases lack automated tests.'"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reinforcing that AI prepares you for a human conversation rather than replacing judgment",
+          "trigger_word": "prepared",
+          "pause_after_ms": 750,
+          "text": "In ninety seconds you understand the entire architecture landscape, walk into the review calm and prepared, and ask two razor-sharp questions that protect the business."
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Applying The Exact Same Lens To Your Own AI-Built PRs",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Review Your AI PR",
+        "bad_tag": "BLIND MERGE",
+        "bad_text": "1,800 Lines · Merge",
+        "bad_meta": "HIDDEN BUGS",
+        "good_tag": "4-SPOT AUDIT",
+        "good_text": "SQL · Tests · Caps",
+        "good_meta": "CLEAN DIFF",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "connecting this executive skill directly back to corporate builders using AI IDEs",
+          "trigger_word": "your",
+          "pause_after_ms": 400,
+          "text": "And notice the double payoff: this exact five-minute PR inspection does NOT just help you review Engineering's work. It is the exact skill you need every single day when your OWN AI coding agent finishes a branch and asks you to merge!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming the four checks before merging any AI-generated branch",
+          "trigger_word": "branch",
+          "pause_after_ms": 750,
+          "text": "Before clicking Merge on any AI-generated branch, run the exact same four-spot check. Read the migration file for unsafe drops or cascades, read the plain-English test names for 403 and edge-case proofs, verify zero private secrets entered frontend config. And confirm the PR actually stayed inside your slice scope."
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "The 10-Minute Review Habit That Pays Off All Year",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Inspect With Confidence",
+        "stamp": "NO SYNTAX",
+        "sub": "SCOPE · DATA · FAILURES · TESTS",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping up with energizing clarity",
+          "trigger_word": "tagged",
+          "pause_after_ms": 400,
+          "text": "Next time you get tagged on a twelve-page RFC or a GitHub Pull Request, do not freeze and do not rubber-stamp LGTM. Spend ten focused minutes on Non-Goals, Data Entities, Failure Modes, and Plain-English Test Names!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm closing pointing to the companion guide and copy-paste prompt",
+          "trigger_word": "guide",
+          "pause_after_ms": 1100,
+          "text": "The printable 10-Minute RFC & PR Inspection Scorecard and our Enterprise AI Translator prompt are waiting in the companion Markdown guide. You do not need to read wire gauges to catch a missing loading dock. See you in Episode Four of Decode Engineering!"
+        }
+      ]
+    }
+  ]
+}

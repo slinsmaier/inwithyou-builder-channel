@@ -1,0 +1,219 @@
+{
+  "series_id": "s05",
+  "series_title": "Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue",
+  "ep_num": "01",
+  "slug": "why_enterprise_integrations_break",
+  "format": "core_course",
+  "phase": "Phase 1 · Postal Protocols & Auth Contracts",
+  "title": "Why Enterprise Integrations Break Silently At 2 AM",
+  "youtube_title": "S05 Ep 01: Why Enterprise Integrations Break Silently At 2 AM (Salesforce to NetSuite)",
+  "mental_model": "The Armored Postal Network & Customs Slips",
+  "accent": "teal",
+  "estimated_duration_sec": 300,
+  "corporate_hook": "A quick AI-built sync connecting Salesforce closed-won deals to NetSuite invoices runs smoothly for three weeks, then silently drops 140 customer invoices overnight after a minor field rename, leaving Finance chasing $420,000 in missing billings at month-end.",
+  "tags": [
+    "enterprise integration architecture",
+    "why API syncs break silently",
+    "Salesforce NetSuite integration guide",
+    "API contracts webhooks queues",
+    "enterprise software glue plain english",
+    "non technical builders integrations",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S05 · EP 01",
+    "phase_tag": "ENTERPRISE INTEGRATIONS",
+    "headline": "Why Syncs Break",
+    "graphic_kicker": "SILENT 2 AM DRIFT",
+    "graphic_big": "140 LOST",
+    "graphic_sub": "INVOICES NEVER SYNCED"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders ask an AI tool to write a direct script copying records from Salesforce to NetSuite with zero schema validation, zero retry queues, and empty catch blocks that hide failed syncs for weeks.",
+    "production_fix": "Treat every cross-system integration as an Armored Postal Network with four guarantees: explicit source-of-truth ownership per field, typed payload contracts, durable retry + dead-letter queues, and daily reconciliation counts.",
+    "prompt_to_probe_ai": "Before writing our Salesforce-to-NetSuite integration, document our four reliability contracts: which system owns each field, how schema changes fail loudly instead of silently, how failed records enter a dead-letter queue with alerts, and how a nightly count check proves zero dropped records.",
+    "arb_infosec_question": "If the downstream ERP returns HTTP 503 for twenty minutes at 2 AM, where do failed deal records sit and how does Ops know they were recovered?",
+    "agent_rule": "Never build fire-and-forget cross-system sync scripts; enforce explicit field ownership, schema validation, durable retry plus dead-letter queues, and automated daily count reconciliation."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Silent $420K Sync Failure Nobody Noticed Until Month-End",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Silent 2 AM Drift",
+        "stat": "$420K",
+        "stat_label": "Unbilled Deals Dropped By One Rename",
+        "sub": "ZERO ALERTS FIRED",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "energetic, kicking off Series Five with a classic corporate horror story",
+          "trigger_word": "welcome",
+          "pause_after_ms": 400,
+          "text": "Welcome to Series Five: Enterprise Integrations, APIs, Webhooks, ERP, and CRM Glue! Almost no internal corporate app lives on an island. Within two weeks, leadership asks you to connect it to Salesforce, NetSuite, Workday, Slack, or SharePoint."
+        },
+        {
+          "speaker": "Sam",
+          "style": "telling the concrete month-end disaster vividly",
+          "trigger_word": "invoices",
+          "pause_after_ms": 750,
+          "text": "Last month, a RevOps manager used an AI coding agent to connect Closed-Won Salesforce opportunities straight into NetSuite draft invoices. It worked smoothly for twenty days. Then a Salesforce admin renamed one dropdown value from 'Annual' to 'Annual-Upfront'. For eleven straight days, one hundred forty invoices totaling four hundred twenty thousand dollars vanished without a single alert!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, unveiling our Series Five physical mental model",
+          "trigger_word": "postal",
+          "pause_after_ms": 750,
+          "text": "Welcome to the Armored Postal Network and Customs Slips. Every SaaS tool inside your company is a separate sovereign country with its own language, office hours, and strict border guards. Naive scripts toss unsealed letters over the fence and walk away assuming delivery succeeded."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Four Reasons Point-To-Point Glue Snaps In Real Enterprises",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Why Glue Snaps",
+        "rungs": [
+          "Field Renames",
+          "2 AM Outages",
+          "Expired Tokens",
+          "Swallowed Errors"
+        ],
+        "highlight_index": 3,
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, diagnosing the four universal causes of silent sync failures",
+          "trigger_word": "four",
+          "pause_after_ms": 750,
+          "text": "Enterprise integrations rarely break because of complex math. They break for four mundane reasons every single week. <short pause> First: another department renames a picklist field in Salesforce without telling you. Second: NetSuite takes a twenty-minute maintenance nap at two AM."
+        },
+        {
+          "speaker": "Sam",
+          "style": "nodding fast, naming Causes three and four",
+          "trigger_word": "swallowed",
+          "pause_after_ms": 400,
+          "text": "Third: the employee whose OAuth login wired the script leaves the company and Okta kills their account. Fourth: the AI coding tool wrapped the API call in a generic try-catch block that swallowed HTTP 400 errors and logged nothing!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "connecting all four straight to missing customs slips and receipts",
+          "trigger_word": "receipts",
+          "pause_after_ms": 750,
+          "text": "Zero tracking numbers, zero signed delivery receipts, and zero returned-mail desk! So Finance thinks everything arrived until cash goes missing at month-end."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Four Armored Postal Guarantees Every Integration Needs",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Armored Postal Flow",
+        "nodes": [
+          "Field Owner",
+          "Typed Slip",
+          "Retry + DLQ",
+          "Daily Count"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking for the clean four-part blueprint before wiring any two systems",
+          "trigger_word": "fragile",
+          "pause_after_ms": 400,
+          "text": "How do we turn fragile glue into an Armored Postal Network that sleeps peacefully through two AM maintenance windows?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "laying down all four guarantees clearly",
+          "trigger_word": "build",
+          "pause_after_ms": 750,
+          "text": "Build four guarantees into EVERY corporate integration. Guarantee one: declare one System of Record per field. Salesforce owns Opportunity Amount; NetSuite owns Invoice Status. Never let two systems randomly overwrite the same field in both directions."
+        },
+        {
+          "speaker": "Clara",
+          "style": "detailing Guarantees two, three, and four",
+          "trigger_word": "reconciliation",
+          "pause_after_ms": 1100,
+          "text": "Guarantee two: validate every incoming payload against a strict typed customs slip so unexpected renames fail LOUDLY and page Ops in sixty seconds. Guarantee three: push every sync job through a durable retry queue with a Dead-Letter Queue so two AM outages auto-recover at two-thirty. <short pause> Guarantee four: run a five-line daily reconciliation check comparing source counts against destination counts."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Loud, Recoverable Integration Design",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Silent vs. Auditable",
+        "bad_tag": "FIRE & FORGET",
+        "bad_text": "Swallowed 400",
+        "bad_meta": "140 LOST",
+        "good_tag": "ARMORED POSTAL",
+        "good_text": "Validate · DLQ · Recon",
+        "good_meta": "LOUD ALERT",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "highlighting the exact mental shift for non-engineer builders",
+          "trigger_word": "loudly",
+          "pause_after_ms": 400,
+          "text": "Notice how freeing that mindset is! You are NOT trying to make external SaaS APIs never fail; Salesforce and NetSuite WILL hiccup. You are designing your postal bridge so failures shout loudly, hold the envelope safely in a dead-letter tray, and replay cleanly once the road reopens."
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming the exact Series Five roadmap ahead",
+          "trigger_word": "seventeen",
+          "pause_after_ms": 750,
+          "text": "Over the next seventeen episodes of Series Five, we will walk through every piece of this postal network. API styles, service accounts, rate limits, pagination, webhooks, idempotency, schema drift. And when to use iPaaS tools like Workato versus writing custom code."
+        },
+        {
+          "speaker": "Sam",
+          "style": "giving a concrete daily Finance win from reconciliation counts",
+          "trigger_word": "slack",
+          "pause_after_ms": 400,
+          "text": "Picture how calm Finance feels when a tiny bot posts one line in Slack every morning at eight AM. '42 closed deals in Salesforce, 42 draft invoices in NetSuite, zero gaps.' If Salesforce says 42 and NetSuite says 39, Ops fixes three rows by eight-fifteen instead of hunting down missing cash three weeks later!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Your Pre-Integration Contract Checklist",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Never Sync Silently",
+        "stamp": "RECEIPT + DLQ",
+        "sub": "OWN FIELDS · VALIDATE · RECONCILE",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "reading the exact prompt builders should paste before writing any glue script",
+          "trigger_word": "before",
+          "pause_after_ms": 400,
+          "text": "Before prompting your AI tool to connect any two corporate systems, require four explicit answers in writing. Field ownership map, strict payload validation, durable DLQ retries, and a nightly count check."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm closing moving smoothly into Episode Two",
+          "trigger_word": "envelope",
+          "pause_after_ms": 750,
+          "text": "Never toss an unsealed envelope over a corporate fence again. Next up in Episode Two: decoding REST, GraphQL, SOAP, and Bulk APIs in plain English!"
+        }
+      ]
+    }
+  ]
+}

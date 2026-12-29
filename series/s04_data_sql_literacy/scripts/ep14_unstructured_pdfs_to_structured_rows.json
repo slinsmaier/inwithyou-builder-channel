@@ -1,0 +1,247 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "14",
+  "slug": "unstructured_pdfs_to_structured_rows",
+  "format": "core_course",
+  "phase": "Phase 3 · Pipelines, Search & Modern AI Data",
+  "title": "Turning Messy PDFs & Emails Into Clean SQL Rows",
+  "youtube_title": "S04 Ep 14: Turning Messy PDFs & Emails Into Clean SQL Rows With AI",
+  "mental_model": "Automated Intake Clerk With Strict Form Boxes & Confidence Flags",
+  "accent": "ochre",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "Procurement sits on 1,500 vendor contract PDFs where renewal dates and price-cap clauses hide on random pages. Instead of dumping PDFs into a chat box, an AI structured-extraction pipeline turns every PDF into typed SQL columns with page citations and a human review queue for low-confidence fields.",
+  "tags": [
+    "structured outputs PDF to SQL",
+    "extract JSON from PDFs with AI",
+    "unstructured data to Postgres",
+    "human in the loop confidence score",
+    "corporate contract data extraction",
+    "data literacy for non engineers",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 14",
+    "phase_tag": "PIPELINES & AI DATA",
+    "headline": "PDFs To Clean SQL",
+    "graphic_kicker": "STRUCTURED EXTRACTION",
+    "graphic_big": "PDF → DB",
+    "graphic_sub": "SCHEMA · PAGE · CONFIDENCE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders dump hundreds of invoices or contracts into a RAG chatbot and ask 'sum all Q4 renewal obligations', getting hallucinated math because LLMs cannot reliably aggregate across 1,500 unstructured text chunks.",
+    "production_fix": "Use LLM Structured Outputs (strict JSON Schema) at ingestion time to extract typed columns (`vendor_name`, `renewal_date`, `annual_value_cents`, `source_page`, `confidence_score`) into Postgres, route low-confidence rows to a human review queue, and let SQL do 100% of counting and summing.",
+    "prompt_to_probe_ai": "Design an offline structured extraction pipeline turning uploaded PDFs into strict typed Postgres columns: define a Pydantic/Zod schema including source_quote, page_number, and confidence_score, flag rows below 0.90 confidence for human review, and store the original PDF in private S3.",
+    "arb_infosec_question": "When AI extracts dollar commitments or renewal dates from legal PDFs into your database, how do auditors verify the exact source page and catch low-confidence misreads?",
+    "agent_rule": "Never use RAG chat to count or sum across unstructured documents; extract strict schema-validated JSON fields with source page quotes and confidence scores into Postgres, route uncertain rows to human review, and run all math in SQL."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Asking a RAG Chatbot to Sum 1,500 Contract PDFs Fails",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Chat Cannot Sum PDFs",
+        "stat": "1,500",
+        "stat_label": "Contracts RAG Only Read Top 5",
+        "sub": "EXTRACT FIRST · SUM IN SQL",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "relatable, sharing a classic corporate AI disappointment",
+          "trigger_word": "contracts",
+          "pause_after_ms": 400,
+          "text": "Procurement has fifteen hundred vendor contract PDFs sitting in SharePoint. A builder loads all fifteen hundred into a RAG chatbot and asks: 'How much total software spend auto-renews in Q4?' The chatbot confidently answers two hundred thousand dollars, missing three million dollars of contracts!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "spotting why retrieval failed math immediately",
+          "trigger_word": "index",
+          "pause_after_ms": 750,
+          "text": "Wait: why did a smart AI miss three million dollars sitting right inside its own index?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp rule every AI builder must engrave on their desk",
+          "trigger_word": "five",
+          "pause_after_ms": 750,
+          "text": "Because RAG only retrieves the top five or ten text chunks per question. It NEVER reads all fifteen hundred contracts at once! Whenever a business question asks How Many or Total Spend, stop chatting and turn messy PDFs into clean SQL rows first."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Automated Intake Clerk Pattern: Structured JSON Extraction",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "PDF To Typed Row",
+        "nodes": [
+          "Raw PDF In S3",
+          "AI JSON Schema",
+          "Confidence Gate",
+          "Clean SQL Row"
+        ],
+        "highlight_index": 1,
+        "sub": "AI EXTRACTS · SQL SUMS",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "painting the exact intake-clerk physical model",
+          "trigger_word": "clerk",
+          "pause_after_ms": 750,
+          "text": "Picture an automated intake clerk sitting at a desk with a strict printed form. <short pause> For each uploaded PDF, a background worker calls an Enterprise ZDR LLM with Structured Outputs enabled. That forces valid JSON matching exact database columns: vendor_name, ISO renewal_date, integer annual_value_cents, and auto_renew boolean."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, seeing how fast Postgres takes over once extracted",
+          "trigger_word": "postgres",
+          "pause_after_ms": 400,
+          "text": "Once all fifteen hundred contracts live as typed rows inside Postgres, everything changes. Answering 'total software spend auto-renewing in Q4' becomes a three-line SQL SUM query running in two milliseconds with 100 percent exact math!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reinforcing the separation of duties",
+          "trigger_word": "strengths",
+          "pause_after_ms": 750,
+          "text": "Play to each system's exact strengths: AI reads messy human prose brilliantly, while Postgres counts, filters, and sums millions of dollars flawlessly."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Three Provenance Columns That Win Legal & Finance Audits",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Keep Source Proof",
+        "rungs": [
+          "1. Original PDF Key",
+          "2. Page + Verbatim Quote",
+          "3. Confidence (0–1)",
+          "4. Human Verifier ID"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "thinking like a cautious Procurement VP",
+          "trigger_word": "misread",
+          "pause_after_ms": 400,
+          "text": "Okay, Finance asks a sharp question: 'How do I know the AI did not misread a messy scanned table and type $50,000 instead of $500,000?'"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, naming the four audit columns to save on every extracted row",
+          "trigger_word": "quote",
+          "pause_after_ms": 1100,
+          "text": "Save four tiny provenance columns right beside the extracted numbers. Store the S3 key to the original PDF, exact page number, short verbatim quote, and confidence score. One click in your UI opens page seven highlighted right beside the dollar figure!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "impressed, imagining Legal clicking straight to the proof",
+          "trigger_word": "seconds",
+          "pause_after_ms": 400,
+          "text": "Instead of blindly trusting an opaque AI summary, any auditor or Procurement director verifies a five-hundred-thousand-dollar renewal clause against the signed PDF in three seconds flat. That turns skeptical Legal reviewers into immediate champions."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Confidence Triage: Only Ask Humans to Review Uncertain 10%",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Review Uncertain Rows",
+        "left_tag": "HIGH >= 0.90",
+        "left_text": "Auto-Approved Row",
+        "wall_text": "TRIAGE",
+        "right_tag": "LOW < 0.90",
+        "right_text": "Human Review Queue",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "practical ops workflow design",
+          "trigger_word": "triage",
+          "pause_after_ms": 750,
+          "text": "Instead of forcing analysts to double-check all fifteen hundred PDFs, route extraction by confidence triage. Clear typed invoices above zero point nine zero confidence flow into active status automatically. Blurry fax scans, missing dates, or contracts above fifty thousand dollars land cleanly in a Needs Review inbox for a thirty-second human check."
+        },
+        {
+          "speaker": "Sam",
+          "style": "realizing how fast that multiplies team leverage",
+          "trigger_word": "ten",
+          "pause_after_ms": 400,
+          "text": "Humans spend their time reviewing just the tricky ten percent instead of retyping fifteen hundred documents by hand! And high-dollar contracts always get human eyes."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Version Your Extraction Schema So Re-Runs Stay Clean",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Track Extractor Version",
+        "bad_tag": "UNTRACKED",
+        "bad_text": "Mixed Prompt Versions",
+        "bad_meta": "STALE COLUMNS",
+        "good_tag": "VERSIONED",
+        "good_text": "extractor_v2 + Raw S3",
+        "good_meta": "REPLAY ANYTIME",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking what happens when Legal wants one extra field six months later",
+          "trigger_word": "clause",
+          "pause_after_ms": 400,
+          "text": "What if six months later Legal says, 'Hey, can we also extract the 60-day termination notice clause from all fifteen hundred contracts?'"
+        },
+        {
+          "speaker": "Clara",
+          "style": "connecting straight back to ELT raw storage",
+          "trigger_word": "version",
+          "pause_after_ms": 750,
+          "text": "You saved every raw PDF safely in S3 and stamped each row with extractor_version equals v1. Now simply bump to v2, test on twenty golden contracts, and re-run a background queue overnight. Zero lost history and zero manual re-uploading."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Structured Extraction Pipeline Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Extract To Typed SQL",
+        "slip_title": "EXTRACTION PROMPT",
+        "lines": [
+          "Use strict JSON Schema.",
+          "Save page, quote, confidence.",
+          "Queue < 0.90 for humans."
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "schema",
+          "pause_after_ms": 1100,
+          "text": "Use this prompt whenever turning emails, invoices, or legal PDFs into queryable business data. <short pause> Build a background extraction pipeline using strict JSON Schema structured outputs into Postgres. Store S3 source key, page number, verbatim quote, confidence score, and extractor version on every row. Route anything under zero point nine zero confidence to human review."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, wrapping up Phase 3 and teasing Phase 4",
+          "trigger_word": "truth",
+          "pause_after_ms": 400,
+          "text": "Phase Three complete: messy pipelines, CSVs, search, and PDFs all tamed cleanly. Up next in Phase Four, Episode Fifteen: Semantic Layers and Defining One Metric Source of Truth across your entire company."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "16",
+  "slug": "data_quality_contracts_and_alerts",
+  "format": "core_course",
+  "phase": "Phase 4 · Governance, Metrics & Handoff",
+  "title": "Automated Freshness & Row-Count Alerts Before Executives Notice",
+  "youtube_title": "S04 Ep 16: Data Quality Contracts & Automated Alerts Before Execs Notice",
+  "mental_model": "Smoke Detectors in the Archive Room",
+  "accent": "brick",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "A Salesforce admin renames one deal-stage column on Tuesday afternoon. The nightly warehouse sync quietly loads zero rows for four straight days until the CEO notices blank regional charts on Friday morning.",
+  "tags": [
+    "data quality contracts plain english",
+    "automated freshness row count alerts",
+    "dbt tests schema drift",
+    "silent data pipeline failures",
+    "data observability for non engineers",
+    "corporate BI reliability",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 16",
+    "phase_tag": "GOVERNANCE & HANDOFF",
+    "headline": "Catch Broken Data",
+    "graphic_kicker": "4 SMOKE DETECTORS",
+    "graphic_big": "6 AM",
+    "graphic_sub": "ALERT BEFORE CEO LOGS IN"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders ship data pipelines and dashboards with zero automated sanity checks, discovering silent zero-row syncs, NULL spikes, or broken upstream renames only when an angry executive screenshots a blank chart.",
+    "production_fix": "Wire four lightweight automated data quality tests after every sync: Freshness (synced within SLA), Volume (row count within expected band), Uniqueness (zero duplicate grain keys), and Non-Null/Range checks (zero negative prices or blank IDs), paging your team Slack channel at 6 AM.",
+    "prompt_to_probe_ai": "Add four automated post-sync data quality checks to our pipeline: (1) freshness timestamp within SLA, (2) daily row count anomaly guard (no sudden 0-row drop or 3x spike), (3) unique primary grain keys, and (4) non-null critical fields, firing a Slack webhook alert on any failure.",
+    "arb_infosec_question": "If an upstream SaaS vendor silently changes a column name or stops sending data overnight, how fast does your team receive an automated alert before executives rely on stale charts?",
+    "agent_rule": "Attach four automated post-sync data quality assertions (freshness, row-volume anomaly, key uniqueness, and non-null critical fields) with Slack alerting to every recurring data pipeline."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Four-Day Silent Outage Nobody Saw Until Friday's Board Call",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Silent Four-Day Drop",
+        "stat": "0 Rows",
+        "stat_label": "Loaded Silently For Four Days",
+        "sub": "CEO FOUND IT FIRST",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wincing, telling the most embarrassing way to discover a data bug",
+          "trigger_word": "friday",
+          "pause_after_ms": 400,
+          "text": "Nothing sinks a builder's stomach faster than this Friday morning Slack from the CEO: 'Why does Europe show zero bookings all week?' You check the database and discover an upstream Salesforce admin renamed one field Tuesday afternoon."
+        },
+        {
+          "speaker": "Sam",
+          "style": "frustrated, explaining why the pipeline never threw an obvious red crash",
+          "trigger_word": "quietly",
+          "pause_after_ms": 750,
+          "text": "The nightly sync script did not even crash! It quietly loaded zero Europe rows four nights in a row and reported Status Green. Why do broken data pipelines fail silently so often?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, introducing Smoke Detectors in the Archive Room",
+          "trigger_word": "detectors",
+          "pause_after_ms": 750,
+          "text": "Because code errors crash loudly, while data errors whisper silently. Every production pipeline needs four simple automated smoke detectors so YOU catch broken data at six AM instead of letting the CEO find it at nine."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Four Smoke Detectors Every Data Pipeline Needs",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Smoke Detectors",
+        "rungs": [
+          "1. Freshness SLA",
+          "2. Volume Bands",
+          "3. Zero Dup Keys",
+          "4. Non-Null Ranges"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, naming the four core checks in plain English",
+          "trigger_word": "freshness",
+          "pause_after_ms": 750,
+          "text": "Wire four five-line SQL checks right after every sync job finishes. <short pause> Detector one: Freshness. Did the newest updated_at timestamp arrive within the last two hours, or is the table frozen? Detector two: Volume. Normally Europe syncs two hundred rows a day; if today drops below twenty or jumps above two thousand, fire an alert immediately."
+        },
+        {
+          "speaker": "Sam",
+          "style": "completing detectors three and four cleanly",
+          "trigger_word": "negative",
+          "pause_after_ms": 400,
+          "text": "Detector three: Uniqueness, proving COUNT star still matches COUNT DISTINCT on our grain key so no duplicate fan-out slipped in. Detector four: Non-Null and Range checks, flagging blank invoice IDs, negative dollar totals, or impossible dates like year 1970!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming the huge ROI of four tiny queries",
+          "trigger_word": "ninety",
+          "pause_after_ms": 1100,
+          "text": "Those four tiny checks take twenty minutes to wire once and catch ninety-five percent of real corporate data incidents before a single executive opens their laptop."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "What Is a Data Contract? (A Handshake Between App and BI)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Sign A Data Contract",
+        "left_tag": "APP PRODUCER",
+        "left_text": "Owns Schema Stability",
+        "wall_text": "CONTRACT",
+        "right_tag": "BI CONSUMER",
+        "right_text": "Trusts Clean Columns",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "curious, decoding another buzzword heard in Data Engineering meetings",
+          "trigger_word": "contracts",
+          "pause_after_ms": 400,
+          "text": "Engineers keep mentioning Data Contracts lately. Is that a legal document, or just a simple handshake agreement between the app team and the analytics team?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "clear, demystifying Data Contracts in thirty seconds",
+          "trigger_word": "promise",
+          "pause_after_ms": 750,
+          "text": "Simply a written technical promise checked by CI! Your app agrees: we will NEVER rename or drop columns inside our reporting view, change cents to dollars, or add unannounced status values without giving Analytics two weeks notice. GitHub tests enforce that promise automatically on every pull request."
+        },
+        {
+          "speaker": "Sam",
+          "style": "nodding, seeing how upstream breaks get blocked at PR time",
+          "trigger_word": "merges",
+          "pause_after_ms": 400,
+          "text": "So if anyone accidentally renames a billing column inside an app pull request, CI flags the broken contract immediately before bad code ever merges to main."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Quarantine Bad Loads Instead of Overwriting Good Dashboards",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Check Before Swapping",
+        "bad_tag": "BLIND SWAP",
+        "bad_text": "Publishes 0 Rows",
+        "bad_meta": "CEO SEES BLANK",
+        "good_tag": "AUDIT FIRST",
+        "good_text": "Halt + Page Slack",
+        "good_meta": "KEEP CLEAN DATA",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharing the classic Write-Audit-Publish reliability pattern",
+          "trigger_word": "swap",
+          "pause_after_ms": 750,
+          "text": "Want executive trust to skyrocket? Follow the Write-Audit-Publish pattern. Load tonight's batch into a staging table, run all four smoke detectors FIRST, and ONLY swap it live if all four pass! If tonight's sync arrives empty, halt the swap, keep yesterday's clean numbers live with an amber banner, and ping your team Slack."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, seeing how calm mornings become",
+          "trigger_word": "morning",
+          "pause_after_ms": 400,
+          "text": "You fix the column rename calmly over morning coffee at eight AM, rerun the sync, and leadership never even saw a broken chart on their screen."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Alert Fatigue Kills Quality: Keep Alerts Actionable and Rare",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Keep Alerts High-Signal",
+        "nodes": [
+          "Check Fails",
+          "1 Crisp Slack",
+          "Exact Row/Rule",
+          "Fix In 10m"
+        ],
+        "highlight_index": 2,
+        "sub": "ZERO NOISY WARNING SPAM",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical ops warning about noisy Slack channels",
+          "trigger_word": "mutes",
+          "pause_after_ms": 400,
+          "text": "One hard lesson from Ops: if a data-alerts Slack channel fires fifty false warnings a week, everyone mutes the channel within ten days and misses the real outage!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "firm, crisp alert discipline",
+          "trigger_word": "action",
+          "pause_after_ms": 750,
+          "text": "Only wire alerts that demand real action, and include the exact table name, failing rule, and clickable runbook link inside every Slack message. High signal and zero noise keep every team sharp."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Four Smoke Detectors Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Wire Quality Checks",
+        "slip_title": "QUALITY PROMPT",
+        "lines": [
+          "Test freshness + volume.",
+          "Test unique + non-null.",
+          "Halt swap + alert Slack."
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "detectors",
+          "pause_after_ms": 1100,
+          "text": "Add these four smoke detectors to every scheduled sync or materialized view refresh. <short pause> Write automated post-sync checks testing freshness SLA, expected row-count bands, primary key uniqueness, and non-null non-negative critical columns. Halt live swaps and send one actionable Slack alert on failure."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 17",
+          "trigger_word": "masking",
+          "pause_after_ms": 400,
+          "text": "Catch silent pipeline breaks at six AM before executives wake up or open a board deck. Next in Episode Seventeen, we connect Data Literacy straight back to InfoSec: PII Masking when exporting app tables into corporate BI tools."
+        }
+      ]
+    }
+  ]
+}

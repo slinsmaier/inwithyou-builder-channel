@@ -1,0 +1,210 @@
+{
+  "series_id": "s05",
+  "series_title": "Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue",
+  "ep_num": "05",
+  "slug": "pagination_cursors_and_missing_rows",
+  "format": "core_course",
+  "phase": "Phase 1 · Postal Protocols & Auth Contracts",
+  "title": "Pagination, Cursor Tokens & Why Page 2 Drops Records",
+  "youtube_title": "S05 Ep 05: API Pagination & Cursor Tokens (Why Naive Page Loops Silently Drop CRM Rows)",
+  "mental_model": "Counting A Moving Parade vs. Following A Bookmark Ribbon",
+  "accent": "teal",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A customer-success sync pulls 'all active accounts' from Salesforce and stops silently at 100 rows because the AI forgot pagination; after adding page=2 OFFSET loops, 14 accounts vanish mid-sync while sales reps create new accounts.",
+  "tags": [
+    "API pagination explained",
+    "cursor pagination vs offset pagination",
+    "missing rows API sync bug",
+    "incremental sync updated_at watermark",
+    "enterprise CRM sync best practices",
+    "non technical builders APIs",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S05 · EP 05",
+    "phase_tag": "ENTERPRISE INTEGRATIONS",
+    "headline": "Never Drop Page 2",
+    "graphic_kicker": "MOVING PARADE BUG",
+    "graphic_big": "CURSORS",
+    "graphic_sub": "OFFSET SKIPS LIVE ROWS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "AI-generated integration scripts either forget pagination entirely (silently truncating at the vendor's default 100-row page cap) or loop with OFFSET page numbers that skip or duplicate live records when new rows arrive mid-sync.",
+    "production_fix": "Always follow vendor next_cursor / keyset pagination tokens until null, persist an incremental updated_at high-water mark with a small safety overlap window, and upsert idempotently by external vendor ID.",
+    "prompt_to_probe_ai": "Inspect our API sync reader: confirm it loops through all pages using the vendor's cursor token (not hardcoded single-page reads or shifting OFFSET numbers), confirm it saves an incremental updated_at checkpoint with a 5-minute overlap window, and verify target writes use idempotent UPSERT on external_id.",
+    "arb_infosec_question": "If our CRM grows from 90 accounts to 4,500 accounts and sales reps add records while your sync runs, prove your pipeline neither truncates nor skips rows.",
+    "agent_rule": "Never assume one API GET returns all records or rely on shifting OFFSET page loops on live feeds; loop vendor cursor tokens to exhaustion, track incremental updated_at watermarks with overlap, and upsert idempotently."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Demo Worked On 60 Accounts: Then Silently Chopped At 100",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Silent 100-Row Cap",
+        "stat": "100 / 2,400",
+        "stat_label": "Only Page One Synced For Six Weeks",
+        "sub": "NO ERROR WAS THROWN",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sharing two sneaky pagination bugs that bite almost every first-time builder",
+          "trigger_word": "hundred",
+          "pause_after_ms": 400,
+          "text": "Here is the sneakiest bug in all of enterprise software integration. On staging, our sandbox CRM held sixty fake accounts. Our AI script ran GET slash accounts, synced all sixty cleanly, and everyone celebrated! Two months after launch, Customer Success noticed our dashboard ONLY showed one hundred accounts out of two thousand four hundred!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, explaining why SaaS vendors cap every single API response",
+          "trigger_word": "cap",
+          "pause_after_ms": 750,
+          "text": "Almost every enterprise API refuses to dump fifty thousand rows into one giant JSON file. Instead, vendors cap each reply at fifty, one hundred, or two hundred records and quietly attach a tiny pointer telling you how to ask for the next bundle. If your script ignores that pointer, it returns HTTP 200 OK while silently throwing away ninety-five percent of your company's customers!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Why Naive OFFSET Page Loops Drop & Duplicate Live Rows",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Offset vs. Cursor",
+        "left_tag": "OFFSET PAGE 2",
+        "left_text": "List Shifts · Skips Rows",
+        "wall_text": "VS",
+        "right_tag": "CURSOR TOKEN",
+        "right_text": "Exact Bookmark · Zero Drift",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "describing Bug Two after builders try to fix pagination naively",
+          "trigger_word": "offset",
+          "pause_after_ms": 400,
+          "text": "Okay, so suppose I ask my AI agent to fix pagination. And it writes a loop asking for page 1, page 2, page 3 using OFFSET 0, OFFSET 100, OFFSET 200. Why did fourteen accounts STILL vanish or duplicate during our noon sync?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "bringing the Moving Parade vs. Bookmark Ribbon analogy vividly to life",
+          "trigger_word": "parade",
+          "pause_after_ms": 750,
+          "text": "Picture counting floats in a moving parade sorted newest-first! You write down floats one through one hundred. While you turn your page, five brand-new accounts march onto the front of the parade. <short pause> Now old float ninety-six gets pushed down to slot one hundred one! When you request OFFSET 100, you double-count five floats, and if someone deletes three floats ahead, three live accounts slide backward into page one and vanish completely!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting straight to cursor tokens with clarity",
+          "trigger_word": "bookmark",
+          "pause_after_ms": 400,
+          "text": "Whereas a Cursor Token, sometimes called next_page_token or starting_after, acts as a physical bookmark ribbon pinned straight onto the exact last record ID you read! Even if fifty new rows arrive ahead, the API resumes right after your bookmark with zero skipped rows."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Incremental High-Water Marks: Stop Re-Pulling 50,000 Rows Every Hour",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Incremental Watermark",
+        "nodes": [
+          "Read Cursor",
+          "Overlap -5m",
+          "Upsert By ID",
+          "Save Mark"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "introducing the second pillar of scalable enterprise reading: incremental watermarks",
+          "trigger_word": "water",
+          "pause_after_ms": 750,
+          "text": "Once cursor looping works, add one upgrade that cuts API load by ninety-eight percent: an incremental updated_at high-water mark. Instead of re-downloading all fifty thousand historical invoices every hour. Store the timestamp of the last successful sync in Postgres and ask the vendor ONLY for rows where updated_at is greater than your bookmark!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking about a sneaky clock-skew trap on timestamps",
+          "trigger_word": "servers",
+          "pause_after_ms": 400,
+          "text": "Wait: what if two servers disagree by thirty seconds on clock time, or a database write committed right at twelve noon shows up ten seconds later?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering the rock-solid 5-minute overlap plus idempotent UPSERT recipe",
+          "trigger_word": "upsert",
+          "pause_after_ms": 1100,
+          "text": "Brilliant catch! Always subtract a five-minute safety overlap window from your saved watermark. And write every pulled row into your database using an idempotent UPSERT keyed on the vendor's external_id. <short pause> Re-reading a tiny five-minute overlap costs pennies, guarantees zero missed edge edits, and UPSERT guarantees zero duplicate rows!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Production Cursor Sync",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Pull vs. Watermark",
+        "bad_tag": "OFFSET",
+        "bad_text": "Caps 100 · Skips",
+        "bad_meta": "MISSING ROWS",
+        "good_tag": "CURSOR",
+        "good_text": "Loop · Upsert",
+        "good_meta": "COMPLETE SYNC",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "checking the one testing trick that catches missing pagination immediately",
+          "trigger_word": "test",
+          "pause_after_ms": 400,
+          "text": "And here is a dead-simple QA test any builder can run before launch: set page_size to two in your automated test against five mock accounts! If your sync only saves two accounts instead of five, your cursor loop is broken!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "loving that crisp 2-per-page test rule",
+          "trigger_word": "two",
+          "pause_after_ms": 750,
+          "text": "Testing with a tiny page size of two against five mock rows exposes broken pagination in one second without ever needing to seed ten thousand test accounts."
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding one crucial safeguard against infinite cursor loops",
+          "trigger_word": "guard",
+          "pause_after_ms": 750,
+          "text": "Add one tiny defensive safety guard inside your cursor loop: track a max_pages ceiling and check that next_cursor actually changed from the previous page. Once in a blue moon a buggy vendor API repeats the same cursor forever, and that two-line guard saves you from an infinite billing loop!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Follow Every Ribbon Until Null",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Count Every Row",
+        "stamp": "CURSOR + UPSERT",
+        "sub": "LOOP TO NULL · 5M OVERLAP",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping the rule crisply",
+          "trigger_word": "ribbon",
+          "pause_after_ms": 400,
+          "text": "Follow the cursor ribbon all the way until next_cursor returns null, keep a five-minute watermark overlap, and upsert by external vendor ID."
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing straight into Episode Six on Webhooks vs. Polling",
+          "trigger_word": "doorbell",
+          "pause_after_ms": 750,
+          "text": "Now we know how to pull records cleanly. Should we keep knocking on the vendor's door every minute, or ask them to ring our doorbell? Next in Episode Six: Webhooks vs. Polling!"
+        }
+      ]
+    }
+  ]
+}

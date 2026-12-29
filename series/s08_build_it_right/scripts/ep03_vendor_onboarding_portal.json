@@ -1,0 +1,502 @@
+{
+  "series_id": "s08",
+  "series_title": "Build It Right: Corporate App Blueprints",
+  "ep_num": "03",
+  "slug": "vendor_onboarding_portal",
+  "format": "blueprint",
+  "phase": "Season 1 · Finance & Operations Blueprints",
+  "title": "Blueprint 03: External Supplier & Vendor Onboarding Portal",
+  "youtube_title": "Build It Right Ep 03: External Supplier & Vendor Onboarding Portal Blueprint (RLS + Anti-Fraud)",
+  "mental_model": "The Sealed Embassy Vault With Dual-Key Bank Counters",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · PROCUREMENT OPS BUILDER",
+  "estimated_duration_sec": 890,
+  "corporate_hook": "Procurement and Accounts Payable onboard 600 external suppliers a year over scattered email threads carrying W-9 tax forms, insurance certificates, and bank wire instructions, inviting business email compromise fraud and audit failures. Clara and Sam design a zero-leak, multi-tenant external supplier portal with Postgres FORCE RLS, dual auth boundaries, private S3 malware scanning, signed sanctions webhooks, maker-checker bank verification, and automated cross-vendor security CI tests.",
+  "tags": [
+    "vendor onboarding portal architecture",
+    "multi tenant postgres RLS tutorial",
+    "supplier portal security design",
+    "anti BEC wire fraud controls",
+    "private S3 presigned URL upload",
+    "signed webhook idempotency",
+    "corporate app blueprint",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "BUILD · 03",
+    "phase_tag": "CORPORATE APP BLUEPRINT",
+    "headline": "Vendor Portal Blueprint",
+    "graphic_kicker": "EXTERNAL MULTI-TENANT",
+    "graphic_big": "FORCE RLS",
+    "graphic_sub": "ZERO SUPPLIER LEAKS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders scaffold an external vendor portal with public open signup, manual WHERE vendor_id filters on a superuser DB role, public S3 links for W-9 tax PDFs, and single-click bank account updates vulnerable to wire fraud.",
+    "production_fix": "Architect external supplier portals as Tier 3 multi-tenant systems: invite-only supplier auth with MFA separated from corporate Okta SSO, Postgres ENABLE plus FORCE ROW LEVEL SECURITY under a NOBYPASSRLS role with PgBouncer SET LOCAL, private S3 UUID vaults with malware scanning and 60-second presigned URLs, async HMAC-verified OFAC screening webhooks, maker-checker bank change approvals, and automated two-vendor CI leak tests.",
+    "prompt_to_probe_ai": "Scaffold Slice 1 of our External Vendor Onboarding Portal strictly from SPEC.md: six normalized Postgres tables with ON DELETE RESTRICT, ENABLE and FORCE ROW LEVEL SECURITY via a NOBYPASSRLS app role using transaction-scoped SET LOCAL app.vendor_id, separate internal Okta SSO and external invite-only MFA auth boundaries, private S3 UUID document keys, and a CI test verifying Vendor A gets zero rows or URLs from Vendor B.",
+    "arb_infosec_question": "Prove that an attacker logged in as Supplier A cannot read Supplier B's W-9 tax ID, hijack a bank wire destination unilaterally, or upload malware into Accounts Payable.",
+    "agent_rule": "Treat every external supplier portal as Tier 3 multi-tenant: enforce Postgres FORCE RLS with NOBYPASSRLS and SET LOCAL, separate external invite-only auth from internal SSO, quarantine uploads in private S3 with malware scanning, verify webhook HMAC signatures, enforce maker-checker bank approvals, and gate CI on cross-tenant zero-leak tests."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Replacing 600 Risky Supplier Email Threads",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint Three: Vendors",
+        "stat": "600/yr",
+        "stat_label": "External Suppliers Sending Tax & Bank Docs",
+        "sub": "TIER 3 MULTI-TENANT APP",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, authoritative opening for Blueprint Three",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Three of Build It Right. In Episodes One and Two we built internal apps strictly for company employees. Today we cross the firewall into the highest-stakes category corporate builders tackle: an External Supplier and Vendor Onboarding Portal."
+        },
+        {
+          "speaker": "Sam",
+          "style": "painting the chaotic email nightmare every Procurement team knows",
+          "trigger_word": "email",
+          "pause_after_ms": 400,
+          "text": "Procurement and Accounts Payable onboard six hundred new external vendors every single year, from marketing agencies to warehouse contractors. Right now, the whole process runs through messy email threads carrying W-9 tax forms, Certificates of Insurance, SOC2 reports, and PDF bank wire letters."
+        },
+        {
+          "speaker": "Sam",
+          "style": "calling out the massive real-world financial threat",
+          "trigger_word": "fraudster",
+          "pause_after_ms": 400,
+          "text": "Last year a neighboring company lost three hundred thousand dollars when a fraudster spoofed a vendor email and swapped bank routing numbers mid-thread. Plus our own auditors flagged us because AP clerks had no clean trail of who verified which supplier."
+        },
+        {
+          "speaker": "Clara",
+          "style": "framing the exact Tier 3 security posture and physical mental model",
+          "trigger_word": "embassy",
+          "pause_after_ms": 750,
+          "text": "Moving sensitive tax forms and bank letters out of open email into a hardened portal is a huge security upgrade, IF we design it cleanly. <short pause> Picture a Sealed Embassy Vault with Dual-Key Bank Counters. Every outside supplier sits inside their own private glass booth, zero files cross booths, and changing a bank account always requires two separate human keys."
+        },
+        {
+          "speaker": "Sam",
+          "style": "ready to map all eight layers cleanly",
+          "trigger_word": "tier",
+          "pause_after_ms": 400,
+          "text": "Because external competitors log in side by side and bank details touch real cash, InfoSec classifies this as Tier Three External Multi-Tenant. Let us design all eight layers before touching our AI IDE."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: The One-Page SPEC.md & Hard Out-of-Scope Fence",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "V1 Scope Fence",
+        "left_tag": "IN SCOPE V1",
+        "left_text": "Invite · Docs · Dual Approve",
+        "wall_text": "FENCE",
+        "right_tag": "OUT OF SCOPE V1",
+        "right_text": "Open Signup · Direct Wires",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp, locking down the V1 boundaries immediately",
+          "trigger_word": "invite",
+          "pause_after_ms": 750,
+          "text": "Layer one is our V1 scope fence. In Version One, Procurement sends an invite-only onboarding link to an approved supplier contact. That supplier completes company details, uploads W-9, insurance, and bank verification documents, passes automated sanctions checks. And moves through two internal approval stages before exporting to our ERP."
+        },
+        {
+          "speaker": "Sam",
+          "style": "explicitly shutting down dangerous default features AI tools love adding",
+          "trigger_word": "signup",
+          "pause_after_ms": 400,
+          "text": "And look at what stays strictly OUT of scope for Version One. First: NO public self-registration signup page! Random strangers on the internet should never create vendor accounts. Second: NO executing bank ACH wires directly from our app. NetSuite still initiates every real payment."
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting one more smart V1 cut that keeps scope tight",
+          "trigger_word": "invoice",
+          "pause_after_ms": 750,
+          "text": "Third: leave recurring invoice dispute chat and purchase order bidding out of Version One. Nail secure supplier onboarding and bank-change governance first, prove zero leaks at Security Review, and expand cleanly in Version Two."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Six Normalized Postgres Tables With Audit Retention",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Six Core Tables",
+        "slip_title": "VENDOR LEDGER",
+        "lines": [
+          "vendors + vendor_users",
+          "onboarding_submissions",
+          "vendor_documents (s3_key)",
+          "bank_changes + audit_events"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "stepping into Layer two, designing the normalized database ledger",
+          "trigger_word": "table",
+          "pause_after_ms": 400,
+          "text": "Layer two: our database ledger. AI tools often stuff an entire vendor's contacts, tax IDs, bank fields, and three document URLs into one giant flat table. That falls apart the minute a vendor renews an expired insurance certificate next year!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "laying out the six clean normalized Postgres tables",
+          "trigger_word": "six",
+          "pause_after_ms": 750,
+          "text": "We lock six crisp Postgres tables from day one. Table one: vendors holding company legal name, country, status, and archived_at. Table two: vendor_users mapping invited external emails to one vendor_id. Table three: onboarding_submissions tracking lifecycle state from invited to screening to approved."
+        },
+        {
+          "speaker": "Sam",
+          "style": "walking through Tables four, five, and six with precision",
+          "trigger_word": "documents",
+          "pause_after_ms": 400,
+          "text": "Table four: vendor_documents storing document type like W9 or COI, encrypted S3 object key, malware scan status. And insurance expiration date so Ops gets automatic thirty-day renewal alerts. Table five: bank_change_requests keeping bank details versioned separately from routine profile edits."
+        },
+        {
+          "speaker": "Clara",
+          "style": "locking down Table six and foreign-key deletion rules",
+          "trigger_word": "restrict",
+          "pause_after_ms": 1100,
+          "text": "And Table six: audit_events, an append-only ledger recording every invite, upload, bank callback, and approval with actor ID, role, IP hash, and UTC timestamp. <short pause> Every single foreign key uses ON DELETE RESTRICT. Never cascade-delete an inactive vendor when tax auditors have a seven-year lookback window!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: Postgres FORCE RLS & PgBouncer Transaction Isolation",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Database Enforced Walls",
+        "left_tag": "CEDAR LLC SESSION",
+        "left_text": "SET LOCAL vendor_id",
+        "wall_text": "FORCE RLS",
+        "right_tag": "OAK CORP ROWS",
+        "right_text": "Zero Rows Visible",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "zeroing in on the #1 failure point in external B2B portals",
+          "trigger_word": "tenant",
+          "pause_after_ms": 400,
+          "text": "Layer three is where external multi-tenant apps live or die in ARB review. Suppose we have sixty API routes. Relying on developers or AI agents to remember WHERE vendor_id equals session.vendor_id on every single SQL query is a ticking time bomb."
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining the exact four-part Postgres RLS recipe cleanly",
+          "trigger_word": "force",
+          "pause_after_ms": 750,
+          "text": "We push the tenant wall straight down into Postgres itself using four mandatory steps. Step one: put vendor_id NOT NULL on every vendor-owned table. Step two: run BOTH ENABLE ROW LEVEL SECURITY and FORCE ROW LEVEL SECURITY on all of them so even the table owner cannot accidentally bypass the lock."
+        },
+        {
+          "speaker": "Sam",
+          "style": "naming Steps three and four, catching the classic PgBouncer trap",
+          "trigger_word": "three",
+          "pause_after_ms": 400,
+          "text": "Step three: connect the application using a dedicated least-privilege database user marked NOBYPASSRLS, never the superuser postgres role. Step four: inside every request transaction, set the tenant variable with SET LOCAL app.current_vendor_id, never session-wide SET!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why SET LOCAL prevents the nightmare connection-pool cross-bleed",
+          "trigger_word": "local",
+          "pause_after_ms": 750,
+          "text": "Think about what happens under connection pooling with PgBouncer. If you use session-level SET. Request One from Cedar LLC leaves its vendor ID sitting on that pooled socket when Request Two from Oak Corp borrows the exact same socket! SET LOCAL resets automatically at COMMIT or ROLLBACK, keeping every booth hermetically sealed."
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking how internal Procurement admins view all six hundred vendors safely",
+          "trigger_word": "internal",
+          "pause_after_ms": 400,
+          "text": "Wait: how do internal Accounts Payable and Procurement staff view all six hundred vendors to review applications?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the clean dual-role policy pattern",
+          "trigger_word": "internal",
+          "pause_after_ms": 750,
+          "text": "Internal staff authenticate through a completely separate corporate Okta OIDC path and use a dedicated internal_reviewer database policy scoped strictly to verified corporate roles. External login code can NEVER invoke the internal database role."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Dual Auth Boundaries (External Invite MFA vs. Corporate SSO)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Two Auth Doors",
+        "bad_tag": "ONE PASSWORD DB",
+        "bad_text": "Custom Passwords",
+        "bad_meta": "STUFFING RISK",
+        "good_tag": "SEPARATE DOORS",
+        "good_text": "Okta vs Invite MFA",
+        "good_meta": "HTTPONLY COOKIES",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "tackling Layer four: authenticating two totally different user worlds",
+          "trigger_word": "password",
+          "pause_after_ms": 400,
+          "text": "Layer four: login and session security. External vendors obviously do not have company Okta accounts. When builders mention external users, AI tools immediately generate a custom users table with email, bcrypt password, and a thirty-day token in localStorage!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "replacing custom password headaches with two clean doors",
+          "trigger_word": "doors",
+          "pause_after_ms": 750,
+          "text": "Build two totally separate auth doors so internal and external sessions never mix. Door one, at slash internal, uses corporate Okta OIDC SSO with instant SCIM offboarding. <short pause> Door two, at slash supplier, uses invite-only email magic links paired with mandatory time-based MFA or a managed B2B identity provider."
+        },
+        {
+          "speaker": "Sam",
+          "style": "verifying cookie flags and token lifetimes for both doors",
+          "trigger_word": "cookies",
+          "pause_after_ms": 400,
+          "text": "Both doors store sessions exclusively in HttpOnly, Secure, SameSite Strict cookies, never localStorage. Supplier invite links expire in forty-eight hours and burn after one single click. Active supplier sessions time out after thirty minutes of idle inactivity."
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding per-IP and per-email rate limits right on the public supplier door",
+          "trigger_word": "rate",
+          "pause_after_ms": 750,
+          "text": "And wrap the supplier login and magic-link endpoints in strict Redis rate limits per IP and per email address. Plus generic 'If an invite exists, check your inbox' responses so attackers cannot harvest valid supplier email addresses."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Layer 5: Private S3 Document Vault, Malware Scanning & Presigned URLs",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Safe Tax Doc Vault",
+        "nodes": [
+          "Presigned PUT",
+          "Quarantine",
+          "AV Scan",
+          "60s View"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "moving to Layer five: handling W-9 PDFs and insurance uploads safely",
+          "trigger_word": "uploads",
+          "pause_after_ms": 400,
+          "text": "Layer five: binary file uploads. Suppliers upload W-9 tax forms carrying federal EINs or SSNs, plus PDF bank letters and insurance certificates. Where do those PDFs live, and how do we stop an attacker from uploading an infected PDF directly to our Accounts Payable clerks?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "mapping the exact four-step upload and scan pipeline",
+          "trigger_word": "bucket",
+          "pause_after_ms": 750,
+          "text": "Never store binary files in Postgres or container disk, and NEVER mark an S3 bucket public. Step one: our backend validates file MIME type and a ten-megabyte size cap. Then mints a short-lived presigned S3 PUT URL pointing into a private quarantine bucket under a random UUID key prefixed with the vendor ID."
+        },
+        {
+          "speaker": "Sam",
+          "style": "tracing the async antivirus gate before any human sees the file",
+          "trigger_word": "antivirus",
+          "pause_after_ms": 400,
+          "text": "Step two: the browser uploads straight to quarantine S3 encrypted with KMS keys. Step three: an S3 event triggers a background worker running antivirus and PDF structure validation. Until that worker marks scan_status as clean and moves the object to the clean private vault, AP clerks CANNOT open it."
+        },
+        {
+          "speaker": "Clara",
+          "style": "locking down download links and browser caching headers",
+          "trigger_word": "sixty",
+          "pause_after_ms": 750,
+          "text": "Step four: when an authorized AP clerk clicks View W-9, our server verifies their role, logs an immutable audit_event. And returns a sixty-second single-use presigned GET URL with Cache-Control private, no-store. Even if someone copies that link into Slack, it dies in one minute."
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Layer 6: Async OFAC Sanctions & Tax ID Verification Webhooks",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Async Sanctions Check",
+        "nodes": [
+          "202 Queued",
+          "OFAC API",
+          "HMAC Check",
+          "Event Dedup"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how automated compliance checks plug in without breaking timeouts",
+          "trigger_word": "sanctions",
+          "pause_after_ms": 400,
+          "text": "Layer six: compliance screening. Before Finance pays any new vendor, Legal requires an OFAC sanctions watchlist screen and an IRS TIN match. Those third-party compliance APIs sometimes take fifteen seconds or answer asynchronously via webhook ten minutes later."
+        },
+        {
+          "speaker": "Clara",
+          "style": "applying async queues and hardened webhook rules from Module Eighteen",
+          "trigger_word": "never",
+          "pause_after_ms": 750,
+          "text": "Never hold a browser HTTP request open waiting on an external screening vendor. When a supplier clicks Submit, we save their submission in Postgres, enqueue a background screening job, and return HTTP 202 Accepted immediately showing 'Verification in progress'."
+        },
+        {
+          "speaker": "Sam",
+          "style": "spelling out the three webhook locks so attackers cannot spoof an approved screen",
+          "trigger_word": "signature",
+          "pause_after_ms": 400,
+          "text": "And when the screening vendor posts the result back to our webhook endpoint, we enforce three mandatory locks! Lock one: verify the raw request body against the vendor's HMAC cryptographic signature using constant-time comparison. Unsigned JSON gets an instant 401."
+        },
+        {
+          "speaker": "Clara",
+          "style": "completing Locks two and three on timestamp freshness and replay deduplication",
+          "trigger_word": "replay",
+          "pause_after_ms": 750,
+          "text": "Lock two: reject webhook timestamps older than five minutes to block replay attacks. Lock three: insert the vendor's unique event_id into a Postgres table with a UNIQUE constraint. If the screening vendor retries the same webhook three times, our handler processes it once and safely acknowledges the duplicates."
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Layer 7: Dual-Control Bank Verification & Anti-BEC Guard",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Two Keys Move Money",
+        "left_tag": "MAKER · AP CLERK",
+        "left_text": "Phone Callback Verified",
+        "wall_text": "2-KEY",
+        "right_tag": "CHECKER · CONTROLLER",
+        "right_text": "Different User Approves",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "serious, focusing on the exact control that prevents $300K wire fraud",
+          "trigger_word": "wire",
+          "pause_after_ms": 750,
+          "text": "Layer seven is the control Finance loves most: stopping Business Email Compromise wire fraud. Suppose an attacker compromises a real supplier's email inbox, logs into our portal. And submits a brand-new bank routing number right before a two-hundred-thousand-dollar invoice pays."
+        },
+        {
+          "speaker": "Sam",
+          "style": "walking through the maker-checker separation enforced straight in SQL",
+          "trigger_word": "checker",
+          "pause_after_ms": 400,
+          "text": "We enforce strict maker-checker separation in BOTH workflow and database constraints. First, a bank change NEVER overwrites active bank details automatically. It opens a pending row in bank_change_requests and triggers an automatic alert email to the supplier's original verified billing contact."
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding the mandatory out-of-band phone callback and SQL distinct-actor rule",
+          "trigger_word": "callback",
+          "pause_after_ms": 750,
+          "text": "Second, an AP Clerk must call a previously verified phone number on file, NOT the phone number printed on the new PDF, and record the callback verification code. <short pause> Third, a separate Finance Controller must sign the final approval. Our Postgres CHECK constraint literally enforces verifier_user_id IS DISTINCT FROM approver_user_id!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "appreciating how clean an SQL constraint is during SOX or SOC2 audit",
+          "trigger_word": "sox",
+          "pause_after_ms": 750,
+          "text": "Imagine showing an external SOX auditor a database CHECK constraint proving no single employee can ever self-approve a vendor bank change, even if a UI bug appeared! And remember, raw account numbers stay encrypted at rest and masked to the last four digits across every screen."
+        }
+      ]
+    },
+    {
+      "act_num": 9,
+      "label": "Layer 8: Automated Two-Vendor Zero-Leak CI Security Suite",
+      "visual": {
+        "layout": "ladder",
+        "headline": "CI Leak Tests",
+        "rungs": [
+          "Seed Cedar + Oak Vendors",
+          "Attack Cross-Vendor IDOR",
+          "Attack Self-Bank Approve",
+          "Block Merge On Any Leak"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "turning security promises into automated proof that runs on every code edit",
+          "trigger_word": "proving",
+          "pause_after_ms": 400,
+          "text": "Layer eight: proving our walls actually hold before we ever invite real suppliers. How do we make sure an AI agent refactoring a route next month never accidentally breaks tenant isolation or maker-checker rules?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "defining the four automated adversarial tests in CI",
+          "trigger_word": "cedar",
+          "pause_after_ms": 750,
+          "text": "Every pull request runs an automated two-vendor security test suite against a real test Postgres instance. It seeds two competing suppliers: Cedar LLC and Oak Corp, each with a W-9 record and pending bank request."
+        },
+        {
+          "speaker": "Sam",
+          "style": "listing the exact four attack simulations that MUST fail cleanly",
+          "trigger_word": "four",
+          "pause_after_ms": 400,
+          "text": "Test one: logged in as Cedar LLC, request Oak Corp's vendor ID and document ID directly; assert zero rows and 403 or 404. Test two: request an unscanned quarantined document; assert 403. Test three: send an unsigned OFAC webhook; assert 401. Test four: attempt to verify and approve the same bank change with one internal user; assert database constraint rejection."
+        },
+        {
+          "speaker": "Clara",
+          "style": "connecting this directly to passing the Architecture Review Board",
+          "trigger_word": "green",
+          "pause_after_ms": 1100,
+          "text": "When you walk into InfoSec Review with a green CI build proving those four cross-vendor and anti-fraud tests ran against real Postgres FORCE RLS. The review conversation shifts from weeks of skepticism to rapid sign-off."
+        }
+      ]
+    },
+    {
+      "act_num": 10,
+      "label": "The 4-Slice Build Plan & Exact Day-0 Build Prompt",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Cleared To Build",
+        "stamp": "4 SLICES",
+        "sub": "RLS → VAULT → WEBHOOKS → 2-KEY",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping our blueprint into four disciplined build slices",
+          "trigger_word": "slices",
+          "pause_after_ms": 400,
+          "text": "Let us sequence the exact four vertical build slices so we ship predictably without AI context overload."
+        },
+        {
+          "speaker": "Clara",
+          "style": "mapping Slices one and two cleanly",
+          "trigger_word": "foundation",
+          "pause_after_ms": 750,
+          "text": "Slice one is the tenant foundation: six normalized Postgres tables, ENABLE and FORCE RLS under our NOBYPASSRLS user, SET LOCAL transaction middleware. And the two-vendor zero-leak CI test running green on day one. Slice two adds our separate Okta internal and invite-only MFA supplier auth doors."
+        },
+        {
+          "speaker": "Sam",
+          "style": "mapping Slices three and four cleanly",
+          "trigger_word": "webhooks",
+          "pause_after_ms": 400,
+          "text": "Slice three builds the private S3 quarantine upload flow, antivirus worker, and sixty-second presigned viewer. Slice four wires async OFAC screening webhooks, maker-checker bank verification with distinct-actor SQL constraints, and the ERP CSV or API export."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm closing sign-off pointing to the companion guide and prompt",
+          "trigger_word": "prompt",
+          "pause_after_ms": 1100,
+          "text": "Grab the complete Day-Zero prompt, RLS SQL starter, and InfoSec checklist right inside the companion Markdown guide for Episode Three. Seal the glass booths at the database layer first, require two keys for bank changes, and you can build external corporate portals safely. See you in Blueprint Four!"
+        }
+      ]
+    }
+  ]
+}

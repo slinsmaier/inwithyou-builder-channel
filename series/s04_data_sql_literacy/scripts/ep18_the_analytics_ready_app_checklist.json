@@ -1,0 +1,230 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "18",
+  "slug": "the_analytics_ready_app_checklist",
+  "format": "core_course",
+  "phase": "Phase 4 · Governance, Metrics & Handoff",
+  "title": "Making Your Internal App Analytics-Ready From Day One",
+  "youtube_title": "S04 Ep 18: The Analytics-Ready Internal App Checklist (Series Finale)",
+  "mental_model": "Pre-Stamped Shipping Containers Ready for the National Archive",
+  "accent": "moss",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "Thirty days after launching a new procurement tracker, Finance asks to join it into the executive QBR warehouse. Because the builder included UTC timestamps, BIGINT cents, documented grain, and analytics_safe SQL views on Day One, Data Engineering connects it cleanly in twenty minutes instead of three weeks.",
+  "tags": [
+    "analytics ready app checklist",
+    "data modeling best practices non engineers",
+    "Postgres BI readiness",
+    "METRICS.md SCHEMA.md template",
+    "corporate data literacy finale",
+    "non technical builders",
+    "AI app data architecture",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 18",
+    "phase_tag": "SERIES FINALE · DATA",
+    "headline": "Analytics-Ready Day 1",
+    "graphic_kicker": "8-POINT CHECKLIST",
+    "graphic_big": "20m",
+    "graphic_sub": "PLUGS RIGHT INTO BI"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders design internal apps purely around screens, leaving messy grains, FLOAT dollars, missing `updated_at` columns, and scattered UI formulas that force a painful three-week schema rewrite the moment executives ask for QBR reporting.",
+    "production_fix": "Bake the 8-Point Analytics-Ready Checklist into every new app on Day One: clear single-row grain in `SCHEMA.md`, `BIGINT` cents + frozen prices, UTC `created_at`/`updated_at`/`archived_at`, explicit `METRICS.md`, named CTE SQL, `analytics_safe` non-PII views, read-only 5s role, and 4 automated quality checks.",
+    "prompt_to_probe_ai": "Audit our repository against the 8-Point Analytics-Ready Checklist: verify SCHEMA.md grain sentences, BIGINT cents and price snapshots, UTC created_at/updated_at/archived_at timestamps, METRICS.md definitions, named CTE views in analytics_safe, read-only 5s timeout role, and post-sync quality assertions.",
+    "arb_infosec_question": "If Finance and Data Engineering connect your internal tool to the corporate data warehouse next month, is your schema already clean, masked, timestamped, and grain-verified?",
+    "agent_rule": "Ship every internal app analytics-ready from Day One: single-sentence table grains, BIGINT cents with sale-time snapshots, UTC created_at/updated_at/archived_at columns, curated analytics_safe non-PII views, read-only 5s timeout roles, and automated data quality checks."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Connected to the Executive Warehouse in Twenty Minutes Flat",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Warehouse-Ready In 20m",
+        "stat": "20m",
+        "stat_label": "Day-30 BI Integration Time",
+        "sub": "ZERO SCHEMA REWRITES",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "upbeat, opening the Series 04 finale with a proud real-world win",
+          "trigger_word": "twenty",
+          "pause_after_ms": 400,
+          "text": "Welcome to Episode Eighteen, our finale for Data Modeling, SQL, and Analytics Literacy. Remember how every internal app turns into a VP reporting request at day thirty? Last quarter a Procurement builder handed her Postgres views to Data Engineering and they connected her tool to Snowflake in twenty minutes flat!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, sharing Data Engineering's exact reaction",
+          "trigger_word": "cleanest",
+          "pause_after_ms": 750,
+          "text": "The Staff Data Engineer literally messaged her manager saying it was the cleanest internal app schema he had seen all year. She is not a data engineer; she simply baked eight tiny habits in on Day One."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, uniting all eighteen episodes into one memorable toolkit",
+          "trigger_word": "container",
+          "pause_after_ms": 750,
+          "text": "When every shipping container leaves your app already stamped with exact grain, UTC clocks, and clean manifests, the National Archive snaps it straight onto the shelf with zero rework."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Part 1: Four Schema Habits Baked In Before Screen One",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Schema Habits",
+        "rungs": [
+          "1. 1-Sentence Grain",
+          "2. BIGINT + Snapshots",
+          "3. UTC + Soft Delete",
+          "4. Facts + Dim FKs"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp, checking off Points 1 through 4 cleanly",
+          "trigger_word": "schema",
+          "pause_after_ms": 750,
+          "text": "First half of the Day-One Checklist lives inside your Postgres schema. <short pause> Point one: write one exact Grain sentence per table in SCHEMA.md so parent totals never repeat on child rows. Point two: store every dollar in BIGINT cents and snapshot prices, taxes, and FX rates at sale time."
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic, completing Points 3 and 4",
+          "trigger_word": "soft",
+          "pause_after_ms": 400,
+          "text": "Point three: put UTC created_at, updated_at, and soft-delete archived_at columns on every core table so incremental warehouse syncs never miss a single edit or deletion. Point four: separate numeric Fact receipts from clean reference Dimension cards linked by foreign keys."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Part 2: Four Query, Safety & Governance Habits Before Launch",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Governance Habits",
+        "rungs": [
+          "5. CTE + Row Checks",
+          "6. 1 Shared Metric",
+          "7. Masked Safe Views",
+          "8. RO 5s + Alerts"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "authoritative, checking off Points 5 through 8",
+          "trigger_word": "governance",
+          "pause_after_ms": 750,
+          "text": "Second half covers reporting governance and safety. Point five: write analytical SQL as readable CTEs with LEFT JOINs and pre-rolled child tables. Wrap zero-blanks in COALESCE and assert row counts after every join. Point six: define every official KPI ONCE in METRICS.md and a shared SQL View with a named steward."
+        },
+        {
+          "speaker": "Sam",
+          "style": "finishing Points 7 and 8 strong",
+          "trigger_word": "masked",
+          "pause_after_ms": 400,
+          "text": "Point seven: put masked, non-PII allowlist views inside an analytics_safe schema with opaque IDs and zero free-text notes. Point eight: issue BI tools a dedicated read-only role with a five-second timeout. Show a Last Synced freshness badge and wire our four six-AM smoke detectors!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "How This Single Checklist Transforms Your Reputation With Execs",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Trusted Data Owner",
+        "bad_tag": "AD-HOC BUILDER",
+        "bad_text": "Charts Clash With CFO",
+        "bad_meta": "STALLS QBR ROOM",
+        "good_tag": "DATA-LITERATE",
+        "good_text": "Ties Out Penny-For-Penny",
+        "good_meta": "INSTANT CREDIBILITY",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, reflecting on the executive career impact",
+          "trigger_word": "credibility",
+          "pause_after_ms": 1100,
+          "text": "Watch what happens inside your next QBR when your internal tool's numbers tie out penny-for-penny with Finance, load in eight milliseconds, and plug straight into the corporate warehouse. <short pause> You stop being seen as someone tinkering with side prototypes and earn instant executive credibility as a true systems owner."
+        },
+        {
+          "speaker": "Sam",
+          "style": "proud, congratulating learners on mastering Series 04",
+          "trigger_word": "eighteen",
+          "pause_after_ms": 400,
+          "text": "Every single one of these eighteen lessons is bundled inside our free Series Four AGENTS.md pack and eighteen plain-English study guides linked right below."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Download All 18 Series 04 Data Guardrails Free",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Series Four Complete",
+        "stamp": "DATA FLUENT",
+        "tone": "pass",
+        "sub": "18 SQL & BI RULES READY",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "celebratory, encouraging immediate adoption",
+          "trigger_word": "drop",
+          "pause_after_ms": 400,
+          "text": "Drop our Series Four Data Literacy rules right beside your Architecture and InfoSec packs in your repo root so every AI coding agent follows them automatically from prompt one."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm encouragement",
+          "trigger_word": "confidence",
+          "pause_after_ms": 750,
+          "text": "You now read SQL with calm confidence and spot fan-out lies in seconds. Better yet, you build clean operational apps that make Data Engineering, Legal, and Finance smile every single quarter without painful database rewrites or executive surprises."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Day-One Analytics-Ready Audit Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Audit Data Readiness",
+        "slip_title": "8-POINT AUDIT",
+        "lines": [
+          "Check grain, BIGINT, UTC.",
+          "Audit CTE + safe Views.",
+          "Wire RO 5s + 4 alerts."
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive series close",
+          "trigger_word": "readiness",
+          "pause_after_ms": 1100,
+          "text": "Run this finale readiness prompt on every internal app before launch. <short pause> Audit our repository against the Eight-Point Analytics-Ready Checklist: grain sentences in SCHEMA.md, BIGINT cents and price snapshots, UTC timestamps with soft deletes, shared METRICS.md views, readable CTEs, masked analytics_safe views, a five-second read-only role, and four post-sync quality alerts."
+        },
+        {
+          "speaker": "Sam",
+          "style": "excited, bridging straight into Series 05 (Enterprise Integrations)",
+          "trigger_word": "salesforce",
+          "pause_after_ms": 400,
+          "text": "Series Four complete! Up next in Series Five, we enter the Armored Postal Network for Enterprise Integrations. Connect your internal apps cleanly to Salesforce, Workday, NetSuite, Slack, and Jira without rate-limit meltdowns or broken webhooks."
+        }
+      ]
+    }
+  ]
+}

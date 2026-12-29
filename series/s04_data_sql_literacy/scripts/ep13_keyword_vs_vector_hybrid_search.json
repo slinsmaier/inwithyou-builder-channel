@@ -1,0 +1,247 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "13",
+  "slug": "keyword_vs_vector_hybrid_search",
+  "format": "core_course",
+  "phase": "Phase 3 · Pipelines, Search & Modern AI Data",
+  "title": "Keyword Search vs. Vector Embeddings vs. Hybrid Search",
+  "youtube_title": "S04 Ep 13: Keyword vs Vector Embeddings vs Hybrid Search Explained",
+  "mental_model": "Exact Part-Number Index vs. Librarian Who Understands Meaning",
+  "accent": "teal",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "A field technician types exact part code 'VALVE-409B' into an AI-built vector-only knowledge base, and the bot ignores the exact manual page while returning five generic valve safety essays instead.",
+  "tags": [
+    "keyword vs vector search plain english",
+    "hybrid search RRF Postgres pgvector",
+    "why vector search fails SKU codes",
+    "BM25 full text search vs embeddings",
+    "enterprise RAG search accuracy",
+    "data literacy for non engineers",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 13",
+    "phase_tag": "PIPELINES & AI DATA",
+    "headline": "Use Hybrid Search",
+    "graphic_kicker": "KEYWORD + VECTOR",
+    "graphic_big": "HYBRID",
+    "graphic_sub": "EXACT CODES + MEANING"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders replace keyword search completely with pure vector embeddings, breaking lookups for exact invoice numbers, SKU codes, policy IDs, and employee names.",
+    "production_fix": "Use Hybrid Search inside single Postgres (`tsvector` full-text keyword search + `pgvector` semantic embeddings merged with Reciprocal Rank Fusion), always filtered by tenant/user ACLs BEFORE ranking.",
+    "prompt_to_probe_ai": "Implement Hybrid Search inside PostgreSQL combining full-text keyword matching (`tsvector` / BM25) with `pgvector` embeddings via Reciprocal Rank Fusion, enforcing user permission WHERE filters before scoring, and test both exact SKU codes and natural-language queries.",
+    "arb_infosec_question": "Does your search architecture handle exact identifiers like SKU codes and contract IDs cleanly without requiring a separate third-party vector database?",
+    "agent_rule": "Default to PostgreSQL Hybrid Search (full-text keyword + pgvector semantic search merged via RRF) with pre-search ACL filters instead of pure vector search or unnecessary standalone vector databases."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Vector Search Bar That Could Not Find 'VALVE-409B'",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Vectors Missed Exact Code",
+        "stat": "0 Hits",
+        "stat_label": "Pure Vector Search On Part SKU",
+        "sub": "RETURNED GENERIC ESSAYS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "amused, sharing a funny surprise every AI builder runs into",
+          "trigger_word": "valve",
+          "pause_after_ms": 400,
+          "text": "An Operations lead upgraded her team's internal equipment wiki to shiny new AI vector search. Ten minutes after launch, a field technician typed exact part code VALVE-409B into the search bar."
+        },
+        {
+          "speaker": "Sam",
+          "style": "puzzled, landing the failure",
+          "trigger_word": "manual",
+          "pause_after_ms": 750,
+          "text": "Instead of pulling up the exact manual page titled VALVE-409B, the AI search returned five vague general essays about hydraulic safety! How can a smart AI model miss an exact part number staring it in the face?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, painting our library mental model clearly",
+          "trigger_word": "librarian",
+          "pause_after_ms": 750,
+          "text": "Because pure vector search is like asking a thoughtful librarian who remembers broad themes instead of checking the exact printed index in the back of the book. Corporate apps need BOTH."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Keyword Search vs. Vector Embeddings in Plain English",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Exact vs. Meaning",
+        "left_tag": "KEYWORD (BM25)",
+        "left_text": "Exact SKUs · IDs · Names",
+        "wall_text": "PLUS",
+        "right_tag": "VECTOR EMBEDDING",
+        "right_text": "Synonyms · Fuzzy Intent",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crystal clear comparison anyone remembers forever",
+          "trigger_word": "exact",
+          "pause_after_ms": 750,
+          "text": "Keyword search, like Postgres full-text search or BM25, matches exact letters and numbers at lightning speed. <short pause> Type VALVE-409B, invoice 88421, or 'Section 4.2(b)', and keyword search nails page one every single time. Yet type 'broken pipe fix' when the manual says 'conduit repair', and pure keyword search finds zero hits."
+        },
+        {
+          "speaker": "Sam",
+          "style": "contrasting with vector embeddings smoothly",
+          "trigger_word": "meaning",
+          "pause_after_ms": 400,
+          "text": "Vector embeddings flip the superpower! An AI embedding model turns every paragraph into coordinates on a meaning map. 'Broken pipe fix' lands right beside 'conduit repair' even with zero shared words."
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing straight to the blind spot of vectors alone",
+          "trigger_word": "coordinates",
+          "pause_after_ms": 1100,
+          "text": "The catch? Random part codes like VALVE-409B and VALVE-409C carry zero everyday English meaning, so vector coordinates smear them together. Pure vector search regularly fails corporate IDs, error codes, legal clauses, and people's last names."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Hybrid Search: Merging Both Rankings With RRF",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Hybrid Search Wins",
+        "nodes": [
+          "User Query",
+          "Keyword + Vector",
+          "Merge Ranks (RRF)",
+          "Best Top 5"
+        ],
+        "highlight_index": 2,
+        "sub": "EXACT + SEMANTIC TOGETHER",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, asking how modern enterprise apps combine both cleanly",
+          "trigger_word": "combine",
+          "pause_after_ms": 400,
+          "text": "So how do real production search bars combine exact keyword precision with vector meaning without writing messy scoring weights?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining Reciprocal Rank Fusion cleanly in two sentences",
+          "trigger_word": "fusion",
+          "pause_after_ms": 750,
+          "text": "Run Hybrid Search! Send the user's query to BOTH keyword search and vector search at the same time, grabbing the top twenty results from each. Then merge both lists using a dead-simple formula called Reciprocal Rank Fusion, or RRF. Any document ranking high on either list floats straight to the top."
+        },
+        {
+          "speaker": "Sam",
+          "style": "enthusiastic, seeing how both users win",
+          "trigger_word": "wins",
+          "pause_after_ms": 400,
+          "text": "So the technician typing VALVE-409B hits page one instantly, while the new hire typing 'broken pipe' finds 'conduit repair' on the exact same search bar! Everybody wins."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Do You Need a Separate Vector Database? Almost Never.",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "One Postgres Fits",
+        "bad_tag": "EXTRA DB",
+        "bad_text": "Postgres + Vector",
+        "bad_meta": "SYNC BUGS",
+        "good_tag": "1 POSTGRES",
+        "good_text": "tsvector + pgvector",
+        "good_meta": "1 RLS WALL",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "challenging the shiny-tool hype",
+          "trigger_word": "standalone",
+          "pause_after_ms": 400,
+          "text": "Wait: every AI tutorial tells me to spin up a brand-new standalone vector database alongside Postgres. Should corporate builders actually do that?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "firm architectural simplicity",
+          "trigger_word": "pgvector",
+          "pause_after_ms": 750,
+          "text": "Up to millions of document chunks, keep everything inside ONE Postgres database using built-in tsvector for keyword search plus the pgvector extension for embeddings. Zero extra vendor contract, zero sync lag when a document gets deleted, and your Postgres Row-Level Security walls filter permissions BEFORE ranking automatically!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Always Test Your Search Bar With Two Golden Query Buckets",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Test Two Query Types",
+        "rungs": [
+          "1. Exact SKUs & IDs",
+          "2. Fuzzy Plain Goals",
+          "3. Zero Restricted Leaks",
+          "4. Top-3 Hit Rate"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "giving a quick eval test anyone can build in ten minutes",
+          "trigger_word": "twenty",
+          "pause_after_ms": 750,
+          "text": "Before launching any internal search or RAG tool, build a twenty-query golden test list split down the middle. Ten exact-match queries like SKU codes, vendor names, and invoice numbers. Ten fuzzy conceptual questions like 'how do I expense a client dinner in Berlin?' Verify top-three hit rate across BOTH buckets."
+        },
+        {
+          "speaker": "Sam",
+          "style": "nodding eagerly",
+          "trigger_word": "buckets",
+          "pause_after_ms": 400,
+          "text": "Testing both buckets catches broken pure-vector search in five seconds before a single field technician complains, giving your team rock-solid search accuracy from launch day."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Postgres Hybrid Search Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Wire Hybrid Search",
+        "slip_title": "HYBRID SEARCH PROMPT",
+        "lines": [
+          "Combine tsvector + pgvector.",
+          "Merge ranks via RRF.",
+          "Filter ACLs before ranking."
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "hybrid",
+          "pause_after_ms": 1100,
+          "text": "Use this prompt whenever adding search or RAG to a corporate app. <short pause> Build Hybrid Search inside single Postgres combining tsvector full-text search and pgvector embeddings merged with Reciprocal Rank Fusion. Enforce tenant and role ACL filters BEFORE ranking, and verify both exact SKU codes and plain-English queries pass."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 14",
+          "trigger_word": "pdfs",
+          "pause_after_ms": 400,
+          "text": "Exact part numbers plus human meaning in one clean Postgres vault. Next in Episode Fourteen, we show how to turn messy corporate PDFs, contracts, and emails into clean, structured SQL rows you can actually sum and query."
+        }
+      ]
+    }
+  ]
+}

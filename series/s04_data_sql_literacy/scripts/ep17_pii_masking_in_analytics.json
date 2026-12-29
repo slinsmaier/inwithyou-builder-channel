@@ -1,0 +1,240 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "17",
+  "slug": "pii_masking_in_analytics",
+  "format": "core_course",
+  "phase": "Phase 4 · Governance, Metrics & Handoff",
+  "title": "Masking PII When Exporting App Data to BI Tools",
+  "youtube_title": "S04 Ep 17: Masking PII Before Exporting App Data to BI & Analytics",
+  "mental_model": "Redacted Statistical Copy for the Reading Room",
+  "accent": "brick",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "An Operations team syncs its live customer app straight into Looker so analysts can plot regional trends, accidentally copying 40,000 customer home addresses, phone numbers, and personal emails into a BI tool open to 300 employees.",
+  "tags": [
+    "PII masking analytics BI",
+    "pseudonymization vs anonymization SQL",
+    "salted hash user_id analytics",
+    "GDPR safe BI exports",
+    "curated reporting views PII",
+    "data literacy for non engineers",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 17",
+    "phase_tag": "GOVERNANCE & HANDOFF",
+    "headline": "Mask PII For BI",
+    "graphic_kicker": "SAFE ANALYTICS VIEWS",
+    "graphic_big": "HASH ID",
+    "graphic_sub": "KEEP COHORTS · DROP NAMES"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders run `SELECT *` syncs copying entire operational user tables (emails, phones, home addresses, medical notes) straight into shared BI warehouses where hundreds of analysts can browse and download raw PII.",
+    "production_fix": "Sync strictly from curated non-PII reporting Views: drop direct identifiers (`name`, `email`, `phone`, `address`), replace raw user IDs with keyed/salted hashes or opaque UUIDs for cohort joins, and generalize sensitive fields (birth year instead of exact DOB; 3-digit zip instead of street).",
+    "prompt_to_probe_ai": "Create a dedicated `analytics_safe` Postgres schema containing curated Views that exclude all direct PII columns (email, name, phone, address, free-text notes), preserve opaque UUIDs for counting/cohort joins, and verify our BI read-only role can ONLY query `analytics_safe`.",
+    "arb_infosec_question": "When your app exports data to corporate BI or analytics tools, which exact columns leave the operational database, and how are personal identifiers stripped or masked?",
+    "agent_rule": "Never sync raw operational tables with `SELECT *` to BI tools; expose strictly allowlisted non-PII SQL Views in an `analytics_safe` schema using opaque IDs and generalized attributes."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The One 'SELECT *' Sync That Exposed 40,000 Home Addresses",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "BI Sync Leaked PII",
+        "stat": "40K",
+        "stat_label": "Personal Emails Copied To BI",
+        "sub": "300 STAFF COULD DOWNLOAD",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "cautioning, connecting Data Analytics straight back to InfoSec",
+          "trigger_word": "looker",
+          "pause_after_ms": 400,
+          "text": "Your internal customer app has tight SSO, RBAC, and Row-Level Security inside Postgres. Then Marketing asks to chart monthly signups by state in Looker. A builder hooks up Fivetran with default settings and syncs the entire users table."
+        },
+        {
+          "speaker": "Sam",
+          "style": "wincing at the sudden widening of blast radius",
+          "trigger_word": "addresses",
+          "pause_after_ms": 750,
+          "text": "Overnight, forty thousand customer names, phone numbers, and home addresses sit inside a company BI tool accessible to three hundred employees and summer interns! How do analysts chart trends without seeing personal identities?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, introducing the Redacted Reading Room copy",
+          "trigger_word": "redacted",
+          "pause_after_ms": 750,
+          "text": "Analysts counting orders by state almost NEVER need someone's home address or personal email. Always hand the National Archive reading room a cleanly redacted statistical copy, NEVER the raw vault ledger."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Four Simple PII Masking Moves Every Builder Should Know",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Masking Moves",
+        "rungs": [
+          "1. Drop Name & Email",
+          "2. Opaque Cohort IDs",
+          "3. State, Not Street",
+          "4. Skip Free-Text Notes"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, teaching three practical masking moves in plain English",
+          "trigger_word": "drop",
+          "pause_after_ms": 750,
+          "text": "Four effortless moves cover ninety-nine percent of corporate analytics exports. <short pause> Move one: Drop direct identifiers completely. Never include full name, personal email, phone number, street address, or SSN inside BI reporting views."
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking the key analyst question about unique customer counts",
+          "trigger_word": "opaque",
+          "pause_after_ms": 400,
+          "text": "Wait: if we drop customer names and emails, how can BI still count unique repeat buyers and build retention cohorts? That is Move two: Opaque IDs! Keep a random UUID or keyed hash like user_analytics_id so analysts join orders cleanly without knowing who the person is."
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding Moves three and four sharply",
+          "trigger_word": "generalize",
+          "pause_after_ms": 1100,
+          "text": "And Move three: Generalize quasi-identifiers. Export Country and State instead of street address, Birth Year instead of exact date of birth, and salary band instead of exact dollar pay. Plus Move four: NEVER sync messy free-text support notes into BI, because humans constantly paste phone numbers and credit cards into comment boxes!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Allowlist Views Beat Blocklist Syncs Every Single Time",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Allowlist Safe Columns",
+        "bad_tag": "BLOCKLIST",
+        "bad_text": "All Except SSN",
+        "bad_meta": "NEW PII LEAKS",
+        "good_tag": "ALLOWLIST",
+        "good_text": "6 Approved Cols",
+        "good_meta": "SAFE DEFAULT",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "firm security architecture rule",
+          "trigger_word": "allowlist",
+          "pause_after_ms": 750,
+          "text": "Never configure a BI connector using a blocklist like 'sync every column except SSN'. Three months later, someone adds a home_phone column to the users table and Fivetran happily copies it into Looker automatically! Always build an explicit Allowlist SQL View inside an analytics_safe schema naming ONLY the six approved columns."
+        },
+        {
+          "speaker": "Sam",
+          "style": "nodding firmly",
+          "trigger_word": "explicitly",
+          "pause_after_ms": 400,
+          "text": "With an Allowlist View, new sensitive columns added to production stay strictly locked out of BI until a human explicitly reviews and approves exposing them."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Pseudonymized vs. Truly Anonymous (GDPR Reality Check)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Hashed Still Counts",
+        "left_tag": "PSEUDONYMIZED",
+        "left_text": "Hashed ID · Re-Linkable",
+        "wall_text": "GDPR",
+        "right_tag": "ANONYMIZED",
+        "right_text": "Aggregated Rollups Only",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "checking a subtle privacy distinction from Series Three",
+          "trigger_word": "gdpr",
+          "pause_after_ms": 400,
+          "text": "Quick Privacy Officer check: if I replace user_email with a hashed analytics ID, does GDPR treat that table as fully anonymous now?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "sharp DPO clarity",
+          "trigger_word": "pseudonymization",
+          "pause_after_ms": 750,
+          "text": "Great catch! Replacing an email with a hashed ID is called Pseudonymization, NOT full Anonymization. Because your company still holds the lookup table connecting that ID back to a person, GDPR still governs it. True anonymization requires irreversible aggregated rollups like 'total weekly orders per state' with minimum group sizes above five people."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Keep Your Staging & Dev Databases 100% Free of Real PII Too",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Keep Prod Off Dev",
+        "nodes": [
+          "Prod PII Vault",
+          "Synthetic Seeds",
+          "Safe Staging DB",
+          "Zero Dev Leaks"
+        ],
+        "highlight_index": 1,
+        "sub": "FAKE DATA FOR TESTING",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "closing the #2 PII leak path inside corporate teams",
+          "trigger_word": "staging",
+          "pause_after_ms": 750,
+          "text": "One bonus habit InfoSec adores: NEVER dump a copy of live production customer tables into your staging database or laptop to debug a chart bug. Generate realistic synthetic seed data using libraries like Faker so zero real employee or customer PII ever leaves production."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling at how fast coding agents generate synthetic seeds",
+          "trigger_word": "synthetic",
+          "pause_after_ms": 400,
+          "text": "AI coding agents write a thousand realistic synthetic test rows in five seconds with zero privacy risk, instant repeatable local tests, and full InfoSec peace of mind!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Safe BI Export View Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Lock BI Views",
+        "slip_title": "MASKING PROMPT",
+        "lines": [
+          "Build analytics_safe Views.",
+          "Drop PII + free-text notes.",
+          "Keep opaque IDs + bands."
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "exposing",
+          "pause_after_ms": 1100,
+          "text": "Run this check before connecting any BI dashboard or warehouse sync to your app. <short pause> Create an analytics_safe Postgres schema exposing strictly allowlisted SQL Views with all direct PII and free-text notes stripped. Keep opaque UUIDs for cohort joins, generalize dates and locations, and restrict our BI role solely to that schema."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing the Series 04 finale",
+          "trigger_word": "finale",
+          "pause_after_ms": 400,
+          "text": "Clean analytics with zero privacy leaks across every dashboard. Next up is our Series Four finale, Episode Eighteen: the Day-One Analytics-Ready App Checklist that makes Data Engineering and Finance love every tool you ship."
+        }
+      ]
+    }
+  ]
+}

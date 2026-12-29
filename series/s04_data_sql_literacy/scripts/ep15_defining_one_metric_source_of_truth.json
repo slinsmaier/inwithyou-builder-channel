@@ -1,0 +1,247 @@
+{
+  "series_id": "s04",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "ep_num": "15",
+  "slug": "defining_one_metric_source_of_truth",
+  "format": "core_course",
+  "phase": "Phase 4 · Governance, Metrics & Handoff",
+  "title": "Semantic Layers & Defining One Metric Source of Truth",
+  "youtube_title": "S04 Ep 15: Semantic Layers & One Metric Source of Truth Explained",
+  "mental_model": "One Official Dictionary Shared by Every Tool in the Building",
+  "accent": "teal",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "After Finance, Sales, and Product each copy-paste slightly different 'Net Retention' SQL formulas into Looker, Tableau, and an internal React app, leadership spends three quarters arguing over three different churn rates before consolidating one governed metric layer.",
+  "tags": [
+    "semantic layer plain english",
+    "single source of truth metrics",
+    "dbt metrics LookML explained",
+    "stop metric drift dashboards",
+    "corporate data governance",
+    "data literacy for non engineers",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S04 · EP 15",
+    "phase_tag": "GOVERNANCE & HANDOFF",
+    "headline": "One Metric Truth",
+    "graphic_kicker": "SEMANTIC LAYER",
+    "graphic_big": "1 DEF",
+    "graphic_sub": "EVERY TOOL READS ONE FORMULA"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders copy-paste business formulas (like Net Revenue, Active User, or Gross Margin) into five different React components, Python endpoints, and BI charts so one policy tweak breaks four out of five screens.",
+    "production_fix": "Define each core business KPI ONCE in a shared SQL View or semantic layer (dbt/LookML/governed view) owned by a named business steward, and force every app screen, CSV export, and AI query to read that single definition.",
+    "prompt_to_probe_ai": "Consolidate all repeated KPI formulas across our frontend, backend, and exports into one governed Postgres SQL View (or semantic layer query) documented in METRICS.md with a named owner, so every screen and export returns identical numbers.",
+    "arb_infosec_question": "Where does the single authoritative formula for your core business KPIs live, and do your dashboard, API, and CSV export all pull from that exact same source?",
+    "agent_rule": "Never duplicate core business KPI formulas across multiple frontend components, API routes, or exports; centralize each official metric in one shared SQL View or semantic layer with a named business owner."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Three Dashboards, Three Different Net Retention Numbers",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Three Churn Formulas",
+        "stat": "3×",
+        "stat_label": "Copy-Pasted Formulas Out Of Sync",
+        "sub": "BOARD LOST TRUST FAST",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "opening Phase 4 with a painful executive governance story",
+          "trigger_word": "three",
+          "pause_after_ms": 400,
+          "text": "Welcome to Phase Four: Governance, Metrics, and Handoff. At one growing company, Finance computed Net Dollar Retention in Excel, Sales computed it in Tableau, and an internal AI app computed it inside a React page. All three showed different numbers!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "exasperated, asking how companies actually stop copy-paste metric drift",
+          "trigger_word": "updated",
+          "pause_after_ms": 750,
+          "text": "Whenever Finance updated how mid-quarter upgrades counted, only one of those three places got updated. How do mature organizations keep every dashboard, internal app, and AI bot speaking the exact same math?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, demystifying the Semantic Layer in one sentence",
+          "trigger_word": "dictionary",
+          "pause_after_ms": 750,
+          "text": "They put ONE official business dictionary in the middle and forbid individual screens from inventing their own formulas. In modern data teams, that shared dictionary is called a Semantic Layer."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "What a Semantic Layer Actually Is (Without Vendor Buzzwords)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Define Once, Read Anywhere",
+        "nodes": [
+          "Raw Tables",
+          "Semantic Layer",
+          "Apps + BI + AI",
+          "1 Exact Number"
+        ],
+        "highlight_index": 1,
+        "sub": "ONE GOVERNED FORMULA",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, stripping away all enterprise marketing fluff",
+          "trigger_word": "middle",
+          "pause_after_ms": 750,
+          "text": "A Semantic Layer sounds expensive and academic, yet the idea is dead simple. <short pause> It is a single version-controlled middle layer sitting above your database tables. It stores official business formulas in clean code: Net Revenue, Active Customer, and Gross Margin."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting to tools engineers name-drop constantly",
+          "trigger_word": "lookml",
+          "pause_after_ms": 400,
+          "text": "Oh! So when Data Engineering mentions dbt Semantic Layer, LookML, Cube, or Power BI Semantic Models, they just mean that shared dictionary!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting the magic payoff when definitions evolve",
+          "trigger_word": "everywhere",
+          "pause_after_ms": 1100,
+          "text": "Exactly! When Finance decides to exclude free sandbox trials from Active Customers, you edit ONE line inside the Semantic Layer. Instantly Tableau, Excel exports, your internal React app, and your AI chat assistant all update in lockstep everywhere."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Lightweight Version Inside Your Own Internal App",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Centralize Metric Logic",
+        "bad_tag": "SCATTERED",
+        "bad_text": "Math In 6 Files",
+        "bad_meta": "DRIFTS FAST",
+        "good_tag": "1 VIEW",
+        "good_text": "Shared SQL View",
+        "good_meta": "ZERO DRIFT",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, asking how a solo builder applies this without buying new software",
+          "trigger_word": "solo",
+          "pause_after_ms": 400,
+          "text": "Wait: if I am a solo Operations builder shipping one Postgres app for my department, I do not need a giant enterprise semantic platform on day one, right?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the exact zero-cost builder pattern",
+          "trigger_word": "views",
+          "pause_after_ms": 750,
+          "text": "Never buy heavy tools early! Inside your own Postgres app, your Semantic Layer is simply a folder of clean, named SQL Views, like v_monthly_net_spend. Your dashboard page, weekly PDF report, CSV export, and API endpoint ALL query v_monthly_net_spend instead of recalculating totals inside React or Python."
+        },
+        {
+          "speaker": "Sam",
+          "style": "appreciating how clean maintenance gets",
+          "trigger_word": "places",
+          "pause_after_ms": 400,
+          "text": "Update one SQL View file, run one automated test, and all four places match penny-for-penny forever."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Why Every Official Metric Needs One Named Human Steward",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Assign One Steward",
+        "left_tag": "UNOWNED KPI",
+        "left_text": "Everyone Tweaks SQL",
+        "wall_text": "OWNER",
+        "right_tag": "GOVERNED KPI",
+        "right_text": "1 Steward Signs Off",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "highlighting the human side of data governance",
+          "trigger_word": "steward",
+          "pause_after_ms": 750,
+          "text": "Code alone cannot stop metric fights if nobody owns the business definition. Put ONE named human steward beside every core KPI in METRICS.md. Finance owns Revenue and Margin. Sales Ops owns Pipeline Coverage. People Ops owns Active Headcount."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, appreciating how fast debates end with a named owner",
+          "trigger_word": "badge",
+          "pause_after_ms": 400,
+          "text": "And mark approved metrics with a green Certified badge in your UI so executives instantly tell the difference between an official Finance metric and an exploratory team chart! Everyone knows which numbers belong in board decks."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Why Semantic Layers Unlock Accurate AI Chat-With-Data",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Why AI Needs Semantics",
+        "rungs": [
+          "Raw Tables: AI Guesses",
+          "Semantic Layer: Approved",
+          "AI Calls Metric View",
+          "Zero Fake Revenue"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "connecting straight to modern corporate AI assistants",
+          "trigger_word": "assistants",
+          "pause_after_ms": 400,
+          "text": "Wait: this also explains why raw text-to-SQL AI assistants hallucinate revenue numbers, right? Without a semantic layer, the LLM has to guess which status codes count as cancelled!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "emphatic agreement",
+          "trigger_word": "governed",
+          "pause_after_ms": 750,
+          "text": "Spot on! Point your AI assistant strictly at your governed Semantic Layer or SQL Views instead of thirty messy raw tables. Accuracy jumps from fifty percent straight past ninety-five percent overnight. Executives finally get consistent answers whether they ask Slack, Looker, your internal app, or a quarterly board summary. One shared dictionary beats endless corporate metric arguments forever."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Single-Source Metric Consolidation Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Centralize Every KPI",
+        "slip_title": "METRIC LAYER PROMPT",
+        "lines": [
+          "Move KPI math into 1 View.",
+          "Remove React/API duplicates.",
+          "Name steward in METRICS.md."
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "consolidate",
+          "pause_after_ms": 1100,
+          "text": "Run this cleanup pass before sharing your internal app across departments. <short pause> Consolidate every repeated KPI calculation across our UI, API routes, and CSV exports into one governed Postgres SQL View. Document each official metric and its named business steward in METRICS.md."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 16",
+          "trigger_word": "alerts",
+          "pause_after_ms": 400,
+          "text": "One official dictionary shared by humans, charts, and AI across the entire company. Next in Episode Sixteen, we build Data Quality Contracts and automated freshness alerts so YOU know a pipeline broke at six AM before the CEO opens the dashboard at nine."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "series_id": "s05",
+  "series_title": "Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue",
+  "ep_num": "02",
+  "slug": "rest_graphql_and_soap_plain_english",
+  "format": "core_course",
+  "phase": "Phase 1 · Postal Protocols & Auth Contracts",
+  "title": "REST, GraphQL, SOAP & Bulk APIs in Plain English",
+  "youtube_title": "S05 Ep 02: REST, GraphQL, SOAP & Bulk APIs Explained in Plain English for Builders",
+  "mental_model": "Standard Mail, Custom Packing Lists, Registered Seals & Freight Trucks",
+  "accent": "teal",
+  "estimated_duration_sec": 300,
+  "corporate_hook": "A RevOps builder connects an AI script to Salesforce's single-record REST API to refresh 80,000 customer accounts overnight, burning the company's entire daily API quota by 3 AM and locking every other sales tool out of Salesforce until noon.",
+  "tags": [
+    "REST vs GraphQL vs SOAP",
+    "Salesforce Bulk API explained",
+    "enterprise API styles plain english",
+    "API quota exhaustion fix",
+    "SAP NetSuite Workday SOAP XML",
+    "non technical builders APIs",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S05 · EP 02",
+    "phase_tag": "ENTERPRISE INTEGRATIONS",
+    "headline": "Pick The Right API",
+    "graphic_kicker": "4 ENTERPRISE STYLES",
+    "graphic_big": "BULK API",
+    "graphic_sub": "DON'T BURN DAILY QUOTA"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "AI coding tools default to single-record REST loops for every integration task, burning 80,000 individual API calls for a batch sync instead of using the vendor's Bulk API.",
+    "production_fix": "Match the API style to the job: use REST for single real-time actions, GraphQL when modern vendors support tailored multi-object reads, SOAP XML strictly when legacy ERPs require it, and Bulk/Batch APIs whenever syncing >1,000 records.",
+    "prompt_to_probe_ai": "Before writing sync code against Salesforce, Workday, or NetSuite, check which official API matches our record volume: REST for real-time single records, GraphQL for selective nested reads, SOAP if required by legacy endpoints, or Bulk/Batch API for >1,000-row syncs, and calculate our daily vendor API quota consumption.",
+    "arb_infosec_question": "How many vendor API calls per day will this integration consume against our shared corporate Salesforce or ERP quota, and why did you choose this API style?",
+    "agent_rule": "Never sync >1,000 enterprise records via single-record REST loops; check vendor daily API quotas first and use Bulk/Batch endpoints for high-volume backfills and nightly syncs."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "How One Overnight Sync Locked The Whole Sales Org Out Of Salesforce",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Daily Quota Burned",
+        "stat": "80,000",
+        "stat_label": "Single REST Calls Sent By One Loop",
+        "sub": "SHARED CRM QUOTA HIT ZERO",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "setting up a painful real-world mistake builders trigger constantly",
+          "trigger_word": "quota",
+          "pause_after_ms": 400,
+          "text": "Imagine walking into work at nine AM and discovering Slack, Marketo, and your billing app ALL stopped syncing with Salesforce! Why? Because overnight, a builder's AI script refreshed eighty thousand customer accounts using eighty thousand separate single-record REST calls. Burning the entire company's shared daily Salesforce API quota before sunrise!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm, introducing our four-tier Armored Postal service analogy",
+          "trigger_word": "postcards",
+          "pause_after_ms": 750,
+          "text": "That builder tried to move an entire warehouse across town by mailing eighty thousand individual postcards! <short pause> Inside real enterprises, software vendors speak four distinct postal formats: REST, GraphQL, SOAP, and Bulk APIs. Knowing which vehicle to pick takes three minutes and saves you from breaking company quotas."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "REST & GraphQL: Standard Envelopes vs. Custom Packing Lists",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "REST vs. GraphQL",
+        "left_tag": "REST JSON",
+        "left_text": "Fixed Menu · 1 URL Per Noun",
+        "wall_text": "VS",
+        "right_tag": "GRAPHQL",
+        "right_text": "Exact Fields · 1 Request",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crystal-clear explanation of REST in plain English",
+          "trigger_word": "fixed",
+          "pause_after_ms": 750,
+          "text": "First up: REST, the everyday standard mail of the modern web used by Stripe, Slack, Jira, and most new SaaS apps. Each noun has a clean URL like slash invoices slash 42, and it hands back a fixed JSON box containing every field on that invoice. Simple, cacheable, and easy to debug."
+        },
+        {
+          "speaker": "Sam",
+          "style": "contrasting GraphQL cleanly using GitHub, Shopify, and Linear examples",
+          "trigger_word": "second",
+          "pause_after_ms": 400,
+          "text": "Second: GraphQL, used by modern APIs like Shopify, GitHub, and Linear. Instead of calling three separate REST URLs and getting back ninety fields you ignore, GraphQL hands the clerk a custom packing list. 'Give me ONLY the customer name, their last three orders. And total spend in ONE single round trip.'"
+        },
+        {
+          "speaker": "Clara",
+          "style": "keeping GraphQL practical without hype",
+          "trigger_word": "great",
+          "pause_after_ms": 750,
+          "text": "Great for selective nested reads when the vendor already offers GraphQL cleanly, yet never feel pressured to invent your own GraphQL server for a simple internal app. Plain REST covers ninety percent of internal APIs."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "SOAP XML & Bulk Freight Trucks: Talking To Legacy ERPs",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "SOAP & Bulk Freight",
+        "left_tag": "SOAP XML",
+        "left_text": "Workday · SAP · Strict Envelopes",
+        "wall_text": "+",
+        "right_tag": "BULK API",
+        "right_text": "1 CSV Upload · 80K Rows",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "demystifying the intimidating acronym SOAP builders encounter in Workday and SAP",
+          "trigger_word": "soap",
+          "pause_after_ms": 400,
+          "text": "Third: SOAP! The moment a builder tries to integrate with Workday, SAP, or older NetSuite endpoints, the docs mention SOAP and WSDL XML files and everyone panics. What is SOAP in plain English?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm and practical, taking all fear out of SOAP",
+          "trigger_word": "registered",
+          "pause_after_ms": 750,
+          "text": "SOAP is just older registered mail wrapped in verbose XML envelopes instead of tidy JSON, with a rigid printed rulebook called a WSDL listing every legal field. Nobody picks SOAP for brand-new tools, yet enterprise HR and finance giants still run reliably on it. When a vendor only offers SOAP, use an official SDK or approved connector rather than hand-crafting XML strings."
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering the star hero of high-volume corporate syncs: Bulk APIs",
+          "trigger_word": "freight",
+          "pause_after_ms": 1100,
+          "text": "Fourth, and most important for preventing our Salesforce outage: Bulk or Batch APIs! <short pause> Think of a Bulk API as an eighteen-wheel freight truck. Instead of eighty thousand separate REST postcards burning eighty thousand quota points. You pack all eighty thousand rows into ONE compressed CSV batch job, submit it in ONE API call. And poll until the warehouse finishes unloading!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Quota-Safe Selection",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Postcards vs. Freight",
+        "bad_tag": "REST FOR-LOOP",
+        "bad_text": "80,000 Calls",
+        "bad_meta": "QUOTA DEAD",
+        "good_tag": "BULK JOB API",
+        "good_text": "1 Batch Upload",
+        "good_meta": "99.9% SAVED",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "pointing out why AI tools always fall into the REST loop trap",
+          "trigger_word": "coding",
+          "pause_after_ms": 400,
+          "text": "Why do AI coding agents almost always generate single-record REST loops? Because quickstart tutorials only show how to update ONE record! Give us a crisp row-count rule of thumb."
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving an easy unforgettable numeric rule",
+          "trigger_word": "thousand",
+          "pause_after_ms": 750,
+          "text": "Under one hundred real-time records: single REST or GraphQL is clean and fast. Between one hundred and one thousand: use a vendor's composite or batch endpoint packing twenty to two hundred records per call. Above one thousand records or any nightly backfill: ALWAYS use the Bulk API!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking one real-world gotcha with Bulk API jobs",
+          "trigger_word": "smart",
+          "pause_after_ms": 400,
+          "text": "One smart detail about Bulk APIs: a freight truck can still have three bad boxes inside! Always inspect the Bulk job's failed-rows CSV output when the job completes, route just those three bad rows to your dead-letter alert. And never blindly assume 200 OK on submission meant every single row succeeded."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Check The Vendor Quota Dashboard First",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Match Vehicle To Load",
+        "stamp": "CHECK QUOTA",
+        "sub": "REAL-TIME REST · HEAVY BULK",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "locking in the pre-build habit",
+          "trigger_word": "shared",
+          "pause_after_ms": 400,
+          "text": "Before syncing any enterprise CRM or ERP, ask the platform admin one question: 'What is our shared daily API limit, and what percentage are we using today?' That two-minute Slack check prevents burning down Sales Ops overnight."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp transition to Episode Three on auth and service accounts",
+          "trigger_word": "accounts",
+          "pause_after_ms": 750,
+          "text": "Now that you know which postal truck to load, who signs the delivery badge? Next in Episode Three: API Keys, OAuth Apps, and Dedicated Service Accounts!"
+        }
+      ]
+    }
+  ]
+}

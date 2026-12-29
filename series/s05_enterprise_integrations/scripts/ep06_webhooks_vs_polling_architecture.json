@@ -1,0 +1,210 @@
+{
+  "series_id": "s05",
+  "series_title": "Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue",
+  "ep_num": "06",
+  "slug": "webhooks_vs_polling_architecture",
+  "format": "core_course",
+  "phase": "Phase 1 · Postal Protocols & Auth Contracts",
+  "title": "Webhooks vs. Polling: Choosing Push, Pull, Or Both",
+  "youtube_title": "S05 Ep 06: Webhooks vs. Polling (Why Financial Systems Always Pair Real-Time Push With Nightly Pull)",
+  "mental_model": "Checking The Mailbox Every Minute vs. A Smart Doorbell Plus Nightly Audit",
+  "accent": "teal",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A team relies 100% on Stripe webhooks to unlock enterprise subscriptions, then suffers a 12-minute deploy outage where 19 payment webhooks time out and fail permanently, leaving paying customers locked out until Support notices.",
+  "tags": [
+    "webhooks vs polling architecture",
+    "webhook missed events reconciliation",
+    "hybrid webhook plus nightly poll",
+    "Stripe webhook reliability pattern",
+    "enterprise integration patterns",
+    "non technical builders APIs",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S05 · EP 06",
+    "phase_tag": "ENTERPRISE INTEGRATIONS",
+    "headline": "Push Plus Nightly Pull",
+    "graphic_kicker": "ZERO MISSED EVENTS",
+    "graphic_big": "HYBRID",
+    "graphic_sub": "DOORBELL + AUDIT SWEEP"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders either hammer vendor APIs every 15 seconds with wasteful polling loops OR trust webhooks alone assuming 100% of push notifications will arrive forever with zero outages.",
+    "production_fix": "Use real-time webhooks for low-latency UX AND pair every mission-critical webhook pipeline with a scheduled reconciliation poll (hourly or nightly) over the vendor's cursor API to self-heal any dropped events.",
+    "prompt_to_probe_ai": "Review our event sync design between our app and Stripe/Salesforce: confirm fast events arrive via signature-verified webhooks with immediate 200 ACK onto a queue, AND add a scheduled reconciliation sweep job querying recent updated records so any missed webhook heals automatically.",
+    "arb_infosec_question": "If our webhook endpoint goes offline during a deploy or network blip and the vendor gives up retrying, how does our system discover and heal missed billing or CRM events?",
+    "agent_rule": "Never rely solely on webhooks for financial or compliance state changes; pair instant signature-verified webhooks with a scheduled incremental reconciliation sweep so dropped push events always self-heal."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 12-Minute Deploy Outage That Locked Out 19 Paying Customers",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Dropped Push Events",
+        "stat": "19 Paid",
+        "stat_label": "Customers Locked Out After Missed Webhooks",
+        "sub": "WEBHOOKS ARE NOT INFALLIBLE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "setting up the classic webhook-vs-polling debate with a sharp failure story",
+          "trigger_word": "developer",
+          "pause_after_ms": 400,
+          "text": "Every developer tells you: 'Never poll an API every thirty seconds like a kid asking Are we there yet? Use webhooks!' So our team wired Stripe payment webhooks to unlock enterprise seats instantly. Then last month a bad firewall rule blocked our webhook URL for twelve minutes, nineteen webhook pushes failed. And nineteen paying enterprise customers stayed locked out until they emailed our CEO!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp, framing our Mailbox vs. Doorbell physical mental model",
+          "trigger_word": "mailbox",
+          "pause_after_ms": 750,
+          "text": "Here is the secret seasoned integration architects know: polling and webhooks are NOT bitter enemies. Polling is walking to the mailbox every few minutes to check for letters. Webhooks are a smart doorbell ringing the instant a courier arrives. <short pause> In real corporate finance and ops, you often want BOTH."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "When Pure Polling Wins vs. When Push Webhooks Win",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Pull vs. Push",
+        "left_tag": "POLLING (PULL)",
+        "left_text": "Simple · Firewall-Safe · Batch",
+        "wall_text": "VS",
+        "right_tag": "WEBHOOKS (PUSH)",
+        "right_text": "Instant · Low Quota · Live UX",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "mapping out clear situations where simple scheduled polling beats webhooks",
+          "trigger_word": "plain",
+          "pause_after_ms": 400,
+          "text": "Wait: when is plain scheduled polling actually the BETTER choice?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving three crystal-clear scenarios where polling shines",
+          "trigger_word": "three",
+          "pause_after_ms": 750,
+          "text": "Polling wins cleanly in three corporate cases. First: when the vendor is a legacy ERP or internal warehouse that does NOT even offer webhooks. Second: when your internal app sits strictly behind a private corporate VPN where outside vendors cannot send inbound HTTP requests through the firewall. Third: when syncing nightly reporting tables where fifteen-minute or daily freshness is totally fine."
+        },
+        {
+          "speaker": "Sam",
+          "style": "contrasting where instant push webhooks clearly shine",
+          "trigger_word": "meanwhile",
+          "pause_after_ms": 400,
+          "text": "Meanwhile, webhooks shine whenever a human is waiting on screen right now, like unlocking paid seats after Stripe checkout, receiving a DocuSign contract signature. Or posting an urgent Slack escalation in two seconds without burning ten thousand empty 'anything new?' poll requests all day!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Enterprise Gold Standard: Instant Webhooks + Reconciliation Sweep",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "The Hybrid Pattern",
+        "nodes": [
+          "Fast Webhook",
+          "Verify + Queue",
+          "Hourly Sweep",
+          "Zero Drift"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering the gold-standard architecture pattern for mission-critical systems",
+          "trigger_word": "hybrid",
+          "pause_after_ms": 1100,
+          "text": "Now combine them into the Enterprise Hybrid Pattern for anything touching money, access, or customer contracts! <short pause> First, receive instant push webhooks for crisp two-second user experience: verify the HMAC signature, drop the event ID into your idempotent queue. And return HTTP 200 in under one hundred milliseconds."
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining how the scheduled sweep acts as an automatic self-healing safety net",
+          "trigger_word": "sweep",
+          "pause_after_ms": 400,
+          "text": "Second, run a tiny scheduled reconciliation sweep every hour or every night using the cursor watermark pattern from Episode Five! It asks Stripe or Salesforce: 'Give me every payment or contract updated in the last twenty-four hours.' Any event our webhook already processed gets skipped cleanly via UPSERT; any dropped webhook from a firewall blip heals itself automatically!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting how little extra code that safety net takes",
+          "trigger_word": "lines",
+          "pause_after_ms": 750,
+          "text": "And because both the webhook worker AND the reconciliation sweep call the EXACT same idempotent handle_payment_event function. Adding self-healing reconciliation takes thirty lines of code and turns flaky push events into bank-grade reliability."
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking the webhook response speed rule so Stripe never marks the endpoint down",
+          "trigger_word": "watch",
+          "pause_after_ms": 400,
+          "text": "Watch one classic webhook mistake that causes outages: doing slow PDF work or ERP calls BEFORE returning HTTP 200 to Stripe! Most webhook senders time out after five to ten seconds and treat a slow reply as a failed delivery. Always verify signature, drop the payload in your queue, and return 200 in under one hundred milliseconds!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Self-Healing Event Architecture",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Push vs. Hybrid",
+        "bad_tag": "PUSH ONLY",
+        "bad_text": "12m Blip · 19 Lost",
+        "bad_meta": "MANUAL FIX",
+        "good_tag": "HYBRID",
+        "good_text": "2s Push + Poll",
+        "good_meta": "AUTO HEAL",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "noting one more bonus win for on-call engineering teams",
+          "trigger_word": "sleeps",
+          "pause_after_ms": 400,
+          "text": "Think about what that does for on-call peace of mind. Even if a vendor has an outage and drops webhooks for forty minutes, your hourly cursor sweep catches every missed order while Ops sleeps!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding one simple metric alert on reconciliation heals",
+          "trigger_word": "better",
+          "pause_after_ms": 750,
+          "text": "Even better: log a warning metric whenever the reconciliation sweep heals more than zero rows. If that count suddenly jumps from zero to nineteen, you immediately discover your webhook endpoint is silently misconfigured!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Your Push vs. Pull Decision Rule",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Never Trust Push Alone",
+        "stamp": "PUSH + SWEEP",
+        "sub": "2S UX · HOURLY SAFETY NET",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Phase One of Series Five cleanly",
+          "trigger_word": "rule",
+          "pause_after_ms": 400,
+          "text": "Simple decision rule: batch or behind-VPN syncs use cursor polling; real-time user or billing triggers use signature-verified webhooks paired with a reconciliation sweep."
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Phase Two of Series Five coming next",
+          "trigger_word": "phase",
+          "pause_after_ms": 750,
+          "text": "That wraps Phase One of Enterprise Integrations! Next up in Phase Two, Episode Seven: hardening webhook signatures, timestamp windows, and replay defense step by step!"
+        }
+      ]
+    }
+  ]
+}
