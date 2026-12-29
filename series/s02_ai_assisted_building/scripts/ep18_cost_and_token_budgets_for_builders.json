@@ -1,0 +1,274 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "18",
+  "slug": "cost_and_token_budgets_for_builders",
+  "format": "core_course",
+  "phase": "Phase 4 · From Prototype to Corporate Production",
+  "title": "Controlling Token Burn & Model Tier Selection",
+  "youtube_title": "S02 Ep 18: Control AI Token Burn & Pick Model Tiers | AI Building",
+  "mental_model": "Master Carpenter vs. Apprentice Rates",
+  "accent": "ochre",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Strategy team burns through their entire monthly corporate AI coding quota in four days because every builder left their tool pinned to the most expensive deep-reasoning model inside 80-turn marathon chats packed with giant CSV files.",
+  "tags": [
+    "AI token cost control",
+    "LLM model routing",
+    "FinOps for AI coding",
+    "Cursor Claude Code costs",
+    "context window token burn",
+    "non technical builders",
+    "enterprise AI budgeting",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 18",
+    "phase_tag": "PROTOTYPE TO PRODUCTION",
+    "headline": "Cut Token Burn",
+    "graphic_kicker": "SMART MODEL TIERS",
+    "graphic_big": "5×",
+    "graphic_sub": "LOWER COST · SAME QUALITY"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders run top-tier reasoning models on trivial copy tweaks inside massive un-reset threads and attach entire megabyte CSV logs, multiplying token costs five to ten times with zero quality gain.",
+    "production_fix": "Match model tier to task complexity (frontier reasoning for specs, schemas, and hard bugs; fast mid-tier models for scoped slice edits and docs), reset threads per slice, and set hard monthly spend alerts.",
+    "prompt_to_probe_ai": "Estimate the token and runtime cost impact of our app's AI calls at 1,000 users per month, propose a fast-vs-frontier model routing tier, and add hard per-user daily rate and token caps.",
+    "arb_infosec_question": "What hard token limits, model-tier routing rules, and billing alerts prevent a runaway agent loop from generating an unexpected cloud invoice?",
+    "agent_rule": "Route complex planning and security reviews to frontier models, route routine boilerplate and formatting to fast models, keep threads short, and enforce per-user token/rate caps in every AI-powered app."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Four-Day Quota Wipeout",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Monthly Quota Gone Fast",
+        "stat": "4 DAYS",
+        "stat_label": "30-Day AI Budget Burned",
+        "sub": "80-TURN CHATS + GIANT LOGS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wry, sharing a real FinOps headache hitting enterprise teams",
+          "trigger_word": "quota",
+          "pause_after_ms": 400,
+          "text": "Last month a ten-person Strategy team got corporate licenses for AI coding agents with a generous monthly token budget. By Thursday of week one, their entire thirty-day quota hit zero."
+        },
+        {
+          "speaker": "Sam",
+          "style": "surprised, asking how ten normal builders burned through it so fast",
+          "trigger_word": "button",
+          "pause_after_ms": 750,
+          "text": "They were not training custom AI models. They were changing button colors and tweaking CSV headers. How do small everyday edits quietly rack up massive token bills?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, explaining the two silent multipliers",
+          "trigger_word": "hidden",
+          "pause_after_ms": 750,
+          "text": "Two hidden multipliers explain ninety percent of runaway bills. First, every single turn re-reads the entire conversation from message one, so turn sixty costs thirty times more than turn two. Second, paying top-tier reasoning rates for trivial formatting."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Master Carpenter vs. Apprentice Rates",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Match Crew to Task",
+        "left_tag": "FRONTIER TIER",
+        "left_text": "Specs · Schema · Security",
+        "wall_text": "SMART ROUTING",
+        "right_tag": "FAST TIER",
+        "right_text": "Scoped Edits · Docs · UI",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the jobsite billing picture",
+          "trigger_word": "architect",
+          "pause_after_ms": 750,
+          "text": "Picture billing rates on our construction site. <short pause> You hire the structural architect at four hundred dollars an hour to design load-bearing steel beams and review safety permits. You do not pay that same architect four hundred dollars an hour to sweep sawdust."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting cleanly to AI model tiers",
+          "trigger_word": "frontier",
+          "pause_after_ms": 400,
+          "text": "So use frontier reasoning models for the hard thinking, like critiquing SPEC.md, designing Postgres tables, untangling tricky bugs, and running hostile security red-teams."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, completing the split",
+          "trigger_word": "fast",
+          "pause_after_ms": 1100,
+          "text": "And switch to a fast, lean model for well-scoped slice edits, writing study docs, tweaking CSS spacing, or generating synthetic seed scripts. You get five times the mileage for the exact same output quality."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Three Hidden Token Leaks",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Three Hidden Token Leaks",
+        "rungs": [
+          "1. Giant 60-Turn Threads",
+          "2. Pasting Full Log Dumps",
+          "3. Retrying Unclear Prompts"
+        ],
+        "highlight_index": 0,
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, zooming in on daily habits",
+          "trigger_word": "beyond",
+          "pause_after_ms": 400,
+          "text": "Beyond model choice, what are the three everyday habits that silently bleed tokens?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "clear, ticking off all three leaks",
+          "trigger_word": "dumps",
+          "pause_after_ms": 750,
+          "text": "Leak one: marathon chats where every minor tweak resends forty pages of dead history. Leak two: pasting massive log dumps or megabyte CSV files instead of the relevant twenty lines. Leak three: vague prompts that force five rounds of rework."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting back to Episodes 02 and 03",
+          "trigger_word": "reset",
+          "pause_after_ms": 400,
+          "text": "Which means our crisp SPEC.md plus fresh-thread reset habit does double duty: better code quality AND a seventy percent smaller token footprint."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Controlling Runtime AI Costs Inside Apps You Build",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Cap App AI Spend",
+        "bad_tag": "UNBOUNDED",
+        "bad_text": "No Loop Cap",
+        "bad_meta": "$14K BILL",
+        "good_tag": "GOVERNED",
+        "good_text": "Step + Daily Cap",
+        "good_meta": "FINOPS OK",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "authoritative, pivoting to production apps that call LLMs",
+          "trigger_word": "weekend",
+          "pause_after_ms": 750,
+          "text": "Now flip the lens to internal apps you build that call an LLM API under the hood. Without hard guardrails, one stuck retry loop over a holiday weekend can quietly rack up a fourteen-thousand-dollar cloud bill."
+        },
+        {
+          "speaker": "Sam",
+          "style": "eager for the exact FinOps safety locks",
+          "trigger_word": "locks",
+          "pause_after_ms": 400,
+          "text": "What three FinOps locks keep every internal AI app safe from surprise bills?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, naming the three non-negotiable caps",
+          "trigger_word": "alerts",
+          "pause_after_ms": 750,
+          "text": "Lock one: a hard max-steps and max-tokens ceiling on every single AI request. Lock two: per-user daily request limits tied to SSO identity. Lock three: automated billing alerts at fifty percent and eighty percent of monthly budget."
+        },
+        {
+          "speaker": "Sam",
+          "style": "practical, mentioning prompt caching",
+          "trigger_word": "caching",
+          "pause_after_ms": 400,
+          "text": "Some apps send the same long policy manual on every call. Ask your agent to wire prompt caching so you stop paying full price to re-read static text."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, confirming the savings",
+          "trigger_word": "percent",
+          "pause_after_ms": 750,
+          "text": "Prompt caching alone cuts repetitive enterprise RAG bills by fifty to eighty percent while cutting response latency in half."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The Simple Unit-Economics Check",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Do the Back-of-Napkin Math",
+        "nodes": [
+          "Cost Per Run",
+          "× Daily Runs",
+          "× Users",
+          "Monthly Cap"
+        ],
+        "highlight_index": 3,
+        "sub": "30-SECOND FINOPS DEFENSE",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "smiling, sharing how finance executives react to simple math",
+          "trigger_word": "napkin",
+          "pause_after_ms": 400,
+          "text": "Finance directors love builders who do thirty seconds of napkin math before launch. Two cents per contract review, twenty daily runs, and fifty reps equals six hundred dollars monthly. Cap it cleanly at one thousand."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, reinforcing executive polish",
+          "trigger_word": "greenlight",
+          "pause_after_ms": 750,
+          "text": "Walking into FinOps with clear unit math and hard daily caps turns a scary open-ended AI budget into an instant greenlight."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, adding one quick monitoring note",
+          "trigger_word": "dashboard",
+          "pause_after_ms": 750,
+          "text": "Log token counts per route inside your weekly ops dashboard so you spot expensive prompts before the monthly cloud invoice lands."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your FinOps Budget-Check Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Price Every AI Feature",
+        "slip_title": "FINOPS PROMPT",
+        "lines": [
+          "Price at 1K users.",
+          "Fast vs frontier tiers.",
+          "Add daily token caps."
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "estimate",
+          "pause_after_ms": 1100,
+          "text": "Run this prompt before launching any AI-powered workflow. <short pause> Estimate our monthly LLM token cost at one thousand corporate users. Recommend which steps can run on a fast lower-cost model, and enforce hard per-user daily token and step caps."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 19",
+          "trigger_word": "builds",
+          "pause_after_ms": 400,
+          "text": "Lean builds, zero surprise invoices. Next in Episode Nineteen, we cover the art of handing a successful AI-built app over to core engineering cleanly without burning bridges."
+        }
+      ]
+    }
+  ]
+}

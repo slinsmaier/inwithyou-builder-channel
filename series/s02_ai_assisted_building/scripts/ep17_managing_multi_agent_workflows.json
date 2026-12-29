@@ -1,0 +1,264 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "17",
+  "slug": "managing_multi_agent_workflows",
+  "format": "core_course",
+  "phase": "Phase 4 · From Prototype to Corporate Production",
+  "title": "Parallel Agents Without Merge Chaos",
+  "youtube_title": "S02 Ep 17: Run Parallel AI Coding Agents Without Merge Chaos | AI Building",
+  "mental_model": "Separate Crews, Separate Floors",
+  "accent": "slate",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "An Ops builder launches three AI coding agents simultaneously in the same folder to finish a dashboard faster. Two agents edit the exact same router and database schema at once, creating a tangled merge mess that takes an afternoon to untangle.",
+  "tags": [
+    "parallel AI coding agents",
+    "multi agent workflow",
+    "git worktrees non engineers",
+    "avoiding merge conflicts AI",
+    "Cursor Claude Code parallel",
+    "context engineering",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 17",
+    "phase_tag": "PROTOTYPE TO PRODUCTION",
+    "headline": "Parallel Without Chaos",
+    "graphic_kicker": "SEPARATE FLOORS",
+    "graphic_big": "1:1",
+    "graphic_sub": "ONE AGENT PER ZONE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders run two or three AI agents concurrently against the same working folder or overlapping core files, causing silent file overwrites, conflicting schema edits, and nasty merge conflicts.",
+    "production_fix": "Assign each parallel agent strictly disjoint file zones (e.g., Agent A on CSV export, Agent B on documentation/tests) inside isolated Git branches or worktrees, and merge sequentially with full test runs between merges.",
+    "prompt_to_probe_ai": "Before running parallel work, split these tasks into strictly non-overlapping file ownership zones. Confirm which files are locked shared interfaces so no two agents edit the same file simultaneously.",
+    "arb_infosec_question": "When multiple AI coding sessions work concurrently, how do you isolate branches and enforce sequential test verification before merging to main?",
+    "agent_rule": "Never run concurrent edits against overlapping files in one workspace; assign strictly disjoint file ownership zones on separate branches and run the full test suite on every merge."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Three-Agent Traffic Jam",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Three Agents, One File",
+        "stat": "3 → 1",
+        "stat_label": "Collision Inside Shared Schema",
+        "sub": "FASTER TURNED SLOWER",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "amused, describing a very 2026 builder temptation",
+          "trigger_word": "three",
+          "pause_after_ms": 400,
+          "text": "Modern coding tools let you spin up three or four background AI agents at once. So an Operations builder thought, awesome, Agent One builds the CSV export, Agent Two builds manager alerts, and Agent Three polishes the settings page."
+        },
+        {
+          "speaker": "Sam",
+          "style": "dry, landing the pile-up",
+          "trigger_word": "overwrote",
+          "pause_after_ms": 750,
+          "text": "Ten minutes later, all three agents had edited the exact same database schema and navigation file. Agent Three silently overwrote Agent One's routes, tests exploded in bright red, and she spent four hours untangling the wreckage."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, diagnosing why concurrency needs rules",
+          "trigger_word": "parallel",
+          "pause_after_ms": 750,
+          "text": "Parallel AI agents multiply your speed only when their boundaries never collide. Without clear lanes, three fast agents just create three times the drywall dust in the exact same hallway."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Separate Crews, Separate Floors",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Separate Floors",
+        "left_tag": "CREW A",
+        "left_text": "Export + Tests",
+        "wall_text": "DISJOINT",
+        "right_tag": "CREW B",
+        "right_text": "Docs + Seeds",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the construction floor separation",
+          "trigger_word": "picture",
+          "pause_after_ms": 750,
+          "text": "Picture running two subcontractor crews on a real building site. <short pause> You never put the tile setters and the painters inside the same small bathroom at noon. You put tile setters on floor one and painters on floor two."
+        },
+        {
+          "speaker": "Sam",
+          "style": "translating into clean repo lanes",
+          "trigger_word": "software",
+          "pause_after_ms": 400,
+          "text": "So in a software repository, what actually makes two tasks safe to run in parallel?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, naming the exact green-light test",
+          "trigger_word": "overlap",
+          "pause_after_ms": 1100,
+          "text": "Zero file overlap. Before launching two agents, ask for each task's file list. If both tasks touch the database schema, the auth middleware, or the shared app router, run them one after the other instead."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Best Tasks to Run in Parallel vs. Strictly Sequential",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "When to Parallelize",
+        "bad_tag": "SEQUENTIAL",
+        "bad_text": "Schema + Auth",
+        "bad_meta": "SHARED",
+        "good_tag": "PARALLEL",
+        "good_text": "Build + Audit",
+        "good_meta": "SAFE",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, wanting concrete examples of safe parallel pairs",
+          "trigger_word": "pairs",
+          "pause_after_ms": 400,
+          "text": "Give me three safe parallel pairs that corporate builders can run every day with almost zero risk of merge pain."
+        },
+        {
+          "speaker": "Clara",
+          "style": "rhythmic, naming the top three safe pairs",
+          "trigger_word": "agent",
+          "pause_after_ms": 750,
+          "text": "Pair one: one agent builds a vertical slice while a second read-only agent runs a security red-team audit or researches vendor API limits. Pair two: one agent builds the backend endpoint while another writes the user guide and FAQ docs. Pair three: two completely separate report exports living in their own isolated files."
+        },
+        {
+          "speaker": "Sam",
+          "style": "spotting the hidden bottleneck",
+          "trigger_word": "human",
+          "pause_after_ms": 400,
+          "text": "And remember the real speed limit is never how fast five agents type. It is how many sixty-second diff reviews your human brain can actually verify cleanly."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Lock Shared Contracts First, Merge One by One",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Merge One by One",
+        "nodes": [
+          "Lock Schema",
+          "Branch A/B",
+          "Merge A",
+          "Merge B"
+        ],
+        "highlight_index": 2,
+        "sub": "TEST EACH MERGE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, giving the exact merge protocol",
+          "trigger_word": "spine",
+          "pause_after_ms": 750,
+          "text": "Follow a strict three-beat rhythm. First, lock the shared spine sequentially: schema, auth, and shared types go into main first. Second, spin up isolated branches or worktrees for disjoint tasks. Third, merge Branch A, run the full test suite, then rebase and merge Branch B."
+        },
+        {
+          "speaker": "Sam",
+          "style": "reassured by the simplicity",
+          "trigger_word": "two",
+          "pause_after_ms": 400,
+          "text": "For most non-technical builders, capping yourself at two parallel agents maximum, one builder plus one verifier or writer, beats five chaotic agents every single day of the week."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, asking about git worktrees in plain English",
+          "trigger_word": "worktrees",
+          "pause_after_ms": 400,
+          "text": "You mentioned worktrees a second ago. What is a Git worktree in plain English for a non-engineer?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm, demystifying cleanly",
+          "trigger_word": "folder",
+          "pause_after_ms": 750,
+          "text": "A worktree just opens a second branch inside its own separate folder on your machine. Agent A works in folder one and Agent B works in folder two without ever overwriting each other's files."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The Read-Only Verifier Superpower",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Builder + Verifier Duo",
+        "stamp": "2 AGENTS",
+        "tone": "pass",
+        "sub": "1 WRITES · 1 AUDITS",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, highlighting the highest-ROI multi-agent pattern",
+          "trigger_word": "verifier",
+          "pause_after_ms": 750,
+          "text": "The single cleanest multi-agent pattern in corporate building is the Builder plus Verifier duo. Agent One writes code inside one branch. Agent Two stays strictly read-only, reviewing diffs against SPEC.md and hunting security holes."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling at the zero-conflict guarantee",
+          "trigger_word": "merge",
+          "pause_after_ms": 400,
+          "text": "Zero merge conflicts by definition, because only one crew holds a hammer while the second crew holds a clipboard."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, summarizing the calm speedup",
+          "trigger_word": "steady",
+          "pause_after_ms": 750,
+          "text": "Steady two-lane progress with passing tests always ships faster than five noisy agents fighting over one schema file."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Parallel Lane-Check Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Check Lanes First",
+        "slip_title": "LANE PROMPT",
+        "lines": [
+          "Split into disjoint files.",
+          "Flag shared spine.",
+          "Merge one by one."
+        ],
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "disjoint",
+          "pause_after_ms": 1100,
+          "text": "Before spinning up parallel threads, ask this first. <short pause> Split these tasks into strictly disjoint file ownership zones, flag any shared schema or router files we should finish sequentially first, and give me a one-by-one merge order."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 18",
+          "trigger_word": "separate",
+          "pause_after_ms": 400,
+          "text": "Separate floors, zero drywall collisions. Next in Episode Eighteen, we unpack controlling token burn and choosing the right model tier so your AI coding bill stays lean and predictable."
+        }
+      ]
+    }
+  ]
+}

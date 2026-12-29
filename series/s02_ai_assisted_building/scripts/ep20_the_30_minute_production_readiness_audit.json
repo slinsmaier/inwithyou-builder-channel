@@ -1,0 +1,251 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "20",
+  "slug": "the_30_minute_production_readiness_audit",
+  "format": "core_course",
+  "phase": "Phase 4 · From Prototype to Corporate Production",
+  "title": "The 30-Minute Pre-Launch Builder Audit",
+  "youtube_title": "S02 Ep 20: The 30-Minute Pre-Launch Audit for AI Apps | AI Building",
+  "mental_model": "Final Certificate of Occupancy",
+  "accent": "moss",
+  "estimated_duration_sec": 360,
+  "corporate_hook": "Before rolling an AI-built internal tool out to 250 employees on Monday morning, an Operations director runs one calm 30-minute audit across four gates and catches a missing backup schedule and an un-rate-limited export route before a single user logs in.",
+  "tags": [
+    "production readiness checklist",
+    "AI app launch audit",
+    "pre launch security checklist",
+    "non technical builders",
+    "enterprise AI governance",
+    "context engineering course",
+    "InfoSec readiness",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 20",
+    "phase_tag": "SERIES FINALE · AUDIT",
+    "headline": "30-Min Launch Audit",
+    "graphic_kicker": "OCCUPANCY SIGN-OFF",
+    "graphic_big": "4",
+    "graphic_sub": "GATES TO GREENLIGHT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Excited teams push straight from 'looks great in staging' to full company rollout, skipping final verification of auth, backups, rollback drills, and cost caps until Monday morning traffic exposes them.",
+    "production_fix": "Run the 30-Minute Four-Gate Builder Audit before every launch: Gate 1 Blueprint & Diffs (SPEC + AGENTS + clean Git), Gate 2 Security Red-Team (SSO + IDOR 403 + zero secrets), Gate 3 Stress & Recovery (2K seed rows + backups + rollback), Gate 4 Handoff & Cost Caps.",
+    "prompt_to_probe_ai": "Run our final 30-Minute Production Readiness Audit across four gates: (1) SPEC.md alignment and passing tests, (2) hostile security check for IDOR/secrets/rate limits, (3) pagination and backup/rollback readiness, and (4) LLM/cloud spend caps and HANDOFF.md. Output a GO / NO-GO scorecard.",
+    "arb_infosec_question": "Can you walk us through your pre-launch readiness scorecard proving security, durability, cost controls, and rollback are verified?",
+    "agent_rule": "Before every production release, execute the Four-Gate Production Readiness Audit and block launch on any red security, durability, or cost-cap finding."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Calm Friday Audit That Prevented a Monday Outage",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Thirty Minutes Saves Monday",
+        "stat": "30m",
+        "stat_label": "Final Pre-Launch Walkthrough",
+        "sub": "CERTIFICATE OF OCCUPANCY",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "warm, celebratory, opening the Series 02 finale",
+          "trigger_word": "finale",
+          "pause_after_ms": 400,
+          "text": "Welcome to Episode Twenty, our finale for AI-Assisted Building and Context Engineering. Picture an Operations director on Friday afternoon, three days before rolling a new internal tool out to two hundred fifty employees."
+        },
+        {
+          "speaker": "Sam",
+          "style": "impressed, showing the calm payoff of the whole series",
+          "trigger_word": "instead",
+          "pause_after_ms": 750,
+          "text": "Instead of crossing her fingers, she spends thirty calm minutes running one structured four-gate audit. She catches a missing daily database backup toggle and an un-rate-limited CSV export, fixes both in ten minutes, and enjoys her weekend."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, authoritative, closing the construction metaphor",
+          "trigger_word": "occupancy",
+          "pause_after_ms": 750,
+          "text": "Every commercial building needs one final document before employees walk through the front doors: the Certificate of Occupancy. Today we pull all twenty episodes together into your reusable thirty-minute launch audit."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Gate 1 & Gate 2: Blueprint Integrity and Hostile Security",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Gates One & Two",
+        "left_tag": "GATE 1 · 7M",
+        "left_text": "SPEC · Tests · Git",
+        "wall_text": "FIRST 15M",
+        "right_tag": "GATE 2 · 8M",
+        "right_text": "SSO · 403 · 0 Keys",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp, walking through Gate 1 (7 minutes)",
+          "trigger_word": "one",
+          "pause_after_ms": 750,
+          "text": "Minutes zero to seven: Gate One, Blueprint and Code Hygiene. Confirm SPEC.md matches what the app actually does, your AGENTS.md guardrails sit in the repo, zero silent mock data exists, and every Given-When-Then acceptance test passes green on a clean Git branch."
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic, stepping into Gate 2 (8 minutes)",
+          "trigger_word": "two",
+          "pause_after_ms": 400,
+          "text": "Minutes eight to fifteen: Gate Two, Hostile Security Check. Open a fresh read-only thread and run our five-attack red-team sweep."
+        },
+        {
+          "speaker": "Clara",
+          "style": "firm, checking the hard security gates",
+          "trigger_word": "confirm",
+          "pause_after_ms": 1100,
+          "text": "Confirm corporate SSO handles identity and every record route returns 403 on cross-user tampering. Check for zero private keys in browser code or Git history, parameterized SQL, and active rate limits."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Gate 3 & Gate 4: Real Pressure, Recovery & Cost Caps",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Gates Three & Four",
+        "rungs": [
+          "G3: 2K Ugly Rows",
+          "G3: Backup + Rollback",
+          "G4: Cost Caps",
+          "G4: HANDOFF.md"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, walking through Gate 3 (8 minutes)",
+          "trigger_word": "pressure",
+          "pause_after_ms": 750,
+          "text": "Minutes sixteen to twenty-three: Gate Three, Pressure and Recovery. Verify pagination and exports against two thousand ugly synthetic rows. Confirm automated database backups are turned on, health checks return 200, and you know the exact one-click rollback step."
+        },
+        {
+          "speaker": "Sam",
+          "style": "crisp, delivering Gate 4 (7 minutes)",
+          "trigger_word": "four",
+          "pause_after_ms": 400,
+          "text": "Minutes twenty-four to thirty: Gate Four, Cost and Continuity. Confirm monthly budget alerts and per-user LLM token caps are active, verify HANDOFF.md runs cleanly from a fresh clone, and list any known shortcuts transparently."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Go vs. No-Go: Zero Guessing on Launch Day",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Issue Occupancy Sign-Off",
+        "stamp": "GO LIVE",
+        "tone": "pass",
+        "sub": "ALL 4 GATES VERIFIED",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "authoritative, setting the Go/No-Go bar",
+          "trigger_word": "red",
+          "pause_after_ms": 750,
+          "text": "Make the decision binary. A minor UI spacing tweak can ship next week. Any red mark on security, data durability, or unbounded cost is an automatic NO-GO until fixed and re-tested."
+        },
+        {
+          "speaker": "Sam",
+          "style": "reflecting on the transformation across all 20 episodes",
+          "trigger_word": "without",
+          "pause_after_ms": 400,
+          "text": "Step back and look at how far you have come without memorizing a single coding language. You write crisp specs, govern context, direct parallel crews, scan diffs in sixty seconds, red-team your own code, and ship with confidence."
+        },
+        {
+          "speaker": "Sam",
+          "style": "practical, asking who should run this audit with you",
+          "trigger_word": "better",
+          "pause_after_ms": 400,
+          "text": "Even better: run this thirty-minute audit with one teammate clicking through the staging app while you watch silently. Fresh hands spot confusing buttons in ten seconds."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, agreeing completely",
+          "trigger_word": "silent",
+          "pause_after_ms": 750,
+          "text": "Silent user testing catches what builders go blind to. Pair five minutes of silent observation with our four-gate scorecard and you are ready to launch."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Your Complete Builder Toolkit in One Repo",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Your Permanent Toolkit",
+        "nodes": [
+          "SPEC.md",
+          "AGENTS.md",
+          "TESTS.md",
+          "HANDOFF.md"
+        ],
+        "highlight_index": 3,
+        "sub": "REUSE ON EVERY PROJECT",
+        "accent": "clay"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, summarizing the four living Markdown pillars",
+          "trigger_word": "four",
+          "pause_after_ms": 750,
+          "text": "Every corporate project you ever build with AI rests on those four living plain-English files: SPEC.md for intent, AGENTS.md for standing orders, TESTS.md for automated proof, and HANDOFF.md for clean partnership."
+        },
+        {
+          "speaker": "Sam",
+          "style": "encouraging, reminding builders about the free download",
+          "trigger_word": "complete",
+          "pause_after_ms": 400,
+          "text": "Grab the complete twenty-rule Series Two AGENTS.md pack and all twenty study guides free in the description link below, and drop them straight into your next repo."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Final Launch-Gate Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Run the 4-Gate Audit",
+        "slip_title": "FINAL LAUNCH AUDIT",
+        "lines": [
+          "Audit 4 Launch Gates:",
+          "1. Spec/Tests  2. Red-Team",
+          "3. Scale/Backup 4. Cost/Docs"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, authoritative series close",
+          "trigger_word": "scorecard",
+          "pause_after_ms": 1100,
+          "text": "Before every single launch, open a fresh thread and paste this finale prompt. <short pause> Run our Four-Gate Production Readiness Audit across Spec and Tests, Hostile Security, Scale and Backups, and Cost Caps plus HANDOFF.md, and print an honest GO or NO-GO scorecard."
+        },
+        {
+          "speaker": "Sam",
+          "style": "excited, bridging to Series 03 (InfoSec & Compliance)",
+          "trigger_word": "customs",
+          "pause_after_ms": 400,
+          "text": "You now command the Architect's Drafting Table. Up next in Series Three, we enter Corporate InfoSec, Privacy, and Compliance through our Airport Customs mental model. You will handle SOC2, PII, and security questionnaires calmly."
+        }
+      ]
+    }
+  ]
+}

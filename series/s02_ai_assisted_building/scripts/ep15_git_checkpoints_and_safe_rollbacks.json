@@ -1,0 +1,263 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "15",
+  "slug": "git_checkpoints_and_safe_rollbacks",
+  "format": "core_course",
+  "phase": "Phase 3 · Verification Without a CS Degree",
+  "title": "Git Commits as Safe Jobsite Checkpoints",
+  "youtube_title": "S02 Ep 15: Git Checkpoints & Instant Rollbacks for Builders | AI Building",
+  "mental_model": "Photographing Each Inspection Stage",
+  "accent": "slate",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "An Operations builder works for two straight days without making a single Git commit. On Thursday afternoon, a bold AI refactor breaks five working screens at once, and with no save point to rewind to, she loses twelve hours of clean work.",
+  "tags": [
+    "Git for non engineers",
+    "Git checkpoints AI coding",
+    "safe rollbacks Cursor Claude Code",
+    "version control basics",
+    "undo AI code mistakes",
+    "non technical builders",
+    "enterprise AI workflow",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 15",
+    "phase_tag": "VERIFICATION WITHOUT CODE",
+    "headline": "Save Git Checkpoints",
+    "graphic_kicker": "INSTANT UNDO SAFETY",
+    "graphic_big": "1 CLICK",
+    "graphic_sub": "REWIND ANY BAD EDIT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Non-technical builders treat Git as scary engineering ceremony, leaving hundreds of uncommitted edits sitting on disk until one bad AI prompt corrupts an entire afternoon of working code.",
+    "production_fix": "Treat Git commits like video-game save points after every passing slice, experiment on short feature branches, and revert cleanly in two seconds whenever an AI edit wanders off track.",
+    "prompt_to_probe_ai": "Check git status. If tests are green and our current slice is verified, stage only the files for this slice and create a clear plain-English commit message describing what changed and how we verified it.",
+    "arb_infosec_question": "Is every feature built on a tracked Git branch with clean commit history and verified rollback capability rather than untracked local edits?",
+    "agent_rule": "Verify git status is clean before starting any risky refactor, commit after every passing vertical slice with a clear message, and never run destructive history rewrites on shared branches."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Twelve Hours Lost to One Unsaved Refactor",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Twelve Hours Vanished",
+        "stat": "12h",
+        "stat_label": "Clean Work Lost In 1 Prompt",
+        "sub": "ZERO GIT CHECKPOINTS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "empathetic, sharing a heartbreak every new AI builder hits once",
+          "trigger_word": "operations",
+          "pause_after_ms": 400,
+          "text": "An Operations builder spent two great days wiring up an equipment checkout portal. Everything worked cleanly by Thursday afternoon, and she had not made a single Git commit the entire time."
+        },
+        {
+          "speaker": "Sam",
+          "style": "wry, landing the wipeout",
+          "trigger_word": "asked",
+          "pause_after_ms": 750,
+          "text": "Then she asked her coding agent to polish the layout across all screens. It refactored twelve files, broke login and search, and pressing Control-Z could not untangle twelve files at once. Twelve hours of clean work vanished."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, demystifying Git completely",
+          "trigger_word": "save",
+          "pause_after_ms": 750,
+          "text": "Non-engineers often hear Git and picture cryptic terminal wizardry. Forget the jargon. Git is simply a rock-solid video-game save point system for your entire project folder."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Photographing Each Inspection Stage",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Save Before Big Edits",
+        "left_tag": "NO CHECKPOINT",
+        "left_text": "One Bad Edit Ruins All",
+        "wall_text": "GIT COMMIT",
+        "right_tag": "CLEAN SAVE POINT",
+        "right_text": "Rewind In Two Seconds",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the construction inspection photo analogy",
+          "trigger_word": "snapshot",
+          "pause_after_ms": 750,
+          "text": "At our jobsite, after every room passes inspection, you lock in a crisp time-stamped snapshot before the next crew enters. <short pause> In software, that snapshot is one Git commit."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, noticing how fearless commits make you",
+          "trigger_word": "suppose",
+          "pause_after_ms": 400,
+          "text": "Wait. Suppose I commit right before asking the AI for a bold UI redesign. If the redesign turns ugly or breaks tests, I do not beg the AI to fix its own mess?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, delivering the instant-rewind superpower",
+          "trigger_word": "rewind",
+          "pause_after_ms": 1100,
+          "text": "Never beg an agent to manually undo a bad twelve-file refactor. Just tell Git to discard uncommitted changes and rewind to your clean checkpoint in two seconds flat. Zero leftover junk, zero wasted tokens."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Only Four Git Words You Need",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Simple Git Words",
+        "rungs": [
+          "1. Status: Changed?",
+          "2. Commit: Save Point",
+          "3. Branch: Sandbox",
+          "4. Revert: Undo"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, trimming Git down to essentials",
+          "trigger_word": "strip",
+          "pause_after_ms": 400,
+          "text": "Strip away the fifty advanced commands engineers debate. What are the only four Git concepts a corporate builder needs?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "clear, ticking off the four everyday words",
+          "trigger_word": "branch",
+          "pause_after_ms": 750,
+          "text": "Just four words. Status shows which files changed since your last save point. Commit locks a permanent labeled snapshot of working code. Branch opens a parallel sandbox copy so your main app stays untouched while you experiment. And Revert cleanly undoes a bad change."
+        },
+        {
+          "speaker": "Sam",
+          "style": "relieved, pointing out the agent runs the commands",
+          "trigger_word": "memorize",
+          "pause_after_ms": 400,
+          "text": "And you do not even have to memorize command flags. You tell your coding agent in English: open a fresh branch called add-csv-export, commit this verified slice, or discard uncommitted changes."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "One Verified Slice Equals One Small Commit",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Small Commits Win",
+        "bad_tag": "MEGA COMMIT",
+        "bad_text": "45 Mixed Files",
+        "bad_meta": "HARD UNDO",
+        "good_tag": "SLICE COMMIT",
+        "good_text": "1 Feature · Green",
+        "good_meta": "CLEAN LOG",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "authoritative, connecting commits to thin vertical slices",
+          "trigger_word": "rhythm",
+          "pause_after_ms": 750,
+          "text": "Pair Git commits directly with our thin vertical slice rhythm. Finish one slice, see your acceptance tests pass green, run your sixty-second diff scan, and lock one crisp commit with a human-readable message."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting to corporate compliance and SOC2",
+          "trigger_word": "auditors",
+          "pause_after_ms": 400,
+          "text": "Bonus win: SOC2 auditors and engineering leads love clean Git history. Every single feature has a timestamp, an owner, a plain-English reason, and proof that tests passed."
+        },
+        {
+          "speaker": "Sam",
+          "style": "practical, sharing a daily check",
+          "trigger_word": "push",
+          "pause_after_ms": 400,
+          "text": "And push your branch to GitHub at the end of every work session. If your laptop dies tomorrow morning, every single verified slice is still safe in the cloud."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, reinforcing the peace of mind",
+          "trigger_word": "backup",
+          "pause_after_ms": 750,
+          "text": "Clean commits plus a daily remote push turn Git into both your instant undo button and your automatic off-site backup."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Two Hard Safety Rules on Shared Branches",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Never Force-Push Main",
+        "stamp": "PROTECTED",
+        "tone": "danger",
+        "sub": "BRANCH · PR · VERIFY",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "firm, adding one vital enterprise Git guardrail",
+          "trigger_word": "force",
+          "pause_after_ms": 750,
+          "text": "Add two bright-red Git guardrails to AGENTS.md. First, never push broken code directly to main; work on a feature branch. Second, never allow an agent to run git push force or destructive history rewrites on shared branches."
+        },
+        {
+          "speaker": "Sam",
+          "style": "nodding, underlining why",
+          "trigger_word": "overwrite",
+          "pause_after_ms": 400,
+          "text": "Force-pushing can overwrite a teammate's work and erase audit trails. Keeping main protected means even a wild agent session can never hurt production history."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, reminding builders of pull request safety",
+          "trigger_word": "protected",
+          "pause_after_ms": 750,
+          "text": "Protected main branches also give your team a clean pull request checkpoint where one colleague can glance at your summary before code ships."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Checkpoint Habit Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Lock Every Green Slice",
+        "slip_title": "END-OF-SLICE PROMPT",
+        "lines": [
+          "Run tests -> verify green.",
+          "Commit only this slice.",
+          "Push to feature branch."
+        ],
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close to Phase 3",
+          "trigger_word": "green",
+          "pause_after_ms": 1100,
+          "text": "Make this your closing line after every verified slice. <short pause> Confirm all tests pass green, check git status, commit only the files belonging to this slice with a clear plain-English message, and push to our feature branch."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, closing Phase 3 and previewing Phase 4",
+          "trigger_word": "throw",
+          "pause_after_ms": 400,
+          "text": "That wraps Phase Three: Verification Without a CS Degree. Next in Episode Sixteen, we kick off Phase Four with a high-stakes builder call. You will learn exactly when to throw a prototype away versus harden it for production."
+        }
+      ]
+    }
+  ]
+}

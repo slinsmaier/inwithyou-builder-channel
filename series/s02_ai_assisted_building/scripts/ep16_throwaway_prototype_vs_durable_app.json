@@ -1,0 +1,260 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "16",
+  "slug": "throwaway_prototype_vs_durable_app",
+  "format": "core_course",
+  "phase": "Phase 4 · From Prototype to Corporate Production",
+  "title": "When to Throw a Prototype Away vs. Harden It",
+  "youtube_title": "S02 Ep 16: Throw Away a Prototype vs. Harden It for Prod | AI Building",
+  "mental_model": "Cardboard Model vs. Steel Frame",
+  "accent": "clay",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Strategy team builds a quick weekend AI mockup to test a new customer pricing flow. When leadership loves the demo, the team tries to duct-tape real billing, SSO, and compliance onto the fragile mockup instead of rebuilding cleanly, burning five weeks fighting hidden shortcuts.",
+  "tags": [
+    "throwaway prototype vs production",
+    "AI prototype hardening",
+    "vibe coding technical debt",
+    "enterprise software decisions",
+    "non technical builders",
+    "product management AI prototypes",
+    "corporate software architecture",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 16",
+    "phase_tag": "PROTOTYPE TO PRODUCTION",
+    "headline": "Toss vs. Harden",
+    "graphic_kicker": "MODEL VS STEEL",
+    "graphic_big": "3",
+    "graphic_sub": "SIGNALS TO REBUILD"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Sunk-cost attachment tricks teams into stretching a weekend vibe-coded demo into a mission-critical production app, stacking patches over broken schemas and fake auth forever.",
+    "production_fix": "Label every build upfront as either a Cardboard Discovery Model (built to learn in 48 hours and throw away) or a Steel-Frame Production App (spec-first, schema-first, SSO-first), and use a 3-signal rubric to decide whether to harden or restart cleanly.",
+    "prompt_to_probe_ai": "Audit this prototype honestly against production corporate standards (SSO auth, normalized Postgres schema, row locks, automated tests, zero hardcoded secrets). Recommend whether to harden in place or keep SPEC.md and rebuild cleanly from scratch.",
+    "arb_infosec_question": "Was this codebase built as a disposable discovery prototype or engineered on a durable production foundation from day one?",
+    "agent_rule": "Explicitly classify every repo as DISCOVERY PROTOTYPE or PRODUCTION APP in README.md; never promote a discovery prototype directly to production without passing the full architecture and security gate."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Duct-Taped Weekend Demo",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Five Weeks Fighting Shortcuts",
+        "stat": "5 WK",
+        "stat_label": "Lost Patching a Demo",
+        "sub": "REBUILD TOOK 4 DAYS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "energetic, kicking off Phase 4 with a classic corporate trap",
+          "trigger_word": "weekend",
+          "pause_after_ms": 400,
+          "text": "Welcome to Phase Four: From Prototype to Corporate Production. A Strategy team built a super slick weekend AI demo to test a brand-new enterprise pricing workflow with three friendly customers."
+        },
+        {
+          "speaker": "Sam",
+          "style": "wry, revealing the sunk-cost mistake",
+          "trigger_word": "weeks",
+          "pause_after_ms": 750,
+          "text": "Leadership loved it and said, awesome, launch it to all four hundred reps next month. Instead of starting clean, the team tried to duct-tape SSO, Postgres, and audit logs onto the weekend demo. Five painful weeks later, they still had bugs everywhere."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, direct, reframing throwaway code as a win",
+          "trigger_word": "throwing",
+          "pause_after_ms": 750,
+          "text": "Throwing a prototype away is never a failure. A prototype's job is discovering what users actually want in forty-eight hours. Trying to live inside a cardboard model is how good ideas get crushed."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Cardboard Model vs. Steel Frame",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Cardboard vs. Steel Frame",
+        "left_tag": "DISCOVERY MODEL",
+        "left_text": "Fast Learning · Toss After",
+        "wall_text": "DECISION GATE",
+        "right_tag": "STEEL FRAME",
+        "right_text": "Spec + Schema + Auth",
+        "accent": "clay"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the architect's foam-core model picture",
+          "trigger_word": "cardboard",
+          "pause_after_ms": 750,
+          "text": "When an architect shows a client a new headquarters lobby, they glue together a cardboard scale model in an afternoon. <short pause> Nobody walks up to that cardboard model and says, great, pour concrete inside it and let four hundred employees move in."
+        },
+        {
+          "speaker": "Sam",
+          "style": "chuckling, seeing why software tricks our brains",
+          "trigger_word": "real",
+          "pause_after_ms": 400,
+          "text": "Because in software, the cardboard model runs in Chrome and looks almost identical to steel. Executives see real buttons clicking and assume you are ninety percent done."
+        },
+        {
+          "speaker": "Clara",
+          "style": "authoritative, drawing the crisp line",
+          "trigger_word": "solve",
+          "pause_after_ms": 1100,
+          "text": "Solve that expectation gap on minute one: stamp a loud banner on every discovery mockup saying DISCOVERY PROTOTYPE · FAKE DATA · NOT FOR PRODUCTION. Protect your future self from accidental promotion."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Three Signals That Say Rebuild Cleanly",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Three Rebuild Signals",
+        "rungs": [
+          "1. Broken Data Tables",
+          "2. Bolted-On Client Auth",
+          "3. Zero Automated Tests"
+        ],
+        "highlight_index": 0,
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, wanting a crisp decision rubric",
+          "trigger_word": "decide",
+          "pause_after_ms": 400,
+          "text": "Say I already have a working AI prototype that stakeholders love. How do I decide in ten minutes whether to harden it in place or start a fresh repo?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, ticking off the three decisive signals",
+          "trigger_word": "check",
+          "pause_after_ms": 750,
+          "text": "Check three structural beams. Signal one: are the database tables flat, messy, or missing foreign keys? Signal two: was authentication bolted on in browser code instead of server SSO? Signal three: are there zero automated integration tests?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "decisive, giving the threshold",
+          "trigger_word": "those",
+          "pause_after_ms": 750,
+          "text": "If two or more of those three beams are cracked, rebuild cleanly. With AI coding tools, rebuilding from your proven SPEC.md on a clean Postgres and SSO foundation takes three days instead of five weeks of wrestling legacy junk."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "What You Always Keep When You Rebuild",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Keep Specs, Toss Glue",
+        "bad_tag": "TOSS",
+        "bad_text": "Hacky Demo Files",
+        "bad_meta": "ZERO SUNK COST",
+        "good_tag": "KEEP",
+        "good_text": "SPEC + UX Flows",
+        "good_meta": "REAL VALUE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "encouraging, pointing out nothing real is lost",
+          "trigger_word": "notice",
+          "pause_after_ms": 400,
+          "text": "Notice that throwing away the demo code wastes almost nothing. You keep every validated user workflow, every exact screen screenshot, every learned edge case, and your updated SPEC.md."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, reinforcing the insight",
+          "trigger_word": "asset",
+          "pause_after_ms": 750,
+          "text": "In the AI era, code is cheap to regenerate. Validated business clarity is the expensive asset. Keep the clarity and regenerate clean steel."
+        },
+        {
+          "speaker": "Sam",
+          "style": "practical, asking how to message the rebuild to executives",
+          "trigger_word": "excited",
+          "pause_after_ms": 400,
+          "text": "How do you tell an excited VP that we are keeping the design and rebuilding the foundation without sounding like we wasted a week?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, giving the exact executive line",
+          "trigger_word": "validated",
+          "pause_after_ms": 750,
+          "text": "Say: our forty-eight-hour prototype validated the exact workflow users want. Now we are pouring the permanent production foundation in three days so InfoSec clears launch fast."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "When Hardening in Place Actually Works",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Safe to Harden When",
+        "nodes": [
+          "Clean Schema",
+          "Server SSO",
+          "Small Scope",
+          "Add Tests"
+        ],
+        "highlight_index": 0,
+        "sub": "BUILT SPEC-FIRST ALREADY",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "balanced, asking when hardening IS the smart move",
+          "trigger_word": "harden",
+          "pause_after_ms": 400,
+          "text": "On the flip side, when should a builder keep the repo and harden it in place?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "clear, rewarding spec-first builders",
+          "trigger_word": "thin",
+          "pause_after_ms": 750,
+          "text": "When you followed Series Two from day one: you locked SPEC.md, poured normalized Postgres tables first, built thin slices with real server auth, and kept your codebase under twenty clean files. Then hardening is just adding edge-case tests, monitoring, and backup checks."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Honest Keep-or-Rebuild Audit Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Audit Before Promoting",
+        "slip_title": "KEEP VS REBUILD PROMPT",
+        "lines": [
+          "Audit schema, auth & tests.",
+          "Be brutally honest:",
+          "Harden in place or rebuild?"
+        ],
+        "accent": "clay"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "honestly",
+          "pause_after_ms": 1100,
+          "text": "Before promising leadership a launch date on any prototype, open a fresh thread and ask this. <short pause> Audit our prototype honestly against corporate standards: Postgres schema integrity, server SSO, and automated tests. Tell me directly whether we should harden in place or carry SPEC.md into a clean rebuild."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 17",
+          "trigger_word": "parallel",
+          "pause_after_ms": 400,
+          "text": "Cardboard models teach fast; steel frames carry real loads. Next in Episode Seventeen, we unpack running multiple AI coding agents in parallel without creating merge chaos."
+        }
+      ]
+    }
+  ]
+}

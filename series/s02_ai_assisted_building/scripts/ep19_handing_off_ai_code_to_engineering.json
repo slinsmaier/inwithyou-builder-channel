@@ -1,0 +1,261 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "19",
+  "slug": "handing_off_ai_code_to_engineering",
+  "format": "core_course",
+  "phase": "Phase 4 · From Prototype to Corporate Production",
+  "title": "Handing an AI Prototype to Engineering Cleanly",
+  "youtube_title": "S02 Ep 19: Hand an AI App to Engineering Without Friction | AI Building",
+  "mental_model": "Delivering As-Built Blueprints",
+  "accent": "teal",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Product Operations lead dumps a zip file of 140 unformatted AI-generated files into Slack asking Core Engineering to 'just put this in production by Friday.' Engineering pushes back for two months because nobody knows how it runs, what data it touches, or what shortcuts hide inside.",
+  "tags": [
+    "handing AI prototype to engineering",
+    "working with software engineers",
+    "as built documentation",
+    "vibe coding handoff",
+    "non technical builders",
+    "corporate engineering collaboration",
+    "enterprise internal tools",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 19",
+    "phase_tag": "PROTOTYPE TO PRODUCTION",
+    "headline": "Clean Eng Handoff",
+    "graphic_kicker": "AS-BUILT PACKET",
+    "graphic_big": "5",
+    "graphic_sub": "DOCS ENGINEERS LOVE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders toss messy un-tested prototype repos over the fence expecting engineers to productionize mystery code overnight, triggering justified defensive pushback.",
+    "production_fix": "Deliver an As-Built Handoff Packet: crisp 1-page `SPEC.md`, `ARCHITECTURE.md` data & auth map, `.env.example` (zero secrets), passing acceptance test command, and an honest Known Shortcuts list.",
+    "prompt_to_probe_ai": "Generate a clean Engineering Handoff Packet in HANDOFF.md containing: one-command local setup, data schema summary, auth boundaries, passing test results, and an honest list of every shortcut or TODO engineering should harden.",
+    "arb_infosec_question": "Can a brand-new engineer clone this repository, understand its data and security model in ten minutes, and run all tests locally?",
+    "agent_rule": "Before handing off any repository to engineering, generate HANDOFF.md with local setup steps, schema/auth map, verified test results, .env.example, and an explicit Known Shortcuts section."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Slack Zip-File Handoff That Burned Bridges",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Two Months of Pushback",
+        "stat": "140",
+        "stat_label": "Mystery Files Dropped In Slack",
+        "sub": "ZERO DOCS · ZERO TESTS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "cringing sympathetically, telling a story every company has lived",
+          "trigger_word": "zip",
+          "pause_after_ms": 400,
+          "text": "A Product Ops lead built an internal workflow tool with an AI agent and zipped up one hundred forty files. She dropped the zip into Core Engineering's Slack saying: ninety percent done, can you ship this by Friday?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "dry, capturing engineering's exact reaction",
+          "trigger_word": "months",
+          "pause_after_ms": 750,
+          "text": "Core Engineering politely put it at the bottom of the backlog for two months. Why do senior engineers flinch so hard when business teams hand over AI-built prototypes?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, empathetic to both sides",
+          "trigger_word": "pager",
+          "pause_after_ms": 750,
+          "text": "Because the moment engineering deploys your code, they carry the two-AM pager for it forever. Handing someone mystery code with zero tests and hidden shortcuts feels like handing them an uninspected electrical box and walking away."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Delivering As-Built Blueprints",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Deliver As-Built Blueprints",
+        "left_tag": "OVER THE FENCE",
+        "left_text": "Mystery Zip · Ship Friday",
+        "wall_text": "HANDOFF PACK",
+        "right_tag": "PRO PARTNERSHIP",
+        "right_text": "Clean Repo + Known Gaps",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the as-built blueprint mental model",
+          "trigger_word": "blueprints",
+          "pause_after_ms": 750,
+          "text": "When a commercial building transfers to facilities management, the architect hands over clean As-Built Blueprints. Every shutoff valve is labeled, every circuit is mapped, and open items sit on a candid punch list. <short pause> That same courtesy turns engineers from blockers into your biggest allies."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, asking how long it takes to assemble",
+          "trigger_word": "fifteen",
+          "pause_after_ms": 400,
+          "text": "And here is the best part: if you followed Series Two, your AI agent can assemble eighty percent of that handoff packet in fifteen minutes."
+        },
+        {
+          "speaker": "Clara",
+          "style": "smiling, affirming the high-leverage habit",
+          "trigger_word": "respect",
+          "pause_after_ms": 1100,
+          "text": "Nothing earns a Staff Engineer's respect faster than radical clarity. Hand them a working validated flow, a clean Postgres schema with passing tests, and the exact three shortcuts you intentionally left to harden."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Five-Item Engineering Handoff Packet",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Five Handoff Essentials",
+        "rungs": [
+          "1. SPEC + Proof",
+          "2. Local Run",
+          "3. Schema + Auth",
+          "4. Known Gaps"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, listing out the exact five artifacts",
+          "trigger_word": "five",
+          "pause_after_ms": 400,
+          "text": "Walk me through the exact five files inside a gold-standard handoff repository."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, ticking off items one through three",
+          "trigger_word": "setup",
+          "pause_after_ms": 750,
+          "text": "Item one: SPEC.md plus real pilot numbers showing how many employees actually need this tool. Item two: a clean README with one-command local setup and a secret-free dot-env example file. Item three: a plain-English map of database tables and API auth checks."
+        },
+        {
+          "speaker": "Clara",
+          "style": "authoritative, landing items four and five",
+          "trigger_word": "honest",
+          "pause_after_ms": 750,
+          "text": "Item four: your automated Given-When-Then tests running green right out of the box. And item five, the magic trust builder: an honest Known Shortcuts section listing what still needs enterprise hardening, like wiring corporate SCIM or load-testing exports."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Right Framing: Validation, Not '90% Done'",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Frame As Validated",
+        "bad_tag": "FRICTION",
+        "bad_text": "90% Done, Ship It",
+        "bad_meta": "PUSHBACK",
+        "good_tag": "PARTNERS",
+        "good_text": "Proven + Open Gaps",
+        "good_meta": "FAST ALLY",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "knowing, highlighting the psychological magic",
+          "trigger_word": "ninety",
+          "pause_after_ms": 400,
+          "text": "Notice how simply retiring the phrase 'it is ninety percent done' transforms the meeting. Calling it a validated reference build with known hardening gaps invites engineering in as experts instead of treating them like a deployment button."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, agreeing completely",
+          "trigger_word": "keep",
+          "pause_after_ms": 750,
+          "text": "And give engineering full permission to keep your clean slices OR rewrite specific parts using your SPEC.md and tests as the exact blueprint. Zero ego, maximum launch speed."
+        },
+        {
+          "speaker": "Sam",
+          "style": "practical, adding a video walkthrough tip",
+          "trigger_word": "record",
+          "pause_after_ms": 400,
+          "text": "Record one two-minute screen walkthrough clicking through the core flow and drop the link at the top of HANDOFF.md. Engineers love seeing the intended UX in two minutes."
+        },
+        {
+          "speaker": "Clara",
+          "style": "approving, reinforcing clarity",
+          "trigger_word": "minute",
+          "pause_after_ms": 750,
+          "text": "A two-minute clip plus passing tests answers ninety percent of engineering's questions before the first kickoff call even begins."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The Ten-Minute Clone Test Before You Hand It Over",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Pass the Fresh-Clone Test",
+        "nodes": [
+          "Clean Repo",
+          "Strip Secrets",
+          "Run Tests",
+          "Walk Through"
+        ],
+        "highlight_index": 2,
+        "sub": "ZERO 'WORKS ON MY LAPTOP'",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "practical, sharing one final pre-handoff drill",
+          "trigger_word": "clone",
+          "pause_after_ms": 750,
+          "text": "Before sending the repo link, ask your coding agent to run the Fresh-Clone Test. Confirm zero committed API keys, clean install, working synthetic seed data, and green tests from a blank folder."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, visualizing the first engineering meeting",
+          "trigger_word": "five",
+          "pause_after_ms": 400,
+          "text": "When an engineer clones your repo during the kickoff call and sees passing tests in under five minutes, your project jumps straight to the top of the sprint board."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your As-Built Handoff Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Generate HANDOFF.md",
+        "slip_title": "HANDOFF PACKET PROMPT",
+        "lines": [
+          "Write HANDOFF.md with:",
+          "Setup · Schema · Auth map",
+          "Tests + honest Known Gaps."
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "shortcuts",
+          "pause_after_ms": 1100,
+          "text": "Run this prompt before inviting engineering into your repo. <short pause> Generate HANDOFF.md with one-command local setup, a secret-free env template, our schema and auth map, raw passing test results, and an honest list of known shortcuts to harden."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing the Series 02 finale",
+          "trigger_word": "finale",
+          "pause_after_ms": 400,
+          "text": "Clean blueprints, zero burned bridges. Next up is our Series Two finale, Episode Twenty: the complete 30-Minute Pre-Launch Builder Audit you can run before every single release."
+        }
+      ]
+    }
+  ]
+}

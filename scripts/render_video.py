@@ -134,7 +134,7 @@ def render_episode(series_name: str, script_path: Path, theme: str = "light", fp
         with sync_playwright() as p:
             browser = p.chromium.launch(**launch_kwargs)
             page = browser.new_page(viewport={"width": 1920, "height": 1080}, device_scale_factor=1)
-            page.goto(f"file://{ENGINE_HTML.resolve()}?video=1&theme={theme}", wait_until="networkidle")
+            page.goto(f"file://{ENGINE_HTML.resolve()}?video=1&theme={theme}", wait_until="domcontentloaded")
             page.evaluate("spec => window.LOAD_SCENE(spec)", scene_spec)
             page.wait_for_timeout(150)
 

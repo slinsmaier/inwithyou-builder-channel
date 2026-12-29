@@ -1,0 +1,260 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "13",
+  "slug": "debugging_loops_and_root_cause",
+  "format": "core_course",
+  "phase": "Phase 3 · Verification Without a CS Degree",
+  "title": "Escaping Infinite AI Bug-Fix Loops",
+  "youtube_title": "S02 Ep 13: Escape Infinite AI Bug-Fix Loops Fast | AI Building",
+  "mental_model": "Stop Patching Drywall Over a Leak",
+  "accent": "brick",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Strategy manager spends three maddening hours telling an AI coding tool 'that still does not work' while watching it apologize, rewrite the same login file nine times, and leave behind a tangled pile of hacky patches.",
+  "tags": [
+    "AI debugging loops",
+    "fix Cursor infinite loop",
+    "Claude Code stuck debugging",
+    "root cause analysis non engineers",
+    "AI coding troubleshooting",
+    "non technical builders",
+    "context engineering",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 13",
+    "phase_tag": "VERIFICATION WITHOUT CODE",
+    "headline": "Break Bug Loops",
+    "graphic_kicker": "TWO-STRIKE RULE",
+    "graphic_big": "2×",
+    "graphic_sub": "STOP · LOG · RESET"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "When builders reply 'still broken, fix it' without raw error evidence, coding agents guess blindly, stack band-aid patches on top of bad patches, and spiral deeper inside a polluted context thread.",
+    "production_fix": "Enforce the Two-Strike Rule: after two failed fix attempts, revert the failed edits with Git, collect the exact raw error trace or failing test reproduction, open a fresh thread, and demand root-cause diagnosis before any new code.",
+    "prompt_to_probe_ai": "Stop editing code. Read this exact error message and network status code. List the top three root-cause hypotheses and add one temporary log or failing test to prove which hypothesis is true before proposing a fix.",
+    "arb_infosec_question": "When AI-generated fixes fail repeatedly, do you revert cleanly to a known-good Git commit and isolate root cause instead of shipping layered workarounds?",
+    "agent_rule": "Never apply more than two blind fix attempts to the same bug; stop editing, write a minimal failing reproduction test or inspect raw error traces, confirm root cause, and only then apply one clean fix."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Three-Hour Apology Spiral",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Nine Failed Apologies",
+        "stat": "9×",
+        "stat_label": "Same Bug Patched Blindly",
+        "sub": "STILL BROKEN · TRY AGAIN",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "laughing ruefully, naming every builder's worst nightmare",
+          "trigger_word": "apologize",
+          "pause_after_ms": 400,
+          "text": "Every single AI builder knows this nightmare. Something breaks, you type, hey, that still did not work. The agent replies, I apologize, I see the issue now, rewrites fifty lines, and it breaks in the exact same way."
+        },
+        {
+          "speaker": "Sam",
+          "style": "exasperated, painting the three-hour sinkhole",
+          "trigger_word": "nine",
+          "pause_after_ms": 750,
+          "text": "A Strategy manager got trapped in that loop for three solid hours last week. Nine patches later, the login bug was still broken and three other screens had stopped loading. Why do agents spiral like that?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, diagnosing the loop instantly",
+          "trigger_word": "guessing",
+          "pause_after_ms": 750,
+          "text": "Because without raw evidence, the agent is guessing in the dark. Each failed patch leaves broken code and messy logs on the workbench, making guess number four even worse than guess number one."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Stop Patching Drywall Over a Leak",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Find the Pipe Leak",
+        "left_tag": "BAND-AID LOOP",
+        "left_text": "Paint Over Wet Drywall",
+        "wall_text": "2-STRIKE STOP",
+        "right_tag": "ROOT CAUSE",
+        "right_text": "Expose Pipe & Prove Fix",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the wet-drywall picture",
+          "trigger_word": "drywall",
+          "pause_after_ms": 750,
+          "text": "Picture water dripping down a hallway wall. <short pause> Telling a contractor 'still wet, fix it' makes them slap a thicker coat of drywall mud and fresh paint over the stain. Five minutes later, water bleeds right back through."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting straight to software symptoms vs. causes",
+          "trigger_word": "button",
+          "pause_after_ms": 400,
+          "text": "So 'the Save button does nothing' is just the wet paint stain. The actual leaking pipe might be a 403 permission error, a missing database column, or a bad JSON field name."
+        },
+        {
+          "speaker": "Clara",
+          "style": "authoritative, stating the golden debugging rule",
+          "trigger_word": "evidence",
+          "pause_after_ms": 1100,
+          "text": "Never send a vague complaint like 'it still fails' to a coding agent. Always hand it raw crime-scene evidence: the exact terminal stack trace, the exact HTTP status code from the browser Network tab, or the exact failing test output."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Two-Strike Reset Rule",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "The Two-Strike Rule",
+        "nodes": [
+          "2 Failed Fixes",
+          "Revert Git",
+          "Grab Raw Error",
+          "Fresh Thread"
+        ],
+        "highlight_index": 1,
+        "sub": "STOP SPIRALING AT MINUTE 5",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, wanting a strict circuit breaker",
+          "trigger_word": "circuit",
+          "pause_after_ms": 400,
+          "text": "Give me a hard circuit breaker so I never burn three hours in a bug spiral ever again."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, teaching the 2-strike protocol",
+          "trigger_word": "revert",
+          "pause_after_ms": 750,
+          "text": "Adopt the Two-Strike Rule. Strike one: paste the raw error and let the agent try a clean fix. Strike two: if it still fails, stop editing immediately. Revert both failed attempts back to your last clean Git checkpoint."
+        },
+        {
+          "speaker": "Clara",
+          "style": "measured, finishing the clean reset",
+          "trigger_word": "brand",
+          "pause_after_ms": 750,
+          "text": "Next, open a brand-new chat thread with zero failed baggage. Paste the exact raw error and the two files involved, and instruct the agent to diagnose first without editing code."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "How to Grab Raw Evidence in Ten Seconds",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Three Evidence Sources",
+        "rungs": [
+          "1. Server Terminal Trace",
+          "2. Browser Network Tab",
+          "3. Failing Test Output"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "helpful, demystifying where non-engineers find raw errors",
+          "trigger_word": "network",
+          "pause_after_ms": 400,
+          "text": "Where does a non-engineer grab crime-scene evidence in ten seconds? Open Chrome DevTools, click the Network tab, click the failing button once, and copy the red line showing the exact URL, status code, and response body."
+        },
+        {
+          "speaker": "Clara",
+          "style": "approving, adding the server side",
+          "trigger_word": "terminal",
+          "pause_after_ms": 750,
+          "text": "Pair that with the last twenty lines from your server terminal log. Handing those two snippets to a fresh AI thread turns a two-hour mystery into a thirty-second root-cause diagnosis."
+        },
+        {
+          "speaker": "Sam",
+          "style": "practical, noting another fast signal",
+          "trigger_word": "console",
+          "pause_after_ms": 400,
+          "text": "And check the browser Console tab right beside Network. Red JavaScript errors tell the agent the exact file and line number where the screen crashed."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, underlining why raw copy-paste beats paraphrasing",
+          "trigger_word": "paraphrase",
+          "pause_after_ms": 750,
+          "text": "Never paraphrase an error message in your own words. Copy the exact red text verbatim so the agent sees the real clue immediately."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Prove the Bug With a Failing Test First",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Reproduce Before Fixing",
+        "bad_tag": "BLIND PATCH",
+        "bad_text": "Guesses Blindly",
+        "bad_meta": "LOOPS",
+        "good_tag": "REPRO FIRST",
+        "good_text": "Red Test -> Green",
+        "good_meta": "PERMANENT",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp, teaching the senior-engineer secret",
+          "trigger_word": "fastest",
+          "pause_after_ms": 750,
+          "text": "Want the fastest trick senior engineers use with AI tools? Tell the agent to write a tiny automated test that reproduces the exact bug and fails red first. Only after you see that red failure should it edit application code to make the test turn green."
+        },
+        {
+          "speaker": "Sam",
+          "style": "smiling, spotting the double win",
+          "trigger_word": "forever",
+          "pause_after_ms": 400,
+          "text": "Not only does that force the agent to understand the real bug, that test stays in your repo forever so the exact same bug can never sneak back."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Circuit-Breaker Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Diagnose Before Editing",
+        "slip_title": "CIRCUIT-BREAKER PROMPT",
+        "lines": [
+          "Stop editing code now.",
+          "Give 3 root hypotheses.",
+          "Reproduce red, then fix."
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "hypotheses",
+          "pause_after_ms": 1100,
+          "text": "Next time a bug survives two attempts, revert with Git, open a fresh thread, and send this. <short pause> Stop editing code. Read this raw error trace, list the top three root-cause hypotheses, write a failing test proving which one is true, and wait for my go-ahead before fixing."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 14",
+          "trigger_word": "inspector",
+          "pause_after_ms": 400,
+          "text": "Two strikes, clean revert, fresh evidence, fast fix. Next in Episode Fourteen, we flip the AI into an adversarial home inspector and make it red-team its own code before InfoSec ever sees it."
+        }
+      ]
+    }
+  ]
+}

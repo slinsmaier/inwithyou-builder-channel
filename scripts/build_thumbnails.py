@@ -128,7 +128,7 @@ def main() -> None:
                 g_big=th["graphic_big"],
                 g_sub=th["graphic_sub"],
             )
-            page.set_content(doc, wait_until="networkidle")
+            page.set_content(doc, wait_until="domcontentloaded")
             page.wait_for_timeout(120)
             page.screenshot(path=str(out_png), type="png")
             print(f"[THUMB] {out_png.name} ({out_png.stat().st_size // 1024} KB)")

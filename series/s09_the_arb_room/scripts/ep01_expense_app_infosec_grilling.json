@@ -1,0 +1,401 @@
+{
+  "series_id": "s09",
+  "series_title": "The ARB Room: Mock InfoSec & Architecture Reviews",
+  "ep_num": "01",
+  "slug": "expense_app_infosec_grilling",
+  "format": "arb_room",
+  "phase": "Season 1 · Boardroom Stress-Tests",
+  "title": "Pitching an AI-Built Expense Portal to InfoSec",
+  "youtube_title": "The ARB Room Ep 01: Pitching an AI-Built Expense App to InfoSec (Mock Review)",
+  "mental_model": "The Boardroom Stress-Test",
+  "accent": "brick",
+  "clara_label": "CLARA · PRINCIPAL SECURITY ARCHITECT",
+  "sam_label": "SAM · FINANCE OPS BUILDER",
+  "estimated_duration_sec": 920,
+  "corporate_hook": "Sam walks into the Architecture Review Board confident that his AI-built corporate expense portal is ready for 1,200 employees. In twelve minutes of live questioning, Clara plays the Principal Security Architect who exposes six silent risks across auth, IDOR, race conditions, receipt storage, and audit trails, then coaches Sam through the exact calm answers that clear the gate on Pass Two.",
+  "tags": [
+    "architecture review board mock",
+    "InfoSec review preparation",
+    "AI built internal app security",
+    "non technical builders InfoSec",
+    "IDOR race condition audit",
+    "corporate software review",
+    "enterprise AI governance",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "ARB · EP 01",
+    "phase_tag": "MOCK INFOSEC GRILLING",
+    "headline": "Survive InfoSec Review",
+    "graphic_kicker": "LIVE STRESS-TEST",
+    "graphic_big": "6 Qs",
+    "graphic_sub": "PASS 1 FAIL -> PASS 2 WIN"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders pitch an AI-created internal app by demoing pretty UI screens while assuming login, spending caps, double-clicks, and PDF storage 'just work', freezing the moment InfoSec asks six concrete failure questions.",
+    "production_fix": "Walk into every ARB and InfoSec review with a calm six-point defense covering server-side authority, SSO/revocation, IDOR 403 proof, row locks + Idempotency-Key, encrypted Object Storage for receipts, and immutable audit logs.",
+    "prompt_to_probe_ai": "Simulate a hostile corporate Architecture Review Board grilling our expense app across six areas: auth/SSO revocation, IDOR ownership, server-side cap enforcement, double-submit payouts, file upload storage, and immutable audit trails. Draft calm, evidence-backed answers and flag every gap in our current code.",
+    "arb_infosec_question": "Walk me through what happens if a dismissed employee replays yesterday's session cookie, alters an expense ID in the URL, and clicks Approve twice on patchy Wi-Fi.",
+    "agent_rule": "Before scheduling any corporate ARB or InfoSec review, verify and document evidence for all six review pillars: SSO revocation, server-side RBAC + IDOR 403 tests, atomic idempotent writes, encrypted object storage, and immutable audit logs."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Begins: The Confident Five-Minute Demo",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "The ARB Room",
+        "left_role": "SAM · OPS",
+        "left_text": "Built In 4 Days",
+        "right_role": "CLARA · INFOSEC",
+        "right_text": "Open the Pipes",
+        "active_side": "right",
+        "sub": "1,200 STAFF · PAYOUTS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm narrator intro setting up the new ARB Room format",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode One of The ARB Room. In this series, we step out of lecture mode and put you straight inside a real corporate Architecture and InfoSec Review Board. <short pause> Sam is pitching an AI-built internal expense portal for twelve hundred employees. I am chairing the review as Principal Security Architect."
+        },
+        {
+          "speaker": "Sam",
+          "style": "eager, slightly overconfident business builder pitching a shiny demo",
+          "trigger_word": "days",
+          "pause_after_ms": 400,
+          "text": "Thanks for making time, Clara. Our legacy expense tool costs forty thousand dollars a year and everyone hates it. Using an AI coding agent, I built a clean replacement in four days. Employees upload receipt photos, managers click Approve, and Finance exports weekly payouts. We want to launch Monday."
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm, courteous, razor-sharp reviewer shifting from UI to risk",
+          "trigger_word": "money",
+          "pause_after_ms": 750,
+          "text": "Appreciate the initiative, Sam, and the interface looks tidy. Twelve hundred employees moving real reimbursement money puts this in Tier Two financial risk. Let us set the UI demo aside for ten minutes and walk through six quick structural checks."
+        },
+        {
+          "speaker": "Sam",
+          "style": "slightly nervous, bracing for question one",
+          "trigger_word": "shoot",
+          "pause_after_ms": 400,
+          "text": "Sure thing. Go ahead and shoot."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Question 1: Offboarding & Token Storage",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Q1: Fired 9 AM",
+        "left_role": "SAM · PASS 1",
+        "left_text": "7-Day Browser JWT",
+        "right_role": "CLARA · INFOSEC",
+        "right_text": "BLOCKED · Leak",
+        "active_side": "right",
+        "sub": "LOCALSTORAGE FAIL",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "direct, clinical, zero hostility",
+          "trigger_word": "question",
+          "pause_after_ms": 750,
+          "text": "Question one: identity and offboarding. How do employees log in, and where does their token live? If HR terminates a regional manager at nine AM, how many seconds until their approval access dies?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "hesitant, realizing he let the AI pick auth defaults",
+          "trigger_word": "localstorage",
+          "pause_after_ms": 750,
+          "text": "Uh, we wired Google login for email checks, and the AI set up a seven-day JWT stored in localStorage so people do not have to sign in every morning. I assumed turning off their corporate email blocks them."
+        },
+        {
+          "speaker": "Clara",
+          "style": "measured, explaining the exact failure cleanly",
+          "trigger_word": "immediate",
+          "pause_after_ms": 1100,
+          "text": "Two immediate blockers there, Sam. First, a seven-day stateless JWT keeps passing signature checks for six more days even after HR revokes their Okta account. Second, storing tokens in localStorage lets any single cross-site script steal an active finance session. That is a hard stop."
+        },
+        {
+          "speaker": "Sam",
+          "style": "stepping briefly out of character to translate for listeners",
+          "trigger_word": "ouch",
+          "pause_after_ms": 400,
+          "text": "Ouch. Pause the clock for five seconds. Listeners, notice how fast a completely reasonable convenience feature, seven-day stay-logged-in, failed Question One. Let us keep rolling through the grilling before we fix everything on Pass Two."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Question 2 & 3: URL Tampering (IDOR) & Spending Caps",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Q2 & Q3: IDOR",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Button Is Hidden",
+        "right_role": "CLARA · INFOSEC",
+        "right_text": "BLOCKED · Bypass",
+        "active_side": "right",
+        "sub": "NO SERVER CHECK",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "steady, moving to authorization",
+          "trigger_word": "receipt",
+          "pause_after_ms": 750,
+          "text": "Question two: object ownership. Every expense has an ID in the URL, like slash expenses slash 4102. What stops an intern from opening 4101 and viewing a VP's executive travel receipt?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "uncomfortable, realizing the UI-only filter",
+          "trigger_word": "list",
+          "pause_after_ms": 400,
+          "text": "Well, the dashboard list only shows your own expenses, so normal users never see anyone else's link."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, probing Question Three right alongside it",
+          "trigger_word": "five",
+          "pause_after_ms": 750,
+          "text": "Hiding links in the lobby is not a lock on the vault. And Question three: managers have a five-thousand-dollar approval cap. If a manager edits the browser form or sends a raw POST request approving a twenty-five-thousand-dollar expense, does your backend API reject it?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "honest, admitting the AI default trap",
+          "trigger_word": "honestly",
+          "pause_after_ms": 750,
+          "text": "Honestly, I asked the AI to disable the Approve button over five thousand dollars. I never checked whether the backend route verifies the limit or checks who owns the expense."
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm, marking two more red boxes",
+          "trigger_word": "idor",
+          "pause_after_ms": 1100,
+          "text": "Thank you for being candid. That is a textbook IDOR leak plus client-only authority. Both must be enforced inside your backend SQL queries and proven with automated 403 tests."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Question 4: Double-Click Payouts & Race Conditions",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Q4: Double Tap",
+        "left_role": "SAM · PASS 1",
+        "left_text": "UI Spinner Runs",
+        "right_role": "CLARA · INFOSEC",
+        "right_text": "BLOCKED · No Lock",
+        "active_side": "right",
+        "sub": "DUPLICATE WIRE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "focused, raising the financial integrity risk",
+          "trigger_word": "question",
+          "pause_after_ms": 750,
+          "text": "Question four: concurrency. Suppose two co-managers open the same three-thousand-dollar expense at the exact same second, or one manager on airport Wi-Fi retries a timed-out approval tap. What guarantees we never queue two payouts?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "trying to defend with frontend polish",
+          "trigger_word": "spinner",
+          "pause_after_ms": 400,
+          "text": "We added a loading spinner that disables the Approve button after the first click so nobody can double-click it."
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm, dismantling the browser-only spinner",
+          "trigger_word": "browser",
+          "pause_after_ms": 1100,
+          "text": "A browser spinner protects one tab. It does zero against a network retry, two open browser tabs, or two managers clicking within fifty milliseconds. Without a Postgres row lock and a unique Idempotency-Key constraint, Finance will pay duplicates."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Question 5 & 6: Receipt Files & Audit Deletion",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Q5 & Q6: Audit",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Disk + Cascade",
+        "right_role": "CLARA · INFOSEC",
+        "right_text": "BLOCKED · SOX",
+        "active_side": "right",
+        "sub": "DATA WIPED",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "clinical, finishing the six-point audit",
+          "trigger_word": "receipts",
+          "pause_after_ms": 750,
+          "text": "Final two questions. Question five: where are uploaded PDF and photo receipts stored, and can someone guess a public file link? Question six: when a departing employee is removed, what happens to their seven-year tax audit history?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "deflated, recognizing two more AI defaults",
+          "trigger_word": "uploads",
+          "pause_after_ms": 400,
+          "text": "The AI saved images inside a local uploads folder on the server, and I think the user table uses cascade delete."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm yet firm, delivering the Pass One verdict",
+          "trigger_word": "local",
+          "pause_after_ms": 1100,
+          "text": "Local container disk wipes clean on the very first cloud redeploy, and cascade delete on financial rows violates seven-year tax retention. So today's verdict is NOT APPROVED FOR LAUNCH. Fix these six items, bring back test proof, and we will fast-track Pass Two next Tuesday."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Coaching Debrief: Fixing All Six in One Afternoon",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Six Fast Fixes",
+        "rungs": [
+          "1. OIDC + HttpOnly",
+          "2. Server 403",
+          "3. Row Lock",
+          "4. S3 + Archive"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "stepping out of roleplay, reflecting calmly",
+          "trigger_word": "brutal",
+          "pause_after_ms": 400,
+          "text": "Alright, stepping out of the boardroom for sixty seconds. That Pass One felt brutal, yet notice something huge: Clara did not reject the app because Sam is not a software engineer. Every single blocker was a classic AI default."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, encouraging, breaking down the repair timeline",
+          "trigger_word": "afternoon",
+          "pause_after_ms": 750,
+          "text": "Exactly. None of those six fixes require rewriting the whole app or waiting six months for IT. With our Series One and Series Two AGENTS.md guardrails, Sam can instruct his coding agent to close all six gaps in one focused afternoon."
+        },
+        {
+          "speaker": "Sam",
+          "style": "focused, recapping the exact six fixes",
+          "trigger_word": "presigned",
+          "pause_after_ms": 750,
+          "text": "Fix one: wire corporate OIDC SSO with HttpOnly Secure SameSite cookies and a fifteen-minute token backed by server revocation. Fix two and three: enforce ownership and dollar caps inside backend SQL with passing 403 tests. Fix four: wrap approvals in a Postgres SELECT FOR UPDATE transaction plus a unique Idempotency-Key. Fix five and six: move receipts to private encrypted Object Storage with five-minute presigned URLs, and switch deletes to ON DELETE RESTRICT plus archived_at timestamps."
+        },
+        {
+          "speaker": "Clara",
+          "style": "smiling, resetting the scene for Tuesday morning",
+          "trigger_word": "tuesday",
+          "pause_after_ms": 750,
+          "text": "Let us fast-forward to Tuesday morning. Same room, same chair. Watch how differently Pass Two sounds when a non-technical builder brings calm, structured evidence."
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Pass Two: The Calm, Evidence-Backed Defense",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Pass Two Proof",
+        "left_role": "SAM · PASS 2",
+        "left_text": "All 6 Fixed",
+        "right_role": "CLARA · INFOSEC",
+        "right_text": "Cleanest Review",
+        "active_side": "left",
+        "sub": "TESTS GREEN",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "composed, executive, zero defensiveness",
+          "trigger_word": "thanks",
+          "pause_after_ms": 400,
+          "text": "Thanks for the fast follow-up, Clara. I attached our two-page security summary and raw test logs to the ticket. Let me walk through all six items in ninety seconds."
+        },
+        {
+          "speaker": "Sam",
+          "style": "crisp, covering items one through three effortlessly",
+          "trigger_word": "revocation",
+          "pause_after_ms": 750,
+          "text": "First, auth now runs through corporate Okta OIDC inside HttpOnly Secure SameSite cookies, with zero tokens in localStorage and immediate server-side session revocation on HR offboarding. Second and third, every expense route scopes queries strictly by session user ID and manager org tree. It enforces the five-thousand-dollar cap server-side, and automated tests prove cross-user tampering and over-cap calls return HTTP 403."
+        },
+        {
+          "speaker": "Sam",
+          "style": "steady, closing items four through six cleanly",
+          "trigger_word": "restrict",
+          "pause_after_ms": 750,
+          "text": "Fourth, approval writes execute inside a single Postgres ACID transaction using SELECT FOR UPDATE plus a database-enforced unique Idempotency-Key so concurrent clicks never double-pay. Fifth, receipts upload directly to private encrypted S3 with short-lived presigned links and only object keys in SQL. Sixth, foreign keys enforce ON DELETE RESTRICT with soft archive timestamps and an immutable approval audit table."
+        },
+        {
+          "speaker": "Clara",
+          "style": "genuinely impressed, pausing for effect",
+          "trigger_word": "quarter",
+          "pause_after_ms": 1100,
+          "text": "I am looking at your passing 403 test run and Postgres schema right now. <short pause> Sam, this is honestly cleaner than half the engineering reviews we sat through this quarter. One final check: do you have automated daily backups and a rollback plan documented?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "calm, ready with the final receipt",
+          "trigger_word": "managed",
+          "pause_after_ms": 400,
+          "text": "Yes. Managed Postgres Point-in-Time Recovery is active with thirty-day retention, and our runbook in HANDOFF.md documents our one-click rollback and health endpoint."
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "The Verdict & Your Pre-ARB Rehearsal Prompt",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Cleared for Corporate Pilot",
+        "stamp": "APPROVED",
+        "tone": "pass",
+        "sub": "REHEARSE BEFORE THE ROOM",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, stamping conditional approval cleanly",
+          "trigger_word": "approved",
+          "pause_after_ms": 750,
+          "text": "Approved for your fifty-user Finance pilot this Monday, with full twelve-hundred-employee rollout after two clean weeks of logs. Well done."
+        },
+        {
+          "speaker": "Sam",
+          "style": "energized, turning directly to the audience",
+          "trigger_word": "notice",
+          "pause_after_ms": 400,
+          "text": "Notice the secret weapon behind Pass Two: Sam never walked into the real boardroom cold. He rehearsed the exact six questions with his AI beforehand and brought hard proof instead of hope."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close with copy-paste rehearsal prompt",
+          "trigger_word": "before",
+          "pause_after_ms": 1100,
+          "text": "Before your next corporate review, open a fresh thread and paste this prompt. <short pause> Simulate a skeptical corporate ARB grilling our app across SSO revocation, IDOR 403 ownership, server caps, double-submit locks, private file storage, and immutable audit trails. Flag every gap in our repo and draft our ninety-second defense script."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, closing ARB Ep 01 and teasing Ep 02",
+          "trigger_word": "privacy",
+          "pause_after_ms": 400,
+          "text": "Grab the complete six-question ARB defense sheet free in the repo link below. Next time in The ARB Room Episode Two, Sam faces the Data Privacy Officer defending an internal HR Policy RAG Bot."
+        }
+      ]
+    }
+  ]
+}

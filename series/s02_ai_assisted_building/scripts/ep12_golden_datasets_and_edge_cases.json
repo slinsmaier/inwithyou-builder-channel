@@ -1,0 +1,268 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "12",
+  "slug": "golden_datasets_and_edge_cases",
+  "format": "core_course",
+  "phase": "Phase 3 · Verification Without a CS Degree",
+  "title": "Seed Data & Edge Cases That Expose AI Lies",
+  "youtube_title": "S02 Ep 12: Realistic Seed Data That Exposes AI Demo Lies | AI Building",
+  "mental_model": "Stress-Testing Plumbing at Peak Load",
+  "accent": "ochre",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Supply Chain portal looks instant and spotless with the AI's five sample rows named Alice and Bob. On launch morning, uploading four thousand real suppliers with accents, empty tax IDs, and long legal names freezes the browser tab and breaks every table layout.",
+  "tags": [
+    "seed data testing",
+    "edge case testing non engineers",
+    "realistic test data",
+    "AI coding demo trap",
+    "frontend table performance",
+    "enterprise software QA",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 12",
+    "phase_tag": "VERIFICATION WITHOUT CODE",
+    "headline": "Stress-Test With Seed Data",
+    "graphic_kicker": "PEAK LOAD CHECK",
+    "graphic_big": "5K",
+    "graphic_sub": "ROWS NOT 5 SAMPLES"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Coding agents seed local apps with five pristine rows (short English names, clean integers, zero nulls), hiding pagination bugs, slow queries, broken layouts, and CSV encoding crashes until launch day.",
+    "production_fix": "Generate a synthetic seed script with realistic corporate scale (2,000+ rows) and deliberate ugliness: long names, Unicode accents, null optional fields, duplicate dates, and boundary dollar amounts.",
+    "prompt_to_probe_ai": "Write a synthetic seed script inserting 2,000 realistic non-PII records including empty optional fields, accented international names, 80-character vendor titles, zero and max dollar amounts, and duplicate timestamps so we can test pagination and search.",
+    "arb_infosec_question": "Did you test this app with realistic row counts and messy international inputs using synthetic data rather than copying real production PII?",
+    "agent_rule": "Never test against 5 pristine sample rows or copied production PII; maintain a synthetic seed script with >= 1,000 messy, international, boundary-case records."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Five-Row Alice-and-Bob Illusion",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Five Rows Lied",
+        "stat": "5 vs 4K",
+        "stat_label": "Demo Rows vs Launch Day",
+        "sub": "BROWSER FROZE AT 9 AM",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "relatable, describing a classic launch-day crash",
+          "trigger_word": "alice",
+          "pause_after_ms": 400,
+          "text": "Picture a Supply Chain supplier portal that looked crisp and instant all week on staging. The AI had seeded it with five tidy sample vendors named Alice, Bob, and Acme Supply."
+        },
+        {
+          "speaker": "Sam",
+          "style": "dry, landing launch morning chaos",
+          "trigger_word": "four",
+          "pause_after_ms": 750,
+          "text": "At nine Monday morning, Operations imported four thousand real global suppliers. The screen froze for twelve seconds because the app had no pagination, German umlauts scrambled in CSV export, and long legal entity names blew every button off the screen."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, diagnosing why AI demos fool us",
+          "trigger_word": "toy",
+          "pause_after_ms": 750,
+          "text": "Five clean toy rows hide almost every real engineering flaw. Queries look fast without indexes, screens look clean without pagination, and math looks accurate when zero fields are blank."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Stress-Testing Plumbing at Peak Load",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Test At Real Pressure",
+        "left_tag": "TOY SEED",
+        "left_text": "5 Clean Sample Rows",
+        "wall_text": "PRESSURE TEST",
+        "right_tag": "STRESS SEED",
+        "right_text": "2,000 Messy Synthetic Rows",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the plumbing pressure-test analogy",
+          "trigger_word": "pressure",
+          "pause_after_ms": 750,
+          "text": "Before a commercial plumber signs off a building, they never test pipes with one teacup of water. <short pause> They pump real operating pressure through the entire system to see which joint sweats before tenants move in."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, raising the privacy warning immediately",
+          "trigger_word": "should",
+          "pause_after_ms": 400,
+          "text": "Wait. Does that mean I should export our real production vendor database and load it onto my laptop to test?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "firm, clear InfoSec guardrail",
+          "trigger_word": "never",
+          "pause_after_ms": 1100,
+          "text": "Never copy real production customer or employee PII into local dev laptops or AI coding sessions. <short pause> Instead, ask your agent to generate a synthetic seed script that mirrors real scale and ugliness using one hundred percent fake names and fake IDs."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Five Ugly Inputs Every Seed Script Must Include",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Five Ugly Seed Cases",
+        "rungs": [
+          "1. 2K+ Rows",
+          "2. Accents & Long Names",
+          "3. Blank Fields",
+          "4. Zero & Max $"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, wanting the exact recipe",
+          "trigger_word": "ugly",
+          "pause_after_ms": 400,
+          "text": "Give me the exact five ugly data shapes I should ask the AI to put inside every synthetic seed script."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, ticking off the five ugly shapes",
+          "trigger_word": "volume",
+          "pause_after_ms": 750,
+          "text": "First, real volume: at least two thousand rows so missing pagination and slow search jump out immediately. Second, ugly text: eighty-character German or Japanese legal names, apostrophes, and accented characters like O'Connor and Muller."
+        },
+        {
+          "speaker": "Clara",
+          "style": "measured, finishing items three to five",
+          "trigger_word": "blank",
+          "pause_after_ms": 750,
+          "text": "Third, blank optional fields so null values never crash a screen. Fourth, boundary numbers: zero dollars, one cent, ninety-nine million dollars, and negative refunds. Fifth, exact date boundaries like midnight New Year's Eve across timezones."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "What Breaks Immediately (And Saves Your Launch)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Break Early, Ship Calm",
+        "bad_tag": "5 ROWS",
+        "bad_text": "No Paging · No Index",
+        "bad_meta": "CRASHES",
+        "good_tag": "2K ROWS",
+        "good_text": "Exposes Slow Pages",
+        "good_meta": "CALM LAUNCH",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "smiling, listing the bugs that pop out in ten seconds",
+          "trigger_word": "seconds",
+          "pause_after_ms": 400,
+          "text": "Load two thousand ugly synthetic rows and refresh your browser. Within ten seconds, four hidden bugs scream at you: missing page controls, clipped headers, broken apostrophe search, and slow sorting."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, connecting back to effortless fixes",
+          "trigger_word": "fixing",
+          "pause_after_ms": 750,
+          "text": "And fixing those four issues on Thursday afternoon with your coding agent takes fifteen minutes. Fixing them Monday morning while forty buyers sit on an outage call feels like ten years."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, asking about mobile and narrow screens too",
+          "trigger_word": "check",
+          "pause_after_ms": 400,
+          "text": "One more ugly check: open those two thousand rows on a narrow laptop window. Eighty-character vendor names expose broken text wrapping right away."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, agreeing",
+          "trigger_word": "right",
+          "pause_after_ms": 750,
+          "text": "Right. Fixing column truncation and UTF-8 CSV headers takes five minutes when you see the bug live on realistic synthetic data."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Keep One Repeatable Seed Command in Your Repo",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "One-Command Stress Seed",
+        "nodes": [
+          "Wipe Local DB",
+          "Run Seed Script",
+          "Test 2K Rows",
+          "Verify Exports"
+        ],
+        "highlight_index": 1,
+        "sub": "ZERO REAL PII USED",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, giving the repeatable repo habit",
+          "trigger_word": "script",
+          "pause_after_ms": 750,
+          "text": "Commit that synthetic seed script right into your repository with one simple command, like seed stress data. Every time you add a search bar, filter, or CSV export, run it against those two thousand ugly rows."
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting the InfoSec review win",
+          "trigger_word": "synthetic",
+          "pause_after_ms": 400,
+          "text": "And when InfoSec asks what data lives in your staging environment, you smile and point straight to the synthetic seed script: zero production PII anywhere."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, underlining the CSV encoding catch",
+          "trigger_word": "excel",
+          "pause_after_ms": 750,
+          "text": "Also test opening every exported CSV directly inside Excel on Windows and Mac. Adding a UTF-8 byte order mark stops accented international supplier names from turning into garbled symbols."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Synthetic Stress-Seed Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Generate Ugly Seed Data",
+        "slip_title": "SEED PROMPT",
+        "lines": [
+          "Seed 2,000 synthetic rows:",
+          "Nulls · Accents · Long names",
+          "Zero real PII."
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "pagination",
+          "pause_after_ms": 1100,
+          "text": "Run this prompt before any stakeholder demo. <short pause> Write a synthetic seed script inserting two thousand realistic non-PII records. Include blank optional fields, accented international names, eighty-character titles, and boundary dollar values. Then test pagination and exports."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 13",
+          "trigger_word": "pressure",
+          "pause_after_ms": 400,
+          "text": "Pressure-test your pipes before moving tenants in. Next in Episode Thirteen, we show you how to escape the dreaded infinite AI bug-fix loop when your agent keeps apologizing and failing."
+        }
+      ]
+    }
+  ]
+}

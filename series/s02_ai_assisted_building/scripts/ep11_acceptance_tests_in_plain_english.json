@@ -1,0 +1,260 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "11",
+  "slug": "acceptance_tests_in_plain_english",
+  "format": "core_course",
+  "phase": "Phase 3 · Verification Without a CS Degree",
+  "title": "Writing Acceptance Tests in Plain English",
+  "youtube_title": "S02 Ep 11: Write Automated Tests in Plain English | AI Building",
+  "mental_model": "The Building Inspector's Punch List",
+  "accent": "moss",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Finance Ops team ships a quarterly bonus calculator after manually clicking through two happy examples. On Friday afternoon, a negative adjustment and a zero-commission contractor crash the export and delay payroll for ninety employees.",
+  "tags": [
+    "acceptance testing non engineers",
+    "AI test driven development",
+    "automated tests without coding",
+    "Given When Then tests",
+    "Cursor Claude Code testing",
+    "enterprise internal tools",
+    "QA for vibe coding",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 11",
+    "phase_tag": "VERIFICATION WITHOUT CODE",
+    "headline": "Plain-English Tests",
+    "graphic_kicker": "INSPECTOR PUNCH LIST",
+    "graphic_big": "PASS",
+    "graphic_sub": "GIVEN · WHEN · THEN"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders rely on clicking one happy path in the browser while coding agents either skip tests completely or write shallow unit tests that mock away real database and auth rules.",
+    "production_fix": "Write five to eight plain-English Given-When-Then acceptance scenarios covering happy paths, boundary limits, and forbidden actions, and force the agent to keep them green before every commit.",
+    "prompt_to_probe_ai": "Convert these five plain-English Given-When-Then business rules into automated end-to-end integration tests hitting our real API routes and test database. Run them now and show raw pass/fail output.",
+    "arb_infosec_question": "Which automated tests prove your spending caps, role denials, and edge-case calculations still hold after every code change?",
+    "agent_rule": "Write and run automated Given-When-Then acceptance tests covering both allowed actions and 403/400 rejection cases before declaring any slice complete."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Manual Click-Test That Missed Payroll",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Two Clicks Missed Ninety",
+        "stat": "90",
+        "stat_label": "Employees Delayed Friday",
+        "sub": "HAPPY PATH ONLY",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "energetic, kicking off Phase 3 with a real payroll scare",
+          "trigger_word": "welcome",
+          "pause_after_ms": 400,
+          "text": "Welcome to Phase Three: Verification Without a CS Degree. Last quarter a Finance Ops lead built a bonus calculator with an AI agent, tested two normal employees by hand, saw green numbers, and shipped it."
+        },
+        {
+          "speaker": "Sam",
+          "style": "dry, landing the Friday failure",
+          "trigger_word": "zero",
+          "pause_after_ms": 750,
+          "text": "On Friday afternoon, two edge cases hit production: a contractor with zero commission and a sales rep with a negative clawback. The export crashed hard and delayed payroll for ninety people."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp, framing the testing mindset",
+          "trigger_word": "clicking",
+          "pause_after_ms": 750,
+          "text": "Manual clicking only proves that the one scenario you remembered today works right now. It tells you nothing about edge cases, and nothing about whether tomorrow's prompt quietly broke yesterday's math."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Building Inspector's Punch List",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "The Inspector's Punch List",
+        "left_tag": "MANUAL HOPE",
+        "left_text": "Click 2 Happy Forms",
+        "wall_text": "AUTO TESTS",
+        "right_tag": "PROOF",
+        "right_text": "10 Checks Every Commit",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the construction inspection mental model",
+          "trigger_word": "inspector",
+          "pause_after_ms": 750,
+          "text": "Think of a city building inspector walking into our finished room with a clipboard. <short pause> The inspector never asks the contractor, hey, does the wiring look good? They plug a tester into every outlet and flip every breaker."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, removing the coding barrier",
+          "trigger_word": "technical",
+          "pause_after_ms": 400,
+          "text": "Hold on. Non-technical builders do not know pytest or Jest syntax. How do we build an automated inspector punch list without coding?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, teaching Given-When-Then in one breath",
+          "trigger_word": "three",
+          "pause_after_ms": 1100,
+          "text": "You write every check in plain English using three simple words: Given, When, Then. Given a starting state, when a user takes one action, then this exact outcome must happen. Your coding agent translates those English lines into real runnable test code in ten seconds."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Three Buckets Every Punch List Needs",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Three Test Buckets",
+        "rungs": [
+          "1. Happy Business Path",
+          "2. Boundary & Ugly Inputs",
+          "3. Forbidden 403 Abuse"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, wanting to know how many checks to write",
+          "trigger_word": "write",
+          "pause_after_ms": 400,
+          "text": "I do not want to write a hundred tests for a small internal tool. What is the leanest punch list that catches ninety percent of real corporate bugs?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "structured, ticking off the three buckets",
+          "trigger_word": "buckets",
+          "pause_after_ms": 750,
+          "text": "Aim for just six to eight scenarios split across three buckets. Bucket one: two happy paths proving the core business calculation and save work cleanly. Bucket two: three ugly boundary cases like zero, negative numbers, missing fields, or huge decimals."
+        },
+        {
+          "speaker": "Clara",
+          "style": "authoritative, landing bucket three",
+          "trigger_word": "forbidden",
+          "pause_after_ms": 750,
+          "text": "Bucket three is the one InfoSec cheers for: two or three forbidden abuse checks. Given a junior analyst, when they send an approval request directly to the API, then the server must return HTTP 403 and leave the database row untouched."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting straight to Friday's payroll save",
+          "trigger_word": "clawback",
+          "pause_after_ms": 400,
+          "text": "Had that Finance lead written two Bucket Two lines for zero commission and negative clawback, the AI would have caught and fixed both bugs before anyone even opened staging."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Real Integration Tests vs. Fake Mock Tests",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Test Real Pipes",
+        "bad_tag": "MOCK TEST",
+        "bad_text": "Fake Memory Array",
+        "bad_meta": "GREEN LIES",
+        "good_tag": "REAL TEST",
+        "good_text": "Hits Real API + DB",
+        "good_meta": "HONEST",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "firm, exposing a classic AI testing shortcut",
+          "trigger_word": "mock",
+          "pause_after_ms": 750,
+          "text": "Watch out for one sneaky shortcut coding agents take when you ask for tests. They mock out the database and auth layer so the test passes in memory without ever touching real SQL constraints or real permission middleware."
+        },
+        {
+          "speaker": "Sam",
+          "style": "wry, naming the danger",
+          "trigger_word": "green",
+          "pause_after_ms": 400,
+          "text": "So twenty green checkmarks print in the terminal while the real login gate is completely broken."
+        },
+        {
+          "speaker": "Clara",
+          "style": "clear, setting the standard",
+          "trigger_word": "real",
+          "pause_after_ms": 750,
+          "text": "Require integration tests that call your real HTTP routes against a real test database. And make sure the agent shows you the raw terminal output with exact pass counts, never just a chat message claiming tests look good."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Run the Full Punch List After Every Edit",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Test After Every Slice",
+        "nodes": [
+          "Write 6 Lines",
+          "Agent Codes",
+          "Run Suite",
+          "Zero Regressions"
+        ],
+        "highlight_index": 2,
+        "sub": "SAFETY NET FOR FUTURE PROMPTS",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "appreciative, spotting how this kills prompt drift",
+          "trigger_word": "drift",
+          "pause_after_ms": 400,
+          "text": "Wait. This also kills silent prompt drift from Episode One. Three weeks later, if an agent accidentally deletes my manager cap check while adding a chart, the punch list turns bright red in three seconds."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, confirming the compounding effect",
+          "trigger_word": "fearless",
+          "pause_after_ms": 750,
+          "text": "That is why senior teams invest in tests early. A solid six-scenario punch list makes you fearless when adding features because you know immediately if an edit broke yesterday's rules."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Given-When-Then Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Turn English Into Proof",
+        "slip_title": "TEST GENERATOR PROMPT",
+        "lines": [
+          "Turn these Given-When-Then",
+          "rules into real API tests.",
+          "Include 403 block checks."
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "raw",
+          "pause_after_ms": 1100,
+          "text": "Save your scenarios in a plain file called TESTS.md and send this prompt after every slice. <short pause> Convert every Given-When-Then scenario into real API integration tests against our test database, include 403 rejection checks, run them now, and paste the raw output."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 12",
+          "trigger_word": "seed",
+          "pause_after_ms": 400,
+          "text": "Six lines of English, permanent protection against silent regressions. Next in Episode Twelve, we build realistic seed data and nasty edge cases that expose AI demo lies in seconds."
+        }
+      ]
+    }
+  ]
+}

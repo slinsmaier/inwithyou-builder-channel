@@ -1,0 +1,261 @@
+{
+  "series_id": "s02",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "ep_num": "14",
+  "slug": "security_prompting_and_red_teaming",
+  "format": "core_course",
+  "phase": "Phase 3 · Verification Without a CS Degree",
+  "title": "Making Your AI Red-Team Its Own Code",
+  "youtube_title": "S02 Ep 14: Make Your AI Red-Team Its Own Code Before InfoSec | AI Building",
+  "mental_model": "Hiring an Independent Home Inspector",
+  "accent": "brick",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "A Procurement Operations lead finishes building a supplier RFP portal and asks a fresh AI session to attack it like a hostile InfoSec reviewer. In forty seconds, the red-team pass catches an IDOR leak where any logged-in vendor could download a rival vendor's bid PDF by changing one URL number.",
+  "tags": [
+    "AI red teaming code",
+    "security audit with AI",
+    "IDOR detection non engineers",
+    "pre InfoSec review checklist",
+    "Cursor Claude Code security",
+    "enterprise app security",
+    "non technical builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S02 · EP 14",
+    "phase_tag": "VERIFICATION WITHOUT CODE",
+    "headline": "Red-Team Before InfoSec",
+    "graphic_kicker": "FRESH INSPECTOR",
+    "graphic_big": "5",
+    "graphic_sub": "ATTACK PASSES IN 2 MIN"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders ask the same coding thread that just wrote the feature whether the code is secure, triggering polite confirmation bias that rubber-stamps obvious IDOR, injection, and secret-exposure bugs.",
+    "production_fix": "Open a brand-new, read-only chat thread framed as a hostile corporate InfoSec reviewer and run a structured five-point attack sweep (IDOR, client-trust bypass, secret leaks, SQL/XSS injection, and missing rate limits) before opening any PR.",
+    "prompt_to_probe_ai": "Act as a skeptical corporate InfoSec security engineer. Read our API routes and database queries with zero trust. Try to break this app across five attacks: cross-user IDOR, client-side cap bypass, leaked frontend secrets, SQL or HTML injection, and missing rate limits. Report exact file paths and concrete exploits.",
+    "arb_infosec_question": "What independent adversarial review did you run against your own endpoints before requesting corporate security sign-off?",
+    "agent_rule": "Before any staging deploy or PR, run a separate read-only adversarial security audit checking IDOR ownership, server-side cap enforcement, zero client secrets, parameterized SQL, and rate limits."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Forty-Second Catch That Saved a Supplier Launch",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Forty Seconds Saved Launch",
+        "stat": "40s",
+        "stat_label": "Red-Team Caught Rival PDF Leak",
+        "sub": "BEFORE INFOSEC SAW IT",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "upbeat, telling a win story from a sharp non-technical builder",
+          "trigger_word": "supplier",
+          "pause_after_ms": 400,
+          "text": "Here is a story with a happy ending. A Procurement Operations lead finished an AI-built supplier RFP portal and had twenty minutes before her InfoSec intake meeting."
+        },
+        {
+          "speaker": "Sam",
+          "style": "impressed, landing the catch",
+          "trigger_word": "rival",
+          "pause_after_ms": 750,
+          "text": "Instead of praying, she opened a brand-new chat thread and told the AI to attack her repo like a hostile security auditor. Forty seconds later, it flagged an IDOR bug where any logged-in supplier could download a rival vendor's bid PDF just by changing one number in the URL."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, explaining why she fixed it calmly before the meeting",
+          "trigger_word": "fixed",
+          "pause_after_ms": 750,
+          "text": "She fixed that bug in three minutes, added an automated 403 test, and walked into her InfoSec review showing the exact issue she caught and closed herself. Her security team signed off the very next afternoon."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Hiring an Independent Home Inspector",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Never Grade Own Homework",
+        "left_tag": "BUILDER THREAD",
+        "left_text": "Biased · Says Looks Good",
+        "wall_text": "NEW THREAD",
+        "right_tag": "RED-TEAM AUDITOR",
+        "right_text": "Hostile · Finds Real Exploits",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, painting the independent home inspector picture",
+          "trigger_word": "inspector",
+          "pause_after_ms": 750,
+          "text": "Never ask the contractor who just wired your house to sign their own safety certificate. <short pause> You hire an independent home inspector with fresh eyes whose sole job is finding every loose wire."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, asking why the same chat thread fails at auditing",
+          "trigger_word": "thread",
+          "pause_after_ms": 400,
+          "text": "Wait. Why does asking the same AI chat thread, hey, is our code secure, almost always return a cheerful yes?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "incisive, naming confirmation bias in context windows",
+          "trigger_word": "because",
+          "pause_after_ms": 1100,
+          "text": "Because the builder thread is packed with its own earlier explanations justifying every shortcut it took. When you ask that thread to judge itself, it anchors on its own work and defends it. A fresh read-only thread with an adversarial role has zero emotional investment in yesterday's code."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Five-Attack Corporate Red-Team Sweep",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Five Red-Team Checks",
+        "rungs": [
+          "1. Cross-User IDOR Access",
+          "2. Client-Only Cap Bypass",
+          "3. Leaked Frontend Secrets",
+          "4. Injection & Rate Limits"
+        ],
+        "highlight_index": 0,
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "practical, wanting the exact five attack targets",
+          "trigger_word": "five",
+          "pause_after_ms": 400,
+          "text": "Give me the exact five corporate attack checks to hand my fresh red-team thread every single week."
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp, ticking off the five concrete attacks",
+          "trigger_word": "ownership",
+          "pause_after_ms": 750,
+          "text": "Attack one: cross-user IDOR. Check every route accepting an ID to confirm the server verifies exact user ownership and tenant scope. Attack two: client bypass. Verify every dollar cap and role gate lives on the backend."
+        },
+        {
+          "speaker": "Clara",
+          "style": "authoritative, completing attacks three through five",
+          "trigger_word": "secrets",
+          "pause_after_ms": 750,
+          "text": "Attack three: frontend secrets. Scan every browser-bundled file for private keys or internal URLs. Attack four: injection. Confirm one hundred percent parameterized SQL and escaped HTML. Attack five: abuse controls. Check rate limits on login, search, export, and AI routes."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Demand Concrete Exploits, Not Vague Advice",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Exploits Beat Lectures",
+        "bad_tag": "VAGUE AUDIT",
+        "bad_text": "Consider Better Security",
+        "bad_meta": "USELESS NOISE",
+        "good_tag": "EXPLOIT REPORT",
+        "good_text": "File · Line · Exact Attack",
+        "good_meta": "FIX IN 3 MIN",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wry, recalling generic AI audit reports",
+          "trigger_word": "generic",
+          "pause_after_ms": 400,
+          "text": "Sometimes when I ask an AI for a security review, it gives me twenty generic bullet points like consider rotating passwords and monitor traffic. How do I stop that noise?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "sharp, giving the exact constraint",
+          "trigger_word": "force",
+          "pause_after_ms": 750,
+          "text": "Force it to report only findings backed by an exact file path, line number, and step-by-step exploit path showing how an employee could actually abuse your route today. No concrete exploit means no noise."
+        },
+        {
+          "speaker": "Sam",
+          "style": "curious, asking which model to use for red-teaming",
+          "trigger_word": "should",
+          "pause_after_ms": 400,
+          "text": "Should I run this hostile audit with the strongest reasoning model I have access to, even if I built the screens with a faster model?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "emphatic, giving a clear yes",
+          "trigger_word": "strongest",
+          "pause_after_ms": 750,
+          "text": "Always pick your strongest reasoning model for security audits. Spending fifty cents on one thorough red-team pass is the cheapest insurance in enterprise software."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Close Every Red-Team Finding With a Guardrail Test",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Find, Fix, Lock Forever",
+        "nodes": [
+          "Fresh Audit",
+          "Rank Top 3",
+          "Fix Code",
+          "Add 403 Test"
+        ],
+        "highlight_index": 3,
+        "sub": "PRE-INFOSEC SUPERPOWER",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structured, showing the four-step close loop",
+          "trigger_word": "inspector",
+          "pause_after_ms": 750,
+          "text": "Once the inspector hands you a ranked list of findings, fix the top severity bugs immediately. Then write one automated test per finding proving that attack now returns 403 or 400."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting to instant executive credibility",
+          "trigger_word": "walking",
+          "pause_after_ms": 400,
+          "text": "Walking into corporate InfoSec with a short table showing three self-caught exploits and three passing regression tests builds instant trust with your security team."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Your Hostile Inspector Prompt",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Run Hostile Audit Pass",
+        "slip_title": "FRESH-THREAD RED TEAM",
+        "lines": [
+          "Act as hostile InfoSec.",
+          "Hunt IDOR · Caps · Secrets.",
+          "Exact files + exploits only."
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, decisive close",
+          "trigger_word": "trust",
+          "pause_after_ms": 1100,
+          "text": "Open a brand-new thread before every staging release and run this prompt. <short pause> Act as a skeptical corporate InfoSec engineer with zero trust. Attack our API routes and queries for IDOR, client-only caps, leaked secrets, injection, and missing rate limits. Report exact files and concrete exploits only."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, previewing Episode 15",
+          "trigger_word": "checkpoints",
+          "pause_after_ms": 400,
+          "text": "Catch your own bugs before InfoSec ever opens the ticket. Next in Episode Fifteen, we cover the simplest safety net in software: using Git commits as fearless jobsite checkpoints."
+        }
+      ]
+    }
+  ]
+}
