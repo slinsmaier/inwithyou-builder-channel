@@ -1,0 +1,251 @@
+{
+  "series_id": "s10",
+  "series_title": "Decode Engineering: Executive Tech Fluency",
+  "ep_num": "10",
+  "slug": "how_ai_changes_pm_ops_and_engineering_teams",
+  "format": "executive_briefing",
+  "phase": "Season 1 · Bridging Business & Engineering",
+  "title": "How AI Coding Tools Redraw the Line Between Product, Ops & Engineering",
+  "youtube_title": "Decode Engineering Ep 10: How AI Coding Tools Redraw Product, Ops & Engineering Operating Models",
+  "mental_model": "Architects With Instant 3D Printing Partnering With Structural Engineers",
+  "accent": "teal",
+  "clara_label": "CLARA · VP ARCHITECTURE",
+  "sam_label": "SAM · PRODUCT & OPS LEAD",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "Now that PMs and Ops leads can spin up working prototypes in two hours using Cursor, Claude Code, or Antigravity, half the company wonders 'do we still need as many engineers?' while engineers worry about drowning in unmaintainable shadow IT. Clara draws the clear 3-Lane Corporate AI Operating Model showing what business builders now own safely, what Engineering owns harder than ever, and how both sides ship 3x faster together.",
+  "tags": [
+    "AI coding tools PM engineering operating model",
+    "shadow IT vs governed citizen builders",
+    "how AI changes product management engineering",
+    "3 lane enterprise AI building framework",
+    "non technical builders governance",
+    "executive tech fluency",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "DECODE · 10",
+    "phase_tag": "EXECUTIVE BRIEFING",
+    "headline": "The New AI Team",
+    "graphic_kicker": "PM · OPS · ENGINEERING",
+    "graphic_big": "3 LANES",
+    "graphic_sub": "FASTER SPECS · STRONGER CORE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Companies either ban non-technical staff from AI coding tools out of shadow-IT fear, or let business teams push unreviewed AI prototypes straight into production with customer data and zero engineering guardrails.",
+    "production_fix": "Adopt the 3-Lane Corporate Builder Operating Model: Lane 1 (Sandbox Prototypes & Interactive Specs owned by PM/Ops with synthetic data only), Lane 2 (Governed Internal Tier-1 Apps built on blessed company templates with SSO + AGENTS.md + CI gates), and Lane 3 (Mission-Critical & Tier-2/3 Production Systems owned by Software Engineering for durability, security, scale, and 24/7 on-call).",
+    "prompt_to_probe_ai": "Classify our proposed AI-built tool cleanly across the 3-Lane Operating Model (Lane 1 Throwaway Interactive Spec, Lane 2 Governed Internal Tool on Blessed Template, or Lane 3 Engineering-Owned Production Service) based on data tier, user count, external integrations, and uptime SLA, and list the exact handoff or governance artifacts required.",
+    "arb_infosec_question": "Which operating lane does this AI-built app belong in, does it touch real customer or HR data, and who holds explicit Day-2 security patching and on-call ownership?",
+    "agent_rule": "Govern AI-assisted building with the 3-Lane Operating Model: celebrate PM/Ops owning Lane 1 synthetic prototypes and Lane 2 blessed-template internal tools, while keeping Lane 3 Tier-2/3 data, multi-tenant isolation, and 24/7 production systems firmly under Engineering ownership."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Elephant In Every Executive Staff Meeting Today",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Two Wrong Extremes",
+        "stat": "Ban vs. Chaos",
+        "stat_label": "Shadow IT Fear vs. Unreviewed AI Prod",
+        "sub": "ADOPT THE 3-LANE MODEL",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp host launching Episode Ten of Decode Engineering",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Ten of Decode Engineering! Today we address the biggest organizational shift sweeping every modern company. How AI coding tools like Cursor, Claude Code, and Antigravity redraw the working line between Product, Operations, and Software Engineering."
+        },
+        {
+          "speaker": "Sam",
+          "style": "voicing both halves of the real corporate debate honestly",
+          "trigger_word": "extremes",
+          "pause_after_ms": 400,
+          "text": "I watch companies split into two unhealthy extremes! Extreme One bans PMs and Ops leads from AI coding tools completely out of shadow-IT fear, killing huge speed gains. Extreme Two tells non-engineers 'just build and ship whatever you want to production! ' until InfoSec discovers forty unpatched apps leaking spreadsheets!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling our physical mental model sharply",
+          "trigger_word": "printing",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: Architects With Instant 3D Printing Partnering With Structural Engineers! <short pause> Giving designers a 3D printer did NOT make structural engineers obsolete! Designers stop writing vague 40-page descriptions and hand over exact clickable models in hours. Structural engineers skip weeks of guesswork and focus 100 percent on steel beams, seismic safety, and foundations!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 3-Lane Corporate Builder Operating Model",
+      "visual": {
+        "layout": "ladder",
+        "headline": "3 Builder Lanes",
+        "rungs": [
+          "Lane 1: Synthetic Prototypes",
+          "Lane 2: Blessed Internal Tools",
+          "Lane 3: Eng Core Production",
+          "Clear Graduation Gate"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "laying out all three lanes cleanly so every leader sees exact boundaries",
+          "trigger_word": "lanes",
+          "pause_after_ms": 1100,
+          "text": "Winning enterprises draw THREE crystal-clear lanes based strictly on data risk and blast radius! <short pause> Lane One is Synthetic Prototypes and Live Interactive Specs owned directly by PM, Ops, and Finance! Zero real customer data, zero production credentials. Builders test five ideas with real users in one afternoon and throw four away guilt-free!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "unpacking Lane Two (Governed Internal Tools) cleanly",
+          "trigger_word": "blessed",
+          "pause_after_ms": 400,
+          "text": "Lane Two is Governed Internal Tier-1 Tools! Platform Engineering publishes ONE blessed company starter template pre-wired with Okta SSO, managed Postgres, structured logs, our AGENTS. md guardrail rules, and automated CI checks! Trained business builders can safely build small internal trackers inside Lane Two without waiting six months in Engineering's backlog!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "defining Lane Three where Software Engineering matters more than ever",
+          "trigger_word": "durability",
+          "pause_after_ms": 750,
+          "text": "And Lane Three is Mission-Critical, Customer-Facing, and Tier-2 or Tier-3 Regulated Systems. Billing, multi-tenant customer portals, HR compensation, ERP syncs, and high-traffic APIs! Software Engineering owns Lane Three harder than ever: identity physics, ACID integrity, zero-downtime migrations, security architecture, and 24/7 on-call durability!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "What Changes Inside Daily PM, Ops & Engineering Workflows",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Upgraded Craft",
+        "left_tag": "PM & OPS NOW",
+        "left_text": "Live Models · Evals · Specs",
+        "wall_text": "3X FAST",
+        "right_tag": "ENG NOW",
+        "right_text": "Platforms · Systems · Scale",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "highlighting how dramatically better specs become when PMs prototype first",
+          "trigger_word": "think",
+          "pause_after_ms": 400,
+          "text": "Think how much wasted engineering work vanishes overnight! Before AI tools, engineers spent thirty percent of every quarter building the wrong thing from ambiguous text PRDs. Now a PM tests a live Lane One model with ten users on Tuesday, uncovers every tricky edge case on Wednesday. Hands Engineering a rock-solid five-file Handoff Kit on Thursday!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing how Engineering roles evolve upward toward platform and system craft",
+          "trigger_word": "guardrails",
+          "pause_after_ms": 750,
+          "text": "Meanwhile, great engineers stop hand-coding repetitive CRUD forms and step up into higher-impact platform leadership: building blessed Lane Two templates, authoring company-wide AGENTS. md and CI guardrails, mentoring builders in ARB reviews, and architecting durable distributed systems!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting how eval writing becomes a brand-new shared skill for domain experts",
+          "trigger_word": "evals",
+          "pause_after_ms": 400,
+          "text": "Look at AI evaluation suites too! Finance, Legal, and Ops leaders are the ONLY people who know whether an AI contract flag or forecast is truly accurate. Domain experts owning Golden Evals while engineers own deployment pipelines is pure magic!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Four Rules To Roll Out The 3-Lane Model Without Friction",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Smooth Rollout Plan",
+        "nodes": [
+          "Publish 3 Lanes",
+          "Ship 1 Template",
+          "Share AGENTS.md",
+          "Set Graduation Bar"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how a VP or COO actually introduces this operating model next quarter",
+          "trigger_word": "quarter",
+          "pause_after_ms": 400,
+          "text": "If a COO and VP of Engineering want to launch this clean operating model next quarter. What exact four steps get both sides pulling in the exact same direction?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering the four-step executive rollout plan crisply",
+          "trigger_word": "graduation",
+          "pause_after_ms": 750,
+          "text": "Step One: publish a one-page 3-Lane Charter signed jointly by Product, InfoSec, and Engineering so zero ambiguity exists about synthetic data versus production! Step Two: have Platform Engineering maintain ONE blessed Lane Two starter repo with Okta and Postgres pre-wired. Step Three: drop shared AGENTS. md architecture rules into every builder's IDE so AI asks security questions BEFORE writing code! Step Four: set a clear graduation bar (like fifty daily users or Tier-2 data) that automatically triggers a Production Readiness Review into Lane Three!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting that office hours beat slow bureaucracy for Lane Two internal builders",
+          "trigger_word": "office",
+          "pause_after_ms": 400,
+          "text": "Run one thirty-minute weekly Architecture Office Hour where Ops builders show their Lane Two prototypes early! Catching an IDOR or database grain bug on Day Two takes five minutes instead of blocking launch on Day Thirty."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "AI Default Trap vs. High-Trust Shared Craft",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Turf vs. Alliance",
+        "bad_tag": "BAN / YOLO",
+        "bad_text": "Shadow IT",
+        "bad_meta": "SLOW · RISKY",
+        "good_tag": "3 LANES",
+        "good_text": "Templates + Core",
+        "good_meta": "3X SPEED · SAFE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "capturing the cultural shift when non-engineers speak real architectural vocabulary",
+          "trigger_word": "vocabulary",
+          "pause_after_ms": 400,
+          "text": "And notice the secret ingredient powering all three lanes: shared architectural vocabulary! When a PM walks in already talking Postgres RLS, Idempotency-Keys, Golden Evals, and Expand-and-Contract migrations, turf wars evaporate and mutual respect skyrockets!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "affirming why the entire InWithYou Builder Channel exists",
+          "trigger_word": "bridge",
+          "pause_after_ms": 750,
+          "text": "That bridge is literally why we build this entire channel! Technical fluency turns AI coding tools from corporate chaos into an unfair team superpower."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Give Builders 3D Printers; Let Engineers Build The Steel Core",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Unite The Builders",
+        "stamp": "3 LANES ALIGNED",
+        "sub": "PROTOTYPE · TEMPLATE · CORE ENG",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Ten crisply",
+          "trigger_word": "charter",
+          "pause_after_ms": 400,
+          "text": "Publish a clear 3-Lane Charter, arm builders with synthetic prototypes and one blessed internal template plus AGENTS. md, and let Engineering anchor Lane Three durability!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "celebrating ten Decode Engineering briefings shipped",
+          "trigger_word": "ten",
+          "pause_after_ms": 750,
+          "text": "Ten Decode Engineering executive briefings complete! Grab our Episode Ten 1-Page 3-Lane Builder Charter template and share it at your next Product and Engineering leadership sync!"
+        }
+      ]
+    }
+  ]
+}

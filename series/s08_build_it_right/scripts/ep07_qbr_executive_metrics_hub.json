@@ -1,0 +1,333 @@
+{
+  "series_id": "s08",
+  "series_title": "Build It Right: Corporate App Blueprints",
+  "ep_num": "07",
+  "slug": "qbr_executive_metrics_hub",
+  "format": "blueprint",
+  "phase": "Season 1 · Finance & Operations Blueprints",
+  "title": "Blueprint 07: Executive QBR Metrics Hub & Single Source of Truth",
+  "youtube_title": "Build It Right Ep 07: Executive QBR Metrics Hub Blueprint (End Disagreeing Dashboards Forever)",
+  "mental_model": "The Airport Master Departure Board Fed By One Official Tower",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · REVOPS BUILDER",
+  "estimated_duration_sec": 434,
+  "corporate_hook": "Every Quarterly Business Review stalls for 25 minutes because Sales reports $14.2M ARR from Salesforce, Finance reports $13.6M from NetSuite, and Customer Success shows $13.9M in a slide deck. Clara and Sam architect a rock-solid Executive QBR Metrics Hub: read-only warehouse queries, one Git-versioned semantic metric contract, grain-safe fanout protection, daily freshness banners, BU-scoped row access, and automated reconciliation tests.",
+  "tags": [
+    "executive QBR dashboard architecture",
+    "single source of truth metrics hub",
+    "why dashboards disagree ARR SQL",
+    "read only analytics warehouse blueprint",
+    "SQL grain fanout reconciliation tests",
+    "corporate app blueprint",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "BUILD · 07",
+    "phase_tag": "CORPORATE APP BLUEPRINT",
+    "headline": "QBR Metrics Blueprint",
+    "graphic_kicker": "ONE OFFICIAL NUMBER",
+    "graphic_big": "1 METRIC",
+    "graphic_sub": "WAREHOUSE · GRAIN · FRESH"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders point a new executive dashboard directly at the live production OLTP database, let each chart write its own ad-hoc SQL join (triggering fanout double-counting), and display stale data with zero freshness timestamps.",
+    "production_fix": "Isolate the QBR Hub strictly onto a read-only analytics warehouse or replica, define every headline KPI (ARR, NRR, Churn, Pipeline) once inside Git-versioned SQL views with explicit grain assertions, surface live 'As Of' freshness badges per source, scope Business Unit visibility via server SSO roles, and run nightly reconciliation checks against Finance close totals.",
+    "prompt_to_probe_ai": "Architect our Executive QBR Metrics Hub cleanly: connect strictly via a read-only warehouse role (zero queries against prod OLTP), create versioned canonical SQL metric views with explicit table grain and fanout unit tests, store currency in BIGINT cents and dates in UTC/fiscal calendar tables, enforce BU-level RBAC from SSO, and render a live freshness banner plus nightly Finance reconciliation alerts.",
+    "arb_infosec_question": "Prove that an executive filtering a three-year QBR trend cannot slow down our live customer database, two charts cannot compute different ARR numbers, and regional managers only see their authorized Business Unit.",
+    "agent_rule": "Never point executive reporting dashboards at production OLTP or scatter duplicate KPI SQL across UI charts: query a read-only warehouse via one Git-versioned metric layer with explicit grain checks, freshness stamps, SSO BU scoping, and nightly Finance reconciliation."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Stopping The 25-Minute QBR Number Fight",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 7: QBR Hub",
+        "stat": "3 ARRs",
+        "stat_label": "Sales, Finance & CS All Disagreed",
+        "sub": "ONE OFFICIAL METRIC LAYER",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp host launching Blueprint Seven",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Seven of Build It Right! Today we design one of the most politically visible apps inside any mid-size or enterprise company. An Executive QBR Metrics Hub that ends disagreeing dashboards for good."
+        },
+        {
+          "speaker": "Sam",
+          "style": "painting a painfully familiar quarterly executive meeting",
+          "trigger_word": "minutes",
+          "pause_after_ms": 400,
+          "text": "Every single quarter our executive QBR loses twenty-five minutes on slide two! Sales pulls fourteen point two million ARR from Salesforce. Finance shows thirteen point six million from NetSuite. Customer Success pastes thirteen point nine million from a spreadsheet. The CEO finally asked RevOps to build ONE clean internal QBR web hub before next quarter!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling the physical mental model immediately",
+          "trigger_word": "departure",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: The Airport Master Departure Board Fed By One Official Control Tower. <short pause> You NEVER let every gate agent guess flight times on a whiteboard! Every screen across Terminal A, Terminal B, and the mobile app reads ONE official tower feed with a live 'Last Updated' timestamp!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: V1 Scope Fence & Read-Only Warehouse Isolation",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Never Touch Prod DB",
+        "left_tag": "LIVE APP OLTP",
+        "left_text": "Checkout · Customer Logins",
+        "wall_text": "ISOLATED",
+        "right_tag": "QBR HUB READS",
+        "right_text": "Warehouse · Read-Only Role",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "flagging the very first shortcut AI coding tools take on dashboard apps",
+          "trigger_word": "prompt",
+          "pause_after_ms": 400,
+          "text": "If I prompt an AI coding tool to build a QBR dashboard fast, it immediately connects straight to our live production Postgres database. Runs heavy three-year GROUP BY queries! What blows up first?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining OLTP isolation crisply",
+          "trigger_word": "locks",
+          "pause_after_ms": 750,
+          "text": "One VP clicking 'Compare 36 Months By Region' locks disk I/O and slows down real paying customers! Rule One of Blueprint Seven: the QBR Hub connects EXCLUSIVELY through a read-only analytics warehouse or dedicated read replica with strict statement timeouts of fifteen seconds!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "locking down the crisp V1 scope fence in SPEC.md",
+          "trigger_word": "fence",
+          "pause_after_ms": 400,
+          "text": "And let us lock our V1 Scope Fence right in SPEC. md! In scope: eight executive KPIs across Revenue, Retention, Pipeline, and Margin, filterable by quarter and Business Unit, with CSV export and freshness stamps. Strictly OUT of scope for V1: freeform natural-language SQL generation, inline write-backs to Salesforce, or live second-by-second stock-ticker refreshes!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: The Canonical Metric Layer & Grain-Safe SQL",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "One Official SQL",
+        "slip_title": "ARR_CANONICAL.SQL",
+        "lines": [
+          "grain: account_id + month",
+          "cents: BIGINT (no float)",
+          "exclude: test_accts"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining why Sales, Finance, and CS had three different ARR numbers",
+          "trigger_word": "three",
+          "pause_after_ms": 1100,
+          "text": "Why did three smart teams report three different ARR numbers? Because the formula lived in three separate spreadsheets! <short pause> Sales counted signed contracts before billing started. CS included one-time onboarding fees. Finance counted recognized recurring invoices only! Before writing one line of React, get the CFO and CRO to sign ONE two-page Metric Dictionary!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "putting that signed metric dictionary into versioned SQL views",
+          "trigger_word": "views",
+          "pause_after_ms": 400,
+          "text": "Then encode every single KPI ONCE inside Git-versioned warehouse tables or views like mart_qbr_monthly_arr! Every single tile, chart, and PDF export in the QBR Hub queries that ONE canonical view. Zero React components ever calculate ARR or Net Revenue Retention on the fly!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "catching the silent SQL fanout bug that double-counts revenue",
+          "trigger_word": "guard",
+          "pause_after_ms": 750,
+          "text": "And guard every table's grain! If an accounts table has one row per customer and an invoices table has twelve rows per customer, a careless join inflates annual revenue by twelve times! Pre-aggregate each fact table to one clean grain (account plus fiscal month) BEFORE joining, store dollars as integer BIGINT cents. Map every date to ONE official company fiscal calendar table in UTC!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: Freshness Stamps, Pre-Computed Snapshots & Speed",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Fast Calm Reads",
+        "nodes": [
+          "Nightly ELT Sync",
+          "Reconcile Checks",
+          "Warm Summary Views",
+          "Freshness Badge"
+        ],
+        "highlight_index": 3,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "solving the classic 'why does this chart show yesterday's deal?' executive question",
+          "trigger_word": "badge",
+          "pause_after_ms": 400,
+          "text": "Nothing scares executives more than looking at numbers without knowing how old they are! Put an unmistakable Freshness Badge right in the top bar: 'Salesforce synced 06:00 UTC · NetSuite closed Q3 Final · Status Green. '"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining what happens when an upstream ETL job breaks overnight",
+          "trigger_word": "amber",
+          "pause_after_ms": 750,
+          "text": "If the overnight Salesforce pipeline fails at 2 AM, NEVER silently display two-day-old numbers as if everything is fine! Flip that top banner to AMBER showing 'Salesforce sync delayed 14 hours, RevOps alerted' and page the data on-call channel immediately!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding speed hygiene so board meetings never stare at spinning wheels",
+          "trigger_word": "materialized",
+          "pause_after_ms": 400,
+          "text": "Pre-compute materialized summary tables right after the nightly sync completes! That way every executive filter tap loads in under two hundred milliseconds with zero live warehouse query storms. Even when forty VPs open the hub five minutes before the board call!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining how closed quarters stay frozen while open quarters refresh nightly",
+          "trigger_word": "closed",
+          "pause_after_ms": 400,
+          "text": "Lock closed fiscal quarters explicitly inside a period_close table! Once the CFO closes Q2 on July fifth, Q2 numbers freeze forever! Any retroactive adjustment posts cleanly into Q3 instead of silently rewriting last quarter's board deck!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Business Unit Row Scoping & Zero PII Exposure",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Scoped Visibility",
+        "left_tag": "EMEA GM ROLE",
+        "left_text": "Sees EMEA Rollups Only",
+        "wall_text": "SSO RLS",
+        "right_tag": "CFO / EXEC ROLE",
+        "right_text": "All BUs · Zero Raw PII",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "checking authorization and privacy boundaries cleanly",
+          "trigger_word": "inspect",
+          "pause_after_ms": 750,
+          "text": "Now inspect InfoSec and Privacy! Wire corporate Okta OIDC SSO with short-lived HttpOnly cookies. Derive each leader's authorized Business Units strictly on the backend from verified SSO groups, NEVER from a dropdown query string like ? bu=GLOBAL that anyone can edit in the URL bar!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "stripping customer PII completely out of the QBR mart",
+          "trigger_word": "emails",
+          "pause_after_ms": 400,
+          "text": "And keep personal customer emails, phone numbers, and individual employee salary rows completely OUT of the QBR reporting tables! Executives need account names, contract tiers, and aggregated margins. Zero PII in the mart means zero accidental PII exports when someone downloads a QBR CSV!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining clean CSV export safety so spreadsheets cannot turn toxic",
+          "trigger_word": "exports",
+          "pause_after_ms": 400,
+          "text": "When a VP exports a QBR CSV for an offline slide, stamp the top row with exact data freshness timestamp, Business Unit scope, and metric version ID! Even printed tables stay traceable back to the official tower."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Layer 5: Automated Reconciliation & Data Quality Contracts",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 Data Tests",
+        "rungs": [
+          "1. Unique Grain",
+          "2. Zero NULLs",
+          "3. GL Close Match",
+          "4. Fresh < 24h"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "laying out the four automated data contracts that protect executive trust",
+          "trigger_word": "contracts",
+          "pause_after_ms": 1100,
+          "text": "How do we guarantee the QBR Hub NEVER drifts away from Finance's audited books? Four automated nightly data contracts! <short pause> Test One asserts strict grain uniqueness on account_id plus month. Test Two blocks NULL currencies or negative recurring quantities. Test Three reconciles total QBR recognized revenue against NetSuite's General Ledger close table within one dollar! Test Four alerts if any upstream sync is older than twenty-four hours!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting the clean blue-green table swap so partial loads never show up mid-run",
+          "trigger_word": "atomic",
+          "pause_after_ms": 400,
+          "text": "Build fresh nightly tables into a staging schema, run all four contract tests, and publish via ONE atomic swap! If Test Three catches a broken join, the swap aborts cleanly and executives keep seeing yesterday's verified numbers with an amber status notice!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting metric lineage documentation inside the hub itself",
+          "trigger_word": "quiet",
+          "pause_after_ms": 400,
+          "text": "Add a quiet Info icon next to every KPI tile! Clicking Net Revenue Retention pops open the exact plain-English formula, owner name, and SQL view name. Zero mystery calculations during live board questions!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "AI Default Trap vs. Single-Source QBR Architecture",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Ad-Hoc vs. Mart",
+        "bad_tag": "AD-HOC",
+        "bad_text": "Hits Prod · 3 Formulas",
+        "bad_meta": "BOARD FIGHTS",
+        "good_tag": "1 MART",
+        "good_text": "Warehouse + Tests",
+        "good_meta": "200MS · 1 TRUTH",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "checking total operating cost and build simplicity",
+          "trigger_word": "simple",
+          "pause_after_ms": 400,
+          "text": "Notice how refreshingly simple this stack stays! One clean web app querying pre-built read-only warehouse marts, Git-versioned SQL views, SSO group scoping, and automated nightly reconciliation. Zero fragile custom streaming infrastructure needed!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting the optional safe AI layer for V2 once V1 numbers are trusted",
+          "trigger_word": "executives",
+          "pause_after_ms": 750,
+          "text": "And when executives later ask for an AI executive summary panel in V2, feed the LLM ONLY verified pre-computed rows from mart_qbr_monthly_arr. Verify every single dollar and percentage with a deterministic post-check before display!"
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Final Architecture Sign-Off: One Tower, Zero Number Fights",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Blueprint Seven Ready",
+        "stamp": "ONE TRUTH LOCKED",
+        "sub": "READ-ONLY · GRAIN TESTED · FRESH",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Blueprint Seven crisply",
+          "trigger_word": "tower",
+          "pause_after_ms": 400,
+          "text": "Read-only warehouse isolation, one signed Git-versioned metric layer, explicit grain checks, atomic nightly reconciliation, SSO Business Unit scoping, and crystal-clear freshness badges! One official control tower for every QBR."
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Blueprint Eight on Headcount and Comp Planning",
+          "trigger_word": "headcount",
+          "pause_after_ms": 750,
+          "text": "Grab our Blueprint Seven study guide and drop-in SQL checklist! Next in Blueprint Eight, we tackle ultra-sensitive Tier 3 HR and Finance data: a Headcount and Compensation Band Planning Portal!"
+        }
+      ]
+    }
+  ]
+}

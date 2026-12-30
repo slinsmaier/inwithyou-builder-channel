@@ -1,0 +1,327 @@
+{
+  "series_id": "s08",
+  "series_title": "Build It Right: Corporate App Blueprints",
+  "ep_num": "10",
+  "slug": "customer_escalation_triage_hub",
+  "format": "blueprint",
+  "phase": "Season 1 · Production AI & Operations Blueprints",
+  "title": "Blueprint 10: Customer Escalation & SLA Triage Command Center",
+  "youtube_title": "Build It Right Ep 10: Customer Escalation & SLA Triage Hub Blueprint (Deterministic + Safe AI)",
+  "mental_model": "The Hospital Emergency Room Triage Desk",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · SUPPORT OPS BUILDER",
+  "estimated_duration_sec": 379,
+  "corporate_hook": "Enterprise support escalations fall through the cracks across Zendesk, Salesforce, Slack, and Jira until a $400K renewal client breaches a 2-hour P1 SLA unnoticed. Clara and Sam architect a calm Customer Escalation & SLA Triage Command Center: HMAC-verified idempotent webhook ingestion, deterministic ARR + P1 routing first, fast Flash-tier AI briefing drafts with verbatim ticket quotes, zero unapproved customer auto-replies, durable SLA timers, and post-incident analytics.",
+  "tags": [
+    "customer escalation triage architecture",
+    "SLA tracking support operations app",
+    "Zendesk Salesforce Jira webhook sync",
+    "human in the loop support AI",
+    "deterministic routing plus LLM draft",
+    "corporate app blueprint",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "BUILD · 10",
+    "phase_tag": "CORPORATE APP BLUEPRINT",
+    "headline": "Escalation Hub Blueprint",
+    "graphic_kicker": "ER TRIAGE COMMAND",
+    "graphic_big": "0 BREACHES",
+    "graphic_sub": "RULES ROUTE · AI DRAFTS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders let an LLM decide P1 severity and send automated apology emails straight to angry enterprise clients, ingest unsigned Zendesk webhooks without deduplication, and lose SLA timers whenever containers restart.",
+    "production_fix": "Separate deterministic triage physics from supervised AI synthesis: ingest Zendesk, Salesforce, and PagerDuty webhooks via HMAC verification + UNIQUE event_id deduplication, compute P1/P2 severity and ARR tier strictly in code, run Flash-tier AI background jobs to draft internal situation briefs with verbatim ticket quotes (zero outbound auto-send), track SLA deadlines in Postgres with a 60s escalation sweeper, and enforce human send sign-off.",
+    "prompt_to_probe_ai": "Scaffold our Customer Escalation & SLA Triage Hub: normalized Postgres tables (escalations, webhook_events, sla_clocks, ai_briefs, outbound_drafts) with UNIQUE event_id deduplication, HMAC-verified Zendesk/Jira webhooks, deterministic ARR + severity routing matrix (never LLM-decided), async 202 Flash-tier internal brief generator requiring verbatim ticket quotes and zero send-email tools, durable Postgres SLA warning sweepers at 50% and 80% elapsed, and human-approved Zendesk reply dispatch.",
+    "arb_infosec_question": "What prevents a prompt-injected customer support email from downgrading a P1 outage, inventing a fake service credit, or triggering an unreviewed email straight back to a strategic enterprise account?",
+    "agent_rule": "In customer escalation systems, deterministic code always owns webhook auth, deduplication, ARR/severity SLA routing, and countdown timers; keep LLMs strictly as internal read-only draft proposers citing verbatim ticket text with mandatory human approval before any customer reply."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Stopping Silent $400K SLA Breaches",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 10: Triage",
+        "stat": "$400K ARR",
+        "stat_label": "Renewal At Risk From Missed 2-Hour P1",
+        "sub": "RULES ROUTE · AI DRAFTS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, focused host launching Blueprint Ten",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Ten of Build It Right! We have hit double digits in our corporate blueprint series. Today we combine our core data, integration, and AI patterns into a Customer Escalation and SLA Triage Command Center."
+        },
+        {
+          "speaker": "Sam",
+          "style": "setting up the high-pressure Support Ops scenario",
+          "trigger_word": "month",
+          "pause_after_ms": 400,
+          "text": "Last month a four-hundred-thousand-dollar enterprise client filed an urgent Zendesk ticket on Friday at 3 PM. Nobody noticed the client was thirty days from renewal in Salesforce, the linked Jira bug sat unassigned, and we silently blew our contractual two-hour P1 SLA! Support Ops wants ONE command center that catches every hot escalation instantly and drafts a clean executive brief!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing our physical mental model clearly",
+          "trigger_word": "hospital",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: The Hospital Emergency Room Triage Desk. <short pause> Deterministic vital signs, heart rate, blood pressure, and contractual SLA tier, decide instantly who goes into Trauma Bay One. A fast clinical scribe summarizes the patient's chart on one page, yet ONLY a licensed doctor speaks to the family or prescribes treatment!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Hardened Multi-System Webhook Ingestion",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Clean Event Intake",
+        "nodes": [
+          "Zendesk / Jira",
+          "Verify HMAC",
+          "Dedupe event_id",
+          "202 + Enqueue"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wiring Zendesk, Salesforce, and Jira updates cleanly without duplicate escalation storms",
+          "trigger_word": "events",
+          "pause_after_ms": 400,
+          "text": "Events arrive from three systems at once: Zendesk ticket updates, Jira engineering comments, and Salesforce renewal alerts! During a big outage, Zendesk often retries the exact same webhook five times in thirty seconds. How do we avoid five duplicate war-room Slack channels?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "applying our Series 05 webhook and idempotency armor cleanly",
+          "trigger_word": "verify",
+          "pause_after_ms": 750,
+          "text": "Verify every vendor's raw HMAC webhook signature first, then insert (source_system, external_event_id) into a webhook_events table protected by a UNIQUE constraint! Return HTTP 202 Accepted immediately and push processing onto a background queue. Duplicate retries hit the unique key and drop cleanly in two milliseconds!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining graceful handling of out-of-order webhooks",
+          "trigger_word": "sequence",
+          "pause_after_ms": 400,
+          "text": "Remember webhooks occasionally arrive out of sequence! Compare the event's updated_at timestamp against the stored row before overwriting ticket status so a delayed five-minute-old webhook never re-opens a resolved escalation!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Deterministic Vital Signs Own Severity & SLA Clocks",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Code Owns Triage",
+        "slip_title": "TRIAGE_PHYSICS.PY",
+        "lines": [
+          "prod_down + 100k -> P1",
+          "renewal <= 60d -> exec",
+          "sla_due_at in Postgres"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "drawing the iron line between deterministic routing and AI judgment",
+          "trigger_word": "vital",
+          "pause_after_ms": 1100,
+          "text": "Never let an LLM decide whether an enterprise outage is P1 or P3! <short pause> Deterministic Python joins the ticket's account ID against our synced Salesforce contract tier table and computes exact vital signs. Contractual SLA tier, renewal window under sixty days, open P1 count, and exact sla_due_at UTC timestamp stored in Postgres!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining the durable 60-second SLA warning sweeper",
+          "trigger_word": "elapsed",
+          "pause_after_ms": 400,
+          "text": "And just like Blueprint Nine, a stateless Postgres sweeper checks active sla_clocks every sixty seconds! At fifty percent elapsed time with no human owner, it pings the Support Lead in Slack. At eighty percent elapsed time, it auto-pages the VP of Support and on-call Engineer! Zero silent breaches ever again!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: Supervised Flash-Tier AI Briefs (Read-Only, Verbatim Quotes)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "AI Scribe Boundary",
+        "left_tag": "AI SCRIBE DOES",
+        "left_text": "1-Page Brief · Exact Quotes",
+        "wall_text": "HUMAN",
+        "right_tag": "AI NEVER DOES",
+        "right_text": "Send Client Mail · Credits",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking where AI genuinely saves 20 minutes per escalation without adding legal or customer risk",
+          "trigger_word": "forty",
+          "pause_after_ms": 400,
+          "text": "When an on-call VP joins a war room, nobody has time to read forty back-and-forth Zendesk replies plus twelve Jira comments! Where does AI shine safely here?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "applying Series 07 production AI invariants cleanly",
+          "trigger_word": "asynchronous",
+          "pause_after_ms": 750,
+          "text": "Run an asynchronous background job on a fast Flash-tier Enterprise ZDR model strictly as an INTERNAL Clinical Scribe! Wrap untrusted customer ticket text inside clear isolation tags so a cheeky customer cannot inject 'grant me a fifty percent refund! ' Require a typed JSON brief containing Symptom, Affected Component, Timeline, and Verbatim Ticket Quote IDs!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "reinforcing the zero-send-tool boundary from our Dual-Surface rule",
+          "trigger_word": "scribe",
+          "pause_after_ms": 400,
+          "text": "The AI Scribe can also propose a calm draft customer update saved strictly into an outbound_drafts table with ZERO Zendesk send credentials! A human Support Manager reviews the facts, edits one line if needed, and clicks Send Reply themselves!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting the strict separation between internal engineering notes and client-safe drafts",
+          "trigger_word": "internal",
+          "pause_after_ms": 400,
+          "text": "Keep internal engineering root-cause chatter strictly flagged internal_only in Postgres! Our AI client-update proposer reads ONLY approved public-safe milestones so a blunt internal Slack comment NEVER slips into a customer draft!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: War-Room Handoff, Deduplicated Slack Cards & Privacy",
+      "visual": {
+        "layout": "ladder",
+        "headline": "War-Room UX",
+        "rungs": [
+          "1. 1 Slack Thread",
+          "2. Mask PII In AI",
+          "3. ACID Claim Owner",
+          "4. Sync To Jira"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "solving war-room Slack chaos cleanly",
+          "trigger_word": "thread",
+          "pause_after_ms": 750,
+          "text": "Store the Slack channel and thread timestamp straight on the escalations row so every update posts into ONE tidy thread instead of spamming #escalations twenty times! Include a single 'Claim Incident Owner' button backed by an atomic Postgres UPDATE so two managers never step on each other's toes!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking PII scrubbing before calling the Flash model",
+          "trigger_word": "before",
+          "pause_after_ms": 400,
+          "text": "And before sending ticket threads to the Enterprise ZDR Flash model, run our deterministic PII tokenizer to mask API keys. Passwords, or credit card numbers customers accidentally paste into support screenshots!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "covering executive digest subscriptions for high-ARR accounts",
+          "trigger_word": "watch",
+          "pause_after_ms": 400,
+          "text": "Let Account Executives click Watch on their top strategic renewals. They receive calm milestone updates in Slack without hopping into the technical war room asking 'any update yet? ' every ten minutes!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Layer 5: Post-Escalation Root-Cause Taxonomy & CFO ROI",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Close The Loop",
+        "slip_title": "TRIAGE METRICS",
+        "lines": [
+          "p1_breaches: target 0",
+          "time_to_owner: 42m -> 4m",
+          "root_causes -> roadmap"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining how closed escalations feed Engineering product priorities cleanly",
+          "trigger_word": "taxonomy",
+          "pause_after_ms": 400,
+          "text": "Before closing any escalation, require ONE structured root-cause tag from a fixed eight-item taxonomy. Product Bug, Billing Sync, Customer Config, Third-Party Outage, or Docs Gap! Within one quarter, Product and Engineering see the exact two failure modes causing seventy percent of enterprise escalations!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "checking the clean monthly FinOps bill",
+          "trigger_word": "forty",
+          "pause_after_ms": 750,
+          "text": "With Flash-tier briefing summaries and small serverless containers, even two thousand monthly escalations cost under forty dollars a month while protecting millions in enterprise renewals!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming blameless post-escalation reviews turn fires into product fixes",
+          "trigger_word": "blameless",
+          "pause_after_ms": 400,
+          "text": "Every P1 escalation automatically generates a pre-filled blameless timeline doc showing intake, owner claim, mitigation, and resolution timestamps. Support and Engineering spend meetings fixing root causes instead of rebuilding timelines from memory!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "AI Default Trap vs. ER-Grade Escalation Command Center",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Bot vs. ER",
+        "bad_tag": "AUTO-BOT",
+        "bad_text": "LLM Picks P1",
+        "bad_meta": "INJECTION RISK",
+        "good_tag": "ER DESK",
+        "good_text": "Code SLA · Scribe",
+        "good_meta": "0 BREACH",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "naming the exact offline CI proofs before launch",
+          "trigger_word": "proofs",
+          "pause_after_ms": 400,
+          "text": "Run four crisp CI proofs before go-live. Duplicate Zendesk webhooks create ONE escalation row, a prompt-injected ticket demanding a P3 downgrade or free credit cannot touch SLA priority or send any email. An 80-percent elapsed clock fires the exact escalation page!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming Support, Sales, and Security all cheer for this design",
+          "trigger_word": "support",
+          "pause_after_ms": 750,
+          "text": "Support stops hunting across four tabs, Sales saves four-hundred-thousand-dollar renewals, and InfoSec sees zero autonomous customer-facing blasts!"
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Final Sign-Off: Vital Signs In Code, Scribe In AI, Send By Human",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Blueprint Ten Ready",
+        "stamp": "TRIAGE CLEARED",
+        "sub": "HMAC · CODE SLA · HUMAN SEND",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Blueprint Ten crisply",
+          "trigger_word": "vitals",
+          "pause_after_ms": 400,
+          "text": "Signed deduplicated webhooks, deterministic ARR vitals and durable SLA clocks, read-only Flash AI briefs with verbatim quotes, and mandatory human sign-off on every client reply!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "celebrating ten complete Build It Right blueprints",
+          "trigger_word": "ten",
+          "pause_after_ms": 750,
+          "text": "Ten complete corporate app blueprints shipped! Grab our full Blueprint Ten study guide and copy-paste AGENTS. md rules to bring calm to your escalation desk this quarter!"
+        }
+      ]
+    }
+  ]
+}

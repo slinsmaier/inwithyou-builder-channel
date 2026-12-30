@@ -1,0 +1,327 @@
+{
+  "series_id": "s09",
+  "series_title": "The ARB Room: Mock InfoSec & Architecture Reviews",
+  "ep_num": "09",
+  "slug": "hr_headcount_app_gdpr_and_rls_audit",
+  "format": "arb_room",
+  "phase": "Season 1 · Boardroom Stress-Tests",
+  "title": "Defending a Global Headcount & Comp App at HR Privacy & RLS Review",
+  "youtube_title": "The ARB Room Ep 09: Defending a Global Headcount & Salary App at GDPR + Postgres RLS Audit",
+  "mental_model": "The Diplomatic Pouch Inspection Across Borders",
+  "accent": "brick",
+  "clara_label": "CLARA · CHIEF PRIVACY OFFICER & DATA ARCHITECT",
+  "sam_label": "SAM · PEOPLE OPS BUILDER",
+  "estimated_duration_sec": 410,
+  "corporate_hook": "Sam walks into HR Privacy & Architecture Review pitching CompPlan, an AI-built global headcount and salary planning app covering US, UK, and German teams. Playing Chief Privacy Officer and Staff Data Architect, Clara uncovers six Pass-1 violations (manual WHERE filters instead of Postgres FORCE RLS, caching salaries in shared Redis, raw salary JSON in logs, ON DELETE CASCADE wiping pay-equity history, missing EU/German Works Council scoping, and consumer LLM calls on real employee names), issues a Hold, and approves Pass Two.",
+  "tags": [
+    "HR privacy review GDPR architecture",
+    "Postgres FORCE RLS compensation app",
+    "German Works Council Betriebsrat SaaS",
+    "prevent salary leak logs Redis",
+    "pay equity audit ON DELETE RESTRICT",
+    "ARB room mock review",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "ARB · EP 09",
+    "phase_tag": "MOCK HR PRIVACY AUDIT",
+    "headline": "HR Privacy Audit",
+    "graphic_kicker": "US · UK · GERMANY GDPR",
+    "graphic_big": "FORCE RLS",
+    "graphic_sub": "0 PAY LEAKS · 7-YR AUDIT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders guard salary rows with manual route-level WHERE filters, cache compensation objects in shared Redis, log full request payloads, cascade-delete terminated employees, ignore EU/German Works Council rules, and send employee names to consumer LLMs.",
+    "production_fix": "Harden Tier 3 HR apps across six privacy controls: Postgres ENABLE + FORCE RLS via a NOBYPASSRLS role scoped to SSO org trees, zero Redis salary caching + Cache-Control: private, no-store, strict PII-scrubbed logging, ON DELETE RESTRICT + archived_at for 7-year pay-equity audits, explicit regional/Works Council scoping + GDPR deletion workflows, and zero consumer LLM exposure.",
+    "prompt_to_probe_ai": "Stress-test our global Headcount & Comp app like a Chief Privacy Officer across six traps: (1) manual WHERE manager_id vs Postgres FORCE RLS with NOBYPASSRLS, (2) salary caching in Redis or CDN vs no-store direct reads, (3) raw request body logging leaking salaries, (4) ON DELETE CASCADE erasing pay-equity history, (5) missing EU/German Works Council feature scoping & residency, and (6) consumer LLM calls seeing real employee PII.",
+    "arb_infosec_question": "If a newly hired engineer forgets a manager_id check on one export endpoint, what database wall stops a peer director from downloading global executive pay, and how do you respect both German GDPR erasure and US 7-year pay-equity retention?",
+    "agent_rule": "Never ship a Tier 3 global HR/compensation app without Postgres FORCE RLS via a NOBYPASSRLS role, zero salary caching or raw payload logging, ON DELETE RESTRICT archival, explicit EU/Works Council scoping, and zero unapproved LLM exposure of employee PII."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Opens: The Global Salary & Headcount App Pitch",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "CompPlan Privacy Audit",
+        "left_role": "SAM · PEOPLE OPS",
+        "left_text": "US · UK · Germany Pay",
+        "right_role": "CLARA · CPO",
+        "right_text": "6 Tier-3 Blockers",
+        "active_side": "right",
+        "sub": "PASS 1 HR PRIVACY GRILLING",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp host launching Episode Nine of The ARB Room",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome back to The ARB Room, Episode Nine! Few apps draw sharper scrutiny from Legal and Security than global employee compensation tools. Sam is pitching CompPlan for our US, UK, and Berlin offices. I am sitting across the table wearing two hats: Chief Privacy Officer and Staff Data Architect."
+        },
+        {
+          "speaker": "Sam",
+          "style": "enthusiastic, explaining why People Ops wants to retire 40 salary spreadsheets",
+          "trigger_word": "spreadsheets",
+          "pause_after_ms": 400,
+          "text": "Thanks Clara! Everyone hates emailing forty salary spreadsheets every fall! CompPlan puts annual merit raises, equity bands, and open headcount slots inside one fast Next. js and Postgres web app with Okta login. Managers review their team, an AI helper drafts crisp promotion memos, and HR approves everything cleanly!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing our physical mental model sharply",
+          "trigger_word": "diplomatic",
+          "pause_after_ms": 750,
+          "text": "Killing emailed spreadsheets is a huge win, Sam! Yet picture our mental model: A Diplomatic Pouch Inspection Crossing International Borders. <short pause> One unlocked clasp leaks executive pay internally, and one overlooked European rule triggers regulatory fines. Let us inspect six exact cracks in Pass One!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Trap 1: Manual WHERE Filters & Superuser DB Connection",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Trap 1: RLS",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Manual WHERE",
+        "right_role": "CLARA · CPO",
+        "right_text": "FORCE RLS Role",
+        "active_side": "right",
+        "sub": "DB ENFORCES TREE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "probing horizontal pay-leak defense immediately",
+          "trigger_word": "routes",
+          "pause_after_ms": 750,
+          "text": "Blocker One! Your app connects to Postgres as the default postgres superuser and relies on forty separate API routes manually typing WHERE manager_id equals current_user! If one junior engineer adds a new CSV export route next month and forgets that WHERE clause, ANY manager can download the CEO's salary!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "recognizing the classic Postgres superuser trap immediately",
+          "trigger_word": "superuser",
+          "pause_after_ms": 400,
+          "text": "Oof! Even if we turned on Row Level Security, a superuser connection bypasses RLS silently! We need a dedicated application database role marked NOBYPASSRLS. ENABLE and FORCE ROW LEVEL SECURITY on every compensation table bound strictly to the caller's verified Okta org tree!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming database-level enforcement passes the toughest audit question",
+          "trigger_word": "exactly",
+          "pause_after_ms": 750,
+          "text": "Exactly! Now even a buggy route physically receives ZERO unauthorized rows straight from the Postgres engine!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "verifying manager transfers revoke old reporting-tree visibility immediately",
+          "trigger_word": "transfers",
+          "pause_after_ms": 400,
+          "text": "And when a director transfers from Sales to Partnerships on Monday morning, our nightly Okta. Workday org-tree sync updates org_nodes immediately so they lose visibility into their former team automatically!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Traps 2 & 3: Shared Redis Salary Caching & Raw JSON Payload Logs",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Traps 2 & 3",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Redis + Raw Logs",
+        "right_role": "CLARA · CPO",
+        "right_text": "No-Store + Scrub",
+        "active_side": "right",
+        "sub": "ZERO SIDE LEAKS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "exposing the two side-channel leaks inside caching and observability",
+          "trigger_word": "redis",
+          "pause_after_ms": 750,
+          "text": "Blockers Two and Three! First, you cached department salary summaries inside shared Redis under global keys like dept:eng:comp with no tenant scope! Second, your error middleware calls console. log on full HTTP request bodies whenever validation fails, streaming raw salaries straight into Datadog where thirty engineers have read access!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "wincing as the Datadog leak clicks immediately",
+          "trigger_word": "datadog",
+          "pause_after_ms": 400,
+          "text": "Thirty engineers seeing raw HR salaries inside Datadog logs would be an instant incident! Fix Two: zero Redis caching for any compensation rows and strict Cache-Control: private, no-store headers on every endpoint! Fix Three: replace raw logging with an allowlisted JSON logger recording ONLY trace_id, actor_id, and error_code, never salaries or names!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Trap 4: ON DELETE CASCADE vs. 7-Year Pay-Equity Retention",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Trap 4: Cascade Wipe",
+        "left_role": "SAM · PASS 1",
+        "left_text": "ON DELETE CASCADE",
+        "right_role": "CLARA · CPO",
+        "right_text": "RESTRICT + Pseudonym",
+        "active_side": "right",
+        "sub": "GDPR + PAY-EQUITY LEGAL",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "raising the subtle legal tension between GDPR deletion and statutory pay-equity audits",
+          "trigger_word": "cascade",
+          "pause_after_ms": 1100,
+          "text": "Blocker Four! Your schema uses ON DELETE CASCADE on the employees table! <short pause> First, deleting a departing employee silently erases five years of department budget totals and statutory pay-equity audit evidence! Second, what happens when a former German employee submits a valid GDPR Right-to-Erasure request?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "working out the clean crypto-shredding and pseudonymization pattern",
+          "trigger_word": "pseudonym",
+          "pause_after_ms": 400,
+          "text": "That solves BOTH laws cleanly! Switch every compensation foreign key to ON DELETE RESTRICT with archived_at soft deletes so totals never disappear! And separate personal identifiers (name, email) into one identity table so a lawful GDPR erasure request scrubs direct PII into an anonymous pseudonym token. While keeping statutory payroll totals and anonymized pay-equity bands intact!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming backups also honor GDPR retention schedules cleanly",
+          "trigger_word": "rolling",
+          "pause_after_ms": 400,
+          "text": "Keep rolling Postgres backup retention tight at thirty-five days and log every completed GDPR pseudonymization ID in a tiny suppression table. Restoring an old backup never resurrects erased employee names!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Traps 5 & 6: German Works Council Rules & Consumer AI Memo Helper",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Traps 5 & 6",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Consumer AI Memo",
+        "right_role": "CLARA · CPO",
+        "right_text": "EU Flags · No PII",
+        "active_side": "right",
+        "sub": "WORKS COUNCIL SAFE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "flagging two massive real-world European and AI compliance traps",
+          "trigger_word": "berlin",
+          "pause_after_ms": 750,
+          "text": "Blockers Five and Six! First, in Germany, any software tracking employee performance ratings or merit scoring requires formal Works Council, or Betriebsrat, consultation BEFORE turning it on for Berlin staff! Second, your AI promotion-memo helper sends real employee names, performance notes, and proposed raises straight to a standard US consumer LLM API!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "designing clean regional feature flags and removing consumer AI completely",
+          "trigger_word": "flags",
+          "pause_after_ms": 400,
+          "text": "Huge catch! Fix Five: add explicit legal_entity feature flags so US and UK launch V1 immediately. While Germany stays strictly disabled until Works Council sign-off, backed by EU-region data residency when enabled! Fix Six: rip the consumer LLM out of V1 completely! If HR wants template promotion wording later, use deterministic approved templates or an Enterprise ZDR endpoint receiving ZERO employee names or raw pay figures!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reminding HR builders about export watermarks and session timeouts",
+          "trigger_word": "idle",
+          "pause_after_ms": 400,
+          "text": "Add a crisp fifteen-minute idle session timeout and require fresh Okta MFA step-up before exporting any compensation summary! If a VP leaves a laptop open at an airport gate, the safe locks itself cleanly."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Pass One Verdict: Conditional Hold Across All Six Privacy Walls",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Pass One Verdict",
+        "stamp": "CONDITIONAL HOLD",
+        "sub": "6 PRIVACY FIXES · RETURN PASS 2",
+        "tone": "hold",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "issuing a firm, constructive Conditional Hold",
+          "trigger_word": "hold",
+          "pause_after_ms": 750,
+          "text": "Pass One verdict: CONDITIONAL HOLD! Closing these six gaps protects both employee trust and the company's legal standing across every country. Come back for Pass Two with automated FORCE RLS tests, scrubbed log proofs, pseudonymized GDPR deletion, regional flags, and zero consumer AI calls!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "grateful these got caught before a single real salary loaded",
+          "trigger_word": "grateful",
+          "pause_after_ms": 400,
+          "text": "So grateful we ran this review BEFORE loading a single real employee record! Give us five days to wire every fix and automated proof."
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Pass Two Return: Six Privacy Proofs Green In CI",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Pass 2 Privacy",
+        "rungs": [
+          "FORCE RLS Role",
+          "No Redis · Scrub Logs",
+          "RESTRICT + GDPR",
+          "EU Flags · 0 AI PII"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "returning with airtight automated test evidence",
+          "trigger_word": "verified",
+          "pause_after_ms": 400,
+          "text": "Welcome to Pass Two, Clara! Every single control is verified in CI! First, our app runs strictly on a NOBYPASSRLS role with Postgres FORCE RLS. Automated tests confirm Director A receives zero rows when querying Director B's IDs even on a raw test route! Second, Redis salary caching is deleted, Cache-Control: private, no-store is enforced, and our logger test proves zero dollar figures or names ever touch logs!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "completing Fixes Four through Six crisply",
+          "trigger_word": "entity",
+          "pause_after_ms": 400,
+          "text": "Third, ON DELETE RESTRICT protects all budget tables while our tested GDPR erasure endpoint cleanly pseudonymizes personal identifiers! Fourth, legal_entity feature flags gate Berlin until Works Council sign-off, and the consumer LLM helper is completely removed in favor of clean deterministic memo templates!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "granting full Privacy and Architecture sign-off",
+          "trigger_word": "textbook",
+          "pause_after_ms": 750,
+          "text": "Textbook Tier 3 HR architecture, Sam! Pass Two verdict: APPROVED FOR US AND UK LAUNCH, with a clean pre-wired flag ready for Germany once Works Council signs off!"
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Pass Two Approved: Diplomatic-Grade HR Privacy",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "CompPlan Cleared",
+        "stamp": "PASS 2 APPROVED",
+        "sub": "FORCE RLS · SCRUBBED · GDPR SAFE",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Episode Nine crisply",
+          "trigger_word": "pouch",
+          "pause_after_ms": 400,
+          "text": "FORCE RLS with NOBYPASSRLS, zero salary caching or raw payload logs, RESTRICT plus GDPR pseudonymization, regional legal flags, and zero consumer LLM exposure! Diplomatic pouch sealed tight."
+        },
+        {
+          "speaker": "Clara",
+          "style": "setting up Episode Ten: The VP of Engineering Production Readiness & Handoff Review",
+          "trigger_word": "episode",
+          "pause_after_ms": 750,
+          "text": "Grab our Episode Nine HR Privacy study guide! Next in Episode Ten: stepping into the VP of Engineering's office to graduate a hit AI-built pilot into a company-wide production service!"
+        }
+      ]
+    }
+  ]
+}

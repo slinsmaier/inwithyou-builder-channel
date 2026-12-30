@@ -1,0 +1,320 @@
+{
+  "series_id": "s09",
+  "series_title": "The ARB Room: Mock InfoSec & Architecture Reviews",
+  "ep_num": "10",
+  "slug": "vp_engineering_handoff_and_production_readiness",
+  "format": "arb_room",
+  "phase": "Season 1 · Boardroom Stress-Tests",
+  "title": "The VP of Engineering Production Readiness & Handoff Review",
+  "youtube_title": "The ARB Room Ep 10: Passing the VP of Engineering Production Readiness Review (Pilot -> 800 Users)",
+  "mental_model": "The Commercial Airline Airworthiness Certificate",
+  "accent": "teal",
+  "clara_label": "CLARA · VP OF ENGINEERING",
+  "sam_label": "SAM · OPERATIONS APP OWNER",
+  "estimated_duration_sec": 399,
+  "corporate_hook": "Sam's AI-built Operations tool became a surprise hit with 30 pilot users, and executives now want to roll it out to 800 employees next Monday. Playing VP of Engineering, Clara walks Sam through a realistic Production Readiness Review uncovering six operational gaps (unprotected main branch, floating unpinned dependencies & mixed secrets, missing /health & p95 alerts, destructive ALTER TABLE migration, untested backup restore, and zero on-call runbook), issues a Hold, and approves a rock-solid Pass Two graduation.",
+  "tags": [
+    "VP engineering production readiness review",
+    "graduating AI prototype to production",
+    "expand and contract database migration",
+    "tested PITR backup restore drill",
+    "CI CD branch protection runbook",
+    "ARB room mock review",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "ARB · EP 10",
+    "phase_tag": "PRODUCTION READINESS",
+    "headline": "VP Eng Readiness",
+    "graphic_kicker": "30 PILOT -> 800 PROD",
+    "graphic_big": "PRR PASS",
+    "graphic_sub": "CI · PITR · ZERO-DOWNTIME"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders graduate a hit 30-user AI prototype straight to 800 company employees with direct pushes to main, unpinned packages, zero /health checks or p95 alerts, destructive database migrations, untested backups, and nobody assigned to on-call ownership.",
+    "production_fix": "Clear a VP of Engineering Production Readiness Review (PRR) across six operational gates: GitHub branch protection + green CI checks, separate Dev/Staging/Prod secret vaults + pinned lockfiles, fast /health endpoint + PII-scrubbed structured JSON logs + p95/5xx alerts, expand-and-contract zero-downtime migrations, a timed PITR backup restore drill meeting RPO/RTO, and a 1-page On-Call Runbook with named ownership.",
+    "prompt_to_probe_ai": "Audit our internal app for a VP of Engineering Production Readiness Review before scaling from 30 pilot users to 800 employees across six gates: (1) main branch protection + automated CI lint/test gate, (2) pinned dependency lockfiles + strict env secret separation, (3) /health check + structured JSON logs with traceId + p95/5xx alerts, (4) expand-and-contract migration safety, (5) documented PITR restore drill, and (6) 1-page On-Call Runbook & rollback checklist.",
+    "arb_infosec_question": "If this app goes down at 10 AM Tuesday when you are on vacation, who gets paged, how do they diagnose the failure in two minutes, and how recently did you test restoring the database from backup?",
+    "agent_rule": "Never graduate an internal pilot to company-wide production without passing all 6 Production Readiness gates: protected main + CI, isolated secrets + pinned lockfiles, /health + traceId logs + p95 alerts, expand-and-contract migrations, a tested PITR restore drill, and a named On-Call Runbook."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Opens: Scaling A Hit 30-User Pilot To 800 Employees",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Readiness Review",
+        "left_role": "SAM · OPS",
+        "left_text": "Pilot Loves It",
+        "right_role": "CLARA · VP",
+        "right_text": "6 Ops Gaps",
+        "active_side": "right",
+        "sub": "30 PILOT -> 800 PROD",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp host launching Episode Ten of The ARB Room",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome back to The ARB Room, Episode Ten! Earlier episodes tackled Security, Privacy, Multi-Tenancy, Scale, FinOps, and Integrations. Today we enter the final gate every breakout internal app faces: the VP of Engineering Production Readiness Review, or PRR! Sam is graduating a hit Ops tool from thirty pilot users to eight hundred employees; I am VP of Engineering."
+        },
+        {
+          "speaker": "Sam",
+          "style": "excited, sharing real pilot momentum",
+          "trigger_word": "hundred",
+          "pause_after_ms": 400,
+          "text": "Thanks Clara! Thirty regional ops managers used ShiftDesk every day for a month, cut scheduling delays in half. Now the COO wants all eight hundred staff onboarded next Monday! Security already blessed Okta SSO and Postgres RLS. Can Engineering bless our company-wide launch?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warmly framing the exact engineering mindset with our physical mental model",
+          "trigger_word": "airworthiness",
+          "pause_after_ms": 750,
+          "text": "Love the business pull, Sam! Picture our mental model: A Commercial Airline Airworthiness Certificate. <short pause> Proving an experimental glider flies smoothly on a sunny Saturday is awesome. Carrying eight hundred paying passengers through rainstorms requires flight recorders, tested emergency chutes, and a named flight crew! Let us inspect six operational gates."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Traps 1 & 2: Unprotected Main Branch & Unpinned Dependencies",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Traps 1 & 2: Hygiene",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Push Main · Shared .env",
+        "right_role": "CLARA · VP ENG",
+        "right_text": "PR CI · Split Vaults",
+        "active_side": "right",
+        "sub": "REPEATABLE BUILDS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "checking Git discipline and secret isolation first",
+          "trigger_word": "gates",
+          "pause_after_ms": 750,
+          "text": "Gates One and Two! First, your GitHub repo lets anyone push directly to main with zero automated CI tests! Second, your package. json uses loose caret ranges with no committed lockfile, AND Staging points at the same email and database credentials as Production!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "catching both classic pilot leftovers cleanly",
+          "trigger_word": "classic",
+          "pause_after_ms": 400,
+          "text": "Classic pilot leftovers! Fix One: lock GitHub branch protection on main requiring one Pull Request review plus green GitHub Actions running linter, typecheck, and pytest automatically! Fix Two: commit exact pinned lockfiles so every build is repeatable, and split Dev, Staging, and Production into three totally separate secret vaults and databases!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "checking automated secret scanning inside pull requests",
+          "trigger_word": "enable",
+          "pause_after_ms": 400,
+          "text": "Enable GitHub Secret Scanning and Dependabot security alerts on the repository too! That takes thirty seconds and blocks accidental API keys or vulnerable packages before they ever merge."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Trap 3: Zero /health Endpoint, Unstructured Logs & Missing Alerts",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Trap 3: Blind Ops",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Users DM Outages",
+        "right_role": "CLARA · VP",
+        "right_text": "/health + Alerts",
+        "active_side": "right",
+        "sub": "DETECT FIRST",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "asking how Operations discovers an outage at 9:05 AM Monday",
+          "trigger_word": "three",
+          "pause_after_ms": 750,
+          "text": "Gate Three: suppose ShiftDesk stops responding at 9:05 AM Monday! Right now you have no /health endpoint for the load balancer, plain text console. log statements with no trace IDs, and zero automated alerts. How do you find out it is down?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "laughing sheepishly at the classic Slack-DM monitoring method",
+          "trigger_word": "alerts",
+          "pause_after_ms": 400,
+          "text": "Right now we find out when twelve managers DM me in Slack! Fix Three: expose a fast fifty-millisecond /health endpoint verifying DB reachability. Emit PII-scrubbed structured JSON logs carrying a unique traceId per request, and wire three crisp alerts. Uptime check fails twice, 5xx error rate crosses 1 percent, or p95 latency stays above two seconds for five minutes!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Trap 4: Destructive Schema Migrations Breaking Rolling Deploys",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Trap 4: Live Schema",
+        "left_role": "SAM · PASS 1",
+        "left_text": "ALTER RENAME Live",
+        "right_role": "CLARA · VP ENG",
+        "right_text": "Expand & Contract",
+        "active_side": "right",
+        "sub": "ZERO-DOWNTIME DEPLOYS",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "checking how database changes deploy without crashing live employees",
+          "trigger_word": "rename",
+          "pause_after_ms": 1100,
+          "text": "Gate Four! I checked your open feature branch for next week: it runs ALTER TABLE shifts RENAME COLUMN region TO site_code! <short pause> During a rolling deployment, old containers are STILL querying region for thirty seconds after Postgres renames it. Every live user gets HTTP 500 crashes, and clicking Rollback STILL stays broken!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "applying Expand-and-Contract zero-downtime migrations cleanly",
+          "trigger_word": "expand",
+          "pause_after_ms": 400,
+          "text": "Huge save! Switch strictly to Expand-and-Contract migrations. Deploy One adds nullable site_code while writing both columns, backfills old rows cleanly, Deploy Two switches reads to site_code. ONLY Deploy Three drops region once zero running containers touch it! Every single deployment stays 100 percent rollback-safe!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "verifying rollback rehearsing before company-wide Monday morning",
+          "trigger_word": "rehearse",
+          "pause_after_ms": 400,
+          "text": "Rehearse ONE live code rollback inside Staging this Thursday. Every engineer on the rotation knows the exact two-click command before eight hundred employees depend on ShiftDesk!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Traps 5 & 6: Untested Backups & Missing On-Call Ownership Runbook",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Traps 5 & 6: Rescue",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Assumed Backup · Solo",
+        "right_role": "CLARA · VP ENG",
+        "right_text": "PITR Drill + Runbook",
+        "active_side": "right",
+        "sub": "VACATION-PROOF OPS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "hitting the two most important operational durability questions",
+          "trigger_word": "vacation",
+          "pause_after_ms": 750,
+          "text": "Final two gates! Gate Five: you turned on managed Postgres backups. Have you ever actually restored a backup into a clean staging DB and timed it against your RPO and RTO? An untested backup is only a wish! Gate Six: when eight hundred staff rely on ShiftDesk. You are offline on vacation next month, WHO owns paging alerts and WHERE is the one-page rollback runbook?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "stepping up with a real drill and crisp shared ownership agreement",
+          "trigger_word": "runbook",
+          "pause_after_ms": 400,
+          "text": "Fix Five: run a real timed Point-In-Time Recovery restore drill into Staging this week, verify every shift row matches. Record exact recovery time (target RTO under thirty minutes, RPO five minutes)! Fix Six: pair with Platform Engineering to sign a crisp one-page RUNBOOK. md listing Primary Owner, Backup On-Call, dashboard URLs, 60-second deploy rollback steps, and our explicit Day-2 Support SLA!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "clarifying realistic business-hours SLA vs expensive 24/7 paging",
+          "trigger_word": "hours",
+          "pause_after_ms": 400,
+          "text": "Notice you do NOT need expensive 3 AM weekend paging if ShiftDesk only runs Monday through Friday 6 AM to 8 PM! Write exact business-hours SLOs right into RUNBOOK. md so nobody burns out over a non-urgent Sunday alert."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Pass One Verdict: Conditional Hold Until Airworthiness Checks Pass",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Pass One Verdict",
+        "stamp": "CONDITIONAL HOLD",
+        "sub": "6 OPS GATES · RETURN PASS 2",
+        "tone": "hold",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering an encouraging, crystal-clear Conditional Hold",
+          "trigger_word": "hold",
+          "pause_after_ms": 750,
+          "text": "Pass One verdict: CONDITIONAL HOLD! You proved massive business value in the pilot, Sam. Take four days to lock branch protection, split secrets, wire /health. P95 alerts, adopt expand-and-contract migrations, time one real PITR restore drill, and publish RUNBOOK. md with a named backup owner!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "excited to graduate ShiftDesk with zero operational debt",
+          "trigger_word": "four",
+          "pause_after_ms": 400,
+          "text": "Four days well spent! We will run the live PITR drill Wednesday and bring every green screenshot to Pass Two!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Pass Two Return: Timed PITR Drill, Alerts & Runbook Live",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Pass 2 Airworthy",
+        "rungs": [
+          "Protected Main + CI",
+          "3 Split Secret Vaults",
+          "/health + Alerts",
+          "14m PITR + Runbook"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "returning crisp and proving every single operational gate",
+          "trigger_word": "welcome",
+          "pause_after_ms": 400,
+          "text": "Welcome to Pass Two, Clara! All six Production Readiness gates are green! Branch protection plus CI tests guard main. Lockfiles are pinned, and Dev, Staging, and Production sit on three isolated vaults. Our /health endpoint responds in twelve milliseconds, JSON logs stamp traceId with zero PII, and synthetic alerts fired cleanly into #ops-shiftdesk!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "sharing the real timed PITR restore drill result and named runbook",
+          "trigger_word": "signed",
+          "pause_after_ms": 400,
+          "text": "Our schema migration now runs clean Expand-and-Contract with zero breaking renames! Wednesday we restored a full Postgres snapshot to five minutes prior in fourteen minutes flat, beating our thirty-minute RTO! And RUNBOOK. md is signed by both Ops and Platform Engineering with a named secondary on-call rotation!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "awarding full company-wide launch clearance warmly",
+          "trigger_word": "cleared",
+          "pause_after_ms": 750,
+          "text": "That is how you graduate a business-built AI app into real corporate infrastructure! Pass Two verdict: CLEARED FOR ALL 800 EMPLOYEES ON MONDAY!"
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Pass Two Approved: Commercial Airworthiness Certified",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "ShiftDesk Certified",
+        "stamp": "PASS 2 APPROVED",
+        "sub": "CI · ALERTS · 14M PITR · RUNBOOK",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "celebrating ten ARB Room episodes complete",
+          "trigger_word": "crew",
+          "pause_after_ms": 400,
+          "text": "Protected main, split vaults, fast /health plus alerts, expand-and-contract migrations, a timed fourteen-minute PITR drill, and a vacation-proof runbook! Airworthiness certified with a real flight crew."
+        },
+        {
+          "speaker": "Clara",
+          "style": "closing Episode Ten crisply",
+          "trigger_word": "checklist",
+          "pause_after_ms": 750,
+          "text": "Ten ARB Room stress-tests complete! Grab our Episode Ten Production Readiness checklist and one-page RUNBOOK. md template before graduating your next pilot!"
+        }
+      ]
+    }
+  ]
+}

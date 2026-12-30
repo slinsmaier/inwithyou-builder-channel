@@ -1,0 +1,257 @@
+{
+  "series_id": "s10",
+  "series_title": "Decode Engineering: Executive Tech Fluency",
+  "ep_num": "07",
+  "slug": "technical_debt_and_refactoring_plain_english",
+  "format": "executive_briefing",
+  "phase": "Season 1 · Bridging Business & Engineering",
+  "title": "Technical Debt & Refactoring in Plain English (Without the Eye-Rolls)",
+  "youtube_title": "Decode Engineering Ep 07: Technical Debt & Refactoring Explained for Executives & PMs",
+  "mental_model": "Deferred Maintenance Inside A Busy Restaurant Kitchen",
+  "accent": "ochre",
+  "clara_label": "CLARA · VP ARCHITECTURE",
+  "sam_label": "SAM · PRODUCT & OPS LEAD",
+  "estimated_duration_sec": 296,
+  "corporate_hook": "Every quarter Engineering asks for a 'two-month tech-debt refactor sprint' with zero new customer features, and Product leaders secretly wonder whether they are funding science projects or preventing a real kitchen fire. Clara translates technical debt into concrete financial interest, separates smart strategic debt from reckless slop, and gives PMs four sharp questions to fund the right cleanup continuously.",
+  "tags": [
+    "technical debt explained for executives",
+    "refactoring plain english product managers",
+    "strategic vs reckless tech debt",
+    "how to budget engineering refactoring",
+    "when to rewrite vs refactor",
+    "executive tech fluency",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "DECODE · 07",
+    "phase_tag": "EXECUTIVE BRIEFING",
+    "headline": "Decode Tech Debt",
+    "graphic_kicker": "INTEREST NOT SHAME",
+    "graphic_big": "15% TAX",
+    "graphic_sub": "PAY AS YOU SHIP"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Leadership either ignores technical debt until feature velocity collapses completely, or approves vague six-week 'stop everything and rewrite' sprints with zero measurable business outcomes.",
+    "production_fix": "Treat technical debt strictly like financial debt with measurable interest: separate deliberate speed debt (taken with a payback date) from reckless slop, allocate a steady 15% continuous maintenance budget inside every quarter, and tie every major refactor to a concrete business pain (lead time, outage count, or blocked roadmap feature).",
+    "prompt_to_probe_ai": "Before proposing a multi-week refactor or rewrite, translate this technical debt into a 1-page Executive Debt Brief: (1) which exact customer features or reliability SLAs are paying daily interest today, (2) why an incremental slice cannot solve it while shipping, (3) measurable before/after metrics (build time, bug rate, feature cycle time), and (4) explicit rollback checkpoints.",
+    "arb_infosec_question": "What concrete weekly interest are we paying on this technical debt today, and how will we measure whether this refactor actually sped up feature delivery thirty days after completion?",
+    "agent_rule": "Never approve an open-ended 'clean-up sprint' without measurable interest and outcomes: fund ~15% continuous incremental refactoring tied directly to hot roadmap paths, and demand before/after cycle-time or outage metrics before green-lighting major rewrites."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Quarterly Standoff: 'We Need Six Weeks To Refactor'",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "The Refactor Standoff",
+        "stat": "6 Weeks",
+        "stat_label": "Zero Features Requested For 'Cleanup'",
+        "sub": "MEASURE REAL INTEREST",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp host launching Episode Seven of Decode Engineering",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Seven of Decode Engineering! Today we decode two words that trigger instant tension between Product and Engineering: Technical Debt and Refactoring."
+        },
+        {
+          "speaker": "Sam",
+          "style": "candidly voicing the exact frustration non-technical leaders feel during roadmap planning",
+          "trigger_word": "picture",
+          "pause_after_ms": 400,
+          "text": "Picture Q3 planning! Product has six high-value customer features lined up. Then Engineering says: 'We need to pause everything for six weeks to pay down technical debt and refactor billing. ' Product leaders privately wonder: is our app genuinely about to catch fire, or are engineers just polishing code nobody sees?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling our physical mental model cleanly",
+          "trigger_word": "kitchen",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: Deferred Maintenance Inside A Busy Restaurant Kitchen! <short pause> During Friday dinner rush, skipping sweeping the floor and stacking dirty pans speeds up tonight's orders. That shortcut IS smart short-term debt! Yet if you never wash pans for three months, cooks literally trip over piles of grease, and making ONE simple burger takes forty minutes instead of five!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Good Debt vs. Bad Slop (And The Interest Rate Test)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Two Kinds Of Debt",
+        "left_tag": "STRATEGIC DEBT",
+        "left_text": "Ship Fast · Logged Payback",
+        "wall_text": "VS",
+        "right_tag": "RECKLESS SLOP",
+        "right_text": "No Tests · Mystery Copy",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how executives tell the difference between smart debt and avoidable mess",
+          "trigger_word": "technical",
+          "pause_after_ms": 400,
+          "text": "So technical debt is not automatically bad! How do I tell smart strategic debt apart from plain sloppy work, especially now that AI coding tools generate thousands of lines a day?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "drawing the clean distinction in financial language executives know cold",
+          "trigger_word": "think",
+          "pause_after_ms": 1100,
+          "text": "Think strictly like a CFO evaluating loans! <short pause> Strategic Debt is taking a clear, documented shortcut to hit a real market deadline, like hardcoding three pricing tiers today to close a giant pilot. While logging a clear ticket to generalize pricing right after renewal. Reckless Slop is skipping tests, pasting duplicated AI code across twelve files, and leaving zero clear ownership!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining the golden interest-rate rule: ignore cold code, fix hot code",
+          "trigger_word": "biggest",
+          "pause_after_ms": 750,
+          "text": "Here is the biggest executive insight: ugly code sitting in a quiet report screen nobody touches twice a year carries ZERO interest! Leave it completely alone! Ugly code sitting inside checkout or onboarding that engineers edit every single week charges massive compounding interest every sprint!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "giving a memorable real-world example of cold debt versus hot debt",
+          "trigger_word": "annual",
+          "pause_after_ms": 400,
+          "text": "Our annual tax-form exporter only runs once every January and takes ten minutes. Rewriting it saves zero weeks all year! Meanwhile, messy checkout code touches twenty pull requests a week and slows every single pricing test down by ten days!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Why 'Stop-The-World Cleanup Sprints' Fail (Use The 15% Rule)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Freeze vs. Steady",
+        "bad_tag": "6-WK FREEZE",
+        "bad_text": "Stop Features",
+        "bad_meta": "SLIPS · BUGS",
+        "good_tag": "15% STEADY",
+        "good_text": "Clean Hot Path",
+        "good_meta": "FAST · CALM",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking why massive six-week cleanup freezes almost always disappoint both sides",
+          "trigger_word": "features",
+          "pause_after_ms": 400,
+          "text": "Why do 'stop all features for two months to rewrite' projects so often stretch to five months and end up hated by both Business and Engineering?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining the continuous 15-to-20 percent maintenance allocation cleanly",
+          "trigger_word": "fifteen",
+          "pause_after_ms": 750,
+          "text": "Full rewrites try to guess every hidden edge case from five years of production bugs at once while the business keeps moving! High-performing orgs run the Fifteen Percent Rule instead. Reserve a steady fifteen to twenty percent of engineering capacity EVERY sprint to clean the exact messy files they are already touching for live roadmap features. Just like washing pans every single night after dinner!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining how making maintenance visible on the roadmap builds mutual trust",
+          "trigger_word": "product",
+          "pause_after_ms": 400,
+          "text": "When Product explicitly puts that fifteen-percent reliability lane right on the quarterly roadmap, engineers stop sneaking hidden refactors into feature estimates. Timelines suddenly get dramatically more accurate!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Four Sharp Questions Before Funding Any Major Refactor",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 Executive Questions",
+        "rungs": [
+          "1. What Interest Weekly?",
+          "2. Which Roadmap Blocked?",
+          "3. Can We Slice Cleanly?",
+          "4. What Metric Moves?"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking for the exact four questions a PM or VP asks when a big refactor actually IS needed",
+          "trigger_word": "four",
+          "pause_after_ms": 400,
+          "text": "Suppose Engineering brings a real, legitimate proposal to untangle our billing engine over four weeks! What four respectful, high-trust questions help us green-light it with total confidence?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the four executive refactor questions cleanly",
+          "trigger_word": "these",
+          "pause_after_ms": 750,
+          "text": "Ask these four calm questions! One: what concrete interest are we paying weekly right now (outages, two-week delays, manual ops work)? Two: which specific upcoming customer features stay blocked until we clean this? Three: can we deliver this in safe weekly slices instead of a risky six-week branch? Four: what single metric (build time, bug count, or feature lead time) proves this paid off thirty days later?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming engineers actually LOVE those four business-grounded questions",
+          "trigger_word": "great",
+          "pause_after_ms": 400,
+          "text": "Great Staff Engineers actually love answering those four questions! Framing cleanup around lead time, outage reduction, and unblocked revenue turns a turf battle into a shared executive investment."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "AI Coding Speed Multiplies Debt If Nobody Guards The Kitchen",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "AI Debt Guard",
+        "slip_title": "VELOCITY CHECK",
+        "lines": [
+          "AI writes 10x volume",
+          "Zero tests = instant slop",
+          "Require tests + small PRs"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "connecting technical debt directly to AI coding tools right now",
+          "trigger_word": "volume",
+          "pause_after_ms": 400,
+          "text": "Notice how urgent this gets in the AI era! AI coding tools generate ten times more code volume in an afternoon. Without strict PR review, automated tests, and small clean modules, teams accumulate five years of kitchen grease inside thirty days!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming AI coding also helps PAY DOWN debt faster when directed cleanly",
+          "trigger_word": "tests",
+          "pause_after_ms": 750,
+          "text": "The flip side is awesome too: AI coding agents are fantastic at writing missing unit tests and cleaning small well-scoped refactors once humans set crisp boundaries!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Wash Pans Nightly, Measure Interest, Fund Smart Cleanups",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Manage Debt Calmly",
+        "stamp": "15% CONTINUOUS",
+        "sub": "HOT PATHS ONLY · MEASURED PAYOFF",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Seven cleanly",
+          "trigger_word": "pans",
+          "pause_after_ms": 400,
+          "text": "Separate deliberate debt from reckless slop, ignore cold code with zero interest, wash hot kitchen pans continuously with a fifteen-percent allocation. Measure real payoff on every big refactor!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Episode Eight on Vendor and SaaS Tech Diligence for non-engineers",
+          "trigger_word": "vendor",
+          "pause_after_ms": 750,
+          "text": "Grab our Episode Seven study guide and 1-page Executive Debt Brief template! Next in Episode Eight: running razor-sharp Vendor and AI SaaS Tech Diligence before signing a three-year contract!"
+        }
+      ]
+    }
+  ]
+}

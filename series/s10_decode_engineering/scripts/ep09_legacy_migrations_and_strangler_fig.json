@@ -1,0 +1,251 @@
+{
+  "series_id": "s10",
+  "series_title": "Decode Engineering: Executive Tech Fluency",
+  "ep_num": "09",
+  "slug": "legacy_migrations_and_strangler_fig",
+  "format": "executive_briefing",
+  "phase": "Season 1 · Bridging Business & Engineering",
+  "title": "Why Legacy Migrations Drag On (And The Strangler Fig Escape Hatch)",
+  "youtube_title": "Decode Engineering Ep 09: Why Legacy Migrations Stall & How the Strangler Fig Pattern Wins",
+  "mental_model": "Replacing Subway Tracks While Trains Keep Carrying Commuters",
+  "accent": "ochre",
+  "clara_label": "CLARA · VP ARCHITECTURE",
+  "sam_label": "SAM · PROGRAM & OPS LEAD",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A company announces a '6-month Big Bang migration' off an aging 12-year-old billing system; 18 months later, the cutover weekend has been postponed four times while teams still run both systems in exhaustion. Clara explains why Big Bang cutovers fail and teaches business leaders the Strangler Fig pattern, dual-run reconciliation ledgers, and feature-freeze discipline.",
+  "tags": [
+    "legacy system migration strangler fig",
+    "why software migrations fail big bang",
+    "dual run shadow traffic reconciliation",
+    "executive tech fluency migrations",
+    "managing legacy ERP modernization",
+    "decode engineering",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "DECODE · 09",
+    "phase_tag": "EXECUTIVE BRIEFING",
+    "headline": "Win Legacy Moves",
+    "graphic_kicker": "NO BIG BANG CUTOVERS",
+    "graphic_big": "1 SLICE",
+    "graphic_sub": "STRANGLER FIG + DUAL RUN"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Executives fund a 'Big Bang Cutover Weekend' trying to rebuild 100% of a 10-year legacy system from scratch while stakeholders keep adding brand-new features to the old system.",
+    "production_fix": "Execute migrations via the Strangler Fig pattern: place a routing facade in front of the legacy app, peel off ONE high-value vertical workflow at a time, shadow-test and reconcile old vs. new outputs down to the penny before shifting traffic, freeze non-critical legacy features, and explicitly schedule legacy retirement milestones.",
+    "prompt_to_probe_ai": "Design a zero-downtime Strangler Fig migration plan replacing our legacy workflow: (1) break the system into 4 independent vertical slices ordered by risk/value, (2) place a clean routing layer in front of legacy endpoints, (3) add a dual-run shadow reconciliation ledger comparing old vs. new outputs automatically, and (4) define exact cutover, rollback, and legacy retirement exit criteria per slice.",
+    "arb_infosec_question": "If Slice 1 of our migration hits a subtle edge case after switching 25% of traffic, can we route back to the legacy path in 60 seconds without losing or double-writing customer records?",
+    "agent_rule": "Never plan a Big Bang cutover weekend for a multi-year legacy system: slice migrations via the Strangler Fig pattern behind a routing facade, verify parity with dual-run reconciliation ledgers, freeze legacy feature sprawl, and retire old slices explicitly."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Month 18 Of The '6-Month Big Bang Migration'",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Big Bang Illusion",
+        "stat": "Month 18",
+        "stat_label": "Of A '6-Month' Billing Cutover Plan",
+        "sub": "SLICE WITH STRANGLER FIG",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp host launching Episode Nine of Decode Engineering",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Nine of Decode Engineering! Every scaling company eventually hits a dreaded milestone: migrating off a ten-year-old legacy billing, CRM, or operations platform. Today we decode why legacy migrations notoriously drag on for years, and the one pattern that makes them finish cleanly!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "telling the universal corporate migration nightmare",
+          "trigger_word": "exact",
+          "pause_after_ms": 400,
+          "text": "Tell me if you have seen this exact movie! Leadership funds a six-month Big Bang rebuild to replace an aging billing tool on Labor Day weekend. Month six arrives: fifty hidden edge cases appear, so cutover slips to January. Then Sales demands three new discount rules on the OLD system while Engineering tries to hit parity on the NEW system. Month eighteen arrives, zero users have moved, and everyone is exhausted!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling our physical mental model sharply",
+          "trigger_word": "subway",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: Replacing Subway Tracks While Trains Keep Carrying Commuters Every Single Day! <short pause> Nobody shuts down an entire city's subway for two years to swap every rail at once. You swap ONE station spur at a time, test trains quietly at night, shift riders smoothly, and tear down the old rusty spur!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Why 'Big Bang Cutover Weekends' Almost Always Fail",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Why Big Bang Fails",
+        "left_tag": "BIG BANG BET",
+        "left_text": "100% Parity · 1 Weekend",
+        "wall_text": "TRAP",
+        "right_tag": "REAL WORLD",
+        "right_text": "Hidden Quirks + Moving Target",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking why rebuilding 100% parity before migrating one user is structurally doomed",
+          "trigger_word": "project",
+          "pause_after_ms": 400,
+          "text": "On a project Gantt chart, a clean Big Bang cutover weekend looks SO tidy! Why do veteran architects practically break out in hives whenever someone proposes one?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "naming the three physics killers of Big Bang migrations cleanly",
+          "trigger_word": "parity",
+          "pause_after_ms": 1100,
+          "text": "Three physics killers! <short pause> First, ten-year-old legacy systems hide hundreds of undocumented business quirks nobody remembers until real customer traffic hits them! Second, you learn ZERO real production lessons for twelve months until one terrifying cutover weekend where rollback is nearly impossible! Third, chasing a moving target while the business still requests changes on the old platform turns 100 percent parity into a finish line that keeps running away!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "naming the sneaky hidden data-cleanup tax inside every legacy migration",
+          "trigger_word": "dirty",
+          "pause_after_ms": 400,
+          "text": "Plus every twelve-year-old database hides ten thousand dirty rows: customers with missing countries, duplicate tax IDs, and cancelled subscriptions still marked active! You only discover that mess when you slice early."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Escape Hatch: The Strangler Fig Pattern In 4 Steps",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Strangler Fig Flow",
+        "nodes": [
+          "1. Add Router",
+          "2. Build 1 Slice",
+          "3. Shadow Compare",
+          "4. Shift + Retire"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the Strangler Fig pattern in crisp plain English",
+          "trigger_word": "fig",
+          "pause_after_ms": 750,
+          "text": "Enter the Strangler Fig pattern, named after vines that gently grow around an old tree until they replace it completely! Step One: place a thin routing layer in front of the legacy app. Step Two: pick ONE clean vertical slice, like Invoice PDF Generation or Self-Serve Renewals, and build ONLY that slice in the new system!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "unpacking Step Three (Shadow Dual-Run Reconciliation) and Step Four (Safe Shift)",
+          "trigger_word": "shadow",
+          "pause_after_ms": 400,
+          "text": "Step Three is pure gold: run Shadow Dual-Run mode for two weeks! Every real request runs through the old system AND silently replays through the new slice, logging any single-cent mismatch into a reconciliation diff table! Once mismatches hit ZERO for seven straight days. Step Four flips the router from 10 percent to 100 percent of traffic, with a 60-second instant rollback switch!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why starting with a medium-risk high-pain slice beats starting with the scariest core",
+          "trigger_word": "slice",
+          "pause_after_ms": 400,
+          "text": "Pick Slice One strategically: choose a clear, painful workflow that proves your new stack and shadow ledger cleanly, NOT the single gnarliest tax engine in the building! Early confidence fuels the entire multi-quarter move."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Executive Secret: Freeze Scope & Celebrate Turning Off Old Iron",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 Leader Habits",
+        "rungs": [
+          "1. Freeze Old Code",
+          "2. Cut Dead Features",
+          "3. Fund Retirement",
+          "4. Power Off Old Box"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "pointing out the #1 way Strangler Fig migrations still stall halfway",
+          "trigger_word": "watch",
+          "pause_after_ms": 400,
+          "text": "Watch out for the famous Strangler Fig trap too! Many companies migrate eighty-five percent of workflows, declare victory, move engineers onto shiny new features. End up paying to maintain BOTH systems for five extra years!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving executives three leadership habits that actually close the old system down",
+          "trigger_word": "business",
+          "pause_after_ms": 750,
+          "text": "Business leaders control three levers engineers cannot! Lever One: enforce a strict feature freeze on the old platform (bug fixes only! ). Lever Two: explicitly kill the twenty percent of ancient legacy features only two accounts used five years ago instead of wasting four months rebuilding dead code! Lever Three: throw a real team celebration ONLY when the old server actually powers down!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting transparent monthly burndown scorecards for executive sponsors",
+          "trigger_word": "burndown",
+          "pause_after_ms": 400,
+          "text": "Track ONE simple burndown bar for executives: '4 of 7 workflows shifted, 78% of traffic on new platform, target legacy shutoff October 15. ' Clear traffic percentages beat vague '85% code complete' status updates every time!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "AI Default Trap vs. Sliced Zero-Downtime Modernization",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Big Bang vs. Slice",
+        "bad_tag": "1 CUTOVER",
+        "bad_text": "18-Mo High Risk",
+        "bad_meta": "STALLED",
+        "good_tag": "STRANGLER",
+        "good_text": "Slice · Shadow · Kill",
+        "good_meta": "VALUE WEEK 6",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "connecting this directly to AI-assisted modernization tools",
+          "trigger_word": "coding",
+          "pause_after_ms": 750,
+          "text": "Even with AI coding agents accelerating code translation, NEVER let AI tempt you into a Big Bang rewrite! Use AI to extract hidden business rules and write characterization tests around ONE slice at a time, then verify parity cleanly with shadow reconciliation!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "celebrating real value shipping in Week 6 instead of Month 18",
+          "trigger_word": "six",
+          "pause_after_ms": 400,
+          "text": "Delivering Slice One live to real users in week six builds unstoppable executive trust while eliminating every ounce of cutover weekend terror!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Slice Thin, Shadow Reconcile, Freeze Old Iron, Shut It Down",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Finish Every Move",
+        "stamp": "STRANGLER FIG",
+        "sub": "1 SLICE · SHADOW DIFF · RETIRE",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Episode Nine cleanly",
+          "trigger_word": "replace",
+          "pause_after_ms": 400,
+          "text": "Replace one track spur at a time behind a clean router, verify zero penny drift in shadow mode, freeze old features. Celebrate powering off the legacy box!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Episode Ten on how AI coding tools redraw Product, Ops, and Engineering teams",
+          "trigger_word": "episode",
+          "pause_after_ms": 750,
+          "text": "Grab our Episode Nine Migration Playbook! Next in Episode Ten: how AI coding tools are permanently redrawing the boundary between Product, Operations, and Software Engineering!"
+        }
+      ]
+    }
+  ]
+}

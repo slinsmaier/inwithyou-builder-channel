@@ -1,0 +1,327 @@
+{
+  "series_id": "s08",
+  "series_title": "Build It Right: Corporate App Blueprints",
+  "ep_num": "09",
+  "slug": "it_access_request_and_jit_bot",
+  "format": "blueprint",
+  "phase": "Season 1 · Finance & Operations Blueprints",
+  "title": "Blueprint 09: IT Access Request & Just-In-Time (JIT) Privilege Bot",
+  "youtube_title": "Build It Right Ep 09: IT Access Request & Just-In-Time Privilege Bot Blueprint (SOC2 Auto-Expire)",
+  "mental_model": "The Visitor Badge That Automatically Deactivates At 5 PM",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · IT OPS BUILDER",
+  "estimated_duration_sec": 397,
+  "corporate_hook": "IT handles 300 manual Slack access requests a month, leaving 60 former-project contractors and engineers holding permanent production admin rights that fail SOC2 quarterly access reviews. Clara and Sam architect an IT Access & Just-In-Time (JIT) Privilege Bot: Slack + web intake, Postgres CHECK blocking self-approval, dual-control sign-off for Tier 3 prod groups, durable auto-revocation timers, Okta SCIM lifecycle sync, and one-click SOC2 auditor packets.",
+  "tags": [
+    "IT access request bot architecture",
+    "just in time JIT privilege escalation",
+    "SOC2 access review automation",
+    "Okta SCIM auto revoke permissions",
+    "prevent self approval SQL constraint",
+    "corporate app blueprint",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "BUILD · 09",
+    "phase_tag": "CORPORATE APP BLUEPRINT",
+    "headline": "JIT Access Blueprint",
+    "graphic_kicker": "ZERO STANDING ADMIN",
+    "graphic_big": "AUTO-REVOKE",
+    "graphic_sub": "4-HOUR PASS · SOC2 LOGGED"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders wire a Slack bot that grants permanent Okta or AWS admin roles with one click, permits requesters to approve their own tickets, forgets reliable auto-revocation timers if containers restart, and keeps no immutable auditor evidence.",
+    "production_fix": "Architect a Just-In-Time Access Vault backed by Postgres: catalog every resource with risk tier and max TTL (4h prod / 7d staging), enforce DB-level CHECK (approver_id <> requester_id) plus dual-approval for Tier 3 roles, store exact expires_at timestamps polled by a durable idempotent revocation worker, verify Slack webhook signatures + replay windows, and export tamper-evident SOC2 CSV packets.",
+    "prompt_to_probe_ai": "Scaffold our IT Access Request & JIT Privilege Bot: normalized Postgres tables (access_catalog, access_requests, active_grants, revocation_jobs, audit_events) with CHECK (approver_id <> requester_id) and ON DELETE RESTRICT, HMAC-verified Slack interactive approval buttons with replay guard, Okta/AWS grant worker using Idempotency-Keys, a durable Postgres-polled auto-revocation sweeper with PagerDuty alerts if revoke fails, and a one-click SOC2 audit export.",
+    "arb_infosec_question": "What guarantees an engineer cannot approve their own production database access, and if your app container restarts right before a 4-hour grant expires, how do you guarantee permissions still revoke on time?",
+    "agent_rule": "Never grant permanent standing production privileges or rely on in-memory setTimeout timers for access revocation: enforce DB-level non-self-approval CHECK constraints, persist expires_at in Postgres with a durable idempotent revocation sweeper + failure alerts, and log every grant/revoke for SOC2."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: 300 Slack Pings & 60 Forgotten Admin Accounts",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 9: JIT Access",
+        "stat": "60 Admins",
+        "stat_label": "Forgotten Standing Prod Roles Found In Audit",
+        "sub": "TIME-BOXED AUTO-REVOKE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp host launching Blueprint Nine",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Nine of Build It Right! Today we solve one of the biggest daily time sinks in IT Operations AND one of the top SOC2 audit findings inside every company. An IT Access Request and Just-In-Time Privilege Bot."
+        },
+        {
+          "speaker": "Sam",
+          "style": "describing the manual access chaos inside IT and Security",
+          "trigger_word": "permanent",
+          "pause_after_ms": 400,
+          "text": "Our small IT team fields three hundred Slack DMs a month saying 'Hey, can I get Snowflake Finance access or AWS prod read-only for an afternoon? ' IT grants it manually and forgets to remove it! Last quarter's SOC2 auditor found sixty employees and contractors STILL holding permanent elevated privileges from projects that ended nine months ago!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling the vivid physical mental model immediately",
+          "trigger_word": "badge",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: The Visitor Security Badge That Automatically Deactivates At 5 PM. <short pause> You sign in at the lobby, your host swipes their badge to approve you, the door opens for four hours. At 5 PM the magnetic lock kills the badge automatically even if the receptionist went home early!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Risk-Tiered Access Catalog & Non-Self-Approval Law",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Catalog & Law",
+        "slip_title": "POSTGRES GUARD",
+        "lines": [
+          "tier_1: 1 mgr · 30d",
+          "tier_3: 2 approvers · 4h",
+          "CHECK approver <> requester"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "setting up the structured catalog instead of free-text Slack requests",
+          "trigger_word": "catalog",
+          "pause_after_ms": 400,
+          "text": "First, kill vague free-text requests! Every grantable Okta group, Snowflake role, or AWS permission set lives inside a Git-managed access_catalog table with three strict attributes. Risk Tier, Authorized Approver Group, and Maximum Allowed Duration!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining the exact database-enforced segregation of duties rules",
+          "trigger_word": "segregation",
+          "pause_after_ms": 1100,
+          "text": "Look at how cleanly Tier rules map to SOC2 segregation of duties! <short pause> Tier One low-risk SaaS apps like Figma or Miro need one manager click and auto-review quarterly. Tier Three production databases or billing admin roles require TWO distinct approvals (Resource Owner plus Security On-Call), a mandatory Jira incident ticket number. A hard maximum duration of FOUR hours! And Postgres itself enforces CHECK (approver_id <> requester_id) so even a buggy UI can NEVER let someone approve their own escalation!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Slack Intake Security & Signed Webhook Buttons",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Signed Slack Flow",
+        "nodes": [
+          "/access Command",
+          "Verify HMAC + 5m",
+          "Owner Approves",
+          "Grant + Audit"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how to keep Slack approve buttons 100% secure against forged payloads",
+          "trigger_word": "employees",
+          "pause_after_ms": 400,
+          "text": "Employees love clicking Approve right inside Slack instead of logging into five IT portals! Yet what stops an attacker from POSTing a fake 'button_clicked: approve' JSON request straight to our Slack webhook URL?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "enforcing HMAC signatures, 5-minute replay windows, and Slack-to-Okta identity binding",
+          "trigger_word": "signature",
+          "pause_after_ms": 750,
+          "text": "Three airtight locks! One: verify Slack's raw request body HMAC signature using constant-time comparison and reject any timestamp older than five minutes! Two: map the Slack user ID server-side to their verified active Okta account and confirm they STILL belong to the resource's approver group! Three: deduplicate Slack's event ID in Postgres so clicking Approve twice never fires duplicate API calls!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining why short justifications beat empty approve clicks",
+          "trigger_word": "justification",
+          "pause_after_ms": 400,
+          "text": "Require a crisp twenty-character business justification plus a ticket ID on every Tier 2 and Tier 3 request! Approvers see exact context right inside Slack instead of blindly rubber-stamping vague requests."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: Durable Auto-Revocation (Never Use setTimeout In RAM!)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Crash-Proof Revoke",
+        "left_tag": "BROKEN TRAP",
+        "left_text": "setTimeout(4h) In RAM",
+        "wall_text": "RESTART",
+        "right_tag": "DURABLE DB",
+        "right_text": "expires_at + 60s Sweeper",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "exposing the classic stateless-server trap in JIT access bots",
+          "trigger_word": "exact",
+          "pause_after_ms": 400,
+          "text": "Here is the exact trap AI coding tools fall straight into! After adding a user to AWS Prod Admin for four hours, the AI writes setTimeout(removeUser, 4 hours) right inside Node memory! Two hours later, our container deploys or restarts. That timer vanishes forever, and the user keeps prod admin for life!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering the durable Postgres sweeper and loud-failure alert architecture",
+          "trigger_word": "sweeper",
+          "pause_after_ms": 750,
+          "text": "Keep app servers 100 percent stateless! Persist every active grant in Postgres with an indexed expires_at UTC column and status = ACTIVE. Every sixty seconds, a separate stateless Revocation Sweeper queries SELECT FOR UPDATE SKIP LOCKED where expires_at <= NOW(). Removes the Okta or AWS group idempotently, and stamps revoked_at!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding fail-loud PagerDuty alerts if Okta or AWS rejects a revocation call",
+          "trigger_word": "critical",
+          "pause_after_ms": 750,
+          "text": "And add ONE critical operational safeguard: if Okta or AWS returns an error during revocation after three exponential retries, NEVER fail silently! Fire an immediate High-Severity Security PagerDuty alert naming the exact overdue grant so IT removes it manually within minutes!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding a polite fifteen-minute expiry warning with clean extension path",
+          "trigger_word": "engineer",
+          "pause_after_ms": 400,
+          "text": "Send the engineer a friendly Slack ping fifteen minutes before their four-hour pass expires with ONE button to request a two-hour re-approved extension! Good security works WITH busy engineers during live debugging."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Emergency Break-Glass & Instant Offboarding",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Edge-Case Safety",
+        "rungs": [
+          "1. Break-Glass Auto-Pages CISO",
+          "2. HR Offboard Kills Grants",
+          "3. Least-Privilege Bot Key",
+          "4. Immutable SOC2 Export"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "handling the 3 AM production outage edge case honestly",
+          "trigger_word": "payment",
+          "pause_after_ms": 400,
+          "text": "Wait, what if our payment service goes down at 3 AM Sunday and the Resource Owner is fast asleep? Does the on-call SRE stay locked out while the site burns?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining audited Break-Glass access cleanly",
+          "trigger_word": "glass",
+          "pause_after_ms": 750,
+          "text": "Design an explicit Break-Glass lane for pre-authorized on-call engineers! Break-Glass grants two-hour emergency access immediately upon entering an active PagerDuty incident ID, simultaneously paging the CISO. VP Engineering and auto-opening a mandatory Monday morning review ticket! Plus listen to Okta HR-offboarding webhooks so terminated employees lose EVERY active JIT grant inside sixty seconds!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking the security of the bot's own Okta API credentials",
+          "trigger_word": "scope",
+          "pause_after_ms": 400,
+          "text": "And scope the bot's own Okta service account strictly to manage ONLY the explicitly allowlisted catalog groups! Never give an access bot Okta Super Admin rights capable of editing executive MFA or modifying its own permissions!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Layer 5: One-Click SOC2 & ISO 27001 Auditor Evidence Packet",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "1-Click Audit",
+        "slip_title": "SOC2 EXPORT",
+        "lines": [
+          "requester · approver · jira",
+          "granted · expires · revoked",
+          "0 standing prod admins"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "celebrating the massive quarterly compliance payoff of clean append-only audit logs",
+          "trigger_word": "weeks",
+          "pause_after_ms": 750,
+          "text": "Think about quarterly SOC2 audits now! Instead of IT spending two painful weeks screenshotting old Slack threads and spreadsheets, Security clicks ONE button. Exports a tamper-evident CSV covering every single grant, approver, ticket ID, exact duration, and verified revocation timestamp!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming this eliminates 90% of manual IT ticket toil too",
+          "trigger_word": "seconds",
+          "pause_after_ms": 400,
+          "text": "Engineers get approved access in ninety seconds instead of waiting two days, standing admin count drops to ZERO, and IT reclaims forty hours a month!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining quarterly automated drift reconciliation against Okta",
+          "trigger_word": "drift",
+          "pause_after_ms": 400,
+          "text": "Run a nightly drift check comparing actual Okta group members against our active_grants table! If someone manually added a user in the Okta console bypassing the bot, Security gets a Slack alert inside twenty-four hours!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "AI Default Trap vs. Crash-Proof JIT Access Vault",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Standing vs. JIT",
+        "bad_tag": "MANUAL SLACK",
+        "bad_text": "Permanent · RAM Timer",
+        "bad_meta": "SOC2 AUDIT FAIL",
+        "good_tag": "JIT VAULT",
+        "good_text": "DB Check · 60s Sweeper",
+        "good_meta": "ZERO STANDING ADMIN",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "listing the three CI proof tests before launch",
+          "trigger_word": "tests",
+          "pause_after_ms": 400,
+          "text": "Before go-live, verify three automated tests. Self-approval rejected by Postgres CHECK constraint, unsigned or stale Slack webhook returns 401. Restarting the worker container still revokes an expired grant on the very next sweep!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "wrapping the security posture cleanly",
+          "trigger_word": "three",
+          "pause_after_ms": 750,
+          "text": "That three-test suite turns a notoriously painful compliance process into the cleanest internal tool in the company!"
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Final Sign-Off: Time-Boxed, Dual-Approved, Auto-Revoked",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Blueprint Nine Ready",
+        "stamp": "SOC2 AUTOMATED",
+        "sub": "NO SELF-APPROVE · 60S SWEEPER",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Blueprint Nine cleanly",
+          "trigger_word": "deactivates",
+          "pause_after_ms": 400,
+          "text": "Cataloged risk tiers, Postgres non-self-approval locks, signed Slack buttons, stateless Postgres-swept auto-revocation, audited Break-Glass, and one-click SOC2 exports! Every visitor badge deactivates right on time."
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing straight into Blueprint Ten on Customer Escalation Triage",
+          "trigger_word": "escalation",
+          "pause_after_ms": 750,
+          "text": "Grab our Blueprint Nine study guide and SQL schema! Next in Blueprint Ten: a Customer Escalation and SLA Triage Command Center combining deterministic routing with supervised AI drafts!"
+        }
+      ]
+    }
+  ]
+}

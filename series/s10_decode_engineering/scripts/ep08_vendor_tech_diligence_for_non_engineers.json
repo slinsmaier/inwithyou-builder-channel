@@ -1,0 +1,251 @@
+{
+  "series_id": "s10",
+  "series_title": "Decode Engineering: Executive Tech Fluency",
+  "ep_num": "08",
+  "slug": "vendor_tech_diligence_for_non_engineers",
+  "format": "executive_briefing",
+  "phase": "Season 1 · Bridging Business & Engineering",
+  "title": "Running Vendor & SaaS Tech Diligence Without Being an Engineer",
+  "youtube_title": "Decode Engineering Ep 08: 7 Technical Diligence Questions Before Signing Any SaaS or AI Vendor",
+  "mental_model": "The Licensed Home Inspection Before Signing A 3-Year Lease",
+  "accent": "teal",
+  "clara_label": "CLARA · VP ARCHITECTURE",
+  "sam_label": "SAM · PROCUREMENT & OPS LEAD",
+  "estimated_duration_sec": 304,
+  "corporate_hook": "A shiny AI SaaS vendor dazzles executives with a slick slide deck and a $120K three-year contract; two weeks after signing, Operations discovers SSO costs 40% extra, there is no real bulk export, API limits throttle nightly syncs, and AI prompts are retained for 30 days. Clara gives non-technical leaders a 7-question Home Inspection checklist that exposes vendor vaporware in twenty minutes.",
+  "tags": [
+    "SaaS vendor technical diligence checklist",
+    "AI vendor evaluation questions non engineers",
+    "SSO tax SCIM API rate limits SaaS",
+    "SOC2 Type II ZDR vendor review",
+    "data export exit rights SaaS contract",
+    "executive tech fluency",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "DECODE · 08",
+    "phase_tag": "EXECUTIVE BRIEFING",
+    "headline": "Audit Any Vendor",
+    "graphic_kicker": "STOP DEMO THEATER",
+    "graphic_big": "7 CHECKS",
+    "graphic_sub": "INSPECT BEFORE SIGNING"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Buyers fall for glossy sales demos and verbal promises ('we have an API and enterprise security!'), signing multi-year contracts before verifying SSO/SCIM pricing, real API limits, SOC2 Type II dates, AI Zero Data Retention, or clean exit exports.",
+    "production_fix": "Run every SaaS or AI vendor through a 7-point Technical Home Inspection BEFORE signing: (1) current SOC2 Type II + third-party pen-test report, (2) Okta OIDC SSO + SCIM pricing included (no surprise SSO tax), (3) Enterprise ZDR + sub-processor list for AI features, (4) real API docs, webhooks, and rate limits, (5) tenant isolation model, (6) public status page + real uptime SLA credits, and (7) contractual full data export & deletion exit rights.",
+    "prompt_to_probe_ai": "Generate a 1-page Vendor Technical Diligence Scorecard from this vendor's security trust portal and API documentation checking 7 hard gates: (1) SOC2 Type II & pen-test date, (2) OIDC SSO + SCIM included in quote, (3) AI Zero Data Retention & sub-processors, (4) API pagination, webhooks & rate limits, (5) tenant isolation proof, (6) historical status-page uptime, and (7) full bulk export + deletion SLA on contract termination.",
+    "arb_infosec_question": "Did we verify in writing before signing that OIDC SSO, SCIM deprovisioning, Enterprise AI ZDR, webhook signatures, and bulk data exit exports are included in our contracted tier?",
+    "agent_rule": "Never sign a SaaS or AI vendor contract on sales slides alone: inspect all 7 technical gates (SOC2 Type II + pen-test, SSO/SCIM quote, AI ZDR, real API/webhook docs, tenant isolation, status-page uptime, and bulk export exit rights) before procurement sign-off."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $120K Demo That Hid Four Expensive Technical Traps",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Demo Theater Tax",
+        "stat": "+40% Extra",
+        "stat_label": "Hidden SSO Tax + Broken Bulk Export",
+        "sub": "INSPECT BEFORE SIGNING",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp host launching Episode Eight of Decode Engineering",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Eight of Decode Engineering! Not every tool gets built in-house; half your job as a corporate leader is buying great SaaS and AI vendors cleanly. Today we hand you a seven-question Technical Diligence Checklist that cuts straight through glossy vendor demos!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "telling a super common post-signature SaaS buyer regret story",
+          "trigger_word": "signed",
+          "pause_after_ms": 400,
+          "text": "Last year our team signed a three-year, one-hundred-twenty-thousand-dollar AI workflow vendor after a dazzling sales demo! Two weeks into onboarding, four nasty surprises hit. Okta SSO cost forty percent extra on Enterprise Platinum, their 'API' capped us at ten calls a minute with no webhooks, their AI retained prompts thirty days. There was ZERO bulk export button!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling our physical mental model clearly",
+          "trigger_word": "inspection",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: A Licensed Home Inspection Before Signing A Three-Year Lease! <short pause> Sales reps always show you fresh paint and granite countertops. A twenty-minute inspection checks the roof, the breaker panel, the plumbing, and the exit doors BEFORE your signature hits the paper!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Checks 1, 2 & 3: Security Trust, The SSO Tax & AI ZDR",
+      "visual": {
+        "layout": "ladder",
+        "headline": "First 4 Checks",
+        "rungs": [
+          "1. SOC2 Type II",
+          "2. SSO + SCIM Quote",
+          "3. Signed AI ZDR",
+          "4. Tenant Isolation"
+        ],
+        "highlight_index": 2,
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering Checks One, Two, and Three rapidly in plain English",
+          "trigger_word": "type",
+          "pause_after_ms": 1100,
+          "text": "Start with Security and Identity! <short pause> Check One: ask for a current SOC2 Type TWO report (proving controls ran all year. NOT just a one-day Type One snapshot) plus an independent penetration test from the last twelve months! Check Two: verify Okta OIDC SSO AND automatic SCIM offboarding are written into your quoted price so you never eat a surprise forty-percent SSO tax!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "unpacking Check Three for every vendor pitching 'AI-powered' features",
+          "trigger_word": "check",
+          "pause_after_ms": 400,
+          "text": "Check Three is mandatory for ANY vendor mentioning AI! Ask for their published sub-processor list, contractual Zero Data Retention confirming your company data NEVER trains vendor models or sits in thirty-day logs. A hard toggle to turn AI features completely OFF for regulated departments!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "spotting the sneaky 'SOC2 in progress' sales line quickly",
+          "trigger_word": "progress",
+          "pause_after_ms": 400,
+          "text": "Watch out for the phrase 'SOC2 Type Two in progress! ' That means they do NOT have one yet! If you still love an early-stage vendor, restrict them strictly to Tier 1 non-sensitive data until the signed audit lands."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Checks 4 & 5: Real API / Webhook Plumbing & Tenant Isolation",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Sales Claim vs. Docs",
+        "left_tag": "SALES SAYS",
+        "left_text": "'Yes, We Have An API!'",
+        "wall_text": "VERIFY",
+        "right_tag": "CHECK DOCS",
+        "right_text": "Limits · Cursors · Hooks",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "exposing the classic 'yes we have an API!' sales trap",
+          "trigger_word": "single",
+          "pause_after_ms": 400,
+          "text": "Every single SaaS sales rep says 'Yes, we have an API! ' What exact five-minute check tells a non-engineer whether that API is real or duct tape?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the exact public-docs test anyone can run in three minutes",
+          "trigger_word": "webhooks",
+          "pause_after_ms": 750,
+          "text": "Check Four: ask for the public link to their live API documentation BEFORE signing! Look for four plain things: documented rate limits, cursor pagination, signed real-time webhooks so you do not hammer polling scripts, and a free developer sandbox! Check Five: ask their Solutions Engineer ONE direct question: 'How do you isolate Customer A's database rows and AI embeddings from Customer B? '"
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking for one quick live test during the vendor pilot",
+          "trigger_word": "pilot",
+          "pause_after_ms": 400,
+          "text": "During any thirty-day vendor pilot, have one ops builder actually make three real API calls and trigger one webhook! Five minutes of real testing beats ten hours of slide promises."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Checks 6 & 7: Honest Status History & Exit Door Rights",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Check The Exit Door",
+        "nodes": [
+          "Public Status Log",
+          "Real SLA Uptime",
+          "Self-Serve Export",
+          "30d Purge Proof"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining Checks Six and Seven: uptime track record and clean exit rights",
+          "trigger_word": "status",
+          "pause_after_ms": 750,
+          "text": "Now inspect reliability and the exit door! Check Six: open their public status page history from the past twelve months! Are outages transparently documented with real postmortems, or did they hide behind vague '99. 9 percent' marketing copy? Check Seven: NEVER enter a hotel with no exit door! Verify in the contract you can export 100 percent of your raw data in open CSV or JSON format at zero extra fee. Receive written proof of deletion within thirty days after cancelling!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noticing how fast honest vendors pass while shaky ones squirm",
+          "trigger_word": "notice",
+          "pause_after_ms": 400,
+          "text": "Notice the magic of asking these seven questions calmly during evaluation! Great enterprise vendors already have a clean Trust Center link answering all seven in five minutes. Shaky vaporware vendors immediately dodge, stall, or hide behind NDA excuses!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why multi-year lock-in discounts often cost more than annual flexibility",
+          "trigger_word": "think",
+          "pause_after_ms": 400,
+          "text": "Think twice before trading a three-year lock-in for a fifteen-percent discount on a brand-new AI vendor! AI capabilities shift every six months; an annual contract with a clean export clause preserves massive strategic optionality."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "AI Default Trap vs. 20-Minute Technical Home Inspection",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Slides vs. Inspect",
+        "bad_tag": "SLIDE BUY",
+        "bad_text": "Verbal Promises",
+        "bad_meta": "SSO TAX · LOCK",
+        "good_tag": "7 CHECKS",
+        "good_text": "SOC2 · ZDR · Exit",
+        "good_meta": "ZERO SURPRISES",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "suggesting one tiny move that earns instant love from InfoSec and Engineering",
+          "trigger_word": "filled",
+          "pause_after_ms": 750,
+          "text": "Send your filled seven-check Vendor Scorecard to InfoSec and Engineering BEFORE Procurement drafts the order form! Instead of rejecting your vendor two days before quarter-end, Security fast-tracks your deal because you already did the hard legwork!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming you don't need to write a line of code to run all seven checks",
+          "trigger_word": "code",
+          "pause_after_ms": 400,
+          "text": "Not one of these seven questions requires writing code, yet together they save companies hundreds of thousands of dollars in surprise fees and dead-end contracts!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Inspect The Plumbing Before Signing Any 3-Year Lease",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Buy With Eyes Open",
+        "stamp": "7 CHECKS PASSED",
+        "sub": "SOC2 · SSO · ZDR · API · EXIT",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Episode Eight crisply",
+          "trigger_word": "check",
+          "pause_after_ms": 400,
+          "text": "Check SOC2 Type Two, SSO and SCIM pricing, signed AI ZDR, live API docs, tenant isolation, real status history. Clean data exit rights before signing any lease!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Episode Nine on Legacy System Migrations and the Strangler Fig pattern",
+          "trigger_word": "strangler",
+          "pause_after_ms": 750,
+          "text": "Grab our Episode Eight 1-Page Vendor Diligence Scorecard! Next in Episode Nine: why Big Bang legacy migrations drag on for years, and how the Strangler Fig pattern finishes them safely!"
+        }
+      ]
+    }
+  ]
+}
