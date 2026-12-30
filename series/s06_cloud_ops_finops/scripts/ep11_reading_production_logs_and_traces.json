@@ -1,0 +1,203 @@
+{
+  "series_id": "s06",
+  "series_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps",
+  "ep_num": "11",
+  "slug": "reading_production_logs_and_traces",
+  "format": "core_course",
+  "phase": "Phase 2 · Fearless Releases, Monitoring & Recovery",
+  "title": "Reading Production Logs & Error Traces Without Panic",
+  "youtube_title": "S06 Ep 11: Reading Production Logs & Trace IDs Without Leaking PII (90-Second Debugging)",
+  "mental_model": "Baggage Claim Barcode Tags Across Connecting Flights",
+  "accent": "ochre",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A CFO reports a blank error trying to approve a vendor bill; on-call digs through 400,000 unstructured console.log lines for three hours while accidentally discovering customer emails and auth headers dumped into Datadog.",
+  "tags": [
+    "structured JSON logging explained",
+    "correlation trace_id debugging",
+    "PII scrubbing production logs GDPR",
+    "how to read stack traces non engineer",
+    "observability Datadog Sentry plain english",
+    "non technical builders Cloud Ops",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S06 · EP 11",
+    "phase_tag": "CLOUD OPS & FINOPS",
+    "headline": "Trace Bugs Fast",
+    "graphic_kicker": "NO PII IN LOGS",
+    "graphic_big": "TRACE ID",
+    "graphic_sub": "FIND 1 CLICK IN 10 SEC"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "AI coding tools drop messy unstructured console.log('error', req.body, user) lines everywhere, making log search impossible during outages and leaking customer emails, SSNs, and Bearer tokens into log tools.",
+    "production_fix": "Emit structured JSON logs carrying a unique request trace_id propagated across frontend errors, backend APIs, DB queries, and async workers; centrally scrub all PII, emails, cookies, and Authorization headers before log output; and show the trace_id calmly on UI error screens.",
+    "prompt_to_probe_ai": "Replace all raw console.log calls with a structured JSON logger: generate and propagate a unique trace_id on every HTTP request and background job, display trace_id subtly on UI error banners so users can paste it in tickets, and configure a centralized redaction list stripping authorization headers, cookies, passwords, emails, and SSNs from every log line.",
+    "arb_infosec_question": "When one user hits an unexpected error, how do you trace their exact request across API and worker logs in under a minute while proving zero PII or auth tokens ever land in Datadog or CloudWatch?",
+    "agent_rule": "Never dump raw request bodies, emails, or auth headers into unstructured console.log calls; emit PII-scrubbed structured JSON logs tagged with a propagated trace_id and display trace_id on user error screens."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Four Hundred Thousand Messy Log Lines & Leaked Passwords In Datadog",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Log Chaos + Leak",
+        "stat": "400K",
+        "stat_label": "Unstructured Lines Hiding One Failed Click",
+        "sub": "PLUS RAW EMAILS IN LOGS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "painting a classic stressful support escalation everyone has lived through",
+          "trigger_word": "cfo",
+          "pause_after_ms": 400,
+          "text": "Picture Tuesday morning! Our CFO messages you on Slack: 'Hey, I got an error message clicking Approve on a vendor invoice ten minutes ago.' You open cloud logs and stare at four hundred thousand chaotic lines scrolling past: 'Error: failed', 'Trying update', 'undefined is not an object!' Which single line belonged to the CFO?!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding the massive InfoSec landmine hidden inside sloppy AI debug logs",
+          "trigger_word": "datadog",
+          "pause_after_ms": 750,
+          "text": "Worse yet! Because the AI coding agent pasted console.log('Request failed:', req.headers, req.body) during debugging, your log archive now stores plain-text session cookies, Bearer tokens, and customer emails inside Datadog! InfoSec treats raw PII in logs as a full security incident."
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing the Baggage Claim Barcode physical mental model cleanly",
+          "trigger_word": "barcode",
+          "pause_after_ms": 750,
+          "text": "Picture an international airport's Baggage Claim Barcode! The instant your bag hits check-in, one unique tag like trc_8f42a9 gets printed and scanned at security, loading, transfer, and arrival. Paste ONE tag number into the search bar and the exact journey of that single bag lights up in two seconds flat!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Structured JSON Logs + Propagated Trace IDs (90-Second Debugging)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "One Tag End-To-End",
+        "nodes": [
+          "UI Shows ID",
+          "API Logs JSON",
+          "Worker Carries ID",
+          "10-Sec Search"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "walking through how a single trace_id turns a three-hour hunt into ten seconds",
+          "trigger_word": "banner",
+          "pause_after_ms": 400,
+          "text": "Look how clean debugging becomes with structured JSON logs plus a propagated trace_id! Every incoming HTTP request gets a unique trace_id at the front door. Every backend log line emits clean searchable JSON keys: timestamp, level, trace_id, route, opaque user_id, status_code, and duration_ms! Even better, when an unexpected error happens, the UI banner prints calmly: 'Something went wrong · Reference ID: trc_8f42a9.'"
+        },
+        {
+          "speaker": "Clara",
+          "style": "tracing the exact 10-second fix when the CFO shares that tiny reference ID",
+          "trigger_word": "seconds",
+          "pause_after_ms": 750,
+          "text": "Now when the CFO pastes trc_8f42a9 into Slack. You type trace_id:trc_8f42a9 into your log viewer and see ONLY the five exact steps of her single click across the web API, Postgres. And the async ERP worker in ten seconds flat! You spot 'NetSuite returned 400: Cost Center CC-14 inactive', fix it calmly, and look like a total pro!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Centralized PII & Secret Scrubbing (Never Rely On Human Memory)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Scrub Before Output",
+        "left_tag": "RAW APP OBJECT",
+        "left_text": "Cookie · Email · SSN · Token",
+        "wall_text": "REDACT",
+        "right_tag": "CLEAN LOG JSON",
+        "right_text": "user_id: u_91 · [REDACTED]",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how we guarantee zero AI-added debug prints EVER leak PII into logs",
+          "trigger_word": "cannot",
+          "pause_after_ms": 400,
+          "text": "We cannot just ask people to 'please remember not to log emails!' How do we make PII-safe logging automatic across the whole codebase?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the exact centralized logger redaction recipe",
+          "trigger_word": "redaction",
+          "pause_after_ms": 1100,
+          "text": "Ban raw console.log in your CI linter and funnel EVERY log through one shared JSON logger configured with a centralized redaction allowlist! <short pause> Automatically replace any field named authorization, cookie, password, token, api_key, email, phone, ssn, or bank_account with literal [REDACTED]. And log ONLY opaque internal IDs like user_id: u_4920 instead of human names or emails!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "How A Non-Engineer Reads A Scary Error Stack Trace In 30 Seconds",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Read Errors Calmly",
+        "bad_tag": "40 RED LINES",
+        "bad_text": "Read Internals",
+        "bad_meta": "STUCK",
+        "good_tag": "30-SEC READ",
+        "good_text": "Top + Your File",
+        "good_meta": "ROOT CAUSE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "demystifying those giant terrifying forty-line red stack traces in Sentry or CloudWatch",
+          "trigger_word": "stack",
+          "pause_after_ms": 400,
+          "text": "Bonus superpower for non-technical app owners. When you open Sentry or cloud logs and see forty scary red lines of a stack trace, where do your eyes actually go?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teaching the simple two-spot stack-trace reading trick",
+          "trigger_word": "top",
+          "pause_after_ms": 750,
+          "text": "Look at strictly TWO lines! First, read the very TOP message line in plain English, like 'ConnectionTimeoutError' or 'PermissionDenied'. Second, skip all thirty-five lines mentioning node_modules or site-packages and scan for the FIRST line showing YOUR OWN folder name, like src/billing/approve.ts line 84! Hand those two lines plus the trace_id to Engineering or your AI tool and root cause jumps right off the screen."
+        },
+        {
+          "speaker": "Sam",
+          "style": "reminding teams to set log retention windows for FinOps and Privacy",
+          "trigger_word": "clean",
+          "pause_after_ms": 400,
+          "text": "And set clean log retention limits like thirty days hot search plus ninety days cold archive! Keeping raw app logs forever bloats your Datadog bill and creates unnecessary GDPR privacy overhang."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Tag Every Bag, Scrub Every Secret",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Debug Without Leaks",
+        "stamp": "JSON + TRACE",
+        "sub": "CENTRAL SCRUB · SHOW REF ID",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Eleven crisply",
+          "trigger_word": "cleanly",
+          "pause_after_ms": 400,
+          "text": "Structured JSON logs, one trace_id displayed cleanly on error banners, centralized PII redaction, and reading the top line plus your own file line!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "bridging straight to Episode Twelve on Backups, Point-in-Time Recovery & Disaster Drills",
+          "trigger_word": "backups",
+          "pause_after_ms": 750,
+          "text": "Logs tell you what broke. Now what saves the entire company if an accidental script deletes ten thousand live rows at noon? Next in Episode Twelve: Backups, Point-in-Time Recovery, and Disaster Drills!"
+        }
+      ]
+    }
+  ]
+}

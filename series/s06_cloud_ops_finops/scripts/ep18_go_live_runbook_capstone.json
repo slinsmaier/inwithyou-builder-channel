@@ -1,0 +1,202 @@
+{
+  "series_id": "s06",
+  "series_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps",
+  "ep_num": "18",
+  "slug": "go_live_runbook_capstone",
+  "format": "core_course",
+  "phase": "Phase 3 · FinOps, Ownership & Go-Live Runbooks",
+  "title": "The Go-Live Runbook Every Non-Technical Owner Needs (S06 Capstone)",
+  "youtube_title": "S06 Ep 18: The 1-Page Production Go-Live Runbook Checklist (Series 06 Cloud Ops Capstone)",
+  "mental_model": "The Captain's Pre-Flight Go/No-Go Binder",
+  "accent": "moss",
+  "estimated_duration_sec": 315,
+  "corporate_hook": "An app launches smoothly, then suffers its first glitch three months later while the original builder is on vacation in Italy, and nobody on the team knows where logs live, how to roll back, or who owns the cloud budget.",
+  "tags": [
+    "production go live runbook template",
+    "Cloud Ops FinOps checklist",
+    "non technical app owner runbook",
+    "pre launch readiness review PRR",
+    "Git CI CD FinOps AGENTS.md",
+    "non technical builders capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S06 · EP 18",
+    "phase_tag": "SERIES 06 CAPSTONE",
+    "headline": "Go-Live Runbook",
+    "graphic_kicker": "VACATION-PROOF OPS",
+    "graphic_big": "18 RULES",
+    "graphic_sub": "CLEARED FOR TAKEOFF"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders ship internal apps with tribal operational knowledge trapped solely in one person's laptop and head, leaving zero RUNBOOK.md, zero rollback command, zero budget caps, and zero backup owner.",
+    "production_fix": "Commit a crisp 1-page RUNBOOK.md inside the repo root before launch locking down all four flight checks: Runways & CI/CD, Fearless Releases & Rollbacks, Observability & PITR Backups, and FinOps Caps & Shared Ownership.",
+    "prompt_to_probe_ai": "Generate a 1-page production RUNBOOK.md for our repository covering all 18 Series 06 rules across four quadrants: (1) protected Git/CI/CD pipeline, separate Dev/Staging/Prod + Secrets Manager, official subdomain + auto-TLS; (2) SSO preview URLs, feature flags/kill switches, SHA-tagged 30s rollback + Expand-and-Contract; (3) /healthz + /readyz probes, 4 Golden Signal alerts, PII-scrubbed JSON trace_id logs, PITR + quarterly restore drill; and (4) max_instances, hard AI key caps, 50/80/100% alerts, resource tags, and backup owner.",
+    "arb_infosec_question": "If you are offline on vacation next month and a critical alert fires at 2 PM, can a teammate open RUNBOOK.md and diagnose, roll back, or pause the app in five minutes?",
+    "agent_rule": "Never launch a corporate app without committing a 1-page RUNBOOK.md in the repo root covering CI/CD gates, isolated environments, 60-second rollback commands, Golden Signal dashboards, PII-safe trace logs, PITR restore steps, hard FinOps caps, and a backup owner."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Vacation Test: Can Your Teammate Land The Plane Without You?",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Series Six Complete",
+        "stat": "18 Rules",
+        "stat_label": "One Binder Makes Production Vacation-Proof",
+        "sub": "COMMIT RUNBOOK.MD DAY 1",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, celebratory opening for the Series Six Capstone",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Eighteen, the Capstone of Series Six: Cloud Ops, Git, CI/CD, Deployments, and FinOps! Across seventeen episodes we built your entire Commercial Airport Operations system from protected Git runways and isolated environments all the way through Preview URLs. Feature Flags, thirty-second Rollbacks, Golden Signals, PITR backups, and FinOps caps!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "introducing the ultimate real-world test of operational maturity",
+          "trigger_word": "vacation",
+          "pause_after_ms": 400,
+          "text": "Run the ultimate Vacation Test right before you launch any internal tool! Suppose you are offline hiking in Italy next month and an alert rings at two PM. Can your backup teammate open ONE file called RUNBOOK.md in your Git repo and diagnose, roll back, or pause the app calmly in five minutes flat?"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Quadrants 1 & 2: Runways, CI/CD & Fearless Rollbacks Locked",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Quadrants One & Two",
+        "left_tag": "1 · RUNWAYS + CI",
+        "left_text": "Protected Main · 3 Envs · Vault",
+        "wall_text": "+",
+        "right_tag": "2 · SAFE RELEASES",
+        "right_text": "Previews · Flags · 30s Rollback",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking smoothly through Quadrants one and two of RUNBOOK.md",
+          "trigger_word": "quadrant",
+          "pause_after_ms": 750,
+          "text": "Quadrant one covers Runways and Pre-Flight Gates: branch-protected main with five fast CI gates under three minutes, three walled-off Dev, Staging. And Prod databases with synthetic seeds, zero secrets in Git, right-sized Managed Containers, and your official company subdomain with auto-renewing TLS!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking off Quadrant two cleanly",
+          "trigger_word": "quadrant",
+          "pause_after_ms": 400,
+          "text": "Quadrant two covers Fearless Releases. SSO-locked Preview URLs on every PR, server-side Feature Flags with instant two-second kill switches on risky AI or billing paths. SHA-tagged container images with the exact thirty-second rollback link pinned at the top of RUNBOOK.md, and Expand-and-Contract additive migrations!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Quadrants 3 & 4: Observability, Backups, FinOps Caps & Shared Ownership",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Quadrants 3 & 4",
+        "left_tag": "3 · OPS + PITR",
+        "left_text": "4 Alerts · Trace · Drills",
+        "wall_text": "+",
+        "right_tag": "4 · FINOPS",
+        "right_text": "3 Caps · 2 Owners",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "locking down Quadrants three and four cleanly",
+          "trigger_word": "quadrant",
+          "pause_after_ms": 1100,
+          "text": "Quadrant three locks down Observability and Recovery. Separate slash healthz and slash readyz routes, external sixty-second probes, strictly four actionable Golden Signal alerts, PII-scrubbed structured JSON logs carrying trace_id. And managed Postgres PITR plus S3 Versioning proven by quarterly restore drills! <short pause> Quadrant four locks down FinOps and Team Ownership. Max_instances caps, hard AI gateway spend ceilings, hourly Redis breakers, co-located regions with free storage endpoints, full resource cost tags, our Blameless Postmortem link. And TWO named owners plus a shared team alias!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting the companion 18-rule AGENTS.md drop-in pack",
+          "trigger_word": "pack",
+          "pause_after_ms": 400,
+          "text": "And just like Series One through Five, grab our drop-in eighteen-rule Series Six AGENTS.md Guardrails Pack from the repo root so your AI coding agent checks every single CI, environment, migration, and FinOps guardrail automatically before you merge!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Walk Into Go-Live Review With Your Captain's Binder Ready",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Captain Flight Bag",
+        "slip_title": "PRE-LAUNCH",
+        "lines": [
+          "RUNBOOK.md committed",
+          "5-Gate CI + Lock",
+          "PITR + Drill",
+          "Caps + 2 Owners"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "celebrating how calm corporate launches become with all 18 rules in place",
+          "trigger_word": "boring",
+          "pause_after_ms": 400,
+          "text": "In great operations, launch day is supposed to feel wonderfully boring! No midnight firefights, no mystery fifteen-thousand-dollar bills, no blaming juniors, and no panic if you take two weeks off in August!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reinforcing how far our builders have come across Series 01 through Series 06",
+          "trigger_word": "six",
+          "pause_after_ms": 750,
+          "text": "Look at what you now command across Series One through Six. System Architecture, AI Context Engineering, Corporate InfoSec, SQL and Analytics, Enterprise Integrations, and Cloud Ops plus FinOps! You speak the exact production language of senior engineers, CISOs, and CFOs."
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting the 15-minute live walkthrough with your backup owner",
+          "trigger_word": "taking",
+          "pause_after_ms": 400,
+          "text": "Before taking your next vacation, sit with your backup owner for fifteen minutes and let THEM drive RUNBOOK.md on Staging! Watch them open the log dashboard, trigger a Staging rollback, and inspect the monthly spend cap. Any unclear step gets fixed immediately while the runway is calm!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm approval of the live handoff rehearsal",
+          "trigger_word": "rehearsal",
+          "pause_after_ms": 750,
+          "text": "A fifteen-minute runbook rehearsal with your backup owner proves your app truly belongs to the company, never trapped inside one person's memory."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Series 06 Complete: Next Stop: Production AI & Agentic Systems Deep Dive",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Cleared For Takeoff",
+        "stamp": "S06 COMPLETE",
+        "sub": "18 RULES · VACATION-PROOF OPS",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "celebrating finishing Series Six cleanly",
+          "trigger_word": "airport",
+          "pause_after_ms": 400,
+          "text": "Eighteen episodes complete! Your Commercial Airport Operations and Air Traffic Control tower are open for business. Commit RUNBOOK.md today and pass the Vacation Test before launching to staff!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm farewell and exciting teaser for our flagship final Core Course, Series Seven",
+          "trigger_word": "agentic",
+          "pause_after_ms": 750,
+          "text": "Now for our flagship twenty-two-episode deep dive into the defining frontier of corporate building! Next up in Series Seven: Production AI and Agentic Systems, stepping onto the Supervised Junior Analyst Floor covering RAG, MCP, tool sandboxing, evals, and deterministic policy gates. See you on the floor!"
+        }
+      ]
+    }
+  ]
+}

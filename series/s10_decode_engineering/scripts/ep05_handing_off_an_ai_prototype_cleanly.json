@@ -1,0 +1,305 @@
+{
+  "series_id": "s10",
+  "series_title": "Decode Engineering: Executive Tech Fluency",
+  "ep_num": "05",
+  "slug": "handing_off_an_ai_prototype_cleanly",
+  "format": "executive_briefing",
+  "phase": "Season 1 · Bridging Business & Engineering",
+  "title": "Handing Off an AI Prototype to Engineering Without Friction",
+  "youtube_title": "Decode Engineering Ep 05: How to Hand Off an AI Prototype to Engineering (The 5-File Handoff Kit)",
+  "mental_model": "Handing Over An Architect's Scale Model vs. A Half-Built Shack",
+  "accent": "teal",
+  "clara_label": "CLARA · VP ARCHITECTURE",
+  "sam_label": "SAM · PRODUCT & OPS LEAD",
+  "estimated_duration_sec": 720,
+  "corporate_hook": "A PM builds an exciting AI prototype in Cursor over a weekend, pastes a zip file in Slack saying '90% done, can Engineering just deploy this to prod by Friday?', and immediately triggers a frosty three-week turf war. Clara reveals why raw prototype dumps backfire and gives the 5-artifact Handoff Kit that makes senior engineers genuinely celebrate business-built prototypes.",
+  "tags": [
+    "handing off AI prototype to engineering",
+    "working with software engineers AI tools",
+    "PM AI prototype handoff checklist",
+    "disposable prototype vs production code",
+    "executive tech fluency collaboration",
+    "non technical builders handoff",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "DECODE · 05",
+    "phase_tag": "EXECUTIVE BRIEFING",
+    "headline": "Clean AI Handoffs",
+    "graphic_kicker": "ZERO TURF WARS",
+    "graphic_big": "5 FILES",
+    "graphic_sub": "MODEL NOT PRODUCTION CODE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Non-technical builders hand Engineering a sprawling AI-generated prototype repo calling it '90% done, just deploy it', containing zero tests, hardcoded demo data, unapproved dependencies, and hidden edge-case gaps.",
+    "production_fix": "Frame every AI prototype explicitly as a live interactive specification and deliver a crisp 5-artifact Handoff Kit: (1) 1-page SPEC.md + Non-Goals, (2) 3-minute clickable walkthrough video, (3) explicit Throwaway vs. Harden label, (4) documented business rules + edge-case table, and (5) clean repo with synthetic data only and zero secrets.",
+    "prompt_to_probe_ai": "Prepare a clean Engineering Handoff Kit from our AI prototype: generate (1) a 1-page SPEC.md separating validated V1 requirements from explicit Non-Goals, (2) a table of every business calculation, role permission, and edge case we discovered with users, (3) an honest list of prototype shortcuts to discard in production, and verify zero real PII or secrets exist in the repo.",
+    "arb_infosec_question": "Did the handoff clearly separate validated business behavior from throwaway prototype plumbing, and are zero production secrets or real customer records inside the prototype?",
+    "agent_rule": "Never hand off an AI prototype to Engineering as '90% production-ready'; deliver a 5-file Handoff Kit (SPEC.md, walkthrough clip, Throwaway vs. Harden intent, business edge-case matrix, and synthetic-only repo) so Engineering owns production architecture cleanly."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Four Words That Trigger An Instant Engineering Turf War",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "The Friction Trigger",
+        "stat": "'90% Done'",
+        "stat_label": "Said Over A Weekend AI Prototype Zip",
+        "sub": "INSTANT ENGINEERING TENSION",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp host launching Episode Five of Decode Engineering",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Five of Decode Engineering! Today we solve one of the brand-new workplace tensions exploding inside companies everywhere. Handing an AI-built prototype from Product or Ops over to Engineering without starting a turf war."
+        },
+        {
+          "speaker": "Sam",
+          "style": "candid, telling a super familiar Monday morning Slack mishap",
+          "trigger_word": "friday",
+          "pause_after_ms": 400,
+          "text": "Picture this exact Slack message! A sharp Product Manager spends Saturday building a gorgeous clickable workflow app in an AI coding tool. Monday morning she drops the GitHub link in #eng-platform saying: 'Hey team, I already built ninety percent of this! Can you just wire Okta and push it to production by Friday?'"
+        },
+        {
+          "speaker": "Sam",
+          "style": "describing the immediate chilly pushback",
+          "trigger_word": "instantly",
+          "pause_after_ms": 400,
+          "text": "Instantly the Staff Engineer bristles and replies: 'We cannot deploy random unreviewed AI code into our production stack; this is going to take four weeks to rewrite.' Both people walk away frustrated thinking the other team does not get it!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing our clean physical mental model immediately",
+          "trigger_word": "model",
+          "pause_after_ms": 750,
+          "text": "Neither person had bad intent! The clash happened because of ONE framing mistake. Picture handing a structural engineer a cardboard scale model of a new office lobby and saying 'Just pour concrete inside this cardboard by Friday!' <short pause> Engineers LOVE a clear scale model showing exact layout and user behavior. They rightly refuse to turn cardboard walls into a load-bearing skyscraper!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Why '90% Done' Prototype Code Usually Costs MORE To Patch Than Rebuild",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Cardboard vs. Steel",
+        "left_tag": "WEEKEND PROTOTYPE",
+        "left_text": "Wrong Framework · No Auth",
+        "wall_text": "VS",
+        "right_tag": "PROD MONOREPO",
+        "right_text": "Company Auth · CI · Logs",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining what engineers actually see when they open a weekend AI repo",
+          "trigger_word": "inside",
+          "pause_after_ms": 400,
+          "text": "Help business leaders see through an engineer's eyes for thirty seconds! Why is starting fresh inside the company's existing stack often FASTER than trying to salvage weekend prototype code?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "breaking down the four real mismatches calmly and empathetically",
+          "trigger_word": "mismatch",
+          "pause_after_ms": 750,
+          "text": "Four real technical reasons! First, framework mismatch: your AI tool scaffolded a standalone Next.js plus SQLite app, while Engineering already maintains a hardened Go or Python platform with corporate SSO, Postgres pooling, logging, and deployment pipelines built in! Second, unapproved packages: the prototype pulled forty npm libraries that failed security scanning. Third, zero tests and browser-side business rules. Fourth, untangling tangled prototype code takes LONGER than rebuilding cleanly from a crisp visual spec!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 5-File Handoff Kit That Makes Engineers Celebrate Your Prototype",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Five Handoff Files",
+        "rungs": [
+          "1-Page SPEC",
+          "3-Min Demo Clip",
+          "Throwaway Label",
+          "Edge-Case Matrix"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "eager to hand listeners the exact winning playbook",
+          "trigger_word": "script",
+          "pause_after_ms": 400,
+          "text": "Flip the script! What five exact artifacts turn a weekend AI prototype into the BEST product handoff an engineering team has ever received?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "walking through Artifacts one, two, and three cleanly",
+          "trigger_word": "artifact",
+          "pause_after_ms": 1100,
+          "text": "Artifact one: a crisp one-page SPEC.md stating the user problem, success metric, exact V1 scope, and explicit Non-Goals! Artifact two: a three-minute screen-recorded walkthrough video narrating the happy path AND showing user feedback you already gathered from five internal testers! <short pause> Artifact three is the magic sentence that melts all ego: state explicitly up top, 'This prototype is a disposable interactive spec meant to clarify behavior. Throw away every line of code if rebuilding on our platform is cleaner!'"
+        },
+        {
+          "speaker": "Sam",
+          "style": "delivering Artifacts four and five with crisp precision",
+          "trigger_word": "matrix",
+          "pause_after_ms": 400,
+          "text": "Artifact four: a plain-English Business Rules and Edge-Case Matrix listing exact dollar caps, user roles, rounding rules. And 'what happens when X fails' behaviors discovered during testing! Artifact five: a clean repository containing strictly fake synthetic sample data and ZERO real customer PII or copied production API keys!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Opening Sentence That Transforms The Kickoff Meeting",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Framing Wins Trust",
+        "bad_tag": "FRICTION",
+        "bad_text": "90% Built · Deploy",
+        "bad_meta": "TURF WAR",
+        "good_tag": "ALLIANCE",
+        "good_text": "Validated UX Model",
+        "good_meta": "2X FASTER",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "contrasting the two exact Slack openers side by side",
+          "trigger_word": "opener",
+          "pause_after_ms": 400,
+          "text": "Listen to the difference between those two Monday morning Slack openers! Bad opener: 'I already built ninety percent of this over the weekend, just push it live.' Winning opener: 'I built a clickable mockup with dummy data and tested it with eight Finance ops users. Here is a three-minute clip showing the exact workflow they approved, our edge-case table, and the throwaway repo. Can we pair for twenty minutes on the cleanest way to build this on your production rails?'"
+        },
+        {
+          "speaker": "Clara",
+          "style": "smiling warmly — every senior engineer in the world loves that second message",
+          "trigger_word": "ambiguity",
+          "pause_after_ms": 750,
+          "text": "Engineers HATE ambiguous ten-page Word PRDs where requirements keep changing mid-sprint! Handing them a user-validated clickable model PLUS an explicit invitation to own the real architecture eliminates eighty percent of requirements ambiguity on Day One!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "When Prototype Code CAN Be Kept (The Three Strict Conditions)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "When Code Survives",
+        "slip_title": "ALL 3 REQUIRED",
+        "lines": [
+          "Company template repo",
+          "Approved stack + rules",
+          "Passing CI + 403 tests"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking the practical follow-up: when CAN an AI-built app graduate straight into production?",
+          "trigger_word": "business",
+          "pause_after_ms": 400,
+          "text": "Wait: what if a business builder actually DID follow our Series One through Five rules. And wants Engineering to harden and merge their branch instead of starting from scratch? When does code survive handoff?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "laying out the three clear conditions for graduating code cleanly",
+          "trigger_word": "template",
+          "pause_after_ms": 750,
+          "text": "Code graduates directly when ALL three conditions hold! One: you started from Engineering's official Golden Template repository rather than a random blank scaffold. Two: you kept the approved database, auth, and AGENTS.md rules from commit one. Three: your pull request is small, clean, and already passes CI lint, schema checks, and automated authorization tests!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "The 20-Minute Joint Handoff Walkthrough Agenda",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "20-Min Kickoff",
+        "nodes": [
+          "5m Demo Clip",
+          "5m Edge Cases",
+          "5m Keep/Rebuild",
+          "5m Slice 1 Plan"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "giving a razor-crisp twenty-minute meeting agenda that prevents long committees",
+          "trigger_word": "twenty",
+          "pause_after_ms": 750,
+          "text": "Run ONE twenty-minute Handoff Kickoff instead of three vague meetings! Minutes one to five: click through the prototype showing what real users loved and what you already cut. Minutes six to ten: walk through your Edge-Case and Roles Matrix covering approvals, permissions, and downstream integrations."
+        },
+        {
+          "speaker": "Sam",
+          "style": "finishing minutes eleven through twenty cleanly",
+          "trigger_word": "slice",
+          "pause_after_ms": 400,
+          "text": "Minutes eleven to fifteen: let the Engineering Lead make the Keep-versus-Rebuild call openly with zero ego! Minutes sixteen to twenty: lock Slice One's delivery date and agree on one shared Slack channel for quick five-minute product questions during the build!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Stay Engaged As Product Owner Through Slice One Testing",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Do Not Ghost",
+        "left_tag": "DROP & VANISH",
+        "left_text": "No Feedback Until Launch",
+        "wall_text": "VS",
+        "right_tag": "ACTIVE PARTNER",
+        "right_text": "Test Preview Links Weekly",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "warning against the sneaky post-handoff mistake of disappearing",
+          "trigger_word": "vanish",
+          "pause_after_ms": 400,
+          "text": "One last trust builder after handoff: do NOT toss the five-file kit over the wall and vanish for three weeks! Whenever Engineering drops a Staging preview link for Slice One, jump in within twenty-four hours. Test the real edge cases with two pilot users, and give crisp prioritized feedback."
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting how fast that responsiveness builds a lifelong engineering partnership",
+          "trigger_word": "partner",
+          "pause_after_ms": 750,
+          "text": "Fast, decisive twenty-four-hour feedback on Staging previews turns you into Engineering's favorite business partner in the entire company!"
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Hand Over Scale Models, Ship Real Skyscrapers Faster",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Handoff Without Ego",
+        "stamp": "5-FILE KIT",
+        "sub": "SPEC · CLIP · EDGES · NO EGO",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "locking in the winning mindset crisply",
+          "trigger_word": "done'",
+          "pause_after_ms": 400,
+          "text": "Drop '90% done' forever! Hand over a validated scale model with the Five-File Handoff Kit, let Engineering choose rebuild versus harden cleanly. And watch your projects ship twice as fast with zero friction!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm closing pointing to the companion Handoff Kit template",
+          "trigger_word": "guide",
+          "pause_after_ms": 1100,
+          "text": "Grab our ready-to-paste Five-File Engineering Handoff Kit template and AI Handoff Prompt inside the companion Markdown guide. Build fast in foam, hand off cleanly, and launch real steel together. See you in Episode Six of Decode Engineering!"
+        }
+      ]
+    }
+  ]
+}

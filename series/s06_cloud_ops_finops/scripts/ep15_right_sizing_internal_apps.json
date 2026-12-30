@@ -1,0 +1,211 @@
+{
+  "series_id": "s06",
+  "series_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps",
+  "ep_num": "15",
+  "slug": "right_sizing_internal_apps",
+  "format": "core_course",
+  "phase": "Phase 3 · FinOps, Ownership & Go-Live Runbooks",
+  "title": "Right-Sizing Internal Apps: $20/mo vs. $4,000/mo Stacks",
+  "youtube_title": "S06 Ep 15: Right-Sizing Internal Corporate Apps ($80/mo Monolith vs. $4,000/mo Overkill)",
+  "mental_model": "Renting A Sprinter Van Instead Of Buying A 747 For Local Deliveries",
+  "accent": "teal",
+  "estimated_duration_sec": 310,
+  "corporate_hook": "A team copies a Big-Tech microservices reference diagram for a 180-user internal intake portal, spending $4,100 a month on Kubernetes, Kafka, Elasticsearch, and multi-AZ clusters when an $85/month Cloud Run plus Postgres stack runs faster.",
+  "tags": [
+    "right sizing cloud infrastructure",
+    "monolith vs microservices cost",
+    "internal corporate app cloud budget",
+    "avoiding over engineering cloud",
+    "scale to zero staging FinOps",
+    "non technical builders Cloud Ops",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S06 · EP 15",
+    "phase_tag": "CLOUD OPS & FINOPS",
+    "headline": "Right-Size Your Stack",
+    "graphic_kicker": "180 INTERNAL USERS",
+    "graphic_big": "$85 / MO",
+    "graphic_sub": "NOT $4,100 OVERKILL"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "AI tools copy internet-scale Big-Tech blog architectures (Kubernetes + Kafka + Elasticsearch + Redis Cluster + multi-region DBs) for tiny 200-employee internal apps, burning $4,000/month in idle overhead.",
+    "production_fix": "Size cloud infrastructure strictly to actual active user count and peak requests per second: start internal apps (< 5,000 staff) on one Managed Container service + one right-sized Managed Postgres (with PITR) + Object Storage (~$50-$150/mo), and scale up only when measured metrics demand it.",
+    "prompt_to_probe_ai": "Right-size our cloud architecture for our real traffic profile (user count, weekday business hours, peak concurrent clicks): compare a minimal Managed Container + Managed Postgres + S3 stack (~$80-$150/mo) against heavier components (Kafka, Elasticsearch, Kubernetes, Redis Cluster) and cut every component not justified by measured demand today.",
+    "arb_infosec_question": "Does your proposed monthly cloud bill match the real user volume of this internal app, and which optional services can we remove before launch?",
+    "agent_rule": "Size every cloud stack strictly to measured user count and risk tier: default internal apps (< 5,000 users) to Managed Containers + single Managed Postgres + Object Storage (~$50-$150/mo) and skip Kafka, Kubernetes, and dedicated search clusters until metrics prove a bottleneck."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $4,100/Month Cloud Bill For A 180-Employee Intake Form",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Resume-Driven Stack",
+        "stat": "$4,100/mo",
+        "stat_label": "Big-Tech Stack Serving 180 Employees",
+        "sub": "98% IDLE OVERHEAD",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "laughing at a painfully real enterprise cloud spending mismatch",
+          "trigger_word": "oversized",
+          "pause_after_ms": 400,
+          "text": "I reviewed an architecture proposal last year for a clean internal IT equipment request portal used by one hundred eighty employees. The proposed cloud bill was four thousand one hundred dollars EVERY MONTH! Why? Because the template included a managed Kubernetes cluster, a three-node Kafka stream, an Elasticsearch cluster, a multi-region Redis cluster, and oversized databases!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, unveiling the Sprinter Van vs. 747 physical mental model",
+          "trigger_word": "van",
+          "pause_after_ms": 750,
+          "text": "Classic Big-Tech blog copy-paste! Picture buying a Boeing 747 and hiring six pilots just to deliver forty boxes across downtown Chicago! A tidy Sprinter Van costs eighty-five dollars, parks anywhere, and actually arrives FASTER because you skip two hours of airport security!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Three Honest Size Tiers (With Real Monthly Cloud Math)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Three Cloud Tiers",
+        "slip_title": "MONTHLY MATH",
+        "lines": [
+          "< 200 staff: $25-$80",
+          "< 5K staff: $120-$400",
+          "External HA: $800-$2K"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "giving executives and builders real transparent monthly cloud benchmarks",
+          "trigger_word": "benchmarks",
+          "pause_after_ms": 750,
+          "text": "Keep three honest cloud cost benchmarks in your pocket! Tier A, under two hundred internal staff: one Managed Container service, one small managed Postgres with PITR backups. And private S3 costs roughly twenty-five to eighty dollars a month! Tier B, up to five thousand internal staff: two stateless containers, PgBouncer, one medium Postgres, a small managed Redis. And a worker runs one hundred twenty to four hundred dollars a month!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "contrasting Tier C strictly for external revenue-critical multi-tenant products",
+          "trigger_word": "external",
+          "pause_after_ms": 400,
+          "text": "Only Tier C, high-traffic external customer products needing Four Nines uptime, multi-AZ hot standbys. And WAF protection, legitimately starts around eight hundred to two thousand dollars a month! Ninety percent of internal corporate apps belong happily in Tier A or Tier B!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Four Services You Can Almost Always Cut Before Launch",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Cut Four Boxes",
+        "rungs": [
+          "Postgres Outbox",
+          "Postgres tsvector",
+          "Postgres pgvector",
+          "Managed Containers"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking which heavy cloud boxes AI tools love recommending that Postgres already replaces",
+          "trigger_word": "replaces",
+          "pause_after_ms": 400,
+          "text": "Notice a brilliant pattern running through all six of our series! One boring, managed PostgreSQL box replaces FOUR expensive extra infrastructure tools on day one!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "ticking off all four massive simplifications crisply",
+          "trigger_word": "four",
+          "pause_after_ms": 1100,
+          "text": "Watch four huge cloud bills vanish instantly! First, cut Kafka and use a Postgres Outbox table or lightweight SQS queue. Second, cut Elasticsearch and use Postgres built-in full-text tsvector search. Third, cut Pinecone and use Postgres pgvector right inside your same database! <short pause> Fourth, cut self-managed Kubernetes and deploy your single Dockerfile straight onto Cloud Run or ECS Fargate!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "giving the exact metric trigger that proves it is finally time to upgrade a tier",
+          "trigger_word": "upgrade",
+          "pause_after_ms": 400,
+          "text": "Wait: how do you know when you genuinely outgrew your eighty-five-dollar Sprinter Van and SHOULD upgrade? Watch real numbers: sustained database CPU above seventy percent during weekday peaks, p95 latency climbing past five hundred milliseconds despite clean indexes, or storage crossing eighty percent!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Sleep Non-Prod Overnight & Climb Only When Gauges Demand It",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "747 vs. Van",
+        "bad_tag": "OVERKILL",
+        "bad_text": "K8s · Kafka · 24/7",
+        "bad_meta": "$4,100 / MO",
+        "good_tag": "SPRINTER",
+        "good_text": "Cloud Run + Postgres",
+        "good_meta": "$85 / MO",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "adding the Staging overnight auto-sleep win",
+          "trigger_word": "hours",
+          "pause_after_ms": 400,
+          "text": "Plus remember: internal Staging environments only get used roughly forty hours out of one hundred sixty-eight hours a week! Turning on scale-to-zero containers and auto-pausing Staging databases overnight cuts Staging cloud costs by seventy-five percent effortlessly!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reminding listeners that smaller stacks are ALSO safer and easier to secure",
+          "trigger_word": "surface",
+          "pause_after_ms": 750,
+          "text": "And here is the secret bonus InfoSec loves most: cutting four unnecessary cloud services shrinks your security attack surface, cuts four vendor reviews to zero. And makes every single incident ten times simpler to debug!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming vertical resize on managed Postgres takes one click",
+          "trigger_word": "minutes",
+          "pause_after_ms": 750,
+          "text": "And scaling managed Postgres from two CPUs to four CPUs takes literally three minutes inside AWS RDS or Cloud SQL! Paying eighty-five dollars today NEVER traps your future growth tomorrow."
+        },
+        {
+          "speaker": "Sam",
+          "style": "giving a quick CFO talking point on internal build ROI",
+          "trigger_word": "savings",
+          "pause_after_ms": 400,
+          "text": "Compare those numbers on one CFO slide! Replacing a forty-eight-thousand-dollar legacy tool with an eighty-five-dollar Sprinter Van saves over forty-six thousand dollars every year. A four-thousand-dollar Kubernetes cluster eats your entire savings before month twelve!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Drive The Sprinter Van Until You Outgrow It",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Simple Scales Cheaper",
+        "stamp": "RIGHT-SIZED",
+        "sub": "CONTAINERS + POSTGRES + S3",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Fifteen crisply",
+          "trigger_word": "demand",
+          "pause_after_ms": 400,
+          "text": "Match your monthly stack to your true user count, let one managed Postgres replace four pricey extra clusters, and only upgrade when real Golden Signals prove demand!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "bridging smoothly to Episode Sixteen on Vendor Lock-In vs. Speed",
+          "trigger_word": "lock",
+          "pause_after_ms": 750,
+          "text": "Speaking of keeping stacks nimble, when is using a convenient cloud-managed service smart speed, versus dangerous vendor lock-in? Next in Episode Sixteen!"
+        }
+      ]
+    }
+  ]
+}

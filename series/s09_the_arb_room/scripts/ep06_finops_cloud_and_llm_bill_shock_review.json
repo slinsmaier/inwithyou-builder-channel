@@ -1,0 +1,417 @@
+{
+  "series_id": "s09",
+  "series_title": "The ARB Room: Mock InfoSec & Architecture Reviews",
+  "ep_num": "06",
+  "slug": "finops_cloud_and_llm_bill_shock_review",
+  "format": "arb_room",
+  "phase": "Season 1 · Boardroom Stress-Tests",
+  "title": "Surviving a FinOps Audit Before Launching an AI App",
+  "youtube_title": "The ARB Room Ep 06: Surviving a FinOps Cloud & LLM Bill Shock Audit ($18,400/mo -> $640/mo)",
+  "mental_model": "The Fuel Burn Inspection Before Takeoff",
+  "accent": "ochre",
+  "clara_label": "CLARA · VP FINOPS & CLOUD",
+  "sam_label": "SAM · STRATEGY OPS BUILDER",
+  "estimated_duration_sec": 920,
+  "corporate_hook": "Sam walks into FinOps Review expecting a rubber-stamp $200/month cloud estimate for an internal AI Document Intelligence Analyzer. Playing VP of FinOps and Cloud Architecture, Clara calmly runs the live token and infrastructure math and reveals six hidden cost bombs projecting an $18,400 monthly bill, then guides Sam to a clean Pass Two architecture cutting spend by 96% to $640/month.",
+  "tags": [
+    "FinOps AI cost optimization",
+    "prevent surprise LLM API bill",
+    "model routing flash vs frontier",
+    "prompt caching token cost savings",
+    "cloud bill shock NAT gateway RDS",
+    "AI token budget circuit breaker",
+    "non technical builders FinOps",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "ARB · EP 06",
+    "phase_tag": "MOCK FINOPS GRILLING",
+    "headline": "Stop $18K AI Bills",
+    "graphic_kicker": "FINOPS STRESS-TEST",
+    "graphic_big": "-96% COST",
+    "graphic_sub": "$18.4K -> $640 / MO"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders run every document page through the priciest frontier LLM, skip prompt caching, forget hard per-user and monthly token caps, retry massive PDF prompts on timeout, and provision oversized idle cloud databases and NAT gateways.",
+    "production_fix": "Audit every AI app across six FinOps controls before launch: route simple extraction/classification to fast low-cost models (reserving frontier reasoning strictly for escalations), enable prompt caching for repeated policy prefixes, enforce per-user and org-wide hard spend caps + 50/80/100% alerts, cap retries and input page lengths, eliminate cross-AZ/NAT egress waste, and right-size compute/DB to scale to zero on Staging.",
+    "prompt_to_probe_ai": "Act as a VP of FinOps auditing our AI Document Analyzer before launch. Calculate worst-case monthly spend across six traps: (1) model tier routing (frontier vs. fast/mini models), (2) prompt caching for repeated system instructions/handbooks, (3) missing per-user daily and org monthly hard token caps, (4) unbounded retries re-sending huge PDFs, (5) cloud egress/NAT gateway waste, and (6) oversized idle staging databases.",
+    "arb_infosec_question": "What happens to our monthly cloud and LLM invoice if one power user uploads a 500-page PDF and clicks Refresh ten times while a retry bug loops overnight?",
+    "agent_rule": "Never launch an AI or cloud app without explicit model-tier routing, prompt caching on repeated prefixes, hard per-user and monthly spend circuit breakers with 50/80/100% alerts, bounded input/retry limits, and right-sized non-prod auto-sleep."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Begins: The '$200 A Month' AI Document Analyzer Pitch",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "The FinOps Review",
+        "left_role": "SAM · OPS",
+        "left_text": "Est. $200 / Month",
+        "right_role": "CLARA · FINOPS",
+        "right_text": "Math Says $18,400",
+        "active_side": "right",
+        "sub": "6 HIDDEN COST BOMBS",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp narrator opening Episode Six of The ARB Room",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome back to The ARB Room, Episode Six! Earlier episodes stress-tested Security, Privacy, Multi-Tenancy, Scale, and Legal AI Risk. Today we walk into the room that surprises builders more than any other: the FinOps and Cloud Cost Review. <short pause> Sam is a Strategy Ops builder pitching DocPulse, an AI analyzer for vendor RFPs and customer reports. I am sitting across the table as VP of FinOps."
+        },
+        {
+          "speaker": "Sam",
+          "style": "upbeat, genuinely expecting a quick five-minute budget sign-off",
+          "trigger_word": "thanks",
+          "pause_after_ms": 400,
+          "text": "Thanks for fitting us in, Clara! DocPulse lets our three hundred Sales and Strategy staff drop in customer RFPs, extract requirements, classify priority, and generate a crisp executive summary. In my two-week test, our LLM bill was fourteen dollars total! So I estimated two hundred dollars a month and figured we could launch Friday."
+        },
+        {
+          "speaker": "Clara",
+          "style": "smiling calmly, pulling out a legal pad with real production math",
+          "trigger_word": "fourteen",
+          "pause_after_ms": 750,
+          "text": "Fourteen dollars on three testers feels tiny, Sam! Last night I ran your exact production architecture against three hundred real employees uploading thirty documents a month. Ready for the number? Your current setup projects eighteen thousand four hundred dollars a month, over two hundred twenty thousand dollars a year!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "stunned, leaning forward immediately",
+          "trigger_word": "eighteen",
+          "pause_after_ms": 400,
+          "text": "Wait, eighteen THOUSAND dollars a month?! Where on earth did that come from? Show me every single line!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm, supportive, preparing to walk through six exact cost bombs",
+          "trigger_word": "six",
+          "pause_after_ms": 750,
+          "text": "Good news first: we can cut ninety-six percent of that bill without hurting quality one bit! Let us inspect all six fuel leaks right now."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Cost Bomb 1: Using A Frontier Reasoning Model For Simple Classification",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Bomb 1: Wrong Model",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Frontier Everywhere",
+        "right_role": "CLARA · FINOPS",
+        "right_text": "20x Cost For Tags",
+        "active_side": "right",
+        "sub": "$9.2K WASTED",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "opening the code config straight to the model name string",
+          "trigger_word": "opened",
+          "pause_after_ms": 750,
+          "text": "Fuel leak one: I opened your pipeline. Every uploaded RFP runs five sequential AI steps: detecting language, classifying document type, extracting metadata fields, checking twelve policy rules, and writing one final executive summary. Which AI model did you point all five steps at?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "sheepishly admitting the classic AI IDE default",
+          "trigger_word": "coding",
+          "pause_after_ms": 400,
+          "text": "I told my coding agent to use the smartest flagship frontier reasoning model for everything so accuracy stayed high!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving an unforgettable aviation fuel analogy",
+          "trigger_word": "jet",
+          "pause_after_ms": 750,
+          "text": "You hired a private supersonic jet to deliver a pizza across the street! Four out of five steps are routine classification. And JSON extraction that a fast lightweight Flash-tier model nails at ninety-nine percent accuracy for ONE TWENTIETH the price! <short pause> Fix One: route steps one through four to a fast low-cost tier, and reserve the flagship reasoning model strictly for final nuanced executive analysis."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Cost Bomb 2: Re-Sending A 30,000-Token Policy Prefix Without Caching",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Bomb 2: No Caching",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Dynamic Date At Top",
+        "right_role": "CLARA · FINOPS",
+        "right_text": "Breaks Prompt Cache",
+        "active_side": "right",
+        "sub": "$3,800/MO RE-BILLED",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "pointing straight to Line 1 of Sam's system prompt template",
+          "trigger_word": "time",
+          "pause_after_ms": 750,
+          "text": "Fuel leak two: look at your system prompt. You attach our forty-page corporate RFP Playbook, about thirty thousand input tokens, on EVERY single call. That part is fine. Now look at Line One at the very top of the prompt: 'Current time is 2026-12-29 19:35:12, user_id is 409.'"
+        },
+        {
+          "speaker": "Sam",
+          "style": "puzzled why putting the date on Line One affects billing",
+          "trigger_word": "timestamp",
+          "pause_after_ms": 400,
+          "text": "Wait: why does a ten-word timestamp on Line One cost us three thousand eight hundred dollars a month?!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining LLM prefix prompt caching cleanly in 20 seconds",
+          "trigger_word": "prefix",
+          "pause_after_ms": 750,
+          "text": "Enterprise LLM gateways discount repeated identical prompt prefixes by seventy-five to ninety percent via Prompt Caching, IF the static bytes sit untouched at the very TOP! Putting a changing timestamp and user ID on Line One breaks prefix matching on every single request. So you pay full price on thirty thousand tokens nine thousand times a month! Fix Two: put static Playbook instructions first, put dynamic user data at the very bottom, and turn explicit prompt caching on."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Cost Bomb 3: Zero Hard Token Budgets Or Per-User Rate Caps",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Bomb 3: Open Wallet",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Unlimited Uploads",
+        "right_role": "CLARA · FINOPS",
+        "right_text": "1 Loop Drains $15K",
+        "active_side": "right",
+        "sub": "NO SPEND CAP",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "asking the nightmare open-wallet question every FinOps VP dreads",
+          "trigger_word": "three",
+          "pause_after_ms": 750,
+          "text": "Fuel leak three: what happens on Saturday if one curious employee drops a six-hundred-page government bid book into DocPulse and runs twenty variations. OR a frontend bug accidentally sends an infinite loop of requests overnight?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "realizing his enterprise AI key has zero hard quota caps",
+          "trigger_word": "gateway",
+          "pause_after_ms": 400,
+          "text": "Our gateway key has no daily ceiling, no per-user limit, and no page-count check! We essentially handed three hundred people an uncapped corporate credit card!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "defining the crisp three-tier FinOps guardrails",
+          "trigger_word": "tiers",
+          "pause_after_ms": 750,
+          "text": "Fix Three puts steel caps at three tiers: first, enforce a fifty-page upload ceiling and max_output_tokens cap on every call. Second, enforce a Redis per-user quota like fifteen documents a day. Third, wire a hard org-wide monthly spend cap on the API key itself with automated Slack alerts at fifty, eighty, and one hundred percent!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Cost Bomb 4: Unbounded Timeout Retries Re-Sending Massive PDFs",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Bomb 4: Retry Tax",
+        "left_role": "SAM · PASS 1",
+        "left_text": "15s Timeout · 10 Tries",
+        "right_role": "CLARA · FINOPS",
+        "right_text": "Pay 10x On Slow Calls",
+        "active_side": "right",
+        "sub": "DOUBLE-BILLED TOKENS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "spotting a sneaky silent token multiplier inside Sam's HTTP client",
+          "trigger_word": "timeout",
+          "pause_after_ms": 750,
+          "text": "Fuel leak four: I checked your AI worker retry config. Your HTTP timeout is fifteen seconds, and your retry count is ten! Analyzing a forty-page RFP often takes twenty-two seconds. Watch what happens every single time: at second fifteen your client hangs up and retries. Meanwhile, the LLM server STILL finishes generating and bills you for ALL ten aborted runs!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "groaning aloud at paying ten times for one finished answer",
+          "trigger_word": "paying",
+          "pause_after_ms": 400,
+          "text": "Paying ten times because our own timeout hung up early! Fix Four: move slow multi-page extraction onto an async queue with a generous ninety-second timeout, cap retries strictly at two with jittered backoff. And cache parsed document hashes in Postgres so re-uploading the exact same PDF costs zero cents!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Cost Bomb 5: Cloud Infrastructure Waste (Oversized Staging & NAT Egress)",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Bomb 5: Idle Cloud",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Big RDS + NAT",
+        "right_role": "CLARA · FINOPS",
+        "right_text": "$2.9K Sitting Idle",
+        "active_side": "right",
+        "sub": "BILL SURPRISE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "expanding from AI tokens straight into cloud infrastructure billing",
+          "trigger_word": "staging",
+          "pause_after_ms": 750,
+          "text": "Fuel leak five sits outside AI tokens completely: your Terraform and cloud setup! Your AI coding tool provisioned a giant sixteen-CPU production Postgres instance PLUS an identical sixteen-CPU Staging cluster running twenty-four-seven. And routed massive S3 PDF downloads through an expensive cloud NAT Gateway across availability zones!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "shocked that Staging and network routing cost nearly $3K/month on their own",
+          "trigger_word": "nat",
+          "pause_after_ms": 400,
+          "text": "Wait: downloading our own S3 PDFs inside AWS costs money if it crosses a NAT Gateway?!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the exact zero-cost VPC Endpoint and right-sizing fixes",
+          "trigger_word": "endpoint",
+          "pause_after_ms": 750,
+          "text": "Huge cloud billing classic! Routing S3 through a NAT Gateway bills per gigabyte processed plus hourly fees, whereas adding a free S3 Gateway VPC Endpoint drops S3 transfer cost to ZERO! <short pause> And right-size Postgres to two CPUs on Prod plus a tiny scale-to-zero instance on Staging that sleeps outside work hours. Cloud infra drops from two thousand nine hundred dollars down to one hundred eighty dollars a month!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Cost Bomb 6: Zero Unit-Economics Telemetry (Cost Per Document)",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Bomb 6: Blind Spend",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Wait For Monthly Bill",
+        "right_role": "CLARA · FINOPS",
+        "right_text": "Track Cents Per Doc",
+        "active_side": "right",
+        "sub": "ZERO UNIT TELEMETRY",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "wrapping Pass One with the essential FinOps visibility metric",
+          "trigger_word": "visibility",
+          "pause_after_ms": 750,
+          "text": "Fuel leak six: visibility. Right now your app logs zero token counts and zero cost tags! If spend doubles next Tuesday, nobody knows until Finance opens the invoice thirty days later."
+        },
+        {
+          "speaker": "Sam",
+          "style": "wiring clean per-run cost logging straight into Postgres metrics",
+          "trigger_word": "cents",
+          "pause_after_ms": 400,
+          "text": "Fix Six: record input_tokens, cached_tokens, output_tokens, model_tier, department_tag. And exact computed cost_microdollars on every review run in Postgres. Plus tag all cloud resources with owner=strategy-ops and app=docpulse so FinOps sees exact cents per document daily!"
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Pass One Verdict: Conditional Hold: Fix Six Fuel Leaks First",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Pass One Verdict",
+        "stamp": "HOLD · $18.4K",
+        "sub": "ROUTE · CACHE · CAPS · RIGHT-SIZE",
+        "tone": "danger",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering a crisp, supportive FinOps Conditional Hold",
+          "trigger_word": "hold",
+          "pause_after_ms": 750,
+          "text": "Pass One verdict: Conditional Hold on budget sign-off. DocPulse saves Sales huge time, and Finance will happily fund a clean sub-thousand-dollar-a-month app! We simply cannot authorize an uncapped eighteen-thousand-dollar-a-month fuel leak."
+        },
+        {
+          "speaker": "Sam",
+          "style": "grateful rather than annoyed because Clara just saved him from an embarrassing CFO call",
+          "trigger_word": "honestly",
+          "pause_after_ms": 1100,
+          "text": "Honestly, thank you for catching this BEFORE launch! Getting called into the CFO's office over an eighteen-thousand-dollar surprise invoice would have ended our internal AI program overnight. Give me three days to ship all six fixes and bring back real cost-per-document numbers!"
+        }
+      ]
+    },
+    {
+      "act_num": 9,
+      "label": "Pass Two Return: From $18,400/Month Down To $640/Month (-96%)",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Pass Two Proof",
+        "left_role": "SAM · PASS 2",
+        "left_text": "$0.05/Doc · $640/Mo",
+        "right_role": "CLARA · FINOPS",
+        "right_text": "96% Savings Verified",
+        "active_side": "left",
+        "sub": "HARD CAPS + ALERTS LIVE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "welcoming Sam back for Pass Two three days later",
+          "trigger_word": "numbers",
+          "pause_after_ms": 750,
+          "text": "Welcome back, Sam! Walk FinOps straight through your Pass Two architecture and real unit-cost numbers."
+        },
+        {
+          "speaker": "Sam",
+          "style": "beaming, reading crisp measured metrics off a one-page FinOps sheet",
+          "trigger_word": "steps",
+          "pause_after_ms": 400,
+          "text": "Look at the before-and-after! Fix one: steps one through four now run on our fast Flash-tier model, keeping the flagship model strictly for the final executive memo. Quality on our thirty-doc eval stayed identical at ninety-six percent! Fix two: moved dynamic user fields to the bottom so our thirty-thousand-token Playbook hits an eighty-nine percent prompt cache hit rate!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "finishing Fixes three through six with concrete verified spend",
+          "trigger_word": "six",
+          "pause_after_ms": 400,
+          "text": "Fix three: fifty-page limit, fifteen docs per user per day. And a hard one-thousand-dollar monthly gateway cap with Slack alerts at fifty, eighty, and one hundred percent. Fix four: ninety-second async worker timeout, max two retries, and SHA-256 PDF hash caching. Fix five: free S3 VPC Endpoint and right-sized Postgres with auto-sleeping Staging. Fix six: full cost-per-doc telemetry! Average cost dropped from two dollars and four cents per document down to five cents, projecting six hundred forty dollars a month total!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "genuinely thrilled with the 96% cost cut and verified eval parity",
+          "trigger_word": "ninety",
+          "pause_after_ms": 750,
+          "text": "Ninety-six percent lower spend, zero quality drop on your eval set, hard monthly circuit breakers, and exact five-cent unit economics! That is textbook enterprise FinOps."
+        }
+      ]
+    },
+    {
+      "act_num": 10,
+      "label": "Final Verdict: Budget Approved & The Six-Point FinOps Playbook",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "FinOps Verdict",
+        "stamp": "APPROVED · $640",
+        "sub": "ROUTE · CACHE · HARD CAPS",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "stamping Pass Two approved cleanly",
+          "trigger_word": "approved",
+          "pause_after_ms": 750,
+          "text": "Budget Approved! Ship DocPulse to all three hundred Sales and Strategy staff this Friday with complete confidence."
+        },
+        {
+          "speaker": "Sam",
+          "style": "summarizing the six FinOps levers any corporate builder can run in 30 minutes",
+          "trigger_word": "six",
+          "pause_after_ms": 400,
+          "text": "Remember all six fuel checks before launching any AI app. Route routine tasks to fast models, keep static prompt prefixes at the top for caching. Wire hard per-user and monthly spend caps, stop timeout retry loops, kill idle Staging and NAT Gateway fees. And track exact cents per task!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm closing pointing to the companion FinOps calculator and prompt",
+          "trigger_word": "guide",
+          "pause_after_ms": 1100,
+          "text": "Grab our FinOps AI Cost Audit prompt and 1-page unit-economics template inside the companion Markdown guide. Inspect fuel burn on the runway so Finance celebrates your launch instead of freezing your keys. See you in Episode Seven of The ARB Room!"
+        }
+      ]
+    }
+  ]
+}

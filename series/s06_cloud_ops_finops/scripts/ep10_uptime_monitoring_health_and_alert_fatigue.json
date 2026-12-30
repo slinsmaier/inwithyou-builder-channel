@@ -1,0 +1,203 @@
+{
+  "series_id": "s06",
+  "series_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps",
+  "ep_num": "10",
+  "slug": "uptime_monitoring_health_and_alert_fatigue",
+  "format": "core_course",
+  "phase": "Phase 2 · Fearless Releases, Monitoring & Recovery",
+  "title": "Uptime Monitoring, Health Checks & Alert Fatigue",
+  "youtube_title": "S06 Ep 10: Uptime Monitoring, Deep /health Checks & Stopping Alert Fatigue (Golden Signals)",
+  "mental_model": "The Cockpit Warning Panel That Only Rings For Real Fire",
+  "accent": "teal",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "An internal app configures 45 noisy CPU and memory Slack alerts that chime all day until everyone mutes the channel, completely missing the real 5xx outage that leaves 800 employees stuck on a blank screen for two hours.",
+  "tags": [
+    "four golden signals monitoring",
+    "deep health check endpoint /health",
+    "stopping alert fatigue ops",
+    "synthetic uptime probes explained",
+    "p95 latency 5xx error rate alerts",
+    "non technical builders Cloud Ops",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S06 · EP 10",
+    "phase_tag": "CLOUD OPS & FINOPS",
+    "headline": "Alert On Pain",
+    "graphic_kicker": "STOP ALERT FATIGUE",
+    "graphic_big": "4 SIGNALS",
+    "graphic_sub": "LATENCY · ERRORS · LOAD · SAT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders either launch with zero external uptime probes (learning about outages from angry Slack DMs) OR wire dozens of noisy low-signal CPU/warning alerts that cause total alert fatigue.",
+    "production_fix": "Monitor every production app using the Four Golden Signals (Latency, Traffic, Errors, Saturation), split fast liveness (/healthz) from DB-checked readiness (/readyz), run external synthetic uptime checks every 60 seconds, and page humans ONLY on actionable user pain with a linked runbook.",
+    "prompt_to_probe_ai": "Wire clean production monitoring for our app: implement separate /healthz (process alive) and /readyz (fast SELECT 1 Postgres + Redis check) endpoints, configure external 60-second synthetic uptime probes, and define strictly 4 actionable alerts (5xx rate > 1%, p95 latency > 1.5s, DLQ depth > 0, and DB storage > 80%) each linked to a 1-paragraph runbook.",
+    "arb_infosec_question": "How will your team discover a silent outage within two minutes without relying on employees complaining in Slack, and how do you avoid noisy alert fatigue?",
+    "agent_rule": "Monitor production apps on the Four Golden Signals with separate /healthz and /readyz endpoints, 60-second external uptime probes, and strictly actionable alerts (5xx spike, p95 latency, DLQ depth, saturation) linked to a runbook."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Muted #alerts Channels & Learning About Outages From Angry DMs",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Crying Wolf Fails",
+        "stat": "45/day",
+        "stat_label": "Noisy Alerts Caused Team To Mute Real Fire",
+        "sub": "PAGE ONLY ON USER PAIN",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "describing the two classic extremes corporate teams fall into on Day One",
+          "trigger_word": "extremes",
+          "pause_after_ms": 400,
+          "text": "Every corporate app team falls into one of two broken monitoring extremes! Extreme one: zero uptime monitoring at all, so you discover your app crashed when the Finance VP messages you two hours later asking why nothing loads. Extreme two: you wire forty-five noisy alerts for every tiny CPU bump and slow query until everyone mutes #app-alerts and misses the REAL fire anyway!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, introducing the Cockpit Warning Panel physical mental model",
+          "trigger_word": "cockpit",
+          "pause_after_ms": 750,
+          "text": "Think about an aircraft cockpit! There are two hundred gauges available on the maintenance screen. Yet the loud red master warning bell ONLY rings when an engine catches fire or cabin pressure drops! Every corporate app needs that exact disciplined warning panel built on four timeless numbers."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Four Golden Signals: Measure Real User Pain, Not Random Noise",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Golden Signals",
+        "rungs": [
+          "Latency (p95)",
+          "Traffic (Req/m)",
+          "Errors (5xx %)",
+          "Saturation (Disk)"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "teaching Google SRE's famous Four Golden Signals in plain English",
+          "trigger_word": "golden",
+          "pause_after_ms": 750,
+          "text": "Forget fifty cryptic server graphs! Watch the Four Golden Signals. Signal one: Latency, specifically p95 latency showing how fast the slowest five percent of real clicks finish. Signal two: Traffic, requests per minute so you notice if traffic suddenly drops to zero at ten AM on Monday! Signal three: Errors, the percentage of HTTP 5xx server failures. Signal four: Saturation, how full your Postgres disk, connection pool, or DLQ queue is getting before hitting one hundred percent!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "spotting why paging on CPU 75% is terrible compared to paging on 5xx errors and p95",
+          "trigger_word": "symptoms",
+          "pause_after_ms": 400,
+          "text": "Aha! If CPU jumps to eighty percent for thirty seconds while every user click STILL returns HTTP 200 in ninety milliseconds, nobody is hurting! Page humans strictly on SYMPTOMS of real user pain, like 5xx errors above one percent for three minutes or p95 latency above two seconds. Plus early saturation warnings like Postgres disk hitting eighty percent!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Liveness (/healthz) vs. Readiness (/readyz) & External Synthetic Probes",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Two Health Checks",
+        "left_tag": "/HEALTHZ (ALIVE)",
+        "left_text": "Process Up · Fast 200",
+        "wall_text": "+",
+        "right_tag": "/READYZ (READY)",
+        "right_text": "DB SELECT 1 · Redis OK",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking a subtle reliability question about /health endpoints",
+          "trigger_word": "earlier",
+          "pause_after_ms": 400,
+          "text": "Earlier we added a slash health endpoint. Wait: why do senior engineers split health checks into TWO routes, slash healthz and slash readyz, plus an outside ping monitor?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining the brilliant reason splitting them stops cascading restart storms",
+          "trigger_word": "storm",
+          "pause_after_ms": 1100,
+          "text": "Watch this clever safety trick! Slash healthz checks strictly 'Is this container process alive and responding?' If Postgres blinks for five seconds, you do NOT want your cloud killing and rebooting all ten healthy web containers in a restart storm! <short pause> Meanwhile, slash readyz runs a fast ten-millisecond SELECT 1 against Postgres and Redis so the load balancer holds new traffic off any box not yet ready! Pair both with an external sixty-second uptime probe from outside your cloud so you catch broken DNS or expired TLS certificates instantly!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Golden Anti-Fatigue Law: Every Alert Must Link To A Runbook",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Noise vs. Signal",
+        "bad_tag": "45 PINGS",
+        "bad_text": "CPU 72% Noise",
+        "bad_meta": "MUTED SLACK",
+        "good_tag": "4 ALERTS",
+        "good_text": "5xx · p95 · DLQ",
+        "good_meta": "RUNBOOK LINK",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sharing a strict alert-hygiene rule every team can enforce on Friday",
+          "trigger_word": "runbook",
+          "pause_after_ms": 400,
+          "text": "Enforce ONE strict rule before adding any Slack or PagerDuty alert. Every alert MUST include a clickable link to a five-line runbook telling on-call what to check first! If nobody knows what action to take when an alert fires, delete the alert or turn it into a quiet dashboard chart!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming how calm on-call feels when alerts stay rare and meaningful",
+          "trigger_word": "alerts",
+          "pause_after_ms": 750,
+          "text": "When your #ops-alerts channel stays completely silent for two weeks and then chimes ONCE saying '5xx error rate 4.2% on QuoteDesk · Runbook link attached', everyone jumps on it inside sixty seconds!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting separate routing for urgent pages vs next-morning warnings",
+          "trigger_word": "split",
+          "pause_after_ms": 400,
+          "text": "Split alerts cleanly into two buckets. Critical Pages like live 5xx outages that wake someone up now. Versus Next-Morning Warnings like disk at seventy-five percent that wait politely in Slack until nine AM!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reminding teams to prune noisy alerts monthly",
+          "trigger_word": "quick",
+          "pause_after_ms": 750,
+          "text": "Hold a quick five-minute alert review on the first Monday of every month. If any alert fired three times with zero action needed, tighten its threshold or delete it immediately!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Build A Quiet Cockpit That Catches Real Fires Fast",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Signal Not Static",
+        "stamp": "4 GOLDEN ALERTS",
+        "sub": "PROBES · READYZ · RUNBOOK LINK",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Ten crisply",
+          "trigger_word": "four",
+          "pause_after_ms": 400,
+          "text": "Monitor the Four Golden Signals, split healthz from readyz, run external sixty-second probes, and fire strictly actionable runbook-linked alerts!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "bridging directly to Episode Eleven on Reading Production Logs & Error Traces",
+          "trigger_word": "trace",
+          "pause_after_ms": 750,
+          "text": "Your red warning light just chimed cleanly inside two minutes. Now how do you open production logs, trace that exact failing click without leaking PII, and pinpoint the root cause in ninety seconds? Next in Episode Eleven!"
+        }
+      ]
+    }
+  ]
+}

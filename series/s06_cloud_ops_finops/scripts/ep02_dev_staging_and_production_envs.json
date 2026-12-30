@@ -1,0 +1,217 @@
+{
+  "series_id": "s06",
+  "series_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps",
+  "ep_num": "02",
+  "slug": "dev_staging_and_production_envs",
+  "format": "core_course",
+  "phase": "Phase 1 · Runways, Config & Pre-Flight Gates",
+  "title": "Dev vs. Staging vs. Production Environments",
+  "youtube_title": "S06 Ep 02: Dev vs. Staging vs. Production Environments (Why Shared Databases Destroy Data)",
+  "mental_model": "Flight Simulator, Empty Test Runway & Live Passenger Terminal",
+  "accent": "ochre",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A team saves $40/month by pointing their Staging preview site at the exact same Production Postgres database; during a Friday demo test, a builder runs a database reset seed script and wipes 14,000 real customer records.",
+  "tags": [
+    "dev staging production explained",
+    "why never share staging prod database",
+    "environment isolation cloud ops",
+    "synthetic data in staging GDPR",
+    "production readiness best practices",
+    "non technical builders Cloud Ops",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S06 · EP 02",
+    "phase_tag": "CLOUD OPS & FINOPS",
+    "headline": "Isolate Three Envs",
+    "graphic_kicker": "SHARED DB DISASTER",
+    "graphic_big": "3 WALLS",
+    "graphic_sub": "DEV · STAGING · PROD"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders save $30/month by pointing local Dev or Staging deployments at the Production Postgres database, S3 bucket, or live Stripe account, risking catastrophic wipes and GDPR staging leaks.",
+    "production_fix": "Isolate Dev, Staging, and Production completely with separate databases, separate S3 buckets, separate vendor sandbox keys, synthetic-only Staging data, and visually distinct Staging banners.",
+    "prompt_to_probe_ai": "Verify strict environment isolation across Dev, Staging, and Production: confirm each environment uses its own separate Postgres database, separate S3 bucket, separate vendor API keys, synthetic seed data outside Prod, and a bright visible Staging header banner so no human confuses Staging with Production.",
+    "arb_infosec_question": "Are your Staging database, S3 storage bucket, and API secrets 100% isolated from Production, and is Staging populated strictly with synthetic non-PII data?",
+    "agent_rule": "Never share databases, S3 buckets, or live vendor API keys across Dev, Staging, and Production; keep all three isolated with synthetic-only non-prod data and a visible non-prod UI banner."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $40/Month Shortcut That Wiped 14,000 Live Customer Records",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Shared DB Catastrophe",
+        "stat": "14,000",
+        "stat_label": "Live Rows Wiped By A Staging Seed Script",
+        "sub": "STAGING SHARED PROD DB",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sharing a bone-chilling cloud shortcut builders take trying to be scrappy",
+          "trigger_word": "forty",
+          "pause_after_ms": 400,
+          "text": "Watch how trying to save forty dollars a month causes a ten-thousand-dollar emergency! A team launched their internal app cleanly, then spun up a Staging preview link so Finance could test new features. To avoid configuring a second database, they pasted the EXACT same Production Postgres URL into Staging! Two weeks later, someone clicked Reset Demo Data on Staging and wiped fourteen thousand live records!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, applying our Three Runways airport mental model",
+          "trigger_word": "runways",
+          "pause_after_ms": 750,
+          "text": "Never test new landing gear on a runway packed with real passengers! Every production corporate app operates across three completely walled-off runways: Dev is your laptop Flight Simulator, Staging is your empty full-scale Test Runway. And Production is your live Passenger Terminal."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "What Each Runway Owns (And Why Zero Pipes May Cross Walls)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Three Isolated Worlds",
+        "nodes": [
+          "Dev (Local)",
+          "Staging (Test)",
+          "Prod (Live)",
+          "Zero Cross Pipes"
+        ],
+        "highlight_index": 3,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "defining Dev, Staging, and Prod cleanly in thirty seconds",
+          "trigger_word": "locally",
+          "pause_after_ms": 750,
+          "text": "Dev runs locally on your machine or cloud sandbox with tiny fake seed data so you break things freely ten times an hour. Staging mirrors Production's exact cloud setup, Postgres version, and SSO flow, yet sits on its OWN separate database, OWN separate S3 bucket, and vendor Sandbox keys! Production serves real employees and real data behind strict change control."
+        },
+        {
+          "speaker": "Sam",
+          "style": "calling out a sneaky GDPR and SOC2 trap about copying Production into Staging",
+          "trigger_word": "teams",
+          "pause_after_ms": 400,
+          "text": "Wait: what about teams who clone a live Production Postgres backup straight down into Staging so tests feel 'realistic'? InfoSec and Privacy flag that immediately!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reinforcing why real PII never belongs in lower environments",
+          "trigger_word": "synthetic",
+          "pause_after_ms": 1100,
+          "text": "Never dump raw unmasked Production PII into Dev or Staging! Lower environments have looser access and noisy debug logs. <short pause> Populate Staging using an automated synthetic seed generator creating realistic fake records like Cedar LLC and Jane Test, OR strictly anonymized snapshots approved by Privacy."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Visual Environment Banners & Read-Only Production Discipline",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Never Confuse Tabs",
+        "left_tag": "STAGING TAB",
+        "left_text": "Bright Amber Top Bar",
+        "wall_text": "CLEAR",
+        "right_tag": "PROD TAB",
+        "right_text": "Clean Standard Chrome",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sharing a super practical human-error safeguard everyone forgets",
+          "trigger_word": "tabs",
+          "pause_after_ms": 400,
+          "text": "Here is a hilarious real-world human mistake. A manager opens BOTH Staging and Production side by side in two browser tabs, forgets which tab she is looking at. And deletes twenty real vendor accounts thinking she was on Staging!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the effortless two-line CSS fix that saves careers",
+          "trigger_word": "render",
+          "pause_after_ms": 750,
+          "text": "Render a bright amber top bar across EVERY non-production environment reading 'STAGING ENVIRONMENT, SYNTHETIC TEST DATA ONLY', and give Staging its own distinct browser favicon! Plus restrict direct Production database write shells so normal humans only touch Prod through audited deploys."
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking how SSO and email behave differently on Staging",
+          "trigger_word": "sandbox",
+          "pause_after_ms": 400,
+          "text": "Notice how clean the whole runway becomes when every piece respects the wall. Staging connects to Salesforce Sandbox, Stripe Test Mode, an internal email sink inbox, and its own Staging Postgres! Your whole Operations team can click Approve, Reject, and Export fifty times on Friday afternoon with zero chance of touching one real customer or real dollar!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming Staging is also where you rehearse every SQL migration first",
+          "trigger_word": "always",
+          "pause_after_ms": 750,
+          "text": "AND always run every database migration on Staging FIRST! If a migration script hits a constraint snag, you fix it calmly on the empty test runway rather than mid-flight with passengers aboard."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Isolated Runways",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Shared vs. Walled",
+        "bad_tag": "SHARED DB",
+        "bad_text": "1 DB Saves $30",
+        "bad_meta": "WIPE + BREACH",
+        "good_tag": "3 WALLS",
+        "good_text": "Separate DBs · Fake Data",
+        "good_meta": "FEARLESS TESTS",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "checking cloud cost so builders do not overpay for Staging",
+          "trigger_word": "sleeping",
+          "pause_after_ms": 400,
+          "text": "And remember our FinOps trick: Staging does NOT need an expensive giant server! Run Staging on a tiny scale-to-zero or auto-sleeping cloud tier costing fifteen to thirty dollars a month. Cheap insurance against wiping Production!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming parity of software versions without paying for Prod scale",
+          "trigger_word": "cheap",
+          "pause_after_ms": 750,
+          "text": "Same Postgres version, same code, tiny cheap compute, zero shared pipes. That is clean Staging done right."
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding one quick reminder about SSO callback URLs across environments",
+          "trigger_word": "callback",
+          "pause_after_ms": 750,
+          "text": "Register separate Okta OIDC apps for Staging and Production too! Keeping separate client IDs and callback URLs guarantees a Staging login cookie can NEVER accidentally replay against your live Production server."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Never Let A Test Pipe Touch Live Passengers",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Wall Off All Three",
+        "stamp": "3 SEPARATE DBS",
+        "sub": "SYNTHETIC SEEDS · AMBER BAR",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Two crisply",
+          "trigger_word": "three",
+          "pause_after_ms": 400,
+          "text": "Three separate databases, three separate storage buckets, synthetic seeds in Staging, and a bright amber Staging banner."
+        },
+        {
+          "speaker": "Clara",
+          "style": "bridging straight to Episode Three on Environment Variables",
+          "trigger_word": "exact",
+          "pause_after_ms": 750,
+          "text": "Now if the EXACT same code deploys cleanly onto Dev, Staging. And Production without editing a single code file, how does it know which database and API key to use? Next in Episode Three: Environment Variables!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "series_id": "s06",
+  "series_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps",
+  "ep_num": "09",
+  "slug": "one_click_rollbacks_and_db_compatibility",
+  "format": "core_course",
+  "phase": "Phase 2 · Fearless Releases, Monitoring & Recovery",
+  "title": "One-Click Rollbacks & Database Compatibility Rules",
+  "youtube_title": "S06 Ep 09: One-Click Rollbacks & Zero-Downtime Expand-and-Contract Migrations Explained",
+  "mental_model": "The Pilot's Go-Around Maneuver On Approach",
+  "accent": "brick",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A broken deploy crashes checkout, so Ops clicks Rollback to yesterday's container image; the rollback crashes too because the new release already ran DROP COLUMN on a column yesterday's code still reads.",
+  "tags": [
+    "one click rollback production",
+    "expand and contract database migration",
+    "zero downtime Postgres migrations",
+    "immutable container image tags",
+    "rollback failed database column drop",
+    "non technical builders Cloud Ops",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S06 · EP 09",
+    "phase_tag": "CLOUD OPS & FINOPS",
+    "headline": "Roll Back In 60s",
+    "graphic_kicker": "THE GO-AROUND RULE",
+    "graphic_big": "NO DROP",
+    "graphic_sub": "KEEP OLD CODE COMPATIBLE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "AI coding agents bundle destructive ALTER TABLE DROP COLUMN or RENAME COLUMN migrations directly inside feature deploys, making one-click application rollbacks impossible during an outage.",
+    "production_fix": "Deploy immutable tagged container images so rolling back takes 60 seconds, AND enforce backward-compatible Expand-and-Contract database migrations (never dropping or renaming a live column in the same deploy that removes its readers).",
+    "prompt_to_probe_ai": "Audit our upcoming deployment and SQL migrations for instant rollback safety: verify container builds use immutable commit SHA tags, verify zero DROP COLUMN, RENAME COLUMN, or NOT NULL locks run alongside new app code, and split any breaking column change into three safe Expand-Migrate-Contract deploys.",
+    "arb_infosec_question": "If this Friday's deployment introduces a bug ten minutes after launch, how many seconds does rolling back take, and will yesterday's app version still run cleanly against today's database schema?",
+    "agent_rule": "Keep every production release safely rollback-ready in under 60 seconds: deploy immutable image tags and enforce Expand-and-Contract backward-compatible SQL migrations so previous app versions never crash on today's schema."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Rollback That Crashed Too Because Someone Dropped A Column",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Broken Go-Around",
+        "stat": "2x Crash",
+        "stat_label": "Rollback Failed After DROP COLUMN Ran",
+        "sub": "SCHEMA BROKE OLD CODE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "painting a classic scary incident where the safety net itself snapped",
+          "trigger_word": "modern",
+          "pause_after_ms": 400,
+          "text": "Every modern cloud platform boasts a shiny 'One-Click Rollback' button! So when our Version 2.4 deploy started throwing HTTP 500s on checkout, Ops calmly clicked Rollback to Version 2.3. Instead of healing, Version 2.3 crashed HARDER! Why? Because Version 2.4's migration had ALREADY renamed a Postgres column that Version 2.3 still expected to read!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp, applying the Pilot's Go-Around Maneuver mental model",
+          "trigger_word": "around",
+          "pause_after_ms": 750,
+          "text": "In commercial aviation, pilots rehearse the Go-Around Maneuver constantly. If anything feels off ten feet above the runway, push full throttle and climb safely back into clean air! <short pause> In Cloud Ops, a sixty-second rollback ONLY works if TWO rules hold: immutable tagged builds AND backward-compatible database schemas."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Rule 1: Immutable Build Artifacts (Never Overwrite ':latest')",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Tag Every Build",
+        "left_tag": "TAG :LATEST",
+        "left_text": "Overwritten · Must Rebuild",
+        "wall_text": "SLOW",
+        "right_tag": "GIT SHA TAG",
+        "right_text": "app:9f2a4c · Instant Flip",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining why immutable container tags turn 20-minute panic into a 30-second click",
+          "trigger_word": "docker",
+          "pause_after_ms": 750,
+          "text": "Rule one: tag every Docker container image with its exact Git commit SHA like app:9f2a4c, NEVER overwriting a single floating label called latest! When an outage hits, you do NOT wait twelve minutes for CI to rebuild code while users rage. You simply point Cloud Run or ECS right back at yesterday's already-built verified container app:7b1e0a and traffic restores in thirty seconds flat!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "loving how fast immutable traffic shifting feels during an incident",
+          "trigger_word": "traffic",
+          "pause_after_ms": 400,
+          "text": "Even better: on Cloud Run and modern PaaS, the old container revision literally sits warm in history! Shifting one hundred percent of traffic back to Revision 41 takes literally ONE button click and zero rebuild risk!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Rule 2: Expand-And-Contract Migrations (Zero-Downtime Schema Changes)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Expand Then Contract",
+        "nodes": [
+          "1. Add New Col",
+          "2. Dual Write",
+          "3. Switch Reads",
+          "4. Drop Later"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how we safely rename or replace a Postgres column without breaking rollbacks",
+          "trigger_word": "rename",
+          "pause_after_ms": 400,
+          "text": "Now solve the database puzzle! Suppose we truly need to rename a legacy column from cust_amt to amount_cents. How do we make sure Version 2.3 can STILL run cleanly if Version 2.4 rolls back?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "walking smoothly through the famous Expand-and-Contract dance",
+          "trigger_word": "expand",
+          "pause_after_ms": 1100,
+          "text": "Use the Expand-and-Contract pattern across separate tiny deploys! Deploy one, EXPAND: add the brand-new nullable column amount_cents alongside cust_amt without touching or removing cust_amt! Version 2.3 keeps humming happily because cust_amt still exists. <short pause> Deploy two: write to BOTH columns, backfill historical rows safely in batches, and switch reads to amount_cents. Deploy three, CONTRACT, days later AFTER Version 2.4 is 100% stable: drop the unused old column cust_amt cleanly!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Go-Around Ready Releases",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Trapped vs. Reversible",
+        "bad_tag": "DESTRUCTIVE DEPLOY",
+        "bad_text": "DROP + Code Together",
+        "bad_meta": "ROLLBACK CRASHES",
+        "good_tag": "EXPAND-CONTRACT",
+        "good_text": "Additive Only · SHA Tag",
+        "good_meta": "30-SEC GO-AROUND",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "pointing out how non-coders can spot a dangerous migration PR in ten seconds",
+          "trigger_word": "scan",
+          "pause_after_ms": 400,
+          "text": "Remember our Series Ten PR inspection trick! Whenever your AI agent opens a Pull Request touching your migrations folder, scan for three red-flag SQL words. DROP COLUMN, RENAME COLUMN, or ADD COLUMN NOT NULL without a default! If you spot any of them bundled with feature code, ask the agent to split it into Expand first!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming one golden operational drill: rehearse rollback on Staging",
+          "trigger_word": "practice",
+          "pause_after_ms": 750,
+          "text": "And practice your sixty-second rollback button ONCE on Staging before launch day! The middle of your very first live outage is a terrible time to discover where the Rollback menu hides."
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding one vital tip on checking rollback behavior for background queues too",
+          "trigger_word": "check",
+          "pause_after_ms": 400,
+          "text": "Check your async background job payloads during Expand-and-Contract too! Never remove a required JSON field from queued jobs while old worker containers might still be draining yesterday's queue. Add new optional fields first, then clean up days later."
+        },
+        {
+          "speaker": "Clara",
+          "style": "praising that veteran production systems insight",
+          "trigger_word": "catching",
+          "pause_after_ms": 750,
+          "text": "Catching backward compatibility on BOTH Postgres columns AND queued JSON payloads is the mark of a seasoned production architect. Rollbacks stay clean even during heavy midnight queue traffic!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming rollback ownership in team runbooks",
+          "trigger_word": "document",
+          "pause_after_ms": 400,
+          "text": "Document the exact two-step rollback command right at the top of RUNBOOK.md so any teammate on call executes a calm thirty-second go-around without searching wiki pages!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Always Keep The Go-Around Runway Open",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Never Burn Bridges",
+        "stamp": "30S ROLLBACK",
+        "sub": "SHA TAGS · EXPAND-CONTRACT",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Nine cleanly",
+          "trigger_word": "bridge",
+          "pause_after_ms": 400,
+          "text": "Never burn your bridge behind a deploy! Tag container images by Git SHA, keep every migration additive during feature launches, and drop obsolete columns days later."
+        },
+        {
+          "speaker": "Clara",
+          "style": "bridging directly to Episode Ten on Uptime Monitoring and Alert Fatigue",
+          "trigger_word": "thirty",
+          "pause_after_ms": 750,
+          "text": "You now know how to roll back in thirty seconds. How do you find out an engine is smoking BEFORE your VP calls you on Slack? Next in Episode Ten: Uptime Monitoring, Health Checks, and Alert Fatigue!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "series_id": "s05",
+  "series_title": "Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue",
+  "ep_num": "13",
+  "slug": "sftp_drops_sharepoint_and_legacy_bridges",
+  "format": "core_course",
+  "phase": "Phase 3 · Legacy Bridges, iPaaS & Governance",
+  "title": "SFTP Drops, SharePoint & Legacy Enterprise File Bridges",
+  "youtube_title": "S05 Ep 13: SFTP File Drops & SharePoint Bridges (Safe Atomic Renames, Checksums & PGP)",
+  "mental_model": "The Locked Night-Drop Safe With Sealed Envelopes",
+  "accent": "teal",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A payroll bank integration polls an SFTP folder every five minutes and reads a half-written CSV while the bank is still uploading it, processing only 110 of 600 employee payroll lines cleanly.",
+  "tags": [
+    "SFTP integration best practices",
+    "atomic rename temp file SFTP",
+    "SharePoint Graph API integration",
+    "PGP encryption bank file drops",
+    "legacy enterprise file bridge",
+    "non technical builders integrations",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S05 · EP 13",
+    "phase_tag": "ENTERPRISE INTEGRATIONS",
+    "headline": "Master SFTP Drops",
+    "graphic_kicker": "LEGACY FILE BRIDGES",
+    "graphic_big": ".TMP -> .CSV",
+    "graphic_sub": "NEVER READ HALF FILES"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders write naive SFTP polling scripts that read any .csv file immediately (grabbing half-uploaded files), overwrite files in place, skip SSH key authentication, and leave processed files sitting forever to be re-imported tomorrow.",
+    "production_fix": "Harden every SFTP and SharePoint file bridge with five rules: SSH keys plus PGP payload encryption for banks/payroll, atomic .tmp-to-.csv rename or .done marker files so half-written files are never read, SHA-256 file hash deduplication, explicit /incoming /processed /failed folder lifecycle, and Graph API delta queries for SharePoint.",
+    "prompt_to_probe_ai": "Audit our SFTP or SharePoint file bridge: enforce SSH key auth (zero passwords), ensure producers upload to .tmp and atomically rename to .csv (or write a .done manifest with row count and SHA-256 checksum), record processed file hashes in Postgres for idempotency, and move finished files to /processed or /failed archive directories.",
+    "arb_infosec_question": "What stops your SFTP worker from reading a payroll CSV halfway through an upload, or accidentally importing yesterday's file a second time?",
+    "agent_rule": "Never read raw SFTP drops without atomic .tmp-to-.csv renames (or .done checksum manifests), SSH key authentication, SHA-256 file deduplication in Postgres, and explicit /incoming, /processed, and /failed folder isolation."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Half-Uploaded Bank CSV That Paid Only 110 Of 600 Employees",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Half-Written File",
+        "stat": "110 / 600",
+        "stat_label": "Rows Read Mid-Upload From SFTP",
+        "sub": "NO ATOMIC RENAME USED",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "opening Phase Three by confronting the unglamorous reality of real enterprises",
+          "trigger_word": "banking",
+          "pause_after_ms": 400,
+          "text": "Welcome to Phase Three of Enterprise Integrations! Tech blogs pretend every system on earth has shiny modern REST webhooks. Then you walk into a real Fortune 500 payroll, logistics. Or banking project and the vendor says: 'We drop a flat CSV file into an SFTP server every Tuesday at three AM.'"
+        },
+        {
+          "speaker": "Clara",
+          "style": "sharing the classic half-file failure vividly",
+          "trigger_word": "sharepoint",
+          "pause_after_ms": 750,
+          "text": "SFTP and SharePoint still move trillions of dollars worldwide! Here is the number-one trap that burns builders: the bank begins uploading a massive six-hundred-row file at three-oh-zero, taking forty seconds. At three-oh-zero-fifteen, your cron job peeks into slash incoming, sees the CSV already sitting there, reads the first one hundred ten rows. And silently misses the other four hundred ninety!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Atomic Rename Pattern (.tmp -> .csv) & Done Manifests",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Safe Night-Drop Safe",
+        "nodes": [
+          "Write .tmp",
+          "Rename .csv",
+          "Check SHA-256",
+          "Move /done"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how banks and seasoned engineers stop half-read files completely",
+          "trigger_word": "locked",
+          "pause_after_ms": 400,
+          "text": "How does our Locked Night-Drop Safe prevent a reader from EVER opening a half-written envelope?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the two battle-tested atomic file handoff patterns",
+          "trigger_word": "rename",
+          "pause_after_ms": 1100,
+          "text": "Pattern one: Atomic Rename! The sender uploads all bytes into payroll_2026_04.csv.tmp. Your reader strictly ignores every dot-tmp file. Only when the final byte lands safely on disk does the sender rename the file to payroll_2026_04.csv, an instant atomic filesystem operation! <short pause> Pattern two, when a legacy vendor cannot rename. Require a tiny companion dot-done manifest file uploaded AFTER the CSV carrying exact row count and SHA-256 checksum."
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking character encoding headaches on bank CSV drops",
+          "trigger_word": "encoding",
+          "pause_after_ms": 400,
+          "text": "One classic legacy bank trap: UTF-8 versus Windows-1252 encoding and hidden BOM markers! Validate encoding, column headers, and exact row counts inside a dry-run staging table BEFORE importing a single payroll line into Postgres. And fire an immediate Ops alert if a Tuesday drop is missing by four AM!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding a dead-man's switch alert for missing scheduled files",
+          "trigger_word": "missing",
+          "pause_after_ms": 750,
+          "text": "That missing-file dead-man's switch is pure gold! When a bank forgets to upload Tuesday's file, normal error monitors stay green because zero crashes happened. Alerting 'Expected file not found by 4 AM' catches silent delays immediately."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "SSH Keys, PGP Encryption & Folder Lifecycle Isolation",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four SFTP Locks",
+        "rungs": [
+          "SSH Keys (Never Passwords)",
+          "PGP Payload Encryption",
+          "SHA-256 File Hash Dedup",
+          "/incoming /done /failed"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "checking security and idempotency on SFTP drops",
+          "trigger_word": "stops",
+          "pause_after_ms": 400,
+          "text": "What stops our job from accidentally re-importing Tuesday's payroll file again on Wednesday morning. And how do we keep sensitive bank files encrypted inside the drop box?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "spelling out the exact four-lock production checklist",
+          "trigger_word": "checksum",
+          "pause_after_ms": 750,
+          "text": "First, authenticate SFTP strictly with SSH key pairs and IP allowlists, never plain passwords. Second, for payroll or banking data, encrypt the file contents with PGP so even someone who compromises the SFTP disk sees unreadable ciphertext. Third, compute the file's SHA-256 checksum and save it in a Postgres processed_files UNIQUE table so the exact same file can NEVER double-import. Fourth, move processed files out of slash incoming into slash processed or slash failed."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Bridging Corporate SharePoint & Google Drive Without Fragile Scraping",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "SharePoint Cleanly",
+        "bad_tag": "FULL CRAWL",
+        "bad_text": "5,000 Files Daily",
+        "bad_meta": "THROTTLED",
+        "good_tag": "DELTA API",
+        "good_text": "Changed Files Only",
+        "good_meta": "FAST + SAFE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "bridging SFTP to the other file hub inside every company: SharePoint and Google Drive",
+          "trigger_word": "sharepoint",
+          "pause_after_ms": 400,
+          "text": "What about SharePoint and Google Drive, where half of corporate Ops spreadsheets and handbooks actually live? AI scripts love crawling every folder from scratch every hour!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the clean official API pattern for document hubs",
+          "trigger_word": "delta",
+          "pause_after_ms": 750,
+          "text": "Use Microsoft Graph's official Delta Query API or Google Drive's Changes API paired with a scoped service principal restricted strictly to ONE explicit folder ID! You save a delta token after each run and pull ONLY files added, edited, or deleted since yesterday."
+        },
+        {
+          "speaker": "Clara",
+          "style": "reinforcing strict least-privilege SharePoint site access",
+          "trigger_word": "sites",
+          "pause_after_ms": 750,
+          "text": "With Microsoft Graph Sites.Selected permissions, IT grants your app access strictly to ONE named SharePoint folder instead of the entire company tenant. InfoSec signs off ten times faster when you ask for Sites.Selected upfront!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Treat File Bridges Like First-Class APIs",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Respect Legacy Files",
+        "stamp": "TMP + HASH",
+        "sub": "ATOMIC RENAME · PGP · DEDUP",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Episode Thirteen crisply",
+          "trigger_word": "clean",
+          "pause_after_ms": 400,
+          "text": "Never look down on SFTP or SharePoint bridges! Add dot-tmp atomic renames, SHA-256 deduplication, and clean incoming/processed/failed folders, and legacy file drops run reliably for a decade."
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Episode Fourteen on the huge iPaaS vs. Custom Code decision",
+          "trigger_word": "workato",
+          "pause_after_ms": 750,
+          "text": "Now comes the biggest architectural fork in enterprise integrations: when should you wire two systems in Workato, Zapier, or n8n versus writing custom code? That is Episode Fourteen!"
+        }
+      ]
+    }
+  ]
+}

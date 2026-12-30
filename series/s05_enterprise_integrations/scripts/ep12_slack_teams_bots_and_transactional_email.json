@@ -1,0 +1,210 @@
+{
+  "series_id": "s05",
+  "series_title": "Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue",
+  "ep_num": "12",
+  "slug": "slack_teams_bots_and_transactional_email",
+  "format": "core_course",
+  "phase": "Phase 2 · Reliability, Webhooks & Core Systems",
+  "title": "Slack/Teams Bots & Transactional Email (SPF/DKIM Without Spam)",
+  "youtube_title": "S05 Ep 12: Slack & Teams Bots + Transactional Email (SPF, DKIM, DMARC & Anti-Spam)",
+  "mental_model": "The Quiet Executive Assistant With Verified Letterhead",
+  "accent": "ochre",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A new internal approval app sends 900 noisy alerts into #general Slack in ten minutes during a CSV import and emails vendor invites from a personal Gmail SMTP relay that lands straight in every supplier's spam folder.",
+  "tags": [
+    "Slack bot rate limit best practices",
+    "SPF DKIM DMARC plain english",
+    "transactional email deliverability",
+    "Slack Block Kit approval buttons",
+    "avoiding Slack channel spam",
+    "non technical builders notifications",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S05 · EP 12",
+    "phase_tag": "ENTERPRISE INTEGRATIONS",
+    "headline": "Send Trusted Alerts",
+    "graphic_kicker": "SLACK · TEAMS · EMAIL",
+    "graphic_big": "SPF + DKIM",
+    "graphic_sub": "DIGESTS BEAT CHANNEL SPAM"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders fire one noisy Slack message per database row inside import loops (hitting Slack's 1 msg/sec cap and annoying staff), and send emails through personal Gmail SMTP or unverified domains that fail SPF/DKIM.",
+    "production_fix": "Route transactional emails strictly through a dedicated corporate subdomain (e.g., notify.company.com) with verified SPF, DKIM, and DMARC records on an approved relay (Postmark/SES/SendGrid), and design Slack/Teams bots with batched digests, strict 1 msg/sec throttling, and signed interactive button callbacks.",
+    "prompt_to_probe_ai": "Review all Slack, Teams, and email notifications in our app: confirm bulk imports emit one summary digest instead of per-row channel spam, confirm Slack interactive callbacks verify Slack signing secrets and return 200 within 3 seconds, and verify transactional emails send from a dedicated subdomain configured with SPF, DKIM, and DMARC.",
+    "arb_infosec_question": "If an employee uploads 500 records at once, does your app spam Slack or get our primary company email domain blacklisted?",
+    "agent_rule": "Never fire unbounded per-row Slack/Teams alerts or send app emails from personal accounts or the root corporate domain; use verified SPF/DKIM/DMARC subdomains, rate-limited digests, and signature-verified interactive bot callbacks."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "900 Slack Pings In Ten Minutes & Emails Trapped In Junk Folders",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Muted In One Day",
+        "stat": "900 Pings",
+        "stat_label": "Bulk Import Floods #finance-ops Slack",
+        "sub": "PLUS EMAILS LAND IN SPAM",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "laughing wryly at two super common internal-tool launch embarrassments",
+          "trigger_word": "mutes",
+          "pause_after_ms": 400,
+          "text": "Nothing kills adoption of a great internal app faster than notification chaos! Two real launch disasters happen constantly. Disaster one: someone uploads a nine-hundred-row CSV, and your app fires nine hundred individual Slack messages into #finance-ops! Everyone mutes the channel in five minutes flat."
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding Disaster two on unverified corporate emails",
+          "trigger_word": "junk",
+          "pause_after_ms": 750,
+          "text": "Disaster two: your vendor portal sends onboarding invites using a quick SMTP script pointed at an unverified sender address or your main company domain. Corporate spam filters reject it, every supplier's invite vanishes into Junk. And worse, IT panics because bad bounce rates can hurt email deliverability for the entire sales team!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "SPF, DKIM & DMARC In 60 Seconds (Verified Corporate Letterhead)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Three Email Seals",
+        "rungs": [
+          "Dedicated Subdomain (notify.)",
+          "SPF: Approved Sender IPs",
+          "DKIM: Cryptographic Stamp",
+          "DMARC: Reject Spoofed Mail"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking Clara to decode the three dreaded DNS acronyms IT always asks for",
+          "trigger_word": "acronyms",
+          "pause_after_ms": 400,
+          "text": "Whenever I ask IT to approve sending emails from an app, they reply with three intimidating acronyms: SPF, DKIM, and DMARC. Decode all three in plain English right now!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving an unforgettable Verified Letterhead explanation",
+          "trigger_word": "letterhead",
+          "pause_after_ms": 1100,
+          "text": "First, ALWAYS send automated app emails from a dedicated subdomain like notify.company.com through an approved transactional provider like AWS SES, Postmark, or SendGrid, NEVER your root company.com domain. That isolates your app's sending reputation from executive email! <short pause> Next, IT adds three DNS records proving your letterhead is authentic. SPF is the public guest list of servers allowed to mail for you. DKIM adds a cryptographic wax stamp proving nobody tampered with the email in flight. DMARC tells Gmail and Outlook what to reject if either seal fails."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Slack & Teams Bots: Quiet Digests & 3-Second Signed Buttons",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Helpful Not Noisy",
+        "left_tag": "NOISY BOT",
+        "left_text": "1 Ping Per Row · 429 Hit",
+        "wall_text": "VS",
+        "right_tag": "EXEC ASSISTANT",
+        "right_text": "1 Digest · Signed Action",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "turning to Slack and Microsoft Teams bots where corporate approvals really fly",
+          "trigger_word": "button",
+          "pause_after_ms": 400,
+          "text": "Now flip to Slack and Teams! Managers LOVE clicking an Approve button directly inside a Slack DM instead of logging into another dashboard. What three engineering rules keep Slack and Teams bots rock-solid?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "laying out the three exact Slack/Teams production rules",
+          "trigger_word": "three",
+          "pause_after_ms": 750,
+          "text": "Rule one: respect Slack's strict one-message-per-second-per-channel limit and NEVER ping per row during bulk imports. Collapse bulk events into ONE tidy summary card like '42 expenses imported · 3 need review'. Rule two: verify Slack's signing secret on every interactive button click so nobody can spoof an approval POST! Rule three: Slack cancels any button click that waits longer than three seconds, so ACK fast and run heavy ERP writes on your background queue."
+        },
+        {
+          "speaker": "Sam",
+          "style": "calling out idempotency on interactive Slack Approve buttons",
+          "trigger_word": "clicked",
+          "pause_after_ms": 400,
+          "text": "One extra Slack detail: immediately replace that Approve button with a disabled green line reading 'Approved by Sam at 2:14 PM' once clicked! Otherwise two managers click the exact same Slack card and trigger confusion. And back it with your Postgres idempotency guard too!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming clean UX plus server authority",
+          "trigger_word": "verified",
+          "pause_after_ms": 750,
+          "text": "And always map the Slack user ID back to their verified corporate Okta user record on the backend before approving. Never trust an unverified Slack display name!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Never Leak Secrets Or PII Into Public Slack Channels",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Safe Alert Content",
+        "bad_tag": "RAW IN SLACK",
+        "bad_text": "SSN · Bank · Notes",
+        "bad_meta": "CHAT LEAK",
+        "good_tag": "LINK ONLY",
+        "good_text": "Claim #402 · Open",
+        "good_meta": "SSO CHECKED",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "highlighting a massive privacy trap builders overlook in email and Slack templates",
+          "trigger_word": "privacy",
+          "pause_after_ms": 400,
+          "text": "Wait: here is a sneaky privacy rule from Series Three! Never paste sensitive PII, salary numbers, W-9 tax IDs, or medical leave reasons into the body of an email or Slack ping! Slack messages get archived forever and emails forward effortlessly."
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming the clean Link-Only alert pattern",
+          "trigger_word": "link",
+          "pause_after_ms": 750,
+          "text": "Send strictly a clean metadata pointer: 'New W-9 review ready for Vendor #812 · Open in Portal.' When the reviewer clicks the link, corporate SSO and RBAC verify their permission inside the locked app."
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking bounce and complaint tracking on transactional email domains",
+          "trigger_word": "bounce",
+          "pause_after_ms": 400,
+          "text": "And monitor hard bounce rates on your notify subdomain! If a broken import starts emailing five hundred invalid supplier addresses, pause sending automatically before Postmark or SES flags your domain reputation."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Be The Quiet Executive Assistant",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Signal Not Noise",
+        "stamp": "DIGEST + DKIM",
+        "sub": "SUBDOMAIN · SIGNED · NO PII",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Phase Two cleanly",
+          "trigger_word": "dedicated",
+          "pause_after_ms": 400,
+          "text": "Dedicated subdomain with SPF, DKIM, and DMARC for email; batched digests, signed three-second callbacks, and zero raw PII for Slack and Teams!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "opening Phase Three of Series Five next",
+          "trigger_word": "sftp",
+          "pause_after_ms": 750,
+          "text": "That wraps Phase Two of Enterprise Integrations! Next in Phase Three, Episode Thirteen: surviving the legacy file bridges that still run global corporations, SFTP drops and SharePoint!"
+        }
+      ]
+    }
+  ]
+}

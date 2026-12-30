@@ -1,0 +1,198 @@
+{
+  "series_id": "s06",
+  "series_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps",
+  "ep_num": "17",
+  "slug": "blameless_incident_postmortems",
+  "format": "core_course",
+  "phase": "Phase 3 · FinOps, Ownership & Go-Live Runbooks",
+  "title": "Blameless Incident Postmortems for Internal App Owners",
+  "youtube_title": "S06 Ep 17: Blameless Incident Postmortems Explained (Turn Outages Into Executive Trust)",
+  "mental_model": "The NTSB Aviation Safety Investigation (Fix Systems, Not Pilots)",
+  "accent": "teal",
+  "estimated_duration_sec": 310,
+  "corporate_hook": "After a 45-minute payroll portal outage, leadership publicly blames the junior ops builder who clicked Deploy; people start hiding bugs instead of fixing them, and the exact same missing migration check causes a second outage six weeks later.",
+  "tags": [
+    "blameless postmortem explained",
+    "incident response communication Slack",
+    "five whys root cause systems",
+    "turning outages into trust",
+    "postmortem template for app owners",
+    "non technical builders Cloud Ops",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S06 · EP 17",
+    "phase_tag": "CLOUD OPS & FINOPS",
+    "headline": "Fix Systems Not People",
+    "graphic_kicker": "NTSB SAFETY CULTURE",
+    "graphic_big": "1-PAGE",
+    "graphic_sub": "TIMELINE · ROOT · GUARD"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "When an internal app breaks, owners either go silent on Slack hoping nobody notices OR write vague blame-heavy summaries ending in 'be more careful next time' instead of adding automated guardrails.",
+    "production_fix": "Handle every significant outage with two habits: calm, timestamped stakeholder updates every 30 minutes during recovery, followed within 48 hours by a 1-page Blameless Postmortem documenting exact timeline, user impact, systemic root cause, and 2-3 permanent automated guardrails (CI check, alert, or lock) with named owners.",
+    "prompt_to_probe_ai": "Draft a concise 1-page Blameless Incident Postmortem template for our app covering: (1) plain-English user impact and exact duration, (2) minute-by-minute timeline from alert to rollback/recovery, (3) systemic root cause (what guardrail was missing, never blaming one human), and (4) 3 concrete engineering/CI action items with owners and due dates.",
+    "arb_infosec_question": "When your app has a real production incident, how do you communicate with affected business users and ensure the exact same failure class cannot repeat?",
+    "agent_rule": "Respond to production outages with transparent 30-minute stakeholder updates and publish a 1-page Blameless Postmortem within 48 hours converting human errors into permanent automated guardrails (CI tests, constraints, or alerts)."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why 'Be More Careful Next Time' Guarantees The Exact Same Outage Twice",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blame Hides Bugs",
+        "stat": "2x Repeat",
+        "stat_label": "Same Outage Strikes Again After Blame",
+        "sub": "CHANGE THE SYSTEM, NOT HUMANS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "painting a classic corporate post-outage meeting gone completely wrong",
+          "trigger_word": "picture",
+          "pause_after_ms": 400,
+          "text": "Picture the tense Monday meeting after a forty-five-minute expense portal outage! A VP looks around the room and asks: 'WHO pushed that broken migration on Friday?' Everyone shrinks in their chair, one junior analyst apologizes and promises 'I will double-check my SQL more carefully next time!' Six weeks later, a DIFFERENT analyst makes the exact same mistake!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, authoritative, unveiling the NTSB Aviation Safety Investigation model",
+          "trigger_word": "ntsb",
+          "pause_after_ms": 750,
+          "text": "Commercial aviation became the safest industry in human history by adopting ONE radical rule through the NTSB: Blameless Postmortems! <short pause> Whenever a human can press ONE wrong button and take down a plane or a corporate database, the bug is NOT the human. The bug is the missing physical safety guard over that button!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "During The Fire: Calm 30-Minute Updates Beat Silent Panic",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "During An Outage",
+        "nodes": [
+          "1. Acknowledge Fast",
+          "2. Roll Back First",
+          "3. Update Every 30m",
+          "4. Confirm Green"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "walking through how a non-technical app owner shines DURING a live outage",
+          "trigger_word": "update",
+          "pause_after_ms": 400,
+          "text": "Before we write any postmortem, what should an internal app owner actually DO during the live incident? Notice our two golden rules! Rule one: restore service FIRST by rolling back or flipping a kill switch; save deep forensics for AFTER users are back online! Rule two: post ONE calm, plain-English update in #app-status every thirty minutes!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the exact three-line outage update executives deeply respect",
+          "trigger_word": "template",
+          "pause_after_ms": 750,
+          "text": "Copy this exact three-line Slack update template: '2:15 PM: Expense approvals are returning errors for European staff. We have identified the recent deploy and initiated a rollback now. Next update by 2:45 PM.' Clear, calm, zero jargon, zero hiding! Executives forgive short outages fast; what destroys trust is radio silence."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 1-Page Blameless Postmortem Within 48 Hours",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "One-Page Postmortem",
+        "slip_title": "4 SECTIONS",
+        "lines": [
+          "1. Impact & Duration",
+          "2. Exact Timeline",
+          "3. Missing Guardrail",
+          "4. 3 Automated Fixes"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking cleanly through all four parts of a crisp 1-page postmortem",
+          "trigger_word": "forty",
+          "pause_after_ms": 1100,
+          "text": "Within forty-eight hours while facts stay fresh, publish a crisp one-page Blameless Postmortem! Section one: honest user impact and exact duration, like '42 minutes, 19 blocked approvals, zero lost money'. Section two: objective minute-by-minute timeline from first alert to green recovery. <short pause> Section three: systemic root cause asking WHY our system allowed that failure! Section four: strictly two or three concrete AUTOMATED guardrails with owners and due dates!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "contrasting useless action items against real mechanical fixes",
+          "trigger_word": "mechanical",
+          "pause_after_ms": 400,
+          "text": "Watch the sharp test for Section four! BANNED action item: 'Remind team to be careful with SQL.' APPROVED mechanical action items. 'Add CI migration linter rejecting DROP COLUMN automatically' and 'Add synthetic 60-second probe on slash readyz so we catch outages in one minute instead of twenty!'"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "How Sharing Postmortems Openly Multiplies Executive Credibility",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Blame vs. Safety",
+        "bad_tag": "BLAME",
+        "bad_text": "Point Fingers",
+        "bad_meta": "REPEATS AGAIN",
+        "good_tag": "SYSTEM FIX",
+        "good_text": "Add CI Guardrail",
+        "good_meta": "KILLED FOREVER",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "noting the surprising psychological payoff of transparent postmortems",
+          "trigger_word": "trusts",
+          "pause_after_ms": 400,
+          "text": "Here is something amazing I have seen happen every single time! When a non-technical app owner handles an outage calmly, shares transparent thirty-minute updates. And sends a crisp one-page postmortem showing the new CI check that killed the bug permanently, leadership actually trusts the team MORE than before the outage!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming this is exactly how world-class engineering orgs grow stronger after every bump",
+          "trigger_word": "outage",
+          "pause_after_ms": 750,
+          "text": "Every outage costs real pain; turning that pain into one permanent automated guardrail means you never pay the same tuition twice."
+        },
+        {
+          "speaker": "Sam",
+          "style": "reminding teams to track postmortem action items to completion",
+          "trigger_word": "tickets",
+          "pause_after_ms": 400,
+          "text": "And give those two or three mechanical action items real tracked Jira or GitHub tickets due inside two weeks! A beautiful postmortem whose action items gather dust in Notion never stops the next outage. Reviewing open postmortem fixes every Monday takes three minutes and actually hardens your system permanently!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Fix The Guardrail, Never Scapegoat The Human",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Learn Out Loud",
+        "stamp": "BLAMELESS",
+        "sub": "ROLL BACK · UPDATE · AUTOMATE",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Seventeen cleanly",
+          "trigger_word": "guardrail",
+          "pause_after_ms": 400,
+          "text": "Roll back fast, post calm thirty-minute updates, publish a one-page blameless postmortem inside forty-eight hours, and replace 'be careful' with one permanent automated guardrail! Share that short write-up openly with Engineering and leadership so every team benefits from the lesson!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing the Series Six Capstone finale",
+          "trigger_word": "runbook",
+          "pause_after_ms": 750,
+          "text": "Now let us put ALL eighteen Cloud Ops, Git, CI/CD, and FinOps controls into ONE clean pre-launch flight bag! Next up, our Series Six Capstone, Episode Eighteen: The Go-Live Runbook Every Non-Technical Owner Needs!"
+        }
+      ]
+    }
+  ]
+}

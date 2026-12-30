@@ -1,0 +1,216 @@
+{
+  "series_id": "s05",
+  "series_title": "Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue",
+  "ep_num": "18",
+  "slug": "enterprise_integration_contract_checklist",
+  "format": "core_course",
+  "phase": "Phase 3 · Legacy Bridges, iPaaS & Governance",
+  "title": "The Enterprise Integration Contract Checklist (S05 Capstone)",
+  "youtube_title": "S05 Ep 18: The 1-Page Enterprise Integration Contract Checklist (Pass Every ARB Review)",
+  "mental_model": "The Signed Bilateral Customs Treaty",
+  "accent": "moss",
+  "estimated_duration_sec": 315,
+  "corporate_hook": "Two corporate teams connect their apps over casual Slack messages with zero written contract, causing months of finger-pointing whenever fields drift, rate limits fire, or month-end totals miss by $12,000.",
+  "tags": [
+    "enterprise integration checklist",
+    "API integration contract template",
+    "architecture review board integration",
+    "Salesforce NetSuite Workday glue",
+    "system integration AGENTS.md rules",
+    "non technical builders capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S05 · EP 18",
+    "phase_tag": "SERIES 05 CAPSTONE",
+    "headline": "Integration Checklist",
+    "graphic_kicker": "1-PAGE TREATY",
+    "graphic_big": "18 RULES",
+    "graphic_sub": "ZERO SILENT DRIFT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders connect two production corporate systems informally without signing off on field ownership, service accounts, rate limits, idempotency, DLQ replay, or daily reconciliation, creating unmaintainable glue that fails audits.",
+    "production_fix": "Commit a 1-page INTEGRATION_CONTRACT.md for every external system before writing code, locking down all four pillars: Identity & Auth, Transport & Pacing, Integrity & Recovery, and Ownership & Tie-Out.",
+    "prompt_to_probe_ai": "Generate a 1-page INTEGRATION_CONTRACT.md for our new external system bridge covering all 18 Series 05 rules across four pillars: (1) System-of-Record field map and API style/version, (2) scoped service account + Secrets Manager + sandbox interlocks, (3) rate limits, cursors, HMAC webhooks, Outbox + deterministic idempotency keys, and (4) DLQ alert/replay UI + daily reconciliation count + shared owner alias.",
+    "arb_infosec_question": "Show me your signed 1-page Integration Contract naming the System of Record per field, service account scopes, retry/DLQ recovery path, and daily reconciliation check.",
+    "agent_rule": "Before coding any external SaaS, CRM, or ERP integration, commit a 1-page INTEGRATION_CONTRACT.md locking down field ownership, scoped service account auth, pinned adapter schema, pacing/idempotency/outbox controls, DLQ replay, and daily reconciliation."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Congratulations: You Just Built An Armored Postal Network",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Series Five Complete",
+        "stat": "18 Rules",
+        "stat_label": "One Signed Treaty Stops Silent Drift",
+        "sub": "DROP INTO AGENTS.MD",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, celebratory opening for the Series Five Capstone",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Eighteen, the Capstone of Series Five: Enterprise Integrations! Across seventeen episodes, we walked through every corner of the Armored Postal Network: REST vs. Bulk APIs, service accounts, 429 jitter backoff, cursor tokens, HMAC webhooks, Outbox tables, Salesforce, NetSuite, SFTP, Workato, DLQ replay UIs, adapters, and safe simulators."
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic, turning 17 lessons into one dead-simple Monday habit",
+          "trigger_word": "treaty",
+          "pause_after_ms": 400,
+          "text": "Now let us pack ALL eighteen rules onto ONE single page every corporate builder can paste straight into Git before connecting two systems. The One-Page Integration Contract, our Signed Bilateral Customs Treaty!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Pillar 1 & Pillar 2: Ownership, Auth & Pacing Locked On Paper",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Pillars One & Two",
+        "left_tag": "1 · CONTRACT & AUTH",
+        "left_text": "Field Owner · Svc Acct · Pin",
+        "wall_text": "+",
+        "right_tag": "2 · TRANSPORT",
+        "right_text": "Bulk · Cursors · 429 Jitter",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp walkthrough of Pillars one and two in the 1-page treaty",
+          "trigger_word": "pillar",
+          "pause_after_ms": 750,
+          "text": "Pillar one is Scope, Ownership. And Auth: write down which system is System of Record for each field. Whether the bridge lives in approved iPaaS or Git-versioned code, the exact pinned API version behind your single-file Adapter. And the dedicated least-privilege service account stored in your Secrets Manager."
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking off Pillar two cleanly",
+          "trigger_word": "pacing",
+          "pause_after_ms": 400,
+          "text": "Pillar two is Transport and Pacing. Confirm Bulk APIs for anything over one thousand rows, cursor loops with a five-minute updated_at watermark overlap. Bounded outbound concurrency honoring Retry-After headers with jittered backoff. And zero personal employee tokens anywhere!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Pillar 3 & Pillar 4: Integrity, Recovery & Daily Proof",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Pillars Three & Four",
+        "left_tag": "3 · INTEGRITY",
+        "left_text": "HMAC · Outbox · Stub Key",
+        "wall_text": "+",
+        "right_tag": "4 · OPS & TIE-OUT",
+        "right_text": "DLQ UI · Daily Count · Alias",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "locking down Pillars three and four with clarity",
+          "trigger_word": "integrity",
+          "pause_after_ms": 1100,
+          "text": "Pillar three is Integrity: every inbound webhook checks raw-body HMAC, five-minute freshness, and Postgres UNIQUE event_id. Every critical outbound write uses a Postgres Transactional Outbox paired with a deterministic persisted idempotency key or vendor UPSERT. Every SFTP bridge uses dot-tmp atomic renames and SHA-256 hashes. <short pause> Pillar four is Operations and Tie-Out: DLQ depth alerts, an audited Replay UI, a daily count and exact-cents reconciliation check. And a shared team owner alias like revops-alerts@company.com!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting the final safety interlock from Episode Seventeen",
+          "trigger_word": "interlocks",
+          "pause_after_ms": 400,
+          "text": "Plus our three-layer testing proof: CI passes on offline chaos fixtures, Staging runs against real Sandboxes with live-key boot interlocks. And non-prod alerts sink safely into an internal mailbox!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Drop The 18-Rule Series 05 AGENTS.md Pack Into Your Repo",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Drop In AGENTS.md",
+        "slip_title": "S05 GUARDRAILS",
+        "lines": [
+          "18 Integration Rules",
+          "Blocks REST Loops",
+          "Enforces Outbox + HMAC",
+          "Daily Tie-Outs"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "pointing listeners directly to the drop-in AGENTS.md companion artifact",
+          "trigger_word": "pack",
+          "pause_after_ms": 400,
+          "text": "Remember: you do not need to memorize all eighteen rules! Grab our companion Series Five AGENTS.md Guardrails Pack from the repo. And drop it straight into your project root so your AI coding agent checks every single integration trap BEFORE writing a line of sync code!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming how dramatically this elevates corporate builders at review",
+          "trigger_word": "board",
+          "pause_after_ms": 750,
+          "text": "Walk into an Architecture Review Board holding a signed one-page Integration Contract backed by offline chaos tests and a daily tie-out bot. And Engineering stops worrying about shadow glue forever."
+        },
+        {
+          "speaker": "Sam",
+          "style": "sharing a rapid 5-minute audit routine for existing messy company integrations",
+          "trigger_word": "already",
+          "pause_after_ms": 400,
+          "text": "Already have three messy scripts running at work today? Do not rewrite all three overnight! Pick your highest-risk finance or CRM sync this Monday, run our eighteen-point checklist against it, move it off personal logins onto a scoped service account. And add a five-line daily Slack count tie-out first!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reinforcing incremental hardening over risky rewrites",
+          "trigger_word": "incremental",
+          "pause_after_ms": 750,
+          "text": "Small incremental wins beat giant rewrites every single time. One scoped service account and one daily tie-out cut ninety percent of silent operational risk in a single afternoon!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "closing out the full Series Five value clearly",
+          "trigger_word": "keep",
+          "pause_after_ms": 400,
+          "text": "Keep that signed one-page Integration Contract right inside your repo's docs folder next to SPEC.md! Whenever a new engineer or auditor joins the project six months later, they understand every external bridge in two minutes flat."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Series 05 Complete: Next Stop: Cloud Ops, CI/CD & FinOps",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Treaty Signed & Sealed",
+        "stamp": "S05 COMPLETE",
+        "sub": "18 RULES · ZERO SILENT DRIFT",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "celebrating completing Series Five cleanly",
+          "trigger_word": "armored",
+          "pause_after_ms": 400,
+          "text": "Eighteen episodes down! Your apps now talk safely across Salesforce, NetSuite, Workday, Slack, SFTP, and Workato on armored rails."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm farewell and smooth launch teaser for Series Six",
+          "trigger_word": "airport",
+          "pause_after_ms": 750,
+          "text": "Where do all these hardened apps actually launch, deploy, monitor, and control cloud bills without shocking Finance? Next up in Series Six: Commercial Airport Operations, covering Git, CI/CD, Cloud Ops, and FinOps. See you on the runway!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "reminding builders to share the 1-page contract with both teams before kickoff",
+          "trigger_word": "share",
+          "pause_after_ms": 400,
+          "text": "Share that one-page Integration Contract with both the sending team and the receiving admin before writing code. Five minutes of alignment on paper beats five weeks of debugging mystery midnight sync bugs!"
+        }
+      ]
+    }
+  ]
+}

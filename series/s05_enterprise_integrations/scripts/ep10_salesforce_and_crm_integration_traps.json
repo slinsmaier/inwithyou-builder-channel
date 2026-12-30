@@ -1,0 +1,203 @@
+{
+  "series_id": "s05",
+  "series_title": "Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue",
+  "ep_num": "10",
+  "slug": "salesforce_and_crm_integration_traps",
+  "format": "core_course",
+  "phase": "Phase 2 · Reliability, Webhooks & Core Systems",
+  "title": "Salesforce & CRM Traps: Governors, Custom Fields & Sandboxes",
+  "youtube_title": "S05 Ep 10: Salesforce & CRM Integration Traps (Custom Fields, Validation Rules & Sandboxes)",
+  "mental_model": "A Crowded City Hall Where Every Department Adds Signs",
+  "accent": "ochre",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A working Salesforce sync pushes straight into Production without testing in a Full Sandbox, hitting a hidden Sales Ops validation rule and firing an Apex Flow loop that emails 1,400 prospects twice.",
+  "tags": [
+    "Salesforce integration best practices",
+    "Salesforce validation rule API error",
+    "CRM custom fields __c mapping",
+    "Salesforce sandbox testing guide",
+    "prevent CRM sync infinite loops",
+    "non technical builders Salesforce",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S05 · EP 10",
+    "phase_tag": "ENTERPRISE INTEGRATIONS",
+    "headline": "Tame CRM Syncs",
+    "graphic_kicker": "SALESFORCE REALITY",
+    "graphic_big": "4 TRAPS",
+    "graphic_sub": "SANDBOX BEFORE PROD"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "AI agents generate Salesforce code using standard textbook field names, test directly against Production, and ignore bidirectional update loops that trigger hidden Flows, Apex triggers, and validation rules.",
+    "production_fix": "Inspect the company's live CRM object schema first (exact custom __c API names and active validation rules), develop and load-test strictly inside a Salesforce Sandbox, add an integration bypass/loop-breaker flag, and never hardcode CRM record IDs across environments.",
+    "prompt_to_probe_ai": "Before connecting our app to Salesforce or HubSpot: export our real Sandbox object metadata (including __c custom fields and required picklists), confirm zero hardcoded RecordType or User IDs across environments, build an echo-loop guard so our own updates do not re-trigger outbound syncs, and test every write against a Sandbox first.",
+    "arb_infosec_question": "If Sales Ops adds a new required field or Apex automation in Salesforce next month, how do we prevent infinite sync loops and catch broken writes in Sandbox first?",
+    "agent_rule": "Never integrate against Production CRM directly or hardcode environment-specific CRM IDs; map real Sandbox custom field metadata, add bidirectional echo-loop guards, and test every CRM write inside a Sandbox."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "How One Innocent Sync Triggered 1,400 Duplicate Customer Emails",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Hidden CRM Triggers",
+        "stat": "1,400",
+        "stat_label": "Duplicate Emails Fired By One Field Write",
+        "sub": "HIDDEN FLOW + ECHO LOOP",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "painting the chaotic reality of every enterprise Salesforce or HubSpot instance",
+          "trigger_word": "never",
+          "pause_after_ms": 400,
+          "text": "If you have never integrated with a ten-year-old corporate Salesforce or HubSpot org, brace yourself! Our AI agent generated super clean code updating the standard Account.BillingCity field. We pointed it straight at Production, ran it on fourteen hundred accounts. And five minutes later Marketing ran down the hall screaming because a hidden Salesforce Flow emailed all fourteen hundred prospects!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, introducing the Crowded City Hall physical mental model",
+          "trigger_word": "hall",
+          "pause_after_ms": 750,
+          "text": "Picture your company's CRM as a Crowded City Hall where Sales, Marketing, Billing. And Legal have nailed hundreds of hidden alarms, custom rooms, and automated tripwires onto the walls over ten years. Touching one innocent field can fire five automations you did not know existed!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Trap 1 & Trap 2: Custom __c Fields & Hardcoded Environment IDs",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Read Real Metadata",
+        "left_tag": "TEXTBOOK AI GUESS",
+        "left_text": "Account.Tier · Hard ID",
+        "wall_text": "FAIL",
+        "right_tag": "LIVE DESCRIBE",
+        "right_text": "Tier__c · Config Map",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "revealing the first two classic Salesforce/HubSpot traps",
+          "trigger_word": "custom",
+          "pause_after_ms": 750,
+          "text": "Trap one: AI coding tools only know Salesforce's vanilla textbook field names. In real companies, core data lives in custom fields ending in underscore underscore c. Like Enterprise_Tier__c, with strict restricted picklist values and twenty active Validation Rules!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "sharing Trap two that breaks deployments between Sandbox and Production every single time",
+          "trigger_word": "hardcoded",
+          "pause_after_ms": 400,
+          "text": "Trap two: hardcoded internal IDs! A builder copies a RecordType ID or Owner User ID out of Sandbox into code. The day you deploy to Production, Salesforce assigns a totally different eighteen-character ID and every single insert crashes with INVALID_CROSS_REFERENCE_KEY! Always look up IDs by stable DeveloperName or store them in environment config."
+        },
+        {
+          "speaker": "Clara",
+          "style": "warning about Salesforce Apex governor limits during bulk writes",
+          "trigger_word": "governor",
+          "pause_after_ms": 750,
+          "text": "Watch Salesforce's famous governor limits too! Updating two hundred Account rows in one API batch fires every company Apex trigger on all two hundred rows at once. If a legacy trigger hits CPU or SOQL limits, shrink your batch size from two hundred down to twenty-five rows so Sales Ops automations breathe cleanly!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Trap 3 & Trap 4: Validation Rules, Governors & Infinite Echo Loops",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Stop Ping-Pong Loops",
+        "nodes": [
+          "App Updates CRM",
+          "CRM Fires Hook",
+          "Check Actor ID",
+          "Ignore Self Echo"
+        ],
+        "highlight_index": 2,
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "describing the terrifying bidirectional infinite sync loop",
+          "trigger_word": "ping",
+          "pause_after_ms": 400,
+          "text": "Now explain Trap three: the bidirectional ping-pong loop! Suppose our internal app updates an Account in Salesforce. That triggers a Salesforce webhook back to our app saying 'Account updated!' Our app saves it and pushes it right back to Salesforce! In ten minutes, two servers bounce fifty thousand updates back and forth and burn the company's daily API quota!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering the two clean loop-breakers and governor safety habits",
+          "trigger_word": "ignore",
+          "pause_after_ms": 1100,
+          "text": "Two clean guards stop ping-pong loops permanently! Guard one: remember our dedicated service account svc-app-sync from Episode Three? Make your webhook handler IGNORE any Salesforce change where LastModifiedById equals your own service account. And compare field hashes so you never write back when zero values actually changed! <short pause> Guard two: coordinate with your Salesforce admin to check active Flows and Apex governor limits before updating large batches."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Sandbox-First CRM Integration",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Prod vs. Sandbox",
+        "bad_tag": "TEST PROD",
+        "bad_text": "Guess Fields",
+        "bad_meta": "1,400 SPAM",
+        "good_tag": "SANDBOX",
+        "good_text": "Describe + Guard",
+        "good_meta": "CLEAN SYNC",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "giving the five-minute human conversation that beats hours of debugging",
+          "trigger_word": "honestly",
+          "pause_after_ms": 400,
+          "text": "Honestly, the single highest-ROI move in any CRM integration is grabbing ten minutes with your Salesforce or HubSpot admin BEFORE writing code! Ask three questions: can we get a Partial or Full Sandbox, which Flows fire when we touch Account or Opportunity. And which custom fields are the true source of truth?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming how thrilled CRM admins are when builders ask first",
+          "trigger_word": "describe",
+          "pause_after_ms": 750,
+          "text": "Pull the Sandbox's live Describe metadata JSON, hand that exact schema file to your AI coding tool so it never guesses field names. And run your full sync test in Sandbox before touching Production."
+        },
+        {
+          "speaker": "Sam",
+          "style": "reminding builders about Salesforce API version deprecations and sandbox refreshes",
+          "trigger_word": "refreshes",
+          "pause_after_ms": 400,
+          "text": "One quick calendar note for CRM builders: whenever IT refreshes a Salesforce Sandbox from Production, Sandbox passwords and connected-app secrets reset! Keep a five-minute Sandbox refresh checklist in your README so staging never stays dark after IT refreshes."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Respect The Crowded City Hall",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Sandbox Before Prod",
+        "stamp": "SANDBOX FIRST",
+        "sub": "REAL METADATA · ECHO GUARD",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping the CRM playbook crisply",
+          "trigger_word": "guard",
+          "pause_after_ms": 400,
+          "text": "Never test against Production CRM, never hardcode environment IDs, read live custom field metadata, and wire a self-echo loop guard."
+        },
+        {
+          "speaker": "Clara",
+          "style": "transitioning to Episode Eleven on ERPs and Finance batch windows",
+          "trigger_word": "erps",
+          "pause_after_ms": 750,
+          "text": "CRM City Hall is cleared. Next in Episode Eleven: stepping inside the Finance Vault to integrate safely with NetSuite, SAP, and Workday ERPs!"
+        }
+      ]
+    }
+  ]
+}

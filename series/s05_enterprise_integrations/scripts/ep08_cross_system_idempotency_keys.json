@@ -1,0 +1,210 @@
+{
+  "series_id": "s05",
+  "series_title": "Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue",
+  "ep_num": "08",
+  "slug": "cross_system_idempotency_keys",
+  "format": "core_course",
+  "phase": "Phase 2 · Reliability, Webhooks & Core Systems",
+  "title": "Idempotency Keys Across Two Separate Systems",
+  "youtube_title": "S05 Ep 08: Cross-System Idempotency Keys (Stop Retries From Creating Duplicate ERP Invoices)",
+  "mental_model": "The Numbered Check Stub Shared Between Two Banks",
+  "accent": "ochre",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "Your app sends a Create Invoice API call to NetSuite, the connection drops right after NetSuite saves the invoice, and your retry worker runs three times, billing an enterprise client $96,000 three times in one minute.",
+  "tags": [
+    "cross system idempotency keys",
+    "prevent duplicate ERP invoices",
+    "deterministic external_id upsert",
+    "API timeout retry duplicate write",
+    "distributed systems plain english",
+    "non technical builders integrations",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S05 · EP 08",
+    "phase_tag": "ENTERPRISE INTEGRATIONS",
+    "headline": "Stop Double Writes",
+    "graphic_kicker": "TIMEOUT RETRY BUG",
+    "graphic_big": "3x BILLED",
+    "graphic_sub": "SEND DETERMINISTIC KEYS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders generate a brand-new random UUID inside the retry loop on every attempt, or skip passing an externalId/Idempotency-Key header when writing to Stripe, NetSuite, or Salesforce.",
+    "production_fix": "Generate and persist one deterministic business key (like inv_order_8412) in your local Postgres row BEFORE the first external API call, reuse that exact key on every retry, and prefer vendor UPSERT-by-external-ID endpoints.",
+    "prompt_to_probe_ai": "Audit every outbound write call to Stripe, NetSuite, Salesforce, or Slack: verify a deterministic idempotency or external_id key is persisted in our Postgres table BEFORE calling the external API, verify retries reuse that identical key instead of minting a fresh UUID, and verify what happens if the external call succeeds right before a network timeout.",
+    "arb_infosec_question": "If NetSuite saves a $32,000 invoice and the network drops before returning HTTP 200, prove your retry worker will NOT create a second duplicate invoice.",
+    "agent_rule": "Persist a deterministic idempotency or external_id key in Postgres before any outbound external write, pass that identical key across all retries, and use vendor UPSERT endpoints whenever available."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $96,000 Triple-Invoice Caused By One 5-Second Network Blip",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "The Timeout Trap",
+        "stat": "3x $32K",
+        "stat_label": "Same Invoice Created Three Times",
+        "sub": "NETWORK DROPPED AFTER SAVE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "setting up the trickiest ambiguity in distributed corporate systems",
+          "trigger_word": "timeout",
+          "pause_after_ms": 400,
+          "text": "In Episode Four we learned to retry failed API calls after a timeout. Now watch what goes catastrophically wrong if you add retries WITHOUT cross-system idempotency! Your app calls NetSuite to create a thirty-two-thousand-dollar customer invoice. Five seconds later, your HTTP client hits a network timeout!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "sharp, exposing the two impossible-to-distinguish outcomes of a timeout",
+          "trigger_word": "blind",
+          "pause_after_ms": 750,
+          "text": "Stop right there! When an API call times out, your app is completely blind between two worlds. World A: the request died on the wire and NetSuite never saw it. World B: NetSuite received it, saved invoice number 901, and the reply got lost on the way back! If your retry worker simply calls Create Invoice again blindly, World B bills that customer ninety-six thousand dollars across three duplicate invoices!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Numbered Check Stub: Deterministic Keys Saved Before Calling",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Persist Key First",
+        "nodes": [
+          "Save Key In DB",
+          "Send Key To ERP",
+          "Timeout Retry",
+          "ERP Dedupes"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how we make retries 100% safe across two totally separate company databases",
+          "trigger_word": "cannot",
+          "pause_after_ms": 400,
+          "text": "You cannot wrap Postgres and NetSuite inside one single database transaction! So how do we make retries completely harmless across two separate systems?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering the Numbered Check Stub mental model cleanly",
+          "trigger_word": "before",
+          "pause_after_ms": 750,
+          "text": "Attach a unique numbered check stub BEFORE mailing the check! Step one: inside your own Postgres database, generate and save ONE stable deterministic key on the order row. Like inv_order_8412, BEFORE the first API call ever leaves your server. Step two: send that exact key on the external API call."
+        },
+        {
+          "speaker": "Sam",
+          "style": "catching the number-one mistake AI coding agents make with idempotency keys",
+          "trigger_word": "inside",
+          "pause_after_ms": 400,
+          "text": "Catch this huge AI bug! Sometimes an AI agent calls uuid.v4() INSIDE the retry function! That prints a brand-new check number on every retry attempt, defeating idempotency completely! The key MUST live in Postgres first or derive deterministically from your immutable order ID."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Two Vendor Patterns: Header Keys vs. External ID Upsert",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Two Safe API Modes",
+        "left_tag": "STRIPE / ADYEN",
+        "left_text": "Idempotency-Key Header",
+        "wall_text": "OR",
+        "right_tag": "SALESFORCE / ERP",
+        "right_text": "PUT By external_id",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking what to do when an older ERP does not support Stripe's Idempotency-Key header",
+          "trigger_word": "header",
+          "pause_after_ms": 400,
+          "text": "Stripe, Adyen, and modern payment APIs support an explicit Idempotency-Key HTTP header natively. What about Salesforce, NetSuite, or HubSpot where there is no Idempotency-Key header?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the exact enterprise ERP/CRM pattern every architect uses",
+          "trigger_word": "upsert",
+          "pause_after_ms": 1100,
+          "text": "Use the vendor's External ID UPSERT field! Almost every enterprise CRM and ERP lets you define a unique custom field called external_id and call an UPSERT endpoint instead of blind POST Create. <short pause> First call sends external_id equals order_8412 and creates the record. Retry sends external_id equals order_8412 again, and Salesforce or NetSuite recognizes the stub and updates in place instead of spawning a clone!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking the worst-case vendor that lacks both headers and upserts",
+          "trigger_word": "rusty",
+          "pause_after_ms": 400,
+          "text": "And if a rusty legacy API has neither headers nor UPSERT, put your unique reference token inside the vendor's memo or reference field. And have retries query by that reference token before inserting."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Deterministic Key Architecture",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "UUID vs. Stub",
+        "bad_tag": "FRESH UUID",
+        "bad_text": "New Key Per Try",
+        "bad_meta": "3 DUPLICATES",
+        "good_tag": "STORED STUB",
+        "good_text": "Same Key + Upsert",
+        "good_meta": "1 INVOICE ONLY",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "giving one sharp test that proves idempotency works before launch",
+          "trigger_word": "twice",
+          "pause_after_ms": 750,
+          "text": "Before going live, run the double-send test against your vendor sandbox: invoke your exact sync worker TWICE in a row for the exact same order ID. Open NetSuite or Salesforce sandbox and verify ONE single invoice exists, never two."
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking how long Stripe and ERPs remember an idempotency key",
+          "trigger_word": "hours",
+          "pause_after_ms": 400,
+          "text": "Smart edge case: Stripe expires Idempotency-Key caches after twenty-four hours! That is why our local Postgres table ALSO stores the returned stripe_invoice_id the instant a write succeeds. If a job accidentally replays three days later, our own database sees stripe_invoice_id is already populated and stops before even dialing Stripe!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "connecting idempotency keys directly to Finance audit trails",
+          "trigger_word": "reconcile",
+          "pause_after_ms": 750,
+          "text": "Even better, storing that exact deterministic key on BOTH sides lets Finance reconcile every row in seconds! When an auditor asks which internal approval produced NetSuite invoice 901, one single shared key ties both systems together permanently."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Save The Stub Before You Mail The Check",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Safe Retries Only",
+        "stamp": "1 STUB = 1 ROW",
+        "sub": "SAVE FIRST · REUSE · UPSERT",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "summarizing the golden rule cleanly",
+          "trigger_word": "reuse",
+          "pause_after_ms": 400,
+          "text": "Never pair retries with blind POST creates. Save one deterministic key in Postgres before calling out, reuse that exact key on every retry, and use vendor UPSERT endpoints."
+        },
+        {
+          "speaker": "Clara",
+          "style": "bridging straight to Episode Nine on the Dual-Write Trap and Outbox Pattern",
+          "trigger_word": "crashes",
+          "pause_after_ms": 750,
+          "text": "Now what if our server crashes right AFTER saving to Postgres and BEFORE sending the call to Salesforce at all? Next in Episode Nine: the Dual-Write Trap and the Outbox Pattern in plain English!"
+        }
+      ]
+    }
+  ]
+}

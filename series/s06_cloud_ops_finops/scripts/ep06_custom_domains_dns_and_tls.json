@@ -1,0 +1,212 @@
+{
+  "series_id": "s06",
+  "series_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps",
+  "ep_num": "06",
+  "slug": "custom_domains_dns_and_tls",
+  "format": "core_course",
+  "phase": "Phase 1 · Runways, Config & Pre-Flight Gates",
+  "title": "Custom Domains, DNS Propagation & TLS Certificates",
+  "youtube_title": "S06 Ep 06: Custom Domains, DNS Propagation & Auto-Renewing TLS Certificates Explained",
+  "mental_model": "Airport Radar Call Signs & Sealed Airspace Badges",
+  "accent": "teal",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "On launch morning, a team switches DNS for their corporate portal using a 24-hour TTL and forgets auto-renewing TLS certificates; half the company sees 'Your Connection Is Not Private' red warnings for a full day.",
+  "tags": [
+    "DNS A record CNAME TXT explained",
+    "DNS TTL propagation cutover guide",
+    "auto renewing TLS SSL certificates",
+    "custom corporate subdomain setup",
+    "HTTPS connection not private fix",
+    "non technical builders Cloud Ops",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S06 · EP 06",
+    "phase_tag": "CLOUD OPS & FINOPS",
+    "headline": "Zero DNS Surprises",
+    "graphic_kicker": "LAUNCH MORNING LOCK",
+    "graphic_big": "TTL + TLS",
+    "graphic_sub": "LOWER TTL 48H EARLY"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders ship internal tools on sketchy random cloud URLs (app-x92k.onrender.com) triggering phishing suspicion, OR flip production DNS with a 24-hour TTL and manually provisioned SSL certs that expire silently next year.",
+    "production_fix": "Host every corporate tool on a clean company subdomain (e.g. expenses.company.com) provisioned via IT DNS CNAME/ALIAS records, lower TTL to 60 seconds 48 hours before any live cutover, enforce HSTS + HTTPS redirect, and use 100% auto-renewing managed TLS certificates.",
+    "prompt_to_probe_ai": "Prepare our launch DNS and TLS checklist for expenses.company.com: list exact CNAME/TXT records IT needs to add, specify lowering TTL 48 hours ahead of any cutover, verify managed auto-renewing TLS certificates (never manual yearly certs), enforce HTTP-to-HTTPS 301 redirect + HSTS header, and verify zero mixed-content HTTP assets.",
+    "arb_infosec_question": "Is this app hosted on an official company subdomain with auto-renewing TLS certificates and strict HTTPS enforcement so employees never trust lookalike cloud URLs?",
+    "agent_rule": "Host corporate apps on verified company subdomains with auto-renewing managed TLS certificates, strict HTTPS redirects + HSTS headers, and lower DNS TTL 48 hours prior to any production cutover."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Launch Morning Red Browser Warnings & Sketchy Random Cloud URLs",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Launch Morning Panic",
+        "stat": "24h TTL",
+        "stat_label": "Half Of Staff Hit Broken Old Server All Day",
+        "sub": "PLUS EXPIRED MANUAL CERT",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "painting two classic launch-day headaches non-engineers hit constantly",
+          "trigger_word": "watch",
+          "pause_after_ms": 400,
+          "text": "Watch two classic launch mistakes! Mistake one: a team launches a Finance portal on a random cloud URL like expense-v2-k89x.cloudapp.net. Half the employees report it to InfoSec as a phishing scam! Mistake two: IT points expenses.company.com cleanly on launch morning, yet forgets a twenty-four-hour DNS TTL and a manually uploaded SSL cert. Half the office sees scary red 'Connection Not Private' warnings all day!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, applying our Airport Call Sign & Sealed Airspace mental model",
+          "trigger_word": "radar",
+          "pause_after_ms": 750,
+          "text": "Every corporate app deserves an official company call sign like expenses.company.com! Think of DNS as the global Airport Radar Phonebook turning human names into server IP addresses. And TLS certificates as the sealed cryptographic passport proving that server truly belongs to your company."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Only Four DNS Words You Need To Speak With IT",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Four DNS Words",
+        "slip_title": "IT TICKET",
+        "lines": [
+          "A: Name -> IP",
+          "CNAME: Sub -> Host",
+          "TXT: Verify",
+          "TTL: Cache Time"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking Clara to translate IT's four DNS record types cleanly",
+          "trigger_word": "cname",
+          "pause_after_ms": 400,
+          "text": "When I file a ticket with IT to set up expenses.company.com, they ask which DNS records we need. Decode A, CNAME, TXT, and TTL in thirty seconds!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crystal-clear four-line decoder every builder can read right to IT",
+          "trigger_word": "phonebook",
+          "pause_after_ms": 750,
+          "text": "An A Record points a domain straight to a numeric IP address. A CNAME Record points a subdomain like expenses.company.com to your cloud platform's managed hostname, which is what ninety percent of modern Cloud Run and PaaS apps use! A TXT Record holds small verification strings proving domain ownership for TLS or SPF email seals. And TTL, Time To Live, tells every computer on earth how many seconds to cache that phonebook entry before checking again!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 48-Hour TTL Trick For Zero-Drama DNS Cutovers",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Zero-Drama Cutover",
+        "nodes": [
+          "-48h: TTL = 60s",
+          "Pre-Issue TLS",
+          "Flip CNAME",
+          "Raise TTL Back"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking why changing DNS sometimes takes five minutes for me and twelve hours for my VP",
+          "trigger_word": "propagation'",
+          "pause_after_ms": 400,
+          "text": "Why do engineers warn about 'DNS propagation'? If IT already set TTL to eighty-six thousand four hundred seconds, twenty-four hours. And we swap servers on Friday morning, half the office stays stuck on yesterday's cached server for up to a full day!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the pro launch-day recipe every SRE follows",
+          "trigger_word": "forty",
+          "pause_after_ms": 1100,
+          "text": "Use the Forty-Eight-Hour TTL Trick! Two full days BEFORE any live cutover, ask IT to lower the old record's TTL from twenty-four hours down to sixty seconds. <short pause> Once old caches expire cleanly, flip the CNAME on launch day: every laptop globally moves over within sixty seconds. And if anything looks wrong, flipping back takes sixty seconds too! Once stable, raise TTL back to one hour."
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting corporate split-horizon private DNS for strictly internal apps",
+          "trigger_word": "smart",
+          "pause_after_ms": 400,
+          "text": "One smart bonus question to ask IT: should expenses.company.com resolve publicly behind Okta SSO, OR sit strictly on private corporate VPN DNS? Asking that upfront avoids redoing load balancers right before launch!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming IT loves builders who raise DNS early",
+          "trigger_word": "week",
+          "pause_after_ms": 750,
+          "text": "File your subdomain DNS and TLS ticket with IT at least ONE full week before launch day! Certificates validate cleanly in advance and launch morning turns into a calm ten-second flip."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Auto-Renewing Managed TLS Certificates & Strict HTTPS (Never Expire Yearly)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Manual vs. Auto TLS",
+        "bad_tag": "MANUAL CERT",
+        "bad_text": "Expires Next Year",
+        "bad_meta": "SUNDAY OUTAGE",
+        "good_tag": "AUTO TLS",
+        "good_text": "Managed + HSTS",
+        "good_meta": "RENEWS FOREVER",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "calling out the silent annual outage caused by manual SSL certs",
+          "trigger_word": "expires",
+          "pause_after_ms": 400,
+          "text": "And what about that classic 2 AM Sunday outage when a company's SSL certificate silently expires twelve months after launch?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "enforcing 100% automated certificate renewal plus HSTS",
+          "trigger_word": "hsts",
+          "pause_after_ms": 750,
+          "text": "NEVER buy and upload manual SSL files if your cloud supports managed certificates! Turn on automatic TLS provisioning through AWS ACM, Google Managed Certificates, Cloudflare, or Let's Encrypt so certs renew silently thirty days before expiry forever. Pair that with automatic HTTP-to-HTTPS redirect and an HSTS security header so browsers refuse insecure connections!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "checking redirect hygiene from naked domain to canonical host",
+          "trigger_word": "canonical",
+          "pause_after_ms": 750,
+          "text": "Also verify your cookie domain scope and OAuth redirect URI match your exact canonical subdomain like expenses.company.com! One mismatched slash or extra www prefix causes endless login redirect loops on launch morning."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Phase One Cleared For Takeoff",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Clean Official Call Sign",
+        "stamp": "CNAME + AUTO TLS",
+        "sub": "60S CUTOVER · STRICT HTTPS",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Phase One of Series Six cleanly",
+          "trigger_word": "official",
+          "pause_after_ms": 400,
+          "text": "Use an official company subdomain, lower TTL forty-eight hours before cutover, and enforce auto-renewing managed TLS plus strict HTTPS!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Phase Two of Series Six coming next",
+          "trigger_word": "rollbacks",
+          "pause_after_ms": 750,
+          "text": "That wraps Phase One of Cloud Ops and FinOps! Next up in Phase Two, Episode Seven: Preview Deployments, Feature Flags, and One-Click Rollbacks so shipping changes feels totally fearless!"
+        }
+      ]
+    }
+  ]
+}

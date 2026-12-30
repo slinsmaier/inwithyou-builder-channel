@@ -1,0 +1,210 @@
+{
+  "series_id": "s05",
+  "series_title": "Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue",
+  "ep_num": "17",
+  "slug": "testing_integrations_without_touching_prod",
+  "format": "core_course",
+  "phase": "Phase 3 · Legacy Bridges, iPaaS & Governance",
+  "title": "Testing External Integrations Safely Without Touching Prod",
+  "youtube_title": "S05 Ep 17: Testing Enterprise Integrations Safely (Mocks, Contract Fixtures & Sandboxes)",
+  "mental_model": "The Flight Simulator Before Flying Real Passengers",
+  "accent": "teal",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A builder tests a new billing webhook locally using a copied production Stripe and SendGrid key inside .env, accidentally emailing 320 real enterprise customers 'TEST TEST IGNORE' invoices during lunch.",
+  "tags": [
+    "testing external API integrations",
+    "mock HTTP responses recorded fixtures",
+    "prevent staging emailing real customers",
+    "API contract testing plain english",
+    "sandbox vs prod environment safety",
+    "non technical builders testing",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S05 · EP 17",
+    "phase_tag": "ENTERPRISE INTEGRATIONS",
+    "headline": "Test Safely Always",
+    "graphic_kicker": "ZERO PROD ACCIDENTS",
+    "graphic_big": "3 LAYERS",
+    "graphic_sub": "MOCK · SANDBOX · GUARD"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders copy production API keys into local .env files to test faster, leaving zero automated failure tests (429/500/timeout) and risking sending real invoices or Slack blasts to live customers.",
+    "production_fix": "Test external integrations across three safe layers: fast CI unit tests using recorded vendor JSON fixtures simulating 200, 429, 500, and timeout errors; dedicated vendor Sandboxes on Staging; and hard code startup guards that crash immediately if non-prod detects live production credentials.",
+    "prompt_to_probe_ai": "Set up safe three-layer integration testing: (1) add startup environment assertions rejecting live prod keys (e.g. sk_live_) outside production, (2) create sanitized recorded JSON fixtures for our adapter tests covering 200 OK, 429 Retry-After, 503 outage, malformed JSON, and duplicate webhook replay, and (3) point staging email/Slack adapters at safe allowlisted sink addresses.",
+    "arb_infosec_question": "Prove that running your automated test suite or testing in Staging can NEVER accidentally charge a real card, email a real client, or write into Production ERP.",
+    "agent_rule": "Never use production API keys in local or staging environments; enforce startup key-prefix guards, sink all non-prod outbound emails/alerts to safe internal mailboxes, and run CI tests against recorded fixtures simulating 429, 5xx, timeout, and duplicate events."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Lunchtime Test That Emailed 'TEST IGNORE' To 320 Real Clients",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Prod Key Locally",
+        "stat": "320 Sent",
+        "stat_label": "Real Customers Got 'TEST IGNORE' Bills",
+        "sub": "MISSING ENV GUARDRAIL",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "cringing at one of the most notorious corporate testing blunders",
+          "trigger_word": "lunch",
+          "pause_after_ms": 400,
+          "text": "Every veteran operations team has a story like this! A builder wanted to test an invoice reminder sync quickly over lunch. The sandbox key threw a setup error, so he thought: 'I will borrow the production SendGrid key in my local .env file just for five minutes!' One typo in the WHERE filter later, three hundred twenty real enterprise CFOs received an email saying 'TEST TEST IGNORE, $0.01 PAST DUE!'"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp, introducing the Flight Simulator physical mental model",
+          "trigger_word": "simulator",
+          "pause_after_ms": 750,
+          "text": "Pilots NEVER practice engine-failure drills on a full passenger jet! They fly a simulator first, then test on an empty runway, with bright red physical interlocks blocking live weapons or passenger doors. Testing corporate integrations works the exact same way across three clean layers."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Recorded JSON Fixtures In CI (Testing Chaos In 2 Seconds)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "CI Flight Simulator",
+        "nodes": [
+          "Saved JSON",
+          "Mock 429",
+          "Mock 503",
+          "Zero Live Calls"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "showing why mocked recorded fixtures actually test MORE than live sandboxes",
+          "trigger_word": "fixtures",
+          "pause_after_ms": 750,
+          "text": "Layer one runs inside CI on every pull request with ZERO live internet calls: sanitized Recorded JSON Fixtures! Save real example responses from Salesforce, Stripe, and NetSuite (scrubbed of real PII) inside tests/fixtures. Then let your test suite replay five exact scenarios in under two seconds!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "listing the exact five chaos cases you CANNOT easily trigger on a live vendor sandbox",
+          "trigger_word": "five",
+          "pause_after_ms": 400,
+          "text": "Think how cool this is! You cannot politely ask NetSuite's live sandbox to return HTTP 429 or drop a TCP socket mid-response on command. Inside your local fixture simulator, you test all five in two seconds. Happy path 200, HTTP 429 with Retry-After, HTTP 503 outage triggering backoff, renamed missing field triggering DLQ, and duplicate webhook verifying idempotency!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Layers 2 & 3: Dedicated Sandboxes & Hard Anti-Prod Startup Locks",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Hard Safety Interlocks",
+        "left_tag": "STAGING / LOCAL",
+        "left_text": "sk_test_ · Sink Inbox",
+        "wall_text": "BLOCK",
+        "right_tag": "PROD KEY DETECTED",
+        "right_text": "App Refuses To Boot",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how we stop human error from EVER leaking a live key into local or staging",
+          "trigger_word": "fixtures",
+          "pause_after_ms": 400,
+          "text": "Once CI fixtures pass, Layer two runs end-to-end against real vendor Sandboxes on Staging so we verify authentic OAuth and real custom fields. Now add Layer three: how do we make that lunchtime 'TEST IGNORE' email blunder physically impossible?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering two five-line safety interlocks every corporate app should ship on Day One",
+          "trigger_word": "interlocks",
+          "pause_after_ms": 1100,
+          "text": "Write two five-line startup interlocks straight into your config loader! Interlock one: if APP_ENV is not production AND any secret starts with a live prefix like sk_live_ or points at a production ERP hostname. Crash on boot with a loud error! <short pause> Interlock two: outside production, route EVERY outbound email and Slack webhook through a hard email allowlist or safe test sink like staging-sink@company.com so real customer emails can NEVER leave Staging!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting webhook CLI testing tools like Stripe CLI safely",
+          "trigger_word": "cli",
+          "pause_after_ms": 400,
+          "text": "And when building webhook handlers locally on your laptop, use official developer tools like Stripe CLI test mode! It forwards authentic signed test-mode webhooks cleanly into localhost so you verify real HMAC signatures before deploying to Staging, with zero live cards ever touched."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Three-Layer Safe Testing",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Live vs. Interlocks",
+        "bad_tag": "PROD KEY",
+        "bad_text": "Real Emails Sent",
+        "bad_meta": "320 ANGRY CFOS",
+        "good_tag": "FLIGHT SIM",
+        "good_text": "Mocks · Sandbox · Sink",
+        "good_meta": "ZERO LEAKS",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "noting one more smart habit: testing with synthetic dummy customers only",
+          "trigger_word": "synthetic",
+          "pause_after_ms": 400,
+          "text": "And pair that with our Series Three privacy rule. Seed Sandboxes strictly with fake synthetic companies like Cedar LLC and Oak Corp, never copied production customer dumps carrying real Social Security numbers or live client addresses."
+        },
+        {
+          "speaker": "Clara",
+          "style": "reinforcing how fast CI stays when fixtures run offline",
+          "trigger_word": "offline",
+          "pause_after_ms": 750,
+          "text": "Offline fixture tests run fast, never flake when a vendor sandbox goes down for maintenance. And give InfoSec concrete proof that your retry, signature, and DLQ code truly works."
+        },
+        {
+          "speaker": "Sam",
+          "style": "emphasizing how fast safe tests make bold refactoring fearless",
+          "trigger_word": "fear",
+          "pause_after_ms": 400,
+          "text": "Notice the huge speed bonus! When your CI flight simulator tests every 429, 503. And duplicate webhook offline in two seconds, you can upgrade libraries and refactor adapters every month with zero fear of breaking Finance!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming staging email sinks protect brand trust completely",
+          "trigger_word": "verify",
+          "pause_after_ms": 750,
+          "text": "And ask IT to verify your Staging email sink once a quarter. One simple allowlist rule blocking any non-company domain outside Production protects your brand reputation from accidental test blasts forever."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Practice Emergencies In The Simulator First",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Protect Production",
+        "stamp": "SIM + INTERLOCK",
+        "sub": "FIXTURES · SANDBOX · EMAIL SINK",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Seventeen crisply",
+          "trigger_word": "crash",
+          "pause_after_ms": 400,
+          "text": "Crash non-prod on live keys, redirect non-prod emails to a safe sink, and test every 429, 503, and duplicate webhook offline with recorded fixtures!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing our Series Five Capstone finale",
+          "trigger_word": "ready",
+          "pause_after_ms": 750,
+          "text": "Ready to pull every rule from all seventeen episodes onto ONE single pre-launch page? Let us wrap Series Five in Episode Eighteen: The Enterprise Integration Contract Checklist!"
+        }
+      ]
+    }
+  ]
+}

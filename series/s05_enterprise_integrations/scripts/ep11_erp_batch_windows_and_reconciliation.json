@@ -1,0 +1,210 @@
+{
+  "series_id": "s05",
+  "series_title": "Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue",
+  "ep_num": "11",
+  "slug": "erp_batch_windows_and_reconciliation",
+  "format": "core_course",
+  "phase": "Phase 2 · Reliability, Webhooks & Core Systems",
+  "title": "ERP & Finance Glue (NetSuite, SAP, Workday): Batch Windows & Tie-Outs",
+  "youtube_title": "S05 Ep 11: Integrating With NetSuite, SAP & Workday (Accounting Close Locks & Penny Tie-Outs)",
+  "mental_model": "The Armored Brinks Truck & Sealed Ledger Close",
+  "accent": "teal",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "An internal expense app tries to post a backdated March 29 reimbursement into NetSuite on April 5 after Accounting closed March books, throwing a silent period-locked rejection that leaves $18,500 out of balance.",
+  "tags": [
+    "NetSuite SAP Workday integration",
+    "ERP accounting period locked error",
+    "financial reconciliation tie out automation",
+    "batch export vs real time ERP",
+    "immutable ledger reversing entries",
+    "non technical builders finance ops",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S05 · EP 11",
+    "phase_tag": "ENTERPRISE INTEGRATIONS",
+    "headline": "Respect ERP Close",
+    "graphic_kicker": "NETSUITE · SAP · WORKDAY",
+    "graphic_big": "PENNY TIE",
+    "graphic_sub": "NEVER EDIT CLOSED BOOKS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "AI-built tools assume an ERP works like a normal CRUD database where any historical invoice or journal entry can be updated or deleted anytime in real time.",
+    "production_fix": "Design ERP bridges around three accounting laws: respect closed fiscal periods (post late items into the open period or use reversing entries, never mutate closed history), prefer scheduled audited batch exports over fragile real-time chatty writes, and generate an automated penny-for-penny control-total tie-out report on every batch.",
+    "prompt_to_probe_ai": "Before integrating with NetSuite, SAP, or Workday: define how we handle locked accounting periods without dropping late expenses, implement immutable reversing entries instead of mutating posted journal rows, group exports into idempotent numbered batches with row counts and BIGINT cent control totals, and emit a daily Finance tie-out report.",
+    "arb_infosec_question": "What happens when a manager approves a March expense on April 6 after Finance locked the March accounting period, and how does Finance verify every cent synced cleanly?",
+    "agent_rule": "Never mutate or delete posted ERP records or assume closed fiscal periods accept backdated writes; use immutable reversing entries, idempotent numbered batches, and automated count-plus-cent reconciliation tie-outs."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The April 5 Rejection: Why ERPs Hate Backdated Edits",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Period Locked Error",
+        "stat": "$18.5K",
+        "stat_label": "March Claims Rejected After Close",
+        "sub": "ERPS ARE NOT NORMAL DBS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "painting a classic Finance Ops collision that surprises non-accountants",
+          "trigger_word": "march",
+          "pause_after_ms": 400,
+          "text": "Our internal expense app worked smoothly all through March. Then on April fifth, three managers finally approved eighteen thousand five hundred dollars of late March travel receipts. Our app tried posting them into NetSuite dated March twenty-ninth, and NetSuite slammed the door shut with 'Accounting Period Closed!'"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, introducing the Armored Truck & Sealed Ledger mental model",
+          "trigger_word": "sealed",
+          "pause_after_ms": 750,
+          "text": "Welcome inside the Finance Vault! Unlike Slack or Jira, an Enterprise Resource Planning system like NetSuite, SAP, or Workday is a legally audited general ledger. Once Controllers sign off on March books, March is sealed in wax. No script on earth may sneak backdated edits or DELETE commands into closed books!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Law 1 & Law 2: Never Mutate Posted Entries & Respect Open Periods",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Two Accounting Laws",
+        "left_tag": "CRUD HABIT (ILLEGAL)",
+        "left_text": "UPDATE Or DELETE Posted",
+        "wall_text": "STOP",
+        "right_tag": "LEDGER LAW",
+        "right_text": "Reversing Entry · Open Month",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "teaching the two accounting laws every corporate builder must know",
+          "trigger_word": "reversing",
+          "pause_after_ms": 750,
+          "text": "Law one: NEVER update or delete a record once it posts to the ERP! If an employee accidentally coded a five-hundred-dollar hotel under Software instead of Travel. Accounting software records a minus-five-hundred reversing entry and a new plus-five-hundred entry. History stays immutable."
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking how our app handles late March approvals cleanly on April fifth",
+          "trigger_word": "posting",
+          "pause_after_ms": 400,
+          "text": "And Law two for those late March receipts approved in April: separate the transaction_date, March twenty-ninth, from the posting_date, April fifth! Our app preserves the true receipt date for tax audits while stamping the current open fiscal period so NetSuite accepts it smoothly without manual repair."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Law 3: Numbered Batches & Penny-For-Penny Control Totals",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Audited ERP Batches",
+        "nodes": [
+          "Lock Batch ID",
+          "Sum Cents",
+          "Export ERP",
+          "Penny Tie-Out"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "questioning real-time ERP pushes vs. clean scheduled batches",
+          "trigger_word": "batches",
+          "pause_after_ms": 400,
+          "text": "Builders often assume pushing every single expense into SAP or NetSuite in real time is fancier and better. Why do Finance Controllers almost always prefer numbered daily or weekly batches instead?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why Brinks trucks beat one-dollar-at-a-time couriers for Finance",
+          "trigger_word": "control",
+          "pause_after_ms": 1100,
+          "text": "Think about auditing an Armored Brinks Truck! Instead of two thousand scattered individual journal entries trickling into NetSuite all day. You group approved claims into ONE immutable batch like EXP-2026-04-05 containing exact row count forty-two. And exact control total eighteen thousand five hundred twelve dollars and forty cents. <short pause> After import, your tie-out script queries NetSuite for batch EXP-2026-04-05. And confirms row count forty-two and penny-exact total match before emailing Finance a green confirmation slip!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "pointing out how fast Finance spots missing tax or cost-center codes with batches",
+          "trigger_word": "single",
+          "pause_after_ms": 400,
+          "text": "Plus if one single employee picked an inactive GL account or invalid cost center. Your pre-export validator catches it BEFORE the batch hits NetSuite and routes only that claim back to Finance Ops for quick cleanup!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Controller-Grade ERP Bridge",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "CRUD vs. Ledger",
+        "bad_tag": "REAL-TIME",
+        "bad_text": "Mutates Posted",
+        "bad_meta": "CLOSE CHAOS",
+        "good_tag": "ERP BATCH",
+        "good_text": "Open Month · Cents",
+        "good_meta": "PENNY TIE-OUT",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "reminding builders about ERP concurrency caps and scheduled maintenance windows",
+          "trigger_word": "windows",
+          "pause_after_ms": 750,
+          "text": "Watch one more practical ERP detail: NetSuite and SAP strictly limit concurrent API sessions, often five to fifteen simultaneous connections across the whole enterprise. And run overnight payroll or close windows. Scheduling your batch export outside payroll close keeps Finance happy and avoids sudden lock timeouts."
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting multi-currency FX rate snapshots on global ERP batches",
+          "trigger_word": "currency",
+          "pause_after_ms": 400,
+          "text": "And if your company operates across US dollars and Euros, freeze the official Finance FX rate and currency code on every batch line at export time! That prevents Euro-to-Dollar conversion drift between Tuesday's export and Friday's audit tie-out."
+        },
+        {
+          "speaker": "Clara",
+          "style": "applauding the exact Finance-first detail",
+          "trigger_word": "auditors",
+          "pause_after_ms": 750,
+          "text": "Exact exchange rate, exact BIGINT cents, exact open posting period, and exact batch ID. Hand that report to external auditors and month-end close flies by in half the time!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Win Over The Corporate Controller On Day One",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Tie Out Every Penny",
+        "stamp": "BATCH + CENTS",
+        "sub": "OPEN PERIOD · IMMUTABLE",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "summarizing the three ERP rules crisply",
+          "trigger_word": "controller",
+          "pause_after_ms": 400,
+          "text": "Show your Controller three things before launching any Finance sync: open-period posting dates, immutable reversing entries. And a numbered batch tie-out proving count and exact cents match."
+        },
+        {
+          "speaker": "Clara",
+          "style": "bridging smoothly to Episode Twelve on Slack, Teams, and transactional email",
+          "trigger_word": "notifications",
+          "pause_after_ms": 750,
+          "text": "Finance books are tied out cleanly. Next in Episode Twelve: building Slack, Teams, and transactional email notifications that help humans act without spamming channels or landing in junk folders!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding a crisp reminder on staging ERP sandbox test runs",
+          "trigger_word": "rehearse",
+          "pause_after_ms": 750,
+          "text": "Always rehearse your first three batch exports inside NetSuite or SAP Sandbox with Finance sitting beside you. Let Accounting verify every GL code, tax line, and cost center before turning Production on!"
+        }
+      ]
+    }
+  ]
+}

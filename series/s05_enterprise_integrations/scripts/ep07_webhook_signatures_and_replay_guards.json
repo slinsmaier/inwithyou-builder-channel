@@ -1,0 +1,224 @@
+{
+  "series_id": "s05",
+  "series_title": "Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue",
+  "ep_num": "07",
+  "slug": "webhook_signatures_and_replay_guards",
+  "format": "core_course",
+  "phase": "Phase 2 · Reliability, Webhooks & Core Systems",
+  "title": "Inbound Webhooks: HMAC Signatures, Timestamps & Replay Guards",
+  "youtube_title": "S05 Ep 07: Inbound Webhook Security (HMAC Signatures, Timestamp Windows & Replay Guards)",
+  "mental_model": "The Wax Seal, Postmark Date & Stamped Receipt Book",
+  "accent": "brick",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A builder exposes an unauthenticated POST /webhooks/stripe URL on the public internet, allowing anyone who guesses the URL to send fake JSON claiming a $50,000 enterprise invoice was paid.",
+  "tags": [
+    "webhook HMAC signature verification",
+    "webhook replay attack defense",
+    "Stripe webhook security explained",
+    "raw request body HMAC bug",
+    "event_id deduplication postgres",
+    "non technical builders security",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S05 · EP 07",
+    "phase_tag": "ENTERPRISE INTEGRATIONS",
+    "headline": "Verify Every Webhook",
+    "graphic_kicker": "PUBLIC URL RISK",
+    "graphic_big": "3 LOCKS",
+    "graphic_sub": "HMAC · CLOCK · EVENT ID"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "AI coding tools scaffold POST /webhooks/stripe routes that parse incoming JSON directly with zero HMAC signature check, or accidentally hash re-serialized JSON instead of the raw request bytes.",
+    "production_fix": "Protect every inbound webhook endpoint with three mandatory locks: verify the vendor HMAC signature against the exact raw request body bytes using constant-time comparison, reject timestamps older than 5 minutes, and deduplicate event_id via a Postgres UNIQUE constraint.",
+    "prompt_to_probe_ai": "Audit every inbound webhook route in our app: confirm HMAC verification runs against raw untouched request bytes using constant-time comparison before JSON parsing, confirm timestamps older than 300 seconds return 401, confirm event_id deduplication uses a Postgres UNIQUE table, and add an automated test proving unsigned payloads return 401.",
+    "arb_infosec_question": "Your webhook URL sits open on the public internet. Prove in code what stops an external attacker from posting fake 'invoice.paid' JSON or replaying yesterday's real message.",
+    "agent_rule": "Never trust inbound webhook JSON blindly; verify HMAC signatures against raw request body bytes in constant time, enforce a 5-minute timestamp window, and deduplicate event_id in Postgres before running business logic."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Fake $50,000 Payment Posted To An Open Webhook URL",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Spoofed Webhook JSON",
+        "stat": "1 curl",
+        "stat_label": "Fake JSON Unlocks Enterprise Access",
+        "sub": "OPEN PUBLIC POST ROUTE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "kicking off Phase Two with a chillingly easy attack",
+          "trigger_word": "public",
+          "pause_after_ms": 400,
+          "text": "Welcome to Phase Two of Enterprise Integrations! Because webhooks come from outside vendors like Stripe, DocuSign, or Okta, your webhook URL MUST sit open on the public internet. That creates a huge blind spot for AI-built apps."
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing how trivially an attacker exploits an unverified route",
+          "trigger_word": "fake",
+          "pause_after_ms": 750,
+          "text": "On a prototype I audited last month, the route POST slash webhooks slash stripe read req.body.event and immediately unlocked paid enterprise seats. An attacker ran ONE single curl command from a laptop sending fake JSON saying invoice_paid: fifty thousand dollars. The app believed it and unlocked twenty seats for free!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm, introducing the Wax Seal, Postmark & Receipt Book model",
+          "trigger_word": "wax",
+          "pause_after_ms": 750,
+          "text": "In our Armored Postal Network, anyone can drop an envelope through your front mail slot. Before acting on ANY webhook letter, your mailroom checks three physical marks: the Wax Seal proving who sent it, the Postmark Date proving it is fresh. And the Receipt Book proving we never processed this letter twice."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Lock 1: Verify The Raw-Body HMAC Cryptographic Seal",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Lock 1: Raw HMAC",
+        "left_tag": "PARSED JSON",
+        "left_text": "Whitespace Changes Hash",
+        "wall_text": "FAIL",
+        "right_tag": "RAW BYTES",
+        "right_text": "Exact Seal Match",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining HMAC signatures cleanly without heavy cryptography jargon",
+          "trigger_word": "secret",
+          "pause_after_ms": 750,
+          "text": "Lock one is the HMAC signature header. You and Stripe share one private webhook signing secret stored in your Secrets Manager. Before sending a webhook, Stripe hashes the exact message bytes with that secret and stamps the resulting signature in an HTTP header."
+        },
+        {
+          "speaker": "Sam",
+          "style": "calling out the classic raw-body bug that breaks AI-generated handlers",
+          "trigger_word": "watch",
+          "pause_after_ms": 400,
+          "text": "Watch the sneaky bug AI agents hit constantly here: standard web middleware parses incoming JSON into an object first, then the code calls JSON.stringify to check the signature! Changing one space or key order breaks the hash every single time!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the exact production fix cleanly",
+          "trigger_word": "constant",
+          "pause_after_ms": 750,
+          "text": "Always read the raw untouched request body bytes BEFORE any JSON parser runs, compute the expected HMAC using your secret. And compare using a constant-time equality check so timing attacks cannot guess the signature. Any mismatch returns HTTP 401 immediately."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Locks 2 & 3: Five-Minute Freshness Window & Event ID Dedup",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Three Webhook Locks",
+        "nodes": [
+          "Raw HMAC",
+          "Age < 5m",
+          "UNIQUE ID",
+          "Queue 200"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how a replay attack works even when HMAC verification is turned on",
+          "trigger_word": "replay",
+          "pause_after_ms": 400,
+          "text": "Wait: if the signature is valid, what is a replay attack? Why do we need Lock two and Lock three?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining both malicious replays and totally normal vendor retries",
+          "trigger_word": "minutes",
+          "pause_after_ms": 1100,
+          "text": "Two reasons! First, if someone intercepts a valid signed webhook from yesterday and resends those exact signed bytes tomorrow, Lock two stops it. Reject any webhook whose signed timestamp is older than five minutes. <short pause> Second, legitimate vendors like Stripe and DocuSign guarantee at-least-once delivery, meaning they WILL send the same valid webhook twice during brief network hiccups!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "spelling out Lock three in Postgres clearly",
+          "trigger_word": "unique",
+          "pause_after_ms": 400,
+          "text": "That is Lock three: create a processed_webhook_events table in Postgres with a UNIQUE constraint on provider plus event_id. Insert the event ID first. If Postgres throws a unique conflict, return HTTP 200 cleanly and skip running the business logic a second time!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing out secret rotation without dropping live webhooks",
+          "trigger_word": "rotating",
+          "pause_after_ms": 750,
+          "text": "One pro tip when rotating a webhook signing secret every ninety days: accept BOTH the old secret and the new secret during a fifteen-minute overlap window. Zero valid payment webhooks drop while your vault updates cleanly!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Hardened Webhook Handler",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Open vs. Sealed",
+        "bad_tag": "OPEN POST",
+        "bad_text": "No HMAC · Inline",
+        "bad_meta": "SPOOF RISK",
+        "good_tag": "3-LOCK GATE",
+        "good_text": "HMAC · 5m · Unique",
+        "good_meta": "200 + QUEUE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "adding the crucial speed reminder right after the three locks pass",
+          "trigger_word": "queue",
+          "pause_after_ms": 750,
+          "text": "Once all three locks pass, push the verified event onto your background job queue and return HTTP 200 in under one hundred milliseconds. Never make Stripe wait while you generate a PDF or call NetSuite."
+        },
+        {
+          "speaker": "Sam",
+          "style": "naming the single automated test that proves the lock stays wired",
+          "trigger_word": "tests",
+          "pause_after_ms": 400,
+          "text": "And add three tiny automated tests in CI: unsigned request returns 401, six-minute-old signed request returns 401. And sending the same valid event_id twice processes the order exactly once!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming webhook secret hygiene in staging vs production",
+          "trigger_word": "separate",
+          "pause_after_ms": 750,
+          "text": "And keep totally separate webhook signing secrets for Staging and Production! If someone copies a test webhook secret into Production by mistake, real live payment events fail validation immediately instead of silently skipping checks."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Never Act On An Unsealed Letter",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Seal Every Inbound",
+        "stamp": "HMAC + DEDUP",
+        "sub": "RAW BYTES · 5M · UNIQUE ID",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "locking in the three-part rule crisply",
+          "trigger_word": "three",
+          "pause_after_ms": 400,
+          "text": "Three locks on every public webhook endpoint: raw-body HMAC signature, five-minute timestamp freshness, and Postgres UNIQUE event_id deduplication."
+        },
+        {
+          "speaker": "Clara",
+          "style": "bridging directly to Episode Eight on outbound cross-system idempotency",
+          "trigger_word": "outbound",
+          "pause_after_ms": 750,
+          "text": "That seals inbound mail coming IN. Next in Episode Eight: how to stop OUR outbound retries from creating duplicate bills and duplicate shipments in external systems!"
+        }
+      ]
+    }
+  ]
+}

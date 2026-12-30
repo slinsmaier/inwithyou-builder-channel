@@ -1,0 +1,203 @@
+{
+  "series_id": "s06",
+  "series_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps",
+  "ep_num": "14",
+  "slug": "preventing_15k_cloud_and_ai_bills",
+  "format": "core_course",
+  "phase": "Phase 3 · FinOps, Ownership & Go-Live Runbooks",
+  "title": "Preventing Surprise $15K Cloud & AI API Bills (Hard Caps & Alerts)",
+  "youtube_title": "S06 Ep 14: Preventing Surprise $15K Cloud & AI API Bills (Hard Caps, Alerts & Kill Switches)",
+  "mental_model": "The Prepaid Fuel Card With An Automatic Shutoff Valve",
+  "accent": "brick",
+  "estimated_duration_sec": 310,
+  "corporate_hook": "A recursive webhook loop fires an AI summarization worker 140,000 times over a holiday weekend, running up a $15,200 cloud and LLM bill before anyone checks Slack on Tuesday morning.",
+  "tags": [
+    "prevent surprise AWS GCP bill",
+    "LLM API spend cap circuit breaker",
+    "AWS Budgets Slack alerts 50 80 100",
+    "stop infinite cloud loop billing",
+    "FinOps hard budget cap",
+    "non technical builders Cloud Ops",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S06 · EP 14",
+    "phase_tag": "CLOUD OPS & FINOPS",
+    "headline": "Cap Cloud Bills",
+    "graphic_kicker": "WEEKEND LOOP DEFENSE",
+    "graphic_big": "3 CAPS",
+    "graphic_sub": "50% · 80% · HARD STOP"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders connect production apps to uncapped cloud accounts and unlimited AI gateway keys relying solely on passive billing emails that arrive days after a runaway loop drains thousands of dollars.",
+    "production_fix": "Protect every cloud and AI app with three active budget locks: progressive anomaly alerts at 50%, 80%, and 100% of monthly budget; hard per-user daily quotas + max_tokens ceilings in Redis; and a hard monthly vendor API spend cap + max-instances autoscale ceiling.",
+    "prompt_to_probe_ai": "Wire three FinOps bill-shock guardrails into our app and cloud config: (1) set max_instances on Cloud Run/autoscaling so a traffic storm cannot spawn 500 containers, (2) enforce per-user daily AI quotas plus max_output_tokens limits in Redis, and (3) document AWS/GCP Budget alerts at 50/80/100% plus a hard monthly spend ceiling on our Enterprise AI Gateway key.",
+    "arb_infosec_question": "If a buggy retry loop runs nonstop for 48 hours over a holiday weekend, what is the mathematically maximum dollar bill your app can possibly generate?",
+    "agent_rule": "Never launch cloud compute or AI APIs without hard upper bounds: configure autoscaling max_instances ceilings, per-user daily Redis quotas, hard monthly AI gateway caps, and automated 50/80/100% budget anomaly alerts."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Holiday Weekend Loop That Burned $15,200 While Everyone Slept",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Runaway Weekend Bill",
+        "stat": "$15.2K",
+        "stat_label": "Burned Over 72 Hours By One Loop Bug",
+        "sub": "UNCAPPED KEY + AUTOSCALE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "telling the classic nightmare that makes every CFO nervous about AI tools",
+          "trigger_word": "weekend",
+          "pause_after_ms": 400,
+          "text": "Picture Monday morning after a three-day holiday weekend! Friday at five PM, a tiny webhook bug caused an AI summary worker to trigger itself in a silent loop. Nobody checked dashboards on Saturday or Sunday. Because both cloud autoscaling AND the LLM API key carried zero hard ceilings, one bug burned fifteen thousand two hundred dollars in seventy-two hours!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp, introducing the Prepaid Fuel Card With Shutoff Valve mental model",
+          "trigger_word": "valve",
+          "pause_after_ms": 750,
+          "text": "Notice why regular email billing alerts NEVER save you from a fast weekend loop: cloud billing pipelines often lag six to twenty-four hours behind real usage! <short pause> Picture giving an experimental drone a Prepaid Fuel Card with an Automatic Shutoff Valve. Even if the pilot flies in circles all night, the tank shuts off mechanically at five hundred dollars!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Lock 1 & Lock 2: Max-Instances Ceilings & Hard AI Gateway Caps",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Two Hard Ceilings",
+        "left_tag": "COMPUTE CAP",
+        "left_text": "max_instances = 10",
+        "wall_text": "STOP",
+        "right_tag": "AI KEY CAP",
+        "right_text": "$500/Mo Hard Shutoff",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "giving the first two mechanical hard stops every builder must set before launch",
+          "trigger_word": "instances",
+          "pause_after_ms": 750,
+          "text": "Lock one stops runaway cloud compute: ALWAYS set an explicit max_instances ceiling on Cloud Run, AWS Lambda concurrency, or ECS autoscaling! For a five-hundred-person internal app, setting max_instances to ten guarantees even a wild attack or retry loop can NEVER spin up five hundred boxes!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding Lock two straight on the LLM provider or Enterprise AI Gateway key",
+          "trigger_word": "stops",
+          "pause_after_ms": 400,
+          "text": "Lock two stops runaway LLM token bills. Issue a dedicated project-scoped AI API key carrying a HARD monthly dollar ceiling like five hundred dollars. NEVER sharing one uncapped company-wide master key across ten apps! And enforce max_output_tokens on every API call so one stuck prompt cannot stream twenty thousand garbage tokens!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Lock 3: In-App Redis Velocity Breakers & 50/80/100% Budget Alerts",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Real-Time FinOps Loop",
+        "nodes": [
+          "Per-User Cap",
+          "Hourly Breaker",
+          "50/80% Alert",
+          "Graceful Pause"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining why real-time in-app counters catch loops in three minutes instead of twenty-four hours",
+          "trigger_word": "minutes",
+          "pause_after_ms": 400,
+          "text": "Wait: what if a loop burns five hundred dollars in twenty minutes on Saturday afternoon? That is where Lock three shines: an in-app Redis velocity breaker!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "walking through how clean, graceful, and fast a Redis breaker works",
+          "trigger_word": "increment",
+          "pause_after_ms": 1100,
+          "text": "Increment two simple Redis counters on every AI call: user daily requests capped at, say, twenty-five, and app-wide hourly spend capped at twenty-five dollars! <short pause> Hit either ceiling and your code trips into safe pause mode within sixty seconds, shows users a calm banner reading 'Daily AI capacity reached'. And pings your team Slack immediately! Pair that with cloud Budget Alerts at fifty, eighty, and one hundred percent of monthly forecast."
+        },
+        {
+          "speaker": "Sam",
+          "style": "pointing out testing your breaker deliberately on staging",
+          "trigger_word": "staging",
+          "pause_after_ms": 400,
+          "text": "Test your Redis breaker intentionally on Staging! Lower the test cap to three requests per minute, click Submit four times, and confirm the calm pause banner and Slack alert fire on click four. Never wait for a real holiday loop to find out whether your shutoff valve actually works!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Bounded Blast-Radius Billing",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Open vs. Valve",
+        "bad_tag": "UNCAPPED",
+        "bad_text": "No Limits · Lag",
+        "bad_meta": "$15K SHOCK",
+        "good_tag": "3 CAPS",
+        "good_text": "Max 10 · Key · Redis",
+        "good_meta": "$500 BOUNDED",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "adding one smart check on recursive loop protection in queues and webhooks",
+          "trigger_word": "recursive",
+          "pause_after_ms": 400,
+          "text": "And stop recursive loops at the root! Give every background worker job a max_attempts ceiling of three to five tries. And add a correlation hop counter so a webhook can NEVER trigger itself endlessly across two systems."
+        },
+        {
+          "speaker": "Clara",
+          "style": "connecting mathematical max spend straight to CFO approval",
+          "trigger_word": "cfo",
+          "pause_after_ms": 750,
+          "text": "When you tell your CFO 'Mathematically, even under the worst imaginable weekend bug. This app CANNOT spend more than five hundred dollars in a month', budget approvals happen in five minutes instead of five weeks!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting cloud anomaly detection as a zero-effort bonus layer",
+          "trigger_word": "anomaly",
+          "pause_after_ms": 400,
+          "text": "Also flip on AWS Cost Anomaly Detection or GCP Billing Anomaly Alerts in two clicks! Even if an unmonitored database backup or log stream suddenly jumps three hundred percent overnight, your team gets a Slack ping the very next morning."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Never Ship An Uncapped Credit Card",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Bound Worst-Case Spend",
+        "stamp": "3 HARD CAPS",
+        "sub": "MAX BOXES · KEY CAP · BREAKER",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Fourteen cleanly",
+          "trigger_word": "sleep",
+          "pause_after_ms": 400,
+          "text": "Cap max instances, cap every project AI key, wire an hourly Redis breaker. And turn on fifty-eighty-hundred budget alerts so you sleep through every holiday weekend! Test every shutoff valve on Staging before launch day!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "bridging smoothly to Episode Fifteen on right-sizing $20/mo vs $4,000/mo stacks",
+          "trigger_word": "stacks",
+          "pause_after_ms": 750,
+          "text": "Worst-case spend is locked tight. Now how do you size day-to-day stacks cleanly so a 200-user tool costs eighty dollars a month instead of four thousand? Next in Episode Fifteen!"
+        }
+      ]
+    }
+  ]
+}

@@ -60,7 +60,7 @@
           "style": "warm, crisp, explaining why SaaS vendors cap every single API response",
           "trigger_word": "cap",
           "pause_after_ms": 750,
-          "text": "Almost every enterprise API refuses to dump fifty thousand rows into one giant JSON file. Instead, vendors cap each reply at fifty, one hundred, or two hundred records and quietly attach a tiny pointer telling you how to ask for the next bundle. If your script ignores that pointer, it returns HTTP 200 OK while silently throwing away ninety-five percent of your company's customers!"
+          "text": "Almost every enterprise API refuses to dump fifty thousand rows into one giant JSON file. Instead, vendors cap each reply at fifty, one hundred. Or two hundred records and quietly attach a tiny pointer telling you how to ask for the next bundle. If your script ignores that pointer, it returns HTTP 200 OK while silently throwing away ninety-five percent of your company's customers!"
         }
       ]
     },
@@ -90,14 +90,14 @@
           "style": "bringing the Moving Parade vs. Bookmark Ribbon analogy vividly to life",
           "trigger_word": "parade",
           "pause_after_ms": 750,
-          "text": "Picture counting floats in a moving parade sorted newest-first! You write down floats one through one hundred. While you turn your page, five brand-new accounts march onto the front of the parade. <short pause> Now old float ninety-six gets pushed down to slot one hundred one! When you request OFFSET 100, you double-count five floats, and if someone deletes three floats ahead, three live accounts slide backward into page one and vanish completely!"
+          "text": "Picture counting floats in a moving parade sorted newest-first! You write down floats one through one hundred. While you turn your page, five brand-new accounts march onto the front of the parade. <short pause> Now old float ninety-six gets pushed down to slot one hundred one! When you request OFFSET 100, you double-count five floats. And if someone deletes three floats ahead, three live accounts slide backward into page one and vanish completely!"
         },
         {
           "speaker": "Sam",
           "style": "connecting straight to cursor tokens with clarity",
           "trigger_word": "bookmark",
           "pause_after_ms": 400,
-          "text": "Whereas a Cursor Token, sometimes called next_page_token or starting_after, acts as a physical bookmark ribbon pinned straight onto the exact last record ID you read! Even if fifty new rows arrive ahead, the API resumes right after your bookmark with zero skipped rows."
+          "text": "Whereas a Cursor Token, sometimes called next_page_token or starting_after. Acts as a physical bookmark ribbon pinned straight onto the exact last record ID you read! Even if fifty new rows arrive ahead, the API resumes right after your bookmark with zero skipped rows."
         }
       ]
     },

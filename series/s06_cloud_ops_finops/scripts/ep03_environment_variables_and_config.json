@@ -1,0 +1,203 @@
+{
+  "series_id": "s06",
+  "series_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps",
+  "ep_num": "03",
+  "slug": "environment_variables_and_config",
+  "format": "core_course",
+  "phase": "Phase 1 · Runways, Config & Pre-Flight Gates",
+  "title": "Environment Variables & Why Config Never Lives in Code",
+  "youtube_title": "S06 Ep 03: Environment Variables Explained (Never Commit .env Files or Hardcode URLs)",
+  "mental_model": "Cockpit Instrument Dials vs. Welded Airplane Wings",
+  "accent": "brick",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A builder accidentally commits a local .env file containing an OpenAI and Postgres password into a GitHub repository; automated scraper bots harvest the key in 40 seconds and rack up $6,800 in crypto/AI abuse before breakfast.",
+  "tags": [
+    "environment variables explained",
+    "never commit .env file gitignore",
+    "NEXT_PUBLIC secret leak bug",
+    "12 factor app config secrets manager",
+    "fail fast env validation startup",
+    "non technical builders security",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S06 · EP 03",
+    "phase_tag": "CLOUD OPS & FINOPS",
+    "headline": "Keep Secrets Out",
+    "graphic_kicker": "COMMITTED .ENV FILE",
+    "graphic_big": "40 SEC",
+    "graphic_sub": "BOTS STEAL GIT KEYS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders hardcode Staging URLs or API keys inside source files, accidentally commit .env files into Git, or prefix private keys with NEXT_PUBLIC_ or VITE_ exposing them in browser bundles.",
+    "production_fix": "Separate welded code from runtime environment variables strictly: gitignore .env permanently, commit a safe placeholder .env.example, load Production secrets from a managed Secrets Manager, validate all required env vars at boot (fail fast), and never prefix private secrets with NEXT_PUBLIC_ or VITE_.",
+    "prompt_to_probe_ai": "Audit our app's configuration and environment variables: verify .env is listed in .gitignore and absent from Git history, generate a clean .env.example with placeholder values only, add a strict startup Zod/Pydantic env validator that fails fast if any required variable is missing, and verify zero private keys use NEXT_PUBLIC_ or VITE_ prefixes.",
+    "arb_infosec_question": "If an attacker downloads your entire Git repository or inspects browser DevTools network bundles, can they recover a single database password or vendor API key?",
+    "agent_rule": "Keep 100% of environment-specific URLs and secrets out of source code and Git; gitignore .env, maintain .env.example, validate required env vars at startup, store Prod secrets in a Secrets Manager, and never use NEXT_PUBLIC_/VITE_ on private keys."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Forty Seconds From 'git push' To $6,800 In Stolen API Charges",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "40-Second Key Heist",
+        "stat": "40 sec",
+        "stat_label": "Time For Bots To Steal A Committed .env Key",
+        "sub": "DELETING IT NEXT COMMIT FAILS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sharing one of the fastest financial disasters in modern software building",
+          "trigger_word": "seconds",
+          "pause_after_ms": 400,
+          "text": "Here is a terrifying statistic every builder should memorize: automated bots scan public GitHub commits continuously every single second. When a builder accidentally commits a dot-env file holding an AI or cloud API key. Bots scrape it in under forty seconds and run up six thousand eight hundred dollars in charges before you even spot your mistake!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm, adding the vital Git history truth everyone learns the hard way",
+          "trigger_word": "history",
+          "pause_after_ms": 750,
+          "text": "And remember: Git is a permanent Flight Recorder! Simply deleting dot-env in your NEXT commit does NOT erase the key from Git history! Any exposed key must be assumed compromised and rotated immediately. Picture welded airplane wings versus cockpit dials: your CODE is welded steel identical on every flight. Environment Variables are the cockpit dials set differently for Dev, Staging, and Production!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Four Rules For Clean Environment Variables (.gitignore, .env.example & Vaults)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Config Rules",
+        "rungs": [
+          ".env In .gitignore",
+          "Commit .env.example",
+          "Use Cloud Vault",
+          "Fail Fast On Boot"
+        ],
+        "highlight_index": 3,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "walking through the clean four-rule setup for every new repo",
+          "trigger_word": "exact",
+          "pause_after_ms": 400,
+          "text": "Give us the exact four-step config hygiene checklist to run on minute one of every new project!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crisp walkthrough of all four rules",
+          "trigger_word": "boot",
+          "pause_after_ms": 1100,
+          "text": "Rule one: add dot-env and dot-env-local to dot-gitignore BEFORE your very first commit, and turn on GitHub Secret Scanning! Rule two: commit ONE safe template file named dot-env-example containing variable names with blank placeholders so teammates know what settings exist without seeing real keys. <short pause> Rule three: in Staging and Production, inject secrets strictly from your cloud Secrets Manager, never pasting keys into Slack or Dockerfiles. Rule four: validate every required variable on server boot. So a missing key crashes immediately on startup with a clear message instead of throwing mysterious errors at two AM!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Sneakiest Frontend Leak: NEXT_PUBLIC_ And VITE_ Prefixes",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Browser vs. Server Vars",
+        "left_tag": "NEXT_PUBLIC_ / VITE_",
+        "left_text": "Shipped To Every Browser",
+        "wall_text": "PUBLIC",
+        "right_tag": "SERVER-ONLY VAR",
+        "right_text": "Stays Locked In Backend",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "calling out the classic modern web-framework trap AI coding tools trigger",
+          "trigger_word": "watch",
+          "pause_after_ms": 400,
+          "text": "Watch out for the number-one mistake builders make in Next.js or Vite! Your frontend code cannot read a server variable called OPENAI_API_KEY. So the AI agent helpfully 'fixes' the error by renaming it NEXT_PUBLIC_OPENAI_API_KEY or VITE_SUPABASE_SERVICE_KEY!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warning sharply what that single prefix actually does",
+          "trigger_word": "anything",
+          "pause_after_ms": 750,
+          "text": "Anything prefixed with NEXT_PUBLIC_ or VITE_ gets baked literally in plain text straight into the JavaScript file downloaded to EVERY user's browser! Reserve public prefixes strictly for harmless public values like your app logo URL or public analytics ID. Every single secret, LLM key, database URL, and Stripe secret stays 100% server-only!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "telling builders exactly what to do in the first five minutes if a key DOES leak",
+          "trigger_word": "someone",
+          "pause_after_ms": 400,
+          "text": "Wait: what if someone watching this realizes they ALREADY pushed a key to a repo last week? Do NOT panic and waste ten minutes trying fancy Git history scrubbing first! Step one, in sixty seconds flat: REVOKE and rotate the exposed key in Stripe, OpenAI, or AWS immediately so it becomes worthless! THEN scrub Git history and alert InfoSec transparently."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Config vs. Code: Zero Re-Editing When Moving Staging To Prod",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Hardcoded vs. Env",
+        "bad_tag": "HARDCODED",
+        "bad_text": "Edit URLs Per Deploy",
+        "bad_meta": "WRONG DB RISK",
+        "good_tag": "ENV DIALS",
+        "good_text": "1 Build · Swap Config",
+        "good_meta": "CLEAN DEPLOYS",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "connecting clean environment variables directly back to Episode Two's three runways",
+          "trigger_word": "dials",
+          "pause_after_ms": 400,
+          "text": "Notice how clean deployments become when ZERO URLs or keys live inside code! The exact same tested build artifact moves from Staging to Production untouched; only the environment dials swap from Staging Postgres to Prod Postgres!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming this is the classic Twelve-Factor App rule engineers respect instantly",
+          "trigger_word": "twelve",
+          "pause_after_ms": 750,
+          "text": "Software engineers call that Principle Three of the Twelve-Factor App: strict separation of config from code. Open any PR containing zero hardcoded hostnames or keys and InfoSec nods immediately."
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why non-secret toggles belong in config too",
+          "trigger_word": "environment",
+          "pause_after_ms": 750,
+          "text": "Environment variables hold more than passwords! Put feature limits, rate-limit thresholds. And safe email-sink addresses in environment config too so you can tune staging and production independently without editing code or redeploying."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Weld The Code, Dial The Config",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Zero Secrets In Git",
+        "stamp": "ENV + VAULT",
+        "sub": "GITIGNORE · FAIL FAST · SERVER ONLY",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "locking in the takeaway crisply",
+          "trigger_word": "clean",
+          "pause_after_ms": 400,
+          "text": "Gitignore dot-env on minute one, commit clean dot-env-example, validate vars at startup, and NEVER attach NEXT_PUBLIC_ or VITE_ to a private key!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "bridging smoothly to Episode Four on automated CI/CD pre-flight gates",
+          "trigger_word": "checks",
+          "pause_after_ms": 750,
+          "text": "Now what checks EVERY pull request automatically for leaked secrets, broken tests, and bad SQL BEFORE any plane gets cleared for takeoff? Next in Episode Four: CI/CD Pipelines!"
+        }
+      ]
+    }
+  ]
+}

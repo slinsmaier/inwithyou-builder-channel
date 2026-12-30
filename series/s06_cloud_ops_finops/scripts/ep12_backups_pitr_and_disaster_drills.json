@@ -1,0 +1,210 @@
+{
+  "series_id": "s06",
+  "series_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps",
+  "ep_num": "12",
+  "slug": "backups_pitr_and_disaster_drills",
+  "format": "core_course",
+  "phase": "Phase 2 · Fearless Releases, Monitoring & Recovery",
+  "title": "Backups, Point-in-Time Recovery & Disaster Drills",
+  "youtube_title": "S06 Ep 12: Database Backups, Point-in-Time Recovery (PITR), RPO, RTO & Restore Drills",
+  "mental_model": "The Airport Fire Drill & Time-Machine Rewind Dial",
+  "accent": "teal",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "After a bad SQL update zeroes out 8,000 customer account balances at 2:14 PM, a team tries restoring their nightly backup for the very first time and discovers the backup cron script has been silently failing for four months.",
+  "tags": [
+    "Postgres PITR point in time recovery",
+    "RPO vs RTO explained plain english",
+    "database backup restore drill SOC2",
+    "untested backup is not a backup",
+    "disaster recovery for internal apps",
+    "non technical builders Cloud Ops",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S06 · EP 12",
+    "phase_tag": "CLOUD OPS & FINOPS",
+    "headline": "Test Your Backups",
+    "graphic_kicker": "UNTESTED = NO BACKUP",
+    "graphic_big": "PITR 2:13",
+    "graphic_sub": "REWIND TO 1 MIN BEFORE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders assume 'managed cloud means backups are handled' without turning on Point-in-Time Recovery (PITR), defining RPO/RTO targets, or ever actually testing a restore drill before an emergency hits.",
+    "production_fix": "Turn on managed Postgres automated daily snapshots PLUS continuous Point-in-Time Recovery (WAL archiving) replicated to a separate backup region, document exact RPO and RTO targets in your runbook, and run a 15-minute restore drill into a fresh Staging DB every quarter.",
+    "prompt_to_probe_ai": "Document and verify our database disaster recovery setup: confirm automated encrypted snapshots plus continuous Point-in-Time Recovery (PITR) are enabled on Production Postgres, write our exact RPO and RTO targets into RUNBOOK.md, and provide a step-by-step 15-minute quarterly restore drill restoring Production's backup into an isolated test instance.",
+    "arb_infosec_question": "If an erroneous script deletes half your invoices table at 2:14 PM today, how many minutes of data do you lose (RPO), how fast are you back online (RTO), and when did you last test a real restore?",
+    "agent_rule": "Enable automated encrypted snapshots plus continuous Point-in-Time Recovery (PITR) on every Production database, document explicit RPO and RTO goals, and verify backup integrity with scheduled quarterly restore drills."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Backup Script That Had Silently Failed For Four Straight Months",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Schrodinger's Backup",
+        "stat": "4 Months",
+        "stat_label": "Backup Cron Silently Broken Until Crash",
+        "sub": "UNTESTED BACKUP = ZERO BACKUP",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sharing the single scariest lesson in all of corporate infrastructure",
+          "trigger_word": "zeroed",
+          "pause_after_ms": 400,
+          "text": "At two-fourteen PM on a Wednesday, an operations script ran an UPDATE query missing its WHERE clause and accidentally zeroed out eight thousand customer account balances! Everyone exhaled saying 'Thank goodness we have nightly backups!' Then they opened the backup bucket and discovered the custom pg_dump script had failed with a password error four months earlier! Every single backup file was zero bytes!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm, serious, establishing the iron law of disaster recovery",
+          "trigger_word": "drills",
+          "pause_after_ms": 750,
+          "text": "Memorize the oldest law in Operations: an untested backup is NOT a backup, it is a wish! Picture an airport fire brigade that never actually connects its hoses to a hydrant until a jet catches fire. Every production corporate app needs two exact things: Point-in-Time Recovery AND quarterly restore drills."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "RPO & RTO In 30 Seconds (The Only Two Numbers Executives Care About)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "RPO vs. RTO Clearly",
+        "left_tag": "RPO · DATA LOSS",
+        "left_text": "Max Minutes Lost",
+        "wall_text": "+",
+        "right_tag": "RTO · DOWNTIME",
+        "right_text": "Max Minutes Offline",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking Clara to decode RPO and RTO cleanly for SOC2 questionnaires",
+          "trigger_word": "corporate",
+          "pause_after_ms": 400,
+          "text": "Every corporate InfoSec questionnaire and SOC2 auditor asks for TWO acronyms: RPO and RTO! Translate both in twenty seconds so builders never confuse them."
+        },
+        {
+          "speaker": "Clara",
+          "style": "unforgettable two-line distinction",
+          "trigger_word": "recovery",
+          "pause_after_ms": 750,
+          "text": "RPO, Recovery Point Objective, measures how much DATA you can afford to lose going backward in time! If you ONLY take midnight nightly backups and crash at two-fourteen PM, you lose FOURTEEN HOURS of Wednesday's orders! RTO, Recovery Time Objective, measures how long the app can stay OFFLINE while you restore! For example: RPO under five minutes, RTO under sixty minutes."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Point-In-Time Recovery (PITR): Rewinding Postgres To 2:13:55 PM",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Time-Machine Rewind",
+        "nodes": [
+          "Daily Snapshot",
+          "Continuous WAL",
+          "Bug At 2:14:00",
+          "Restore 2:13:55"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining how managed Postgres achieves near-zero data loss effortlessly",
+          "trigger_word": "minute",
+          "pause_after_ms": 400,
+          "text": "How do we get a five-minute RPO without paying a fortune for custom backup scripts? Turn on Managed Postgres Point-in-Time Recovery, or PITR, inside AWS RDS, Google Cloud SQL, or Neon!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining how PITR works like a physical rewind dial",
+          "trigger_word": "dialed",
+          "pause_after_ms": 1100,
+          "text": "PITR pairs automated encrypted daily snapshots with continuous Write-Ahead Log archiving every few seconds! <short pause> When that bad UPDATE runs at two-fourteen-zero-zero PM. You spin up a brand-new clone of your database dialed straight to two-thirteen-fifty-five PM, literally five seconds BEFORE the bad query ran! Zero lost Wednesday morning orders, and your live database stays untouched while you verify the recovered rows!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 15-Minute Quarterly Restore Drill (Plus Separate S3 Versioning)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Hope vs. Drill",
+        "bad_tag": "CRON HOPE",
+        "bad_text": "0-Byte Files",
+        "bad_meta": "TOTAL LOSS",
+        "good_tag": "PITR + DRILL",
+        "good_text": "Rewind + Test",
+        "good_meta": "SOC2 PROOF",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "reminding builders about binary S3 files alongside Postgres rows",
+          "trigger_word": "versioning",
+          "pause_after_ms": 400,
+          "text": "Wait: do NOT forget your uploaded W-9 PDFs and expense receipts living in S3! Turning on S3 Bucket Versioning and Object Lock takes two clicks and protects uploaded documents from accidental deletion or ransomware right alongside Postgres PITR!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "specifying the exact 15-minute quarterly drill that checks off SOC2 effortlessly",
+          "trigger_word": "quarter",
+          "pause_after_ms": 750,
+          "text": "Put one recurring fifteen-minute calendar invite every quarter. Restore yesterday's Production PITR snapshot into a temporary isolated test instance, run three row-count queries proving data integrity. Record the exact restore minutes against your RTO goal, screenshot the log for SOC2 auditors. And delete the test clone cleanly!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting cross-region backup replication for major cloud region outages",
+          "trigger_word": "check",
+          "pause_after_ms": 400,
+          "text": "Check one more checkbox inside AWS RDS or Cloud SQL: copy your encrypted automated backups to a SECOND geographic region! Even if an entire primary cloud region goes dark for six hours, your company's financial ledger sits safe across the country."
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming cross-region backup copies cost pennies for huge peace of mind",
+          "trigger_word": "cross",
+          "pause_after_ms": 750,
+          "text": "Cross-region encrypted backup replication costs a few dollars a month for most internal databases. And immediately satisfies Enterprise Business Continuity reviews without paying for expensive active-active servers!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "tying restore proof straight to customer and executive confidence",
+          "trigger_word": "auditor",
+          "pause_after_ms": 400,
+          "text": "Show your CFO and SOC2 auditor a clean dated log proving last month restore drill succeeded in eleven minutes. Disaster recovery turns from a scary question into your strongest credibility asset!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Phase Two Cleared: Fearless Releases & Rewindable Data",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Proven Time Machine",
+        "stamp": "PITR + DRILL",
+        "sub": "TEST QUARTERLY · PROTECT S3",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Phase Two of Series Six crisply",
+          "trigger_word": "managed",
+          "pause_after_ms": 400,
+          "text": "Turn on managed Postgres PITR plus S3 Versioning, write explicit RPO and RTO targets in your runbook, and prove restores work every single quarter!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Phase Three of Series Six coming in our next sprint",
+          "trigger_word": "billing",
+          "pause_after_ms": 750,
+          "text": "That wraps Phase Two of Cloud Ops and FinOps! Next up in Phase Three, Episode Thirteen: decoding cloud billing anatomy and protecting your budget from surprise fifteen-thousand-dollar cloud and AI invoices!"
+        }
+      ]
+    }
+  ]
+}

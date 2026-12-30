@@ -1,0 +1,205 @@
+{
+  "series_id": "s06",
+  "series_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps",
+  "ep_num": "13",
+  "slug": "cloud_billing_anatomy",
+  "format": "core_course",
+  "phase": "Phase 3 · FinOps, Ownership & Go-Live Runbooks",
+  "title": "Cloud Billing Anatomy: Compute, Storage, Egress & Database",
+  "youtube_title": "S06 Ep 13: Cloud Billing Anatomy Explained (Compute, Database, Storage & Hidden Egress Fees)",
+  "mental_model": "Reading An Airline Fuel, Gate, Cargo & Landing Fee Invoice",
+  "accent": "ochre",
+  "estimated_duration_sec": 310,
+  "corporate_hook": "A builder expects a $120/month cloud bill for a small internal document app, then gets hit with a $1,950 invoice driven almost entirely by cross-region S3 data egress and an oversized idle NAT Gateway.",
+  "tags": [
+    "cloud billing explained AWS GCP",
+    "data egress fees NAT gateway trap",
+    "FinOps for non technical builders",
+    "reading AWS GCP cloud invoice",
+    "cloud cost tagging owner department",
+    "non technical builders Cloud Ops",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S06 · EP 13",
+    "phase_tag": "CLOUD OPS & FINOPS",
+    "headline": "Read Cloud Bills",
+    "graphic_kicker": "4 BILLING BUCKETS",
+    "graphic_big": "EGRESS",
+    "graphic_sub": "THE HIDDEN CLOUD TAX"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders estimate cloud costs strictly from web server compute pricing while ignoring always-on managed databases, log ingestion volume, NAT Gateway per-gigabyte processing fees, and cross-region data egress.",
+    "production_fix": "Audit cloud bills across four clean buckets (Compute, Database, Storage/Logs, and Network Egress), co-locate app servers and Postgres in the same region, add free S3/Storage VPC Endpoints, and tag every single cloud resource with app, env, and cost_center.",
+    "prompt_to_probe_ai": "Estimate the monthly cloud bill for our architecture across all four buckets: Compute containers, Managed Postgres + Staging auto-sleep, Object Storage + Log ingestion retention, and Network/NAT Egress. Verify our app and database sit in the same cloud region, confirm a free S3 Gateway VPC Endpoint is configured, and attach owner/app/env cost tags to every resource.",
+    "arb_infosec_question": "Where are your app, database, and file storage hosted geographically, how are all resources cost-tagged for FinOps, and what stops surprise data egress fees?",
+    "agent_rule": "Co-locate app compute, Postgres, and Object Storage in the same cloud region with free storage VPC endpoints, estimate all four cloud billing buckets (Compute, DB, Storage/Logs, Egress), and tag every resource with app, env, and owner."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $1,950 Cloud Bill On A Tiny $120 Internal Document App",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Hidden Egress Shock",
+        "stat": "$1,950",
+        "stat_label": "Monthly Invoice On A $120 Internal App",
+        "sub": "NAT GATEWAY + CROSS-REGION",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "opening Phase Three with a super common cloud invoice surprise",
+          "trigger_word": "shock",
+          "pause_after_ms": 400,
+          "text": "Welcome to Phase Three of Cloud Ops and FinOps! Picture opening your very first real AWS or Google Cloud bill for a modest internal PDF app. You estimated one hundred twenty dollars a month for your container and Postgres database. Instead, the Finance invoice shows a shock: one thousand nine hundred fifty dollars!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, introducing the Airport Invoice physical mental model",
+          "trigger_word": "buckets",
+          "pause_after_ms": 750,
+          "text": "Cloud invoices look intimidating because AWS and GCP list three hundred cryptic line items! Strip away the jargon and every cloud bill falls into FOUR simple buckets: Compute, Database, Storage plus Logs, and Network Egress. Just like an airline invoice splits fuel, hangar rent, cargo storage, and landing fees!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Buckets 1, 2 & 3: Predictable Compute, Managed DB & Log Creep",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Four Billing Buckets",
+        "rungs": [
+          "Compute (CPUs)",
+          "Database (Postgres)",
+          "Storage + Logs",
+          "Egress (Tax)"
+        ],
+        "highlight_index": 3,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the first three buckets cleanly in plain English",
+          "trigger_word": "predictable",
+          "pause_after_ms": 750,
+          "text": "Buckets one and two are super predictable. Compute bills CPU and memory seconds your containers actually run. Database bills your managed Postgres size plus storage gigabytes and backups. Bucket three covers S3 files, which cost pennies, PLUS log ingestion into Datadog or CloudWatch, which silently explodes if verbose debug logs stay turned on!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting the exact fourth bucket that caused the $1,950 surprise",
+          "trigger_word": "egress",
+          "pause_after_ms": 400,
+          "text": "Now zoom in on Bucket four: Network Egress! Uploading files INTO the cloud is almost always free. Pulling gigabytes OUT to the public internet, OR copying files between two different cloud regions, OR routing S3 downloads through a NAT Gateway triggers steep per-gigabyte fees!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Three Simple Architectural Rules That Slash Hidden Cloud Taxes",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Zero Wasted Transfer",
+        "nodes": [
+          "Same Region",
+          "Free S3 Endpoint",
+          "CDN Static Assets",
+          "Tag All Boxes"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "laying out three dead-simple habits that erase 90% of surprise infrastructure charges",
+          "trigger_word": "region",
+          "pause_after_ms": 1100,
+          "text": "Three effortless rules kill hidden transfer fees forever! Rule one: keep your web containers, background workers, Postgres database, and S3 bucket inside the EXACT same cloud region, like us-east-1 or europe-west3! Zero cross-region transfer bills and faster latency too! <short pause> Rule two: enable a free private S3 or Cloud Storage VPC Gateway Endpoint so internal file reads never touch a paid NAT Gateway. Rule three: serve heavy images and static JS bundles through a CDN edge cache instead of your origin server!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding mandatory FinOps resource tagging so Finance knows who owns every dollar",
+          "trigger_word": "tags",
+          "pause_after_ms": 400,
+          "text": "And NEVER spin up a single database, bucket, or container without four mandatory FinOps tags: app name, environment like prod or staging, owner team email, and Finance cost center! Untagged zombie test databases are the #1 source of wasted corporate cloud spend!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing out log sampling and debug-mode hygiene",
+          "trigger_word": "debug",
+          "pause_after_ms": 750,
+          "text": "Watch one sneaky Bucket Three killer too: leaving verbose DEBUG logging turned on in Production! Logging every raw SQL row and HTTP payload for two thousand users can turn a twenty-dollar monitoring bill into eight hundred dollars overnight. Keep Production strictly at INFO and WARN levels!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. FinOps-Clean Cloud Blueprint",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Blind vs. Tagged",
+        "bad_tag": "UNTAGGED",
+        "bad_text": "2 Regions · NAT",
+        "bad_meta": "$1,950 SHOCK",
+        "good_tag": "TAGGED",
+        "good_text": "1 Region · Free S3",
+        "good_meta": "$115 STEADY",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "giving a quick 5-minute weekly billing habit for app owners",
+          "trigger_word": "friday",
+          "pause_after_ms": 400,
+          "text": "Build one tiny five-minute Friday habit: open your cloud Cost Explorer filtered by your app tag and glance at the seven-day bar chart! Spotting a sudden fifty-dollar spike on Day Two prevents a fifteen-hundred-dollar shock on Day Thirty."
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming how thrilled FinOps teams are when app owners watch their own bars",
+          "trigger_word": "finance",
+          "pause_after_ms": 750,
+          "text": "Tag every cloud box, keep storage in one region, and watch weekly cost bars proactively. Finance treats internal engineering budgets as disciplined investments instead of risky black holes."
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting cleanup of unattached disks and snapshots",
+          "trigger_word": "orphan",
+          "pause_after_ms": 400,
+          "text": "Also check once a quarter for orphan cloud disks, stale test snapshots, and forgotten load balancers left behind after deleting old prototype apps! Ten forgotten test boxes quietly burn three hundred dollars every single month while nobody looks. A quick ten-minute quarterly sweep pays for itself ten times over!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Master All Four Buckets Before You Scale",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Own Every Dollar",
+        "stamp": "4 BUCKETS + TAGS",
+        "sub": "1 REGION · FREE ENDPOINT",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Thirteen cleanly",
+          "trigger_word": "four",
+          "pause_after_ms": 400,
+          "text": "Check all four billing buckets, co-locate compute, database, and storage in one region with free storage endpoints, and tag every single cloud resource!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Episode Fourteen on hard caps stopping $15K cloud and AI bills",
+          "trigger_word": "caps",
+          "pause_after_ms": 750,
+          "text": "Now you know how to read the bill! Next in Episode Fourteen: wiring hard budget caps and automated circuit breakers so a rogue weekend loop can NEVER run up a fifteen-thousand-dollar cloud or AI invoice!"
+        }
+      ]
+    }
+  ]
+}

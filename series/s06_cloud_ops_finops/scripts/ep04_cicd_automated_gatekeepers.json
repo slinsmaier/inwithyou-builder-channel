@@ -1,0 +1,217 @@
+{
+  "series_id": "s06",
+  "series_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps",
+  "ep_num": "04",
+  "slug": "cicd_automated_gatekeepers",
+  "format": "core_course",
+  "phase": "Phase 1 · Runways, Config & Pre-Flight Gates",
+  "title": "CI/CD Pipelines: Automated Gatekeepers Before Deploy",
+  "youtube_title": "S06 Ep 04: CI/CD Pipelines Explained (Automated Security & Test Gates Before Every Deploy)",
+  "mental_model": "The Automated Pre-Flight Safety Inspection Checklist",
+  "accent": "teal",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A small Friday afternoon text tweak ships straight to Production by hand without running automated checks, silently introducing a missing parenthesis that breaks login for all 1,200 employees until Monday morning.",
+  "tags": [
+    "CI CD explained plain english",
+    "GitHub Actions pre flight checks",
+    "automated security secret scanning CI",
+    "continuous integration continuous deployment",
+    "blocking broken merges CI",
+    "non technical builders Cloud Ops",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S06 · EP 04",
+    "phase_tag": "CLOUD OPS & FINOPS",
+    "headline": "Automate Pre-Flight",
+    "graphic_kicker": "CI/CD GATEKEEPERS",
+    "graphic_big": "5 GATES",
+    "graphic_sub": "NO RED BUILD SHIPS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders deploy manually straight from their laptop (vercel deploy or git push prod) with zero automated CI checks, relying on human memory to run tests, check types, or catch leaked secrets.",
+    "production_fix": "Wire a fast (< 3 min) GitHub Actions CI pipeline blocking every Pull Request merge unless five automated gates turn green: lint + typecheck, secret & dependency vulnerability scan, unit + 403 IDOR authorization tests, DB migration sanity check, and build verification.",
+    "prompt_to_probe_ai": "Create a fast GitHub Actions CI workflow that runs automatically on every Pull Request and blocks merge on any failure across five gates: (1) linter and strict typecheck, (2) secret and dependency CVE scanner, (3) unit tests plus automated 403 IDOR authorization tests, (4) Postgres migration check against a fresh container, and (5) production build verification.",
+    "arb_infosec_question": "What automated checks run on every Pull Request before code reaches Production, and can a developer bypass a failing security or test gate?",
+    "agent_rule": "Never deploy manually from a local laptop without automated CI/CD; enforce a < 3-minute GitHub Actions pipeline checking lint/types, secrets/CVEs, authorization tests, migrations, and build before any merge to main."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Innocent Friday Typo That Locked Out 1,200 Staff All Weekend",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Manual Laptop Deploy",
+        "stat": "1 Typo",
+        "stat_label": "Manual Push Broke Login All Weekend",
+        "sub": "ZERO AUTOMATED CHECKS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "telling a super relatable Friday afternoon manual-deploy disaster",
+          "trigger_word": "typo",
+          "pause_after_ms": 400,
+          "text": "Friday at four-thirty PM. A builder fixed one tiny spelling typo on a button label and ran a quick manual deploy straight from his laptop without re-running tests! Turns out his editor had accidentally deleted one closing brace in the auth file. Login crashed for twelve hundred employees right as everyone headed home!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, introducing the Automated Pre-Flight Inspection model",
+          "trigger_word": "commercial",
+          "pause_after_ms": 750,
+          "text": "Commercial airlines NEVER rely on a tired pilot's memory on Friday afternoon to check wing flaps and fuel sensors! They enforce a mandatory mechanical Pre-Flight Checklist. <short pause> In software, that exact automated gatekeeper is called CI/CD: Continuous Integration and Continuous Deployment."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "CI vs. CD In 30 Seconds Flat",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "CI vs. CD Clearly",
+        "left_tag": "CI · INSPECT",
+        "left_text": "Lint · Secrets · Tests",
+        "wall_text": "GREEN",
+        "right_tag": "CD · LAUNCH",
+        "right_text": "Auto Deploy Staging -> Prod",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking for the crisp 30-second distinction between CI and CD",
+          "trigger_word": "engineers",
+          "pause_after_ms": 400,
+          "text": "Engineers say 'CI/CD' as one single breath. Separate CI and CD cleanly in thirty seconds so any business leader can talk about both fluently!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crystal-clear two-half explanation",
+          "trigger_word": "robot",
+          "pause_after_ms": 750,
+          "text": "CI, Continuous Integration, is your strict Inspector Robot running automatically inside GitHub Actions on EVERY single Pull Request before merge. It builds the app on a clean virtual box and runs every test so 'it worked on my laptop!' dies forever! CD, Continuous Deployment, is your automated Launch Conveyor. The instant a PR passes CI and gets human approval to merge into main. CD pushes that exact tested artifact to Staging automatically, and to Production once cleared!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Five Automated CI Gates Every Corporate App Needs",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Five CI Gates",
+        "nodes": [
+          "Lint + Types",
+          "Secret Scan",
+          "403 Tests",
+          "Build + DB"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "listing the exact five checks our Inspector Robot must run on every PR",
+          "trigger_word": "five",
+          "pause_after_ms": 400,
+          "text": "What exact five checks should we tell our AI coding agent to put inside our GitHub Actions workflow on Day One?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering all five high-signal gates in clean order",
+          "trigger_word": "gate",
+          "pause_after_ms": 1100,
+          "text": "Gate one: Linter and strict Type Checker, catching typos and broken function calls in ten seconds. Gate two: Secret Scanner plus Dependency Vulnerability Audit, blocking any accidental dot-env key or critical CVE package! Gate three: Automated Unit, 403 IDOR Authorization, and AI Golden Eval tests! <short pause> Gate four: Database Migration Sanity Check applying your SQL migrations against a clean test Postgres box. Gate five: Full Production Build verification proving the bundle compiles cleanly!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding a great practical nuance on auto-deploying Staging vs. Production",
+          "trigger_word": "deployment",
+          "pause_after_ms": 400,
+          "text": "Here is the deployment rhythm most corporate Finance and InfoSec teams love best. Let CD auto-deploy every merged PR straight to Staging continuously so stakeholders test immediately. Then put ONE calm human 'Approve Production Deploy' button in GitHub Environments before promoting Staging to Production!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "approving that clean balance of speed and governance",
+          "trigger_word": "automated",
+          "pause_after_ms": 750,
+          "text": "Automated Staging plus one-click audited Production promotion gives you zero manual laptop errors AND clean separation of duties for SOC2!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Keep CI Under Three Minutes (Why Slow Pipelines Get Bypassed)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Fast vs. Slow CI",
+        "bad_tag": "28M PIPELINE",
+        "bad_text": "Slow + Flaky",
+        "bad_meta": "TEAM BYPASSES",
+        "good_tag": "2M PIPELINE",
+        "good_text": "Cached + Fast",
+        "good_meta": "TRUSTED GATE",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "raising a real human behavior lesson about CI speed",
+          "trigger_word": "bypass",
+          "pause_after_ms": 400,
+          "text": "Notice one super practical lesson from real engineering teams. If a CI pipeline takes twenty-five minutes or fails randomly half the time on flaky browser tests, busy builders start hunting for admin bypass buttons! Keep CI fast, ideally under two to three minutes, by caching dependencies and running heavy tests cleanly in parallel."
+        },
+        {
+          "speaker": "Clara",
+          "style": "tying green CI checks straight back to SOC2 and ARB compliance",
+          "trigger_word": "evidence",
+          "pause_after_ms": 750,
+          "text": "And best of all, every green GitHub Actions run leaves permanent timestamped SOC2 change-management evidence automatically, zero manual screenshots required!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reminding builders to add CI right on Day One, not after launch",
+          "trigger_word": "day",
+          "pause_after_ms": 750,
+          "text": "Wire that three-minute GitHub Actions file on Day One when your repo has just five files! Adding CI early takes ten minutes and keeps every single AI coding session honest from commit one. Bolting CI onto a messy app six months later always hurts."
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking failure notifications so broken main builds get fixed fast",
+          "trigger_word": "wire",
+          "pause_after_ms": 400,
+          "text": "Wire CI failure alerts straight to your team Slack channel too! If a nightly dependency check flags a critical security CVE in a package, Ops catches it Monday morning before auditors or attackers ever see it."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Never Deploy Manually From A Laptop Again",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Green Light Only",
+        "stamp": "5 CI GATES",
+        "sub": "UNDER 3 MIN · NO BYPASS",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Four cleanly",
+          "trigger_word": "deploying",
+          "pause_after_ms": 400,
+          "text": "Stop deploying straight from laptops! Wire a fast three-minute GitHub Actions CI pipeline guarding main across lint, secrets, authorization tests, migrations, and build."
+        },
+        {
+          "speaker": "Clara",
+          "style": "bridging straight into Episode Five on Serverless vs. Containers vs. Managed PaaS",
+          "trigger_word": "gates",
+          "pause_after_ms": 750,
+          "text": "Once your CI gates flash green, WHERE should CD actually deploy your app? Serverless functions, Docker containers, or Managed PaaS? Let us decode all three in Episode Five!"
+        }
+      ]
+    }
+  ]
+}

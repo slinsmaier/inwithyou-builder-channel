@@ -1,0 +1,205 @@
+{
+  "series_id": "s06",
+  "series_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps",
+  "ep_num": "07",
+  "slug": "preview_deployments_for_stakeholders",
+  "format": "core_course",
+  "phase": "Phase 2 · Fearless Releases, Monitoring & Recovery",
+  "title": "Preview Deployments: Testing Changes Safely With Stakeholders",
+  "youtube_title": "S06 Ep 07: Preview Deployments Explained (Let Stakeholders Click Real PR Links Before Merge)",
+  "mental_model": "The Private Test-Flight Cabin Before Boarding Passengers",
+  "accent": "teal",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A builder describes a new Finance approval flow over Slack screenshots, merges straight to Production, and discovers five minutes later that VPs hate the layout and need two extra fields.",
+  "tags": [
+    "preview deployments explained",
+    "PR preview URLs CI CD",
+    "stakeholder UAT testing before merge",
+    "ephemeral review environments security",
+    "Vercel Cloud Run preview URLs",
+    "non technical builders Cloud Ops",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S06 · EP 07",
+    "phase_tag": "CLOUD OPS & FINOPS",
+    "headline": "Test Live Previews",
+    "graphic_kicker": "EVERY PR GETS A URL",
+    "graphic_big": "1 LINK",
+    "graphic_sub": "CLICK BEFORE MERGE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders either merge UI and workflow changes straight to Production based on static screenshots OR leave temporary PR preview URLs wide open on the public internet with zero SSO login.",
+    "production_fix": "Configure CI/CD to spin up an ephemeral Preview Deployment URL on every Pull Request behind corporate SSO, pointed strictly at isolated synthetic Staging data, and auto-destroy the preview container the second the PR merges or closes.",
+    "prompt_to_probe_ai": "Configure ephemeral Preview Deployments for our Pull Requests: automatically spin up a unique preview URL on every PR, require corporate SSO login (never public anonymous URLs), connect strictly to isolated synthetic Staging data, and tear down the preview instance automatically when the PR closes.",
+    "arb_infosec_question": "Are your temporary Pull Request preview URLs gated behind corporate authentication and completely isolated from live Production data?",
+    "agent_rule": "Enable ephemeral Preview Deployments on Pull Requests for stakeholder sign-off before merge, strictly behind corporate auth, pointed at synthetic non-prod data, and auto-destroyed on PR close."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Static Screenshots Always Miss Real Workflow Bugs",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Screenshots Lie",
+        "stat": "1 Click",
+        "stat_label": "Reveals Edge Cases 10 Slides Hide",
+        "sub": "TEST LIVE BEFORE MERGE",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "energetic, opening Phase Two with a super familiar stakeholder mismatch",
+          "trigger_word": "screenshots",
+          "pause_after_ms": 400,
+          "text": "Welcome to Phase Two of Cloud Ops and FinOps! Think about how corporate builders usually ask Finance or Sales to review a new feature. You snap three static screenshots, paste them into Slack, and ask: 'Looks good?' The VP glances at them on her phone, drops a thumbs-up, and you merge straight to Production!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "painting the immediate five-minute regret after launch",
+          "trigger_word": "minutes",
+          "pause_after_ms": 400,
+          "text": "Five minutes later, Finance actually clicks through the real screens, hits a clumsy dropdown, notices the approval button sits below the fold, and wants two changes immediately! Now you are scrambling in live Production instead of catching it cleanly beforehand!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, introducing the Private Test-Flight Cabin model",
+          "trigger_word": "cabin",
+          "pause_after_ms": 750,
+          "text": "Picture inviting your Finance VP into a Private Test-Flight Cabin before a single paying passenger boards! That exact superpower is called a Preview Deployment. Every single Pull Request automatically gets its OWN temporary, clickable live URL like pr-42-expenses.staging.company.com!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "How Ephemeral PR Preview Links Transform Stakeholder UAT",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Ephemeral PR Loop",
+        "nodes": [
+          "Open PR #42",
+          "Auto Preview URL",
+          "VP Clicks Live",
+          "Merge -> Delete"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking through the four smooth automatic steps of Preview Deployments",
+          "trigger_word": "automatically",
+          "pause_after_ms": 750,
+          "text": "Watch how effortless modern CI/CD makes this! The moment you or your AI coding agent opens Pull Request number forty-two, GitHub Actions builds the branch and deploys a tiny isolated container automatically. Two minutes later, a bot comments right inside the PR: 'Preview live at pr-42.staging.company.com!'"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing the massive trust win with Finance and Ops leaders",
+          "trigger_word": "click",
+          "pause_after_ms": 400,
+          "text": "You drop that single link into Slack! Your Finance VP opens it on her laptop, clicks through two fake expense approvals, immediately spots a missing Cost Center column, and replies in two minutes! You tweak the branch, the exact same preview URL updates automatically, she confirms it feels great, and ONLY THEN do you click Merge! The second the PR merges, the temporary preview deletes itself cleanly!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Three Non-Negotiable InfoSec Locks On Preview URLs",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Lock Preview URLs",
+        "rungs": [
+          "Require Corporate SSO",
+          "Synthetic Staging DB Only",
+          "Zero Public Search Index",
+          "Auto-Delete On PR Close"
+        ],
+        "highlight_index": 0,
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "catching the huge security blind spot many Vercel and cloud defaults create",
+          "trigger_word": "public",
+          "pause_after_ms": 400,
+          "text": "Hold on! Here is a real corporate InfoSec trap! Out of the box, many cloud hosting platforms generate public preview URLs with ZERO login password! If someone shares a preview link or a crawler discovers it, unannounced pricing pages or internal prototypes sit exposed on the open internet!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering the four mandatory preview locks cleanly",
+          "trigger_word": "lock",
+          "pause_after_ms": 1100,
+          "text": "Lock every Preview Deployment with four simple rules from day one! Lock one: gate every preview URL behind corporate SSO, Cloudflare Access, or platform deployment protection so outsiders hit a login wall immediately. Lock two: add a robots noindex header so search engines never index staging screens. <short pause> Lock three: point previews strictly at synthetic Staging data, NEVER Production Postgres! Lock four: enforce automatic teardown when the PR closes so fifty zombie preview containers never rack up surprise cloud bills!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Protected Preview Sign-Off",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "PNGs vs. Previews",
+        "bad_tag": "BLIND MERGE",
+        "bad_text": "Static PNGs",
+        "bad_meta": "LATE REWORK",
+        "good_tag": "SSO PREVIEW",
+        "good_text": "Live PR Link",
+        "good_meta": "FAST UAT",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "highlighting how Preview URLs also speed up AI-assisted building directly",
+          "trigger_word": "verify",
+          "pause_after_ms": 400,
+          "text": "Notice how well Preview Deployments pair with AI coding agents! You never have to clone branches locally just to inspect a UI tweak. Open the PR preview link, click through three real user journeys, verify mobile and desktop layouts, and sign off with total confidence."
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding one crisp note on database migrations in previews",
+          "trigger_word": "migrations",
+          "pause_after_ms": 750,
+          "text": "When a PR includes a database schema change. Either spin up a tiny ephemeral Postgres branch per PR or test schema migrations cleanly on shared Staging right after merge before touching Production."
+        },
+        {
+          "speaker": "Sam",
+          "style": "sharing a quick stakeholder feedback etiquette tip on PR previews",
+          "trigger_word": "drop",
+          "pause_after_ms": 400,
+          "text": "Drop three crisp bullet points right above your preview link in Slack: what changed, which two buttons to test, and by what time you want feedback! Busy VPs click immediately when you hand them a two-minute guided test."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Let Stakeholders Fly Before Merging",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Click Before Merge",
+        "stamp": "SSO PREVIEWS",
+        "sub": "SYNTHETIC DATA · AUTO-DELETE",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Seven crisply",
+          "trigger_word": "link",
+          "pause_after_ms": 400,
+          "text": "Stop collecting sign-offs from static screenshots! Wire SSO-protected Preview Deployments pointed at synthetic data, let real users click the PR link, and auto-delete on merge."
+        },
+        {
+          "speaker": "Clara",
+          "style": "transitioning cleanly to Episode Eight on Feature Flags and Gradual Rollouts",
+          "trigger_word": "flags",
+          "pause_after_ms": 750,
+          "text": "Now what if a big feature is merged cleanly. Yet you want to turn it on for just ten pilot users before all three thousand employees see it? Next in Episode Eight: Feature Flags and Gradual Rollouts!"
+        }
+      ]
+    }
+  ]
+}

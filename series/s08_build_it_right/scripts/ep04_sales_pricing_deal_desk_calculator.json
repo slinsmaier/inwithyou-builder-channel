@@ -1,0 +1,420 @@
+{
+  "series_id": "s08",
+  "series_title": "Build It Right: Corporate App Blueprints",
+  "ep_num": "04",
+  "slug": "sales_pricing_deal_desk_calculator",
+  "format": "blueprint",
+  "phase": "Season 1 · Finance & Operations Blueprints",
+  "title": "Blueprint 04: Enterprise Sales Pricing & Deal-Desk Calculator",
+  "youtube_title": "Build It Right Ep 04: Enterprise Sales Pricing & Deal-Desk Calculator Blueprint (Full Architecture)",
+  "mental_model": "The Locked Pricing Ledger With A Fast Proposal Press",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · REVOPS BUILDER",
+  "estimated_duration_sec": 880,
+  "corporate_hook": "250 enterprise sales reps build multi-year quotes in broken Excel spreadsheets, leaking $380,000 a year in unauthorized discounts and stale promos while stalling quarter-end close. Clara and Sam architect a quarter-end-proof Deal-Desk Quote Calculator from scratch: versioned Postgres price books, server-enforced discount approval gates, live DB price locks, PgBouncer + composite indexes, async 202 PDF proposal workers, and Transactional Outbox Salesforce sync.",
+  "tags": [
+    "sales pricing calculator architecture",
+    "CPQ internal tool blueprint",
+    "deal desk discount approval engine",
+    "postgres effective dated pricing",
+    "async PDF worker queue 202",
+    "Salesforce outbox integration",
+    "corporate app blueprint",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "BUILD · 04",
+    "phase_tag": "CORPORATE APP BLUEPRINT",
+    "headline": "Deal-Desk Blueprint",
+    "graphic_kicker": "END-TO-END CPQ DESIGN",
+    "graphic_big": "Q4 PROOF",
+    "graphic_sub": "250 REPS · ZERO DRIFT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders let frontend React calculate volume discounts, cache prices in Redis without write invalidation, generate 18-second PDFs inline inside HTTP routes, and push quotes to Salesforce via fragile fire-and-forget API calls.",
+    "production_fix": "Architect CPQ tools around versioned Postgres price books with BIGINT cents, server-enforced discount tier gates, write-invalidated Redis reads with live DB price re-verification on lock, PgBouncer pooling + composite indexes, async 202 PDF generation to private S3, and a Postgres Transactional Outbox syncing to Salesforce via External ID UPSERT.",
+    "prompt_to_probe_ai": "Scaffold Slice 1 of our Deal-Desk Pricing Calculator strictly from SPEC.md: five normalized Postgres tables using BIGINT cents and effective-dated price_books, server-side discount tier validation enforcing manager/VP/CFO approval thresholds, live DB price re-verification on quote lock, PgBouncer-safe queries with composite indexes, async 202 PDF queue to private S3, and a Transactional Outbox syncing quotes to Salesforce Sandbox via External ID UPSERT.",
+    "arb_infosec_question": "Prove that a sales rep cannot tamper with browser JavaScript to issue a 35% unauthorized discount, stale promos cannot lock after Finance ends them, and 250 quarter-end PDF exports will not crash Postgres.",
+    "agent_rule": "Never compute binding sales discounts or totals solely in browser code or stale caches; enforce versioned Postgres price books, server-side approval matrices, live DB locks, async 202 PDF queues, and Outbox CRM syncs."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Stopping $380K/Year In Excel Pricing Leakage",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint Four: Deal Desk",
+        "stat": "$380K/yr",
+        "stat_label": "Margin Lost To Stale Excel Quotes",
+        "sub": "250 REPS · Q4 BURST TRAFFIC",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp host opening Episode Four of Build It Right",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Four of Build It Right. Today we design one of the highest-impact revenue apps a corporate builder can ship: an Enterprise Sales Pricing and Deal-Desk Calculator."
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic, painting the real revenue mess sitting inside Sales Ops",
+          "trigger_word": "excel",
+          "pause_after_ms": 400,
+          "text": "Here is what Finance and RevOps brought us this morning. Two hundred fifty sales reps build custom multi-year enterprise quotes inside an Excel workbook emailed around last March. Reps accidentally use outdated price tabs, apply unauthorized thirty-percent discounts, and wait two days for VP sign-off in messy Slack threads."
+        },
+        {
+          "speaker": "Sam",
+          "style": "quantifying the business prize clearly",
+          "trigger_word": "leakage",
+          "pause_after_ms": 400,
+          "text": "Finance audited last year's deals and measured three hundred eighty thousand dollars in margin leakage from stale spreadsheets alone! Commercial CPQ software quoted us one hundred forty thousand dollars a year plus a six-month implementation. So we want a clean internal calculator built right."
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm, framing the exact physical mental model before touching any tool",
+          "trigger_word": "ledger",
+          "pause_after_ms": 750,
+          "text": "This is a textbook Path C custom build because our tiered pricing model IS a unique business edge. Picture a Locked Pricing Ledger paired with a Fast Proposal Press. <short pause> Every binding dollar lives strictly on the server ledger, while heavy branded PDF printing runs calmly off in a separate print room."
+        },
+        {
+          "speaker": "Sam",
+          "style": "ready to map all eight layers before opening an AI coding tool",
+          "trigger_word": "layers",
+          "pause_after_ms": 400,
+          "text": "And because all two hundred fifty reps hammer this at four-thirty PM on the last day of the quarter, it must survive serious burst load too. Walk me through all eight architecture layers!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: The One-Page SPEC.md & Hard Out-of-Scope Fence",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "V1 Scope Fence",
+        "left_tag": "IN SCOPE V1",
+        "left_text": "Tiers · Approvals · PDF · CRM",
+        "wall_text": "FENCE",
+        "right_tag": "OUT OF SCOPE V1",
+        "right_text": "E-Sign · Tax · Billing",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp, carving a tight V1 boundary that ships in weeks instead of quarters",
+          "trigger_word": "scope",
+          "pause_after_ms": 750,
+          "text": "Layer one locks our V1 scope fence inside SPEC.md. In Version One, reps sign in through Okta SSO, pick a Salesforce opportunity, configure multi-year seat tiers. See instant margin checks, route discounts over fifteen percent to Managers or VPs, export a branded PDF proposal. And sync the approved quote back to Salesforce."
+        },
+        {
+          "speaker": "Sam",
+          "style": "firmly fencing out three giant scope traps",
+          "trigger_word": "docusign",
+          "pause_after_ms": 400,
+          "text": "And strictly OUT of scope for Version One: NO building our own e-signature engine; reps drop the finished PDF into existing DocuSign! NO building sales-tax math across fifty states; keep tax calculation inside NetSuite! And NO recurring subscription invoicing inside QuoteDesk."
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming why that fence keeps complexity tiny",
+          "trigger_word": "cutting",
+          "pause_after_ms": 750,
+          "text": "Cutting e-signature, multi-state tax, and billing leaves ONE crystal-clear mission: accurate server-verified pricing, auditable discount approvals, fast PDFs, and clean CRM write-back."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Five Normalized Postgres Tables With Point-In-Time Price Snapshots",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Five Core Tables",
+        "slip_title": "CPQ SCHEMA",
+        "lines": [
+          "price_books (version)",
+          "quotes (locked_cents)",
+          "quote_items (snapshot)",
+          "approvals + outbox"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "designing Layer two and remembering our Series Four historical snapshot lesson",
+          "trigger_word": "layer",
+          "pause_after_ms": 400,
+          "text": "Layer two: our Postgres database schema! Watch a classic historical data bug from Series Four. If Finance raises Enterprise Seat pricing from fifty dollars to sixty dollars in July, what happens when a rep re-opens a signed Q2 quote?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "laying out the five normalized tables with exact BIGINT cents and snapshots",
+          "trigger_word": "immutable",
+          "pause_after_ms": 1100,
+          "text": "Never compute historical quote totals by joining live mutable product prices! Table one: price_books with version_id, effective_from, effective_to, and product unit_price_cents stored strictly as BIGINT cents, never FLOAT. Table two: quotes storing account_id, Salesforce opportunity_id, owner_user_id, status, and locked_total_cents. <short pause> Table three: quote_items storing an IMMUTABLE unit_cents_snapshot and discount_bps copied at quote-lock time!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "walking cleanly through Tables four and five",
+          "trigger_word": "outbox",
+          "pause_after_ms": 400,
+          "text": "Table four: approval_steps tracking each required approver role, actor ID, decision timestamp, and rationale with ON DELETE RESTRICT so Finance audits stay intact for seven years. Table five: outbox_events holding pending Salesforce quote syncs committed atomically alongside quote approval!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: Server-Enforced Margin Math & Multi-Tier Approval Matrix",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Server Owns Math",
+        "left_tag": "BROWSER REACT",
+        "left_text": "Instant Preview Only",
+        "wall_text": "GATE",
+        "right_tag": "BACKEND ENGINE",
+        "right_text": "Recalculates + Enforces Caps",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "enforcing Layer three: zero trusting browser discount numbers",
+          "trigger_word": "tampering",
+          "pause_after_ms": 750,
+          "text": "Layer three protects company margin from browser tampering and UI bugs. Reps love instant live preview totals as they slide seat counts in React. Keep browser math strictly for zero-millisecond UX preview!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "tracing what the backend pricing engine enforces on every Save and Lock",
+          "trigger_word": "matrix",
+          "pause_after_ms": 400,
+          "text": "The moment a rep clicks Submit Quote, our server ignores any client-submitted total_cents field completely. It reads unit prices directly from Postgres, recalculates every line item in exact integer math. And runs our deterministic Discount Approval Matrix: zero to fifteen percent auto-approves. Sixteen to twenty-five percent requires Regional Manager; twenty-six to forty percent requires VP Sales; above forty percent requires CFO!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding strict IDOR and self-approval protection straight into SQL",
+          "trigger_word": "distinct",
+          "pause_after_ms": 750,
+          "text": "And add two rock-solid authorization checks: standard reps can only view or edit quotes owned by their territory. And a Postgres CHECK constraint ensures approver_user_id IS DISTINCT FROM owner_user_id so no Sales Manager can ever self-approve their own deal!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Smart Catalog Caching With Live DB Verification At Lock",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Fast Read, Live Lock",
+        "bad_tag": "24H CACHE",
+        "bad_text": "Expired Promo Locks",
+        "bad_meta": "MARGIN BLEED",
+        "good_tag": "LIVE LOCK",
+        "good_text": "5m Redis · Live DB",
+        "good_meta": "ZERO STALE",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "connecting straight to our ARB Room reliability lesson on pricing caches",
+          "trigger_word": "caching",
+          "pause_after_ms": 400,
+          "text": "Layer four: keeping the screen blazing fast without issuing expired promos! Our price catalog rarely changes, so caching it in Redis makes dropdowns load in two milliseconds. How do we prevent stale discounts from leaking when Finance ends a Q4 promotion at noon?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the exact three-rule cache contract cleanly",
+          "trigger_word": "three",
+          "pause_after_ms": 750,
+          "text": "Three strict rules! Rule one: namespace Redis keys by region and active version, like cpq:us:catalog:v4, with a five-minute TTL. Rule two: the Finance admin save route explicitly deletes the Redis key right after Postgres COMMIT. Rule three: the final Lock Quote endpoint ALWAYS bypasses Redis and validates against live Postgres inside a transaction!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Layer 5: Quarter-End Scale Rails (PgBouncer, Composite Indexes & Zero N+1)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Q4 Traffic Rails",
+        "rungs": [
+          "PgBouncer Pool",
+          "Composite Indexes",
+          "1 SQL JOIN",
+          "DB Drafts + /health"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "checking Layer five so Q4 Friday 4:45 PM never melts the app",
+          "trigger_word": "friday",
+          "pause_after_ms": 400,
+          "text": "Layer five prepares us for Friday four forty-five PM on the final day of Q4 when all two hundred fifty reps build quotes together. What four rails make this unbreakable without touching Kubernetes?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "laying out all four cheap, massive-leverage scaling rails",
+          "trigger_word": "rail",
+          "pause_after_ms": 750,
+          "text": "Rail one: place managed PgBouncer in front of Postgres so six autoscaled web containers share twenty database sockets cleanly instead of hitting connection ceilings. Rail two: index every foreign key and hot sort path, specifically quotes(owner_user_id. Updated_at DESC) and quote_items(quote_id), verified via EXPLAIN ANALYZE on two hundred thousand seeded rows."
+        },
+        {
+          "speaker": "Sam",
+          "style": "completing Rails three and four cleanly",
+          "trigger_word": "stateless",
+          "pause_after_ms": 400,
+          "text": "Rail three: fetch quotes, items, and approval history in ONE eager SQL JOIN so territory dashboards never trigger N+1 query storms. Rail four: save every unfinished quote draft straight to Postgres so containers stay one hundred percent stateless with a fast slash health check!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Layer 6: Async 202 PDF Proposal Print Room & Private S3 Links",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Async Print Room",
+        "nodes": [
+          "Click Export",
+          "202 Accepted",
+          "PDF Worker",
+          "60s S3 Link"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "isolating the heavy branded PDF generator cleanly in Layer six",
+          "trigger_word": "print",
+          "pause_after_ms": 750,
+          "text": "Layer six separates the Proposal Print Room from live quoting traffic! Generating a crisp branded fifteen-page PDF takes six to twelve seconds of heavy CPU and RAM. Running that inside web API handlers freezes everyone during quarter-end."
+        },
+        {
+          "speaker": "Sam",
+          "style": "walking through the crisp 202 Accepted async flow step by step",
+          "trigger_word": "worker",
+          "pause_after_ms": 400,
+          "text": "When a rep clicks Export PDF, our API checks that the quote status is Approved, enqueues a pdf_render job keyed by quote_id plus version_num. And returns HTTP 202 Accepted in forty milliseconds. A separate worker container renders the PDF, uploads it to private KMS-encrypted S3 under a UUID key. And flips the UI download button active using a sixty-second presigned link!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding a smart caching bonus on immutable approved quote PDFs",
+          "trigger_word": "version",
+          "pause_after_ms": 750,
+          "text": "Bonus win: because approved quote version three is immutable, if the rep clicks Download PDF five more times. We return the already-rendered S3 file immediately instead of wasting CPU rendering it five times!"
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Layer 7: Transactional Outbox Write-Back To Salesforce CRM",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Safe CRM Write-Back",
+        "nodes": [
+          "Approve + Outbox",
+          "Scoped Svc Acct",
+          "SFDC UPSERT",
+          "DLQ + Replay"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "applying Series Five's Armored Postal rules directly into Layer seven",
+          "trigger_word": "salesforce",
+          "pause_after_ms": 400,
+          "text": "Layer seven connects QuoteDesk cleanly back to Salesforce so Sales Ops never re-types numbers manually! When VP Sales approves Quote #814, how do we push the approved total and PDF metadata into Salesforce without dual-write bugs or duplicate opportunities?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "combining Outbox, Service Account, External ID UPSERT, and Echo Guard cleanly",
+          "trigger_word": "upsert",
+          "pause_after_ms": 1100,
+          "text": "Inside the exact same Postgres transaction that marks Quote #814 Approved, we insert one row into outbox_events! Our relay worker authenticates as a dedicated least-privilege Salesforce service account svc-quotedesk-prod, passes pinned API version v61.0 behind a single-file Adapter, and calls Salesforce External ID UPSERT using external_id equals quote_814_v3. <short pause> Retries never create duplicates, two AM Salesforce maintenance simply queues safely, and any validation-rule rejection lands in our Ops Replay UI with an instant Slack alert!"
+        }
+      ]
+    },
+    {
+      "act_num": 9,
+      "label": "Layer 8: Automated Margin, Security & 250-Rep Load Proof",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Pre-Launch Proof",
+        "rungs": [
+          "Tampered 40% -> 403",
+          "Self-Approve -> 403",
+          "Expired Promo Blocked",
+          "250 Reps < 80ms"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "locking down Layer eight with automated tests that prove margin integrity forever",
+          "trigger_word": "prove",
+          "pause_after_ms": 400,
+          "text": "Before inviting all two hundred fifty reps before Q4 close, what four automated tests prove our pricing calculator is bulletproof?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "listing the exact four CI and load proofs cleanly",
+          "trigger_word": "four",
+          "pause_after_ms": 750,
+          "text": "Test one: submit a tampered browser payload claiming zero dollars or an unapproved thirty-five percent discount and assert server recalculation blocks it with HTTP 403. Test two: attempt to approve your own quote and assert Postgres CHECK rejection. Test three: deactivate a promo in Postgres while Redis holds old cache and assert Lock Quote uses live Postgres pricing. Test four: run a synthetic two-hundred-fifty-rep load test including fifty concurrent PDF exports and verify zero 500s!"
+        }
+      ]
+    },
+    {
+      "act_num": 10,
+      "label": "The 4-Slice Build Plan & Exact Day-0 Build Prompt",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Cleared To Build",
+        "stamp": "4 SLICES",
+        "sub": "LEDGER → CAPS → PDF → CRM",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "breaking the entire CPQ build into four clean vertical slices",
+          "trigger_word": "slices",
+          "pause_after_ms": 400,
+          "text": "Let us sequence all four vertical build slices so our AI coding tool stays razor-focused on every branch!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "mapping Slices one through four crisply",
+          "trigger_word": "slice",
+          "pause_after_ms": 750,
+          "text": "Slice one: five normalized Postgres tables with BIGINT cents, effective-dated price books, composite indexes, and Okta SSO session roles. Slice two: server-side pricing engine, discount approval matrix, Slack approve notifications, and automated tamper plus self-approval tests."
+        },
+        {
+          "speaker": "Sam",
+          "style": "finishing Slices three and four cleanly",
+          "trigger_word": "pilot",
+          "pause_after_ms": 400,
+          "text": "Slice three: write-invalidated Redis catalog cache plus the async 202 PDF print worker writing to private S3. Slice four: Transactional Outbox Salesforce Sandbox sync, DLQ Replay UI, and a two-week pilot with twenty top reps before company-wide Q4 rollout!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm sign-off pointing to the companion Markdown guide",
+          "trigger_word": "guide",
+          "pause_after_ms": 1100,
+          "text": "Grab the complete Day-Zero prompt, SQL schema, approval matrix, and Salesforce Outbox spec inside the companion Markdown guide for Episode Four. Keep money math on the server ledger, push PDFs off to the print room, and kill Excel margin leakage for good. See you in Blueprint Five!"
+        }
+      ]
+    }
+  ]
+}

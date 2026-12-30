@@ -1,0 +1,217 @@
+{
+  "series_id": "s05",
+  "series_title": "Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue",
+  "ep_num": "16",
+  "slug": "surviving_saas_schema_drift",
+  "format": "core_course",
+  "phase": "Phase 3 · Legacy Bridges, iPaaS & Governance",
+  "title": "Surviving Schema Drift When a SaaS Vendor Renames a Field",
+  "youtube_title": "S05 Ep 16: Surviving API Schema Drift (Adapter Layers, Zod Contracts & Version Pinning)",
+  "mental_model": "The Universal Travel Plug Adapter Between Two Grids",
+  "accent": "ochre",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A third-party vendor upgrades its webhook payload renaming amount to total_amount_cents, silently breaking 14 separate files inside an internal app because vendor field names were scattered everywhere across business logic.",
+  "tags": [
+    "API schema drift defense",
+    "anti corruption layer adapter pattern",
+    "Zod JSON schema contract validation",
+    "API version pinning Stripe Salesforce",
+    "enterprise integration maintainability",
+    "non technical builders architecture",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S05 · EP 16",
+    "phase_tag": "ENTERPRISE INTEGRATIONS",
+    "headline": "Contain Schema Drift",
+    "graphic_kicker": "VENDOR RENAMES A FIELD",
+    "graphic_big": "1 ADAPTER",
+    "graphic_sub": "FIX 1 FILE NOT 14"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders copy raw external SaaS JSON shapes (like sfdc_Account_Status__c or stripe_amount) straight through frontend components, database columns, and business rules so one vendor rename breaks dozens of files.",
+    "production_fix": "Isolate every external SaaS dependency behind a single Adapter (Anti-Corruption) module that pins an explicit API version, validates inbound JSON with strict runtime schemas (Zod/Pydantic), and translates external names into clean internal domain objects in ONE file.",
+    "prompt_to_probe_ai": "Refactor our external vendor integration behind one strict Adapter module: pin the exact vendor API version header, validate every inbound/outbound payload with Zod or Pydantic (ignoring harmless new optional fields while alerting loudly on missing required fields), and map vendor field names into clean internal domain types so zero vendor keys leak into our core app.",
+    "arb_infosec_question": "If Salesforce renames a custom field or Stripe deprecates an API version next quarter, how many files in your codebase break and how fast do you detect it?",
+    "agent_rule": "Never scatter raw third-party SaaS field names across core business logic; pin explicit vendor API versions and translate all external JSON at the border inside one schema-validated Adapter module."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "One Field Rename In A Vendor Webhook Broke Fourteen Files At Once",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Scattered Vendor Names",
+        "stat": "14 Files",
+        "stat_label": "Broken By One Renamed Vendor Field",
+        "sub": "NO ADAPTER BOUNDARY",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "painting a painfully familiar software maintenance headache",
+          "trigger_word": "renamed",
+          "pause_after_ms": 400,
+          "text": "Six months after launching our app cleanly, our logistics vendor rolled out API version three and renamed one field from ship_cost to shipping_amount_cents! Because our AI agent had pasted ship_cost straight into fourteen different React components, SQL queries, and email templates, half our app crashed showing NaN dollars!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp, introducing the Universal Travel Plug Adapter mental model",
+          "trigger_word": "plug",
+          "pause_after_ms": 750,
+          "text": "Picture plugging your laptop into an overseas hotel wall! You do NOT rewire your laptop's internal motherboard to match European outlets. You snap ONE tiny five-dollar travel plug adapter right at the wall! <short pause> In software architecture, engineers call that single border file an Adapter or Anti-Corruption Layer."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Single-File Adapter Boundary: Keep Vendor Jargon At The Door",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Translate At The Door",
+        "left_tag": "VENDOR JSON",
+        "left_text": "Ship_Amt_Cents__c",
+        "wall_text": "ADAPTER",
+        "right_tag": "INTERNAL DOMAIN",
+        "right_text": "order.shippingCents",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "showing exactly how clean a one-file adapter makes maintenance",
+          "trigger_word": "border",
+          "pause_after_ms": 750,
+          "text": "Place ONE adapter file at the border of each external vendor, like integrations/salesforce_adapter.ts. Every messy Salesforce name like Enterprise_Tier__c or NetSuite internalId enters that single file, gets validated, and exits as your clean internal word like customer.tier or invoice.amountCents."
+        },
+        {
+          "speaker": "Sam",
+          "style": "seeing the huge payoff the next time Sales Ops or a vendor renames anything",
+          "trigger_word": "one",
+          "pause_after_ms": 400,
+          "text": "When Sales Ops renames Enterprise_Tier__c next winter, you open ONE single file, change ONE mapping line, run your unit test, and deploy in five minutes! Zero hunt across fourteen UI and database files!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing the second giant bonus of an Adapter: swapping vendors cleanly",
+          "trigger_word": "swap",
+          "pause_after_ms": 750,
+          "text": "Wait until you see the bonus prize of a clean Adapter! Two years later, Procurement switches your company from SendGrid to Postmark, or HubSpot to Salesforce. Because your core app only speaks clean internal domain objects, you swap ONE adapter file at the door without touching a single business rule or React screen!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Strict Border Validation: Ignore Safe Additions, Catch Missing Required Fields",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Smart Schema Contract",
+        "nodes": [
+          "Pin API Ver",
+          "Validate Zod",
+          "Strip Extras",
+          "Alert Missing"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "catching a subtle validation rule builders get backwards all the time",
+          "trigger_word": "stripe",
+          "pause_after_ms": 400,
+          "text": "Wait: what if Stripe adds a harmless brand-new optional field called loyalty_badge to its JSON webhook next month? Should our strict validator reject the whole webhook because an unknown field showed up?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teaching the golden Postel contract rule cleanly",
+          "trigger_word": "harmless",
+          "pause_after_ms": 1100,
+          "text": "Never break on harmless new additive fields! Configure your Zod or Pydantic border schema to IGNORE unknown extra keys safely. Meanwhile, failing LOUDLY into your Dead-Letter Queue whenever a REQUIRED field goes missing or flips from an integer to null. <short pause> And ALWAYS pin an explicit vendor API version header, like Stripe-Version 2026-01-01 or Salesforce v61.0, so vendor upgrades never surprise you overnight!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting contract snapshot tests right on the adapter border",
+          "trigger_word": "anonymized",
+          "pause_after_ms": 400,
+          "text": "And drop five real anonymized vendor JSON payloads right into a tiny adapter unit test! Any time a vendor emails a breaking API changelog, paste the new sample JSON into your test. Watch exactly which mapping line turns red, fix that ONE line, and ship calm!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Version-Pinned Adapter Architecture",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Scattered vs. Isolated",
+        "bad_tag": "RAW FIELDS",
+        "bad_text": "14 Files · Unpinned",
+        "bad_meta": "SILENT NAN",
+        "good_tag": "1 ADAPTER",
+        "good_text": "Pinned · Zod Border",
+        "good_meta": "5-MIN FIX",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "adding one smart calendar habit for API deprecation emails",
+          "trigger_word": "deprecation",
+          "pause_after_ms": 400,
+          "text": "And route every vendor's API deprecation changelog newsletter straight to that shared team alias like revops-alerts@company.com! Vendors give twelve months of warning before retiring pinned versions, IF someone actually reads the notice."
+        },
+        {
+          "speaker": "Clara",
+          "style": "nodding firmly — calendar discipline beats midnight firefights",
+          "trigger_word": "notice",
+          "pause_after_ms": 750,
+          "text": "Twelve months of calm notice plus a single-file adapter turns scary vendor upgrades into a boring twenty-minute Tuesday ticket."
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding a crisp note on logging unknown schema drift safely without PII",
+          "trigger_word": "pydantic",
+          "pause_after_ms": 750,
+          "text": "When your Zod or Pydantic adapter catches a missing required field, log the exact field name, vendor name, and HTTP status code without dumping raw customer PII. On-call diagnoses the exact vendor change in thirty seconds flat!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming adapter discipline keeps AI coding agents super fast",
+          "trigger_word": "even",
+          "pause_after_ms": 400,
+          "text": "Even better, your AI coding agent loves clean single-file adapters! Whenever you add a new Salesforce field, you only attach ONE small adapter file to your context window instead of stuffing fourteen UI screens into the prompt."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Plug Every Vendor Through One Adapter",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Isolate Every Vendor",
+        "stamp": "1 ADAPTER",
+        "sub": "PIN VERSION · VALIDATE BORDER",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "locking in the adapter rule cleanly",
+          "trigger_word": "clean",
+          "pause_after_ms": 400,
+          "text": "Keep external vendor jargon strictly at the border: one pinned version, one Zod or Pydantic schema check, one adapter translating into clean internal names."
+        },
+        {
+          "speaker": "Clara",
+          "style": "bridging smoothly to Episode Seventeen on safe integration testing",
+          "trigger_word": "retries",
+          "pause_after_ms": 750,
+          "text": "Now how do you test all of these retries, webhooks, and adapters safely in CI without ever charging a real credit card or emailing a real customer? Next in Episode Seventeen!"
+        }
+      ]
+    }
+  ]
+}

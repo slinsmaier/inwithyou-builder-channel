@@ -37,15 +37,15 @@ Inspect our API sync reader: confirm it loops through all pages using the vendor
 
 **Sam:** Here is the sneakiest bug in all of enterprise software integration. On staging, our sandbox CRM held sixty fake accounts. Our AI script ran GET slash accounts, synced all sixty cleanly, and everyone celebrated! Two months after launch, Customer Success noticed our dashboard ONLY showed one hundred accounts out of two thousand four hundred!
 
-**Clara:** Almost every enterprise API refuses to dump fifty thousand rows into one giant JSON file. Instead, vendors cap each reply at fifty, one hundred, or two hundred records and quietly attach a tiny pointer telling you how to ask for the next bundle. If your script ignores that pointer, it returns HTTP 200 OK while silently throwing away ninety-five percent of your company's customers!
+**Clara:** Almost every enterprise API refuses to dump fifty thousand rows into one giant JSON file. Instead, vendors cap each reply at fifty, one hundred. Or two hundred records and quietly attach a tiny pointer telling you how to ask for the next bundle. If your script ignores that pointer, it returns HTTP 200 OK while silently throwing away ninety-five percent of your company's customers!
 
 ### Act 2: Why Naive OFFSET Page Loops Drop & Duplicate Live Rows
 
 **Sam:** Okay, so suppose I ask my AI agent to fix pagination. And it writes a loop asking for page 1, page 2, page 3 using OFFSET 0, OFFSET 100, OFFSET 200. Why did fourteen accounts STILL vanish or duplicate during our noon sync?
 
-**Clara:** Picture counting floats in a moving parade sorted newest-first! You write down floats one through one hundred. While you turn your page, five brand-new accounts march onto the front of the parade. Now old float ninety-six gets pushed down to slot one hundred one! When you request OFFSET 100, you double-count five floats, and if someone deletes three floats ahead, three live accounts slide backward into page one and vanish completely!
+**Clara:** Picture counting floats in a moving parade sorted newest-first! You write down floats one through one hundred. While you turn your page, five brand-new accounts march onto the front of the parade. Now old float ninety-six gets pushed down to slot one hundred one! When you request OFFSET 100, you double-count five floats. And if someone deletes three floats ahead, three live accounts slide backward into page one and vanish completely!
 
-**Sam:** Whereas a Cursor Token, sometimes called next_page_token or starting_after, acts as a physical bookmark ribbon pinned straight onto the exact last record ID you read! Even if fifty new rows arrive ahead, the API resumes right after your bookmark with zero skipped rows.
+**Sam:** Whereas a Cursor Token, sometimes called next_page_token or starting_after. Acts as a physical bookmark ribbon pinned straight onto the exact last record ID you read! Even if fifty new rows arrive ahead, the API resumes right after your bookmark with zero skipped rows.
 
 ### Act 3: Incremental High-Water Marks: Stop Re-Pulling 50,000 Rows Every Hour
 

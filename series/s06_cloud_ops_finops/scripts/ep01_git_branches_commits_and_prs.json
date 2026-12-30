@@ -1,0 +1,219 @@
+{
+  "series_id": "s06",
+  "series_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps",
+  "ep_num": "01",
+  "slug": "git_branches_commits_and_prs",
+  "format": "core_course",
+  "phase": "Phase 1 · Runways, Config & Pre-Flight Gates",
+  "title": "Git Branches, Commits & Pull Requests in Plain English",
+  "youtube_title": "S06 Ep 01: Git Branches, Commits & Pull Requests Explained for Non-Technical Builders",
+  "mental_model": "The Cockpit Flight Recorder & Parallel Test Runways",
+  "accent": "teal",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "A builder lets an AI coding agent rewrite 18 files straight on the main branch without commits or feature branches; when auth breaks five minutes later, there is no undo button and two days of working code vanish.",
+  "tags": [
+    "Git explained for non engineers",
+    "Git branches commits pull requests",
+    "AI coding agent Git checkpoints",
+    "branch protection main GitHub",
+    "safe rollback Git revert",
+    "non technical builders Cloud Ops",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S06 · EP 01",
+    "phase_tag": "CLOUD OPS & FINOPS",
+    "headline": "Master Git Safely",
+    "graphic_kicker": "THE FLIGHT RECORDER",
+    "graphic_big": "1 BRANCH",
+    "graphic_sub": "NEVER EDIT MAIN DIRECT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders run AI coding sessions directly on main with zero commits until the end of the day, so one bad refactor corrupts working features with no clean way to revert.",
+    "production_fix": "Protect the main branch from direct pushes, start every single task on a short-lived feature branch, commit small working checkpoints before every big AI prompt, and merge strictly through Pull Requests with passing CI checks.",
+    "prompt_to_probe_ai": "Before touching any code for this feature, create a clean feature branch from main, summarize our planned file edits, commit working slices cleanly as we go, and prepare a crisp Pull Request summary explaining changes, migrations, and tests.",
+    "arb_infosec_question": "Is your production main branch protected against direct force-pushes so every single code change leaves a reviewed Pull Request audit trail for SOC2?",
+    "agent_rule": "Never push AI-generated code directly to main; protect main in GitHub, work on short-lived feature branches, commit small checkpoints before major prompts, and merge exclusively via reviewed Pull Requests."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Two Days Of Clean Code Erased By One Uncommitted AI Prompt",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Zero Undo Button",
+        "stat": "18 Files",
+        "stat_label": "Broken On Main With No Save Point",
+        "sub": "ALWAYS BRANCH + COMMIT",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "energetic, launching Series Six with a disaster every AI builder suffers once",
+          "trigger_word": "welcome",
+          "pause_after_ms": 400,
+          "text": "Welcome to Series Six: Cloud Ops, Git, CI/CD, Deployments, and FinOps! You built a great app, hardened security, and connected Salesforce. Now comes the runway: shipping real changes to live users safely without breaking Friday afternoon!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "telling the classic painful uncommitted AI refactor story",
+          "trigger_word": "vanished",
+          "pause_after_ms": 750,
+          "text": "Last month I spent two full days building a clean approval dashboard straight on the main branch without saving a single Git commit. Then I asked my AI agent to tidy up our login layout. It rewrote eighteen files, broke Okta auth completely, and when I typed 'undo that!', it hallucinated even worse fixes. Two days of clean work vanished!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm, unveiling Series Six's Commercial Airport Operations mental model",
+          "trigger_word": "airport",
+          "pause_after_ms": 750,
+          "text": "Welcome to Commercial Airport Operations and Air Traffic Control! In Series Six, Git is your cockpit Flight Recorder and parallel test runways, CI/CD is your automated pre-flight safety check, Rollbacks are go-around procedures. And FinOps is fuel burn telemetry. Master these eighteen rules and launching corporate apps feels calm and boring!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Commits, Branches & Pull Requests In 60 Seconds Flat",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Airport Git Flow",
+        "nodes": [
+          "Main Runway",
+          "Feature Branch",
+          "Small Commits",
+          "Merge PR"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "decoding the three core Git nouns without a single scary terminal command",
+          "trigger_word": "recorder",
+          "pause_after_ms": 750,
+          "text": "Forget memorizing fifty cryptic Git commands! Understand just three physical nouns. First, a Commit is a stamped snapshot in your Flight Recorder: exact timestamp, exact author, exact file changes. Second, a Branch is a parallel test runway copied cleanly from the main live runway so you can test wild edits without touching passengers!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining Pull Requests as both a safety gate AND a SOC2 audit requirement",
+          "trigger_word": "soc2",
+          "pause_after_ms": 400,
+          "text": "And third, a Pull Request, or PR, is your official request to Air Traffic Control asking to merge your test runway back onto main! Notice a huge corporate bonus: SOC2 auditors literally check GitHub Branch Protection rules to prove zero single human or AI bot pushed unreviewed code straight to production!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Two-Minute AI Checkpoint Habit (Never Lose Work Again)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "AI Git Discipline",
+        "rungs": [
+          "Lock Main Branch",
+          "1 Branch Per Slice",
+          "Commit Pre-Prompt",
+          "10s Clean Revert"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking for the exact daily habit that pairs best with AI coding IDEs",
+          "trigger_word": "often",
+          "pause_after_ms": 400,
+          "text": "How often should a builder make Git commits when pair-building with Cursor, Claude Code, or Antigravity?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the golden checkpoint cadence every power builder swears by",
+          "trigger_word": "before",
+          "pause_after_ms": 1100,
+          "text": "Save a commit BEFORE every risky AI prompt and immediately AFTER every tiny working win! <short pause> Got login working? Commit! About to ask the agent to refactor your table layout? Commit first! If the agent wrecks eighteen files five minutes later, you run ONE clean reset back to your saved checkpoint in two seconds flat. Zero panic, zero arguing with the AI to undo its mess!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "clarifying clear commit messages so future teammates actually understand history",
+          "trigger_word": "messages",
+          "pause_after_ms": 400,
+          "text": "And tell your AI coding agent to write clear, human commit messages explaining WHY a change happened. Like 'Enforce manager $1,000 cap in Postgres', instead of five useless commits all named 'fix stuff' or 'wip2'!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting git revert over scary history rewrites",
+          "trigger_word": "revert",
+          "pause_after_ms": 750,
+          "text": "One last safety rule on main: NEVER run git push force on shared branches! If a merged PR breaks Staging, click GitHub's clean Revert button, which adds a brand-new undo commit while keeping your Flight Recorder completely intact."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Protected Branch Workflow",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "YOLO vs. PRs",
+        "bad_tag": "EDIT MAIN",
+        "bad_text": "Zero Commits",
+        "bad_meta": "LOST + NO AUDIT",
+        "good_tag": "PROTECTED",
+        "good_text": "Branch · PR · CI",
+        "good_meta": "10S UNDO + SOC2",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "noting one more huge win of keeping PRs small and single-purpose",
+          "trigger_word": "small",
+          "pause_after_ms": 400,
+          "text": "And keep every branch small, covering ONE thin vertical slice! A fifty-line Pull Request gets reviewed and approved by Engineering in ten minutes; a two-thousand-line megabranch sits untouched in review for two weeks!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming GitHub branch protection takes literally 30 seconds to click on",
+          "trigger_word": "protection",
+          "pause_after_ms": 750,
+          "text": "Open GitHub Repository Settings right after creating any repo, enable Branch Protection on main, block direct pushes, and require passing CI checks plus one human approval."
+        },
+        {
+          "speaker": "Sam",
+          "style": "sharing a simple branch naming habit that keeps repos super clean",
+          "trigger_word": "clean",
+          "pause_after_ms": 400,
+          "text": "Use clean, predictable branch names like feat/expense-cap or fix/s3-presign, and delete merged branches automatically in GitHub settings! Six months later your repo stays tidy instead of drowning in forty mystery branches named test-final-v3."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Turn On Your Flight Recorder From Commit One",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Protect Main Always",
+        "stamp": "BRANCH + PR",
+        "sub": "SMALL COMMITS · ZERO LOST WORK",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode One crisply",
+          "trigger_word": "branch",
+          "pause_after_ms": 400,
+          "text": "Lock main, branch per slice, commit before every bold AI prompt, and merge cleanly through Pull Requests."
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing straight into Episode Two on Dev, Staging, and Production",
+          "trigger_word": "staging",
+          "pause_after_ms": 750,
+          "text": "Your Flight Recorder is live. Next in Episode Two: why every serious corporate app flies across three totally separate runways, Dev, Staging, and Production!"
+        }
+      ]
+    }
+  ]
+}
