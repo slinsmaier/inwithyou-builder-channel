@@ -1,0 +1,173 @@
+{
+  "series_id": "s04",
+  "ep_num": "13",
+  "slug": "keyword_vs_vector_hybrid_search",
+  "title": "Keyword Search vs. Vector Embeddings vs. Hybrid Search",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 244.09,
+  "act_starts": [
+    0.35,
+    40.05,
+    101.16,
+    141.71,
+    173.316,
+    206.026
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Vector Search Bar That Could Not Find 'VALVE-409B'",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Keyword Search vs. Vector Embeddings in Plain English",
+      "start_sec": 40.05
+    },
+    {
+      "act_num": 3,
+      "label": "Hybrid Search: Merging Both Rankings With RRF",
+      "start_sec": 101.16
+    },
+    {
+      "act_num": 4,
+      "label": "Do You Need a Separate Vector Database? Almost Never.",
+      "start_sec": 141.71
+    },
+    {
+      "act_num": 5,
+      "label": "Always Test Your Search Bar With Two Golden Query Buckets",
+      "start_sec": 173.316
+    },
+    {
+      "act_num": 6,
+      "label": "Your Postgres Hybrid Search Prompt",
+      "start_sec": 206.026
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "valve",
+      "start": 0.35,
+      "end": 12.902,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "manual",
+      "start": 13.302,
+      "end": 26.862,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "librarian",
+      "start": 27.612,
+      "end": 39.3,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "exact",
+      "start": 40.05,
+      "end": 66.534,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "meaning",
+      "start": 67.284,
+      "end": 80.844,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "coordinates",
+      "start": 81.244,
+      "end": 100.06,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "combine",
+      "start": 101.16,
+      "end": 108.216,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "fusion",
+      "start": 108.616,
+      "end": 129.544,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "wins",
+      "start": 130.294,
+      "end": 141.31,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "standalone",
+      "start": 141.71,
+      "end": 151.286,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "pgvector",
+      "start": 151.686,
+      "end": 172.566,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "twenty",
+      "start": 173.316,
+      "end": 195.3,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "buckets",
+      "start": 196.05,
+      "end": 205.626,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "hybrid",
+      "start": 206.026,
+      "end": 227.998,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "pdfs",
+      "start": 229.098,
+      "end": 243.09,
+      "pause_after_ms": 400
+    }
+  ]
+}

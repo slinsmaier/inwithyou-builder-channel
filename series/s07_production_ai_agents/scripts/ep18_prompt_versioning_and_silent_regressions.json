@@ -1,0 +1,228 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "18",
+  "slug": "prompt_versioning_and_silent_regressions",
+  "format": "core_course",
+  "phase": "Phase 3 · Cost, Observability, Privacy & Launch Gates",
+  "title": "Prompt Versioning & Avoiding Silent Regressions",
+  "youtube_title": "S07 Ep 18: Prompt Versioning & Pinned Model Snapshots (Stop Silent AI Regressions)",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "teal",
+  "estimated_duration_sec": 238,
+  "corporate_hook": "An ops lead edits a live prompt inside a web UI on Thursday without Git history, while a floating 'latest' model alias updates overnight; Friday morning JSON parsing crashes across 800 records with no way to roll back.",
+  "tags": [
+    "prompt versioning Git CI CD",
+    "pin LLM model snapshot version",
+    "prevent silent AI regression",
+    "canary rollout prompt changes",
+    "enterprise AI release management",
+    "awesome llm apps Shubham Saboo",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "self-improving-agent-skills",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/self-improving-agent-skills",
+        "note": "Iterating on instructions only with explicit versioned changelogs and scored eval diffs"
+      },
+      {
+        "name": "agent_skills/evals",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/evals",
+        "note": "Gating every instruction edit in CI before merging to main"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "S07 · EP 18",
+    "phase_tag": "PRODUCTION AI AGENTS",
+    "headline": "Version Every Prompt",
+    "graphic_kicker": "PROMPTS ARE CODE",
+    "graphic_big": "PIN + GIT",
+    "graphic_sub": "NEVER USE FLOATING LATEST"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders edit live prompts inside unversioned CMS text boxes or point production API calls at floating model aliases like 'latest', breaking JSON parsers and refusal thresholds silently overnight.",
+    "production_fix": "Treat every prompt template, tool schema, and model ID strictly as Git-versioned source code: pin exact dated model snapshot IDs in config, log prompt_version and model_id on every trace, gate every edit through PR review plus Golden Evals, and roll out changes via 10% canary flags.",
+    "prompt_to_probe_ai": "Refactor all prompts and model references out of ad-hoc strings into Git-versioned prompt files with semantic version IDs, pin exact dated model snapshot versions in config (zero floating 'latest' aliases in production), stamp prompt_version and model_id on every log event, and add a feature-flag canary switch for safe 10-second rollback.",
+    "arb_infosec_question": "If an AI workflow breaks Friday morning, can you identify the exact prompt version and model snapshot that produced yesterday's good outputs and roll back cleanly in under a minute?",
+    "agent_rule": "Treat prompts and tool schemas strictly as Git-versioned production code: pin exact dated model snapshots, prohibit live unreviewed prompt edits, stamp prompt_version and model_id on every trace, and ship edits behind Golden Evals plus canary flags."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Unversioned Thursday Edit That Broke Friday Morning",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Silent Prompt Drift",
+        "stat": "800 Rows",
+        "stat_label": "JSON Crashes From One Live Edit",
+        "sub": "TREAT PROMPTS AS CODE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "telling a super common live-prompt nightmare",
+          "trigger_word": "text",
+          "pause_after_ms": 400,
+          "text": "Early AI teams love putting system prompts inside an admin text box so anyone can tweak wording live! One Thursday afternoon, an ops lead rewrote two lines in that text box to make summaries friendlier. Overnight, the model provider ALSO updated its floating 'latest' model alias. Friday morning, JSON parsing crashed across eight hundred invoices, and nobody had a copy of Wednesday's working prompt!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering the core software rule for prompts cleanly",
+          "trigger_word": "code",
+          "pause_after_ms": 750,
+          "text": "On our analyst floor, nobody rewrites the compliance playbook in pencil without keeping last month's stamped edition! Prompts, tool schemas, YAML policies, and model IDs ARE production code. Any team treating prompts like casual blog posts WILL ship silent regressions!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking for the exact four release habits that keep prompts calm and reversible",
+          "trigger_word": "habits",
+          "pause_after_ms": 400,
+          "text": "Walk me through the exact four versioning habits that eliminate mystery Friday AI breakages!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Git-Tracked Prompts & Pinned Dated Model Snapshots",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Pin Every Version",
+        "slip_title": "PROMPT REGISTRY",
+        "lines": [
+          "prompt_id: invoice_extract_v2_4",
+          "model: vendor-flash-2026-09-01",
+          "never_use: model-latest in prod"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "laying out Habits One and Two cleanly",
+          "trigger_word": "dated",
+          "pause_after_ms": 1100,
+          "text": "Habit One: store every prompt template inside your Git repository alongside code, with a clear semantic ID like invoice-extract-v2-4! <short pause> Every edit goes through a Pull Request showing a line-by-line diff, just like the versioned changelogs inside Shubham Saboo's Self-Improving Agent Skills workflow! Habit Two: pin EXACT dated model snapshot IDs in production config. NEVER point production at a floating alias like latest or preview!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining why floating model aliases break strict corporate apps unexpectedly",
+          "trigger_word": "alias",
+          "pause_after_ms": 400,
+          "text": "When a vendor silently rotates a floating alias overnight, tone, refusal strictness, or JSON formatting can shift at 3 AM without a single commit on your team! Pinning a dated snapshot means YOU choose the Tuesday afternoon you test a new model against your fifty golden cases!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why tool schemas and prompt templates must version together",
+          "trigger_word": "schemas",
+          "pause_after_ms": 400,
+          "text": "Version your tool schemas and JSON output definitions inside the exact same Git commit as your prompt! Splitting them across two separate admin consoles guarantees silent parsing crashes whenever someone renames a field."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Trace Stamping, Canary Flags & 10-Second Rollbacks",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Safe Prompt Ship",
+        "nodes": [
+          "PR + Diff",
+          "50 Golden Pass",
+          "10% Canary",
+          "100% Or Revert"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining Habits Three and Four: trace stamping and canary rollouts",
+          "trigger_word": "stamp",
+          "pause_after_ms": 750,
+          "text": "Habit Three: stamp both prompt_version and model_id onto EVERY single production log and database output row! If Finance asks why Tuesday's report differed from Monday's, you see in two seconds whether it was version 2. 3 or 2. 4. Habit Four: roll major prompt or model updates through a 10 percent feature-flag canary first!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting how fast recovery gets when something looks off in canary",
+          "trigger_word": "verifier",
+          "pause_after_ms": 400,
+          "text": "If verifier catch rates tick up by even two percent during that 10 percent canary window, Ops flips the feature flag straight back to version 2. 3 in ten seconds flat! Zero emergency rewrites and zero broken weekends."
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining shadow mode testing for high-stakes financial or legal prompts",
+          "trigger_word": "shadow",
+          "pause_after_ms": 400,
+          "text": "For high-stakes legal or billing apps, run Shadow Mode for twenty-four hours before even a ten percent canary! Replay live anonymized requests through the new prompt silently in the background and compare diffs with zero user exposure."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Code-Disciplined Prompt Releases",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Text Box vs. Git",
+        "bad_tag": "LIVE EDIT",
+        "bad_text": "No Diff · Latest Alias",
+        "bad_meta": "MYSTERY BREAKS",
+        "good_tag": "VERSIONED",
+        "good_text": "Git PR · Pinned · Flag",
+        "good_meta": "10S ROLLBACK",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "addressing the objection from non-technical PMs who want fast prompt tweaks",
+          "trigger_word": "putting",
+          "pause_after_ms": 400,
+          "text": "Wait, does putting prompts in Git lock non-technical PMs out of improving wording? Not at all! Any PM can edit a clean Markdown prompt file directly in GitHub's browser UI, open a Pull Request. Watch the fifty Golden Evals turn green in ninety seconds, and ship safely with full history!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming deprecation calendars stay easy to track when models are pinned",
+          "trigger_word": "calendar",
+          "pause_after_ms": 750,
+          "text": "Add one recurring calendar reminder sixty days before any pinned model snapshot retires, run your Golden Suite against the successor snapshot. Upgrade calmly on your own schedule! Add a mandatory code-owner approval rule on your prompts folder so nobody sneaks an untested wording tweak into Production on Friday afternoon."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Every Prompt Change Earns A Diff, A Golden Pass, And A Tag",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Lock Prompt Releases",
+        "stamp": "GIT + PINNED",
+        "sub": "DIFF · EVAL · 10% CANARY",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Episode Eighteen crisply",
+          "trigger_word": "revert",
+          "pause_after_ms": 400,
+          "text": "Keep prompts in Git, pin dated model snapshots, stamp every trace with exact version IDs, and canary every change so you can revert in ten seconds."
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing straight to Episode Nineteen on AI observability and trace anatomy",
+          "trigger_word": "episode",
+          "pause_after_ms": 750,
+          "text": "Next in Episode Nineteen: AI Observability! What exact fields belong inside every PII-scrubbed AI trace so you diagnose any weird hallucination in sixty seconds!"
+        }
+      ]
+    }
+  ]
+}

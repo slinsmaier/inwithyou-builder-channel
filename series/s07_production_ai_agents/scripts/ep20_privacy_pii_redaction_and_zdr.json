@@ -1,0 +1,239 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "20",
+  "slug": "privacy_pii_redaction_and_zdr",
+  "format": "core_course",
+  "phase": "Phase 3 · Cost, Observability, Privacy & Launch Gates",
+  "title": "Privacy, PII Redaction & Zero Data Retention (ZDR)",
+  "youtube_title": "S07 Ep 20: Enterprise AI Privacy (Zero Data Retention, PII Tokenization & Local Ollama)",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "brick",
+  "estimated_duration_sec": 238,
+  "corporate_hook": "A team sends real employee SSNs and customer MSAs through a consumer-tier API key with 30-day vendor retention and human abuse review; Legal freezes the launch for four months.",
+  "tags": [
+    "zero data retention ZDR enterprise AI",
+    "PII redaction before LLM API",
+    "two pass privacy redaction open capture",
+    "local Ollama sensitive legal documents",
+    "awesome llm apps Shubham Saboo",
+    "corporate AI privacy architecture",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "plugins/open-capture",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture",
+        "note": "Automatic two-pass privacy redaction plus 100% local draft inspection before external sharing"
+      },
+      {
+        "name": "ai_legal_agent_team",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team",
+        "note": "Local Ollama deployment option for sensitive legal contracts with human final sign-off"
+      },
+      {
+        "name": "local_hybrid_search_rag",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag",
+        "note": "Fully private local hybrid search and reranking with zero cloud data egress"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "S07 · EP 20",
+    "phase_tag": "PRODUCTION AI AGENTS",
+    "headline": "Zero Data Leak",
+    "graphic_kicker": "ZDR · MASK · LOCAL",
+    "graphic_big": "ZDR + MASK",
+    "graphic_sub": "SCRUB BEFORE CALLING LLM"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders wire consumer or free-tier LLM keys that retain prompts for 30 days or allow training, send raw SSNs and customer names straight to external APIs, and upload unredacted screenshots or contracts.",
+    "production_fix": "Classify every data field by sensitivity tier first: sign contractual Enterprise Zero Data Retention (ZDR) with regional endpoints, scrub and tokenize PII before leaving your backend (re-hydrating locally), apply two-pass privacy redaction on media, and keep Tier 3 crown-jewel workloads on private VPC or local Ollama deployments.",
+    "prompt_to_probe_ai": "Harden our AI privacy layer before Legal review: enforce Enterprise ZDR model endpoints with regional residency, add a deterministic pre-LLM PII tokenizer replacing SSNs, emails, and account IDs with placeholders (re-hydrating only inside our backend), verify zero raw PII enters logs or caches, and document a private VPC/local Ollama option for Tier 3 docs.",
+    "arb_infosec_question": "Do we hold a signed Enterprise Zero Data Retention agreement for every external model endpoint, what PII is stripped BEFORE prompts leave our VPC, and where are prompts cached or logged?",
+    "agent_rule": "Never send corporate or customer data over consumer LLM tiers: require signed Enterprise ZDR with regional residency, deterministically redact or tokenize PII before inference, apply two-pass redaction on screenshots/media, and keep Tier 3 crown-jewel workloads inside private VPC or local models."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Consumer API Key That Froze A Launch For Four Months",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Retention Trap",
+        "stat": "4 Months",
+        "stat_label": "Launch Frozen Over Consumer API Terms",
+        "sub": "SIGN ZDR · MASK PII FIRST",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "telling the single fastest way to get an AI app red-carded by Legal",
+          "trigger_word": "frozen",
+          "pause_after_ms": 400,
+          "text": "Nothing freezes an internal AI launch faster than a privacy surprise! An HR builder grabbed a personal developer API key to prototype an employee case summarizer. It worked cleanly until Legal read the vendor terms: thirty-day prompt retention plus human safety review! Because real employee medical notes and SSNs flowed through that key, the project stayed frozen for four months!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining the three rings of enterprise AI privacy cleanly",
+          "trigger_word": "rings",
+          "pause_after_ms": 750,
+          "text": "Passing Legal and Privacy review is completely predictable once you wire THREE concentric rings around our analyst floor. Contractual Zero Data Retention, Pre-LLM PII Masking, and Private Local Execution for crown-jewel documents!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking what Zero Data Retention actually guarantees beyond 'no training'",
+          "trigger_word": "vendors",
+          "pause_after_ms": 400,
+          "text": "Wait, tons of vendors claim 'we do not train on API data! ' Why does Corporate Legal still insist on formal Zero Data Retention, or ZDR?"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Ring 1 & Ring 2: Signed ZDR & Deterministic Pre-LLM Masking",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Mask Before Calling",
+        "nodes": [
+          "Raw Record",
+          "PII Tokenizer",
+          "ZDR Endpoint",
+          "Re-Hydrate Local"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "decoding ZDR versus 'no training' in crisp legal-friendly English",
+          "trigger_word": "often",
+          "pause_after_ms": 1100,
+          "text": "'No training' often STILL keeps your prompts on vendor servers for thirty days for abuse monitoring, which can break HIPAA, GDPR, or attorney-client privilege! <short pause> Signed Enterprise Zero Data Retention guarantees prompts and completions vanish from vendor memory the millisecond the response finishes, inside your approved EU or US region!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining Ring Two: Pre-LLM deterministic PII masking and re-hydration",
+          "trigger_word": "placeholder",
+          "pause_after_ms": 400,
+          "text": "Even WITH signed ZDR, apply Ring Two: NEVER send raw SSNs, credit cards, or personal emails if the model does not need them! Deterministic code swaps 'Jane Doe' and her account ID into safe placeholder tokens like PERSON_1 and ACCT_1 before calling the LLM. Then swaps the real names back strictly inside your own private server!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crediting two-pass visual redaction from Shubham Saboo's open-capture plugin",
+          "trigger_word": "screenshots",
+          "pause_after_ms": 400,
+          "text": "And whenever your app touches screenshots or recordings, copy the two-pass privacy redaction inside Shubham Saboo's Open-Capture plugin. Scrub text secrets first, blur visual PII second, and keep every draft 100 percent local until a human approves!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Ring 3: Private VPC & Local Models For Crown-Jewel Data",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Cloud ZDR vs. Local",
+        "left_tag": "TIER 2 INTERNAL",
+        "left_text": "Enterprise ZDR + Mask",
+        "wall_text": "TIER 3",
+        "right_tag": "CROWN JEWELS",
+        "right_text": "Private VPC Or Ollama",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking when a company should skip external APIs altogether and run locally",
+          "trigger_word": "locally",
+          "pause_after_ms": 400,
+          "text": "When does a sensitive workflow warrant running models inside our own private cloud VPC or locally via Ollama?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "citing Shubham Saboo's AI Legal Agent Team and Local Hybrid Search RAG cleanly",
+          "trigger_word": "crown",
+          "pause_after_ms": 750,
+          "text": "Reserve private VPC or local Ollama for Tier Three crown-jewel workloads like unannounced M and A deals, board litigation, or regulated defense records! Look at Shubham Saboo's AI Legal Agent Team and Local Hybrid Search RAG inside Awesome LLM Apps. Both run end-to-end retrieval and drafting locally so zero bytes ever cross your corporate firewall."
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting data residency rules for European and global corporate teams",
+          "trigger_word": "residency",
+          "pause_after_ms": 400,
+          "text": "Check regional data residency settings inside your cloud AI gateway too! Pin European employee traffic strictly to EU-region endpoints so prompts never bounce across borders during peak load."
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting automated CI secret and PII leak checks",
+          "trigger_word": "synthetic",
+          "pause_after_ms": 400,
+          "text": "Keep real customer files completely out of development laptops and test fixtures! Use synthetic fake contracts and fake names in every Git test suite so zero PII ever touches Staging."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. 3-Ring Privacy Architecture",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Consumer vs. 3-Ring",
+        "bad_tag": "DEV KEY",
+        "bad_text": "30-Day Retain · Raw SSN",
+        "bad_meta": "LEGAL FREEZE",
+        "good_tag": "3-RING SAFE",
+        "good_text": "ZDR · Mask · VPC",
+        "good_meta": "GDPR READY",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "catching one sneaky privacy hole: RAG caches and prompt caches",
+          "trigger_word": "tenant",
+          "pause_after_ms": 400,
+          "text": "Check one sneaky hole too: NEVER share a semantic cache or vector index across tenants or permission groups! If an intern asks the same question a CFO asked ten minutes ago, tenant-scoped caching guarantees zero cross-user data bleed."
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming Legal signs off fast when you show the data-flow diagram on page one",
+          "trigger_word": "diagram",
+          "pause_after_ms": 750,
+          "text": "Bring Legal a one-page data-flow diagram showing signed ZDR, regional residency, pre-LLM PII tokenization. Tenant-scoped storage, and a four-month freeze becomes a one-week green light! Document every external AI sub-processor in your vendor registry so Procurement and GDPR data-processing addendums stay completely current year round."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Sign ZDR, Scrub Before Egress, And Keep Crown Jewels Private",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Protect Every Byte",
+        "stamp": "ZDR + REDACTED",
+        "sub": "ZERO CONSUMER KEYS · MASK FIRST",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Episode Twenty cleanly",
+          "trigger_word": "egress",
+          "pause_after_ms": 400,
+          "text": "Use signed Enterprise ZDR endpoints, tokenize PII before egress, redact media in two passes, and keep Tier Three crown jewels inside private VPC or local models."
+        },
+        {
+          "speaker": "Clara",
+          "style": "setting up Episode Twenty-One on measuring real enterprise AI ROI",
+          "trigger_word": "roi",
+          "pause_after_ms": 750,
+          "text": "Now your AI system is fast, safe, and private. Next in Episode Twenty-One: Measuring Real Enterprise AI ROI so your CFO funds Phase Two instead of cutting a vanity pilot!"
+        }
+      ]
+    }
+  ]
+}

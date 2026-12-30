@@ -1,0 +1,237 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "09",
+  "slug": "generative_ui_and_sandboxed_builders",
+  "format": "core_course",
+  "phase": "Phase 2 · Governance, Voice, GenUI & Fleets",
+  "title": "Generative UI: Shared State, MCP Apps & E2B Sandboxes",
+  "youtube_title": "S07 Ep 09: Generative UI Architectures (Shared-State Canvases, MCP App Iframes & E2B Sandboxes)",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "teal",
+  "estimated_duration_sec": 239,
+  "corporate_hook": "An Operations team builds an AI dashboard generator that runs LLM-written React and Node code straight on its own host server; one buggy generated script leaks environment secrets and freezes every active session.",
+  "tags": [
+    "generative UI architecture CopilotKit",
+    "MCP Apps SEP 1865 iframe",
+    "E2B sandbox LLM generated code",
+    "shared state AG UI agent frontend",
+    "awesome llm apps Shubham Saboo",
+    "AI dashboard canvas agent",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "ai-dashboard-canvas-agent",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-dashboard-canvas-agent",
+        "note": "Shared-state Next.js + CopilotKit / AG-UI frontend synced live with a Python ADK/LangGraph agent"
+      },
+      {
+        "name": "mcp-apps-generative-ui-showcase",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/mcp-apps-generative-ui-showcase",
+        "note": "MCP Apps (SEP-1865) rendering tool-owned HTML/JS widgets inside sandboxed chat iframes"
+      },
+      {
+        "name": "ai-mcp-app-builder",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-mcp-app-builder",
+        "note": "Isolated E2B sandbox execution gated behind BUILDER_ACCESS_TOKEN"
+      },
+      {
+        "name": "needle",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps/needle",
+        "note": "Embedded semantic evaluator highlighting passages first without mutating user documents unasked"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "S07 · EP 09",
+    "phase_tag": "PRODUCTION AI AGENTS",
+    "headline": "Sandbox Gen UI",
+    "graphic_kicker": "3 GENERATIVE UI PATTERNS",
+    "graphic_big": "E2B JAIL",
+    "graphic_sub": "NEVER RUN AI CODE ON HOST"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders execute LLM-generated UI or app code directly on their production host server, or trap rich workflows like kanban boards and dashboards inside walls of linear chat bubbles.",
+    "production_fix": "Choose among three Generative UI architectures: Shared-State AG-UI/CopilotKit canvases co-edited by human and agent, MCP Apps (SEP-1865) sandboxed iframes owned by the tool server, or isolated E2B sandboxes behind a server access token for generated code; never mutate user docs without explicit clicks.",
+    "prompt_to_probe_ai": "Select the right Generative UI pattern for our app: (1) Shared-State AG-UI/CopilotKit over one typed state object for live co-editing, (2) MCP Apps SEP-1865 sandboxed iframes for server-owned widgets, or (3) isolated E2B sandboxes gated by BUILDER_ACCESS_TOKEN if executing generated code. Never execute LLM-generated code on the host server.",
+    "arb_infosec_question": "Where does LLM-generated JavaScript or Python execute at runtime, and what iframe or VM sandbox isolates it from your production credentials and other users?",
+    "agent_rule": "Never execute LLM-generated UI or app code on the host server: isolate generated code inside E2B sandboxes behind server access tokens, render MCP Apps widgets inside sandboxed iframes, sync co-edited canvases via one shared AG-UI state object, and never mutate user documents without an explicit click."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The AI Dashboard Builder That Ran Generated Code On Prod",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Host Execution Risk",
+        "stat": "1 Script",
+        "stat_label": "Generated UI Code Read Prod Env",
+        "sub": "ALWAYS ISOLATE IN SANDBOX",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "introducing why teams are moving beyond plain text chat boxes",
+          "trigger_word": "bubbles",
+          "pause_after_ms": 400,
+          "text": "Nobody in Finance or Ops wants to manage a quarterly budget inside endless text chat bubbles! Teams want live kanban cards, interactive charts, and generated micro-apps. Yet last month an Ops builder let an LLM write and run live dashboard code straight on their main web server. One bad script dumped environment variables and froze every user!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crediting Shubham Saboo's Generative UI agents folder explicitly",
+          "trigger_word": "three",
+          "pause_after_ms": 750,
+          "text": "Shubham Saboo's Generative UI Agents showcase inside Awesome LLM Apps solves this cleanly with THREE distinct front-end architectures! Picking the right tier keeps user experience magical AND keeps InfoSec completely calm."
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking to unpack all three Generative UI tiers from safest to wildest",
+          "trigger_word": "through",
+          "pause_after_ms": 400,
+          "text": "Walk me through all three Generative UI patterns on our analyst floor! When do we share state, when do we embed iframes, and when do we spin up sandboxes?"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Tier 1 & Tier 2: Shared-State Canvases & MCP Apps Iframes",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Canvas vs. Iframe",
+        "left_tag": "SHARED STATE",
+        "left_text": "Next.js + AG-UI + ADK",
+        "wall_text": "SAFE",
+        "right_tag": "MCP APPS",
+        "right_text": "Tool Widget In Iframe",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining Shared-State AG-UI / CopilotKit canvases clearly",
+          "trigger_word": "shared",
+          "pause_after_ms": 750,
+          "text": "Pattern One is Shared-State Generative UI, seen in Shubham Saboo's AI Dashboard Canvas Agent and Deep Research Agent! A Next. js front end talks over AG-UI and CopilotKit to a Python ADK or LangGraph agent. Both user clicks AND agent tool calls mutate ONE typed state object, updating kanban cards, chart tiles, and research steps live with zero untrusted code execution!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining MCP Apps SEP-1865 sandboxed iframes cleanly",
+          "trigger_word": "iframe",
+          "pause_after_ms": 400,
+          "text": "Pattern Two is the MCP Apps extension in his MCP Apps Showcase! Here, the MCP tool server ships its own HTML and JavaScript widget, and the chat host mounts it inside a tightly SANDBOXED iframe talking over postMessage. The server owns widget logic, while the host enforces strict browser isolation!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why shared state eliminates duplicate frontend bugs",
+          "trigger_word": "single",
+          "pause_after_ms": 400,
+          "text": "Notice why Shared-State canvases feel so responsive! When a manager drags a budget card manually, the Python agent sees that exact change immediately through the single shared state stream. Zero stale chat history, zero fighting over the mouse!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Tier 3: E2B Sandboxes & Never Mutating User Docs Unasked",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Sandboxed Builder",
+        "nodes": [
+          "Access Token",
+          "LLM Writes Code",
+          "E2B Sandbox",
+          "Safe Preview"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering the hard security law for Pattern Three app builders",
+          "trigger_word": "sandbox",
+          "pause_after_ms": 1100,
+          "text": "Pattern Three is a full Code and App Builder like Shubham Saboo's AI MCP App Builder! <short pause> Here is the non-negotiable law: NEVER execute LLM-generated code on your host server! Provision an ephemeral isolated E2B cloud sandbox for every run, and gate every builder endpoint behind a server access token so strangers cannot burn your sandbox budget!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding the smart embedded assistant UX rule from Needle and Ripple",
+          "trigger_word": "click",
+          "pause_after_ms": 400,
+          "text": "And if you embed an AI writing or review helper inside an existing document tool, steal the UX rule from Shubham Saboo's Needle and Ripple micro-apps. Wait for a typing pause, highlight affected passages FIRST, stream suggested fixes, and NEVER silently overwrite a user's document without an explicit click!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why BUILDER_ACCESS_TOKEN matters on sandboxed app builders",
+          "trigger_word": "quota",
+          "pause_after_ms": 400,
+          "text": "Remember that isolated sandboxes still cost real compute per minute! Put a server access token plus per-user rate limits in front of your E2B builder. That stops anonymous bots from spinning up five hundred micro-VMs and torching your quota."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Isolated Generative UI",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Host vs. Sandbox",
+        "bad_tag": "HOST EVAL",
+        "bad_text": "Run AI On Server",
+        "bad_meta": "LEAK · CRASH",
+        "good_tag": "ISOLATED",
+        "good_text": "AG-UI · Iframe · E2B",
+        "good_meta": "RICH · SAFE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "reminding builders that 80 percent of enterprise apps only need Pattern One",
+          "trigger_word": "eighty",
+          "pause_after_ms": 750,
+          "text": "Eighty percent of corporate apps never need arbitrary code generation! Pre-built React components wired to ONE shared AG-UI state object give executives gorgeous interactive dashboards with zero sandbox overhead."
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming how clean the security story becomes for reviewers",
+          "trigger_word": "shared",
+          "pause_after_ms": 400,
+          "text": "Shared state for fixed widgets, sandboxed iframes for MCP Apps, and E2B micro-VMs whenever code is generated on the fly. InfoSec understands that ladder instantly! Keep every E2B sandbox strictly ephemeral with short idle timeouts, zero inbound SSH, and zero access to internal corporate subnets or databases."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Rich Interactive Surfaces Without Host Exposure",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Isolate Dynamic UI",
+        "stamp": "STATE OR SANDBOX",
+        "sub": "ZERO HOST CODE EXECUTION",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Nine cleanly",
+          "trigger_word": "mutate",
+          "pause_after_ms": 400,
+          "text": "Share one typed state object for co-edited boards, isolate MCP Apps in iframes, run generated code strictly in E2B sandboxes, and never mutate user text unasked."
+        },
+        {
+          "speaker": "Clara",
+          "style": "setting up Episode Ten on multi-agent blind panels and elastic snapshot fleets",
+          "trigger_word": "debate",
+          "pause_after_ms": 750,
+          "text": "Next in Episode Ten: Multi-Agent Topologies! How blind multi-model debate eliminates single-model blind spots, and how Elastic Snapshot Fleets pack one hundred idle agents onto twenty workers!"
+        }
+      ]
+    }
+  ]
+}

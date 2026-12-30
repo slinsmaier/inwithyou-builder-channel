@@ -1,0 +1,235 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "14",
+  "slug": "model_routing_fast_vs_frontier",
+  "format": "core_course",
+  "phase": "Phase 3 · Cost, Observability, Privacy & Launch Gates",
+  "title": "Model Routing: Fast Cheap Models vs. Frontier Reasoning",
+  "youtube_title": "S07 Ep 14: AI Model Routing Explained (Cut LLM Bills 90% With Fast + Frontier Tiers)",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "ochre",
+  "estimated_duration_sec": 240,
+  "corporate_hook": "A Customer Ops classifier sends 120,000 simple ticket-tagging requests a month to the priciest frontier reasoning model; the bill hits $9,600 monthly when a fast Flash-tier model gets 99.2% identical accuracy for $180.",
+  "tags": [
+    "AI model routing cost optimization",
+    "fast flash models vs frontier reasoning",
+    "advisor orchestrator worker pattern",
+    "cut enterprise LLM API bill",
+    "awesome llm apps Shubham Saboo",
+    "LLM FinOps architecture",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "advisor-orchestrator-worker",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/advisor-orchestrator-worker",
+        "note": "Fast parallel worker fan-out paired with stronger frontier advisor escalation on hard blockers"
+      },
+      {
+        "name": "ai_vc_due_diligence_agent_team",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_vc_due_diligence_agent_team",
+        "note": "Dedicated fast Flash models for extraction paired with strong Pro models strictly for synthesis"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "S07 · EP 14",
+    "phase_tag": "PRODUCTION AI AGENTS",
+    "headline": "Route By Difficulty",
+    "graphic_kicker": "FAST VS FRONTIER",
+    "graphic_big": "-90% COST",
+    "graphic_sub": "FLASH EXTRACTS · PRO REASONS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders hardcode the single most expensive frontier reasoning model across every task in an app, including intent routing, JSON extraction, and simple support tagging.",
+    "production_fix": "Split every AI workflow into explicit model tiers: route high-volume classification, extraction, and intent routing to fast low-cost models (Flash/mini tier), escalate only low-confidence edge cases or complex multi-step synthesis to frontier reasoning models, and prove parity on a Golden Eval Set before switching.",
+    "prompt_to_probe_ai": "Audit every LLM call in our codebase and classify each by cognitive difficulty: move simple classification, extraction, and routing calls to our fast low-cost model tier, reserve our frontier reasoning model strictly for complex synthesis or escalated edge cases, expose model IDs via config rather than hardcoded strings, and benchmark both tiers on 50 golden examples.",
+    "arb_infosec_question": "Why are high-volume classification and extraction prompts calling a frontier reasoning model, and how do you benchmark accuracy before downgrading a model tier?",
+    "agent_rule": "Never hardcode one frontier model for every step: route extraction, classification, and intent routing to fast low-cost models, reserve frontier reasoning strictly for complex synthesis or confidence-triggered escalations, and keep model IDs config-driven and eval-verified."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $9,600 Monthly Bill For Sorting Five Support Tags",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Over-Provisioned Brain",
+        "stat": "$9,600/mo",
+        "stat_label": "Frontier Model Sorting 5 Ticket Tags",
+        "sub": "FLASH DID IT FOR $180",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "telling a real FinOps eye-opener from a support automation launch",
+          "trigger_word": "tags",
+          "pause_after_ms": 400,
+          "text": "Our Support Ops team built an AI ticket router that reads incoming customer emails and assigns one of five queue tags: Billing, Login, Bug, Feature, or Security. During prototyping, the builder hardcoded the company's priciest frontier reasoning model. At one hundred twenty thousand tickets a month, the invoice hit nine thousand six hundred dollars!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "bringing back the analyst floor mental model immediately",
+          "trigger_word": "partner",
+          "pause_after_ms": 750,
+          "text": "Picture hiring a senior law firm partner billing nine hundred dollars an hour strictly to sort incoming mail into five plastic trays! <short pause> When that team benchmarked a fast Flash-tier model on the exact same tickets, accuracy hit ninety-nine point two percent, speed jumped four times faster. The bill fell to one hundred eighty dollars!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking how top open-source builds structure multi-tier model routing",
+          "trigger_word": "production",
+          "pause_after_ms": 400,
+          "text": "How do production systems decide cleanly which calls go to cheap fast models and which earn a frontier reasoning model?"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Task-Split Routing & Advisor-Orchestrator-Worker",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Two-Tier Routing",
+        "nodes": [
+          "Fast Classifier",
+          "85% Resolved",
+          "Low Confidence?",
+          "Frontier Advisor"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crediting Shubham Saboo's Advisor-Orchestrator-Worker and VC Due Diligence builds",
+          "trigger_word": "extraction",
+          "pause_after_ms": 1100,
+          "text": "Look at two clean patterns in Shubham Saboo's Awesome LLM Apps repo: VC Due Diligence Agent Team and Advisor-Orchestrator-Worker! <short pause> In a pipeline, assign fast cheap models like Gemini Flash to extraction, formatting, OCR cleanup, and intent classification. Reserve strong reasoning models strictly for final executive synthesis, legal trade-off memos, and hard plan review!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining confidence-based escalation for tricky edge cases",
+          "trigger_word": "escalate",
+          "pause_after_ms": 400,
+          "text": "And for classification or Q and A, add confidence escalation! Let the fast model handle eighty-five percent of clean routine requests in half a second. Whenever confidence drops below a threshold or two policies conflict, automatically escalate that remaining fifteen percent straight to the frontier advisor!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing out the huge latency bonus alongside cost savings",
+          "trigger_word": "snappier",
+          "pause_after_ms": 400,
+          "text": "Notice you do NOT only save ninety percent on tokens! Fast models reply three to five times snappier, which makes live voice, search reranking, and multi-MCP intent routers feel instantaneous to employees!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Keep Model IDs In Config & Prove Parity With Evals",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Config-Driven Tiers",
+        "slip_title": "MODEL_ROUTER.YAML",
+        "lines": [
+          "tier_fast: gemini-flash-current",
+          "tier_reason: frontier-pro-current",
+          "escalate_if: confidence < 0.85"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "warning against blind cost cutting that quietly ruins quality",
+          "trigger_word": "blindly",
+          "pause_after_ms": 400,
+          "text": "Wait, how do we stop an eager builder from blindly downgrading a tricky legal clause extractor to a tiny model that silently misses liability caps?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the golden benchmark rule before swapping any model tier",
+          "trigger_word": "fifty",
+          "pause_after_ms": 750,
+          "text": "NEVER swap a model on gut feeling! Run both models side by side across fifty real golden test cases measuring exact accuracy, refusal rate, and latency. Downgrade ONLY when the fast tier meets your accuracy floor. Keep every model name inside ONE central config file so future upgrades take five minutes instead of hunting across forty files!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking how teams monitor escalation drift once routed tiers go live",
+          "trigger_word": "escalation",
+          "pause_after_ms": 400,
+          "text": "Track your escalation percentage every single week! If frontier escalations suddenly jump from fifteen percent to forty percent after a product launch, your fast tier prompt needs fresh examples."
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving a quick cost check for multi-step pipelines",
+          "trigger_word": "cheaper",
+          "pause_after_ms": 400,
+          "text": "Remember that multi-step pipelines often call models five times per user click. Making four of those five calls cheaper Flash models saves far more than tweaking a single prompt!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Eval-Backed Model Routing",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "1 Tier vs. Routed",
+        "bad_tag": "ALL PRO",
+        "bad_text": "Frontier Every Call",
+        "bad_meta": "SLOW · 10X COST",
+        "good_tag": "ROUTED",
+        "good_text": "Flash + Pro Escalate",
+        "good_meta": "FAST · -90% BILL",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "noting the fallback resilience bonus when a provider has an outage",
+          "trigger_word": "outage",
+          "pause_after_ms": 400,
+          "text": "Centralizing model tiers in config gives you outage resilience too! If one primary model endpoint hits rate limits or degrades during quarter-end close. Ops flips ONE config variable to a pre-tested fallback model in sixty seconds without deploying new code."
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming FinOps teams love seeing explicit tier splits in every launch review",
+          "trigger_word": "finops",
+          "pause_after_ms": 750,
+          "text": "Show your FinOps reviewer the exact percentage of calls hitting Fast versus Frontier plus the golden benchmark table, and your budget gets rubber-stamped! Review model pricing tables once a quarter too, because newer fast models routinely match last year's frontier accuracy at one-tenth the cost without changing your architecture. Track cost per thousand routed calls weekly so savings stay real."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Use Fast Models For Volume, Frontier Models For Judgment",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Match Brain To Task",
+        "stamp": "TIER ROUTED",
+        "sub": "FLASH VOLUME · PRO ESCALATION",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Fourteen cleanly",
+          "trigger_word": "judgment",
+          "pause_after_ms": 400,
+          "text": "Route classification and extraction to fast models, escalate hard judgment to frontier models, keep IDs in config, and prove every switch with golden evals."
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing straight to Episode Fifteen on token budgets, prompt caching, and loop caps",
+          "trigger_word": "caching",
+          "pause_after_ms": 750,
+          "text": "Next in Episode Fifteen: Token Budgets, Prompt Caching, and Circuit Breakers that stop a single weekend retry loop from burning five thousand dollars!"
+        }
+      ]
+    }
+  ]
+}

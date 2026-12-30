@@ -1,0 +1,233 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "12",
+  "slug": "agent_frameworks_and_12_invariants",
+  "format": "core_course",
+  "phase": "Phase 2 · Governance, Voice, GenUI & Fleets",
+  "title": "Choosing An Agent Framework & The 12 Production Invariants",
+  "youtube_title": "S07 Ep 12: Choosing An AI Agent Framework + The 12 Universal Production Invariants",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "moss",
+  "estimated_duration_sec": 241,
+  "corporate_hook": "A builder spends four weeks rewriting one internal workflow across three trending agent frameworks after social-media threads, while still shipping zero offline tests, zero spend caps, and zero refusal checks.",
+  "tags": [
+    "Google ADK vs OpenAI Agents SDK",
+    "PydanticAI LangGraph CopilotKit zero framework",
+    "12 production AI agent invariants",
+    "x402 agent payments HTTP 402",
+    "AI agent testing checklist offline",
+    "awesome llm apps Shubham Saboo",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "ai_agent_framework_crash_course",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/ai_agent_framework_crash_course",
+        "note": "Side-by-side production courses for Google ADK, OpenAI Agents SDK, and multi-framework patterns"
+      },
+      {
+        "name": "ai_x402_paying_agent",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/starter_ai_agents/ai_x402_paying_agent",
+        "note": "HTTP 402 per-call USDC negotiation via x402 developed against testnet + mock seller with spend caps"
+      },
+      {
+        "name": "awesome-llm-apps (155+ Production Modules)",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+        "note": "Empirical framework usage and 12 universal production invariants distilled across 155 real builds"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "S07 · EP 12",
+    "phase_tag": "PRODUCTION AI AGENTS",
+    "headline": "12 Agent Laws",
+    "graphic_kicker": "FRAMEWORK + CHECKLIST",
+    "graphic_big": "5 TESTS",
+    "graphic_sub": "INVARIANTS BEAT HYPE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders chase weekly framework hype on social media, lock latency-critical services into heavy abstractions, and ship AI agents with zero offline sample tests, refusal checks, or side-effect mocks.",
+    "production_fix": "Pick frameworks strictly by workload fit (Google ADK for multi-agent/multimodal services, OpenAI Agents SDK for guardrailed handoffs, PydanticAI for strict typed RAG, LangGraph for cyclic state graphs, CopilotKit+AG-UI for live canvases, Zero-Framework stdlib for thin latency-critical bridges/cron), design offline deterministic sample modes from day one, and verify all 5 testing layers before launch.",
+    "prompt_to_probe_ai": "Justify our agent framework choice against Zero-Framework raw SDK, Google ADK, OpenAI Agents SDK, PydanticAI, LangGraph, and CopilotKit+AG-UI. Then build our 5-layer test suite: (1) offline unit tests with zero API keys, (2) contract and refusal fail-closed tests, (3) mocked dry-run/policy-deny side-effect tests, (4) skill evals if applicable, and (5) one bounded live smoke test.",
+    "arb_infosec_question": "Can your entire unit, refusal, and side-effect safety test suite run offline in CI with zero live LLM API keys, and what hard spend cap bounds any paid tool or x402 API calls?",
+    "agent_rule": "Pick the narrowest agent framework (or Zero-Framework stdlib) that fits the workload, build offline deterministic sample modes from day one, cap all paid loops and x402 spend on testnet first, and pass all 5 verification layers before shipping."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Four Weeks Of Framework Churn And Still Zero Offline Tests",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Framework Churn Trap",
+        "stat": "3 Rewrites",
+        "stat_label": "Zero Offline Tests Or Refusal Checks",
+        "sub": "INVARIANTS BEAT FRAMEWORKS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "opening our Phase Two capstone with a painfully true builder story",
+          "trigger_word": "rewrites",
+          "pause_after_ms": 400,
+          "text": "Every Monday a new AI agent framework trends online! I watched a sharp PM burn four weeks chasing three different framework rewrites for one internal research app. On launch week, it STILL had zero offline tests, zero citation checks, and zero spend caps!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "anchoring framework choice in real data from Shubham Saboo's 155 builds",
+          "trigger_word": "empirical",
+          "pause_after_ms": 750,
+          "text": "What makes Shubham Saboo's Awesome LLM Apps repo so rare is empirical evidence across over one hundred fifty working builds! Instead of guessing from hype threads, we can see exactly which tool fits which job, and when ZERO framework wins!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking for the plain-English cheat sheet across all seven framework choices",
+          "trigger_word": "cheat",
+          "pause_after_ms": 400,
+          "text": "Give me the 60-second executive cheat sheet across Google ADK, OpenAI Agents SDK, PydanticAI, Agno, LangGraph, CopilotKit, and Zero-Framework!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 7-Option Framework Fit Map (Including Zero-Framework)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Right Tool, Right Job",
+        "rungs": [
+          "Zero-Framework: Cron & Bridges",
+          "PydanticAI / LangGraph: RAG",
+          "ADK / OpenAI SDK: Teams",
+          "CopilotKit: Live GenUI"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "mapping every major framework to its proven sweet spot cleanly",
+          "trigger_word": "sweet",
+          "pause_after_ms": 750,
+          "text": "Each option owns a clear sweet spot! Pick Google ADK for multi-agent pipelines, Gemini Live multimodal apps, and dual-surface FastAPI services. Pick OpenAI Agents SDK for guardrailed assistants, crisp handoffs, and TTS voice pipelines. Pick PydanticAI whenever strict typed RAG citations and deterministic refusals come first!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "covering Agno, LangGraph, CopilotKit, and Zero-Framework crisply",
+          "trigger_word": "zero",
+          "pause_after_ms": 400,
+          "text": "Pick Agno for super fast Streamlit prototypes and local Ollama tests. Pick LangGraph when you need explicit cyclic loops like Corrective RAG grading and query rewrites. Pick CopilotKit plus AG-UI for live co-edited React canvases. And pick ZERO framework, just raw SDK plus standard library, for WebRTC token minters, remote MCP bridges, and deterministic cron!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the exact test to spot framework lock-in early",
+          "trigger_word": "plain",
+          "pause_after_ms": 400,
+          "text": "Here is my favorite lock-in check: keep your ranking logic, SQL queries, YAML policy checks, and numeric verifiers inside plain Python files! Let the framework stay a thin shell around plain code so switching SDKs takes two days instead of two months."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Agent Economics (x402) & Offline-First Testability",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Test Offline First",
+        "left_tag": "DAY-ONE MODE",
+        "left_text": "Offline Mock + Zero Keys",
+        "wall_text": "SAFE",
+        "right_tag": "X402 PAY CAP",
+        "right_text": "Testnet + Mock Seller",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "introducing x402 per-call agent payments and Universal Invariant Eleven",
+          "trigger_word": "offline",
+          "pause_after_ms": 1100,
+          "text": "Now notice two forward-looking invariants from Awesome LLM Apps! <short pause> First, Universal Invariant Eleven: build offline deterministic sample modes from day one! Every agent should run demos, tool discovery, and unit tests with ZERO network calls and ZERO paid API keys. Second, watch emerging x402 agent economics like his x402 Paying Agent, where agents pay per API call via HTTP 402! Always develop paid agent loops against a testnet and local mock seller with strict dollar spend caps!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking for the exact 5-layer verification checklist before any agent ships",
+          "trigger_word": "five",
+          "pause_after_ms": 400,
+          "text": "Suppose my builder team says our agent is done and ready for corporate users! What five test layers prove it is actually production-grade?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining why local mock sellers make x402 safe to explore today",
+          "trigger_word": "caps",
+          "pause_after_ms": 400,
+          "text": "Testing x402 against Base Sepolia testnet plus a local mock seller script lets Finance. Security watch exact HTTP 402 price negotiation and hard dollar caps work end-to-end before a single real cent ever moves!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 5-Layer Production Agent Verification Checklist",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "5 Proof Layers",
+        "nodes": [
+          "1. Offline Units",
+          "2. Refusal Fails",
+          "3. Dry-Run Mock",
+          "4+5. Evals & Smoke"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering the crisp 5-layer verification checklist",
+          "trigger_word": "layers",
+          "pause_after_ms": 750,
+          "text": "Five clean layers! One: offline unit tests with zero API keys catching regressions like negated phrases and date flips. Two: contract and refusal tests proving missing citations or out-of-policy tool calls fail closed. Three: mocked side-effect tests proving dry-run or missing auth triggers ZERO outbound sends."
+        },
+        {
+          "speaker": "Clara",
+          "style": "closing layers four and five cleanly",
+          "trigger_word": "smoke",
+          "pause_after_ms": 750,
+          "text": "Four: skill lint, security scan, and negative-prompt trigger evals whenever shipping reusable skills. Five: one bounded live smoke test verifying real tool calling, timeout recovery, and token budgets! Print those twelve production invariants on one page inside your team wiki and check every single new AI proposal against them before picking a framework."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Frameworks Rotate; The 12 Production Invariants Endure",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Ship On Invariants",
+        "stamp": "12 LAWS LOCKED",
+        "sub": "CREDIT: SHUBHAM SABOO / AWESOME-LLM-APPS",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "giving warm final attribution to Shubham Saboo and wrapping Phase Two cleanly",
+          "trigger_word": "endure",
+          "pause_after_ms": 400,
+          "text": "Frameworks will keep rotating every six months, yet these twelve architectural invariants endure! Huge thanks again to Shubham Saboo and the entire Awesome LLM Apps open-source community on GitHub."
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing to the Series Seven AGENTS.md pack and what comes next",
+          "trigger_word": "pack",
+          "pause_after_ms": 750,
+          "text": "Grab our Series Seven AGENTS. md pack and full episode study guides with direct links to every canonical repo build! Next in Phase Three, we go deep on model routing, prompt caching, observability, and Enterprise AI launch gates!"
+        }
+      ]
+    }
+  ]
+}

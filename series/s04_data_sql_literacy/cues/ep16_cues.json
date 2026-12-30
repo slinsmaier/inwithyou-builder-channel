@@ -1,0 +1,173 @@
+{
+  "series_id": "s04",
+  "ep_num": "16",
+  "slug": "data_quality_contracts_and_alerts",
+  "title": "Automated Freshness & Row-Count Alerts Before Executives Notice",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 231.922,
+  "act_starts": [
+    0.35,
+    42.618,
+    97.104,
+    138.374,
+    170.076,
+    194.074
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Four-Day Silent Outage Nobody Saw Until Friday's Board Call",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Four Smoke Detectors Every Data Pipeline Needs",
+      "start_sec": 42.618
+    },
+    {
+      "act_num": 3,
+      "label": "What Is a Data Contract? (A Handshake Between App and BI)",
+      "start_sec": 97.104
+    },
+    {
+      "act_num": 4,
+      "label": "Quarantine Bad Loads Instead of Overwriting Good Dashboards",
+      "start_sec": 138.374
+    },
+    {
+      "act_num": 5,
+      "label": "Alert Fatigue Kills Quality: Keep Alerts Actionable and Rare",
+      "start_sec": 170.076
+    },
+    {
+      "act_num": 6,
+      "label": "Your Four Smoke Detectors Prompt",
+      "start_sec": 194.074
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "friday",
+      "start": 0.35,
+      "end": 13.886,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "quietly",
+      "start": 14.286,
+      "end": 26.79,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "detectors",
+      "start": 27.54,
+      "end": 41.868,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "freshness",
+      "start": 42.618,
+      "end": 68.766,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "negative",
+      "start": 69.516,
+      "end": 85.644,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "ninety",
+      "start": 86.044,
+      "end": 96.004,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "contracts",
+      "start": 97.104,
+      "end": 107.112,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "promise",
+      "start": 107.512,
+      "end": 127.96,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "merges",
+      "start": 128.71,
+      "end": 137.974,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "swap",
+      "start": 138.374,
+      "end": 160.67,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "morning",
+      "start": 161.42,
+      "end": 169.676,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "mutes",
+      "start": 170.076,
+      "end": 179.196,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "action",
+      "start": 179.596,
+      "end": 193.324,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "detectors",
+      "start": 194.074,
+      "end": 215.494,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "masking",
+      "start": 216.594,
+      "end": 230.922,
+      "pause_after_ms": 400
+    }
+  ]
+}

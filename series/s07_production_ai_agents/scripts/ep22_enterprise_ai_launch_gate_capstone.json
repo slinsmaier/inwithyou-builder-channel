@@ -1,0 +1,221 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "22",
+  "slug": "enterprise_ai_launch_gate_capstone",
+  "format": "core_course",
+  "phase": "Phase 3 · Cost, Observability, Privacy & Launch Gates",
+  "title": "The Enterprise AI Launch Gate Capstone",
+  "youtube_title": "S07 Ep 22: The Complete Enterprise AI Launch Gate Checklist (Capstone + Drop-In AGENTS.md)",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "moss",
+  "estimated_duration_sec": 240,
+  "corporate_hook": "Before opening any corporate AI app to 500 employees, run a calm 15-minute Launch Gate walkthrough across all 5 walls of the Supervised Junior Analyst Floor so Legal, InfoSec, FinOps, and Engineering all sign off together.",
+  "tags": [
+    "enterprise AI launch checklist",
+    "production AI agent architecture capstone",
+    "AI ARB InfoSec readiness gate",
+    "awesome llm apps Shubham Saboo",
+    "12 universal AI production invariants",
+    "AGENTS md AI guardrails",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "awesome-llm-apps (155+ Open-Source Agent Implementations)",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+        "note": "Foundational open-source catalog created by Shubham Saboo powering Series 07 archetypes, invariants, and 5-layer tests"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "S07 · EP 22",
+    "phase_tag": "SERIES 07 CAPSTONE",
+    "headline": "AI Launch Gate",
+    "graphic_kicker": "22-RULE READY PACK",
+    "graphic_big": "ALL GREEN",
+    "graphic_sub": "5 WALLS · 5 PROOF TESTS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders rush from an impressive localhost AI demo straight to company-wide launch with untested prompts, open tool permissions, consumer API keys, zero spend caps, and vanity metrics.",
+    "production_fix": "Run every corporate AI app through the 5-Wall Enterprise Launch Gate before opening employee access: (1) Narrow Archetype & Deterministic Core, (2) Grounded Refusals & Post-Verification, (3) Least-Privilege MCP, Ephemeral Auth & YAML Governance, (4) Routed Tiers, Loop/Dollar Caps & ZDR Privacy, and (5) Versioned Prompts, Scrubbed Traces, 5-Layer CI Proofs & Real ROI Baseline.",
+    "prompt_to_probe_ai": "Run a full Series 07 Enterprise AI Launch Gate audit on our repository across all 5 walls: (1) narrow archetype & deterministic core ownership, (2) typed citations, honest refusal & post-generation numeric verification, (3) least-privilege MCP routing, ephemeral auth & declarative YAML tool governance, (4) model routing, prompt caching, hard loop/dollar circuit breakers & Enterprise ZDR + PII masking, and (5) Git-pinned prompts, scrubbed traces, 5-layer offline/golden CI proofs & ROI baseline.",
+    "arb_infosec_question": "Are all five Enterprise AI Launch Gate walls verified with automated offline tests, signed ZDR privacy controls, YAML tool governance, and hard spend ceilings before opening user access?",
+    "agent_rule": "Never launch a corporate AI app to production until all 5 Series 07 Launch Gate walls pass automated checks: narrow deterministic core, verified citations/math, scoped YAML-governed tools, ZDR privacy + spend circuit breakers, and versioned prompts gated by 5-layer offline and golden evals."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Twenty-Two Episodes Complete: Walking The Full Analyst Floor",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Series 07 Capstone",
+        "stat": "22 Rules",
+        "stat_label": "Complete Production AI Launch Gate",
+        "sub": "5 WALLS · READY TO SHIP",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, proud host opening the Series Seven Capstone with credit to Shubham Saboo",
+          "trigger_word": "twenty",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Twenty-Two, our grand capstone of Series Seven: Production AI and Agentic Systems Deep Dive! Across this season, grounded in over one hundred fifty canonical builds inside Shubham Saboo's Awesome LLM Apps repository on GitHub. We built a complete blueprint for The Supervised Junior Analyst Floor."
+        },
+        {
+          "speaker": "Sam",
+          "style": "summing up how completely different a Series 07 builder walks into launch review",
+          "trigger_word": "calm",
+          "pause_after_ms": 400,
+          "text": "Think how far we traveled from fragile weekend chat prototypes! Today you can walk into a room with InfoSec, Legal, FinOps. Engineering completely calm, carrying ONE crisp five-wall Launch Gate checklist where every single safeguard is verified in code!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "starting the rapid 15-minute pre-launch walkthrough across all five walls",
+          "trigger_word": "five",
+          "pause_after_ms": 750,
+          "text": "Let us walk all five launch walls together in ninety seconds so you can bookmark this episode before every future AI rollout!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Walls 1 & 2: Narrow Core, Typed Refusals & Post-Verification",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Walls 1 & 2",
+        "left_tag": "WALL 1: NARROW",
+        "left_text": "Code Owns Math + Cron",
+        "wall_text": "PROOF",
+        "right_tag": "WALL 2: GROUND",
+        "right_text": "Cite · Refuse · Recheck",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "checking off Wall One cleanly",
+          "trigger_word": "narrowest",
+          "pause_after_ms": 400,
+          "text": "Wall One: Narrow Archetype and Deterministic Core! Plain code owns every dollar calculation, permission check, and scheduled cron scrape. Scheduled briefings use the Dual-Surface pattern with zero cron tokens and two-gate delivery locks, while LLMs handle only the narrowest ambiguous text step!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "checking off Wall Two cleanly",
+          "trigger_word": "columns",
+          "pause_after_ms": 750,
+          "text": "Wall Two: Grounded Retrieval and Post-Generation Verification! You climbed the RAG ladder only as high as accuracy needed, enforced typed verbatim chunk citations with fail-closed refusals below minimum relevance. Ran deterministic Python checks over financial columns AFTER generation, and hid empty unresolved panels!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting how Walls One and Two eliminate 80% of demo failures",
+          "trigger_word": "passing",
+          "pause_after_ms": 400,
+          "text": "Just passing Walls One and Two puts your AI build ahead of ninety percent of corporate prototypes! Plain code guards the math, and typed citations guarantee honest refusals."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Walls 3 & 4: Scoped Governance, Ephemeral Auth, Cost & ZDR Privacy",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Walls 3 & 4",
+        "left_tag": "WALL 3: SAFETY",
+        "left_text": "MCP Router · YAML · E2B",
+        "wall_text": "GUARD",
+        "right_tag": "WALL 4: OPS",
+        "right_text": "Flash · Caps · ZDR Mask",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "checking off Wall Three covering MCP, YAML governance, live voice, and GenUI",
+          "trigger_word": "governed",
+          "pause_after_ms": 1100,
+          "text": "Wall Three: Tool, Voice, and UI Containment! <short pause> Intent routers isolate least-privilege MCP servers with call budgets. Every tool call is governed by a declarative YAML Allow, Deny, or Human-Approval engine. Live voice mints server ephemeral tokens with six-second tool dedup. And any generated code runs strictly inside E2B sandboxes!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking off Wall Four covering speed, model routing, spend caps, and ZDR privacy",
+          "trigger_word": "ceilings",
+          "pause_after_ms": 400,
+          "text": "Wall Four: Latency, FinOps, and Privacy! Fast replies stream under eight seconds while heavy jobs queue behind 202 Accepted. Fast Flash models handle volume while frontier models handle escalations. Static prompts sit on top for caching, hard step and dollar ceilings block bill shock, and signed Enterprise ZDR plus pre-LLM PII masking keep Legal happy!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Wall 5: Versioned Releases, Scrubbed Traces, 5 Proofs & Real ROI",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Wall 5: Ops",
+        "rungs": [
+          "Git Prompts + Pinned",
+          "Scrubbed Trace ID",
+          "5-Layer Offline CI",
+          "Day-60 ROI Board"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "checking off Wall Five cleanly",
+          "trigger_word": "offline",
+          "pause_after_ms": 750,
+          "text": "And Wall Five: Continuous Proof and Real ROI! Every prompt lives in Git with pinned dated model snapshots and 10 percent canary flags. Every run writes one PII-scrubbed trace linked to thumbs-down feedback. All five test layers, from zero-key offline unit and refusal tests to calibrated Golden Evals, pass in CI!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding the Day-60 ROI scorecard so leadership keeps investing",
+          "trigger_word": "scorecard",
+          "pause_after_ms": 400,
+          "text": "And on Day Sixty, your one-page CFO scorecard shows verified accept rate. Real end-to-end cycle-time drop, unit cost per accepted resolution, and honest weekly retention!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reminding teams to start small with a 25-user pilot before company-wide rollout",
+          "trigger_word": "pilot",
+          "pause_after_ms": 400,
+          "text": "One final rollout rule: open your Launch Gate to a tight twenty-five-user pilot group for two weeks first! Review every thumbs-down trace, tighten your Golden Suite, and expand cleanly across the full company. Revisit all five launch walls before every major V2 upgrade, model migration, or new MCP tool addition so quality stays locked forever. Keep every invariant automated in CI so quality never decays over time."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Drop In The Series 07 AGENTS.md Pack And Build Fearlessly",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Cleared For Launch",
+        "stamp": "S07 COMPLETE",
+        "sub": "22 RULES · CREDIT: SHUBHAM SABOO",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "celebrating finishing Series 07 and giving warm final credit to Shubham Saboo",
+          "trigger_word": "community",
+          "pause_after_ms": 400,
+          "text": "Twenty-two battle-tested production AI episodes complete! Huge gratitude once more to Shubham Saboo and the Awesome LLM Apps open-source community on GitHub for inspiring and grounding our architecture playbook."
+        },
+        {
+          "speaker": "Clara",
+          "style": "closing Series Seven with clear next steps for listeners",
+          "trigger_word": "series",
+          "pause_after_ms": 750,
+          "text": "Drop the full 22-rule Series Seven AGENTS. md pack into your coding agent today, inspect our linked study guides. Catch our Build It Right blueprints and ARB Room stress-tests to watch these exact rules work live!"
+        }
+      ]
+    }
+  ]
+}

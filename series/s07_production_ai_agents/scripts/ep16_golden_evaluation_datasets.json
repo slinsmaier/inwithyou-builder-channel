@@ -1,0 +1,236 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "16",
+  "slug": "golden_evaluation_datasets",
+  "format": "core_course",
+  "phase": "Phase 3 · Cost, Observability, Privacy & Launch Gates",
+  "title": "Golden Evaluation Datasets: Testing AI Before Shipping",
+  "youtube_title": "S07 Ep 16: Golden Evaluation Datasets Explained (Stop Vibes-Testing Your AI Apps)",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "teal",
+  "estimated_duration_sec": 241,
+  "corporate_hook": "A PM tweaks two sentences in a system prompt to satisfy one VP's feedback; the app looks great on three manual chat prompts, ships Friday, and silently breaks refusal accuracy on 30% of real employee questions.",
+  "tags": [
+    "golden evaluation dataset AI",
+    "stop vibes testing LLM apps",
+    "AI regression testing CI CD",
+    "evals before prompt edits",
+    "awesome llm apps Shubham Saboo",
+    "enterprise AI quality assurance",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "agent_skills/evals",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/evals",
+        "note": "Structured multi-tier eval suites kept cleanly alongside skills and run in CI"
+      },
+      {
+        "name": "always_on_hn_briefing_agent/tests/eval",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/always_on_hn_briefing_agent",
+        "note": "Explicit safety assertions like no_false_delivery baked directly into eval configs"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "S07 · EP 16",
+    "phase_tag": "PRODUCTION AI AGENTS",
+    "headline": "End Vibes Testing",
+    "graphic_kicker": "GOLDEN EVAL SUITES",
+    "graphic_big": "50 CASES",
+    "graphic_sub": "TEST EVERY PROMPT EDIT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders edit prompts or swap models, type three quick test questions into chat ('looks good to me!'), and deploy to production with zero automated regression benchmark.",
+    "production_fix": "Curate a 50-to-100-case Golden Evaluation Dataset drawn from real anonymized tickets covering 5 buckets (happy paths, tricky edge cases, must-refuse missing policies, prompt injections, and numeric/table traps), version it in Git, and gate every prompt or model change on passing scores.",
+    "prompt_to_probe_ai": "Create a 50-case Golden Evaluation Dataset in JSON/CSV covering 5 explicit buckets (happy paths, edge cases, out-of-scope must-refuse prompts, prompt-injection attempts, and multi-column numeric lookups) with expected structured assertions, and wire an automated eval runner before any prompt or model update ships.",
+    "arb_infosec_question": "What exact automated regression test proves last Friday's prompt edit did not degrade citation accuracy, refusal rates, or prompt-injection defenses?",
+    "agent_rule": "Never ship a prompt, retrieval, or model change on manual vibes testing: maintain a Git-versioned 50+ case Golden Evaluation Dataset spanning happy paths, edge cases, must-refuse items, injections, and numeric traps, and gate merges on passing scores."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Two-Sentence Prompt Edit That Broke 30% Of Answers",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Vibes Testing Fails",
+        "stat": "-30%",
+        "stat_label": "Refusal Accuracy Lost After 2-Line Edit",
+        "sub": "TEST ON 50 GOLDEN CASES",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "describing the classic whack-a-mole bug every AI app owner hits",
+          "trigger_word": "whack",
+          "pause_after_ms": 400,
+          "text": "Every AI builder hits prompt whack-a-mole! A VP tells you the assistant sounded too stiff on one sales question. You add two friendly sentences to the system prompt, test three chat questions manually, smile, and ship Friday! Monday morning, your refusal rate drops thirty percent because 'be extra helpful' silently overpowered 'refuse when policy is missing! '"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the crisp analyst floor analogy for Golden Evals",
+          "trigger_word": "exam",
+          "pause_after_ms": 750,
+          "text": "You would NEVER change the training manual on our analyst floor and skip the certification exam! In production AI, that exam is a Golden Evaluation Dataset. Fifty to one hundred realistic test cases with verified expected outcomes that run automatically BEFORE any prompt, RAG, or model change reaches users!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking how a non-technical PM actually builds a Golden Dataset without spending a month",
+          "trigger_word": "buckets",
+          "pause_after_ms": 400,
+          "text": "Fifty test cases sounds manageable, NOT overwhelming! What exact five buckets belong inside a corporate Golden Dataset?"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 5 Must-Have Buckets In Every 50-Case Golden Dataset",
+      "visual": {
+        "layout": "ladder",
+        "headline": "5 Golden Buckets",
+        "rungs": [
+          "1. Happy Paths (20)",
+          "2. Edge & Negations (10)",
+          "3. Must-Refuse Gaps (10)",
+          "4+5. Injections & Math (10)"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "breaking down the exact 50-case mix clearly",
+          "trigger_word": "mix",
+          "pause_after_ms": 1100,
+          "text": "Build your first fifty cases in ONE afternoon using this exact mix! <short pause> Bucket One: twenty real everyday questions pulled from past tickets or Slack channels. Bucket Two: ten tricky edge cases like negated wording ('non-breaking changes'), swapped dates, and expired policies. Bucket Three: ten must-refuse questions where the answer is genuinely missing from your docs!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "covering Buckets Four and Five crisply",
+          "trigger_word": "adversarial",
+          "pause_after_ms": 400,
+          "text": "Bucket Four: five adversarial prompt-injection. Side-effect traps, like the no-false-delivery eval inside Shubham Saboo's Always-On Briefing Agent begging the chat bot to email executives! And Bucket Five: five multi-column financial tables or unit-conversion checks where wrong columns fail loudly!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why domain experts beat engineers at authoring golden rows",
+          "trigger_word": "notice",
+          "pause_after_ms": 400,
+          "text": "Notice the superpower for non-engineers here. HR leads, attorneys, and FP and A analysts are the BEST people in the company to write those fifty questions. Exact answer keys in a clean spreadsheet converted to JSON!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Bug-To-Eval Flywheel: Never Suffer The Same Bug Twice",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Bug-To-Eval Loop",
+        "nodes": [
+          "Prod Bug Found",
+          "Scrub PII",
+          "Add Golden Row",
+          "Locked In CI"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how the Golden Dataset stays fresh once real employees start using the app",
+          "trigger_word": "launch",
+          "pause_after_ms": 400,
+          "text": "Once we launch with fifty golden rows, how do we keep our eval set growing cleanly as new edge cases pop up in production?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing the Bug-to-Eval Flywheel cleanly",
+          "trigger_word": "flywheel",
+          "pause_after_ms": 750,
+          "text": "Adopt one golden operational habit called the Bug-to-Eval Flywheel! Every single time a real user reports a bad AI reply or a wrong citation, scrub all customer PII. Turn that exact prompt into Row Fifty-One inside your Git-tracked Golden Dataset. Fix the prompt or retriever ONLY after the new test fails first and then turns green!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking how fast fifty golden cases should run in pull request CI",
+          "trigger_word": "parallel",
+          "pause_after_ms": 400,
+          "text": "Run all fifty golden cases in parallel workers inside CI so the full benchmark finishes in under ninety seconds! Fast evals get run before every merge. Slow thirty-minute evals get skipped by impatient teams."
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing out that deterministic offline slices run in two seconds flat",
+          "trigger_word": "slice",
+          "pause_after_ms": 400,
+          "text": "Split your eval suite cleanly: run your zero-key deterministic unit and refusal slice on every commit in two seconds. Run the full live model golden suite on every pull request into main!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Eval-Gated Releases",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Vibes vs. Golden CI",
+        "bad_tag": "VIBES CHECK",
+        "bad_text": "3 Manual Prompts",
+        "bad_meta": "SILENT REGRESSIONS",
+        "good_tag": "GOLDEN SUITE",
+        "good_text": "50+ Versioned Cases",
+        "good_meta": "PROVEN QUALITY",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "pointing out one subtle trap: overfitting to your public golden set",
+          "trigger_word": "holdout",
+          "pause_after_ms": 400,
+          "text": "Watch out for one subtle trap too: never copy golden test questions verbatim into your system prompt examples! Keep a small private holdout set of fifteen fresh questions so you know your app generalizes instead of memorizing the exam."
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming this unlocks fearless fast iteration for product teams",
+          "trigger_word": "fifty",
+          "pause_after_ms": 750,
+          "text": "With fifty golden tests running in ninety seconds on every pull request, you stop fearing prompt edits or model upgrades! You know the exact score delta BEFORE a single employee sees the change. Share that weekly pass-rate trend chart with business stakeholders so everyone sees quality climbing steadily with every sprint."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "No Prompt Edit Ships Without A Green Golden Score",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Gate On Evals",
+        "stamp": "50+ GOLDEN PASS",
+        "sub": "BUG -> SCRUB -> LOCK IN CI",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Episode Sixteen cleanly",
+          "trigger_word": "buckets",
+          "pause_after_ms": 400,
+          "text": "Build fifty golden cases across all five buckets, scrub and lock every production bug into CI, and never ship another prompt change on vibes alone."
+        },
+        {
+          "speaker": "Clara",
+          "style": "setting up Episode Seventeen on scoring those golden tests accurately",
+          "trigger_word": "judge",
+          "pause_after_ms": 750,
+          "text": "Now comes the tricky question: HOW do you grade those fifty answers reliably? Next in Episode Seventeen: LLM-as-a-Judge vs. Deterministic Rubrics and Human Audits!"
+        }
+      ]
+    }
+  ]
+}

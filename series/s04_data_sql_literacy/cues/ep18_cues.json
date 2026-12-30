@@ -1,0 +1,157 @@
+{
+  "series_id": "s04",
+  "ep_num": "18",
+  "slug": "the_analytics_ready_app_checklist",
+  "title": "Making Your Internal App Analytics-Ready From Day One",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 231.48,
+  "act_starts": [
+    0.35,
+    45.666,
+    85.996,
+    128.594,
+    158.066,
+    185.64
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Connected to the Executive Warehouse in Twenty Minutes Flat",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Part 1: Four Schema Habits Baked In Before Screen One",
+      "start_sec": 45.666
+    },
+    {
+      "act_num": 3,
+      "label": "Part 2: Four Query, Safety & Governance Habits Before Launch",
+      "start_sec": 85.996
+    },
+    {
+      "act_num": 4,
+      "label": "How This Single Checklist Transforms Your Reputation With Execs",
+      "start_sec": 128.594
+    },
+    {
+      "act_num": 5,
+      "label": "Download All 18 Series 04 Data Guardrails Free",
+      "start_sec": 158.066
+    },
+    {
+      "act_num": 6,
+      "label": "Your Day-One Analytics-Ready Audit Prompt",
+      "start_sec": 185.64
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "twenty",
+      "start": 0.35,
+      "end": 19.718,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "cleanest",
+      "start": 20.118,
+      "end": 32.358,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "container",
+      "start": 33.108,
+      "end": 44.916,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "schema",
+      "start": 45.666,
+      "end": 66.99,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "soft",
+      "start": 67.74,
+      "end": 85.596,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "governance",
+      "start": 85.996,
+      "end": 109.348,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "masked",
+      "start": 110.098,
+      "end": 128.194,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "credibility",
+      "start": 128.594,
+      "end": 148.094,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "eighteen",
+      "start": 149.194,
+      "end": 157.666,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "drop",
+      "start": 158.066,
+      "end": 167.882,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "confidence",
+      "start": 168.282,
+      "end": 184.89,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "readiness",
+      "start": 185.64,
+      "end": 213.468,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "salesforce",
+      "start": 214.568,
+      "end": 230.48,
+      "pause_after_ms": 400
+    }
+  ]
+}

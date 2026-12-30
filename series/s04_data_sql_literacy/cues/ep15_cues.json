@@ -1,0 +1,173 @@
+{
+  "series_id": "s04",
+  "ep_num": "15",
+  "slug": "defining_one_metric_source_of_truth",
+  "title": "Semantic Layers & Defining One Metric Source of Truth",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 248.674,
+  "act_starts": [
+    0.35,
+    43.914,
+    92.592,
+    136.118,
+    169.716,
+    209.914
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Three Dashboards, Three Different Net Retention Numbers",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "What a Semantic Layer Actually Is (Without Vendor Buzzwords)",
+      "start_sec": 43.914
+    },
+    {
+      "act_num": 3,
+      "label": "The Lightweight Version Inside Your Own Internal App",
+      "start_sec": 92.592
+    },
+    {
+      "act_num": 4,
+      "label": "Why Every Official Metric Needs One Named Human Steward",
+      "start_sec": 136.118
+    },
+    {
+      "act_num": 5,
+      "label": "Why Semantic Layers Unlock Accurate AI Chat-With-Data",
+      "start_sec": 169.716
+    },
+    {
+      "act_num": 6,
+      "label": "Your Single-Source Metric Consolidation Prompt",
+      "start_sec": 209.914
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "three",
+      "start": 0.35,
+      "end": 16.622,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "updated",
+      "start": 17.022,
+      "end": 30.126,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "dictionary",
+      "start": 30.876,
+      "end": 43.164,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "middle",
+      "start": 43.914,
+      "end": 61.83,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "lookml",
+      "start": 62.58,
+      "end": 72.708,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "everywhere",
+      "start": 73.108,
+      "end": 91.492,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "solo",
+      "start": 92.592,
+      "end": 101.808,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "views",
+      "start": 102.208,
+      "end": 128.32,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "places",
+      "start": 129.07,
+      "end": 135.718,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "steward",
+      "start": 136.118,
+      "end": 155.654,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "badge",
+      "start": 156.404,
+      "end": 169.316,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "assistants",
+      "start": 169.716,
+      "end": 181.596,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "governed",
+      "start": 181.996,
+      "end": 209.164,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "consolidate",
+      "start": 209.914,
+      "end": 231.166,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "alerts",
+      "start": 232.266,
+      "end": 247.674,
+      "pause_after_ms": 400
+    }
+  ]
+}

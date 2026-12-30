@@ -1,0 +1,237 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "11",
+  "slug": "agent_skills_plugins_and_5_tier_evals",
+  "format": "core_course",
+  "phase": "Phase 2 · Governance, Voice, GenUI & Fleets",
+  "title": "Agent Skills, Plugins & The 5-Tier Eval Pyramid",
+  "youtube_title": "S07 Ep 11: Agent Skills, cross-IDE Plugins & The 5-Tier CI Eval Pyramid",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "teal",
+  "estimated_duration_sec": 242,
+  "corporate_hook": "A team pastes a 12-page Markdown prompt into every developer's coding agent with zero CI checks; one wording tweak silently breaks skill triggering and sneaks an unapproved shell download across fifty laptops.",
+  "tags": [
+    "agent skills agentskills io",
+    "5 tier skill eval pyramid",
+    "coding agent plugins open capture",
+    "advisor orchestrator worker pattern",
+    "self improving agent skills",
+    "awesome llm apps Shubham Saboo",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "agent_skills/evals (5-Tier Eval Pyramid)",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/evals",
+        "note": "Structural, security, trigger disambiguation, deterministic script unit tests, and live LLM rubric tiers"
+      },
+      {
+        "name": "advisor-orchestrator-worker",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/advisor-orchestrator-worker",
+        "note": "Fast parallel worker fan-out paired with stronger advisor escalation on hard plan blockers"
+      },
+      {
+        "name": "self-improving-agent-skills",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/self-improving-agent-skills",
+        "note": "3-agent ADK autoresearch loop (Scorer -> Diagnoser -> Patch Editor) emitting versioned changelogs"
+      },
+      {
+        "name": "plugins/open-capture",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture",
+        "note": "cross-IDE plugin.json packaging with 100% local drafts and two-pass privacy redaction"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "S07 · EP 11",
+    "phase_tag": "PRODUCTION AI AGENTS",
+    "headline": "Test Every Skill",
+    "graphic_kicker": "5-TIER EVAL PYRAMID",
+    "graphic_big": "5 TIERS",
+    "graphic_sub": "SCRIPTS NOT PROMPT DUMPS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders distribute massive text-only prompt files across coding agents with zero structural lint, zero security scanning, zero trigger-collision tests, and silent auto-posting to GitHub or Slack.",
+    "production_fix": "Package workflows as lean agentskills.io folders (SKILL.md + references/ + executable scripts/), keep evals outside the install payload, gate every CI commit on the 5-Tier Eval Pyramid, ship cross-IDE plugins with 100% local human drafts plus two-pass privacy redaction, and use Advisor-Orchestrator-Worker model tiering.",
+    "prompt_to_probe_ai": "Package our team workflow as a portable agentskills.io skill with deterministic scripts/ instead of prose dumps, keep evals mirrored under evals/, and add free CI checks for Tiers 1 through 2b: structural frontmatter lint, security scan for credential reads or undeclared URLs, trigger disambiguation against near-miss negatives, and offline script unit tests.",
+    "arb_infosec_question": "How do you verify that an internal coding-agent skill contains zero undeclared network calls or credential reads, triggers accurately without colliding with other skills, and keeps drafts local before external posting?",
+    "agent_rule": "Ship coding-agent workflows as lean skills (SKILL.md + deterministic scripts/) or cross-IDE plugins with 100% local drafts and privacy redaction, mirror evals outside install payloads, and run Tiers 1 through 2b of the 5-Tier Eval Pyramid free on every commit."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 12-Page Prompt Dump That Silently Broke Fifty Laptops",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Untested Prompt Drift",
+        "stat": "50 Laptops",
+        "stat_label": "Broken Trigger + Unscanned Shell Script",
+        "sub": "PACKAGE + EVAL IN CI",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "describing how corporate teams accidentally create prompt spaghetti",
+          "trigger_word": "twelve",
+          "pause_after_ms": 400,
+          "text": "Every smart team wants their coding agents like Antigravity, Claude Code, and Cursor to follow company playbooks automatically! So someone pastes a twelve-page prose prompt into fifty laptops with zero tests. Two weeks later, one tiny wording edit breaks skill triggering completely, and nobody catches an unapproved shell download hidden on page nine!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crediting Shubham Saboo's Agent Skills, Evals, and Open-Capture plugin cleanly",
+          "trigger_word": "lean",
+          "pause_after_ms": 750,
+          "text": "Shubham Saboo's Agent Skills and Plugins sections inside Awesome LLM Apps lay out the exact standard! Stop distributing bloated prompt dumps. Package reusable workflows cleanly under the agentskills. io structure: a lean SKILL. md, focused references, and deterministic executable scripts doing the heavy lifting!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting where evals live so install packages stay tiny",
+          "trigger_word": "payload",
+          "pause_after_ms": 400,
+          "text": "And keep test suites OUT of the runtime install payload! Mirror every skill's tests in a separate evals directory so laptops stay light while CI runs ruthless checks on every pull request."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 5-Tier Skill Eval Pyramid (Four Tiers Are Free In CI)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "5-Tier Eval Pyramid",
+        "rungs": [
+          "1+1b. Lint & Security Scan",
+          "2. Trigger Disambiguation",
+          "2b. Offline Script Tests",
+          "3. Live LLM Rubric Grade"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking smoothly through all five tiers of the eval pyramid",
+          "trigger_word": "pyramid",
+          "pause_after_ms": 1100,
+          "text": "Look at the Five-Tier Eval Pyramid in Awesome LLM Apps: the first FOUR tiers cost zero LLM tokens and run on every single commit! <short pause> Tier One checks structure: valid frontmatter, matching folder names, and rejects pure text prompt dumps. Tier One-B runs a security scan flagging install lures, undeclared network calls, credential reads, or obfuscated payloads!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "unpacking Tiers 2, 2b, and 3 crisply",
+          "trigger_word": "tests",
+          "pause_after_ms": 400,
+          "text": "Tier Two tests trigger routing so positive prompts beat near-miss negatives and two skills never fight over the same description! Tier Two-B runs offline unit tests on every bundled script. Only THEN does Tier Three run live LLM behavioral rubrics!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why negative-prompt disambiguation prevents misfires",
+          "trigger_word": "trigger",
+          "pause_after_ms": 400,
+          "text": "Tier Two trigger tests save teams from silent skill misfires! If you ship both a Finance SQL skill. A Sales Dashboard skill, near-miss negative prompts verify every query triggers the right skill number one with zero overlap."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Tiered Execution, Self-Improving Loops & Privacy-First Plugins",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Skills & Plugins",
+        "left_tag": "FAST + SMART",
+        "left_text": "Worker Fan-Out + Advisor",
+        "wall_text": "LOCAL",
+        "right_tag": "OPEN-CAPTURE",
+        "right_text": "Local Draft + 2-Pass Redact",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "highlighting Advisor-Orchestrator-Worker and self-improving skills",
+          "trigger_word": "advisor",
+          "pause_after_ms": 750,
+          "text": "Two more standout skill patterns from Shubham Saboo's repo! First, Advisor-Orchestrator-Worker: keep a fast orchestrator on the hot path fanning subtasks to cheap parallel workers, and escalate hard plan reviews to a stronger advisor model. Second, his Self-Improving Agent Skills loop uses three ADK agents, Scorer, Failure Diagnoser, and Patch Editor, to tighten weak instructions with a clear changelog!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting cross-IDE coding plugins and privacy redaction from open-capture",
+          "trigger_word": "bundling",
+          "pause_after_ms": 400,
+          "text": "And when bundling tools across Antigravity, Claude Code, Codex, and Cursor at once, look at the Open-Capture plugin! One shared plugin. json and MCP config serves every coding IDE, produces a 100 percent LOCAL draft before posting anything to a Pull Request. Runs automatic two-pass privacy redaction on every screenshot!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unpacking the two-pass privacy redaction inside open-capture",
+          "trigger_word": "emails",
+          "pause_after_ms": 400,
+          "text": "Look closely at Open-Capture's two-pass redaction! Before any bug screenshot or demo recording leaves your laptop, pass one scrubs text secrets and emails, and pass two blurs sensitive visual regions automatically. Zero accidental customer data inside GitHub Pull Requests!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Eval-Gated Skills & Local-First Plugins",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Dump vs. Evaluated",
+        "bad_tag": "PROSE DUMP",
+        "bad_text": "Zero Scans · Auto-Post",
+        "bad_meta": "SILENT DRIFT + LEAKS",
+        "good_tag": "5-TIER SKILL",
+        "good_text": "Scripts · Evals · Redact",
+        "good_meta": "PORTABLE + SAFE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "tying Tier 1b security scanning straight to corporate InfoSec approval",
+          "trigger_word": "infosec",
+          "pause_after_ms": 750,
+          "text": "Corporate InfoSec teams are starting to audit internal AI skills just like software packages! Running automated Tier One-B security scans plus local-first draft review gets your team approved while peers stay stuck in security hold."
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming deterministic scripts beat fragile prose instructions every time",
+          "trigger_word": "skill",
+          "pause_after_ms": 400,
+          "text": "Any time a skill needs git archaeology, CSV parsing, or compliance math, move that logic into a tested script under scripts/ and let SKILL. md stay crisp and readable! Run Tiers One through Two-B on every pull request in under ten seconds so broken triggers or sneaky shell commands never reach a single teammate's laptop."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Move Heavy Work To Scripts And Gate Every Skill In CI",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Ship Tested Skills",
+        "stamp": "5-TIER GATED",
+        "sub": "LEAN SKILL · LOCAL DRAFT · REDACTED",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Eleven crisply",
+          "trigger_word": "portable",
+          "pause_after_ms": 400,
+          "text": "Build lean portable skills backed by tested scripts, run free CI security and trigger evals on every commit, and keep plugin drafts local and redacted."
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing straight to the Phase Two capstone in Episode Twelve",
+          "trigger_word": "invariants",
+          "pause_after_ms": 750,
+          "text": "Next in Episode Twelve: picking the right agent framework without social-media hype, per-call x402 agent economics, and the Twelve Universal Production Invariants!"
+        }
+      ]
+    }
+  ]
+}

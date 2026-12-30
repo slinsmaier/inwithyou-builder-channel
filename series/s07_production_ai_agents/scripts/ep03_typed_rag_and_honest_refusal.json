@@ -1,0 +1,252 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "03",
+  "slug": "typed_rag_and_honest_refusal",
+  "format": "core_course",
+  "phase": "Phase 1 · Routing, Grounding & Verification",
+  "title": "The 8-Stage RAG Ladder & Typed Citation Refusal",
+  "youtube_title": "S07 Ep 03: The 8-Stage RAG Ladder & Typed Citation Refusal (Make AI Say 'I Don't Know')",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "teal",
+  "estimated_duration_sec": 243,
+  "corporate_hook": "An employee Benefits bot retrieves three HR paragraphs mentioning dental plans, misses the new orthodontics cap, and confidently invents a $3,000 benefit limit that triggers forty angry HR tickets.",
+  "tags": [
+    "typed RAG PydanticAI citations",
+    "RAG architecture ladder enterprise",
+    "corrective RAG hybrid search rerank",
+    "make LLM say I dont know",
+    "awesome llm apps Shubham Saboo",
+    "citation provenance RAG",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "agentic_typed_rag_pydanticai",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai",
+        "note": "Pydantic @model_validator enforcing verbatim Citation(source, chunk_id, quoted_span) and deterministic refusal"
+      },
+      {
+        "name": "local_hybrid_search_rag",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag",
+        "note": "BM25 keyword + dense vector hybrid retrieval with reranking for private docs"
+      },
+      {
+        "name": "corrective_rag",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/corrective_rag",
+        "note": "Grading retrieved chunks for relevance before rewriting queries or falling back"
+      },
+      {
+        "name": "rag_database_routing",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/rag_database_routing",
+        "note": "Domain-collection routing with session isolation"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "S07 · EP 03",
+    "phase_tag": "PRODUCTION AI AGENTS",
+    "headline": "Force Honest Refusals",
+    "graphic_kicker": "8-STAGE RAG LADDER",
+    "graphic_big": "CITE OR NO",
+    "graphic_sub": "FAIL CLOSED ON WEAK HITS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders wire a basic chunk-and-vector RAG chain with a polite prompt asking the model to 'only answer from context,' which still hallucinates confident answers whenever retrieval returns weak matches.",
+    "production_fix": "Climb the 8-Stage RAG Ladder only as far as accuracy demands (Hybrid + Rerank -> DB Routing -> Corrective RAG -> Typed Citations), and enforce Pydantic validators so answered=True fails closed without verbatim chunk_id quotes above a minimum relevance threshold.",
+    "prompt_to_probe_ai": "Upgrade our RAG pipeline with hybrid BM25 plus vector reranking and a typed output schema: enforce a deterministic validator requiring non-blank verbatim Citation(source, chunk_id, quoted_span) verified against retrieved chunks whenever answered=True, and emit an automatic insufficient_evidence refusal below min_relevance.",
+    "arb_infosec_question": "What happens in deterministic code when a user asks about a policy that is missing from your knowledge base, and how do you prove every cited quote actually exists in the retrieved chunk?",
+    "agent_rule": "Never rely on prompt politeness to prevent RAG hallucinations: enforce typed citation schemas with deterministic validators mapping every quote to a retrieved chunk_id, and fail closed to insufficient_evidence below minimum relevance."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Confident $3,000 Orthodontics Hallucination",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Polite Prompt Fails",
+        "stat": "$3,000",
+        "stat_label": "Invented HR Benefit From Weak Chunks",
+        "sub": "ENFORCE REFUSAL IN CODE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "telling a super relatable corporate RAG failure",
+          "trigger_word": "dental",
+          "pause_after_ms": 400,
+          "text": "Our HR team launched an internal Benefits Q and A bot with a system prompt screaming: 'ONLY answer from uploaded handbooks! ' Day three, an employee asked about adult orthodontics coverage. Vector search grabbed three generic dental paragraphs, and the bot cheerfully invented a three-thousand-dollar reimbursement cap!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why polite prompts never stop weak-retrieval guessing",
+          "trigger_word": "language",
+          "pause_after_ms": 750,
+          "text": "Language models are trained to be helpful! When you hand a model three vaguely related paragraphs and ask a question, politeness prompts lose to helpfulness every single time. The fix lives inside the RAG tutorials in Shubham Saboo's Awesome LLM Apps repository on GitHub."
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking how Awesome LLM Apps structures RAG without over-building day one",
+          "trigger_word": "dozens",
+          "pause_after_ms": 400,
+          "text": "There are dozens of RAG tutorials out there! How does Shubham Saboo's repo organize them into a practical upgrade path?"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Climbing The RAG Ladder Only As High As Accuracy Needs",
+      "visual": {
+        "layout": "ladder",
+        "headline": "First 4 Rungs",
+        "rungs": [
+          "1. Basic Vector",
+          "2. Hybrid + Rerank",
+          "3. Domain Routing",
+          "4. Corrective Grade"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking cleanly through the first four stages of the 8-stage RAG ladder",
+          "trigger_word": "think",
+          "pause_after_ms": 750,
+          "text": "Think of RAG as an eight-stage ladder where you stop climbing the moment your accuracy target is met! Stage One is a basic chunk-and-vector chain, strictly a baseline. Stage Two is Hybrid Search plus Reranking, combining exact keyword matching with vector meaning so exact policy IDs stop disappearing."
+        },
+        {
+          "speaker": "Sam",
+          "style": "unpacking Stages Three and Four from the repo",
+          "trigger_word": "routing",
+          "pause_after_ms": 400,
+          "text": "Stage Three adds Database Routing so an HR question hits only the HR collection instead of mixing in Sales slide decks. And Stage Four is Corrective RAG, where a grader scores retrieved chunks first and rewrites weak queries before drafting any answer!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pivoting straight into the critical high-stakes safety layer",
+          "trigger_word": "high",
+          "pause_after_ms": 750,
+          "text": "Those four rungs fix retrieval quality. Yet for any high-stakes corporate bot, you MUST jump straight to Stage Seven: Typed Citation-Enforced RAG!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Typed Citations & Deterministic Refusal In Code",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Fail Closed Gate",
+        "slip_title": "PYDANTIC VALIDATOR",
+        "lines": [
+          "score < min -> REFUSE",
+          "answered -> verbatim quote",
+          "chunk_id in retrieved"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining agentic_typed_rag_pydanticai in crystal-clear plain English",
+          "trigger_word": "validator",
+          "pause_after_ms": 1100,
+          "text": "Look at the Typed RAG PydanticAI build in Shubham Saboo's Awesome LLM Apps repo! Instead of trusting raw text, deterministic Python enforces a strict output contract using a model validator. <short pause> First, if top retrieval relevance falls below a hard minimum threshold, code immediately emits a structured insufficient-evidence refusal without letting the model riff!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting the verbatim chunk check that stops fake citations cold",
+          "trigger_word": "verbatim",
+          "pause_after_ms": 400,
+          "text": "And even when relevance passes, answered equals true is rejected by code unless every citation carries a real source name. A real chunk ID from this exact retrieval call, and a non-blank verbatim quoted span!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "connecting this back to our junior analyst mental model",
+          "trigger_word": "footnote",
+          "pause_after_ms": 750,
+          "text": "On our analyst floor, an analyst cannot hand the CFO a memo with a made-up footnote! Code literally checks whether the quoted sentence sits on the retrieved page before showing one word to the employee."
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking how local hybrid search helps teams with strict data privacy",
+          "trigger_word": "legal",
+          "pause_after_ms": 400,
+          "text": "What if HR or Legal refuses to upload sensitive drafts to an external cloud vector database? In Awesome LLM Apps, the Local Hybrid Search RAG build runs BM25 keyword plus dense embeddings plus reranking locally with upload caching. Private documents stay inside your firewall!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Fail-Closed Typed RAG",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Prompt vs. Validator",
+        "bad_tag": "POLITE PROMPT",
+        "bad_text": "Please Use Context",
+        "bad_meta": "CONFIDENT FICTION",
+        "good_tag": "TYPED CONTRACT",
+        "good_text": "Chunk Quote Or Refuse",
+        "good_meta": "FAILS CLOSED",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "naming the exact contract test builders should run before launch",
+          "trigger_word": "gives",
+          "pause_after_ms": 400,
+          "text": "That gives us a super clean launch test! Feed the bot ten questions whose answers are NOT in the handbook. A production RAG app must fail closed ten out of ten times with insufficient evidence."
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding that honest refusal actually boosts employee trust",
+          "trigger_word": "trust",
+          "pause_after_ms": 750,
+          "text": "Employees forgive 'This policy is not in the 2026 handbook, contact HR' in one second. One fake three-thousand-dollar benefit destroys trust across the whole company!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reminding teams to log every refusal for continuous handbook improvement",
+          "trigger_word": "gaps",
+          "pause_after_ms": 400,
+          "text": "Here is an operational bonus: log every insufficient-evidence refusal into a weekly dashboard! Within two weeks, HR sees the exact five policy gaps employees keep asking about and fixes the real handbook! Drop that typed refusal check straight into your pull request CI checks so nobody silently weakens the threshold next quarter."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Cite Verbatim Chunks Or Refuse Deterministically",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Prove Every Quote",
+        "stamp": "CITE OR REFUSE",
+        "sub": "VERIFIED CHUNK_ID REQUIRED",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Three crisply",
+          "trigger_word": "narrow",
+          "pause_after_ms": 400,
+          "text": "Climb the RAG ladder only as high as accuracy demands, keep retrieval narrow, and lock answers behind deterministic citation and refusal validators."
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing straight into Episode Four on post-generation numeric verification",
+          "trigger_word": "page",
+          "pause_after_ms": 750,
+          "text": "Yet even when RAG retrieves the exact right financial table on page fourteen, models STILL grab the wrong column! Next in Episode Four: Post-Generation Claim Verification!"
+        }
+      ]
+    }
+  ]
+}

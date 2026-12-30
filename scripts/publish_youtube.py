@@ -64,13 +64,23 @@ def build_description(data: dict, cue_data: dict) -> str:
         chapters.append(f"{ts} {act['label']}")
     chap_block = "\n".join(chapters)
     ep = str(data["ep_num"]).zfill(2)
+    attr = data.get("attribution")
+    credit_block = ""
+    if attr:
+        refs = "\n".join(f"- {r['name']}: {r['url']}" for r in attr.get("references", []))
+        credit_block = f"""
+
+OPEN-SOURCE CREDITS & REFERENCE REPOSITORY
+Architectural patterns inspired by {attr['repo']} created by {attr['creator']}:
+- Repository: {attr['repo_url']}
+{refs}"""
     return f"""{data['corporate_hook']}
 
 In Episode {ep} of {data['series_title']}, Clara (Principal Architect) and Sam (Corporate Builder) walk through {data['title']} using the physical mental model: {data['mental_model']}.
 
 FREE BUILDER RESOURCES
 - InWithYou Studio Hub: https://inwithyou.com/
-- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel
+- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel{credit_block}
 
 CHAPTERS
 {chap_block}

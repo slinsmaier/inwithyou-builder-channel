@@ -1,0 +1,217 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "21",
+  "slug": "measuring_real_enterprise_ai_roi",
+  "format": "core_course",
+  "phase": "Phase 3 · Cost, Observability, Privacy & Launch Gates",
+  "title": "Measuring Real Enterprise AI ROI (Beyond Demo Vibes)",
+  "youtube_title": "S07 Ep 21: Measuring Real Enterprise AI ROI (4 Metrics CFOs Trust Over Vanity Logins)",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "teal",
+  "estimated_duration_sec": 238,
+  "corporate_hook": "Six months after celebrating 90% pilot logins, a CFO audits actual team throughput and discovers staff spend 12 minutes fact-checking every AI paragraph, leaving net cycle time completely flat.",
+  "tags": [
+    "measure enterprise AI ROI CFO",
+    "AI adoption vanity metrics trap",
+    "cost per verified resolution AI",
+    "human edit distance LLM metric",
+    "corporate AI business case",
+    "non technical AI product leader",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S07 · EP 21",
+    "phase_tag": "PRODUCTION AI AGENTS",
+    "headline": "Prove Real ROI",
+    "graphic_kicker": "BEYOND DEMO VIBES",
+    "graphic_big": "4 METRICS",
+    "graphic_sub": "CYCLE TIME NOT CHAT COUNT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders report vanity metrics like 'total chat messages sent' or '90% pilot sign-ups' while hiding high human rework time, token overhead, and 60-day employee abandonment.",
+    "production_fix": "Measure four CFO-grade operational metrics against a clean pre-AI baseline: Verified Task Completion Rate (usable without heavy rewrite), End-to-End Cycle Time Delta (including human verification time), Cost-Per-Verified-Resolution (tokens + cloud + review labor), and 30/60/90-day active retention; sunset or redesign bots failing target ROI cleanly.",
+    "prompt_to_probe_ai": "Add a lightweight ROI telemetry table to our AI app measuring 4 real operational outcomes instead of raw chat counts: (1) human acceptance/edit rate on AI drafts, (2) end-to-end ticket cycle time from intake to human sign-off, (3) total cost per verified completion (tokens + infra), and (4) 30/60/90-day repeat weekly users.",
+    "arb_infosec_question": "After accounting for human verification time, token spend, and ongoing eval maintenance, how many net minutes or dollars does one verified completion actually save compared to our pre-AI baseline?",
+    "agent_rule": "Never justify an enterprise AI app on chat counts or pilot logins: baseline pre-AI cycle time first, track Verified Completion Rate, End-to-End Cycle Time Delta, Cost-Per-Verified-Resolution, and 90-day retention, and sunset or pivot workflows that fail net ROI."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The '90% Pilot Adoption' Bot That Saved Zero Minutes",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Vanity Metric Trap",
+        "stat": "0 Mins",
+        "stat_label": "Net Time Saved After Fact-Checking",
+        "sub": "MEASURE END-TO-END DELTA",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "telling a super honest corporate AI budget-review wake-up call",
+          "trigger_word": "months",
+          "pause_after_ms": 400,
+          "text": "Six months after a big launch, an AI team walked into the CFO's office beaming. 'Ninety percent of analysts logged in, and we generated twelve thousand chat summaries! ' Then the CFO pulled actual deal-desk timestamps. Analysts spent twelve minutes double-checking every unverified paragraph, so total contract cycle time moved by ZERO minutes!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why demo excitement masks hidden verification labor",
+          "trigger_word": "rework",
+          "pause_after_ms": 750,
+          "text": "If our junior analyst hands you a ten-page memo in thirty seconds. YET you spend thirty minutes hunting down whether the numbers are real, you did NOT save time! You just traded drafting time for stressful rework time. Serious builders measure real unit economics from week one."
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking for the exact four metrics that win CFO backing every quarter",
+          "trigger_word": "four",
+          "pause_after_ms": 400,
+          "text": "Give me the exact four metrics that separate high-ROI enterprise AI tools from expensive demo toys!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Four CFO-Grade AI ROI Metrics (And One Baseline Rule)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 CFO Metrics",
+        "rungs": [
+          "1. Accept Rate",
+          "2. Cycle Delta",
+          "3. $/Resolution",
+          "4. 90-Day Retain"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering all four concrete business metrics crisply",
+          "trigger_word": "baseline",
+          "pause_after_ms": 1100,
+          "text": "First, record TWO weeks of honest pre-AI baseline timings BEFORE launch! <short pause> Then track four clean numbers. One: Verified Acceptance Rate, meaning what percentage of AI drafts humans approve with minimal edits instead of rewriting from scratch. Two: End-to-End Cycle Time Delta, measuring intake all the way through final human sign-off, INCLUDING review time!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "unpacking Metrics Three and Four clearly",
+          "trigger_word": "retention",
+          "pause_after_ms": 400,
+          "text": "Metric Three is Cost-Per-Verified-Resolution: total monthly model tokens PLUS cloud hosting PLUS maintenance divided strictly by ACCEPTED outputs, not raw clicks! And Metric Four is honest 30, 60, and 90-day weekly retention! Novelty spikes in week one; real value shows up when busy employees STILL open your tool on day ninety without reminders!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "connecting earlier architectural wins straight to ROI",
+          "trigger_word": "minutes",
+          "pause_after_ms": 400,
+          "text": "Notice WHY every pattern in Series Seven directly boosts ROI! Verbatim citations, post-generation numeric checks, and quote timestamps slash human verification time from twelve minutes down to twenty seconds. That is where real net cycle-time savings appear!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Measure Edit Distance & Kill Low-ROI Bots Cleanly",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Scale Or Sunset",
+        "left_tag": "HIGH EDIT RATE",
+        "left_text": ">40% Rewritten -> Fix",
+        "wall_text": "DAY 60",
+        "right_tag": "REAL LIFT",
+        "right_text": "Cycle -40% -> Fund V2",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "highlighting human edit distance as an early diagnostic gift",
+          "trigger_word": "distance",
+          "pause_after_ms": 400,
+          "text": "Tracking human edit distance inside your UI gives you a crystal-clear early signal! If lawyers accept eighty-five percent of your clause triage flags untouched, you struck gold. If they delete half the flags every single time, you spot the quality gap in week two instead of month six!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "normalizing disciplined day-60 sunset decisions so builders build executive credibility",
+          "trigger_word": "sunset",
+          "pause_after_ms": 750,
+          "text": "And here is an executive superpower: set an explicit Day-60 keep-or-sunset bar BEFORE building! Walking into a steering committee and calmly shutting down one low-ROI bot. While scaling two proven winners earns ten times more CFO trust than defending a zombie pilot!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing how clean ROI tracking also prioritizes the best V2 features",
+          "trigger_word": "bottleneck",
+          "pause_after_ms": 400,
+          "text": "Cycle-time telemetry shows you the exact bottleneck to fix next! If drafting takes five seconds yet waiting for manager approval takes three days, stop tuning prompts and add one-click Slack approval buttons!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming honest baselines protect builders from unrealistic hype targets",
+          "trigger_word": "honest",
+          "pause_after_ms": 400,
+          "text": "Honest pre-AI baselines protect builders too! Cutting real contract review from ten days to four days is a massive sixty percent corporate win that beats imaginary hundred-times hype claims every time."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Unit-Economics AI Scorecard",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Vanity vs. Value",
+        "bad_tag": "VANITY STATS",
+        "bad_text": "12K Chats · 90% Logins",
+        "bad_meta": "FLAT THROUGHPUT",
+        "good_tag": "UNIT ECONOMICS",
+        "good_text": "Cycle -45% · $0.14/Run",
+        "good_meta": "FUNDED BY CFO",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "reminding teams to count error-avoidance value where relevant too",
+          "trigger_word": "errors",
+          "pause_after_ms": 400,
+          "text": "In compliance, billing, and legal triage, ROI is not ONLY minutes saved! Catching two missed uncapped-liability clauses or four billing-rate errors a quarter often pays for the entire engineering budget for five years!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming simple one-page monthly scorecards beat flashy slide decks",
+          "trigger_word": "one",
+          "pause_after_ms": 750,
+          "text": "Put all four numbers plus total avoided errors on ONE clean monthly scorecard page. Finance will ask how fast you can build the next workflow!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Baseline Early, Count Verified Outcomes, Scale What Retains",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Measure Real Lift",
+        "stamp": "CFO VERIFIED",
+        "sub": "CYCLE TIME · ACCEPT RATE · DAY 90",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Episode Twenty-One cleanly",
+          "trigger_word": "baseline",
+          "pause_after_ms": 400,
+          "text": "Capture an honest pre-AI baseline, track verified accept rate, full cycle-time delta, unit cost, and day-ninety retention, and sunset zombie pilots fast."
+        },
+        {
+          "speaker": "Clara",
+          "style": "launching the Series Seven Capstone in Episode Twenty-Two",
+          "trigger_word": "capstone",
+          "pause_after_ms": 750,
+          "text": "We have reached the final runway! Next in Episode Twenty-Two, our Series Seven Capstone: The Complete Enterprise AI Launch Gate Checklist uniting every invariant from Ep 01 through Ep 21!"
+        }
+      ]
+    }
+  ]
+}

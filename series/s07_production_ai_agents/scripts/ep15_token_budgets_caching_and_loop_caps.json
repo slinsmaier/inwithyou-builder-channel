@@ -1,0 +1,227 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "15",
+  "slug": "token_budgets_caching_and_loop_caps",
+  "format": "core_course",
+  "phase": "Phase 3 · Cost, Observability, Privacy & Launch Gates",
+  "title": "Token Budgets, Prompt Caching & Runaway Loop Caps",
+  "youtube_title": "S07 Ep 15: AI Token Budgets, Prompt Caching & Preventing Runaway Agent Loops",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "brick",
+  "estimated_duration_sec": 240,
+  "corporate_hook": "An autonomous agent retries a broken vendor tool 47 times inside a loop while re-sending a 60,000-token handbook prefix on every single turn; one weekend bug burns $4,800 before Monday morning.",
+  "tags": [
+    "AI token budget circuit breaker",
+    "LLM prompt caching cost reduction",
+    "prevent runaway agent infinite loop",
+    "tool call budget max steps AI",
+    "awesome llm apps Shubham Saboo",
+    "FinOps LLM guardrails",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "openai_remote_mcp_bridge",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/openai_remote_mcp_bridge",
+        "note": "Hard per-turn tool-call budgets and bounded model-safe tool output truncation"
+      },
+      {
+        "name": "ai_agent_governance",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance",
+        "note": "Declarative per-session rate limits and budget caps enforced deterministically"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "S07 · EP 15",
+    "phase_tag": "PRODUCTION AI AGENTS",
+    "headline": "Cap Every Loop",
+    "graphic_kicker": "BUDGET CIRCUIT BREAKERS",
+    "graphic_big": "MAX 8 STEPS",
+    "graphic_sub": "CACHE PREFIX · HARD $ CAP"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders run unbounded while-loops for tool-calling agents, paste dynamic timestamps at the start of prompts breaking prompt caching, return raw megabyte API responses into context, and skip hard daily/monthly dollar caps.",
+    "production_fix": "Place static instructions and shared handbooks at the top of prompts to unlock 75% to 90% prompt caching discounts, cap tool responses and per-turn step counts (max_steps <= 8), enforce per-user daily and org monthly hard spend circuit breakers with 50/80/100% alerts, and halt cleanly on repeated identical tool errors.",
+    "prompt_to_probe_ai": "Add four FinOps and loop-safety controls to our agent runtime: (1) order prompts with static instructions and docs first so provider prompt caching hits, (2) truncate tool outputs and enforce hard max_steps <= 8 plus identical-error circuit breakers, (3) enforce per-user daily and org monthly hard token/dollar budgets in Redis or Postgres, and (4) alert at 50%, 80%, and 100%.",
+    "arb_infosec_question": "If an external API starts returning 500 errors at 2 AM Saturday, how many times will your agent loop before halting, and what hard dollar circuit breaker stops an invoice spike?",
+    "agent_rule": "Bound every agent loop and token spend in deterministic code: place static context first for prompt caching, cap tool output sizes and max_steps (<= 8), break immediately on repeated tool errors, and enforce per-user and monthly hard dollar circuit breakers with 50/80/100% alerts."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 47-Turn Weekend Retry Loop That Cost $4,800",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Runaway Agent Loop",
+        "stat": "$4,800",
+        "stat_label": "47 Failed Retries Resending 60K Tokens",
+        "sub": "BOUND STEPS + CACHE PREFIX",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "telling the scariest Monday morning FinOps alert in AI engineering",
+          "trigger_word": "forty",
+          "pause_after_ms": 400,
+          "text": "Every corporate builder dreads this Monday email from Finance! On Saturday night, a vendor CRM endpoint went down with HTTP 500. An internal sales agent sitting inside an unbounded loop retried that broken tool forty-seven times in a row. Re-sending a sixty-thousand-token product catalog on every single retry! Across dozens of queued jobs, one bug burned four thousand eight hundred dollars!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "tying straight into Universal Invariant Six from Awesome LLM Apps",
+          "trigger_word": "bounds",
+          "pause_after_ms": 750,
+          "text": "That is Universal Invariant Six from Shubham Saboo's Awesome LLM Apps playbook: hard bounds on EVERY loop and payload! On our analyst floor, no junior analyst keeps dialing a dead phone number forty-seven times while FedExing a binder every call. Four simple mechanical limits stop runaway bills cold!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking to unpack both prompt caching and hard loop caps cleanly",
+          "trigger_word": "four",
+          "pause_after_ms": 400,
+          "text": "Walk me through all four guards: how does prompt caching slash base bills, and how do we kill runaway loops on strike two?"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Prompt Caching: Put Static Docs First, Dynamic Text Last",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Cache-Friendly Order",
+        "left_tag": "TOP: STATIC",
+        "left_text": "Rules + Policy Handbook",
+        "wall_text": "-80%",
+        "right_tag": "BOTTOM: LIVE",
+        "right_text": "Timestamp + User Query",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining prompt caching in crystal-clear everyday terms",
+          "trigger_word": "major",
+          "pause_after_ms": 1100,
+          "text": "Major model providers offer seventy-five to ninety percent discounts on repeated input tokens through Prompt Caching, YET one tiny ordering mistake breaks it completely! <short pause> Caches match strictly from the very first token forward. If your code puts today's timestamp or the user's name on line one, every single call misses the cache!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "giving the effortless prompt ordering fix",
+          "trigger_word": "bottom",
+          "pause_after_ms": 400,
+          "text": "Put all unchanging content at the TOP: system instructions, tool schemas, and shared company handbooks. Put changing details like current time, user ID, and live question strictly at the BOTTOM! That one ten-minute reorder slashes repeated input costs dramatically without changing a single word of output."
+        },
+        {
+          "speaker": "Clara",
+          "style": "reminding builders to inspect actual cache-hit headers in production logs",
+          "trigger_word": "always",
+          "pause_after_ms": 400,
+          "text": "Always inspect provider cache-hit token counts in your Staging logs before launch! If cached tokens read zero, look at line one of your prompt and move the dynamic variable straight to the bottom."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Hard Step Caps, Bounded Payloads & Dollar Circuit Breakers",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 Kill-Switches",
+        "rungs": [
+          "Max 8 Steps",
+          "Cap Tool Output",
+          "Break 2x Errors",
+          "Hard 50/80/100% Cap"
+        ],
+        "highlight_index": 3,
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering the three loop and payload caps from Remote MCP Bridge and AI Agent Governance",
+          "trigger_word": "steps",
+          "pause_after_ms": 750,
+          "text": "Now add three hard execution caps straight from Remote MCP Bridge and AI Agent Governance in Awesome LLM Apps! First, hard-cap max steps per request at six or eight, plus a wall-clock timeout. Second, truncate every tool output to a bounded size so one giant database dump never bloats context to a hundred thousand tokens. Third, if the SAME tool fails twice with the same error, break immediately and tell the user cleanly!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining the two-level dollar circuit breaker Finance expects",
+          "trigger_word": "breaker",
+          "pause_after_ms": 400,
+          "text": "Fourth, add a real dollar circuit breaker tracked in Redis or Postgres! Set a per-user daily token quota AND an org-wide monthly hard cap with automated Slack alerts at fifty percent, eighty percent, and one hundred percent. At one hundred percent, requests fail gracefully with a friendly quota banner instead of quietly running up a twenty-thousand-dollar credit card bill!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Cached & Circuit-Broken Runtime",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Open vs. Capped",
+        "bad_tag": "UNBOUNDED",
+        "bad_text": "No Step Or $ Cap",
+        "bad_meta": "WEEKEND BILL SHOCK",
+        "good_tag": "GUARDED",
+        "good_text": "Cache · Max 8 · Hard Cap",
+        "good_meta": "PREDICTABLE SPEND",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "adding input size guards before the LLM ever sees an upload",
+          "trigger_word": "check",
+          "pause_after_ms": 750,
+          "text": "Check input sizes BEFORE invoking any model too! Reject a surprise five-hundred-page PDF upload right at the API border with a clean fifty-page limit. Never shove half a million tokens into one expensive prompt."
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming this turns CFO budget reviews into calm conversations",
+          "trigger_word": "ceiling",
+          "pause_after_ms": 400,
+          "text": "When Finance asks 'what is our absolute worst-case monthly spend on this tool? ' you point straight to your enforced monthly ceiling and say: 'Mathematically capped at five hundred dollars, impossible to exceed! '"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding a hard token ceiling per single user response too",
+          "trigger_word": "output",
+          "pause_after_ms": 400,
+          "text": "Set max output tokens on every API call too! Never let a runaway completion ramble for eight thousand output tokens when your UI only needs a three-hundred-word summary."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Cache Static Prefixes And Cap Every Step, Byte & Dollar",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Kill Bill Shock",
+        "stamp": "LOOP + $ CAPPED",
+        "sub": "STATIC TOP · MAX 8 · HARD CEILING",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Episode Fifteen crisply",
+          "trigger_word": "static",
+          "pause_after_ms": 400,
+          "text": "Put static docs at the top for prompt caching, bound tool outputs and max steps, break on duplicate errors, and enforce hard dollar ceilings."
+        },
+        {
+          "speaker": "Clara",
+          "style": "setting up Episode Sixteen on Golden Evaluation Datasets",
+          "trigger_word": "golden",
+          "pause_after_ms": 750,
+          "text": "Cost is locked down! Next in Episode Sixteen: Golden Evaluation Datasets so one tiny prompt tweak never silently breaks production quality!"
+        }
+      ]
+    }
+  ]
+}

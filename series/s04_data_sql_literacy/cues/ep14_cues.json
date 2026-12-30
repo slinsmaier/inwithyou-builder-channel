@@ -1,0 +1,173 @@
+{
+  "series_id": "s04",
+  "ep_num": "14",
+  "slug": "unstructured_pdfs_to_structured_rows",
+  "title": "Turning Messy PDFs & Emails Into Clean SQL Rows",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 247.762,
+  "act_starts": [
+    0.35,
+    43.962,
+    97.402,
+    141.542,
+    177.276,
+    205.306
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Asking a RAG Chatbot to Sum 1,500 Contract PDFs Fails",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Automated Intake Clerk Pattern: Structured JSON Extraction",
+      "start_sec": 43.962
+    },
+    {
+      "act_num": 3,
+      "label": "The Three Provenance Columns That Win Legal & Finance Audits",
+      "start_sec": 97.402
+    },
+    {
+      "act_num": 4,
+      "label": "Confidence Triage: Only Ask Humans to Review Uncertain 10%",
+      "start_sec": 141.542
+    },
+    {
+      "act_num": 5,
+      "label": "Version Your Extraction Schema So Re-Runs Stay Clean",
+      "start_sec": 177.276
+    },
+    {
+      "act_num": 6,
+      "label": "Your Structured Extraction Pipeline Prompt",
+      "start_sec": 205.306
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "contracts",
+      "start": 0.35,
+      "end": 18.878,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "index",
+      "start": 19.278,
+      "end": 24.87,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "five",
+      "start": 25.62,
+      "end": 43.212,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "clerk",
+      "start": 43.962,
+      "end": 70.326,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "postgres",
+      "start": 71.076,
+      "end": 85.86,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "strengths",
+      "start": 86.26,
+      "end": 96.652,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "misread",
+      "start": 97.402,
+      "end": 106.57,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "quote",
+      "start": 106.97,
+      "end": 125.186,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "seconds",
+      "start": 126.286,
+      "end": 141.142,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "triage",
+      "start": 141.542,
+      "end": 165.686,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "ten",
+      "start": 166.436,
+      "end": 176.876,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "clause",
+      "start": 177.276,
+      "end": 185.46,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "version",
+      "start": 185.86,
+      "end": 204.556,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "schema",
+      "start": 205.306,
+      "end": 232.054,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "truth",
+      "start": 233.154,
+      "end": 246.762,
+      "pause_after_ms": 400
+    }
+  ]
+}

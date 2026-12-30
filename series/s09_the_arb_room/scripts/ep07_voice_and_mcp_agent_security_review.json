@@ -1,0 +1,390 @@
+{
+  "series_id": "s09",
+  "series_title": "The ARB Room: Mock InfoSec & Architecture Reviews",
+  "ep_num": "07",
+  "slug": "voice_and_mcp_agent_security_review",
+  "format": "arb_room",
+  "phase": "Season 1 · Boardroom Stress-Tests",
+  "title": "Defending a Live Voice + Multi-MCP Agent at Architecture Review",
+  "youtube_title": "The ARB Room Ep 07: Defending a Live Voice + Multi-MCP AI Agent at Security Review",
+  "mental_model": "The Live Air-Traffic Radio Inside A Locked Vault",
+  "accent": "brick",
+  "clara_label": "CLARA · PRINCIPAL AI SECURITY ARCHITECT",
+  "sam_label": "SAM · FIELD OPS BUILDER",
+  "estimated_duration_sec": 499,
+  "corporate_hook": "Sam walks into Architecture Review pitching FieldVoice, a real-time WebRTC voice copilot connected to six corporate MCP servers for field technicians. Playing Principal AI Security Architect, Clara stress-tests the pitch against six production invariants from Shubham Saboo's awesome-llm-apps (browser API key leaks, 120-tool mega-agent blast radius, duplicate live voice mutations, prompt-only security, unverified invoice numbers, and zero offline tests), issues a Conditional Hold, and approves a hardened Pass Two.",
+  "tags": [
+    "voice AI security architecture review",
+    "MCP agent security audit ARB",
+    "ephemeral tokens WebRTC Gemini Live",
+    "declarative YAML agent governance",
+    "awesome llm apps Shubham Saboo",
+    "multi MCP least privilege router",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "excaliflow_live",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/excaliflow_live",
+        "note": "Server-minted ephemeral tokens, 6s per-turn tool deduplication, coarse tools, and silent state grounding"
+      },
+      {
+        "name": "multi_mcp_agent_router",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/multi_mcp_agent_router",
+        "note": "Intent router isolating least-privilege MCP servers per specialist role"
+      },
+      {
+        "name": "openai_remote_mcp_bridge",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/openai_remote_mcp_bridge",
+        "note": "--tools allowlisting, list_tools pagination, bounded outputs, and per-turn tool-call budgets"
+      },
+      {
+        "name": "ai_agent_governance",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance",
+        "note": "Declarative YAML policy wrapper enforcing Allow/Deny/HITL, FS jails, domain allowlists, and audit logs"
+      },
+      {
+        "name": "financial_claim_verifier",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier",
+        "note": "Post-generation deterministic numeric verifier catching wrong columns and miscalculated quotes"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "ARB · EP 07",
+    "phase_tag": "MOCK AI SECURITY GRILLING",
+    "headline": "Voice + MCP Audit",
+    "graphic_kicker": "6 AGENT SECURITY TRAPS",
+    "graphic_big": "HOLD -> PASS",
+    "graphic_sub": "EPHEMERAL · ROUTED · YAML"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders ship voice-plus-MCP prototypes with raw API keys in browser JS, 6 MCP servers plugged into one mega-agent, unguarded duplicate live tool calls, prompt-only safety rules, unverified financial quotes, and zero offline tests.",
+    "production_fix": "Pass ARB cleanly by fixing all six invariants: mint short-lived ephemeral interaction tokens server-side, route intent into least-privilege per-role MCP specialists with --tools allowlists and call budgets, expose <= 6 coarse tools with 6s per-turn deduplication, enforce declarative YAML Allow/Deny/HITL tool governance, run deterministic post-generation numeric verification, and verify all 5 offline/refusal/dry-run test layers.",
+    "prompt_to_probe_ai": "Stress-test our live voice + MCP agent like a Principal AI Security Architect against six production traps from Shubhamsaboo/awesome-llm-apps: (1) browser API key exposure vs server-minted ephemeral tokens, (2) single all-MCP mega-agent vs scoped intent router + call budget, (3) duplicate live voice mutations vs 6s dedup + coarse tools, (4) prompt-only rules vs declarative YAML policy wrapper, (5) unverified financial quotes vs deterministic post-verifier, and (6) missing offline refusal and side-effect tests.",
+    "arb_infosec_question": "Where are your model API keys stored during a browser voice call, how do you stop a live voice barge-in from firing duplicate refund or dispatch mutations, and what deterministic code enforces tool permissions outside the prompt?",
+    "agent_rule": "Never take a live Voice + MCP agent to ARB with browser API keys, an all-MCP mega-agent, un-deduped voice mutations, or prompt-only safety: require server-minted ephemeral tokens, least-privilege MCP routing, 6s tool dedup, YAML policy wrappers, deterministic claim verification, and offline refusal tests."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Opens: The Flashy FieldVoice Live Copilot Pitch",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "FieldVoice ARB Pitch",
+        "left_role": "SAM · OPS",
+        "left_text": "Live Voice + 6 MCPs",
+        "right_role": "CLARA · SEC",
+        "right_text": "6 Blocker Gaps",
+        "active_side": "right",
+        "sub": "PASS 1 SECURITY GRILLING",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp host launching Episode Seven of The ARB Room with credit to Shubham Saboo",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome back to The ARB Room, Episode Seven! Today we stress-test the hottest and riskiest AI build hitting corporate review boards: a live real-time Voice Copilot wired to multiple MCP tool servers. Every single security check in today's review comes straight from battle-tested patterns in Shubham Saboo's Awesome LLM Apps repo on GitHub. Sam is our Field Ops builder; I am Principal AI Security Architect."
+        },
+        {
+          "speaker": "Sam",
+          "style": "enthusiastic, pitching a genuinely exciting live field-technician demo",
+          "trigger_word": "hands",
+          "pause_after_ms": 400,
+          "text": "Thanks Clara! Our two hundred HVAC field technicians work on rooftops with both hands full! FieldVoice runs right inside their tablet browser using live Gemini WebRTC audio. Technicians speak naturally, look up equipment manuals, quote replacement part prices, create Jira repair tickets, and trigger customer billing credits through six corporate MCP servers. The live demo blew executives away!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm, appreciative of the business value, shifting cleanly into architectural rigor",
+          "trigger_word": "vault",
+          "pause_after_ms": 750,
+          "text": "Great user value, Sam! Picture our mental model for this review: A Live Air-Traffic Radio Inside A Locked Vault. Voice feels effortless, yet one open microphone connected straight to six production systems can leak secrets or trigger rogue actions in two seconds. Let us inspect six exact surfaces in your Pass One design!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Trap 1: Raw Model API Key Shipped Inside Browser JavaScript",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Trap 1: Browser Key",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Key In Tablet JS",
+        "right_role": "CLARA · SEC",
+        "right_text": "Mint Ephemeral Token",
+        "active_side": "right",
+        "sub": "EXCALIFLOW LIVE PATTERN",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "starting straight with authentication and browser secret exposure",
+          "trigger_word": "tablet",
+          "pause_after_ms": 750,
+          "text": "Question One: how does the tablet browser authenticate to Gemini Live over WebRTC? I noticed NEXT_PUBLIC_GEMINI_KEY inside your frontend config!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "wincing slightly, realizing the demo shortcut got caught instantly",
+          "trigger_word": "browser",
+          "pause_after_ms": 400,
+          "text": "Yeah, we put the key in the browser bundle so WebRTC connected directly without bouncing audio through our backend! We figured it is only used by internal tablets."
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the exact fix from Shubham Saboo's Excaliflow Live architecture",
+          "trigger_word": "ephemeral",
+          "pause_after_ms": 1100,
+          "text": "Blocker One! Any API key inside frontend JavaScript is a public secret that any lost tablet or browser DevTools tab exposes forever. <short pause> Copy the exact architecture from Excaliflow Live inside Awesome LLM Apps. Run a thin server endpoint that mints short-lived, interaction-scoped ephemeral tokens, tracks server-minted interaction IDs, and restricts refreshes strictly to known IDs. Audio STILL flows direct browser-to-model over WebRTC, with ZERO long-lived keys on the tablet!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Trap 2: The 120-Tool Mega-Agent With All Six MCP Servers",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Trap 2: Mega-Agent",
+        "left_role": "SAM · PASS 1",
+        "left_text": "6 MCPs On 1 Agent",
+        "right_role": "CLARA · SEC",
+        "right_text": "Scoped Intent Router",
+        "active_side": "right",
+        "sub": "LEAST-PRIVILEGE MCP",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "drilling straight into MCP tool sprawl and blast radius",
+          "trigger_word": "billing",
+          "pause_after_ms": 750,
+          "text": "Question Two: your diagram wires Jira, Equipment Manuals, Inventory, CRM, Email, and Billing MCP servers straight into ONE single agent! That loads over one hundred twenty tool schemas on every spoken turn. Why can a technician asking for a compressor wiring diagram physically invoke a Billing Credit tool?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "owning the issue honestly and asking for the cleaner shape",
+          "trigger_word": "clean",
+          "pause_after_ms": 400,
+          "text": "Honestly, dumping all six MCP servers onto one agent was fastest in our hackathon! Plus our response latency got weirdly sluggish whenever we added another server. What is the clean production pattern?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "citing Multi-MCP Agent Router and OpenAI Remote MCP Bridge cleanly",
+          "trigger_word": "router",
+          "pause_after_ms": 750,
+          "text": "Blocker Two! Replace the mega-agent with a Least-Privilege Multi-MCP Intent Router from Awesome LLM Apps. Classify intent first into Diagnostics, Dispatch, or Billing, then mount ONLY that lane's allowlisted MCP tools! Plus apply Remote MCP Bridge hygiene: paginate list-tools, enforce an explicit tools allowlist, cap tool response sizes, and enforce a hard per-turn tool-call budget!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Trap 3: Duplicate Live Voice Tool Calls & 40 Micro-Tools",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Trap 3: 2x Calls",
+        "left_role": "SAM · PASS 1",
+        "left_text": "40 Tools · No Dedup",
+        "right_role": "CLARA · SEC",
+        "right_text": "5 Tools · 6s Guard",
+        "active_side": "right",
+        "sub": "RESET ON BARGE-IN",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "exposing the classic real-time voice mutation bug",
+          "trigger_word": "wind",
+          "pause_after_ms": 750,
+          "text": "Question Three: rooftop HVAC units are LOUD! When wind noise interrupts a technician mid-sentence saying 'create a dispatch ticket. Order part four-oh-two,' live voice models frequently emit the EXACT same mutating tool call twice in two seconds! What stops FieldVoice from shipping two four-hundred-dollar motors to the same job site?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "pausing as that exact pilot bug clicks immediately",
+          "trigger_word": "twice",
+          "pause_after_ms": 400,
+          "text": "Oh! That literally happened twice during our pilot test last Thursday and we blamed tablet Wi-Fi! How do we stop duplicate voice tool calls deterministically?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering Excaliflow Live's coarse-tool + 6s dedup + silent sync triad",
+          "trigger_word": "six",
+          "pause_after_ms": 750,
+          "text": "Blocker Three! Three fixes from Excaliflow Live: first, collapse forty micro-tools into five coarse, self-checking tools that return verified post-edit state so voice never narrates imaginary actions. Second, add a six-second per-turn tool deduplication cache inside your tool runner that resets cleanly on barge-in or idle. Third, send silent text state notes when technicians tap parts on screen so voice resolves 'order this one' without triggering unsolicited chatter!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Trap 4: Prompt-Only Security Rules Instead Of YAML Policy Governance",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Trap 4: Prompt Rules",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Prompt Says Cap $500",
+        "right_role": "CLARA · SEC",
+        "right_text": "YAML Policy Engine",
+        "active_side": "right",
+        "sub": "ALLOW · DENY · HITL",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "challenging prompt-only spending limits and domain rules directly",
+          "trigger_word": "question",
+          "pause_after_ms": 750,
+          "text": "Question Four: your spec says technicians can only issue billing credits under five hundred dollars, and FieldVoice must only query approved vendor manuals. Where is that rule enforced?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "admitting it only lives inside the system prompt today",
+          "trigger_word": "caps",
+          "pause_after_ms": 400,
+          "text": "Right now we wrote 'NEVER issue a credit over five hundred dollars' in all caps inside the system prompt, and we trusted the model!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "mandating Shubham Saboo's declarative YAML governance wrapper",
+          "trigger_word": "yaml",
+          "pause_after_ms": 1100,
+          "text": "Blocker Four! Prompts are advice, NEVER enforcement! <short pause> Wrap every single tool call inside a deterministic declarative YAML Policy Engine just like AI Agent Governance in Awesome LLM Apps! Every call hits code first: ALLOW read lookups, REQUIRE HUMAN APPROVAL for any credit above two hundred fifty dollars. DENY any credit above five hundred or any unapproved domain, enforce per-session rate limits. Write every attempt to an immutable audit log!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Trap 5 & 6: Unverified Part Pricing Math & Zero Offline Tests",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Traps 5 & 6",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Raw RAG · No CI",
+        "right_role": "CLARA · SEC",
+        "right_text": "Post-Check + 0-Key",
+        "active_side": "right",
+        "sub": "VERIFY MATH + REFUSALS",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "raising Traps Five and Six back-to-back crisply",
+          "trigger_word": "price",
+          "pause_after_ms": 750,
+          "text": "Two final blockers before my Pass One verdict! Blocker Five: when technicians ask for replacement part pricing from a multi-column PDF catalog. What stops the LLM from reading last year's wholesale column and quoting the wrong price aloud? And Blocker Six: can your security and safety tests run offline in CI without burning live Gemini calls?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "catching both immediately and sketching the exact fixes",
+          "trigger_word": "verifier",
+          "pause_after_ms": 400,
+          "text": "Both are wide open in Pass One! To fix Blocker Five, we will add typed citation refusal plus a deterministic post-generation numeric verifier modeled on Financial Claim Verifier. Every quoted price and part number matches the current catalog column in Python BEFORE the voice speaks it! And for Blocker Six, we will build an offline deterministic test suite with zero API keys!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Pass One Verdict: Conditional Hold With Six Crisp Remediations",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Pass One Verdict",
+        "stamp": "CONDITIONAL HOLD",
+        "sub": "6 FIXES · RETURN FOR PASS 2",
+        "tone": "hold",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "issuing a fair, crystal-clear Conditional Hold",
+          "trigger_word": "hold",
+          "pause_after_ms": 750,
+          "text": "Pass One verdict: CONDITIONAL HOLD! We love the field technician impact, and none of these six fixes require throwing away your app. Come back next week with ephemeral tokens, scoped MCP routing, six-second voice dedup. A declarative YAML policy wrapper, post-generation price verification, and offline refusal plus policy-deny tests!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "motivated, walking out with a crystal-clear punch list",
+          "trigger_word": "punch",
+          "pause_after_ms": 400,
+          "text": "Crystal clear punch list! Give my team five days to wire all six invariants and run the offline proof suite. See you at Pass Two!"
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Pass Two Return: Six Invariants Verified & Offline Suite Green",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Pass 2 Proof Stack",
+        "rungs": [
+          "Ephemeral Server Tokens",
+          "Scoped MCP + 6s Dedup",
+          "YAML Allow/Deny/HITL",
+          "Post-Verifier + 0-Key CI"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "returning calm, sharp, and armed with automated evidence",
+          "trigger_word": "green",
+          "pause_after_ms": 400,
+          "text": "Welcome to Pass Two, Clara! Every single fix is live and green in CI. First, zero keys in the browser bundle: our backend mints short-lived ephemeral WebRTC tokens scoped to server-tracked interaction IDs. Second, our Intent Router isolates Diagnostics, Dispatch, and Billing MCPs with allowlisted tools, bounded outputs, and a hard five-call per-turn budget!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "presenting Fixes Three through Six cleanly",
+          "trigger_word": "third",
+          "pause_after_ms": 400,
+          "text": "Third, we trimmed forty micro-tools down to five coarse self-checking tools with a six-second dedup guard reset on barge-in. Fourth, every tool call runs through our versioned YAML policy file enforcing HITL above two hundred fifty dollars, hard DENY above five hundred, and immutable audit logs. Fifth, Python audits every quoted price column post-generation! And sixth, all forty-two offline unit, refusal, and policy-deny tests pass in three seconds with ZERO API keys!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "impressed, awarding a decisive Pass Two approval",
+          "trigger_word": "approved",
+          "pause_after_ms": 750,
+          "text": "Every single blocker closed with verifiable code instead of prompt promises! Plus notice your latency actually DROPPED because scoped MCP schemas and five coarse tools cut prompt overhead in half. Pass Two verdict: APPROVED FOR PRODUCTION PILOT!"
+        }
+      ]
+    },
+    {
+      "act_num": 9,
+      "label": "Pass Two Approved: Live Voice + MCP Done Right",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "FieldVoice Cleared",
+        "stamp": "PASS 2 APPROVED",
+        "sub": "CREDIT: SHUBHAM SABOO / AWESOME-LLM-APPS",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "celebrating the clean ARB win and giving clear credit",
+          "trigger_word": "playbook",
+          "pause_after_ms": 400,
+          "text": "Walking into ARB with ephemeral tokens, scoped MCP routing, six-second voice dedup, declarative YAML governance. Offline tests turns a scary AI review into a twenty-minute approval! Huge shoutout to Shubham Saboo and the Awesome LLM Apps open-source playbook on GitHub."
+        },
+        {
+          "speaker": "Clara",
+          "style": "closing Episode Seven with a clear action for listeners",
+          "trigger_word": "study",
+          "pause_after_ms": 750,
+          "text": "Grab our Episode Seven study guide for direct links to all five canonical open-source implementations and our drop-in ARB security prompt! See you in the next review room!"
+        }
+      ]
+    }
+  ]
+}

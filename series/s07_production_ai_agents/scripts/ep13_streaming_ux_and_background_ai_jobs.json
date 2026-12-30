@@ -1,0 +1,234 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "13",
+  "slug": "streaming_ux_and_background_ai_jobs",
+  "format": "core_course",
+  "phase": "Phase 3 · Cost, Observability, Privacy & Launch Gates",
+  "title": "Streaming UX, Time-to-First-Token & Background AI Jobs",
+  "youtube_title": "S07 Ep 13: Streaming AI UX vs. Background Job Queues (Eliminate Timeouts & Triple Clicks)",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "teal",
+  "estimated_duration_sec": 243,
+  "corporate_hook": "A Procurement tool runs a 42-second contract analysis synchronously inside one HTTP POST; users stare at a frozen spinner, tap Submit three times, and trigger gateway timeouts plus triple LLM bills.",
+  "tags": [
+    "AI streaming UX time to first token",
+    "background AI jobs 202 accepted queue",
+    "prevent LLM HTTP timeout retries",
+    "async agent workflow architecture",
+    "awesome llm apps Shubham Saboo",
+    "enterprise AI latency design",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "insurance_claim_live_agent_team",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/insurance_claim_live_agent_team",
+        "note": "Decoupling fast interactive turn-taking from slow asynchronous background ADK compliance assembly"
+      },
+      {
+        "name": "ai-deep-research-agent",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-deep-research-agent",
+        "note": "Streaming live step progress cards over AG-UI so users watch research unfold transparently"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "S07 · EP 13",
+    "phase_tag": "PRODUCTION AI AGENTS",
+    "headline": "Never Block HTTP",
+    "graphic_kicker": "STREAMING VS QUEUES",
+    "graphic_big": "202 QUEUE",
+    "graphic_sub": "STREAM <8S · QUEUE >10S"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders await a 40-second multi-step LLM chain inside a standard synchronous HTTP POST handler, causing load-balancer 504 timeouts, impatient triple-clicks, and duplicated API spend.",
+    "production_fix": "Stream tokens and live step cards over SSE or AG-UI for fast interactive replies (under 8 seconds), and move any multi-step document or research run over 10 seconds to a background worker queue returning 202 Accepted with an idempotency key, job status polling, and a Stop button.",
+    "prompt_to_probe_ai": "Separate our AI execution paths by latency: stream interactive single-turn replies via Server-Sent Events for fast Time-to-First-Token, and offload multi-step document or compliance workflows over 10 seconds to an async queue returning 202 Accepted with a job_id, Idempotency-Key deduplication, live progress states, and cancel support.",
+    "arb_infosec_question": "What happens to your HTTP gateway and LLM token spend when a user uploads a 60-page PDF and hits browser Refresh twice while waiting?",
+    "agent_rule": "Never run multi-step AI workflows synchronously inside blocking HTTP requests: stream fast replies under 8 seconds for sub-second Time-to-First-Token, and enqueue slow >10s AI runs behind 202 Accepted with Idempotency-Key deduplication and explicit cancel controls."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 42-Second Frozen Spinner That Charged Three Times",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blocking AI Timeout",
+        "stat": "42 Secs",
+        "stat_label": "Blank Spinner Triggered 3x Submits",
+        "sub": "STREAM OR QUEUE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "kicking off Phase Three with a super common AI latency mistake",
+          "trigger_word": "spinner",
+          "pause_after_ms": 400,
+          "text": "Welcome to Phase Three of Series Seven: Cost, Observability, Privacy, and Launch Gates! Let us start with speed. A Procurement team launched an AI contract analyzer that took forty-two seconds to read a vendor PDF inside one blocking HTTP request. Users stared at a blank spinner, clicked Analyze three times, hit a 504 gateway timeout, and paid for three full runs!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "framing the analyst floor analogy cleanly",
+          "trigger_word": "counter",
+          "pause_after_ms": 750,
+          "text": "Picture walking up to our analyst floor counter! If you ask a quick question, the analyst answers live right away. If you hand over a sixty-page merger binder, you do NOT stand frozen at the window for forty minutes! The analyst hands you a numbered claim ticket and pings you when the packet is ready."
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking for the exact millisecond and second thresholds for AI latency design",
+          "trigger_word": "thresholds",
+          "pause_after_ms": 400,
+          "text": "What exact timing thresholds tell our builders when to stream tokens live versus when to push an AI job onto a background queue?"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Under 8 Seconds: Stream Tokens & Live Step Cards",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Two Latency Lanes",
+        "left_tag": "INTERACTIVE <8S",
+        "left_text": "SSE Tokens + Step Cards",
+        "wall_text": "10S",
+        "right_tag": "BATCH >10S",
+        "right_text": "202 Accepted + Queue",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining Time-to-First-Token and transparent step streaming cleanly",
+          "trigger_word": "first",
+          "pause_after_ms": 1100,
+          "text": "For interactive replies finishing in two to eight seconds, optimize Time-to-First-Token! <short pause> Stream words over Server-Sent Events the instant generation starts so users read sentence one in under a second instead of staring at a dead screen. Even better, look at Shubham Saboo's Deep Research Agent in Awesome LLM Apps. It streams live step cards over AG-UI showing 'Searching HR policy' and 'Checking citations' in real time!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "pointing out why a visible Cancel button saves real money and frustration",
+          "trigger_word": "always",
+          "pause_after_ms": 400,
+          "text": "Always pair streaming with an active Stop button that aborts the backend model request immediately! If an employee realizes mid-reply they uploaded the wrong file, cancelling in second two stops wasting tokens and frees the worker instantly."
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting the crucial caveat on streaming unverified numbers",
+          "trigger_word": "buffered",
+          "pause_after_ms": 400,
+          "text": "One critical safety catch from Episode Four. If a response contains financial math or a policy citation that requires deterministic post-verification, stream progress status cards first, run the verifier on the buffered JSON. Reveal the verified table cleanly once checks pass!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Over 10 Seconds: Async Queues, 202 Accepted & Claim Tickets",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Async AI Queue",
+        "nodes": [
+          "POST + Key",
+          "202 Job ID",
+          "Worker Runs",
+          "Notify Done"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how background queues handle heavy 30-second to 5-minute AI jobs",
+          "trigger_word": "minutes",
+          "pause_after_ms": 400,
+          "text": "Now what about heavy batch jobs like summarizing fifty customer interviews or building a full compliance packet that takes two full minutes?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "citing Shubham Saboo's Insurance Claim Live Agent Team decoupling pattern",
+          "trigger_word": "accepted",
+          "pause_after_ms": 750,
+          "text": "Move anything over ten seconds onto a background job queue! The web server validates the input, saves a job row in Postgres with an Idempotency-Key so triple-clicks never spawn duplicate jobs. Returns HTTP 202 Accepted plus a job ID in fifty milliseconds! Look at Shubham Saboo's Insurance Claim Live Agent Team: live intake stays snappy while an async background team assembles the compliance packet!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting clean failure recovery when a background worker times out",
+          "trigger_word": "backoff",
+          "pause_after_ms": 400,
+          "text": "Because the job sits safely in a durable queue, transient model rate limits retry with exponential backoff. Dead-letter alerts notify Ops if a giant malformed file fails three times. Users close their laptop and still get an email link when the packet finishes!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Latency-Split Execution",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Block vs. Async",
+        "bad_tag": "SYNC POST",
+        "bad_text": "42s Blank Spinner",
+        "bad_meta": "504 + 3X BILL",
+        "good_tag": "SPLIT LANES",
+        "good_text": "Stream Or 202 Queue",
+        "good_meta": "ZERO TIMEOUTS",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "checking load balancer timeout realities inside corporate clouds",
+          "trigger_word": "thirty",
+          "pause_after_ms": 750,
+          "text": "Most corporate API gateways and load balancers hard-kill idle HTTP connections at thirty or sixty seconds! Even if your prototype works on localhost, blocking AI handlers WILL drop connections in production."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting idempotency and disabled submit buttons for calm UX",
+          "trigger_word": "lock",
+          "pause_after_ms": 400,
+          "text": "Lock the Submit button in flight, generate one client Idempotency-Key per action, show live stage cards, and return a durable job link for heavy analysis. Zero phantom charges and zero impatient refresh clicks!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "sharing a simple UX detail that stops users from opening support tickets",
+          "trigger_word": "eta",
+          "pause_after_ms": 400,
+          "text": "Always display a clear status bar with realistic ETA bands like 'Reading 14 pages, usually 45 seconds. ' Clear progress keeps employees calm without refreshing the tab!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Stream Fast Replies; Queue Heavy Thinking Behind 202",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Split By Speed",
+        "stamp": "STREAM OR 202",
+        "sub": "FAST FIRST TOKEN · DURABLE JOBS",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Episode Thirteen cleanly",
+          "trigger_word": "stream",
+          "pause_after_ms": 400,
+          "text": "Stream interactive replies under eight seconds with a Stop button, and hand out 202 claim tickets with Idempotency-Keys for every slow AI workflow."
+        },
+        {
+          "speaker": "Clara",
+          "style": "setting up Episode Fourteen on Model Routing",
+          "trigger_word": "routing",
+          "pause_after_ms": 750,
+          "text": "Next in Episode Fourteen: Model Routing! How pairing fast Flash-tier models with frontier reasoning models slashes AI bills by ninety percent without losing quality!"
+        }
+      ]
+    }
+  ]
+}

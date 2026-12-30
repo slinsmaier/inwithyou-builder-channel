@@ -1,0 +1,236 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "19",
+  "slug": "ai_observability_traces_and_hallucinations",
+  "format": "core_course",
+  "phase": "Phase 3 · Cost, Observability, Privacy & Launch Gates",
+  "title": "AI Observability: Tracing Prompts, Tool Calls & Hallucinations",
+  "youtube_title": "S07 Ep 19: AI Observability Explained (Trace Prompts, RAG Chunks & Tool Calls Without Leaking PII)",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "ochre",
+  "estimated_duration_sec": 238,
+  "corporate_hook": "An executive reports a weird AI answer from yesterday at 2 PM; the app only logged 'HTTP 200 OK', leaving engineers blind to whether RAG missed the page, a tool timed out, or the LLM hallucinated.",
+  "tags": [
+    "AI observability LLM tracing",
+    "debug RAG hallucinations traceId",
+    "PII scrubbed AI logs production",
+    "LLM monitoring dashboard metrics",
+    "OpenAI Agents SDK tracing",
+    "awesome llm apps Shubham Saboo",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "ai_agent_governance",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance",
+        "note": "Immutable audit trails recording every allowed, escalated, and denied tool invocation"
+      },
+      {
+        "name": "ai_agent_framework_crash_course (OpenAI SDK Tracing)",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/ai_agent_framework_crash_course",
+        "note": "Built-in structured trace spans across tool calls, handoffs, and guardrail evaluations"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "S07 · EP 19",
+    "phase_tag": "PRODUCTION AI AGENTS",
+    "headline": "Trace Every Turn",
+    "graphic_kicker": "AI FLIGHT RECORDER",
+    "graphic_big": "1 TRACE ID",
+    "graphic_sub": "CHUNKS · TOOLS · ZERO PII"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders rely on generic HTTP 200 logs (blind to retrieval misses and tool retries) or dump raw unredacted prompts containing customer PII straight into third-party log buckets.",
+    "production_fix": "Emit one correlated PII-scrubbed structured trace per AI interaction capturing trace_id, prompt_version, model_id, retrieved chunk_ids and scores, tool call verdicts (allow/deny/retry), post-verifier outcome, latency, and token cost; monitor 5 live AI health metrics continuously.",
+    "prompt_to_probe_ai": "Wire structured PII-scrubbed AI tracing across our entire agent pipeline: link every request under one trace_id logging prompt_version, pinned model_id, retrieved chunk_ids + relevance scores, YAML policy decisions, post-verifier pass/fail, latency, and token spend, and strip emails, SSNs, and secrets before writing logs.",
+    "arb_infosec_question": "If an executive challenges one AI output from three days ago, can you trace the exact retrieved chunks and tool calls in 60 seconds without storing raw customer PII inside your log store?",
+    "agent_rule": "Instrument every AI turn with one PII-scrubbed structured trace linking prompt_version, model_id, retrieved chunk_ids/scores, tool policy verdicts, post-verifier checks, latency, and token cost, and alert on refusal spikes, verifier catches, and policy denies."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why 'HTTP 200 OK' Tells You Zero About A Bad AI Answer",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blind HTTP Logs",
+        "stat": "200 OK",
+        "stat_label": "Logged On A Confident Hallucination",
+        "sub": "TRACE EVERY AI SPAN",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "painting a classic AI debugging blind spot",
+          "trigger_word": "yesterday",
+          "pause_after_ms": 400,
+          "text": "Traditional web monitoring fails AI apps completely! Yesterday at two in the afternoon, our Sales VP asked the copilot about an enterprise discount rule and got a totally backwards answer. Our server dashboard showed green 'HTTP 200 OK'! Nobody could tell if vector search missed the document, an MCP tool timed out, or the model hallucinated!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "contrasting the two opposite logging mistakes cleanly",
+          "trigger_word": "opposite",
+          "pause_after_ms": 750,
+          "text": "Builders fall into two opposite ditches! Ditch One logs nothing except HTTP 200, leaving you totally blind. Ditch Two dumps every raw unredacted prompt straight into cloud logs, leaking customer emails, contracts, and secrets to anyone with log access! Production AI Observability sits right down the clean middle lane."
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking what exact spans belong inside one clean AI trace",
+          "trigger_word": "exact",
+          "pause_after_ms": 400,
+          "text": "Show me the exact anatomy of ONE structured AI trace so any on-call builder can pinpoint root cause in sixty seconds!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Anatomy Of A 60-Second PII-Scrubbed AI Trace",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "One Correlated Trace",
+        "nodes": [
+          "Trace + Ver IDs",
+          "Chunks + Scores",
+          "Tool Verdicts",
+          "Verifier + Cost"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking through the four spans linked by one trace_id",
+          "trigger_word": "linked",
+          "pause_after_ms": 1100,
+          "text": "Every AI request gets ONE unique trace ID linked across four clean spans! <short pause> Span One logs metadata: prompt_version, pinned model_id, user tenant ID, and scrubbed intent class. Span Two logs retrieval: exact chunk IDs returned, relevance scores, and whether minimum relevance passed or triggered refusal!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "covering Spans Three and Four clearly",
+          "trigger_word": "three",
+          "pause_after_ms": 400,
+          "text": "Span Three logs every tool call and its YAML policy verdict: ALLOWED, DENIED, or HUMAN APPROVED, plus tool duration and any deduplication hits! Span Four logs the post-generation verifier result, total latency, cached versus uncached token counts, and exact dollar cost down to the fraction of a cent!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing how fast root-cause diagnosis becomes with those four spans",
+          "trigger_word": "seconds",
+          "pause_after_ms": 400,
+          "text": "Now when that Sales VP reports a weird 2 PM reply, you paste ONE trace ID and see in ten seconds: 'Aha! Chunk 402 scored zero point three-one because Finance renamed the discount PDF! ' You fix the root cause instead of guessing at prompts."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Five Live AI Health Metrics That Catch Drift Early",
+      "visual": {
+        "layout": "ladder",
+        "headline": "5 Live AI Alerts",
+        "rungs": [
+          "1. Refusal Rate Spike",
+          "2. Verifier Catch Rate",
+          "3. YAML Policy Denies",
+          "4+5. p95 Speed & $/User"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking what alerts tell Ops an AI app is degrading BEFORE users complain",
+          "trigger_word": "complain",
+          "pause_after_ms": 400,
+          "text": "Besides debugging one bad ticket, what live metrics alert our team that quality is slipping BEFORE executives complain in Slack?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the exact five production AI dashboard metrics crisply",
+          "trigger_word": "five",
+          "pause_after_ms": 750,
+          "text": "Watch five live needles! One: Refusal Rate, because a sudden jump means your document sync broke or permissions shifted. Two: Post-Verifier Catch Rate, because rising math mismatches warn of model drift. Three: YAML Policy Deny Spikes, which flag active prompt-injection probing! Four and Five: p95 latency and daily dollar cost per active user!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining how token-cost anomalies catch prompt caching breaks immediately",
+          "trigger_word": "spikes",
+          "pause_after_ms": 400,
+          "text": "Watching cached versus uncached input tokens on that live dashboard catches silent FinOps bugs fast! If someone accidentally inserts a timestamp on line one of a prompt, uncached spend spikes within an hour and alerts Ops immediately."
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting correlation between trace IDs and user support tickets",
+          "trigger_word": "display",
+          "pause_after_ms": 400,
+          "text": "Display a tiny copyable Reference ID in the corner of every AI reply! When an employee messages Helpdesk with a screenshot, that six-character ID jumps straight to the exact server trace."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Scrubbed End-to-End Tracing",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Blind vs. Traced",
+        "bad_tag": "RAW OR 200",
+        "bad_text": "Blind Or Leaks PII",
+        "bad_meta": "AUDIT FAIL",
+        "good_tag": "TRACE ID",
+        "good_text": "Chunks · Policy · Cost",
+        "good_meta": "60S DEBUG",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "reminding builders about log retention and PII redaction right at the logger",
+          "trigger_word": "deterministic",
+          "pause_after_ms": 400,
+          "text": "Wire a deterministic PII scrubber right inside your telemetry pipeline BEFORE logs leave your app server! Strip emails, phone numbers, account numbers, and tokens automatically, and set short thirty-day retention windows on debug payload stores."
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding thumbs-up / thumbs-down user feedback tied straight to trace_id",
+          "trigger_word": "thumbs",
+          "pause_after_ms": 750,
+          "text": "Put a quiet thumbs-down button on every reply that attaches directly to that exact trace ID! Every week, export ten thumbs-down traces straight into your Bug-to-Eval Flywheel from Episode Sixteen. Test your PII log scrubber with fake emails and SSNs inside unit tests so a careless debug print statement never leaks data later."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "If You Cannot Trace The Chunks And Tools, You Are Flying Blind",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "See Inside Every Run",
+        "stamp": "TRACED + SCRUBBED",
+        "sub": "CHUNKS · VERDICTS · COST · ZERO PII",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Episode Nineteen cleanly",
+          "trigger_word": "blind",
+          "pause_after_ms": 400,
+          "text": "Correlate prompt version, retrieved chunks, YAML policy verdicts, verifier checks, and cost under one PII-scrubbed trace ID so you never fly blind."
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing straight into Episode Twenty on Privacy, PII Redaction, and Zero Data Retention",
+          "trigger_word": "privacy",
+          "pause_after_ms": 750,
+          "text": "Now let us go deeper on that privacy boundary! Next in Episode Twenty: PII Redaction, Enterprise Zero Data Retention, and when local models win!"
+        }
+      ]
+    }
+  ]
+}

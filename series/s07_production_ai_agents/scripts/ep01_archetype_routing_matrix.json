@@ -1,0 +1,253 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "01",
+  "slug": "archetype_routing_matrix",
+  "format": "core_course",
+  "phase": "Phase 1 · Routing, Grounding & Verification",
+  "title": "Choosing the Narrowest AI Architecture First",
+  "youtube_title": "S07 Ep 01: Choosing the Narrowest AI Architecture First (11 Agent Archetypes Explained)",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "teal",
+  "estimated_duration_sec": 250,
+  "corporate_hook": "An Ops Director asks a coding tool for an autonomous multi-agent platform to automate a weekly status check; two weeks later it burns $900 a month and hallucinates numbers a 40-line script computes for free.",
+  "tags": [
+    "AI agent architecture playbook",
+    "when not to use an LLM",
+    "awesome llm apps Shubham Saboo",
+    "agent archetype routing matrix",
+    "deterministic code vs AI agents",
+    "enterprise AI for non engineers",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "awesome-llm-apps (155+ open-source implementations)",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+        "note": "Master open-source reference repository spanning 11 production agent archetypes"
+      },
+      {
+        "name": "release_radar_agent",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/release_radar_agent",
+        "note": "Deterministic cron pipeline paired with an interactive chat surface"
+      },
+      {
+        "name": "ai_chess_agent",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/autonomous_game_playing_agent_apps/ai_chess_agent",
+        "note": "Separating LLM policy decisions from deterministic rule enforcement"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "S07 · EP 01",
+    "phase_tag": "PRODUCTION AI AGENTS",
+    "headline": "Pick Narrowest AI",
+    "graphic_kicker": "11 AGENT ARCHETYPES",
+    "graphic_big": "CODE FIRST",
+    "graphic_sub": "LLM ONLY FOR AMBIGUITY"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders ask coding tools to wire autonomous multi-agent swarms for every workflow, adding latency, token cost, and non-deterministic failures to jobs plain code handles reliably.",
+    "production_fix": "Route every requirement through an Archetype Routing Matrix first: give deterministic code all math, rules, permissions, and scheduled scrapes, and pick the single narrowest AI archetype for ambiguity, extraction, or synthesis.",
+    "prompt_to_probe_ai": "Before writing any agent code, map our workflow against the 11 agent archetypes (deterministic cron, typed RAG, scoped MCP, voice WebRTC, shared-state GenUI, blind panel, governance wrapper). Identify every step plain deterministic code should own instead of an LLM.",
+    "arb_infosec_question": "Why does this workflow require an LLM or multi-agent loop instead of deterministic code, and which narrow architecture limits blast radius and token spend?",
+    "agent_rule": "Pick the narrowest AI archetype that satisfies the job before scaffolding code: deterministic code always owns math, rules, permissions, and cron loops, while LLMs handle ambiguity, extraction, and synthesis."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $900 Autonomous Swarm Doing A 40-Line Script's Job",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Overbuilt Agent Tax",
+        "stat": "$900/mo",
+        "stat_label": "Multi-Agent Swarm Replacing Plain Code",
+        "sub": "PICK NARROWEST ARCHETYPE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp host launching Series Seven and crediting Shubham Saboo upfront",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Series Seven: Production AI and Agentic Systems Deep Dive! For this entire season, we studied over one hundred fifty real open-source agent builds inside Shubham Saboo's Awesome LLM Apps repository on GitHub. Big credit to Shubham Saboo for building one of the clearest public pattern libraries anywhere."
+        },
+        {
+          "speaker": "Sam",
+          "style": "sharing a classic corporate AI over-engineering mistake",
+          "trigger_word": "swarm",
+          "pause_after_ms": 400,
+          "text": "I needed this series last quarter! An Ops team built a five-agent autonomous swarm to read weekly invoice totals and flag late vendors. Two weeks in, the bill hit nine hundred dollars a month, and the swarm miscalculated three totals that a forty-line Python script solves for free!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing Series Seven's physical mental model clearly",
+          "trigger_word": "floor",
+          "pause_after_ms": 750,
+          "text": "Picture Series Seven as The Supervised Junior Analyst Floor. <short pause> You never hire a five-person debate committee to stamp receipts at the front desk. You hire the single narrowest specialist for the task, and you hand calculators to software instead of guessing in prose!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The First Split: Deterministic Code vs. Probabilistic LLM",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Code vs. Model",
+        "left_tag": "PLAIN CODE",
+        "left_text": "Math · Rules · Cron",
+        "wall_text": "SPLIT",
+        "right_tag": "LLM LAYER",
+        "right_text": "Extract · Rank · Draft",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how a non-engineer draws that boundary cleanly on day one",
+          "trigger_word": "boundary",
+          "pause_after_ms": 400,
+          "text": "Before I pick a framework or prompt an agent, how do I draw the clean boundary between plain code and an LLM?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving Universal Invariant One with crystal clarity",
+          "trigger_word": "owns",
+          "pause_after_ms": 1100,
+          "text": "Write this rule at the top of every spec: deterministic code owns rules, math, permissions, and cron schedules. <short pause> Look at the Chess Agent inside Shubham Saboo's Awesome LLM Apps repo. Two LLMs pick chess strategy, yet a separate deterministic Board Proxy validates every single move. Illegal moves never touch the board!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting that insight directly to corporate software",
+          "trigger_word": "ambiguity",
+          "pause_after_ms": 400,
+          "text": "So LLMs handle messy ambiguity like reading PDFs, classifying customer emails, and drafting plain summaries. Plain code enforces arithmetic, database writes, approval caps, and nightly schedules every single time."
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving a quick litmus test every PM can run in thirty seconds",
+          "trigger_word": "litmus",
+          "pause_after_ms": 400,
+          "text": "Try this thirty-second litmus test on every feature ticket! Ask yourself: if I feed the exact same input twice, must the output match down to the penny? If yes, write plain code. Use an LLM only when human wording changes every day."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Archetype Routing Matrix: 11 Proven Shapes",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Narrowest Fit Ladder",
+        "rungs": [
+          "1. Deterministic Cron",
+          "2. Typed Verified RAG",
+          "3. Scoped MCP Tools",
+          "4. Live Voice / Panel"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "mapping the 11 archetypes from Awesome LLM Apps into a simple ladder",
+          "trigger_word": "eleven",
+          "pause_after_ms": 750,
+          "text": "Across all eleven archetypes in Awesome LLM Apps, winning teams always start at the bottom rung and climb only when forced! Need a recurring briefing? Pick Dual-Surface Cron like the Release Radar Agent. Need accurate document answers? Pick Typed RAG plus post-verification."
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking when heavier patterns like MCP, live voice, or multi-agent panels actually earn their keep",
+          "trigger_word": "heavier",
+          "pause_after_ms": 400,
+          "text": "And when do heavier architectures like MCP routers, Generative UI canvases, live WebRTC voice, or multi-model panels actually earn their keep?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "matching each heavier archetype to its exact business trigger",
+          "trigger_word": "trigger",
+          "pause_after_ms": 750,
+          "text": "Only when the business trigger demands it! Use Scoped MCP Routers when specialists need separate external tools. Use Shared-State Generative UI when humans and agents co-edit a live board. Use Blind Multi-Model Panels only for high-stakes reviews where one model's blind spot costs real money!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking how this helps during vendor and internal budget reviews",
+          "trigger_word": "budget",
+          "pause_after_ms": 400,
+          "text": "That routing table saves budget immediately! Instead of pitching a vague enterprise AI platform, you point straight to one specific pattern from Awesome LLM Apps. Finance sees exact token costs, and Engineering sees exact boundaries on page one!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Narrow-First Routing",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Swarm vs. Narrow",
+        "bad_tag": "AGENT ALL",
+        "bad_text": "5 Agents Do Math",
+        "bad_meta": "SLOW · PRICY",
+        "good_tag": "NARROW FIT",
+        "good_text": "Code + 1 LLM",
+        "good_meta": "FAST · SAFE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "flagging what happens when you ask an AI coder to build an agent without naming the archetype",
+          "trigger_word": "generic",
+          "pause_after_ms": 400,
+          "text": "If I tell my coding tool to build an AI agent without naming the archetype. It drops in a generic chat loop with twenty loose tools and zero guardrails!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the exact pre-code question that cuts complexity in half",
+          "trigger_word": "coding",
+          "pause_after_ms": 750,
+          "text": "Stop your coding agent first and ask: which steps belong in plain Python or SQL, and what is the narrowest archetype for the remaining ambiguity? That single five-minute check cuts latency, token bills, and InfoSec review time in half!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "appreciating how concrete the Awesome LLM Apps reference catalog makes this",
+          "trigger_word": "links",
+          "pause_after_ms": 400,
+          "text": "Every study guide in Series Seven links directly to the exact canonical implementation in Shubham Saboo's GitHub repo, so you can inspect working production code alongside our blueprint."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Start Narrow, Prove Value, Climb Only On Evidence",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Route Narrow First",
+        "stamp": "CODE + 1 FIT",
+        "sub": "ZERO UNNEEDED SWARMS",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "recapping the Episode One discipline cleanly",
+          "trigger_word": "plain",
+          "pause_after_ms": 400,
+          "text": "Give plain code every rule, calculation, and schedule. Pick the narrowest archetype for the messy human text left over."
+        },
+        {
+          "speaker": "Clara",
+          "style": "setting up Episode Two on Dual-Surface Always-On Agents",
+          "trigger_word": "cron",
+          "pause_after_ms": 750,
+          "text": "Next in Episode Two: how Dual-Surface Always-On Agents run recurring briefings with zero cron token spend and ironclad email safety!"
+        }
+      ]
+    }
+  ]
+}

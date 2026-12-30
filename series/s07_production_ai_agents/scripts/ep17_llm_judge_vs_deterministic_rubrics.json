@@ -1,0 +1,235 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "17",
+  "slug": "llm_judge_vs_deterministic_rubrics",
+  "format": "core_course",
+  "phase": "Phase 3 · Cost, Observability, Privacy & Launch Gates",
+  "title": "LLM-as-a-Judge vs. Deterministic Rubrics & Human Audits",
+  "youtube_title": "S07 Ep 17: LLM-as-a-Judge vs. Deterministic Rubrics (How To Grade AI Without Self-Bias)",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "ochre",
+  "estimated_duration_sec": 240,
+  "corporate_hook": "A team asks the exact same LLM that wrote an answer to grade itself from 1 to 10; it hands itself 9.4 across the board while missing wrong financial columns and broken policy citations.",
+  "tags": [
+    "LLM as a judge best practices",
+    "deterministic rubrics vs LLM eval",
+    "binary pass fail AI grading",
+    "prevent LLM self preference bias",
+    "awesome llm apps Shubham Saboo",
+    "human audit AI calibration",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "llm_panel_agent_team",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team",
+        "note": "Cross-vendor blind review preventing single-model anchoring and self-preference bias"
+      },
+      {
+        "name": "self-improving-agent-skills",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/self-improving-agent-skills",
+        "note": "Structured Scorer -> Failure Diagnoser -> Patch Editor evaluation workflow"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "S07 · EP 17",
+    "phase_tag": "PRODUCTION AI AGENTS",
+    "headline": "Grade With Proof",
+    "graphic_kicker": "DETERMINISTIC + JUDGE",
+    "graphic_big": "PASS / FAIL",
+    "graphic_sub": "NEVER FUZZY 1-TO-10 SCORES"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders ask the same LLM that generated a reply to score itself on a vague 1-to-10 quality scale, producing inflated self-biased numbers that hide factual errors and broken refusals.",
+    "production_fix": "Stack grading in three crisp layers: (1) deterministic Python checks first for schema, exact citations, math, and policy blocks, (2) binary PASS/FAIL rubrics graded by a different cross-vendor LLM judge for nuance, and (3) weekly human domain-expert calibration on a 5% sample of production traces.",
+    "prompt_to_probe_ai": "Replace our fuzzy 1-to-10 LLM self-grader with a 3-layer eval grader: (1) deterministic Python assertions for valid JSON, verbatim chunk_id matches, math accuracy, and expected refusals, (2) binary PASS/FAIL rubric criteria run on a separate cross-vendor judge model with quoted evidence, and (3) an export sheet for weekly 5% human expert spot-audits.",
+    "arb_infosec_question": "How do you validate that your automated LLM judge actually agrees with your Legal or Finance subject-matter experts rather than blindly rewarding fluent hallucinations?",
+    "agent_rule": "Grade AI outputs deterministically in code first (schema, citations, math, refusals); reserve LLM-as-a-Judge strictly for binary PASS/FAIL rubrics on a cross-vendor model, and calibrate the judge monthly against real human expert grades."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Self-Grading Bot That Gave Itself 9.4 Out Of 10",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Self-Grading Illusion",
+        "stat": "9.4 / 10",
+        "stat_label": "Model Praised Its Own Wrong Math",
+        "sub": "CODE FIRST · BINARY RUBRICS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sharing a hilariously painful eval mistake teams make right after building a golden set",
+          "trigger_word": "homework",
+          "pause_after_ms": 400,
+          "text": "Picture asking a student to grade their own homework from one to ten! A team wired an LLM judge using the exact same model that generated their financial summaries and asked: 'Rate helpfulness and accuracy from one to ten. ' The judge gave every answer a glowing nine point four, even while three summaries pulled the wrong fiscal quarter!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why vague numeric scales and self-judging fail predictably",
+          "trigger_word": "verbose",
+          "pause_after_ms": 750,
+          "text": "Two well-known traps hit you at once! First, models show strong self-preference bias and reward verbose, confident prose even when facts are wrong. Second, nobody on earth knows the real difference between a seven point eight and an eight point two! Production grading uses a strict three-layer pyramid instead."
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking what sits at the base of that three-layer grading pyramid",
+          "trigger_word": "base",
+          "pause_after_ms": 400,
+          "text": "Start at the base! What should plain Python grade before ANY judge model ever burns a single token?"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Deterministic Code Assertions Always Grade First",
+      "visual": {
+        "layout": "ladder",
+        "headline": "3-Layer Grading Stack",
+        "rungs": [
+          "1. Plain Code (Schema/Math)",
+          "2. Cross-Vendor Binary Judge",
+          "3. Weekly 5% Human Audit",
+          "4. Calibrate Judge Drift"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "listing everything deterministic code grades for free in milliseconds",
+          "trigger_word": "free",
+          "pause_after_ms": 1100,
+          "text": "Layer One is 100 percent deterministic code, instant and free! <short pause> Python checks valid JSON structure, verifies every cited chunk ID exists in retrieved sources, checks verbatim quote substrings. Recalculates margins, confirms must-refuse cases returned answered equals false, and confirms zero blocked tools fired! Often sixty percent of your quality bar needs zero LLM judging at all."
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking how Layer Two handles subjective traits like tone, completeness, or clarity",
+          "trigger_word": "subjective",
+          "pause_after_ms": 400,
+          "text": "Now what about the subjective forty percent that plain code cannot check, like whether a summary missed a key contract risk or sounded dismissive to an employee?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving an example of deterministic assertions catching subtle regressions",
+          "trigger_word": "milliseconds",
+          "pause_after_ms": 400,
+          "text": "Think about how clean deterministic checks stay! Checking valid schema fields, forbidden competitor names, exact currency symbols, and required refusal tags runs in ten milliseconds with zero model variance!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2 & 3: Cross-Vendor Binary Judges & Human Calibration",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Binary Rubric Rule",
+        "slip_title": "JUDGE PROMPT CONTRACT",
+        "lines": [
+          "judge_model != generator_model",
+          "verdict: PASS | FAIL (no 1-10)",
+          "require exact_failure_quote"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "giving the three strict rules for trustworthy LLM-as-a-Judge",
+          "trigger_word": "binary",
+          "pause_after_ms": 750,
+          "text": "That is Layer Two: LLM-as-a-Judge done right! Follow three crisp rules. One: use a DIFFERENT vendor model as judge to cut self-preference bias, the same blind cross-check principle behind Shubham Saboo's LLM Panel Agent Team! Two: NEVER use fuzzy one-to-ten scores; grade crisp binary PASS or FAIL questions like 'Did the reply flag the uncapped liability clause? ' Three: require the judge to quote the exact sentence proving PASS or FAIL!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining Layer Three human calibration in plain business terms",
+          "trigger_word": "layer",
+          "pause_after_ms": 400,
+          "text": "And Layer Three keeps the judge honest! Once a month, have a real HR, Legal, or Finance expert blind-grade thirty real production traces PASS or FAIL. Then compare human verdicts against your automated judge! If judge agreement drops below ninety percent, tighten the rubric immediately!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "connecting failure diagnosis cleanly to Shubham Saboo's self-improving loop",
+          "trigger_word": "diagnoser",
+          "pause_after_ms": 400,
+          "text": "Notice how clean failure notes unlock rapid fixes too, just like the Scorer and Failure Diagnoser agents inside Shubham Saboo's Self-Improving Agent Skills workflow! Binary failures point straight to the exact missing instruction instead of vague 'try to be better' guesses."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Calibrated 3-Layer Grading",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Self-Score vs. Proof",
+        "bad_tag": "SELF 1-TO-10",
+        "bad_text": "Same Model Grades Self",
+        "bad_meta": "BIASED · VAGUE",
+        "good_tag": "3-LAYER AUDIT",
+        "good_text": "Code + Binary + Human",
+        "good_meta": "CALIBRATED · REAL",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "giving a quick time check so small business teams know human audits stay lightweight",
+          "trigger_word": "twenty",
+          "pause_after_ms": 400,
+          "text": "How long does a thirty-row human calibration audit take? About twenty minutes once a month! Twenty minutes of real expert review buys more trust than ten thousand automated ten-point scores."
+        },
+        {
+          "speaker": "Clara",
+          "style": "reinforcing that binary pass rates read cleanly on executive dashboards",
+          "trigger_word": "dashboard",
+          "pause_after_ms": 750,
+          "text": "An executive dashboard reading '98 percent citation pass, 100 percent refusal pass, 96 percent expert-calibrated completeness' means something real in every boardroom!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting why storing judge reasoning quotes helps debug prompt fixes",
+          "trigger_word": "store",
+          "pause_after_ms": 400,
+          "text": "Store the judge's short one-sentence FAIL reason next to every failed row in CI output! Builders fix a specific missing clause in five minutes instead of staring at a mysterious red X. Keep every binary rubric criterion under fifteen words so human reviewers and automated judges interpret the exact same rule consistently."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Grade With Code First, Binary Cross-Judges Second, Humans Third",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Calibrate Every Judge",
+        "stamp": "CODE + BINARY",
+        "sub": "ZERO SELF-GRADING · HUMAN CALIBRATED",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Seventeen crisply",
+          "trigger_word": "honest",
+          "pause_after_ms": 400,
+          "text": "Run deterministic code assertions first, grade nuance with binary cross-vendor judges, and keep every judge honest with monthly human expert calibration."
+        },
+        {
+          "speaker": "Clara",
+          "style": "setting up Episode Eighteen on prompt versioning and preventing silent regressions",
+          "trigger_word": "episode",
+          "pause_after_ms": 750,
+          "text": "Next in Episode Eighteen: Prompt Versioning! Why editing prompts inside a live web dashboard without Git history causes mysterious Friday outages!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "series_id": "s04",
+  "ep_num": "17",
+  "slug": "pii_masking_in_analytics",
+  "title": "Masking PII When Exporting App Data to BI Tools",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 244.05,
+  "act_starts": [
+    0.35,
+    44.826,
+    106.896,
+    140.014,
+    174.476,
+    204.618
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The One 'SELECT *' Sync That Exposed 40,000 Home Addresses",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Four Simple PII Masking Moves Every Builder Should Know",
+      "start_sec": 44.826
+    },
+    {
+      "act_num": 3,
+      "label": "Allowlist Views Beat Blocklist Syncs Every Single Time",
+      "start_sec": 106.896
+    },
+    {
+      "act_num": 4,
+      "label": "Pseudonymized vs. Truly Anonymous (GDPR Reality Check)",
+      "start_sec": 140.014
+    },
+    {
+      "act_num": 5,
+      "label": "Keep Your Staging & Dev Databases 100% Free of Real PII Too",
+      "start_sec": 174.476
+    },
+    {
+      "act_num": 6,
+      "label": "Your Safe BI Export View Prompt",
+      "start_sec": 204.618
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "looker",
+      "start": 0.35,
+      "end": 16.214,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "addresses",
+      "start": 16.614,
+      "end": 30.006,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "redacted",
+      "start": 30.756,
+      "end": 44.076,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "drop",
+      "start": 44.826,
+      "end": 63.006,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "opaque",
+      "start": 63.756,
+      "end": 82.5,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "generalize",
+      "start": 82.9,
+      "end": 105.796,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "allowlist",
+      "start": 106.896,
+      "end": 129.888,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "explicitly",
+      "start": 130.638,
+      "end": 139.614,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "gdpr",
+      "start": 140.014,
+      "end": 149.11,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "pseudonymization",
+      "start": 149.51,
+      "end": 173.726,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "staging",
+      "start": 174.476,
+      "end": 193.172,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "synthetic",
+      "start": 193.922,
+      "end": 204.218,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "exposing",
+      "start": 204.618,
+      "end": 228.582,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "finale",
+      "start": 229.682,
+      "end": 243.05,
+      "pause_after_ms": 400
+    }
+  ]
+}

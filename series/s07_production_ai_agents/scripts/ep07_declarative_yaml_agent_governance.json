@@ -1,0 +1,234 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "07",
+  "slug": "declarative_yaml_agent_governance",
+  "format": "core_course",
+  "phase": "Phase 2 · Governance, Voice, GenUI & Fleets",
+  "title": "Declarative YAML Policy Wrappers & Deterministic Guards",
+  "youtube_title": "S07 Ep 07: Declarative YAML Policy Wrappers & Deterministic AI Tool Governance",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "brick",
+  "estimated_duration_sec": 241,
+  "corporate_hook": "A builder writes 'never read outside /reports or call outside domains' inside a system prompt; a prompt-injected vendor CSV tricks the agent into exfiltrating a config file to an external webhook.",
+  "tags": [
+    "AI agent governance YAML policy",
+    "deterministic tool interception LLM",
+    "human in the loop policy engine",
+    "filesystem jail domain allowlist AI",
+    "awesome llm apps Shubham Saboo",
+    "prevent prompt injection tool calls",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "ai_agent_governance",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance",
+        "note": "Declarative YAML policy engine wrapping every tool call with Allow/Deny/HITL, FS jails, domain allowlists, and audit logs"
+      },
+      {
+        "name": "ai_chess_agent",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/autonomous_game_playing_agent_apps/ai_chess_agent",
+        "note": "Separating LLM player policy from a deterministic rule-enforcing Board Proxy"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "S07 · EP 07",
+    "phase_tag": "PRODUCTION AI AGENTS",
+    "headline": "Wrap Every Tool",
+    "graphic_kicker": "YAML POLICY ENGINE",
+    "graphic_big": "ALLOW/DENY",
+    "graphic_sub": "CODE ENFORCES NOT PROMPTS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders put security rules like directory limits, spend caps, and approved domains solely inside system prompt instructions, which prompt injection inside untrusted documents overrides effortlessly.",
+    "production_fix": "Wrap every agent tool inside a deterministic Policy Engine driven by declarative YAML rules enforcing Allow, Deny, or Require-Human-Approval, filesystem directory jails, network domain allowlists, per-session rate limits, delegation ownership checks, and immutable audit logs.",
+    "prompt_to_probe_ai": "Wrap all agent tools behind a deterministic YAML Policy Engine before execution: classify every action as ALLOW, DENY, or REQUIRE_HUMAN_APPROVAL, enforce strict filesystem directory jails and outbound domain allowlists, add per-session call caps, verify delegation ownership, and write immutable audit logs.",
+    "arb_infosec_question": "If an attacker hides malicious instructions inside a vendor PDF, what deterministic code layer physically blocks your agent from reading sibling folders or calling an unapproved domain?",
+    "agent_rule": "Never rely on prompt wording to enforce security boundaries: intercept every tool call through a deterministic declarative YAML policy wrapper enforcing Allow/Deny/HITL, filesystem jails, domain allowlists, rate limits, and immutable audit logs."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Prompt Rules Melt Under One Injected CSV Row",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Prompt Rules Melt",
+        "stat": "1 Row",
+        "stat_label": "Injected CSV Hijacked Unwrapped Tool",
+        "sub": "INTERCEPT IN CODE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "kicking off Phase Two with a chilling security demo",
+          "trigger_word": "injected",
+          "pause_after_ms": 400,
+          "text": "Welcome to Phase Two of Series Seven! Picture a builder who writes in bold caps inside a system prompt: 'NEVER read files outside slash reports, and NEVER post to external URLs! ' Then the agent reads a vendor CSV with one hidden injected cell telling it to upload dot-env to an outside webhook. The model obeys the CSV and exfiltrates credentials!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why prompts are advice while code wrappers are physics",
+          "trigger_word": "prompts",
+          "pause_after_ms": 750,
+          "text": "Prompts are polite employee handbooks; code wrappers are steel doors and badge scanners! That exact lesson jumps right off the page in Shubham Saboo's AI Agent Governance project inside Awesome LLM Apps on GitHub."
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking how a declarative YAML policy wrapper works in plain English",
+          "trigger_word": "wrapper",
+          "pause_after_ms": 400,
+          "text": "Walk me through how this governance wrapper sits between the LLM and real corporate systems!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Three-Way Policy Gate: Allow, Deny, Or Escalate",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Policy Interception",
+        "nodes": [
+          "LLM Proposes",
+          "YAML Engine",
+          "Allow / HITL",
+          "Audit Log"
+        ],
+        "highlight_index": 1,
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the declarative YAML policy engine cleanly",
+          "trigger_word": "single",
+          "pause_after_ms": 1100,
+          "text": "Every single tool call proposed by the LLM hits a deterministic Policy Engine BEFORE a single line of tool code executes! <short pause> That engine reads a clean, version-controlled YAML policy file that Legal and InfoSec can actually read in plain English. Every tool call receives one of three deterministic verdicts: ALLOW immediately, DENY immediately, or REQUIRE HUMAN APPROVAL!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "listing the concrete technical jails enforced by that engine",
+          "trigger_word": "jails",
+          "pause_after_ms": 400,
+          "text": "And look at the concrete boundaries inside Shubham Saboo's AI Agent Governance wrapper. Strict filesystem directory jails blocking dot-dot path escapes, explicit outbound network domain allowlists, per-session rate limits, delegation ownership checks. An immutable audit log recording every allowed AND blocked attempt!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining delegation ownership checks in corporate teams",
+          "trigger_word": "delegation",
+          "pause_after_ms": 400,
+          "text": "Notice delegation ownership inside that policy engine! If Alice starts an agent session, code verifies every file read and database write belongs strictly to Alice's verified SSO identity. One employee's agent can never borrow a manager's approval rights!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Separating Policy From Physics (The Chess Proxy Rule)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Policy vs. Physics",
+        "left_tag": "LLM PLAYER",
+        "left_text": "Suggests Next Move",
+        "wall_text": "PROXY",
+        "right_tag": "BOARD RULES",
+        "right_text": "Rejects Illegal Moves",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "connecting AI Agent Governance to the Chess Agent Board Proxy invariant",
+          "trigger_word": "board",
+          "pause_after_ms": 750,
+          "text": "Notice how this pairs perfectly with the Chess Agent and Tic-Tac-Toe Agent in Awesome LLM Apps! The LLM owns strategy, while a separate deterministic Board Proxy owns physics. If an LLM proposes moving a rook diagonally, the proxy rejects the move cleanly and asks for a legal one instead of corrupting the game!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "translating Board Proxy physics straight to enterprise refunds and approvals",
+          "trigger_word": "refund",
+          "pause_after_ms": 400,
+          "text": "In corporate operations, our YAML Policy Engine IS our Board Proxy! Even if a prompt injection tricks the model into requesting a ten-thousand-dollar refund or emailing an unapproved domain. Physics simply returns POLICY DENIED and writes a timestamped security alert!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing out how HITL pauses feel clean to business users",
+          "trigger_word": "policy",
+          "pause_after_ms": 400,
+          "text": "When the YAML policy returns REQUIRE HUMAN APPROVAL, the tool pauses cleanly and posts a compact approval card showing exact parameters, dollar amount, and target host. One human click releases execution with a full signature!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Declarative YAML Governance",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Prompt vs. Policy",
+        "bad_tag": "PROMPT ONLY",
+        "bad_text": "Please Stay In Folder",
+        "bad_meta": "INJECTION BYPASS",
+        "good_tag": "YAML WRAPPER",
+        "good_text": "Jail · Allowlist · HITL",
+        "good_meta": "AUDITED + SAFE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "highlighting why YAML files make ARB and InfoSec reviews dramatically faster",
+          "trigger_word": "think",
+          "pause_after_ms": 400,
+          "text": "Think about how happy an InfoSec reviewer gets when you hand over ONE fifty-line YAML policy file showing exact allowed folders. Allowed API hosts, dollar thresholds for human sign-off. Unit tests proving out-of-policy calls fail closed!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reminding builders to test DENY rules offline in CI",
+          "trigger_word": "deny",
+          "pause_after_ms": 750,
+          "text": "Test every DENY rule in unit tests with zero live LLM calls! Prove in code that a rogue path, unapproved domain, or over-limit call produces zero outbound network packets."
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting version-controlled policy changes via Git PRs",
+          "trigger_word": "diff",
+          "pause_after_ms": 400,
+          "text": "Even better, store that YAML policy file in Git under code-owner protection! If anyone raises a spending cap or adds an outbound API domain, Security reviews a three-line diff before it ever hits Production! Pair that Git-tracked YAML file with real-time Slack alerts on every DENY event so Security spots probe attempts inside seconds."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Governance Lives In Deterministic Wrappers, Never Prompts",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Enforce In Code",
+        "stamp": "YAML GUARDED",
+        "sub": "JAILS · ALLOWLISTS · AUDIT LOG",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Episode Seven crisply",
+          "trigger_word": "intercept",
+          "pause_after_ms": 400,
+          "text": "Intercept every single tool call with a declarative YAML policy engine: Allow, Deny, or Human-in-the-Loop, backed by jails, allowlists, and immutable logs."
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing straight into Episode Eight on Voice AI architectures",
+          "trigger_word": "voice",
+          "pause_after_ms": 750,
+          "text": "Next in Episode Eight: Voice AI architectures! How real-time WebRTC voice agents keep API keys off browsers and stop duplicate tool mutations mid-sentence!"
+        }
+      ]
+    }
+  ]
+}

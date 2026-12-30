@@ -1,0 +1,246 @@
+{
+  "series_id": "s07",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "ep_num": "05",
+  "slug": "cross_modal_and_knowledge_graph_rag",
+  "format": "core_course",
+  "phase": "Phase 1 · Routing, Grounding & Verification",
+  "title": "Native Cross-Modal RAG & Knowledge Graph Provenance",
+  "youtube_title": "S07 Ep 05: Native Cross-Modal RAG & Knowledge Graph Citations (Zero OCR Loss Explained)",
+  "mental_model": "The Supervised Junior Analyst Floor",
+  "accent": "teal",
+  "estimated_duration_sec": 239,
+  "corporate_hook": "A Manufacturing QA team runs text-only OCR across 300 plant inspection PDFs and training videos; OCR scrambles every valve diagram and skips every video clip, missing a critical hazard during an audit.",
+  "tags": [
+    "multimodal RAG gemini embedding 2",
+    "native cross modal search PDF video",
+    "knowledge graph RAG passage provenance",
+    "zero OCR loss vision RAG",
+    "awesome llm apps Shubham Saboo",
+    "enterprise AI search architecture",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "multimodal_agentic_rag",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/multimodal_agentic_rag",
+        "note": "Native cross-modal retrieval over PDFs, images, audio, and video using Gemini Embedding 2"
+      },
+      {
+        "name": "multimodal_video_moment_finder",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps/multimodal_video_moment_finder",
+        "note": "Direct 1fps video frame and audio indexing for exact moment retrieval"
+      },
+      {
+        "name": "knowledge_graph_rag_citations",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/knowledge_graph_rag_citations",
+        "note": "Multi-hop entity-relation extraction preserving exact passage provenance"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "S07 · EP 05",
+    "phase_tag": "PRODUCTION AI AGENTS",
+    "headline": "Search Beyond Text",
+    "graphic_kicker": "CROSS-MODAL + GRAPH",
+    "graphic_big": "ZERO OCR",
+    "graphic_sub": "PDF · AUDIO · 1FPS VIDEO"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders run brittle text-only OCR over slide decks, architectural diagrams, and recorded calls, losing chart structure and visual cues, or build knowledge graphs that drop links back to the original proof paragraph.",
+    "production_fix": "Use native cross-modal embeddings (such as Gemini Embedding 2) to embed PDF pages, images, audio, and 1fps video directly without OCR loss; render citations outside body prose for readability; and preserve exact passage provenance on every Knowledge Graph entity edge.",
+    "prompt_to_probe_ai": "Design our multimodal search and multi-hop Q&A pipeline: embed PDF pages, images, audio, and 1fps video frames directly with native cross-modal embeddings (zero OCR text flattening), separate citation badges from readable prose, and store source passage provenance on any extracted Knowledge Graph relation.",
+    "arb_infosec_question": "If a critical safety limit only appears inside an engineering diagram or a training video frame, can your RAG pipeline retrieve and cite that exact page or timestamp without OCR mangling it?",
+    "agent_rule": "Use native cross-modal embeddings for visual PDFs, charts, audio, and video instead of lossy text-only OCR, render citations outside main prose flow, and attach exact source passage provenance to every Knowledge Graph relationship."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Text-Only OCR Goes Blind On Charts, Slides & Video",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "OCR Blind Spots",
+        "stat": "0 Diagrams",
+        "stat_label": "Survived Text-Only PDF Flattening",
+        "sub": "EMBED MEDIA NATIVELY",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "telling a familiar enterprise search headache across PDFs and videos",
+          "trigger_word": "diagrams",
+          "pause_after_ms": 400,
+          "text": "Most real corporate knowledge does NOT live in clean text files! It lives in slide decks, valve diagrams, scanned invoices, and recorded Zoom trainings. Last quarter a Manufacturing QA team ran classic text-only OCR on three hundred inspection PDFs. OCR scrambled every flowchart and ignored every video clip, missing a valve diagram during an audit!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing Stages Five and Six of the RAG ladder with credit to Shubham Saboo",
+          "trigger_word": "stages",
+          "pause_after_ms": 750,
+          "text": "That is why Stages Five and Six inside Shubham Saboo's Awesome LLM Apps repo matter so much! Look at his Multimodal Agentic RAG, Multimodal Video Moment Finder, and Knowledge Graph RAG with Citations. They solve the two hardest search problems text RAG cannot touch."
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking how native cross-modal search skips OCR completely",
+          "trigger_word": "search",
+          "pause_after_ms": 400,
+          "text": "Wait, how can a search engine find a chart inside a PDF or a moment inside a training video without converting everything to broken text first?"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Stage 6: Native Cross-Modal Embeddings (Zero OCR Loss)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "One Shared Space",
+        "nodes": [
+          "PDF + Image",
+          "Audio + 1fps",
+          "Embed Direct",
+          "Exact Hit"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining native cross-modal embeddings in crisp plain English",
+          "trigger_word": "shared",
+          "pause_after_ms": 1100,
+          "text": "With native cross-modal models like Gemini Embedding Two, PDF pages, photos, audio clips. One-frame-per-second video all land directly inside ONE shared mathematical search map! <short pause> You skip OCR and transcription loss completely. When a technician types 'red pressure gauge behind turbine two,' the search engine jumps straight to the exact video second or slide image!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting a smart UX tip from Multimodal Agentic RAG",
+          "trigger_word": "detail",
+          "pause_after_ms": 400,
+          "text": "I also love one tiny UX detail from Shubham Saboo's Multimodal Agentic RAG! It renders citation chips in a dedicated evidence tray beside the answer instead of stuffing ugly bracketed chunk IDs mid-sentence. Humans read clean prose AND click the exact proof page in one tap!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting real corporate use cases for 1fps video and audio search",
+          "trigger_word": "seconds",
+          "pause_after_ms": 400,
+          "text": "Think beyond factory floors! Product teams record hundreds of customer interviews, and Support records screen shares of tricky software bugs. Direct one-frame-per-second video indexing jumps straight to the exact twelve seconds showing the checkout error without manual tagging!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Stage 5: Multi-Hop Knowledge Graphs With Passage Provenance",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Graph + Proof",
+        "left_tag": "GRAPH HOPS",
+        "left_text": "Vendor -> Part -> Plant",
+        "wall_text": "PROVED",
+        "right_tag": "PROVENANCE",
+        "right_text": "Exact Source Paragraph",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking when a team needs a Knowledge Graph instead of vector search",
+          "trigger_word": "hops",
+          "pause_after_ms": 400,
+          "text": "Now what about multi-hop questions across twenty different documents? Like 'Which European plants depend on a subcontractor owned by Acme Holdings? ' Plain vector search never connects all three hops!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining Knowledge Graph RAG with passage provenance clearly",
+          "trigger_word": "provenance",
+          "pause_after_ms": 750,
+          "text": "That is Stage Five: Knowledge Graph RAG! You extract entities like Vendor, Component, and Plant, plus the links between them, so the engine walks multi-hop chains reliably. Here is the catch from Shubham Saboo's Knowledge Graph RAG Citations build: every single graph edge MUST carry passage provenance!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "unpacking why passage provenance keeps audits watertight",
+          "trigger_word": "receipt",
+          "pause_after_ms": 400,
+          "text": "Without provenance, a graph whispers 'Plant B uses Supplier X' with zero proof! Storing the exact original paragraph ID on every edge means every multi-hop answer hands the auditor a verified receipt."
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining how graph extraction avoids silent stale links",
+          "trigger_word": "document",
+          "pause_after_ms": 400,
+          "text": "Store both the document version and paragraph ID on every Knowledge Graph edge! Whenever Procurement uploads a renewed supplier contract, deterministic code retires old edges from the superseded document automatically."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Native Multimodal & Provenance Graph",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "OCR vs. Native",
+        "bad_tag": "TEXT FLATTEN",
+        "bad_text": "OCR Scrambles Charts",
+        "bad_meta": "BLIND TO VIDEO",
+        "good_tag": "CROSS-MODAL",
+        "good_text": "Native Embed + Proof",
+        "good_meta": "EXACT FRAME + QUOTE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "reminding builders to stop climbing the ladder when plain text already works",
+          "trigger_word": "only",
+          "pause_after_ms": 750,
+          "text": "Remember our ladder rule: only build a Knowledge Graph if real users ask multi-hop relationship questions across docs. Only add 1fps video indexing if visual media actually holds business answers. Keep every extra index justified by real failures!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming how easy it is to inspect both patterns in the open-source repo",
+          "trigger_word": "having",
+          "pause_after_ms": 400,
+          "text": "Having working code for both Multimodal Video Moment Finder. Knowledge Graph Citations inside Awesome LLM Apps lets any team test them on ten real corporate files in one afternoon."
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking cost discipline on multimodal indexing",
+          "trigger_word": "filter",
+          "pause_after_ms": 400,
+          "text": "Keep ingestion smart too: filter duplicate frames and skip blank title slides before embedding, so your multimodal index stays fast, cheap, and crisp!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Embed Rich Media Directly And Keep Every Proof Link",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Keep Full Fidelity",
+        "stamp": "NATIVE + PROVEN",
+        "sub": "ZERO OCR LOSS · CLEAN CITATIONS",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Episode Five crisply",
+          "trigger_word": "embed",
+          "pause_after_ms": 400,
+          "text": "Embed visual PDFs, audio, and video natively with zero OCR loss, separate citations from prose, and bind every graph hop to source passage provenance."
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing Episode Six on MCP bridges and least-privilege intent routers",
+          "trigger_word": "mcp",
+          "pause_after_ms": 750,
+          "text": "Retrieval is locked down! Next in Episode Six, our analysts reach outside the vault with tools: MCP Bridges and Least-Privilege Intent Routers!"
+        }
+      ]
+    }
+  ]
+}

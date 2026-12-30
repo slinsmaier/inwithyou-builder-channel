@@ -37,9 +37,10 @@ def run_gdrive(args: list[str], retries: int = 8) -> str:
         if p.returncode == 0:
             return p.stdout.strip()
         err = (p.stderr + "\n" + p.stdout).strip()
-        if "RATE_LIMIT_EXCEEDED" in err or "rateLimitExceeded" in err or "429" in err:
+        err_low = err.lower()
+        if any(k in err_low for k in ("rate_limit_exceeded", "ratelimitexceeded", "429", "http2", "connection lost", "connection reset", "eof", "503", "502", "timeout")):
             wait = min(45, 10 * attempt)
-            print(f"  [DRIVE RETRY {attempt}/{retries}] rate limit, sleeping {wait}s...", flush=True)
+            print(f"  [DRIVE RETRY {attempt}/{retries}] transient error, sleeping {wait}s...", flush=True)
             time.sleep(wait)
             continue
         raise RuntimeError(err)

@@ -1,0 +1,304 @@
+{
+  "series_id": "s10",
+  "series_title": "Decode Engineering: Executive Tech Fluency",
+  "ep_num": "06",
+  "slug": "picking_ai_agent_frameworks_without_hype",
+  "format": "executive_briefing",
+  "phase": "Season 1 · Bridging Business & Engineering",
+  "title": "Picking AI Agent Frameworks Without Hype (ADK, OpenAI SDK, LangGraph, PydanticAI or Zero)",
+  "youtube_title": "Decode Engineering Ep 06: Picking AI Agent Frameworks Without Hype (Data From 155 Real Apps)",
+  "mental_model": "Renting A Tower Crane vs. Picking Up A Torque Wrench",
+  "accent": "teal",
+  "clara_label": "CLARA · VP ARCHITECTURE",
+  "sam_label": "SAM · PRODUCT & OPS LEAD",
+  "estimated_duration_sec": 345,
+  "corporate_hook": "Every quarter an AI architecture meeting stalls for three weeks debating Google ADK vs. OpenAI Agents SDK vs. LangGraph vs. PydanticAI vs. zero framework. Clara decodes all seven options using real empirical evidence from 155+ working apps in Shubham Saboo's awesome-llm-apps repo and gives executives a 5-question rubric to cut through framework hype in ten minutes.",
+  "tags": [
+    "AI agent framework comparison executive",
+    "Google ADK vs OpenAI Agents SDK vs LangGraph",
+    "PydanticAI vs zero framework agents",
+    "CopilotKit AG UI Agno comparison",
+    "awesome llm apps Shubham Saboo",
+    "executive tech fluency AI agents",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "awesome-llm-apps (155+ Production Reference Builds)",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+        "note": "Empirical framework usage across 155+ working agent apps by Shubham Saboo"
+      },
+      {
+        "name": "ai_agent_framework_crash_course",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/ai_agent_framework_crash_course",
+        "note": "Side-by-side curriculum covering Google ADK (9 modules) and OpenAI Agents SDK (11 modules)"
+      },
+      {
+        "name": "openai_remote_mcp_bridge",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/openai_remote_mcp_bridge",
+        "note": "Canonical proof that Zero-Framework raw SDK + stdlib excels for thin protocol bridges"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "DECODE · 06",
+    "phase_tag": "EXECUTIVE BRIEFING",
+    "headline": "Pick Agent Stacks",
+    "graphic_kicker": "155 REAL APPS ANALYZED",
+    "graphic_big": "7 STACKS",
+    "graphic_sub": "FIT BEATS SOCIAL HYPE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Leadership and builders spend weeks debating viral AI agent frameworks or standardizing the whole company on one heavy abstraction even for thin bridges, cron scripts, or typed RAG jobs where simpler stacks excel.",
+    "production_fix": "Match each agent workload to its proven fit across 7 options (Zero-Framework stdlib, Google ADK, OpenAI Agents SDK, PydanticAI, LangGraph, Agno, CopilotKit+AG-UI), isolate core business rules in plain framework-free Python modules, and evaluate stacks on testability, lock-in, and the 12 enduring invariants.",
+    "prompt_to_probe_ai": "Evaluate our AI agent architecture before choosing a framework: compare Zero-Framework raw SDK vs Google ADK vs OpenAI Agents SDK vs PydanticAI vs LangGraph vs CopilotKit+AG-UI strictly on our workload shape, show how core business rules stay in plain Python outside the framework, and prove offline unit tests run with zero live API keys.",
+    "arb_infosec_question": "Why does this app need a full agent framework instead of plain SDK plus standard library code, and how cleanly can we swap models or frameworks in six months without rewriting business rules?",
+    "agent_rule": "Never pick an AI agent framework from social-media hype: choose the narrowest workload fit (including Zero-Framework stdlib for thin cron/MCP/WebRTC services), keep business logic in plain framework-free modules, and evaluate every stack against offline testability and the 12 production invariants."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Three-Week Framework Debate That Shipped Zero User Value",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Framework Paralysis",
+        "stat": "3 Weeks",
+        "stat_label": "Debating Agent SDKs Before Writing 1 Spec",
+        "sub": "MATCH TOOL TO WORKLOAD",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp host launching Episode Six of Decode Engineering with credit to Shubham Saboo",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Six of Decode Engineering! Today we decode the loudest, most confusing debate inside corporate tech meetings right now: which AI agent framework should we pick? To cut through vendor marketing, we analyzed real empirical usage across over one hundred fifty working builds inside Shubham Saboo's open-source Awesome LLM Apps repository on GitHub. Huge credit to Shubham Saboo for building a real-world benchmark anyone can inspect!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "painting the exact executive meeting stalemate",
+          "trigger_word": "acronyms",
+          "pause_after_ms": 400,
+          "text": "Picture Tuesday's architecture meeting! One engineer argues for Google ADK, another pushes OpenAI Agents SDK, a data scientist insists on LangGraph, a contractor prefers PydanticAI. A Staff Engineer says 'use zero framework at all! ' Every non-technical leader sits there drowning in acronyms while the project slips three weeks!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing our clean physical mental model immediately",
+          "trigger_word": "crane",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: Renting A Tower Crane vs. Picking Up A Torque Wrench. <short pause> Nobody asks 'which single construction tool should our company standardize on forever? ' You pick a torque wrench for tight bolts, a forklift for pallets, and a tower crane only when lifting steel girders!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Core Enterprise Frameworks: ADK, OpenAI SDK & LangGraph",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Enterprise Heavyweights",
+        "rungs": [
+          "Google ADK: Teams + Live",
+          "OpenAI SDK: Guardrails + TTS",
+          "LangGraph: Cyclic State Loops",
+          "Agno: Fast Local Prototypes"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking Clara to translate each major framework into plain business strengths",
+          "trigger_word": "translate",
+          "pause_after_ms": 400,
+          "text": "Translate the big four frameworks observed across Shubham Saboo's one hundred fifty-five modules into plain executive English! What is each one genuinely best at?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "decoding Google ADK and OpenAI Agents SDK crisply from real repo usage",
+          "trigger_word": "thirty",
+          "pause_after_ms": 750,
+          "text": "First, Google ADK, powering thirty-four apps plus a nine-module course inside Awesome LLM Apps. Best fit for multi-agent pipelines, Gemini Live voice and multimodal apps, and dual-surface FastAPI services thanks to native callbacks, plugins, and clean sequential or parallel teams! Second, OpenAI Agents SDK, powering fifteen apps plus an eleven-module course. Best fit for guardrailed single or multi-step assistants, structured handoffs, built-in tracing, and TTS voice pipelines!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "decoding LangGraph and Agno cleanly",
+          "trigger_word": "cyclic",
+          "pause_after_ms": 750,
+          "text": "Third, LangGraph: best fit when you explicitly need cyclic state machines with conditional loops, like Corrective RAG grading chunks, rewriting weak queries, and retrying cleanly! Fourth, Agno, seen in twenty-two apps: great for rapid internal Streamlit prototypes and testing local Ollama models in one afternoon!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Precision Specialists: PydanticAI, CopilotKit & Zero-Framework",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Specialists & Zero",
+        "left_tag": "SPECIALISTS",
+        "left_text": "PydanticAI · CopilotKit",
+        "wall_text": "FIT",
+        "right_tag": "ZERO FRAMEWORK",
+        "right_text": "Raw SDK + Plain Stdlib",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking about the three surgical options executives almost never hear about in vendor pitches",
+          "trigger_word": "surgical",
+          "pause_after_ms": 400,
+          "text": "Now decode the three surgical options that often beat the big platforms: PydanticAI, CopilotKit plus AG-UI, and Zero-Framework!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting where PydanticAI, CopilotKit, and Zero-Framework win hands down",
+          "trigger_word": "validators",
+          "pause_after_ms": 1100,
+          "text": "Fifth, PydanticAI: unbeatable for strict-schema RAG and verification agents where typed dependency injection and Pydantic model validators force verbatim citations or deterministic refusals! Sixth, CopilotKit plus AG-UI, powering nine apps in the repo. The cleanest standard when humans and agents co-edit a live React canvas, kanban board, or MCP App iframe! <short pause> And seventh, ZERO FRAMEWORK, just the raw model SDK plus plain standard library code!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "unpacking why senior engineers love Zero-Framework for thin critical plumbing",
+          "trigger_word": "where",
+          "pause_after_ms": 400,
+          "text": "Look at where Awesome LLM Apps deliberately chose ZERO framework. Thin WebRTC token minters like Excaliflow Live, remote MCP bridges like OpenAI Remote MCP Bridge, and deterministic scheduled cron pipelines like Release Radar! When latency, protocol visibility, and minimal dependencies come first, adding a giant framework only slows you down!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Real Secret: Isolate Business Logic From Every Framework",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Zero Lock-In Layer",
+        "nodes": [
+          "Framework Shell",
+          "Thin Adapter",
+          "Plain Python Core",
+          "Offline Tests"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "revealing the single architectural trick that makes framework choice 10x lower risk",
+          "trigger_word": "shell",
+          "pause_after_ms": 750,
+          "text": "Want to know why senior architects stop stressing over framework wars? Keep ninety percent of your company's real value, your ranking math, YAML policy checks, claim verifiers, and SQL queries, inside plain framework-free Python modules! Let the agent framework stay a thin outer shell that calls those plain modules!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "spelling out the business payoff when models or SDKs shift next year",
+          "trigger_word": "swap",
+          "pause_after_ms": 400,
+          "text": "If a framework goes stale or your company switches cloud vendors twelve months from now, you swap a two-hundred-line adapter shell in two days. While keeping every business rule and every offline unit test untouched!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "AI Default Trap vs. Calm Executive Stack Selection",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Hype vs. Fit",
+        "bad_tag": "HYPE STACK",
+        "bad_text": "1 Heavy SDK",
+        "bad_meta": "BLOAT · REWRITES",
+        "good_tag": "FIT STACK",
+        "good_text": "Plain Core + SDK",
+        "good_meta": "FAST · SWAPPABLE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking for the crisp 5-question executive rubric to end framework debates fast",
+          "trigger_word": "questions",
+          "pause_after_ms": 400,
+          "text": "Give every VP and PM five plain questions they can ask in any AI architecture meeting to settle a framework debate in ten minutes!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering the 5 executive stack questions crisply",
+          "trigger_word": "five",
+          "pause_after_ms": 750,
+          "text": "Ask these five questions! One: what exact feature in this framework would we otherwise have to write by hand, and does Zero-Framework already cover it? Two: do our core business rules and verifiers live in plain code outside the framework? Three: can our full unit, refusal, and dry-run safety suite run offline with ZERO API keys?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering questions four and five crisply",
+          "trigger_word": "engineering",
+          "pause_after_ms": 750,
+          "text": "Four: does our engineering team already operate this language and runtime in production with logging and SSO? And five: how cleanly does this stack enforce our twelve production invariants like citation refusal, least-privilege MCP routing, and declarative tool governance?"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Why The 12 Invariants Matter 10x More Than Any SDK Name",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Real Failure Causes",
+        "slip_title": "PROD INCIDENT DATA",
+        "lines": [
+          "0%: wrong SDK name",
+          "99%: no YAML or tests",
+          "Invariants outlive SDKs"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "putting framework anxiety into liberating executive perspective",
+          "trigger_word": "incidents",
+          "pause_after_ms": 400,
+          "text": "Read that slip aloud for every steering committee! Almost ZERO corporate AI incidents happen because a team picked Google ADK instead of OpenAI Agents SDK! Ninety-nine percent happen because nobody built post-generation numeric checks, YAML tool governance, ephemeral voice tokens, or offline refusal tests!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming this unlocks calm, rapid executive decisions",
+          "trigger_word": "spend",
+          "pause_after_ms": 750,
+          "text": "Spend ten minutes picking the narrowest stack that fits your workload, and spend ninety percent of your review time verifying the twelve architectural invariants!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Pick Narrow, Keep Core Plain, And Audit Invariants",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "End Framework Wars",
+        "stamp": "FIT OVER HYPE",
+        "sub": "CREDIT: SHUBHAM SABOO / AWESOME-LLM-APPS",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Six cleanly with warm attribution",
+          "trigger_word": "wrench",
+          "pause_after_ms": 400,
+          "text": "Pick the torque wrench when you need a torque wrench, keep your business logic in plain Python, and audit every agent against the twelve invariants. Big thanks to Shubham Saboo and the Awesome LLM Apps open-source community for grounding this guide in one hundred fifty-five real apps!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing listeners to the study guide and executive framework rubric",
+          "trigger_word": "rubric",
+          "pause_after_ms": 750,
+          "text": "Grab our Decode Engineering Episode Six study guide with direct GitHub links and the five-question framework rubric to bring into your very next architecture review!"
+        }
+      ]
+    }
+  ]
+}
