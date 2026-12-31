@@ -1,0 +1,261 @@
+{
+  "series_id": "s11",
+  "series_title": "Outage Autopsies: Corporate Software & AI Meltdowns",
+  "ep_num": "11",
+  "slug": "the_missing_where_clause_tenant_bleed",
+  "format": "forensic_autopsy",
+  "phase": "Season 2 · Multi-Tenant Isolation & RLS Failure",
+  "title": "The Single Missing WHERE Clause That Showed Rival A's Pipeline to Rival B",
+  "youtube_title": "Outage Autopsies Ep 11: Multi-Tenant Data Leaks & Why Postgres FORCE RLS Beats Manual WHERE Filters",
+  "mental_model": "NTSB Black-Box Investigation of Shared Bank Vaults Relying Only on Clerks Reading Folder Stickers",
+  "accent": "brick",
+  "clara_label": "CLARA · CHIEF INVESTIGATOR",
+  "sam_label": "SAM · INCIDENT ANALYST",
+  "estimated_duration_sec": 300,
+  "corporate_hook": "A B2B partner portal adds a quick new 'CSV Export' route for enterprise accounts. In 79 existing routes, developers remembered to add `WHERE tenant_id = session.tenantId`. On route 80, an AI autocomplete forgot that single filter, and Rival B downloads Rival A's entire pricing pipeline! Clara and Sam open the black box and lock multi-tenant isolation physically inside Postgres with `FORCE ROW LEVEL SECURITY`.",
+  "tags": [
+    "multi tenant data leak missing where clause",
+    "postgres force row level security rls",
+    "nobypassrls database isolation",
+    "b2b saas tenant isolation breach postmortem",
+    "outage autopsies non engineers",
+    "infosec multi tenancy checklist",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "AUTOPSY · 11",
+    "phase_tag": "OUTAGE AUTOPSIES",
+    "headline": "The Missing WHERE",
+    "graphic_kicker": "ROUTE 80 OF 80 · RIVAL LEAK",
+    "graphic_big": "FORCE RLS",
+    "graphic_sub": "LOCK AT THE VAULT DOOR"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Relying on developers and AI coding tools to manually remember `WHERE tenant_id = $1` across 80 separate API routes while connecting to Postgres as a superuser role.",
+    "production_fix": "Enforce `ENABLE` and `FORCE ROW LEVEL SECURITY` on every multi-tenant table in Postgres, connect via a dedicated `NOBYPASSRLS` application role, set `SET LOCAL app.tenant_id` per transaction exclusively from the verified SSO session, prefix every Redis/S3 key with `tenant_id`, and ship automated cross-tenant zero-leak CI tests.",
+    "prompt_to_probe_ai": "Audit our multi-tenant database and API layer for cross-tenant leakage. Enable `ENABLE` + `FORCE ROW LEVEL SECURITY` on every tenant-scoped table, verify our app DB user has `NOBYPASSRLS`, bind `app.tenant_id` strictly from verified server sessions, and write a CI test asserting Tenant B gets zero rows from Tenant A even if an app query omits `WHERE`.",
+    "arb_infosec_question": "If a future engineer or AI pull request forgets `WHERE tenant_id` on a new export or search endpoint, does Postgres `FORCE RLS` under a `NOBYPASSRLS` role still return zero cross-tenant rows?",
+    "agent_rule": "Never rely on manual `WHERE tenant_id` filters alone for multi-tenant isolation. Enforce Postgres `ENABLE` + `FORCE ROW LEVEL SECURITY` with a `NOBYPASSRLS` app role, derive tenant strictly from server SSO sessions, and test cross-tenant zero-leakage in CI."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box: Route 80 of 80 Leaks a Rival's Entire Pipeline",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "79 Safe, 1 Fatal",
+        "stat": "Route 80 / 80",
+        "stat_label": "1 Missing Filter Leaked Rival Data",
+        "sub": "BOARD-LEVEL BREACH NOTICE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp forensic investigator opening Autopsy Eleven",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Autopsy Eleven! Today we open the black box on the single fastest way for a B2B software app or partner portal to lose enterprise trust overnight: the Missing `WHERE tenant_id` Leak."
+        },
+        {
+          "speaker": "Sam",
+          "style": "telling the painfully common Route-80 export story",
+          "trigger_word": "seventy",
+          "pause_after_ms": 400,
+          "text": "Black-box timeline: the team built seventy-nine rock-solid endpoints, and on EVERY SINGLE ONE they carefully wrote `WHERE tenant_id = session.tenantId`. On Friday, a PM asks for Route Eighty: a quick CSV export button! An AI coding tool writes a clean `SELECT * FROM deals WHERE status = 'open'` and simply forgets the `tenant_id` clause!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering the instant breach consequence",
+          "trigger_word": "monday",
+          "pause_after_ms": 750,
+          "text": "On Monday morning, Enterprise Customer B clicks Export CSV and opens a spreadsheet containing their fiercest competitor Customer A's active deals, discounts, and executive contacts! By noon, Legal is drafting a formal breach notification!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: Unlocked Vaults Trusting Sticky Notes",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Filter vs. Vault",
+        "left_tag": "APP WHERE",
+        "left_text": "80 Places To Slip",
+        "wall_text": "LEAK",
+        "right_tag": "FORCE RLS",
+        "right_text": "Lock On Every Row",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "unveiling the shared filing cabinet mental model vividly",
+          "trigger_word": "picture",
+          "pause_after_ms": 1100,
+          "text": "Picture our mental model: Storing Rival Clients' Contracts in One Unlocked Filing Cabinet and Hoping Clerks Always Read the Sticky Note! <short pause> Asking humans and AI assistants to remember `WHERE tenant_id` across eighty endpoints, twenty reports, and ten background jobs guarantees an eventual slip. You only have to be right seventy-nine times and forget ONCE to trigger a reportable breach!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing the hidden second trap where even RLS silently turns off",
+          "trigger_word": "superuser",
+          "pause_after_ms": 400,
+          "text": "And watch out for the sneaky second mistake we catch in real audits! Even teams that turn on Postgres Row-Level Security often connect their app using the default `postgres` superuser or table-owner role, which SILENTLY BYPASSES RLS completely!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Raw Export Route + Unprefixed S3 & Redis",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "One Omitted Clause",
+        "slip_title": "ROUTE_80_EXPORT.SQL",
+        "lines": [
+          "SELECT account, arr, discount FROM deals",
+          "WHERE stage = 'closing';",
+          "-- MISSING tenant_id = BREACH!"
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "highlighting two other blind spots alongside SQL tables",
+          "trigger_word": "side",
+          "pause_after_ms": 400,
+          "text": "Forensics also checked the side doors: S3 object uploads and Redis cache keys! If you store PDFs at `/uploads/invoice-44.pdf` or cache `/metrics/top` without prefixing `tenant_id` in the key path, cross-tenant leakage walks right out the side door even if SQL is locked!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reminding builders never to trust `tenant_id` sent from the browser body",
+          "trigger_word": "browser",
+          "pause_after_ms": 750,
+          "text": "Never accept `tenant_id` from a browser URL parameter or JSON request body either! Derive the caller's exact `tenant_id` strictly from the verified server-side SSO session cookie."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 4-Bolt Postgres FORCE RLS Vault Architecture",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "4-Bolt Tenant Isolation",
+        "nodes": [
+          "ENABLE + FORCE RLS",
+          "NOBYPASSRLS App Role",
+          "SET LOCAL tenant_id",
+          "Prefix Redis & S3"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking through all four steel bolts cleanly",
+          "trigger_word": "bolts",
+          "pause_after_ms": 750,
+          "text": "Lock every multi-tenant app with four steel bolts! <short pause> Bolt One: run BOTH `ENABLE ROW LEVEL SECURITY` and `FORCE ROW LEVEL SECURITY` on every single tenant table! Bolt Two: create a dedicated non-owner `app_runtime` Postgres role marked explicitly `NOBYPASSRLS` so nothing can ever skip the lock!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "delivering Bolts Three and Four cleanly",
+          "trigger_word": "local",
+          "pause_after_ms": 400,
+          "text": "Bolt Three: inside each database transaction, run `SET LOCAL app.tenant_id` using ONLY the verified server SSO session, so connection poolers like PgBouncer never bleed one request's tenant context into the next! Bolt Four: prefix every S3 key and Redis cache key with `tenant:{id}:` automatically in your storage wrapper!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The Deliberately Broken Query Test in CI",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Prove RLS In CI",
+        "rungs": [
+          "Seed Tenant A & B",
+          "Auth As Tenant B",
+          "Run Bare SELECT *",
+          "Assert 0 A Rows"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing the awesome negative test that proves Postgres itself blocks leaks",
+          "trigger_word": "bare",
+          "pause_after_ms": 400,
+          "text": "Here is my favorite CI security test in the entire channel! Seed Tenant A and Tenant B into test Postgres, open a session as Tenant B, and DELIBERATELY run a bare `SELECT * FROM deals` with ZERO `WHERE` clause! If Postgres returns a single Tenant A row, the test fails loudly and blocks the merge!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting how fast this test clears Fortune 500 InfoSec reviews",
+          "trigger_word": "proof",
+          "pause_after_ms": 750,
+          "text": "Showing an enterprise CISO that exact automated CI test proof clears multi-tenant security questionnaires in five minutes flat."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "80 Manual Filters vs. Database-Enforced Steel Walls",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Hope vs. Steel",
+        "bad_tag": "MANUAL WHERE",
+        "bad_text": "1 Slip = Breach",
+        "bad_meta": "RIVAL PIPELINE LEAK",
+        "good_tag": "FORCE RLS",
+        "good_text": "DB Enforces Every Row",
+        "good_meta": "ZERO CROSS-TENANT",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "pointing out that this protects internal multi-division HR and M&A apps too",
+          "trigger_word": "divisions",
+          "pause_after_ms": 400,
+          "text": "Remember: multi-tenancy is NOT only for external B2B SaaS! Internal portals serving walled-off business divisions, M&A deal rooms, or regional EU vs. US payroll need the exact same `FORCE RLS` steel walls!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "closing with a punchy architectural law",
+          "trigger_word": "vault",
+          "pause_after_ms": 750,
+          "text": "Keep `WHERE tenant_id` in your queries for clarity, and lock `FORCE RLS` in Postgres so one human slip can never open another client's vault."
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Enforce FORCE RLS, NOBYPASSRLS & Negative CI Tests",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Case 11 Closed",
+        "stamp": "TENANTS SEALED",
+        "sub": "FORCE RLS · NOBYPASSRLS · BARE SELECT TEST",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Autopsy Eleven crisply",
+          "trigger_word": "prefix",
+          "pause_after_ms": 400,
+          "text": "Enforce `ENABLE` and `FORCE ROW LEVEL SECURITY` via a `NOBYPASSRLS` role, set `SET LOCAL app.tenant_id` from server SSO, prefix Redis and S3 keys, and assert zero leaks on bare `SELECT *` in CI!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Autopsy Twelve on the Daylight Saving Time billing meltdown",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Case 11 Multi-Tenant Isolation Checklist in the guide. Next in Autopsy Twelve, we open the black box on a Daylight Saving Time bug that double-billed Europe while silently skipping APAC renewals!"
+        }
+      ]
+    }
+  ]
+}

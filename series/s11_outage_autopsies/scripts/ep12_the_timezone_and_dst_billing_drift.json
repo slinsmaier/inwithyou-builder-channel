@@ -1,0 +1,260 @@
+{
+  "series_id": "s11",
+  "series_title": "Outage Autopsies: Corporate Software & AI Meltdowns",
+  "ep_num": "12",
+  "slug": "the_timezone_and_dst_billing_drift",
+  "format": "forensic_autopsy",
+  "phase": "Season 2 · Clocks, Money & Silent Math Bugs",
+  "title": "The Daylight Saving Time Bug That Double-Billed Europe and Skipped APAC",
+  "youtube_title": "Outage Autopsies Ep 12: Timezone, DST & Floating-Point Money Bugs That Corrupt Global Billing",
+  "mental_model": "NTSB Black-Box Investigation of Air Traffic Towers Running on Local Wristwatches Instead of Zulu Time",
+  "accent": "slate",
+  "clara_label": "CLARA · CHIEF INVESTIGATOR",
+  "sam_label": "SAM · INCIDENT ANALYST",
+  "estimated_duration_sec": 300,
+  "corporate_hook": "Twice every year when clocks spring forward or fall back, a global subscription billing scheduler running on server local time runs its 2:15 AM job TWICE in autumn (double-charging European renewals) and SKIPS it completely in spring (missing APAC invoices). Meanwhile, floating-point math drops pennies on split allocations so the ledger never balances to zero. Clara and Sam lock down UTC `TIMESTAMPTZ`, IANA timezones, and `BIGINT` cents.",
+  "tags": [
+    "daylight saving time billing bug postmortem",
+    "utc timestamptz vs local timestamp postgres",
+    "floating point money bug bigint cents",
+    "cron dst double run skip bug",
+    "outage autopsies non engineers",
+    "global finance software architecture",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "AUTOPSY · 12",
+    "phase_tag": "OUTAGE AUTOPSIES",
+    "headline": "The DST Billing Bug",
+    "graphic_kicker": "SPRING SKIP · FALL DOUBLE",
+    "graphic_big": "USE UTC",
+    "graphic_sub": "ZULU TIME · BIGINT CENTS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Storing local server timestamps without timezones, scheduling cron billing jobs during local DST transition hours, and storing currency amounts as binary `FLOAT`/`DOUBLE` numbers.",
+    "production_fix": "Store every backend timestamp strictly in UTC (`TIMESTAMPTZ`), run all schedulers on UTC with explicit IANA timezone names (`America/Los_Angeles`) only for display or local calendar dates (`DATE`), store all currency as exact integer minor units (`BIGINT` cents + ISO currency code), and unit-test spring-forward, fall-back, and Feb 29 dates.",
+    "prompt_to_probe_ai": "Audit our schema, cron jobs, and billing math for timezone, DST, and floating-point bugs. Convert timestamps to UTC `TIMESTAMPTZ`, separate calendar `DATE` from instants, convert money columns to `BIGINT` cents plus `currency_code`, and add unit tests for DST spring-forward, fall-back, and leap-day renewals.",
+    "arb_infosec_question": "Does every backend timestamp and billing job run strictly on UTC, are all currency fields stored as integer cents (`BIGINT`) instead of floats, and have we tested DST and leap-year edge cases?",
+    "agent_rule": "Store all instants in UTC (`TIMESTAMPTZ`), run cron schedules in UTC with idempotent run keys, store money strictly as integer cents (`BIGINT`) plus currency code (never `FLOAT`), and test DST spring-forward, fall-back, and Feb 29 boundaries in CI."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box 02:15 AM: Clocks Fall Back and Invoices Fire Twice",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Clocks Broke Billing",
+        "stat": "2:15 AM x2",
+        "stat_label": "Autumn Fall-Back Double-Ran Cron",
+        "sub": "SPRING SKIPPED APAC COMPLETELY",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp forensic investigator opening Autopsy Twelve",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Autopsy Twelve! Today we open the black box on two tiny, boring technical choices that silently break corporate finance twice every single year: Local Timezones and Floating-Point Money!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "recounting the classic twice-a-year DST billing ambush",
+          "trigger_word": "autumn",
+          "pause_after_ms": 400,
+          "text": "Black-box timestamp: two fifteen AM on Autumn Fall-Back Sunday! The billing team scheduled nightly renewal invoices for two fifteen AM local server time because traffic is quiet then. When the clock hits two AM, it jumps BACK to one AM! At two fifteen AM the SECOND time, the cron job fires AGAIN and double-bills six hundred European accounts!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding the spring-forward mirror disaster",
+          "trigger_word": "spring",
+          "pause_after_ms": 750,
+          "text": "And six months earlier on Spring-Forward Sunday, two fifteen AM literally NEVER HAPPENED! The clock jumped straight from one fifty-nine to three AM, silently skipping every single renewal scheduled for that window!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: Aviation Runs on Zulu Time, Never Local Watches",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Zulu Core, Local Screen",
+        "left_tag": "BACKEND VAULT",
+        "left_text": "100% UTC (TIMESTAMPTZ)",
+        "wall_text": "CONVERT",
+        "right_tag": "USER SCREEN",
+        "right_text": "Render IANA Local Zone",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "unveiling the aviation Zulu-time mental model cleanly",
+          "trigger_word": "zulu",
+          "pause_after_ms": 1100,
+          "text": "Picture our mental model: Global Air Traffic Control Never Schedules Flights on Local Wristwatches! <short pause> Every pilot, tower, and flight computer on Earth runs on ONE universal clock: UTC, also called Zulu Time! UTC has ZERO Daylight Saving jumps, ZERO duplicate two AM hours, and ZERO missing hours! You ONLY convert UTC into Tokyo or New York local time at the very last millisecond on the user's screen!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "pointing out the crucial difference between an exact instant and a calendar contract date",
+          "trigger_word": "calendar",
+          "pause_after_ms": 400,
+          "text": "And remember one subtle distinction Finance loves! An audit event timestamp like 'approved at 14:22:09 UTC' is an exact instant (`TIMESTAMPTZ`). A contract renewal date like '2027-03-01' is a pure calendar `DATE` with ZERO clock time! Mixing the two makes a March 1 contract accidentally look like February 28 in California!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Naive `TIMESTAMP` + `0.1 + 0.2 = 0.30000000000000004`",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Silent Penny Drift",
+        "slip_title": "BAD_BILLING_SCHEMA.SQL",
+        "lines": [
+          "billed_at TIMESTAMP,     -- NO ZONE!",
+          "amount FLOAT;            -- 0.1+0.2 != 0.3!"
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "exposing the famous floating-point money bug hiding in the exact same billing app",
+          "trigger_word": "while",
+          "pause_after_ms": 400,
+          "text": "While auditing that billing table, forensics caught a second classic AI shortcut right next to it: storing dollar amounts as `FLOAT`! In binary computer math, `0.10 + 0.20` equals `0.30000000000000004`! Across ten thousand split enterprise invoices, rounding errors leaked four dollars and seventeen cents every month, causing automated accounting reconciliation to fail every single close!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining the exact integer-cent cure plainly",
+          "trigger_word": "cents",
+          "pause_after_ms": 750,
+          "text": "Bank vaults NEVER store money as floating-point decimals! Store every dollar amount as an exact `BIGINT` integer in minor units (cents!), paired with an explicit three-letter `currency_code` like `USD` or `EUR`! `10 + 20` cents ALWAYS equals exactly `30` cents!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 4-Rule Global Clock & Money Standard",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Bulletproof Time & Money",
+        "nodes": [
+          "UTC Everywhere Back",
+          "Pure DATE For Contracts",
+          "BIGINT Cents + Currency",
+          "Idempotent Billing Key"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "laying out all four clean production standards crisply",
+          "trigger_word": "standards",
+          "pause_after_ms": 750,
+          "text": "Lock all four standards into your `AGENTS. md` before writing a single billing or scheduling feature! <short pause> Standard One: every server, container, cron schedule, and Postgres timestamp column uses UTC (`TIMESTAMPTZ`) strictly! Standard Two: store human calendar dates like invoice due dates as pure SQL `DATE` plus the customer's IANA timezone string (like `Europe/Berlin`, never a fixed offset like `-08:00`)!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "delivering Standards Three and Four cleanly",
+          "trigger_word": "key",
+          "pause_after_ms": 400,
+          "text": "Standard Three: store every money column as `BIGINT` cents with explicit currency and deterministic penny-allocation rounding! Standard Four: stamp every scheduled billing run with a unique `UNIQUE(account_id, billing_period)` key in Postgres! Even if a scheduler accidentally triggers twice on any day of the year, Postgres blocks the duplicate invoice cold!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The 4 Calendar Torture Tests Every Finance App Must Pass",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 Date Torture Tests",
+        "rungs": [
+          "Spring 02:15 Skip",
+          "Fall 02:15 Repeat",
+          "Jan 31 -> Feb 28",
+          "Split $100 Exact"
+        ],
+        "highlight_index": 3,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "listing the exact four offline unit tests that crush calendar and money bugs forever",
+          "trigger_word": "torture",
+          "pause_after_ms": 400,
+          "text": "Drop four tiny offline torture tests into CI! Test One: Spring-Forward missing hour. Test Two: Fall-Back repeated hour. Test Three: monthly renewal signed on January thirty-first rolling smoothly onto February twenty-eighth or leap-year twenty-ninth! Test Four: split one hundred dollars three ways! Allocate thirty-three thirty-four plus two shares of thirty-three thirty-three so the sum equals EXACTLY one hundred dollars and zero cents."
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting those four tests execute in ten milliseconds with zero API calls",
+          "trigger_word": "milliseconds",
+          "pause_after_ms": 750,
+          "text": "All four tests run offline in ten milliseconds and protect your company's finance ledger for the next decade."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Local Clocks & Floats vs. Zulu Time & Integer Cents",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Drift vs. Precision",
+        "bad_tag": "LOCAL + FLOAT",
+        "bad_text": "DST & Penny Bugs",
+        "bad_meta": "BROKEN CLOSE",
+        "good_tag": "UTC + BIGINT",
+        "good_text": "Exact Period Keys",
+        "good_meta": "BALANCES TO ZERO",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "highlighting why catching this at schema design costs zero extra effort",
+          "trigger_word": "choosing",
+          "pause_after_ms": 400,
+          "text": "Choosing `TIMESTAMPTZ` and `BIGINT` cents on Day One takes literally the same typing speed as picking broken `TIMESTAMP` and `FLOAT`! Retrofitting a live global ledger two years later takes three months!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "locking in the aviation rule",
+          "trigger_word": "planes",
+          "pause_after_ms": 750,
+          "text": "Run your backend on Zulu time and count every dollar in exact integer cents, just like planes and central banks."
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: UTC Backends, Integer Cents, Calendar Tests",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Case 12 Closed",
+        "stamp": "LEDGER EXACT",
+        "sub": "UTC TIMESTAMPTZ · BIGINT CENTS · DST TESTS",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Autopsy Twelve crisply",
+          "trigger_word": "period",
+          "pause_after_ms": 400,
+          "text": "Store UTC `TIMESTAMPTZ`, keep contract dates as pure `DATE`, count money strictly in `BIGINT` cents, enforce unique billing period keys, and test DST plus leap days in CI!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Autopsy Thirteen on the unmonitored Dead-Letter Queue",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Case 12 Time & Money Torture-Test Checklist in the guide. Next in Autopsy Thirteen, we open the black box on a Dead-Letter Queue nobody monitored for nineteen days, quietly hiding three hundred forty thousand dollars of uninvoiced customer orders!"
+        }
+      ]
+    }
+  ]
+}

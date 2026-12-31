@@ -1,0 +1,261 @@
+{
+  "series_id": "s11",
+  "series_title": "Outage Autopsies: Corporate Software & AI Meltdowns",
+  "ep_num": "09",
+  "slug": "the_cache_stampede_that_melted_postgres",
+  "format": "forensic_autopsy",
+  "phase": "Season 2 · Caching, Traffic Spikes & Stampedes",
+  "title": "The 9:00 AM Redis Cache Stampede That Melted Production Postgres in 40 Seconds",
+  "youtube_title": "Outage Autopsies Ep 09: Cache Stampedes (Thundering Herd) & How TTL Jitter + Single-Flight Stop Them",
+  "mental_model": "NTSB Black-Box Investigation of 10,000 Shoppers Rushing One Cashier When a Sale Sign Drops",
+  "accent": "clay",
+  "clara_label": "CLARA · CHIEF INVESTIGATOR",
+  "sam_label": "SAM · INCIDENT ANALYST",
+  "estimated_duration_sec": 300,
+  "corporate_hook": "Every Monday at 9:00 AM, a company-wide All-Hands link sends 6,000 employees to the Internal KPI Hub at the exact same minute. All heavy dashboard Redis keys were cached with an identical 60-minute TTL at 8:00 AM. At 9:00:00 AM, the hot key expires and 6,000 app requests miss Redis simultaneously, firing 6,000 identical 4-second SQL aggregations straight into Postgres and knocking out the database in 40 seconds. Clara and Sam decode Thundering Herds.",
+  "tags": [
+    "redis cache stampede thundering herd postmortem",
+    "ttl jitter singleflight lock explained",
+    "stale while revalidate caching strategy",
+    "postgres meltdown traffic spike",
+    "outage autopsies non engineers",
+    "high traffic caching architecture",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "AUTOPSY · 09",
+    "phase_tag": "OUTAGE AUTOPSIES",
+    "headline": "The 9 AM Stampede",
+    "graphic_kicker": "1 EXPIRED KEY · 6,000 HITS",
+    "graphic_big": "40 SEC",
+    "graphic_sub": "JITTER · SINGLE-FLIGHT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Caching expensive dashboard queries in Redis with identical fixed TTLs and naive read-through code so every concurrent request slams Postgres simultaneously the second the key expires.",
+    "production_fix": "Combine three anti-stampede shields: (1) add random +/-15% TTL Jitter so keys never expire in lockstep, (2) use a Single-Flight mutex/lease so only ONE worker recomputes a cold key while others wait 100ms or read stale data, and (3) refresh hot corporate keys proactively via Stale-While-Revalidate or background pre-warming.",
+    "prompt_to_probe_ai": "Harden our Redis caching layer for high-concurrency dashboard spikes: add random TTL jitter, implement single-flight request coalescing (one DB query per expired key), add stale-while-revalidate fallback, and verify behavior under 500 concurrent requests hitting one cold key.",
+    "arb_infosec_question": "If our hottest Redis key expires during a company All-Hands spike or Redis restarts empty, what single-flight or stale-fallback shield stops thousands of identical queries from crashing Postgres?",
+    "agent_rule": "Protect every hot Redis key against cache stampedes: add random TTL jitter, coalesce cold-key recomputation behind a single-flight lock (only 1 DB query runs), and serve stale-while-revalidate during background refreshes."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box 09:00:00 AM: One Key Expires and Takes Down All-Hands",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "All-Hands Meltdown",
+        "stat": "6,000 Hits",
+        "stat_label": "Identical Heavy SQL At 09:00:00",
+        "sub": "HOT REDIS KEY EXPIRED",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp forensic investigator opening Autopsy Nine",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Autopsy Nine! Today we examine a wild paradox! Adding a Redis cache made an internal KPI portal blazingly fast all week, yet triggered a total database crash forty seconds into Monday All-Hands."
+        },
+        {
+          "speaker": "Sam",
+          "style": "recounting the exact 9:00 AM CEO-link stampede vividly",
+          "trigger_word": "link",
+          "pause_after_ms": 400,
+          "text": "Black-box timestamp: Monday nine AM sharp! The CEO drops the link to the Q4 Company KPI Dashboard into the global All-Hands chat. Six thousand employees click it inside ten seconds! Normally Redis serves that heavy four-second aggregation in two milliseconds. Except the hourly cache key expired at exactly nine zero zero zero zero!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing the instantaneous domino crash inside Postgres",
+          "trigger_word": "identical",
+          "pause_after_ms": 750,
+          "text": "Recomputing that dashboard query took four seconds. All six thousand clicks landed inside that gap, saw an EMPTY Redis key, and slammed six thousand identical heavy queries into Postgres at once!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: 10,000 Shoppers Rushing One Cashier at Once",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Thundering Herd",
+        "left_tag": "CACHE MISS GAP",
+        "left_text": "6,000 Threads See Empty",
+        "wall_text": "CRUSH",
+        "right_tag": "POSTGRES DB",
+        "right_text": "Runs Same Query 6,000x",
+        "accent": "clay"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "introducing the Black Friday door mental model crisply",
+          "trigger_word": "cashier",
+          "pause_after_ms": 1100,
+          "text": "Picture our mental model: Six Thousand Black Friday Shoppers Rushing ONE Cashier Because Someone Took the Price Sign Down! <short pause> Engineers call this a Cache Stampede, or Thundering Herd. Your database only needed to compute that KPI total ONCE! Instead, six thousand identical app workers panic simultaneously, crush Postgres, time out BEFORE anyone writes the fresh answer back to Redis, and keep the cache permanently empty!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "pointing out the second trigger: synchronized batch TTL expiry",
+          "trigger_word": "lockstep",
+          "pause_after_ms": 400,
+          "text": "Look at the sibling mistake too: every dashboard tile was pre-warmed at eight AM with an identical fixed `TTL = 3600` seconds! So EVERY hot key on the screen expired in lockstep at the exact same millisecond!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Naive Read-Through Caching With Zero Lock",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Naive Cache Miss",
+        "slip_title": "BAD_CACHE.TS",
+        "lines": [
+          "val = await redis.get(k);",
+          "if (!val) val = db.query();",
+          "redis.set(k, val, 3600);"
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "pointing out why every textbook Redis tutorial contains this exact stampede bug",
+          "trigger_word": "textbook",
+          "pause_after_ms": 400,
+          "text": "Look at those three textbook lines every AI coding tool writes when you ask for Redis caching! Check Redis; if missing, run `heavyQuery()` on Postgres; save back with `EX 3600`! With one tester clicking refresh on localhost, it works flawlessly. With six thousand employees clicking during that four-second rebuild window, all six thousand pass `if (!val)` together!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining how a Redis restart triggers the exact same storm",
+          "trigger_word": "restart",
+          "pause_after_ms": 750,
+          "text": "Remember: a routine cloud Redis maintenance restart wipes memory clean too! Without stampede protection, a ten-second Redis failover instantly melts your primary Postgres database!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 3-Layer Stampede Shield: Jitter, Single-Flight & Stale Fallback",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "One Query Serves All",
+        "nodes": [
+          "Random +/-15% Jitter",
+          "Single-Flight Lock",
+          "Serve Stale During Build",
+          "1 DB Query Only"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering all three production shields cleanly",
+          "trigger_word": "jitter",
+          "pause_after_ms": 750,
+          "text": "Defeat stampedes forever with three tiny shields! <short pause> Shield One is TTL Jitter: never set flat `3600` seconds! Set `3600` plus a random jitter between minus and plus fifteen percent so keys expire smoothly across fifteen minutes instead of one simultaneous cliff!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining Single-Flight coalescing and Stale-While-Revalidate plainly",
+          "trigger_word": "flight",
+          "pause_after_ms": 400,
+          "text": "Shield Two is Single-Flight Coalescing! When six thousand requests hit one cold key, a fast Redis lock lets ONLY ONE worker walk down to Postgres! The other five thousand nine hundred ninety-nine wait cleanly for that single fresh answer! Shield Three is Stale-While-Revalidate: keep the slightly older value alive while ONE background worker refreshes it quietly so users wait ZERO milliseconds!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Pre-Warming Known Corporate Traffic Cliffs",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Beat Known Spikes",
+        "rungs": [
+          "Cron Refreshes Key",
+          "Zero User Misses",
+          "Hit 500 Concurrent",
+          "Assert 1 SQL Query"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "highlighting proactive refresh for predictable corporate moments",
+          "trigger_word": "proactive",
+          "pause_after_ms": 400,
+          "text": "For ultra-hot executive KPIs or All-Hands dashboards, go one step further! Run a proactive background job every fifteen minutes that refreshes the Redis key BEFORE it ever expires. Users NEVER trigger a database miss in the first place!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "sharing the 5-second concurrency test that proves your shield works",
+          "trigger_word": "prove",
+          "pause_after_ms": 750,
+          "text": "To prove your shield works in staging, flush one test key, fire five hundred concurrent HTTP requests at that route, and check your SQL counter! You must see ONE single query run on Postgres, not five hundred!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Lockstep Cliff vs. Smooth Single-Flight Caching",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Herd vs. Single-Flight",
+        "bad_tag": "NAIVE TTL",
+        "bad_text": "6K Cold Hits",
+        "bad_meta": "40S MELTDOWN",
+        "good_tag": "SINGLE-FLIGHT",
+        "good_text": "1 Query + Stale",
+        "good_meta": "2MS STEADY",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "reminding leaders that caches hide database weakness until they blink",
+          "trigger_word": "crutch",
+          "pause_after_ms": 400,
+          "text": "Remember this core architecture truth: a cache is an accelerator, never a safety crutch for unindexed queries! Always test how your database behaves when Redis starts completely empty!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "locking in the crisp rule",
+          "trigger_word": "one",
+          "pause_after_ms": 750,
+          "text": "Six thousand users asking the exact same question should NEVER trigger more than ONE query to Postgres."
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Jitter TTLs, Coalesce Cold Misses, Serve Stale",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Case 09 Closed",
+        "stamp": "STAMPEDE PROOF",
+        "sub": "TTL JITTER · SINGLE-FLIGHT · STALE FALLBACK",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Autopsy Nine sharply",
+          "trigger_word": "jitter",
+          "pause_after_ms": 400,
+          "text": "Add random TTL jitter, gate cold-key rebuilds behind a Single-Flight lock, serve stale-while-revalidate during background refreshes, and verify one-query coalescing under concurrent load!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Autopsy Ten on hidden white-text prompt injection inside a vendor PDF",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Case 09 Stampede Defense Checklist in the guide. Next in Autopsy Ten, we open the black box on hidden white-text prompt injection! Buried inside a vendor PDF, it tricked an AI procurement agent into emailing away confidential pricing."
+        }
+      ]
+    }
+  ]
+}

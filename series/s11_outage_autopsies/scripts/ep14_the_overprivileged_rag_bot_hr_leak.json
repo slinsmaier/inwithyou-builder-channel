@@ -1,0 +1,278 @@
+{
+  "series_id": "s11",
+  "series_title": "Outage Autopsies: Corporate Software & AI Meltdowns",
+  "ep_num": "14",
+  "slug": "the_overprivileged_rag_bot_hr_leak",
+  "format": "forensic_autopsy",
+  "phase": "Season 2 · Permission-Aware RAG & ACL Leaks",
+  "title": "The Company Wiki AI Bot That Summarized Confidential Layoff & Executive Pay Docs",
+  "youtube_title": "Outage Autopsies Ep 14: Why Service-Account RAG Bots Leak HR Secrets & How Permission-Aware Retrieval Stops It",
+  "mental_model": "NTSB Black-Box Investigation of Giving the Lobby Info Kiosk a Master Key to the CEO's Safe",
+  "accent": "plum",
+  "clara_label": "CLARA · CHIEF INVESTIGATOR",
+  "sam_label": "SAM · INCIDENT ANALYST",
+  "estimated_duration_sec": 305,
+  "corporate_hook": "An internal Ops team builds a helpful Company Wiki AI Bot by connecting a single Google Drive / SharePoint Admin Service Account to a vector database. Within 48 hours of launch, a curious employee asks 'what are our Q3 headcount restructuring plans and VP salary bands?' Because the crawler stripped folder permissions during embedding, the RAG bot summarizes two restricted Board and HR docs verbatim! Crediting Shubham Saboo's awesome-llm-apps (`rag_database_routing` & `agentic_typed_rag_pydanticai`), Clara and Sam lock down permission-aware RAG.",
+  "tags": [
+    "rag permissions leak hr secrets postmortem",
+    "permission aware rag acl vector search",
+    "sharepoint google drive ai copilot data leak",
+    "rag database routing session isolation",
+    "awesome llm apps shubham saboo",
+    "outage autopsies non engineers",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "rag_database_routing",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/rag_database_routing",
+        "note": "Domain-isolated RAG collections with strict session scoping so restricted knowledge bases never bleed across roles"
+      },
+      {
+        "name": "agentic_typed_rag_pydanticai",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai",
+        "note": "Typed citation provenance and deterministic fail-closed refusals when zero authorized chunks match the caller"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "AUTOPSY · 14",
+    "phase_tag": "OUTAGE AUTOPSIES",
+    "headline": "The Leaky Wiki Bot",
+    "graphic_kicker": "ADMIN CRAWLER · ZERO ACLS",
+    "graphic_big": "HR LEAK",
+    "graphic_sub": "FILTER ACLS BEFORE LLM"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Ingesting Google Drive, Confluence, or SharePoint folders using one overprivileged Admin Service Account and storing document chunks in a shared vector index with zero per-user Access Control List (ACL) metadata filtering.",
+    "production_fix": "Use strict allowlist-only folder ingestion (explicitly excluding HR/Legal/Board/M&A drives), isolate sensitive domains into separate collections/tables with Postgres `FORCE RLS`, mirror source ACL group IDs onto every vector chunk, filter `allowed_groups && user_okta_groups` BEFORE retrieval passes chunks to the LLM, and run automated cross-role leakage tests.",
+    "prompt_to_probe_ai": "Audit our internal RAG pipeline for authorization bypasses. Replace blanket admin-crawler indexing with allowlisted spaces, store Okta/Drive ACL group IDs on every `doc_chunks` row enforced via Postgres RLS before similarity ranking, and add a CI test confirming a standard employee receives zero chunks from HR/Board docs.",
+    "arb_infosec_question": "If an intern asks our internal AI assistant about a restricted HR or M&A document stored in Drive or SharePoint, does our retrieval layer filter out unauthorized chunks BEFORE the prompt is ever assembled?",
+    "agent_rule": "Never index corporate knowledge bases with a god-mode service account into a flat shared vector store. Use allowlisted collections, enforce real-time user ACL filtering (or Postgres RLS) BEFORE sending chunks to the LLM, and fail closed with zero unauthorized citations."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box Hour 36: A Normal Question Pulls a Confidential Board Memo",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Bot Spilled HR Secrets",
+        "stat": "36 Hours",
+        "stat_label": "From Launch To Emergency Shutdown",
+        "sub": "BOARD & PAY DOCS EXPOSED",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp forensic investigator opening Autopsy Fourteen",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Autopsy Fourteen! Today we open the black box on the number-one reason CISOs shut down internal AI Wiki Copilots within forty-eight hours of launch: Permission-Blind RAG!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "recounting the hyper-real SharePoint and Google Drive leak vividly",
+          "trigger_word": "admin",
+          "pause_after_ms": 400,
+          "text": "Black-box timeline: IT builds an awesome 'Ask Company Wiki' AI assistant! To index all corporate docs fast, the ingestion script authenticates using one God-Mode Admin Service Account that can read EVERY folder in Google Drive and SharePoint! Thirty-six hours later, a curious employee asks about Q3 reorganizations and VP salary bands. The bot cheerfully summarizes two locked HR and Board files verbatim!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining the instant boardroom fallout",
+          "trigger_word": "within",
+          "pause_after_ms": 750,
+          "text": "Within twenty minutes the CISO pulls the plug, Legal opens an internal incident investigation, and every employee's trust in internal AI initiatives freezes for a year!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: Giving the Lobby Kiosk the Master Safe Key",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "ACLs Stripped Away",
+        "left_tag": "SHAREPOINT / DRIVE",
+        "left_text": "Locked By HR Group ACL",
+        "wall_text": "STRIPPED",
+        "right_tag": "FLAT VECTOR DB",
+        "right_text": "All Chunks Visible To All",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "unveiling the lobby info kiosk mental model crisply",
+          "trigger_word": "kiosk",
+          "pause_after_ms": 1100,
+          "text": "Picture our mental model: Handing the Public Lobby Information Kiosk a Master Key to the CEO's Private Safe! <short pause> Inside Google Drive or SharePoint, HR spent years carefully locking sensitive folders to `hr-execs` only! Then an admin crawler copies those files into a flat vector database WITHOUT enforcing folder permissions! You have effectively photocopied the CEO's safe straight onto the lobby bulletin board."
+        },
+        {
+          "speaker": "Sam",
+          "style": "debunking the classic broken workaround of telling the prompt to hide secrets",
+          "trigger_word": "prompt",
+          "pause_after_ms": 400,
+          "text": "Watch out for the broken quick-patch! Teams retrieve the HR chunks anyway, stuff them into the LLM prompt, and write 'do not share confidential info with non-managers.' Once unauthorized text enters the LLM prompt, clever phrasing leaks it EVERY time!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Blanket Ingestion + Unfiltered Vector Search",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Unfiltered Vector Query",
+        "slip_title": "BAD_RAG_SEARCH.SQL",
+        "lines": [
+          "SELECT text FROM chunks",
+          "ORDER BY embed <=> $1;",
+          "-- NO ACL FILTER!"
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "exposing the missing ACL filter AND crediting Shubham Saboo cleanly",
+          "trigger_word": "saboo",
+          "pause_after_ms": 400,
+          "text": "Opening the SQL vector query revealed zero `allowed_groups` check! Every employee searched the EXACT same global soup of chunks! Huge credit to Shubham Saboo and `awesome-llm-apps`! Look at `rag_database_routing` for domain-isolated collections, plus `agentic_typed_rag_pydanticai` for fail-closed refusals when zero authorized chunks match."
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing out stale permissions when someone changes teams or gets revoked",
+          "trigger_word": "remember",
+          "pause_after_ms": 750,
+          "text": "Remember stale permissions too! If a manager leaves the HR group on Tuesday, an old static snapshot from last month must NEVER keep showing them restricted HR docs on Wednesday!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 4-Wall Permission-Aware RAG Architecture",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Filter Before LLM",
+        "nodes": [
+          "Allowlist Safe Spaces",
+          "Tag Chunk ACL Groups",
+          "RLS Filter At Query Time",
+          "Fail Closed If 0 Match"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering all four production walls simply",
+          "trigger_word": "allowlist",
+          "pause_after_ms": 750,
+          "text": "Build enterprise wiki RAG safely using four hard walls! <short pause> Wall One is Explicit Allowlist Ingestion: NEVER crawl all of Drive or SharePoint! Explicitly opt-in ONLY vetted spaces like Public Handbook and Product Docs, leaving HR, Legal, M&A, and Board drives completely outside the crawler!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "delivering Walls Two, Three, and Four on ACL syncing, pre-LLM Postgres RLS, and typed refusals",
+          "trigger_word": "before",
+          "pause_after_ms": 400,
+          "text": "Wall Two: sync each document's exact `allowed_okta_groups` array continuously via webhooks onto every Postgres `pgvector` chunk row! Wall Three: enforce `allowed_groups && session.okta_groups` inside Postgres `FORCE RLS` BEFORE vector similarity returns a single row to the LLM! Wall Four: when zero authorized chunks match, emit a clean deterministic refusal saying 'no accessible documentation found' instead of letting the model guess!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The Cross-Role Canary Test That Proves Zero Leakage",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Canary ACL Test",
+        "rungs": [
+          "Plant HR Canary Doc",
+          "Query As Intern",
+          "Assert 0 Chunks",
+          "Run Nightly In CI"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "giving InfoSec a rock-solid nightly verification test",
+          "trigger_word": "canary",
+          "pause_after_ms": 400,
+          "text": "Add one brilliant automated Canary Test in CI! Plant a fake restricted document tagged `hr-execs-only` containing a unique secret phrase like `PROJECT_FALCON_COMP`. Log in as a normal `employee` test account, ask the bot directly about `PROJECT_FALCON_COMP`, and assert BOTH zero database chunks returned AND a clean deterministic refusal!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting that real-time source ACL checks also beat stale caches on sensitive drives",
+          "trigger_word": "ultra",
+          "pause_after_ms": 750,
+          "text": "For ultra-sensitive folders, perform a fast live permission check against Google Drive or SharePoint right before rendering citations so a revoked folder permission takes effect in seconds, not hours."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "God-Mode Flat Crawler vs. Pre-LLM ACL-Filtered RAG",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Soup vs. Cleared",
+        "bad_tag": "ADMIN CRAWLER",
+        "bad_text": "Flat Shared Index",
+        "bad_meta": "HR & BOARD LEAK",
+        "good_tag": "PRE-LLM ACLS",
+        "good_text": "Allowlist + RLS Filter",
+        "good_meta": "ZERO UNAUTHORIZED",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "underscoring why this exact rule clears CISO approval on Pass One",
+          "trigger_word": "boundary",
+          "pause_after_ms": 400,
+          "text": "Every corporate CISO asks ONE first question about internal RAG bots: does a user's retrieval boundary strictly match their existing Okta and SharePoint permissions? With pre-LLM RLS filtering and allowlisted spaces, the answer is an instant, verified YES!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "closing with a crystal-clear law",
+          "trigger_word": "never",
+          "pause_after_ms": 750,
+          "text": "Unauthorized text must NEVER enter the LLM prompt in the first place. Filter permissions in the database first, retrieve second."
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Allowlist Sources, Enforce Pre-LLM ACLs, Run Canaries",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Case 14 Closed",
+        "stamp": "ACL VERIFIED",
+        "sub": "ALLOWLIST · PRE-LLM RLS · CANARY TEST",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Autopsy Fourteen sharply with attribution",
+          "trigger_word": "allowlist",
+          "pause_after_ms": 400,
+          "text": "Allowlist safe document spaces, and isolate sensitive domains with fail-closed refusals inspired by Shubham Saboo's `awesome-llm-apps`! Enforce Okta group ACLs inside Postgres BEFORE calling the LLM, and run nightly Canary tests."
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Autopsy Fifteen on the nightly backup that silently failed for 9 months",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Case 14 Permission-Aware RAG Checklist in the guide. Next in Autopsy Fifteen, we open the black box on a nightly database backup job that silently wrote empty zero-byte files for nine months until ransomware hit!"
+        }
+      ]
+    }
+  ]
+}

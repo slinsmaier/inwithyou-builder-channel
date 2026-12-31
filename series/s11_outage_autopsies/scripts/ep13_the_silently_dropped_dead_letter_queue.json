@@ -1,0 +1,261 @@
+{
+  "series_id": "s11",
+  "series_title": "Outage Autopsies: Corporate Software & AI Meltdowns",
+  "ep_num": "13",
+  "slug": "the_silently_dropped_dead_letter_queue",
+  "format": "forensic_autopsy",
+  "phase": "Season 2 · Silent Queue Drops & Reconciliation",
+  "title": "The Unmonitored Dead-Letter Queue That Hid $340,000 in Uninvoiced Orders",
+  "youtube_title": "Outage Autopsies Ep 13: Why Unmonitored Dead-Letter Queues Silently Drop Revenue & How Reconciliation Catches It",
+  "mental_model": "NTSB Black-Box Investigation of a Return-to-Sender Mail Bin Overflowing Behind a Locked Closet",
+  "accent": "ochre",
+  "clara_label": "CLARA · CHIEF INVESTIGATOR",
+  "sam_label": "SAM · INCIDENT ANALYST",
+  "estimated_duration_sec": 300,
+  "corporate_hook": "A team responsibly builds an async background queue with a Dead-Letter Queue (DLQ) for NetSuite invoice syncs. When NetSuite quietly rejects a new Canadian tax code, 412 orders fail three retries and drop cleanly into the DLQ. Because nobody wired a `dlq_depth > 0` alert or daily reconciliation report, $340,000 in shipped orders sits uninvoiced for 19 days until month-end! Clara and Sam open the black box.",
+  "tags": [
+    "dead letter queue monitoring alert postmortem",
+    "silent revenue loss background jobs",
+    "financial reconciliation job stripe erp",
+    "dlq replay dashboard architecture",
+    "outage autopsies non engineers",
+    "async queue observability best practices",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "AUTOPSY · 13",
+    "phase_tag": "OUTAGE AUTOPSIES",
+    "headline": "The $340K Closet Bin",
+    "graphic_kicker": "412 FAILED JOBS · 19 DAYS",
+    "graphic_big": "DLQ > 0",
+    "graphic_sub": "ALERT · REPLAY · RECONCILE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Configuring a Dead-Letter Queue (DLQ) to prevent crashed workers from blocking a queue, but never wiring alerts when messages land in the DLQ, building no replay tool, and skipping daily cross-system reconciliation.",
+    "production_fix": "Alert Ops/Engineering immediately whenever `dlq_depth > 0` (paging if financial/critical), ship a 1-click idempotent DLQ Replay Admin screen showing the exact error payload, and run an automated nightly Reconciliation Job comparing order counts and dollar totals between your app DB, Stripe, and ERP.",
+    "prompt_to_probe_ai": "Harden our async queue and Dead-Letter Queue pipeline: add an alert trigger whenever `dlq_depth > 0` or queue age exceeds 5 minutes, add an idempotent admin replay endpoint with error inspection, and write a nightly SQL reconciliation script verifying zero dollar variance against our ERP.",
+    "arb_infosec_question": "If 20 background ERP sync jobs fail tonight because of a new vendor tax code, within how many minutes does an alert fire, how cleanly can Ops replay them after fixing the mapping, and what daily reconciliation proves zero revenue was dropped?",
+    "agent_rule": "Never treat a Dead-Letter Queue as a silent trash can. Wire immediate alerts on `dlq_depth > 0`, provide an idempotent admin replay UI, and run daily automated count-and-dollar reconciliation across every connected financial system."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box Day 19: Green Uptime Dashboards, $340K Missing",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Green Light, Lost Cash",
+        "stat": "$340,000",
+        "stat_label": "412 Orders Stuck In DLQ For 19 Days",
+        "sub": "UPTIME READ 100.0% GREEN",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp forensic investigator opening Autopsy Thirteen",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Autopsy Thirteen! Today we dissect a sneaky half-finished safeguard! The team got a 100 percent green uptime dashboard, yet quietly hid three hundred forty thousand dollars of unbilled orders for nineteen days."
+        },
+        {
+          "speaker": "Sam",
+          "style": "recounting the month-end finance shock cleanly",
+          "trigger_word": "canadian",
+          "pause_after_ms": 400,
+          "text": "Black-box timeline: the team smartly used an async background queue plus a Dead-Letter Queue to push signed orders into NetSuite! On Day One, Finance launches a new Canadian tax code, and NetSuite starts rejecting every Canadian order with a validation error. Each failed job retries three times, drops neatly into the Dead-Letter Queue, and logs zero HTTP 500s on the customer website!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering the painful Day-19 discovery",
+          "trigger_word": "nineteen",
+          "pause_after_ms": 750,
+          "text": "Customers got their software provisioned immediately! Website uptime stayed 100 percent green! Nobody discovered four hundred twelve uninvoiced orders totaling three hundred forty thousand dollars until Day Nineteen during month-end close!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: A Return-to-Sender Bin Inside a Locked Closet",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Locked Mail Closet",
+        "left_tag": "LIVE QUEUE",
+        "left_text": "US Orders Flow Cleanly",
+        "wall_text": "BLIND",
+        "right_tag": "SILENT DLQ BIN",
+        "right_text": "412 Bills Pile Up Unread",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "unveiling the locked-closet mail bin mental model cleanly",
+          "trigger_word": "closet",
+          "pause_after_ms": 1100,
+          "text": "Picture our mental model: A Return-to-Sender Mail Bin Sitting Behind a Locked Closet Door! <short pause> Putting failed jobs into a Dead-Letter Queue is smart because one broken Canadian invoice cannot clog up ten thousand healthy US orders! An unmonitored Dead-Letter Queue with zero alarms is NOT a safety net. It is simply a quieter trash can!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting the even scarier 14-day cloud retention cliff on SQS queues",
+          "trigger_word": "retention",
+          "pause_after_ms": 400,
+          "text": "And catch the brutal cloud timer hiding inside AWS SQS! Default message retention is often four to fourteen days! By Day Nineteen, the oldest five days of failed Canadian order payloads had ALREADY auto-expired and vanished forever from the queue!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Zero DLQ Alarm and Zero Replay Button",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Half-Built Safety Net",
+        "slip_title": "QUEUE_CONFIG.YAML",
+        "lines": [
+          "dlq: erp_sync_dlq",
+          "alert: NONE # SILENT",
+          "retention: 14d # WIPES"
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing the two missing pieces that turned a tiny config fix into a 3-day fire drill",
+          "trigger_word": "replay",
+          "pause_after_ms": 400,
+          "text": "Even AFTER the team fixed the Canadian tax code inside NetSuite in five minutes, they hit a wall: they had built ZERO Replay button! Engineers had to write frantic one-off terminal scripts at midnight to pull remaining JSON payloads out of the DLQ and re-submit them by hand!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why HTTP uptime monitors NEVER catch async data drift",
+          "trigger_word": "uptime",
+          "pause_after_ms": 750,
+          "text": "Classic uptime pings only prove your web lobby door unlocks. They tell you NOTHING about whether your back-office mailroom actually delivered every invoice!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 3-Part Zero-Drop Async Operations Kit",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Catch Every Dollar",
+        "nodes": [
+          "Alert: DLQ Depth > 0",
+          "Persist Failed Rows In DB",
+          "1-Click Idempotent Replay",
+          "Nightly Dollar Reconcile"
+        ],
+        "highlight_index": 3,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking through all three production pieces cleanly",
+          "trigger_word": "depth",
+          "pause_after_ms": 750,
+          "text": "Turn every Dead-Letter Queue into a real revenue shield with three simple pieces! <short pause> Piece One: wire an automated Slack and PagerDuty alert the instant `dlq_depth > 0` OR oldest job age exceeds five minutes! On Day One at nine oh-five AM, Ops sees Canadian tax code rejected immediately instead of Day Nineteen!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining durable failed-job logging, 1-click replay, and nightly reconciliation",
+          "trigger_word": "piece",
+          "pause_after_ms": 400,
+          "text": "Piece Two: mirror dead-lettered jobs into a durable Postgres `failed_jobs` table (never relying solely on a 14-day expiring SQS queue!) with a clean admin button that safely replays fixed jobs using the original `Idempotency-Key`! Piece Three: run a twenty-line Nightly Reconciliation Script comparing total signed orders in your app DB against total posted invoices in NetSuite! Any one-dollar gap fires a morning Finance alert!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Why Cross-System Reconciliation Is Finance's Superpower",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Nightly Recon Check",
+        "rungs": [
+          "Count Signed App Orders",
+          "Count Posted ERP Invoices",
+          "Compare Exact Cent Totals",
+          "Slack Alert If Delta != $0"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing why nightly reconciliation catches bugs even DLQs miss",
+          "trigger_word": "bank",
+          "pause_after_ms": 400,
+          "text": "Think about how every real bank operates! Banks do not just hope every transfer job succeeded. Every night at midnight they reconcile Ledger A against Ledger B to the exact penny! That single nightly check catches broken webhooks, silent DLQ drops, and partial vendor outages within twenty-four hours!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding a quick poison-pill drill for staging",
+          "trigger_word": "poison",
+          "pause_after_ms": 750,
+          "text": "Before launching any ERP sync, inject ONE fake poison-pill order in staging! Verify the `dlq_depth > 0` alarm pings Slack in two minutes, fix the mapping, and click Replay to watch it clear."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Silent Trash Can vs. Monitored Replay & Reconciliation",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Closet vs. Control Room",
+        "bad_tag": "SILENT DLQ",
+        "bad_text": "19-Day Blind Spot",
+        "bad_meta": "$340K UNINVOICED",
+        "good_tag": "ALERT + RECON",
+        "good_text": "5-Min Ping + Replay",
+        "good_meta": "$0.00 VARIANCE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "giving Ops and Finance leaders one simple launch-gate question",
+          "trigger_word": "question",
+          "pause_after_ms": 400,
+          "text": "Before signing off any background integration, ask Engineering one killer question: if twenty syncs fail tonight, where does the alarm ring, and how do we replay them tomorrow morning?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering the punchy closing truth",
+          "trigger_word": "dead",
+          "pause_after_ms": 750,
+          "text": "A Dead-Letter Queue only saves revenue when someone gets woken up the minute the first envelope drops inside."
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Alert on DLQ Depth, Persist & Replay, Reconcile Nightly",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Case 13 Closed",
+        "stamp": "ZERO DROPS",
+        "sub": "DLQ ALERT · 1-CLICK REPLAY · NIGHTLY RECON",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Autopsy Thirteen crisply",
+          "trigger_word": "alarm",
+          "pause_after_ms": 400,
+          "text": "Wire an immediate alarm on `dlq_depth > 0`, persist failed payloads durably in Postgres with 1-click idempotent replay, and run a nightly count-and-cent reconciliation check!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Autopsy Fourteen on the company wiki RAG bot that leaked confidential layoff and executive comp docs",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Case 13 DLQ & Reconciliation Checklist in the guide. Next in Autopsy Fourteen, we open the black box on an internal AI Wiki Copilot that happily summarized confidential layoff plans and executive salaries for a curious junior analyst!"
+        }
+      ]
+    }
+  ]
+}

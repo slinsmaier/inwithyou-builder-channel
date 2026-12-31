@@ -1,0 +1,261 @@
+{
+  "series_id": "s11",
+  "series_title": "Outage Autopsies: Corporate Software & AI Meltdowns",
+  "ep_num": "16",
+  "slug": "the_15_minute_forensic_premortem_capstone",
+  "format": "forensic_autopsy",
+  "phase": "Season 2 · Series 11 Finale Capstone",
+  "title": "Outage Autopsies Capstone: The 15-Minute Pre-Mortem Ritual Before Launch",
+  "youtube_title": "Outage Autopsies Ep 16 (Finale): The 15-Minute Pre-Mortem Checklist Stopping 15 Corporate Disasters",
+  "mental_model": "NTSB Pre-Flight Walkaround Checklist Before Takeoff",
+  "accent": "moss",
+  "clara_label": "CLARA · CHIEF INVESTIGATOR",
+  "sam_label": "SAM · INCIDENT ANALYST",
+  "estimated_duration_sec": 310,
+  "corporate_hook": "After investigating 15 real-world corporate meltdowns (payroll locks, 40x webhooks, CDN leaks, $180K bot promises, $48K agent loops, cascade wipes, midnight cert blackouts, N+1 storms, cache stampedes, PDF prompt injections, tenant leaks, DST billing bugs, silent DLQs, HR RAG leaks, and 0-byte backups), how do you prevent all 15 in 15 minutes before launch? Clara and Sam turn every black-box lesson into a 5-Station Pre-Flight Walkaround any PM or Ops lead can run.",
+  "tags": [
+    "software launch premortem checklist",
+    "pre flight production readiness review",
+    "preventing corporate software outages",
+    "ai launch safety checklist enterprise",
+    "outage autopsies finale inwithyou",
+    "non technical builders production ops",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "AUTOPSY · 16",
+    "phase_tag": "SERIES 11 FINALE",
+    "headline": "15-Min Pre-Mortem",
+    "graphic_kicker": "15 CRASHES · 1 WALKAROUND",
+    "graphic_big": "PRE-FLIGHT",
+    "graphic_sub": "CATCH BUGS BEFORE TAKEOFF"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Celebrating an app when the happy path works in staging and skipping a structured Pre-Mortem imagining how locks, retries, caches, tenants, AI loops, and backups could fail on Monday morning.",
+    "production_fix": "Run a 15-minute Pre-Flight Pre-Mortem 5 days before launch across 5 fast stations (3 min each): (1) Data & Migrations (locks, cascades, UTC/BIGINT, PITR), (2) Traffic & Async (N+1, CDN no-store, stampedes, webhooks/DLQ), (3) Identity & Multi-Tenancy (`FORCE RLS`, cert expiry), (4) AI Safety & FinOps (typed refusals, YAML caps, quarantine parser, pre-LLM ACLs), and (5) Rollback & Recovery (60s undo switch + tested restore).",
+    "prompt_to_probe_ai": "Run a 15-Minute Forensic Pre-Mortem across all 15 failure modes from Outage Autopsies against our codebase and deployment config (DB locks, webhook replays, CDN headers, AI refusals/caps/injection/ACLs, cascades, cert expiry, N+1, stampedes, FORCE RLS, UTC/cents, DLQ recon, backup drills). Return a crisp Pass/Fix table.",
+    "arb_infosec_question": "If this launch causes a Sev-1 outage next Tuesday morning, which of the 15 classic failure modes is most likely to hit us, and what concrete code or CI check closes it before takeoff?",
+    "agent_rule": "Run the 15-Minute 5-Station Forensic Pre-Mortem five days before every major corporate launch, turning all 15 Outage Autopsy failure modes into verified CI checks and a tested 60-second rollback before real traffic arrives."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Fifteen Black Boxes Opened; One Shared Root Pattern",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "15 Crashes, 1 Pattern",
+        "stat": "15 Minutes",
+        "stat_label": "To Catch 95% Of Launch Disasters",
+        "sub": "PRE-MORTEM BEATS POSTMORTEM",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp chief investigator opening the Series 11 Capstone",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Sixteen, our official Finale Capstone of Series Eleven, Outage Autopsies! Across fifteen black-box investigations, we watched payroll freeze, webhooks bill forty X, bots invent refund guarantees, and backups turn into zero-byte ghosts!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "calling out the shocking single pattern connecting all fifteen disasters",
+          "trigger_word": "happy",
+          "pause_after_ms": 400,
+          "text": "Pause and notice ONE astonishing thread uniting all fifteen meltdowns! Every single one of those apps worked FLAWLESSLY on the happy path on a developer laptop! Zero syntax errors, green staging screens, smiling demo stakeholders! Every crash happened ONLY when real production physics hit an unguarded shortcut!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling the NTSB Pre-Flight Walkaround mental model crisply",
+          "trigger_word": "walkaround",
+          "pause_after_ms": 750,
+          "text": "Use our capstone mental model: The Pilot's Fifteen-Minute Pre-Flight Walkaround! <short pause> Aviation became the safest industry on Earth NOT by hiring superhuman pilots with perfect memories. It turned every painful historical crash into a fast, calm, repeatable pre-flight checklist you walk BEFORE the wheels ever leave the runway!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Station 1 & 2 (Minutes 0–6): Data Vault & Traffic Pipes",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Stations 1 & 2",
+        "nodes": [
+          "2s Lock + RESTRICT",
+          "UTC + Cents",
+          "LIMIT 50 + JOIN",
+          "202 + DLQ Alert"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking through Station One (Minutes 0 to 3: Data Vault)",
+          "trigger_word": "station",
+          "pause_after_ms": 1100,
+          "text": "Five days before any major launch, gather PM, Ops, and Engineering for ONE calm fifteen-minute Pre-Mortem! <short pause> Station One (Minutes zero to three) checks the Data Vault: do migrations set a two-second `lock_timeout` and `CONCURRENTLY` indexes? Are financial foreign keys `ON DELETE RESTRICT` with `archived_at` soft deletes? Is time strictly UTC and money strictly `BIGINT` cents?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "walking through Station Two (Minutes 3 to 6: Traffic, Cache & Async Pipes)",
+          "trigger_word": "pipes",
+          "pause_after_ms": 400,
+          "text": "Station Two (Minutes three to six) inspects the Traffic and Async Pipes! Are list screens paginated with eager `JOIN`s and PgBouncer pooling? Do hot Redis keys carry TTL jitter and Single-Flight locks? Do webhooks verify HMAC, deduplicate `event_id`, return `202`, and ring a Slack bell if `dlq_depth > 0` plus nightly dollar reconciliation?"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Station 3 & 4 (Minutes 6–12): Identity Walls & AI Policy Gates",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Stations 3 & 4",
+        "left_tag": "IDENTITY WALLS",
+        "left_text": "No-Store · FORCE RLS · Certs",
+        "wall_text": "VERIFY",
+        "right_tag": "AI POLICY GATES",
+        "right_text": "Cite · Cap · Quarantine · ACL",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking through Station Three (Minutes 6 to 9: Identity & Security)",
+          "trigger_word": "identity",
+          "pause_after_ms": 750,
+          "text": "Station Three (Minutes six to nine) checks Identity and Security Walls! Does every authenticated route emit `Cache-Control: private, no-store`? Does Postgres enforce `FORCE RLS` under a `NOBYPASSRLS` role with a CI bare-`SELECT` test? And is every TLS cert and OAuth secret registered in our Secrets Vault with 30-14-7 alerts?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "walking through Station Four (Minutes 9 to 12: AI Agents & RAG)",
+          "trigger_word": "agents",
+          "pause_after_ms": 400,
+          "text": "Station Four (Minutes nine to twelve) stress-tests every LLM and Agent! Does policy RAG enforce verbatim citations, post-checked numbers, and honest fail-closed refusals? Do agents run behind `max_steps`, 2-error circuit breakers, and hard dollar caps? Are untrusted PDFs parsed with ZERO tools behind YAML allowlists? And does wiki RAG filter Okta ACLs BEFORE chunks reach the LLM?"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Station 5 (Minutes 12–15): Rollback Switch & Verified Recovery",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Station 5: Eject Seat",
+        "rungs": [
+          "Feature Flag (<60s)",
+          "Tested Deploy Rollback",
+          "WORM Off-Account Vault",
+          "Named IC & Comms"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking through Station Five (Minutes 12 to 15: Eject Seat & Recovery)",
+          "trigger_word": "eject",
+          "pause_after_ms": 750,
+          "text": "Station Five (Minutes twelve to fifteen) tests your Eject Seat! If something still goes sideways on Tuesday morning, can we flip off the new feature flag or roll back inside sixty seconds? When did our automated weekly backup restore last prove exact RTO on a real server? And who are our named Incident Commander and Comms Lead?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing why asking 'assume this crashed Tuesday; why?' unlocks silent honesty",
+          "trigger_word": "notice",
+          "pause_after_ms": 400,
+          "text": "Notice the psychological magic of a Pre-Mortem! Instead of asking 'is everyone confident?' (which makes shy engineers nod yes), you say: 'Fast-forward to next Tuesday: our launch just caused a Sev-1! Take two minutes and name the exact weak link that broke!' Hidden risks pour straight onto the table immediately!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Automate the Walkaround With Our Series 11 AGENTS.md Pack",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Drop Into Your Repo",
+        "slip_title": "S11_AGENTS.MD",
+        "lines": [
+          "# 16 Forensic Anti-Outage Rules",
+          "# AI probes BEFORE writing code!",
+          "# CI verifies BEFORE merging!"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "pointing out that builders do not have to run all 16 checks manually from memory",
+          "trigger_word": "better",
+          "pause_after_ms": 400,
+          "text": "Better yet, you do not have to hold all fifteen black boxes in your head! Drop our Series Eleven `AGENTS. md` Guardrail Pack directly into your repository! Your coding assistant automatically audits migrations, webhooks, CDN headers, RLS policies, and agent budgets BEFORE opening a pull request!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "celebrating the massive leap from reactive firefighting to calm engineering culture",
+          "trigger_word": "boring",
+          "pause_after_ms": 750,
+          "text": "The highest compliment in corporate software is a boring launch Tuesday where nothing pages, nothing leaks, and customers quietly love the product."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Heroic 3 AM Firefighting vs. 15-Minute Pre-Flight Calm",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Firefight vs. Walkaround",
+        "bad_tag": "SKIP CHECK",
+        "bad_text": "3 AM Panic",
+        "bad_meta": "LOST CASH",
+        "good_tag": "PRE-MORTEM",
+        "good_text": "5 Stations + Rules",
+        "good_meta": "SAFE LAUNCH",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "celebrating all 16 Outage Autopsies finished cleanly",
+          "trigger_word": "sixteen",
+          "pause_after_ms": 400,
+          "text": "Sixteen forensic Outage Autopsies complete! Every single case gives you a memorable mental model, the exact culprit line, and the permanent CI guardrail!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Series Twelve (Build It Right Season 2: Agentic & Vertical AI Apps)",
+          "trigger_word": "twelve",
+          "pause_after_ms": 750,
+          "text": "And Season Two keeps rolling right away with Series Twelve: Build It Right Season Two, sixteen end-to-end vertical AI and agentic corporate blueprints built safe from Day One!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Series 11 Closed: Walk All Five Stations Before Every Takeoff",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Series 11 Complete",
+        "stamp": "CLEARED FOR TAKEOFF",
+        "sub": "15 AUTOPSIES · 5 STATIONS · 15-MIN RITUAL",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "delivering a crisp, energizing Series 11 sign-off",
+          "trigger_word": "five",
+          "pause_after_ms": 400,
+          "text": "Run the 15-Minute Five-Station Pre-Mortem five days before every launch, drop our 16-rule Series Eleven `AGENTS. md` pack into your repo, and turn painful outages into boring, predictable launches!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "warm sign-off into Series 12",
+          "trigger_word": "cleared",
+          "pause_after_ms": 750,
+          "text": "You are officially cleared for takeoff! Grab the printable 1-Page Pre-Flight Walkaround in the Episode Sixteen guide, and we will see you next in Series Twelve!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "series_id": "s11",
+  "series_title": "Outage Autopsies: Corporate Software & AI Meltdowns",
+  "ep_num": "15",
+  "slug": "the_untested_backup_that_failed_on_ransomware",
+  "format": "forensic_autopsy",
+  "phase": "Season 2 · Backups, Immutability & Restore Drills",
+  "title": "The Nightly Backup That Failed Silently for 9 Months Until Ransomware Hit",
+  "youtube_title": "Outage Autopsies Ep 15: Untested Zero-Byte Backups, Immutable Vaults & Automated Weekly Restore Drills",
+  "mental_model": "NTSB Black-Box Investigation of Fire Extinguishers Never Inspected Until the Kitchen Catches Fire",
+  "accent": "clay",
+  "clara_label": "CLARA · CHIEF INVESTIGATOR",
+  "sam_label": "SAM · INCIDENT ANALYST",
+  "estimated_duration_sec": 300,
+  "corporate_hook": "A mid-market company pays for automated nightly database backups and proudly checks 'Backups Enabled' on its SOC2 questionnaire. Nine months later, a compromised cloud admin key encrypts production and deletes accessible snapshots. When responders pull the backup bucket, every nightly dump since April is a 0-byte empty file because a Postgres version upgrade broke `pg_dump` silently! Clara and Sam decode the 3-2-1 immutable backup standard and automated restore drills.",
+  "tags": [
+    "untested database backup failure postmortem",
+    "immutable off account backups ransomware",
+    "pitr restore drill rpo rto explained",
+    "pg_dump silent failure zero byte backup",
+    "outage autopsies non engineers",
+    "disaster recovery architecture enterprise",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "AUTOPSY · 15",
+    "phase_tag": "OUTAGE AUTOPSIES",
+    "headline": "Zero-Byte Backups",
+    "graphic_kicker": "9 MONTHS EMPTY · 0 DRILLS",
+    "graphic_big": "0 BYTES",
+    "graphic_sub": "TEST RESTORES OR IT FAILED"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Assuming 'automated backups enabled' in a cloud dashboard means you can actually recover your business, while storing snapshots in the same admin account and never running a live restore test.",
+    "production_fix": "Use managed Point-in-Time Recovery (PITR) plus cross-account, Object-Lock immutable (WORM) backups that even a compromised production root key cannot delete, monitor backup size & exit status daily, and run an automated weekly restore-and-query drill proving real RPO and RTO.",
+    "prompt_to_probe_ai": "Design our Disaster Recovery and Backup Verification plan: configure managed Postgres PITR (35 days), replicate immutable Object-Lock snapshots to an isolated security AWS/GCP account, define exact RPO/RTO targets, and write an automated weekly staging restore script verifying row counts and checksums.",
+    "arb_infosec_question": "When did our team last restore a real production backup into a clean test server, how many minutes did it take (RTO), and can a compromised production admin key delete our backups?",
+    "agent_rule": "Treat every untested backup as a nonexistent backup. Use managed PITR plus immutable cross-account WORM snapshots that production admins cannot delete, and run automated weekly restore-and-query smoke drills measuring exact RPO and RTO."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box 06:30 AM: Production Is Gone and Backups Are 0 Bytes",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Empty Fire Extinguisher",
+        "stat": "0 Bytes",
+        "stat_label": "Every Nightly Dump Since April",
+        "sub": "9 MONTHS OF SILENT FAILURE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp forensic investigator opening Autopsy Fifteen",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Autopsy Fifteen! Today we open the black box on an existential nightmare that hits far more real companies than anyone admits publicly: the Silent Zero-Byte Backup!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "setting the chilling ransomware and corrupt-backup discovery vividly",
+          "trigger_word": "april",
+          "pause_after_ms": 400,
+          "text": "Black-box timestamp: six thirty AM on a Wednesday! A leaked cloud admin credential lets an attacker wipe the production database AND delete all standard cloud snapshots inside the same AWS account! Responders stay calm because they built a nightly backup script dumping into S3! They open the S3 bucket and their stomachs drop: every single nightly file since April is ZERO BYTES empty!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "revealing the tiny silent bug that broke backups nine months earlier",
+          "trigger_word": "nine",
+          "pause_after_ms": 750,
+          "text": "Nine months earlier, an engineer upgraded Postgres from version 14 to version 16! The old `pg_dump` script threw a version-mismatch error to stderr, piped empty stdout into gzip, uploaded a zero-byte file cleanly, and exited without paging a single human!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: Uninspected Fire Extinguishers in a Kitchen Fire",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Backup vs. Restore",
+        "left_tag": "CHECKBOX ONLY",
+        "left_text": "Cron Says 'Ran OK'",
+        "wall_text": "ILLUSION",
+        "right_tag": "REAL RECOVERY",
+        "right_text": "Verified Live Restore Drill",
+        "accent": "clay"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "unveiling the fire extinguisher mental model crisply",
+          "trigger_word": "picture",
+          "pause_after_ms": 1100,
+          "text": "Picture our mental model: Hanging Fire Extinguishers on the Wall and Never Checking the Pressure Gauge Until the Kitchen Catches Fire! <short pause> In enterprise operations, there is ONE iron law every SRE repeats: you do NOT care about backups; you ONLY care about RESTORES! An untested backup is Schrödinger's box, and during a real crisis it is empty half the time!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining the second lethal flaw: storing backups inside the same blast radius",
+          "trigger_word": "notice",
+          "pause_after_ms": 400,
+          "text": "Notice the second fatal mistake in that black box too! Storing your database snapshots inside the EXACT same AWS or GCP account as production means one stolen admin token wipes BOTH live data AND every backup in thirty seconds!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Broken Cron Pipe + Shared Admin Keys",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Silent Empty Dump",
+        "slip_title": "BAD_BACKUP.SH",
+        "lines": [
+          "pg_dump | gzip > b.gz",
+          "# No pipefail = 0 bytes!",
+          "# Prod key can DELETE!"
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "decoding RPO and RTO in ten seconds of plain business English",
+          "trigger_word": "rto",
+          "pause_after_ms": 400,
+          "text": "Every executive and PM should know two simple recovery numbers before any Tier-2 app launches! RPO, Recovery Point Objective, asks: how many minutes of data can we afford to lose? RTO, Recovery Time Objective, asks: how many minutes until the company is back online? Without drills, nobody knows either number until disaster strikes!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting why ransomware targets backup consoles first",
+          "trigger_word": "ransomware",
+          "pause_after_ms": 750,
+          "text": "Modern ransomware crews spend their first five minutes searching for backup vaults to encrypt or delete them BEFORE touching production! That is why immutability is non-negotiable."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 4-Pillar Immutable Recovery Architecture",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Unbreakable Recovery",
+        "nodes": [
+          "Managed 35-Day PITR",
+          "Cross-Account Vault",
+          "WORM Object Lock",
+          "Weekly Auto-Restore"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "laying out all four indestructible recovery pillars cleanly",
+          "trigger_word": "worm",
+          "pause_after_ms": 750,
+          "text": "Build an unbreakable recovery vault with four pillars! <short pause> Pillar One: turn on managed cloud Point-in-Time Recovery for thirty-five days so you can rewind accidental deletes down to any exact second! Pillar Two: replicate daily encrypted snapshots into a SEPARATE isolated Security Backup Account that production engineers and CI runners hold ZERO delete keys for! Pillar Three: enable WORM Object Lock (Write Once, Read Many) so not even a compromised root admin can delete snapshots before retention expires!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "delivering Pillar Four: the automated weekly restore-and-query drill",
+          "trigger_word": "sunday",
+          "pause_after_ms": 400,
+          "text": "And Pillar Four is the crown jewel: an automated Sunday Night Restore Drill! Every Sunday at two AM, a bot spins up a clean staging Postgres box and restores Saturday's snapshot! It checks row counts, logs exact restore duration, destroys the test box, and posts 'Verified RTO: 11 min' in Ops Slack."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "What Gets Measured Every Quarter by Auditors and Boards",
+      "visual": {
+        "layout": "ladder",
+        "headline": "DR Audit Evidence",
+        "rungs": [
+          "Last Verified Restore Date",
+          "Measured RTO vs. Target SLA",
+          "Verified Off-Account WORM Lock",
+          "Row-Count Integrity Proof"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing how automated Sunday drills make SOC2 and cyber-insurance renewals effortless",
+          "trigger_word": "insurance",
+          "pause_after_ms": 400,
+          "text": "Think how fast cyber-insurance and SOC2 audits fly when you hand them fifty-two consecutive Sunday logs proving exact restore times, off-account WORM immutability, and verified row counts!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding one critical detail: back up encryption keys and infrastructure-as-code too",
+          "trigger_word": "remember",
+          "pause_after_ms": 750,
+          "text": "Remember: a database dump is useless without your app code, schema migrations, and KMS encryption keys! Keep infrastructure definitions in Git and document the step-by-step restore runbook where on-call can read it even if company Slack is down."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Checkbox Cron Script vs. Immutable Verified Restores",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Hope vs. Verified",
+        "bad_tag": "UNTESTED CRON",
+        "bad_text": "0-Byte Same Account",
+        "bad_meta": "TOTAL DATA LOSS",
+        "good_tag": "WORM + DRILL",
+        "good_text": "Off-Account Weekly Test",
+        "good_meta": "11-MIN RTO PROVEN",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "giving executives the single question that exposes empty backups immediately",
+          "trigger_word": "exact",
+          "pause_after_ms": 400,
+          "text": "Ask one calm question in your next quarterly review! On what exact date did we last restore a live production backup into a clean box, and how many minutes did it take?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "delivering the unmistakable closing truth",
+          "trigger_word": "check",
+          "pause_after_ms": 750,
+          "text": "Check the fire extinguisher gauge every Sunday while the kitchen is cool, never when flames hit the ceiling."
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Enable PITR, Lock Off-Account WORM, Test Weekly",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Case 15 Closed",
+        "stamp": "RESTORE PROVEN",
+        "sub": "35D PITR · WORM VAULT · WEEKLY DRILL",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Autopsy Fifteen crisply",
+          "trigger_word": "immutable",
+          "pause_after_ms": 400,
+          "text": "Enable 35-day managed PITR, ship immutable WORM snapshots to an isolated security account, and automate a weekly restore-and-query drill proving real RPO and RTO!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "building momentum for the Episode Sixteen Outage Autopsies Capstone",
+          "trigger_word": "capstone",
+          "pause_after_ms": 750,
+          "text": "Grab our Case 15 Disaster Recovery Checklist in the guide. Next is Episode Sixteen, our Outage Autopsies Capstone: turning all fifteen black-box crashes into ONE fifteen-minute Pre-Mortem Ritual you can run before every major launch!"
+        }
+      ]
+    }
+  ]
+}

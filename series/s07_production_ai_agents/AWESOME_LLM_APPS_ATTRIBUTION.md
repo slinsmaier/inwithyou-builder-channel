@@ -1,6 +1,6 @@
 # Open-Source Attribution & Architecture Playbook Index
 
-> **Primary Open-Source Credit:** All 11 agent archetypes, canonical subproject implementations, framework selection benchmarks, 12 universal production invariants, and 5-layer verification standards featured across **Series 07 (`Ep 01–22`)**, **Build It Right (`S08 Ep 06, 14–16`)**, **The ARB Room (`S09 Ep 07, 12–13`)**, **Decode Engineering (`S10 Ep 06`)**, and **Outage Autopsies (`S11 Ep 04–05`)** are distilled from **[`Shubhamsaboo/awesome-llm-apps`](https://github.com/Shubhamsaboo/awesome-llm-apps)** (~155+ open-source implementations) created and maintained by **Shubham Saboo**.
+> **Primary Open-Source Credit:** All 11 agent archetypes, canonical subproject implementations, framework selection benchmarks, 12 universal production invariants, and 5-layer verification standards featured across **Series 07 (`Ep 01–22`)**, **Build It Right (`S08 Ep 06, 14–16`)**, **The ARB Room (`S09 Ep 07, 12–13`)**, **Decode Engineering (`S10 Ep 06`)**, and **Outage Autopsies (`S11 Ep 04–05, 10, 14`)** are distilled from **[`Shubhamsaboo/awesome-llm-apps`](https://github.com/Shubhamsaboo/awesome-llm-apps)** (~155+ open-source implementations) created and maintained by **Shubham Saboo**.
 
 ---
 
@@ -31,6 +31,8 @@
 | **[S10 Ep 06](../s10_decode_engineering/docs/ep06_picking_ai_agent_frameworks_without_hype.md)** | Executive Briefing: Picking Agent Frameworks | [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) (155+ real apps benchmarked across Google ADK, OpenAI Agents SDK, PydanticAI, Agno, LangGraph, CopilotKit+AG-UI & Zero-Framework stdlib) |
 | **[S11 Ep 04](../s11_outage_autopsies/docs/ep04_the_hallucinated_refund_policy_bot.md)** | Autopsy 04: $180K Hallucinated Refund Bot | [agentic_typed_rag_pydanticai](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai), [financial_claim_verifier](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier) |
 | **[S11 Ep 05](../s11_outage_autopsies/docs/ep05_the_runaway_agent_loop_that_burned_48k.md)** | Autopsy 05: $48K Runaway Multi-Agent Loop | [ai_agent_governance](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance), [openai_remote_mcp_bridge](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/openai_remote_mcp_bridge) |
+| **[S11 Ep 10](../s11_outage_autopsies/docs/ep10_the_prompt_injection_inside_a_vendor_pdf.md)** | Autopsy 10: Indirect PDF Prompt Injection | [ai_agent_governance](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance), [multi_mcp_agent_router](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/multi_mcp_agent_router) |
+| **[S11 Ep 14](../s11_outage_autopsies/docs/ep14_the_overprivileged_rag_bot_hr_leak.md)** | Autopsy 14: Overprivileged Wiki RAG HR Leak | [rag_database_routing](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/rag_database_routing), [agentic_typed_rag_pydanticai](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai) |
 
 ---
 
