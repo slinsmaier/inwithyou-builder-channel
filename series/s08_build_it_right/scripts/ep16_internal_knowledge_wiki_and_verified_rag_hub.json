@@ -1,0 +1,266 @@
+{
+  "series_id": "s08",
+  "series_title": "Build It Right: Corporate App Blueprints",
+  "ep_num": "16",
+  "slug": "internal_knowledge_wiki_and_verified_rag_hub",
+  "format": "blueprint",
+  "phase": "Season 1 · Production AI & Operations Blueprints",
+  "title": "Blueprint 16: Enterprise Knowledge Wiki & Permission-Aware Verified RAG Hub (Capstone)",
+  "youtube_title": "Build It Right Ep 16: Enterprise Knowledge Wiki & Verified RAG Hub Blueprint (Season 1 Capstone)",
+  "mental_model": "The National Library With Badge-Locked Wings & Verified Footnote Clerks",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · PRINCIPAL CORPORATE BUILDER",
+  "estimated_duration_sec": 311,
+  "corporate_hook": "In our Season 1 Finale, Clara and Sam unite every database, security, integration, cloud-ops, and agentic AI pattern across all 16 blueprints to architect a company-wide Enterprise Knowledge Wiki & Verified RAG Hub: Okta ACL-synchronized Postgres + pgvector hybrid search, native cross-modal PDF/diagram indexing, Pydantic verbatim chunk_id citations & honest refusal, document freshness/owner badges, 50-case Golden Eval CI, and a 1-page Production Runbook.",
+  "tags": [
+    "enterprise knowledge wiki RAG blueprint",
+    "permission aware RAG ACL Okta pgvector",
+    "hybrid BM25 vector search rerank",
+    "typed citation refusal PydanticAI",
+    "awesome llm apps Shubham Saboo",
+    "corporate app blueprint finale",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "agentic_typed_rag_pydanticai",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai",
+        "note": "Typed Pydantic @model_validator enforcing verbatim chunk_id quotes and deterministic refusal"
+      },
+      {
+        "name": "local_hybrid_search_rag",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag",
+        "note": "BM25 keyword + dense vector hybrid retrieval with reranking"
+      },
+      {
+        "name": "multimodal_agentic_rag",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/multimodal_agentic_rag",
+        "note": "Native cross-modal PDF/diagram retrieval with clean evidence trays separated from prose"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "BUILD · 16",
+    "phase_tag": "SEASON 1 FINALE",
+    "headline": "Verified Wiki Blueprint",
+    "graphic_kicker": "16-BLUEPRINT CAPSTONE",
+    "graphic_big": "ACL + CITE",
+    "graphic_sub": "PGVECTOR · REFUSE · FRESH"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders index Confluence, Notion, and Google Drive into one flat global vector store ignoring per-document permissions, letting stale 2022 policies outrank 2026 rules, returning uncited guesses, and skipping Golden Evals.",
+    "production_fix": "Architect a single-Postgres (+ pgvector) Knowledge Hub enforcing live Okta group ACLs via Postgres FORCE RLS BEFORE vector similarity ranking runs, combining BM25 + dense + native cross-modal embeddings, requiring typed verbatim chunk_id citations or fail-closed refusal, surfacing explicit doc owner & 90-day staleness badges, and gating every prompt/index edit on 50 Golden Evals.",
+    "prompt_to_probe_ai": "Scaffold our Enterprise Knowledge Wiki & Verified RAG Hub cleanly: single Postgres + pgvector schema (wiki_docs, doc_chunks, acl_groups, doc_owners, refusal_logs) with FORCE RLS matching live Okta group claims BEFORE retrieval scoring, BM25 + dense hybrid search + reranker, native multimodal PDF page support, Pydantic verbatim chunk_id & min_relevance refusal validator, 90-day doc staleness badges, Enterprise ZDR + prompt caching, and a 50-case Golden Eval CI suite.",
+    "arb_infosec_question": "When an employee is removed from the Finance Okta group at 10:00 AM, prove they cannot retrieve a single chunk from Finance wiki pages at 10:02 AM, and prove outdated 2023 policies cannot silently override 2026 rules.",
+    "agent_rule": "Build enterprise knowledge RAG strictly on permission-first retrieval (Postgres FORCE RLS filtering Okta ACLs before vector ranking), hybrid + cross-modal search, typed verbatim citation refusal, mandatory doc owner & freshness governance, Enterprise ZDR, and 50-case Golden Eval CI."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Season 1 Finale: One Company Brain That Never Leaks Or Lies",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 16 Finale",
+        "stat": "16 / 16",
+        "stat_label": "Complete Enterprise App Blueprints",
+        "sub": "ACL · HYBRID · VERIFIED",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, proud host launching our Season One Finale of Build It Right",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Sixteen, our Season One Grand Finale of Build It Right! Across fifteen blueprints, we engineered Finance portals, Tier-3 HR safes, SOC2 WORM vaults, offline field apps, and zero-token cron agents. Today we unite EVERY single layer into the flagship internal app every company dreams of: an Enterprise Knowledge Wiki and Permission-Aware Verified RAG Hub!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "describing the classic broken company wiki every employee knows too well",
+          "trigger_word": "right",
+          "pause_after_ms": 400,
+          "text": "Right now our company knowledge sits scattered across Confluence, Notion, Google Drive, and Slack! Half the wiki pages are stale 2022 graveyards. Our first naive AI search bot accidentally surfaced a private Finance board memo to a new engineering hire! Leadership wants ONE trusted Knowledge Hub that respects every permission, flags stale docs, and cites verbatim truth!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling our grand Finale physical mental model sharply",
+          "trigger_word": "library",
+          "pause_after_ms": 750,
+          "text": "Picture our Finale mental model: The National Library With Badge-Locked Wings, Stamped Edition Dates, And Verbatim Footnote Clerks! <short pause> Your Okta badge physically unlocks ONLY your authorized wings BEFORE the clerk even walks the shelves. Every answer points straight to the stamped current edition, or calmly says 'not in our library! '"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Single Postgres + pgvector & Pre-Retrieval FORCE RLS ACLs",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Permission First",
+        "left_tag": "OKTA GROUPS",
+        "left_text": "Verified Live Per Request",
+        "wall_text": "FORCE RLS",
+        "right_tag": "PGVECTOR",
+        "right_text": "Search Allowed Chunks Only",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "establishing single-Postgres + pgvector and permission-first retrieval cleanly",
+          "trigger_word": "before",
+          "pause_after_ms": 1100,
+          "text": "Skip spinning up three exotic vector databases on Day One! <short pause> One managed Postgres database running pgvector PLUS full-text search handles millions of corporate chunks cleanly inside ONE ACID perimeter! Here is the non-negotiable security law. Sync document Access Control Lists from Drive, Notion, and Okta groups into Postgres, and enforce ENABLE plus FORCE ROW LEVEL SECURITY BEFORE vector similarity runs! If an employee leaves the Finance Okta group at 10:00 AM, Finance chunks physically vanish from their search at 10:02 AM!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "catching the subtle post-filtering trap many builders miss",
+          "trigger_word": "pre",
+          "pause_after_ms": 400,
+          "text": "Remember why pre-filtering inside Postgres beats filtering AFTER retrieval! Post-filtering wastes top-ten vector slots on secret docs you throw away, leaving employees with empty results. AND one bug in app code leaks secret snippets straight into the LLM prompt!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "keeping incremental document re-indexing fast and cheap via content hashing",
+          "trigger_word": "sha",
+          "pause_after_ms": 400,
+          "text": "Store a SHA-256 content hash on every ingested wiki page! Nightly sync workers re-chunk and re-embed ONLY pages whose hash actually changed, keeping embedding bills tiny and updates live inside five minutes."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Hybrid BM25 + Cross-Modal Search & Typed Verbatim Refusal",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Verified RAG Stack",
+        "nodes": [
+          "RLS Filter",
+          "BM25 + Cross-Modal",
+          "Rerank Top 6",
+          "Cite Or Refuse"
+        ],
+        "highlight_index": 3,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "crediting Shubham Saboo's RAG ladder patterns cleanly",
+          "trigger_word": "climb",
+          "pause_after_ms": 400,
+          "text": "Now climb cleanly up the RAG ladder from Shubham Saboo's Awesome LLM Apps repo! Combine BM25 exact keyword matching (so exact policy codes like 'POL-409' never disappear) with dense vectors. Native cross-modal embeddings for architectural diagrams and PDF charts. Then rerank strictly to the top six authorized chunks!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "locking down typed verbatim citations and clean UI evidence trays",
+          "trigger_word": "validator",
+          "pause_after_ms": 750,
+          "text": "Wrap generation inside a Pydantic model validator straight from Typed RAG PydanticAI. If top relevance scores below minimum threshold, fail closed immediately to 'No verified current company policy found: click here to notify Wiki Owners! ' Whenever answered equals true, require verified chunk_id verbatim quotes rendered cleanly in a side evidence tray beside readable prose!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: Killing The Wiki Graveyard (Doc Owners & 90-Day Freshness)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Kill Stale Docs",
+        "slip_title": "WIKI_DOCS RULES",
+        "lines": [
+          "owner_id NOT NULL",
+          "age > 90d -> Stale",
+          "superseded -> hide RAG"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "solving the #1 reason every corporate wiki fails six months after launch",
+          "trigger_word": "perfect",
+          "pause_after_ms": 400,
+          "text": "Even perfect AI search returns garbage if your wiki is full of conflicting 2022 and 2026 travel policies! How do we keep the library spotless automatically?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "enforcing human ownership, 90-day verification nudges, and hard superseding links",
+          "trigger_word": "owner",
+          "pause_after_ms": 750,
+          "text": "Three tiny database rules change company culture overnight! First, every single canonical wiki doc requires a non-null human owner_id. If that employee offboards via Okta SCIM, ownership automatically reassigns to their manager! Second, docs unverified past ninety days display an Amber Stale badge and send ONE crisp Slack ping to their owner. Third, publishing a 2026 policy stamps superseded_by_id onto the 2024 doc, immediately excluding the old policy from default RAG retrieval!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "celebrating how much onboarding speed improves when every answer is trusted",
+          "trigger_word": "hires",
+          "pause_after_ms": 400,
+          "text": "New hires stop interrupting ten Slack channels to ask which PTO policy or deploy guide is current! Every answer shows the stamped current edition, real owner name, and clickable source passage."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Enterprise ZDR, FinOps Routing, Scrubbed Traces & Golden CI",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Production Armor",
+        "rungs": [
+          "ZDR + Flash + Cache",
+          "Per-User Token Caps",
+          "Refusal Gap Board",
+          "50 Evals + PITR"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "bringing together all operational, privacy, and cost layers seamlessly",
+          "trigger_word": "route",
+          "pause_after_ms": 750,
+          "text": "Route routine wiki answers through signed Enterprise ZDR Flash models with static prompt caching on top and hard per-user daily caps! Log every trace PII-scrubbed with retrieved chunk_ids. Prompt_version, AND export weekly 'Top Unanswered Refusals' straight to Wiki Owners so missing handbook topics get written fast!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "closing the loop with CI tests, Golden Evals, and a 1-page Runbook",
+          "trigger_word": "golden",
+          "pause_after_ms": 400,
+          "text": "Lock main behind automated CI proofs. Cross-group ACL isolation under FORCE RLS, superseded 2024 policy never outranks 2026, fifty Golden Evals covering happy paths, missing-policy refusals. Prompt injections, plus a timed PITR restore drill and one-page RUNBOOK. md!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Season 1 Complete: All 16 Corporate App Blueprints Built Right",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Season 1 Complete!",
+        "stamp": "16 / 16 SHIPPED",
+        "sub": "EXPENSES -> WIKI RAG · ALL ARB READY",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "celebrating finishing all 16 Build It Right corporate blueprints cleanly",
+          "trigger_word": "sixteen",
+          "pause_after_ms": 400,
+          "text": "Sixteen complete end-to-end corporate app blueprints built right. From Expense Portals, HR Safes, Deal Desks, Legal Redlines. SOC2 WORM Vaults all the way to Offline Field Apps and our Verified Enterprise Knowledge Wiki!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing builders to the complete 16-blueprint study library and AGENTS.md pack",
+          "trigger_word": "pack",
+          "pause_after_ms": 750,
+          "text": "Bookmark our complete 16-Blueprint Study Library and drop-in AGENTS. md pack! Pick the blueprint closest to your next corporate build, swap in your team's nouns, and ship production software InfoSec celebrates!"
+        }
+      ]
+    }
+  ]
+}

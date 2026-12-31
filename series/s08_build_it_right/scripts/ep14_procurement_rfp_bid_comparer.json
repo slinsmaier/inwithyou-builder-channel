@@ -1,0 +1,297 @@
+{
+  "series_id": "s08",
+  "series_title": "Build It Right: Corporate App Blueprints",
+  "ep_num": "14",
+  "slug": "procurement_rfp_bid_comparer",
+  "format": "blueprint",
+  "phase": "Season 1 · Production AI & Operations Blueprints",
+  "title": "Blueprint 14: Procurement RFP Bid Comparer & Multi-Vendor Scorecard",
+  "youtube_title": "Build It Right Ep 14: Procurement RFP Bid Comparer Blueprint (Python Math Audit + Blind Scoring)",
+  "mental_model": "The Sealed Bid Table With An Official Scale And Independent Judge",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · STRATEGIC PROCUREMENT BUILDER",
+  "estimated_duration_sec": 316,
+  "corporate_hook": "Five competing vendors submit 60-page RFP proposals with mismatched billing units, hidden Year-2 price escalators, and buried SSO fees; an AI chatbot misreads one vendor's per-seat monthly price as annual and ranks the priciest bid #1. Clara and Sam architect an audit-proof Procurement RFP Bid Comparer: RFP-isolated KMS vaults, structured line-item extraction with verbatim quotes, deterministic Python 3-year TCO auditing, SQL weighted scoring, and blind compliance risk checks.",
+  "tags": [
+    "procurement RFP bid comparison AI blueprint",
+    "deterministic TCO verification Python",
+    "financial claim verifier procurement",
+    "multi vendor weighted scorecard SQL",
+    "awesome llm apps Shubham Saboo",
+    "corporate app blueprint",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "financial_claim_verifier",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier",
+        "note": "Post-generation deterministic Python verification catching unit, period, and escalation errors"
+      },
+      {
+        "name": "multimodal_agentic_rag",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/multimodal_agentic_rag",
+        "note": "Native PDF page visual understanding preserving complex pricing table layouts without OCR loss"
+      },
+      {
+        "name": "llm_panel_agent_team",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team",
+        "note": "Blind multi-model cross-examination surfacing hidden legal or SLA red flags"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "BUILD · 14",
+    "phase_tag": "CORPORATE APP BLUEPRINT",
+    "headline": "RFP Comparer Blueprint",
+    "graphic_kicker": "APPLES-TO-APPLES BIDS",
+    "graphic_big": "3-YR TCO",
+    "graphic_sub": "PYTHON AUDITS EVERY PENNY"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders upload five vendor PDFs into one LLM chat asking 'which bid is cheapest and best?', letting the model confuse monthly vs. annual pricing, miss hidden Year-2 uplifts, leak Vendor A's pricing into Vendor B's context, and compute weighted scores loosely in prose.",
+    "production_fix": "Isolate each RFP bid inside per-vendor KMS S3 folders and Postgres FORCE RLS rows, extract structured pricing and SLA rows with page coordinates and verbatim quotes, normalize currencies and 3-year TCO strictly in deterministic Python (re-verifying every total and uplift clause), compute rubric weights in SQL, and require Procurement Committee sign-off.",
+    "prompt_to_probe_ai": "Scaffold our Procurement RFP Bid Comparer cleanly: normalized Postgres tables (rfp_events, vendor_bids, normalized_line_items, rubric_weights, committee_scores) with BIGINT cents and FORCE RLS per vendor submission, native PDF page parsing extracting pricing units + Year-2/3 escalators + verbatim quotes, deterministic Python 3-year TCO calculator checking every quoted total, SQL-computed weighted rankings, and zero cross-vendor data leaks.",
+    "arb_infosec_question": "What stops the LLM from misreading a monthly per-seat fee as an annual license fee, how do you prevent Vendor A's confidential bid from ever leaking to Vendor B, and who owns the final award calculation?",
+    "agent_rule": "Never let an LLM rank procurement bids or calculate multi-year TCO in prose: isolate vendor bids with FORCE RLS, extract structured line items with verbatim page quotes, normalize units and compute 3-year TCO plus weighted scores deterministically in Python and SQL, and keep final vendor selection strictly human."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Five 60-Page Vendor Bids & One Sneaky Unit Trap",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 14: RFP",
+        "stat": "12x Error",
+        "stat_label": "AI Read Monthly Seat Fee As Annual",
+        "sub": "NORMALIZE TCO IN CODE",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp host launching Blueprint Fourteen with credit to Shubham Saboo",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Fourteen of Build It Right! Today we build a high-impact Strategic Procurement tool. An RFP Bid Comparer and Multi-Vendor Scorecard, synthesizing post-verification and blind-panel safeguards from Shubham Saboo's Awesome LLM Apps repo."
+        },
+        {
+          "speaker": "Sam",
+          "style": "describing the classic five-vendor pricing shell game Procurement battles every quarter",
+          "trigger_word": "escalator",
+          "pause_after_ms": 400,
+          "text": "Five cloud vendors bid on our half-million-dollar enterprise contract! Vendor A quotes per-seat monthly plus a forty-percent SSO add-on. Vendor B quotes flat annual with a twelve-percent Year-Two escalator buried on page forty-two! When an analyst pasted all five PDFs into a raw AI chat asking 'who is cheapest? ', the model mistook Vendor A's monthly fee for an annual rate and ranked the priciest vendor number one!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing our physical mental model sharply",
+          "trigger_word": "scale",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: A Sealed Bid Table Equipped With A Calibrated Official Scale And Independent Auditors! <short pause> AI unboxes each sealed envelope one at a time and reads exact price tags with page numbers. Deterministic Python places every single item onto the official three-year scale so every bid compares apples to apples down to the cent!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Sealed Per-Vendor Isolation & Zero Cross-Bid Leaks",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Sealed Bid Vault",
+        "left_tag": "VENDOR A BID",
+        "left_text": "KMS Prefix + RLS Row",
+        "wall_text": "SEALED",
+        "right_tag": "VENDOR B BID",
+        "right_text": "Zero Shared Context",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "locking down confidentiality between competing bidders first",
+          "trigger_word": "competing",
+          "pause_after_ms": 400,
+          "text": "Rule One in corporate procurement: competing bids are strictly confidential under NDA! Each vendor uploads strictly to their own isolated vendor_bid folder inside private KMS S3 protected by Postgres FORCE RLS. And NEVER stuff all five vendor PDFs into one messy shared prompt where Vendor A's discount bleeds into Vendor B's summary!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "running per-bid extraction independently on native PDF pages",
+          "trigger_word": "native",
+          "pause_after_ms": 750,
+          "text": "Process each bid in its OWN isolated async background job! Use native multimodal PDF page parsing (zero brittle OCR flattening) so complex merged pricing grids, footnotes, and asterisked SSO add-ons stay 100 percent intact!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "handling multi-currency international vendor proposals cleanly",
+          "trigger_word": "currency",
+          "pause_after_ms": 400,
+          "text": "What if Vendor A quotes in Euros while Vendor B quotes in US Dollars? Lock ONE official Finance Treasury FX rate table stamped by date inside Postgres. Python converts every bid into a single apples-to-apples base currency!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Structured Extraction + Deterministic 3-Year TCO Audit",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Official Scale",
+        "slip_title": "TCO_VERIFIER.PY",
+        "lines": [
+          "seat_mo * seats * 12",
+          "add sso + impl + uplift",
+          "assert == grand_total"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the exact Stage-8 deterministic TCO verifier cleanly",
+          "trigger_word": "enterprise",
+          "pause_after_ms": 1100,
+          "text": "Our Enterprise ZDR extractor outputs strictly typed JSON line items. Item_name, unit_price_cents, billing_period (monthly, annual, or one-time). Unit_basis (per-seat or flat), year_two_uplift_pct, and exact verbatim page quote! <short pause> Then deterministic Python from Financial Claim Verifier takes over completely! Code converts every unit onto our exact headcount forecast, adds mandatory implementation and SSO fees, computes Year One, Year Two. Year Three Total Cost of Ownership in BIGINT cents, and flags any bid where extracted line items disagree with the vendor's printed grand total!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "catching missing fees explicitly instead of pretending they cost zero",
+          "trigger_word": "vendor",
+          "pause_after_ms": 400,
+          "text": "And if Vendor C left SSO pricing or data-exit fees blank in their proposal, code NEVER plugs in zero dollars! It stamps an amber CLARIFICATION NEEDED flag and auto-generates the exact follow-up question for Procurement to send Vendor C!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: SQL Weighted Scorecards & Blind Red-Flag Risk Checks",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Fair Audit Scoring",
+        "nodes": [
+          "Lock Rubric Pre-Bid",
+          "Python 3-Yr TCO",
+          "Blind Risk Flags",
+          "SQL Final Rank"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining how locking rubric weights BEFORE opening bids prevents vendor favoritism",
+          "trigger_word": "weights",
+          "pause_after_ms": 400,
+          "text": "Store rubric weights (for example, 40 percent TCO, 30 percent Security. SOC2, 20 percent Integration Fit, 10 percent SLA) inside Postgres BEFORE the RFP closes! SQL computes every weighted scorecard deterministically so nobody can accuse Procurement of fudging weights after reading prices!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding a blind multi-model check strictly for hidden contract and SLA traps",
+          "trigger_word": "blind",
+          "pause_after_ms": 750,
+          "text": "For high-value RFPs over two hundred fifty thousand dollars, run Shubham Saboo's Blind Panel check across legal and SLA sections! Stripping vendor names during Round-Two review surfaces buried auto-renewal traps, ninety-day notice windows, or weak uptime credits without brand bias!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting mandatory red-line security blockers before price scoring",
+          "trigger_word": "explicit",
+          "pause_after_ms": 400,
+          "text": "Add explicit Pass or Fail security gates BEFORE TCO ranking! If a vendor handling customer data lacks SOC2 Type Two or refuses Enterprise ZDR, flag SECURITY BLOCKER immediately. Finance never chases a cheap non-compliant quote."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Committee Audit Trail & Human Final Award Gate",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Committee Proof",
+        "rungs": [
+          "Cell -> PDF Page",
+          "Blind Tech Scores",
+          "Human Award Vote",
+          "7-Yr SOX Trail"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "highlighting instant click-to-proof traceability for CFO and Legal reviewers",
+          "trigger_word": "single",
+          "pause_after_ms": 750,
+          "text": "Every single cell in our side-by-side comparison matrix clicks straight to the exact source PDF page and highlighted table! Stakeholders score technical fit blindly before seeing competitor ratings, and humans cast the final award vote with a tamper-evident SOX audit trail!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting the massive savings from catching one hidden 12% Year-Two escalator",
+          "trigger_word": "catching",
+          "pause_after_ms": 400,
+          "text": "Catching ONE buried twelve-percent Year-Two price escalator or hidden SSO fee pays for building this entire app twenty times over on the very first RFP!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "AI Default Trap vs. Verified Procurement TCO Engine",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Chat vs. TCO Scale",
+        "bad_tag": "CHAT PDF",
+        "bad_text": "12x Unit Mix-Up",
+        "bad_meta": "WRONG WINNER",
+        "good_tag": "TCO ENGINE",
+        "good_text": "Python Math + Quotes",
+        "good_meta": "EXACT TO PENNY",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "listing three crisp offline CI proofs before launch",
+          "trigger_word": "three",
+          "pause_after_ms": 400,
+          "text": "Three offline CI tests prove accuracy before launch. Monthly versus annual quotes normalize identically to three-year cents, a missing SSO price triggers CLARIFICATION NEEDED instead of zero. Vendor A's user role sees zero files from Vendor B under FORCE RLS!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming CFOs and General Counsel celebrate this level of rigor",
+          "trigger_word": "verified",
+          "pause_after_ms": 750,
+          "text": "With verified TCO math and clickable PDF page receipts, every procurement review turns calm, fast, and airtight!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Final Sign-Off: Sealed Vaults, Verified TCO, Human Award",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Blueprint 14 Ready",
+        "stamp": "TCO VERIFIED",
+        "sub": "SEALED BIDS · PYTHON MATH · QUOTES",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Blueprint Fourteen cleanly",
+          "trigger_word": "apples",
+          "pause_after_ms": 400,
+          "text": "Isolated per-vendor vaults, native PDF extraction with page quotes, deterministic Python three-year TCO auditing, SQL weighted rubrics, and human committee awards! True apples-to-apples comparisons."
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing straight into Blueprint Fifteen on Customer Renewal Risk Radar",
+          "trigger_word": "renewal",
+          "pause_after_ms": 750,
+          "text": "Grab our Blueprint Fourteen study guide! Next in Blueprint Fifteen: a Customer Renewal Risk Radar and Account Health Engine that spots quiet churn ninety days early!"
+        }
+      ]
+    }
+  ]
+}

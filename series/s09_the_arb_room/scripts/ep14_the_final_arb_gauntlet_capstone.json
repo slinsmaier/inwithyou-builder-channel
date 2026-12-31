@@ -1,0 +1,272 @@
+{
+  "series_id": "s09",
+  "series_title": "The ARB Room: Mock InfoSec & Architecture Reviews",
+  "ep_num": "14",
+  "slug": "the_final_arb_gauntlet_capstone",
+  "format": "arb_room",
+  "phase": "Season 1 · Boardroom Stress-Tests",
+  "title": "The Final ARB Gauntlet: Surviving All 6 Reviewers In One Room (Capstone)",
+  "youtube_title": "The ARB Room Ep 14: The Final ARB Gauntlet (How to Pass All 6 Enterprise Reviewers On Pass One!)",
+  "mental_model": "The Full Launch-Control Go/No-Go Poll Before Liftoff",
+  "accent": "moss",
+  "clara_label": "CLARA · ARB CHAIR (ALL 6 DESKS)",
+  "sam_label": "SAM · PRINCIPAL CORPORATE BUILDER",
+  "estimated_duration_sec": 345,
+  "corporate_hook": "Across thirteen ARB Room episodes, Sam learned every enterprise lesson the hard way through Pass-1 Conditional Holds. In our Season 1 Finale, Sam walks into a unified six-chair Architecture Review Board pitching a Global Procurement & AI Vendor Intake Platform: and answers Security, Privacy, Data/ERP, FinOps, AI Governance, and VP Engineering with concrete proofs to earn a clean, unanimous Pass-One Approval.",
+  "tags": [
+    "enterprise architecture review board pass one",
+    "ARB security privacy FinOps SRE checklist",
+    "how to pass corporate InfoSec review",
+    "non technical corporate builder capstone",
+    "go no go production launch poll",
+    "ARB room finale",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "ARB · EP 14",
+    "phase_tag": "SEASON 1 FINALE",
+    "headline": "Pass Round One",
+    "graphic_kicker": "6 CHAIRS · 1 ROOM",
+    "graphic_big": "ALL GO!",
+    "graphic_sub": "UNANIMOUS PASS-1 APPROVAL"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders walk into cross-functional Architecture Review with flashy UI demos and vague verbal reassurances ('we will tighten security and costs after pilot'), guaranteeing a Conditional Hold.",
+    "production_fix": "Walk into ARB with a crisp 6-Desk Pre-Flight Evidence Packet proven in code before the meeting: (1) Identity & FORCE RLS + IDOR tests, (2) ACID + Outbox + Idempotency-Key + GL reconciliation, (3) FinOps model routing + prompt caching + hard dollar ceiling, (4) Enterprise ZDR + PII masking + ON DELETE RESTRICT archival, (5) Typed verbatim citations + YAML tool governance + 50 Golden Evals, and (6) Protected CI + /health + Expand-and-Contract + timed PITR restore drill + RUNBOOK.md.",
+    "prompt_to_probe_ai": "Run a full 6-Desk Enterprise ARB Pre-Flight Readiness Audit on our application before our review meeting: verify concrete code proofs across (1) Security/AuthZ/FORCE RLS, (2) Data/ACID/Outbox/Idempotency, (3) FinOps routing/caching/hard caps, (4) Privacy/ZDR/PII scrubbing/retention, (5) AI citations/post-verification/YAML governance/evals, and (6) Ops CI/alerts/expand-contract/PITR/runbook.",
+    "arb_infosec_question": "Does every single architectural control in your design exist today as verifiable code and automated CI proofs rather than a verbal promise for Phase Two?",
+    "agent_rule": "Treat Pass-One ARB approval as an engineering habit, not luck: bring automated CI proofs covering all 6 desks (Security/RLS, Data/ACID/Outbox, FinOps Caps, Privacy/ZDR, AI Governance/Evals, and Ops/PITR/Runbook) before booking the review room."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Season Finale: Six Review Chairs, One Unified Go/No-Go Poll",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "The Final Gauntlet",
+        "left_role": "SAM · BUILDER",
+        "left_text": "6-Desk Proof Packet",
+        "right_role": "CLARA · ARB CHAIR",
+        "right_text": "6 Desks · 1 Poll",
+        "active_side": "left",
+        "sub": "CAN SAM PASS ROUND 1?",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, celebratory host opening our Season One Finale of The ARB Room",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Fourteen, our Season One Grand Finale of The ARB Room! Across thirteen episodes, Sam took Conditional Holds from InfoSec, Privacy, Multi-Tenancy, SRE, Legal, FinOps, Integrations, AppSec, and VP Engineering, learning every single lesson cleanly. Today ALL SIX review chairs sit in ONE room!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "calm, prepared, smiling with a crisp one-page Evidence Packet in hand",
+          "trigger_word": "flashy",
+          "pause_after_ms": 400,
+          "text": "No flashy slide deck today, Clara! I am pitching ProcureVault, our global Vendor Intake, Contract Triage, and NetSuite PO Portal for six hundred employees and four hundred external suppliers. Instead of waiting for a Pass-One Hold, we baked all six architectural desks into code from Day One. Call the poll!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "framing the exhilarating NASA launch-control mental model",
+          "trigger_word": "liftoff",
+          "pause_after_ms": 750,
+          "text": "Picture our Finale mental model: The NASA Launch-Control Go/No-Go Poll Three Minutes Before Liftoff! <short pause> Six flight directors, six razor-sharp questions, zero hand-waving! If all six desks call GO, ProcureVault earns a rare unanimous Pass-One Approval!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Desk 1 (CISO) & Desk 2 (Data / ERP): Identity, RLS, ACID & Outbox",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Desks 1 & 2: GO!",
+        "left_tag": "DESK 1: CISO",
+        "left_text": "Okta · FORCE RLS · AV",
+        "wall_text": "2/6 GO",
+        "right_tag": "DESK 2: DATA/ERP",
+        "right_text": "ACID · Outbox · Key",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calling Desk One (CISO) and Desk Two (Data & Integrations) crisply",
+          "trigger_word": "supplier",
+          "pause_after_ms": 750,
+          "text": "Desk One, Security: Supplier A guesses Supplier B's bid ID, uploads a disguised macro PDF, and a fired buyer replays yesterday's cookie! Desk Two, Data and ERP: two Finance managers click Approve PO simultaneously while NetSuite times out halfway!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "nailing both desks effortlessly with exact code proofs",
+          "trigger_word": "nobypassrls",
+          "pause_after_ms": 400,
+          "text": "Desk One proof: corporate employees authenticate via Okta OIDC plus SCIM instant revocation; suppliers use isolated external auth. Every Postgres table runs ENABLE and FORCE RLS via a NOBYPASSRLS role with automated cross-tenant 403 tests! Uploads quarantine in KMS S3 for antivirus scanning with zero host disk touches!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "nailing Desk Two ACID locking, Outbox, and reconciliation cleanly",
+          "trigger_word": "reconciler",
+          "pause_after_ms": 400,
+          "text": "Desk Two proof: PO approvals execute SELECT FOR UPDATE inside one ACID transaction storing BIGINT cents plus a UNIQUE Idempotency-Key. Committing an Outbox row in thirty milliseconds! Async workers sync NetSuite using deterministic externalId keys with 429 jitter backoff, a Replay DLQ, and a nightly 1-cent ledger reconciler!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "calling both desks GO briskly",
+          "trigger_word": "security",
+          "pause_after_ms": 400,
+          "text": "Security is GO! Data and Integrations is GO! Two for two!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Desk 3 (Privacy / Legal) & Desk 4 (FinOps): ZDR, Retention & Hard Caps",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Desks 3 & 4: GO!",
+        "left_tag": "DESK 3: PRIVACY",
+        "left_text": "ZDR · Mask · RESTRICT",
+        "wall_text": "4/6 GO",
+        "right_tag": "DESK 4: FINOPS",
+        "right_text": "Flash · Cache · $400 Cap",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "firing Desk Three (Privacy & Legal) and Desk Four (FinOps) rapidly",
+          "trigger_word": "retention",
+          "pause_after_ms": 750,
+          "text": "Desk Three, Privacy and Legal: counterparty MSAs hold privileged legal terms, Germany wants clean GDPR compliance, and SOX demands seven-year retention! Desk Four, FinOps: prove a power user uploading ten giant RFPs will not trigger an eighteen-thousand-dollar cloud and LLM invoice!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "answering Privacy and FinOps with exact verifiable numbers",
+          "trigger_word": "three",
+          "pause_after_ms": 1100,
+          "text": "Desk Three proof: zero consumer API keys! Every inference call uses our signed EU/US Enterprise ZDR gateway with pre-LLM PII tokenization and zero raw prompt logging. Every financial table enforces ON DELETE RESTRICT plus archived_at soft deletes while separating personal contact rows for clean GDPR pseudonymization! <short pause> Desk Four proof: eighty-five percent of triage routes to fast Flash models with static policy prefixes cached on top. 50-page upload caps, max six steps, Staging auto-sleep. A hard Redis circuit breaker capping total monthly LLM spend at four hundred dollars with 50, 80, and 100 percent alerts!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "calling Desks Three and Four GO enthusiastically",
+          "trigger_word": "finops",
+          "pause_after_ms": 400,
+          "text": "Privacy and Legal is GO! FinOps is GO! Four for four!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Desk 5 (AI Governance) & Desk 6 (VP Eng Ops): Evals, YAML & PITR",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Desks 5 & 6",
+        "left_tag": "DESK 5: AI",
+        "left_text": "YAML · Verifier · Evals",
+        "wall_text": "6/6 GO",
+        "right_tag": "DESK 6: OPS",
+        "right_text": "CI · 12m PITR",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering the final two tough desks: AI Governance and VP Engineering",
+          "trigger_word": "final",
+          "pause_after_ms": 750,
+          "text": "Final two desks! Desk Five, AI Safety: a vendor hides prompt-injection text inside a PDF demanding auto-approval, and a financial table has four fiscal columns! Desk Six, VP Engineering: prove rolling deploys, observability, backup recovery, and Day-2 ownership!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "closing the sweep cleanly across AI Safety and Production Readiness",
+          "trigger_word": "proof",
+          "pause_after_ms": 400,
+          "text": "Desk Five proof: our LLM holds ZERO approval or email-send tools! Every tool call passes through a Git-tracked declarative YAML policy engine. Every extracted clause requires verbatim chunk quotes with fail-closed refusals, Python re-verifies every dollar figure post-generation. All fifty Golden Evals plus offline zero-key refusal tests pass in CI!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "delivering Desk Six operational proofs crisply",
+          "trigger_word": "runbook",
+          "pause_after_ms": 400,
+          "text": "Desk Six proof: main is branch-protected behind CI checks and pinned lockfiles. Our /health endpoint answers in fifteen milliseconds, JSON logs carry scrubbed traceIds wired to p95. 5xx alerts, all migrations follow Expand-and-Contract, we completed a real PITR restore drill in twelve minutes, and RUNBOOK. md names Primary Ops plus Platform On-Call!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "calling the final two desks GO with genuine pride",
+          "trigger_word": "unanimous",
+          "pause_after_ms": 750,
+          "text": "AI Safety is GO! Engineering Operations is GO! Six out of six desks: UNANIMOUS PASS-ONE APPROVAL FOR PRODUCTION LIFTOFF!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The Secret Behind Pass-One Approval: Ask The Hard Questions On Day One",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Pass-1 Playbook",
+        "rungs": [
+          "Drop AGENTS.md Day 1",
+          "Use Blessed Stack",
+          "Prove Guards In CI",
+          "Walk Into ARB Calm"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "stepping out of roleplay to distill the whole 14-episode ARB Room journey",
+          "trigger_word": "pause",
+          "pause_after_ms": 750,
+          "text": "Pause and celebrate what just happened! Notice there was ZERO magic trick behind passing all six corporate review chairs on Round One! You simply asked the exact six questions BEFORE prompting your coding tool, encoded our AGENTS. md rules on Day One, and brought automated proofs instead of hopeful slides!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "sharing how empowering this feels for non-technical builders everywhere",
+          "trigger_word": "ally",
+          "pause_after_ms": 400,
+          "text": "The biggest shift across all fourteen episodes? Security, Legal, FinOps, and Engineering stopped feeling like scary blockers keeping me from shipping! Once we spoke the same architectural language, every single chair became an ally helping our app survive real corporate scale."
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting how little extra calendar time Day-One discipline actually adds",
+          "trigger_word": "saves",
+          "pause_after_ms": 400,
+          "text": "Building with RLS, Outbox, YAML governance. Offline tests from Day One adds maybe two extra days upfront and saves SIX WEEKS of painful Pass-One rewrites and launch delays!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Season 1 Complete: 14 Boardroom Stress-Tests Mastered",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "ARB Room Mastered",
+        "stamp": "UNANIMOUS PASS 1",
+        "sub": "ALL 14 ARB ROOM EPISODES COMPLETE",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Season One of The ARB Room warmly",
+          "trigger_word": "fourteen",
+          "pause_after_ms": 400,
+          "text": "Fourteen boardroom stress-tests mastered from Security and Privacy all the way through Voice MCP, M and A Multi-Agents. A unanimous six-chair Pass-One launch!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing listeners to the full 14-rule ARB AGENTS.md pack and Season 1 guides",
+          "trigger_word": "download",
+          "pause_after_ms": 750,
+          "text": "Download our complete 14-rule ARB Room AGENTS. md pack and 6-Desk Pre-Flight Packet! Drop it straight into your coding agent before your next build. Walk into your very next Architecture Review ready for a clean Round-One GO!"
+        }
+      ]
+    }
+  ]
+}

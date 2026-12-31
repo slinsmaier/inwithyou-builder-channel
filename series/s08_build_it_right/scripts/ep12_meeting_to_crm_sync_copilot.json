@@ -1,0 +1,275 @@
+{
+  "series_id": "s08",
+  "series_title": "Build It Right: Corporate App Blueprints",
+  "ep_num": "12",
+  "slug": "meeting_to_crm_sync_copilot",
+  "format": "blueprint",
+  "phase": "Season 1 · Production AI & Operations Blueprints",
+  "title": "Blueprint 12: Meeting Transcript-to-Salesforce CRM Sync Copilot",
+  "youtube_title": "Build It Right Ep 12: Meeting-to-CRM Sync Copilot Blueprint (Zero Hallucinated Salesforce Edits)",
+  "mental_model": "The Sales Chief of Staff Handing Pre-Filled Sticky Notes For One-Tap Sign-Off",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · SALES OPS BUILDER",
+  "estimated_duration_sec": 307,
+  "corporate_hook": "Account Executives skip updating Salesforce MEDDPICC fields after Zoom calls, blinding the forecast; yet letting an AI bot auto-overwrite CRM fields silently corrupts stage dates and deal amounts from casual banter. Clara and Sam architect a Meeting-to-CRM Sync Copilot: signed Gong/Zoom webhooks with dedup, Flash-tier structured extraction citing verbatim timestamps, 1-click Slack Human-in-the-Loop approval cards, Transactional Outbox upserts, and zero unverified numeric overwrites.",
+  "tags": [
+    "meeting transcript to Salesforce AI blueprint",
+    "human in the loop CRM sync Slack",
+    "MEDDPICC extraction LLM verbatim quote",
+    "Gong Zoom webhook Salesforce Outbox",
+    "prevent AI corrupting CRM forecast",
+    "corporate app blueprint",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "BUILD · 12",
+    "phase_tag": "CORPORATE APP BLUEPRINT",
+    "headline": "CRM Sync Blueprint",
+    "graphic_kicker": "ZERO CORRUPT PIPELINE",
+    "graphic_big": "1-TAP OK",
+    "graphic_sub": "QUOTE · APPROVE · OUTBOX"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Builders connect an LLM directly to Salesforce write APIs after every Zoom call, silently overwriting Forecast Stage, Close Date, and Deal Value from casual jokes or misheard speaker names.",
+    "production_fix": "Run extraction strictly as a read-only background job producing typed JSON proposals anchored to exact verbatim transcript quotes and playback timestamps, deliver a clean 1-tap Slack Approve/Edit/Reject card to the Opportunity Owner, verify numeric fields deterministically, and write approved diffs into Salesforce via an idempotent Outbox worker.",
+    "prompt_to_probe_ai": "Scaffold our Meeting-to-CRM Sync Copilot: HMAC-verified Gong/Zoom transcript webhook with UNIQUE call_id dedup, async 202 Enterprise ZDR Flash extractor returning typed MEDDPICC field diffs with verbatim quote + timestamp (refusing blank/uncertain fields instead of guessing), signed Slack Block Kit Approve/Edit/Reject card sent only to the Opportunity Owner, and an Outbox worker applying approved diffs to Salesforce with Idempotency-Key and audit history.",
+    "arb_infosec_question": "What stops an AI from silently moving a $200K deal to Closed-Won because a prospect joked 'sure, send the paper next month,' and how do you respect customer call recording consent rules?",
+    "agent_rule": "Never auto-write AI-extracted meeting fields directly into Salesforce forecast columns: enforce typed verbatim-quote proposals with blank-on-uncertainty, require explicit Opportunity Owner sign-off via signed Slack/UI cards, verify consent flags before ingestion, and dispatch approved updates through an idempotent Outbox."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Clean CRM Forecasts Without Rogue AI Edits",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 12: CRM Sync",
+        "stat": "0 Edits",
+        "stat_label": "Auto-Written To Forecast Without AE Tap",
+        "sub": "PROPOSE · QUOTE · APPROVE",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp host launching Blueprint Twelve",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Twelve of Build It Right! Today we build one of the highest-adoption sales productivity tools inside modern B2B companies: a Meeting Transcript-to-Salesforce CRM Sync Copilot."
+        },
+        {
+          "speaker": "Sam",
+          "style": "describing the exact RevOps tug-of-war between empty CRMs and noisy AI bots",
+          "trigger_word": "joked",
+          "pause_after_ms": 400,
+          "text": "Account Executives run six back-to-back Zoom calls a day and hate typing MEDDPICC notes into Salesforce at 7 PM! So last quarter a team wired a bot to auto-update CRM fields after every call. On day four, a prospect joked 'yeah, maybe we double our seats next summer! ' and the bot silently doubled a three-hundred-thousand-dollar Q4 forecast amount!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling our clean physical mental model sharply",
+          "trigger_word": "sticky",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: A Sharp Sales Chief Of Staff Handing You Pre-Filled Sticky Notes Right After Every Call For A Two-Second Thumbs-Up! <short pause> The Chief of Staff NEVER touches the official boardroom forecast ledger alone. Every sticky note quotes the exact minute the buyer spoke, and one tap confirms the update!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Consent Verification & Signed Deduplicated Call Ingestion",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Safe Call Intake",
+        "nodes": [
+          "Zoom/Gong Hook",
+          "Verify HMAC + Opt-In",
+          "Dedupe call_id",
+          "202 + Queue"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "checking privacy consent and webhook idempotency BEFORE calling any LLM",
+          "trigger_word": "consent",
+          "pause_after_ms": 400,
+          "text": "Before ingesting one transcript line, check two legal and technical gates! First, verify the call recording consent boolean from Zoom or Gong. Two-party consent states like California or EU recordings without opt-in are skipped cleanly! Second, verify raw HMAC webhook signatures and insert external call_id into Postgres with a UNIQUE constraint so retried webhooks never run extraction twice!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "matching the external call accurately to one Salesforce Opportunity deterministically",
+          "trigger_word": "match",
+          "pause_after_ms": 750,
+          "text": "Match attendee domains deterministically against our synced Salesforce Contacts and open Opportunities table! If a prospect has TWO open opportunities, never guess which deal to update. Show a quick picker on the Slack card so the AE chooses cleanly!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "handling multi-speaker diarization accuracy cleanly",
+          "trigger_word": "internal",
+          "pause_after_ms": 400,
+          "text": "Tag internal employees versus external prospects using verified email domains BEFORE calling the LLM! That way an AE pitching a bold target number is NEVER misquoted as the customer agreeing to budget."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Verbatim-Quoted Flash Extraction & Blank-On-Uncertainty",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Typed Diff",
+        "slip_title": "PROPOSAL.JSON",
+        "lines": [
+          "field: buyer | next_step",
+          "quote: span + timestamp",
+          "uncertain -> null"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "designing the read-only Enterprise ZDR Flash extractor cleanly",
+          "trigger_word": "explicitly",
+          "pause_after_ms": 1100,
+          "text": "Run extraction in a background queue on an Enterprise ZDR Flash-tier model with static CRM schema definitions cached at the top! <short pause> First, strip small-talk boilerplate and scrub personal phone numbers or credit cards! Second, enforce a strict Pydantic schema: every proposed field update MUST include a verbatim buyer quote plus playback timestamp! If budget or close date was not explicitly stated, code enforces null instead of letting the LLM speculate!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding hard protection on high-risk revenue forecast columns",
+          "trigger_word": "better",
+          "pause_after_ms": 400,
+          "text": "Even better: lock Stage, Amount, and Close Date strictly into a highlighted red confirmation box! Text notes like Pain Points and Next Steps take one click to approve. Dollar and stage changes require an explicit second check so banter NEVER shifts quarterly Wall Street guidance!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: The 2-Second Signed Slack Approval Card & Outbox Sync",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Human Sign-Off Gate",
+        "left_tag": "SLACK CARD",
+        "left_text": "Diff + Quote + 1-Tap OK",
+        "wall_text": "OUTBOX",
+        "right_tag": "SALESFORCE",
+        "right_text": "Owner-Scoped Write + Log",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining why a 2-second Slack card gets 90% AE adoption while staying 100% governed",
+          "trigger_word": "adoption",
+          "pause_after_ms": 400,
+          "text": "Within ninety seconds after the Zoom call ends, the Opportunity Owner gets ONE crisp Slack card showing current value, proposed value. The exact timestamped quote, plus three buttons. Approve All, Edit Inline, or Dismiss! Two seconds of AE time yields ninety percent adoption AND 100 percent human accountability!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "verifying Slack button identity and Outbox reliability into Salesforce",
+          "trigger_word": "owner",
+          "pause_after_ms": 750,
+          "text": "Verify the Slack interaction signature, confirm the clicking user is the verified Okta Opportunity Owner (or their Sales Manager). Save the approved diff plus an Outbox row atomically in Postgres. Let our async worker patch Salesforce using a deterministic Idempotency-Key with 429 exponential backoff and a RevOps Dead Letter Queue!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining clean Salesforce field-level history so RevOps sees AI-assisted provenance",
+          "trigger_word": "append",
+          "pause_after_ms": 400,
+          "text": "Append a quiet source tag like 'Approved by AE via Call #8821' inside Salesforce field audit history! If a VP ever questions a deal note during forecast review, one link opens the exact thirty-second call clip."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Measuring Real Forecast Lift & Edit Distance",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 Sales ROI",
+        "rungs": [
+          "Approve Untouched %",
+          "CRM Fill Rate Lift",
+          "0 Rogue Stage Edits",
+          "Cost < $0.03 / Call"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "applying our Series 07 ROI discipline directly to this Sales copilot",
+          "trigger_word": "track",
+          "pause_after_ms": 400,
+          "text": "Track exact unit economics right in Postgres! If AEs approve eighty-five percent of proposed Next Steps untouched, CRM completeness jumps from thirty percent to ninety-two percent. Flash-tier extraction costs under three cents per call, the CRO funds V2 on the spot!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "turning AE manual edits directly into Golden Eval rows",
+          "trigger_word": "flywheel",
+          "pause_after_ms": 750,
+          "text": "And whenever an AE clicks Edit Inline to fix a badly extracted competitor name, scrub PII. Feed that pair straight into our fifty-case Golden Eval flywheel so extraction gets sharper every month!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "AI Default Trap vs. Human-Verified CRM Sync Copilot",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Auto-Write vs. 1-Tap",
+        "bad_tag": "AUTO-OVERWRITE",
+        "bad_text": "LLM Edits CRM Direct",
+        "bad_meta": "CORRUPT FORECAST",
+        "good_tag": "1-TAP COPILOT",
+        "good_text": "Quote · Slack OK · Outbox",
+        "good_meta": "92% FILL · SAFE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "checking the three offline CI tests before opening to Sales",
+          "trigger_word": "three",
+          "pause_after_ms": 400,
+          "text": "Three fast CI proofs before rollout. A transcript with zero budget talk returns null instead of guessing, a non-owner clicking the Slack card receives 403 Denied. Salesforce receives ZERO write calls until explicit Approve fires!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming both Sales and Finance love clean, quote-backed pipelines",
+          "trigger_word": "trusts",
+          "pause_after_ms": 750,
+          "text": "Reps reclaim five hours a week, and the CFO finally trusts the Salesforce forecast!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Final Sign-Off: Quote Every Claim, Tap To Approve, Outbox To CRM",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Blueprint Twelve Ready",
+        "stamp": "CRM SAFE SYNC",
+        "sub": "CONSENT · QUOTES · 1-TAP OUTBOX",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Blueprint Twelve cleanly",
+          "trigger_word": "timestamps",
+          "pause_after_ms": 400,
+          "text": "Verified call consent, deduplicated webhooks, typed Flash extraction anchored to verbatim timestamps, one-tap owner Slack approval, and idempotent Outbox syncing into Salesforce!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing straight into Blueprint Thirteen on Offline-First Field Ops Inspection",
+          "trigger_word": "offline",
+          "pause_after_ms": 750,
+          "text": "Grab our Blueprint Twelve study guide! Next in Blueprint Thirteen: designing an Offline-First Field Ops Inspection and Photo Capture App for concrete basements and cell towers with zero Wi-Fi!"
+        }
+      ]
+    }
+  ]
+}

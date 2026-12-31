@@ -1,0 +1,313 @@
+{
+  "series_id": "s09",
+  "series_title": "The ARB Room: Mock InfoSec & Architecture Reviews",
+  "ep_num": "11",
+  "slug": "shadow_it_ai_app_ciso_intervention",
+  "format": "arb_room",
+  "phase": "Season 1 · Boardroom Stress-Tests",
+  "title": "The Shadow IT Intervention: Rescuing an Unapproved Team AI App",
+  "youtube_title": "The ARB Room Ep 11: Rescuing a Shadow IT AI App With the CISO (Amnesty -> Lane 2 Cleared)",
+  "mental_model": "The Unlicensed Food Truck Brought Inside The Inspected Commissary",
+  "accent": "brick",
+  "clara_label": "CLARA · CHIEF INFORMATION SECURITY OFFICER",
+  "sam_label": "SAM · REGIONAL SALES DIRECTOR",
+  "estimated_duration_sec": 381,
+  "corporate_hook": "A Regional Sales Director's team secretly built a wildly popular AI Proposal Builder on a personal credit card using consumer Supabase and OpenAI accounts holding 200 real customer PDFs. When the CISO discovers it, instead of firing anyone or shutting down revenue overnight, Clara leads a realistic Shadow IT Amnesty Audit uncovering six critical exposures and guiding Sam through a 10-day rescue into an official Lane-2 corporate app.",
+  "tags": [
+    "shadow IT AI app security audit",
+    "CISO amnesty corporate AI governance",
+    "unapproved Supabase OpenAI risk",
+    "migrating shadow AI to enterprise SSO",
+    "public bucket anon key leak fix",
+    "ARB room mock review",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "ARB · EP 11",
+    "phase_tag": "SHADOW IT AMNESTY AUDIT",
+    "headline": "Rescue Shadow AI",
+    "graphic_kicker": "CISO INTERVENTION",
+    "graphic_big": "10 DAYS",
+    "graphic_sub": "CREDIT CARD -> LANE 2 SAFE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Business teams put real customer PDFs and pricing sheets into personal SaaS/AI accounts on corporate credit cards with public anon keys, no SSO offboarding, consumer AI retention, and zero audit trails.",
+    "production_fix": "Run a blameless 10-day Shadow IT Amnesty Migration: freeze new uploads while moving ownership off personal accounts into corporate cloud orgs, enforce Okta OIDC SSO + SCIM, lock storage into private KMS buckets with 60s presigned URLs, swap consumer API keys for signed Enterprise ZDR, pin dependencies, and wire immutable audit logging.",
+    "prompt_to_probe_ai": "Create a 10-day Shadow IT Remediation Plan migrating a team-built AI prototype onto corporate infrastructure: (1) transfer cloud & DB accounts to corporate SSO ownership, (2) disable anonymous/public bucket access and move PDFs to KMS-encrypted private storage, (3) enforce Okta OIDC + instant SCIM offboarding, (4) replace consumer LLM keys with Enterprise ZDR, (5) pin lockfiles + secret scan, and (6) verify zero legacy data remains in personal accounts.",
+    "arb_infosec_question": "Where are those 200 customer PDFs physically stored today, what happens when the rep who owns the personal credit-card account leaves the company, and can we prove complete deletion from personal buckets after migration?",
+    "agent_rule": "Never hide or shame Shadow IT AI prototypes; run a crisp 10-day amnesty rescue migrating real business value off personal accounts, public anon keys, and consumer LLM tiers into corporate SSO, private KMS storage, Enterprise ZDR, and audited Lane-2 governance."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Opens: The Expense Report That Uncovered A Rogue AI App",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Shadow AI Discovered",
+        "left_role": "SAM · SALES DIR",
+        "left_text": "Closed 18 Deals Faster",
+        "right_role": "CLARA · CISO",
+        "right_text": "6 Live Exposures",
+        "active_side": "right",
+        "sub": "BLAMELESS AMNESTY AUDIT",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, steady host launching Episode Eleven of The ARB Room",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome back to The ARB Room, Episode Eleven! Today we tackle the awkward meeting happening inside almost every company right now: the Shadow IT AI Intervention. Sam is a Regional Sales Director whose team quietly built a beloved AI Proposal Builder on a personal credit card. I am sitting across the table as Chief Information Security Officer."
+        },
+        {
+          "speaker": "Sam",
+          "style": "nervous at first, genuinely proud of the sales impact and worried about getting shut down",
+          "trigger_word": "eighteen",
+          "pause_after_ms": 400,
+          "text": "Clara, I know Finance flagged our OpenAI and Supabase receipts! Please hear me out before pulling the plug. One sharp AE built ProposalSpark over a weekend. Forty reps uploaded two hundred customer RFPs, cut proposal turnaround from four days to three hours, and closed eighteen deals faster! If you shut it down tonight, Q4 stalls!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "calm, constructive CISO framing our blameless rescue mental model immediately",
+          "trigger_word": "truck",
+          "pause_after_ms": 750,
+          "text": "Take a deep breath, Sam! Nobody is getting fired for hustling to help customers. Picture our mental model: An Unlicensed Food Truck Serving Incredible Tacos Brought Inside An Inspected Commissary Kitchen! <short pause> We want to KEEP the tacos and fix the six critical health-code hazards in ten days flat. Let us inspect every single exposure calmly."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Traps 1 & 2: Personal Cloud Ownership & Public Anon Storage Keys",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Traps 1 & 2: Public",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Gmail Owner · Open URL",
+        "right_role": "CLARA · CISO",
+        "right_text": "Corp Cloud · KMS Vault",
+        "active_side": "right",
+        "sub": "KILL PUBLIC BUCKETS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "uncovering the two most urgent live data-leak hazards first",
+          "trigger_word": "personal",
+          "pause_after_ms": 750,
+          "text": "Hazards One and Two! First, the entire production database and Vercel host sit under one sales rep's personal Gmail login! If that rep quits tomorrow, the company loses root control over two hundred confidential customer RFPs! Second, your Supabase storage bucket is marked PUBLIC with an open anon key inside frontend JavaScript. Anyone guessing a file link can download Fortune 500 pricing sheets without logging in!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "genuinely alarmed now that the concrete customer risk is crystal clear",
+          "trigger_word": "tonight",
+          "pause_after_ms": 400,
+          "text": "Whoa, I had ZERO idea those customer PDFs sat in a public bucket! We lock that bucket private TONIGHT! Fix One: provision ProposalSpark inside our official corporate cloud organization owned by IT and Platform Engineering. Fix Two: move all two hundred PDFs into a private KMS-encrypted S3 vault served ONLY through sixty-second authenticated presigned URLs!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Traps 3 & 4: Shared Password Login & Consumer AI Retention Terms",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Traps 3 & 4",
+        "left_role": "SAM · PASS 1",
+        "left_text": "Dev Key + Passwords",
+        "right_role": "CLARA · CISO",
+        "right_text": "Okta + Signed ZDR",
+        "active_side": "right",
+        "sub": "INSTANT OFFBOARDING",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "checking employee login offboarding and AI vendor confidentiality",
+          "trigger_word": "departed",
+          "pause_after_ms": 1100,
+          "text": "Hazards Three and Four! Three reps from your pilot left the company last month! Because ProposalSpark rolled its own email-and-password signup table, all three departed reps STILL have live logins to download current customer bids! <short pause> And Hazard Four: you wired a personal credit-card LLM API key with thirty-day retention, breaking the NDA clauses inside forty enterprise RFPs!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "committing immediately to corporate SSO and Enterprise ZDR",
+          "trigger_word": "deleting",
+          "pause_after_ms": 400,
+          "text": "Deleting that custom password table immediately! Fix Three: wire ProposalSpark directly into corporate Okta OIDC SSO with HttpOnly Secure cookies and SCIM offboarding so departed reps lose access inside sixty seconds! Fix Four: swap the personal key for our corporate AI gateway carrying signed Enterprise Zero Data Retention!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Traps 5 & 6: Zero Audit Logs, Unscanned Code & Lingering Personal Copies",
+      "visual": {
+        "layout": "debate_stage",
+        "headline": "Traps 5 & 6: Cleanup",
+        "left_role": "SAM · PASS 1",
+        "left_text": "No Logs · Old Copies",
+        "right_role": "CLARA · CISO",
+        "right_text": "Audit + Certified Wipe",
+        "active_side": "right",
+        "sub": "ZERO SHADOW LEFTOVERS",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "catching the final two cleanup requirements every Shadow IT rescue misses",
+          "trigger_word": "leftover",
+          "pause_after_ms": 750,
+          "text": "Hazards Five and Six! Fifth, your app has zero audit trail proving who viewed or exported which customer RFP, plus forty unpinned npm packages with two high-severity vulnerabilities! Sixth, once we migrate ProposalSpark into our corporate cloud, what guarantees zero leftover customer PDFs remain sitting inside the rep's personal Supabase account and laptop?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "locking down audit logs, dependency scans, and certified deletion",
+          "trigger_word": "wipe",
+          "pause_after_ms": 400,
+          "text": "Fix Five: add PII-scrubbed structured audit logs recording every PDF view and proposal export, commit a pinned lockfile. Turn on GitHub Secret Scanning plus Dependabot! Fix Six: after verified corporate cutover, sit on a live screen-share with Security to permanently wipe and close the personal Supabase, Vercel. OpenAI accounts with a signed deletion log!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding a fast interim bridge so Sales does not lose momentum during the 10-day rescue",
+          "trigger_word": "immediate",
+          "pause_after_ms": 400,
+          "text": "And here is our immediate Day-One containment while we migrate. Flip the personal bucket to private tonight, revoke the three departed accounts immediately, and freeze new Tier-3 uploads strictly until Day Ten cutover!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "asking how Finance catches unapproved credit-card AI tools earlier next quarter",
+          "trigger_word": "finance",
+          "pause_after_ms": 400,
+          "text": "Plus Finance can flag new SaaS or AI vendor charges on corporate cards automatically. Send a friendly welcome link to our Lane-2 template instead of waiting six months!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Pass One Verdict: 10-Day Amnesty Remediation (No Shutdown Needed)",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Pass One Verdict",
+        "stamp": "AMNESTY HOLD",
+        "sub": "CONTAIN DAY 1 · MIGRATE IN 10 DAYS",
+        "tone": "hold",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "setting a supportive, rock-solid 10-day milestone",
+          "trigger_word": "amnesty",
+          "pause_after_ms": 750,
+          "text": "Pass One verdict: 10-DAY AMNESTY HOLD! Platform Engineering is lending one senior engineer to pair with your AE for ten days. Migrate onto our blessed Lane-2 corporate template, close all six exposures, wipe the personal accounts on screen, and return for official production clearance!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "visibly relieved and genuinely converted into a security champion",
+          "trigger_word": "thank",
+          "pause_after_ms": 400,
+          "text": "Thank you for rescuing the tool instead of killing it, Clara! Next time anyone on Sales has an app idea, we are starting straight on the blessed corporate template from Hour One!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Day 10 Return: Official Lane-2 Launch & Certified Personal Wipe",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Pass 2 Rescue",
+        "rungs": [
+          "Corp Cloud + KMS S3",
+          "Okta SSO + SCIM",
+          "Signed Enterprise ZDR",
+          "Audit + Certified Wipe"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "returning on Day Ten proud and holding every verification proof",
+          "trigger_word": "migrated",
+          "pause_after_ms": 400,
+          "text": "Day Ten check-in, Clara! ProposalSpark is 100 percent migrated onto our corporate Lane-2 starter template! All two hundred PDFs sit inside private KMS-encrypted S3 with sixty-second presigned URLs. Custom passwords are gone; Okta SSO plus SCIM enforces instant offboarding. All AI calls route through our signed Enterprise ZDR gateway with prompt caching!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming zero leftover data on personal accounts and clean CI gates",
+          "trigger_word": "deleted",
+          "pause_after_ms": 400,
+          "text": "Dependabot and Secret Scanning are green with pinned lockfiles, structured audit trails log every document access. AND yesterday morning Security verified live on screen that every personal bucket, DB row. Personal API key was permanently deleted!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "celebrating the textbook Shadow-to-Governed graduation",
+          "trigger_word": "graduated",
+          "pause_after_ms": 750,
+          "text": "That is how modern Security wins! You kept eighteen faster deals, eliminated six real breach vectors, and gained an official supported app! Pass Two verdict: GRADUATED TO OFFICIAL LANE-2 PRODUCTION!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "The Cultural Lesson: Amnesty Beats Punishment Every Time",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Punish vs. Rescue",
+        "bad_tag": "SHAME & BAN",
+        "bad_text": "Teams Hide Deeper",
+        "bad_meta": "MORE SHADOW IT",
+        "good_tag": "10D AMNESTY",
+        "good_text": "Keep Value · Fix Core",
+        "good_meta": "SAFE + FAST",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharing a huge leadership insight for CISOs and business VPs listening",
+          "trigger_word": "underground",
+          "pause_after_ms": 750,
+          "text": "Notice the cultural multiplier here: if a CISO shames builders who report Shadow AI apps, every other department simply hides their apps deeper underground! Offering a clear ten-day amnesty path brings every secret tool into the light voluntarily."
+        },
+        {
+          "speaker": "Sam",
+          "style": "agreeing wholeheartedly from the business leader chair",
+          "trigger_word": "other",
+          "pause_after_ms": 400,
+          "text": "Two other VPs already pinged me asking how to bring their weekend AI tools through the exact same ten-day commissary inspection!"
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Pass Two Approved: From Credit Card Hack To Inspected Corporate App",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "ProposalSpark Cleared",
+        "stamp": "LANE 2 APPROVED",
+        "sub": "OKTA · KMS · ZDR · CERTIFIED WIPE",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing Episode Eleven cleanly",
+          "trigger_word": "commissary",
+          "pause_after_ms": 400,
+          "text": "Corporate cloud ownership, private KMS storage, Okta SSO and SCIM, Enterprise ZDR, audit trails, and a certified wipe of personal accounts! Great tacos, fully inspected commissary."
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Episode Twelve on Generative UI and Sandboxed Code Builders",
+          "trigger_word": "episode",
+          "pause_after_ms": 750,
+          "text": "Grab our Episode Eleven 10-Day Shadow IT Rescue Checklist! Next in Episode Twelve: defending a Generative UI and live code-running App Builder at AppSec Review!"
+        }
+      ]
+    }
+  ]
+}
