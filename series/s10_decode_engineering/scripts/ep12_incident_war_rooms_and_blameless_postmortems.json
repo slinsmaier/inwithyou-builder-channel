@@ -1,0 +1,251 @@
+{
+  "series_id": "s10",
+  "series_title": "Decode Engineering: Executive Tech Fluency",
+  "ep_num": "12",
+  "slug": "incident_war_rooms_and_blameless_postmortems",
+  "format": "executive_briefing",
+  "phase": "Season 1 · Bridging Business & Engineering",
+  "title": "How to Show Up in a Sev-1 War Room (Without Slowing Engineers Down)",
+  "youtube_title": "Decode Engineering Ep 12: Executive Etiquette for Sev-1 Outages & Blameless Postmortems",
+  "mental_model": "Hospital Trauma Bay vs. Family Waiting Room Updates",
+  "accent": "brick",
+  "clara_label": "CLARA · VP ARCHITECTURE",
+  "sam_label": "SAM · PRODUCT & OPS LEAD",
+  "estimated_duration_sec": 310,
+  "corporate_hook": "Checkout goes down for forty minutes on a Tuesday afternoon. Three VPs jump straight into the live engineering incident call asking 'who pushed this?' and 'can you give me an exact ETA for the CEO?' every four minutes, burning the lead SRE's focus while customers sit frozen. Clara explains Incident Command roles, why mitigation always beats root-cause hunting during an outage, and how blameless postmortems actually prevent repeat failures.",
+  "tags": [
+    "sev 1 incident war room etiquette",
+    "incident commander role explained",
+    "mitigate first root cause later",
+    "blameless postmortem corporate culture",
+    "how executives handle outages",
+    "executive tech fluency",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "DECODE · 12",
+    "phase_tag": "EXECUTIVE BRIEFING",
+    "headline": "Sev-1 War Rooms",
+    "graphic_kicker": "MITIGATE · COMMS · LEARN",
+    "graphic_big": "1 VOICE",
+    "graphic_sub": "CALM BAY · FAST RECOVERY"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Executives crowd the live debugging bridge demanding root-cause forensics and exact ETAs mid-outage, then run blame-focused reviews that make teams hide subtle bugs next quarter.",
+    "production_fix": "Separate the Ops Bridge from the Stakeholder Comms channel, route all executive questions through one designated Comms Lead on a 15-minute cadence, prioritize rollback/mitigation before root-cause forensics, and enforce blameless 5-Whys postmortems with concrete owner-assigned action items.",
+    "prompt_to_probe_ai": "Draft our 1-page Incident Response Playbook defining Severity 1-3 criteria, Incident Commander vs. Comms Lead roles, a 15-minute stakeholder update template, our 60-second rollback command, and a blameless postmortem template with systemic prevention tasks.",
+    "arb_infosec_question": "If this app fails during peak business hours, who is the Incident Commander, what is our 60-second rollback switch, and where do business stakeholders receive 15-minute updates without interrupting responders?",
+    "agent_rule": "Run Sev-1 outages like a hospital trauma bay: protect responders behind an Incident Commander and Comms Lead, stop the bleeding via rollback before debugging root cause, and run blameless postmortems focused on systemic guardrails."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "When Executive Panic Doubles an Outage's Duration",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Crowded Trauma Bay",
+        "stat": "14 VPs on Call",
+        "stat_label": "Interrupting the Only Surgeon",
+        "sub": "SEPARATE OPS FROM COMMS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm, authoritative host opening Episode Twelve",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Twelve of Decode Engineering! Picture Tuesday at two PM. Your flagship customer portal or payment flow goes completely dark. Every minute costs real revenue and executive nerves spike."
+        },
+        {
+          "speaker": "Sam",
+          "style": "describing the well-meaning executive mistake everyone has seen",
+          "trigger_word": "bridge",
+          "pause_after_ms": 400,
+          "text": "I have watched fourteen directors pile onto the live engineering bridge in that exact moment. Every three minutes somebody unmutes and asks, who broke this, and when exactly will it be fixed? Meanwhile the lead engineer loses their train of thought reading server logs and the outage stretches from ten minutes to an hour!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling the hospital trauma bay mental model crisply",
+          "trigger_word": "trauma",
+          "pause_after_ms": 750,
+          "text": "Use our mental model: Hospital Trauma Bay versus Family Waiting Room Updates. <short pause> Nobody lets twelve anxious family members walk into an operating room to tap the surgeon's shoulder every ninety seconds! You keep the trauma bay quiet and disciplined, and you assign one dedicated liaison to update the waiting room on a reliable clock."
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Three Roles That Bring Instant Order to Chaos",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Clean Incident Roles",
+        "nodes": [
+          "Incident Commander",
+          "Tech Responders",
+          "Comms Lead",
+          "15-Min Status Pulse"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "defining the three crisp Incident Command roles",
+          "trigger_word": "commander",
+          "pause_after_ms": 1100,
+          "text": "High-performing engineering orgs split every Sev-1 into three clean roles within five minutes. <short pause> First, the Incident Commander owns coordination, decisions, and pacing, without touching a keyboard to debug. Second, Tech Responders keep their heads down on logs, feature flags, and rollbacks. Third, the Comms Lead translates technical status into crisp plain-English updates every fifteen minutes in a separate stakeholder channel!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting how business leaders actually become heroes during a Sev-1",
+          "trigger_word": "impact",
+          "pause_after_ms": 400,
+          "text": "And where can a PM, Ops Lead, or VP actually create huge value during a Sev-1? Feed exact business impact to the Comms Lead! Tell them which customer tier is blocked, draft the customer status banner, and keep VIP account teams informed so zero people DM the debugging engineers!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting that muting on the ops bridge is an act of leadership",
+          "trigger_word": "mute",
+          "pause_after_ms": 750,
+          "text": "If you join the technical bridge just to observe, stay strictly on mute and route every single question through the Comms Lead. Quiet discipline shaves twenty minutes off recovery time."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Stop the Bleeding First; Investigate Root Cause Tomorrow",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Mitigate Before Why",
+        "left_tag": "DURING OUTAGE",
+        "left_text": "Rollback · Flag Off · Scale",
+        "wall_text": "RESTORE",
+        "right_tag": "NEXT MORNING",
+        "right_text": "Deep Logs · Root Cause",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining why asking 'why did this happen?' mid-outage is dangerous",
+          "trigger_word": "executives",
+          "pause_after_ms": 400,
+          "text": "Executives naturally want to know WHY something broke immediately. Why do top SREs refuse to debate root cause until after the site is back up?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "drawing the trauma bay analogy cleanly",
+          "trigger_word": "rollback",
+          "pause_after_ms": 750,
+          "text": "Because in the trauma bay you stop the bleeding before running lab forensics! <short pause> If a deploy went out at one fifty-five and errors spiked at one fifty-seven, you hit the sixty-second rollback button or flip the feature flag off immediately. Restoring customers takes priority over proving which line of code misbehaved!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting fast rollback switches to earlier architecture modules",
+          "trigger_word": "tested",
+          "pause_after_ms": 400,
+          "text": "That is also why every Production Readiness Review checks for a tested one-click rollback and kill switch BEFORE launch day. An incident call is the worst time to invent an undo button."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Blameless Postmortems (Not Soft, Actually Brutally Rigorous)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Systemic Postmortem",
+        "rungs": [
+          "Exact Timeline Facts",
+          "Why Guardrails Missed It",
+          "3 Systemic Fixes Assigned",
+          "Zero Scapegoating"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "voicing a common skeptical executive question about blameless reviews",
+          "trigger_word": "soft",
+          "pause_after_ms": 400,
+          "text": "Some executives hear the phrase 'blameless postmortem' and worry it sounds soft, like zero accountability. What does blameless actually mean in serious engineering cultures?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why blaming humans leaves the real trap armed",
+          "trigger_word": "armed",
+          "pause_after_ms": 750,
+          "text": "Blameless is actually WAY tougher than scapegoating! <short pause> If an engineer accidentally ran a bad database script and you simply reprimand that person, the next tired engineer can make that exact same mistake six months later. The trap is still armed!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing the systemic questions that make outages never repeat",
+          "trigger_word": "blameless",
+          "pause_after_ms": 400,
+          "text": "A blameless postmortem assumes smart people acted with the best context available, then asks mercilessly: why did our system allow one click to break production? Why did staging tests miss it? Then you assign three concrete engineering guardrails with owners and due dates: automated CI check, permission lock, or earlier alert!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Panic and Blame vs. Calm Command and Compounding Safety",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Panic vs. Command",
+        "bad_tag": "CROWDED CALL",
+        "bad_text": "Blame & Guessing",
+        "bad_meta": "SLOW · REPEAT BUGS",
+        "good_tag": "IC + COMMS",
+        "good_text": "Rollback & Guardrail",
+        "good_meta": "FAST · STRONGER",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "observing what happens culturally when leaders model blameless curiosity",
+          "trigger_word": "surface",
+          "pause_after_ms": 400,
+          "text": "Notice the massive cultural bonus too! When teams know executives will not ambush them with blame, engineers surface near-misses and flaky dependencies EARLY, weeks before a customer ever feels pain!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reinforcing that every outage should leave the company permanently safer",
+          "trigger_word": "tuition",
+          "pause_after_ms": 750,
+          "text": "Think of every Sev-1 outage as expensive tuition you already paid. A sharp, blameless postmortem makes sure you actually keep the lesson."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Protect the Responders, Own the Comms, Fix the System",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Lead Under Fire",
+        "stamp": "CALM COMMAND",
+        "sub": "ROLLBACK FIRST · 15M UPDATES · SYSTEM FIX",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Twelve sharply",
+          "trigger_word": "protect",
+          "pause_after_ms": 400,
+          "text": "Next time alarms fire, protect the trauma bay, channel executive updates through one Comms Lead every fifteen minutes, roll back first, and turn the postmortem into permanent guardrails!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing to Episode Thirteen smoothly",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Download our Episode Twelve 1-Page War Room & Postmortem Template in the guide. Next in Episode Thirteen, we unpack why 'just rename that one API field' can silently shatter fourteen partner integrations!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "series_id": "s10",
+  "series_title": "Decode Engineering: Executive Tech Fluency",
+  "ep_num": "13",
+  "slug": "api_versioning_breaking_changes_and_deprecations",
+  "format": "executive_briefing",
+  "phase": "Season 1 · Bridging Business & Engineering",
+  "title": "Why 'Just Rename That Field' Breaks 14 Partner Apps (API Versioning)",
+  "youtube_title": "Decode Engineering Ep 13: API Versioning, Backward Compatibility & Safe Deprecation Calendars",
+  "mental_model": "Changing Highway Exit Numbers While Semi-Trucks Are En Route",
+  "accent": "slate",
+  "clara_label": "CLARA · VP ARCHITECTURE",
+  "sam_label": "SAM · PRODUCT & OPS LEAD",
+  "estimated_duration_sec": 308,
+  "corporate_hook": "Marketing rebrands 'Customer Tier' to 'Account Plan' and asks Engineering to rename `customer_tier` in the JSON API before Friday's launch. Two hours after deploy, fourteen enterprise customers' billing exports and your own mobile app crash simultaneously. Clara explains backward compatibility, additive changes vs. breaking changes, and the 90-day sunset playbook that keeps partner ecosystems unbroken.",
+  "tags": [
+    "api versioning explained non engineers",
+    "breaking changes vs additive changes",
+    "backward compatibility product management",
+    "api deprecation sunset header calendar",
+    "why renaming fields breaks integrations",
+    "executive tech fluency",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "DECODE · 13",
+    "phase_tag": "EXECUTIVE BRIEFING",
+    "headline": "Never Break APIs",
+    "graphic_kicker": "ADD · DUAL-SEND · SUNSET",
+    "graphic_big": "V1 -> V2",
+    "graphic_sub": "KEEP OLD EXITS OPEN"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Renaming, deleting, or changing the data type of an existing API JSON field or webhook payload in place because the team only checked its own web frontend.",
+    "production_fix": "Treat every live API contract as immutable for existing callers: make additive changes only (return both old and new fields during transition), version breaking structural shifts explicitly (`/v1/` to `/v2/`), track live caller telemetry, and enforce a documented 90-day sunset window before removal.",
+    "prompt_to_probe_ai": "Audit our proposed API schema update for breaking changes (renamed keys, deleted fields, changed types, stricter required inputs, altered enum values). Rewrite the rollout as a backward-compatible additive migration with `/v1` compatibility and a sunset tracking plan.",
+    "arb_infosec_question": "Does this API or webhook update preserve 100% backward compatibility for existing mobile builds, ERP jobs, and partner clients, and how are we measuring remaining v1 traffic before sunset?",
+    "agent_rule": "Never rename, delete, or change the type of a live API or webhook field in place. Ship additive fields first, isolate structural breaks behind explicit `/v2/` versions, and sunset old contracts only after telemetry confirms zero active callers."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Five-Minute Marketing Rename That Broke 14 Customers",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "One Rename, 14 Outages",
+        "stat": "14 Broken Apps",
+        "stat_label": "Renamed Field in Live JSON",
+        "sub": "APIS ARE LEGAL CONTRACTS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp host opening Episode Thirteen",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Thirteen of Decode Engineering! Today we decode why engineers look terrified whenever someone casually asks, hey, can we just rename that one field in the API before Friday?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "telling the classic rebrand-breaks-everything story",
+          "trigger_word": "rebrand",
+          "pause_after_ms": 400,
+          "text": "This happens after almost every corporate rebrand! Marketing updates the product label from Customer Tier to Account Plan. Someone asks Engineering to change `customer_tier` to `account_plan` in the API response so everything stays tidy. Two hours after deploy, your iOS app crashes and fourteen enterprise customers' nightly ERP scripts fail!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling the highway exit mental model crisply",
+          "trigger_word": "highway",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: Changing Highway Exit Numbers While Semi-Trucks Are En Route. <short pause> You do not control every truck on the interstate! Customers have older iPhone builds, Zapier flows, PowerBI scripts, and Workday connectors hardcoded to take Exit 42. If you swap the sign to Exit 88 overnight, every truck misses its turn!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "What Counts as a Safe Change vs. a Breaking Change",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Safe vs. Breaking",
+        "left_tag": "SAFE · ADDITIVE",
+        "left_text": "Add Optional New Field",
+        "wall_text": "RULE",
+        "right_tag": "BREAKING",
+        "right_text": "Rename · Delete · Retype",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "teaching the exact four-item breaking change checklist plainly",
+          "trigger_word": "product",
+          "pause_after_ms": 1100,
+          "text": "Every product and ops leader should memorize the four silent API breakers! <short pause> Breaker One: renaming ANY existing JSON key. Breaker Two: deleting a field or endpoint. Breaker Three: changing a data type, like turning a plain number `50` into a text string `\"50.00\"`. Breaker Four: making an optional input suddenly required!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "contrasting that with safe additive evolution",
+          "trigger_word": "additive",
+          "pause_after_ms": 400,
+          "text": "And what IS completely safe to ship on a Tuesday afternoon without waking up partners? Additive changes! Adding a brand-new optional field alongside the old one, or adding a brand-new endpoint, while leaving every existing key untouched."
+        },
+        {
+          "speaker": "Clara",
+          "style": "clarifying UI labels vs. API keys cleanly",
+          "trigger_word": "decoupled",
+          "pause_after_ms": 750,
+          "text": "Remember this easy trick for rebrands too: your frontend UI text is completely decoupled from your backend API keys! You can change the screen label to Account Plan in ten minutes while leaving `customer_tier` rock-solid in the API forever."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Dual-Publishing and Explicit /v1 to /v2 Versioning",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Safe API Upgrade",
+        "nodes": [
+          "Ship v2 / New Key",
+          "Keep v1 Alive",
+          "Email Active Callers",
+          "Sunset at Zero"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how companies actually retire messy legacy APIs cleanly",
+          "trigger_word": "okay",
+          "pause_after_ms": 400,
+          "text": "Okay, but what if our old Version One API design is genuinely broken and we truly need a cleaner Version Two contract? How do top platforms move partners safely?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "walking through the four-step API lifecycle cleanly",
+          "trigger_word": "sunset",
+          "pause_after_ms": 750,
+          "text": "Run the four-step highway transition! <short pause> Step One: open the new lane beside the old one by launching `/v2/` or sending BOTH `customer_tier` and `account_plan` side by side. Step Two: publish a clear Sunset Date ninety days to six months out, depending on customer tier. Step Three: log which exact API keys still call `/v1/` every week and proactively email those specific accounts with copy-paste migration examples. Step Four: close `/v1/` only when telemetry drops near zero!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "pointing out why proactive caller telemetry beats silent countdown clocks",
+          "trigger_word": "telemetry",
+          "pause_after_ms": 400,
+          "text": "Look how respectful that telemetry check is! Instead of discovering your biggest enterprise client broke on Sunset Day, Account Managers reach out thirty days early with an exact list of the three endpoints that client still hits."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Internal Apps Break Too (Webhooks, BI & Mobile)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Hidden API Callers",
+        "rungs": [
+          "Older iOS / Android Builds",
+          "Nightly Snowflake / BI Jobs",
+          "Zapier & Workato Flows",
+          "Partner ERP Scripts"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warning that internal-only tools still suffer breaking-change outages",
+          "trigger_word": "mobile",
+          "pause_after_ms": 750,
+          "text": "Do not assume this only matters for external public APIs! Even inside one company, your own mobile app users sit on versions from three months ago. Your finance team has a Snowflake pipeline parsing JSON fields at midnight, and Ops built six Workato recipes reading your webhook payload!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "catching the common AI coding trap around API refactors",
+          "trigger_word": "coding",
+          "pause_after_ms": 400,
+          "text": "Coding agents love to 'clean up' messy old field names during a refactor because the agent only reads the current repo! If your prompt does not explicitly lock existing API field names, an AI refactor can quietly break five downstream warehouse tables in one pull request."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Rename in Place vs. Additive Sunset Discipline",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Tidy vs. Safe",
+        "bad_tag": "IN-PLACE RENAME",
+        "bad_text": "Silent Breaks",
+        "bad_meta": "ANGRY PARTNERS",
+        "good_tag": "ADD + SUNSET",
+        "good_text": "Zero-Break Move",
+        "good_meta": "TRACKED · CALM",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "summarizing the executive mindset shift on API stability",
+          "trigger_word": "promise",
+          "pause_after_ms": 400,
+          "text": "An API is not internal scratch paper. It is a live commercial promise to every customer script, mobile phone, and BI dashboard wired to your company!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting automated contract testing as the engineering safety net",
+          "trigger_word": "contract",
+          "pause_after_ms": 750,
+          "text": "Ask Engineering to run automated OpenAPI contract diff checks in CI! If any pull request accidentally deletes or retypes a live field, CI blocks the merge automatically before a single truck misses Exit 42."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Keep Old Exits Open Until Every Truck Moves Over",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Protect Every Caller",
+        "stamp": "BACKWARD SAFE",
+        "sub": "ADDITIVE FIRST · V2 LANE · TELEMETRY SUNSET",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "delivering the crisp closing rule",
+          "trigger_word": "additive",
+          "pause_after_ms": 400,
+          "text": "Change screen labels freely, keep API changes strictly additive, isolate real breaks in Version Two, and retire Version One only when caller telemetry hits zero!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "setting up Episode Fourteen smoothly",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Episode Thirteen Breaking-Change Audit Checklist in the guide. Next in Episode Fourteen, we dissect the SaaS Customization Trap, when innocent low-code workflows silently turn into unmaintainable corporate spaghetti!"
+        }
+      ]
+    }
+  ]
+}

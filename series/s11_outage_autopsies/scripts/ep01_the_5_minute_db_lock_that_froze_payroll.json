@@ -1,0 +1,260 @@
+{
+  "series_id": "s11",
+  "series_title": "Outage Autopsies: Corporate Software & AI Meltdowns",
+  "ep_num": "01",
+  "slug": "the_5_minute_db_lock_that_froze_payroll",
+  "format": "forensic_autopsy",
+  "phase": "Season 2 · Database & Migration Meltdowns",
+  "title": "The 5-Minute Database Migration Lock That Froze Global Payroll",
+  "youtube_title": "Outage Autopsies Ep 01: How One Innocent ALTER TABLE Migration Froze Global Payroll",
+  "mental_model": "NTSB Black-Box Investigation of a Highway Bridge Closure at Rush Hour",
+  "accent": "brick",
+  "clara_label": "CLARA · CHIEF INVESTIGATOR",
+  "sam_label": "SAM · INCIDENT ANALYST",
+  "estimated_duration_sec": 355,
+  "corporate_hook": "At 9:04 AM on payday Friday, an engineer runs a harmless-looking 1-line database migration to add a new index and backfill a column on the 40-million-row `payroll_ledger` table. Within 90 seconds, every employee portal times out, the app servers crash out of memory, and direct-deposit batching stalls for two hours. Clara and Sam open the NTSB black box to trace the exact lock-queue chain reaction and show the 3-line Postgres rule that makes schema deploys invisible.",
+  "tags": [
+    "database migration outage postmortem",
+    "postgres access exclusive lock explained",
+    "lock_timeout create index concurrently",
+    "zero downtime database migrations",
+    "outage autopsies non engineers",
+    "software incident case study",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "AUTOPSY · 01",
+    "phase_tag": "OUTAGE AUTOPSIES",
+    "headline": "The Payroll Freeze",
+    "graphic_kicker": "1 SQL LINE · 40M ROWS",
+    "graphic_big": "LOCKED",
+    "graphic_sub": "SET LOCK TIMEOUT FIRST"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Running plain ORM migrations (`ALTER TABLE`, `CREATE INDEX`, or full-table backfills) directly against busy production tables without `CONCURRENTLY` or `lock_timeout` during peak business hours.",
+    "production_fix": "Enforce `SET lock_timeout = '2s'` at the top of every migration so blocked DDL aborts safely instead of queuing live traffic, always use `CREATE INDEX CONCURRENTLY`, add columns nullable first, and backfill data in throttled 5,000-row batches.",
+    "prompt_to_probe_ai": "Audit this database migration script as if the target table holds 40 million live rows under peak read/write traffic. Identify any `ACCESS EXCLUSIVE` lock or table rewrite risk, add `lock_timeout`, convert indexes to `CONCURRENTLY`, and split backfills into safe batches.",
+    "arb_infosec_question": "Does our CI migration linter block plain `CREATE INDEX` and non-nullable backfills, and does every production migration enforce a short `lock_timeout` so it can never queue live requests?",
+    "agent_rule": "Never run unguarded DDL on busy production tables. Enforce `SET lock_timeout = '2s'`, use `CREATE INDEX CONCURRENTLY`, add new columns nullable first, and run data backfills in small throttled batches outside long locks."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box 09:04 AM: One Tiny Deploy Freezes Payday Friday",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Payday Goes Dark",
+        "stat": "90 Seconds",
+        "stat_label": "From 1-Line Deploy to Total Freeze",
+        "sub": "40M-ROW TABLE LOCKED SOLID",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp, gripping forensic investigator launching Season Two",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Series Eleven of the InWithYou Builder Channel: Outage Autopsies! Every episode opens the black box on a real-world corporate software meltdown so you spot the exact dominoes before your own team ever triggers them."
+        },
+        {
+          "speaker": "Sam",
+          "style": "setting the tense Friday morning timeline sharply",
+          "trigger_word": "payday",
+          "pause_after_ms": 400,
+          "text": "Black-box timestamp: nine oh-four AM on Payday Friday. A product team ships a tiny reporting feature that adds one index and updates one status flag on the forty-million-row payroll ledger table. Staging had only four hundred rows, so the migration finished in twelve milliseconds and passed every test!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reporting the immediate cascading crash",
+          "trigger_word": "ninety",
+          "pause_after_ms": 750,
+          "text": "Ninety seconds after that deploy hits production, every single app screen spins forever. Payroll approvals freeze, HR dashboards return HTTP 504 timeouts, and all twelve app servers exhaust their database connection pools and restart in a panic!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: Closing an Eight-Lane Bridge Without a Detour",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "The Lock Queue Pileup",
+        "left_tag": "1 MIGRATION",
+        "left_text": "Waits For Exclusive Lock",
+        "wall_text": "BLOCKS",
+        "right_tag": "2,000 QUERIES",
+        "right_text": "Piled Behind That Wait",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "introducing the NTSB highway bridge mental model cleanly",
+          "trigger_word": "bridge",
+          "pause_after_ms": 1100,
+          "text": "Think like an NTSB crash investigator inspecting a highway bridge! <short pause> One maintenance truck pulls up at nine AM rush hour demanding to close ALL eight lanes to paint a new stripe. A single slow reporting query already crossing the bridge takes forty seconds to finish. While the paint truck waits for that one slow car, Postgres puts EVERY new incoming car BEHIND the paint truck!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining the terrifying hidden lock-queue physics clearly",
+          "trigger_word": "queue",
+          "pause_after_ms": 400,
+          "text": "Wait, read that lock queue twice! The migration had NOT even started rewriting the table yet! Simply WAITING in line for an Access Exclusive lock blocked two thousand ordinary payroll reads behind it, turning a two-second maintenance wait into a total bridge standstill!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: The Two Fatal Lines Inside One Migration",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Two Fatal Lines",
+        "slip_title": "BAD_MIGRATION.SQL",
+        "lines": [
+          "CREATE INDEX idx_pay ON ledger(org);",
+          "UPDATE ledger SET v = 'v2';"
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "putting the exact culprit SQL lines under the microscope",
+          "trigger_word": "responders",
+          "pause_after_ms": 400,
+          "text": "When responders opened the black box, they found two innocent-looking lines generated automatically by the team's ORM and coding assistant! Line One ran plain `CREATE INDEX`, which freezes EVERY write on the payroll table while scanning all forty million rows. Line Two ran one giant `UPDATE` touching every single row in one massive transaction!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing why even killing the deploy took ten terrifying minutes",
+          "trigger_word": "worst",
+          "pause_after_ms": 750,
+          "text": "Worst of all, rolling back the web app servers did NOTHING! The database lock stayed stuck inside Postgres until an SRE logged directly into the database console and canceled the stuck migration query manually!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Why Staging Tests and Code Reviews Completely Missed It",
+      "visual": {
+        "layout": "ladder",
+        "headline": "3 Blind Spots Exposed",
+        "rungs": [
+          "400 vs. 40M Rows",
+          "Zero Load In Test",
+          "No DDL Linter",
+          "Payday Deploy"
+        ],
+        "highlight_index": 0,
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "calling out why smart teams walk straight into this trap",
+          "trigger_word": "four",
+          "pause_after_ms": 400,
+          "text": "Notice why zero red flags went off before launch! In staging, four hundred rows rewrite in twelve milliseconds with zero concurrent users clicking buttons! An AI coding tool writing a migration has zero idea whether your production table holds four hundred rows or forty million!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why human code review alone fails on DDL safety",
+          "trigger_word": "linter",
+          "pause_after_ms": 750,
+          "text": "Humans reading a pull request see one clean line of SQL and click Approve. Without an automated migration safety linter in CI, lock bombs slip straight into production every single month."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The 3-Rule Zero-Lock Fix That Makes Schema Changes Boring",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Zero-Lock Migration",
+        "nodes": [
+          "SET lock_timeout 2s",
+          "INDEX CONCURRENTLY",
+          "Add Nullable Column",
+          "Batch Backfill 5K"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "presenting the exact three-part engineering fix crisply",
+          "trigger_word": "timeout",
+          "pause_after_ms": 750,
+          "text": "Now look at the permanent three-part safety guardrail! <short pause> Rule One: put `SET lock_timeout = '2s'` at the very top of every migration! If the paint truck cannot grab the bridge cleanly within two seconds, it politely steps aside and retries later instead of blocking two thousand payroll users!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "delivering Rules Two and Three cleanly",
+          "trigger_word": "concurrently",
+          "pause_after_ms": 400,
+          "text": "Rule Two: always build production indexes using `CREATE INDEX CONCURRENTLY`, which paints one lane at a time while traffic keeps moving at full speed! Rule Three: never update forty million rows in one giant lock! Add the new column nullable first, then run a background worker that backfills five thousand rows per second with tiny pauses in between!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Plain ORM DDL vs. Lock-Timeout Zero-Downtime Discipline",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Freeze vs. Flow",
+        "bad_tag": "PLAIN ALTER",
+        "bad_text": "8-Lane Closure",
+        "bad_meta": "2HR PAYROLL OUTAGE",
+        "good_tag": "LOCK TIMEOUT",
+        "good_text": "Concurrent + Batch",
+        "good_meta": "ZERO DOWNTIME",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "giving business leaders the one question that saves Payday Friday",
+          "trigger_word": "question",
+          "pause_after_ms": 400,
+          "text": "Next time your team ships a change touching a big table before payday, ask one calm executive question. Does this migration enforce a two-second lock timeout and build indexes concurrently?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming how fast CI tools like Squawk enforce this automatically",
+          "trigger_word": "ci",
+          "pause_after_ms": 750,
+          "text": "Drop a free migration linter like Squawk into GitHub CI! It blocks dangerous table locks automatically before a human ever has to catch them."
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Protect the Bridge Before Painting the Lane",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Case 01 Closed",
+        "stamp": "LOCK GUARDED",
+        "sub": "2S TIMEOUT · CONCURRENT INDEX · 5K BATCHES",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Autopsy One crisply",
+          "trigger_word": "abort",
+          "pause_after_ms": 400,
+          "text": "Enforce a two-second `lock_timeout` so migrations abort instead of queuing customers, build every index `CONCURRENTLY`, and backfill big tables in tiny throttled batches!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Autopsy Two on the 40x double-charged webhook meltdown",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Case 01 Migration Safety Checklist in the guide. Next in Autopsy Two, we open the black box on a single retried payment webhook that accidentally billed fourteen hundred enterprise accounts up to forty times!"
+        }
+      ]
+    }
+  ]
+}

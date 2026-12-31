@@ -1,0 +1,237 @@
+{
+  "series_id": "s10",
+  "series_title": "Decode Engineering: Executive Tech Fluency",
+  "ep_num": "15",
+  "slug": "cloud_and_ai_unit_economics_for_finance",
+  "format": "executive_briefing",
+  "phase": "Season 1 · Bridging Business & Engineering",
+  "title": "Cloud & AI Unit Economics: Reading a FinOps Forecast Like a CFO",
+  "youtube_title": "Decode Engineering Ep 15: Cloud & AI Unit Economics, Gross Margin & Token FinOps for Executives",
+  "mental_model": "Metered Electric Grid vs. All-You-Can-Eat Buffet",
+  "accent": "moss",
+  "clara_label": "CLARA · VP ARCHITECTURE",
+  "sam_label": "SAM · PRODUCT & OPS LEAD",
+  "estimated_duration_sec": 310,
+  "corporate_hook": "A B2B SaaS company launches a beloved 'unlimited AI assistant' inside its $49/seat plan. Adoption explodes, gross margin plunges from 81% to 54% in one quarter, and Finance demands an immediate feature freeze. Clara breaks down Cloud and AI Unit Economics (fixed vs. variable costs, cost per active workflow, model tiering, and prompt caching) so Finance, Product, and Engineering price AI features profitably before launch.",
+  "tags": [
+    "ai unit economics saas gross margin",
+    "finops for non technical executives",
+    "llm token cost forecasting",
+    "cloud cost per customer explained",
+    "pricing ai features profitably",
+    "executive tech fluency",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "DECODE · 15",
+    "phase_tag": "EXECUTIVE BRIEFING",
+    "headline": "AI Unit Economics",
+    "graphic_kicker": "MARGIN · TOKENS · TIERS",
+    "graphic_big": "81% -> 54%",
+    "graphic_sub": "PRICE EVERY METERED RUN"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Pricing AI-powered features as flat 'unlimited' seats while routing every click to the most expensive frontier model with uncached full-document context and zero per-tenant spend ceilings.",
+    "production_fix": "Model Cost-Per-Workflow before launch (tokens + retrieval + compute), tag every cloud and LLM call by `feature_id` and `tenant_id`, route 80% of extraction work to fast/cheap models, turn on prompt caching, and enforce soft alerts plus hard monthly tenant quotas.",
+    "prompt_to_probe_ai": "Build a pre-launch Unit Economics model for this feature: estimate average and P99 tokens/run, monthly runs per user, fast-vs-frontier model routing savings, prompt-caching hit rate, and exact gross margin impact at our target seat price.",
+    "arb_infosec_question": "What is our verified Cost-Per-Workflow and P99 power-user cost for this AI feature, and what automated spend cap prevents one heavy customer from turning their account margin negative?",
+    "agent_rule": "Treat every LLM call and cloud query as metered electricity, never free software marginal cost. Require a Cost-Per-Workflow sheet, tenant cost tags, fast-tier routing, caching, and hard spend caps before launching any AI feature."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Viral AI Feature That Wrecked Gross Margin",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Success Hurt Margin",
+        "stat": "81% -> 54%",
+        "stat_label": "Gross Margin After Unlimited AI",
+        "sub": "METERS RUN ON EVERY CLICK",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, direct host opening Episode Fifteen",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Fifteen of Decode Engineering! Today we bridge the toughest conversation between the CFO and the CTO. Cloud and AI Unit Economics."
+        },
+        {
+          "speaker": "Sam",
+          "style": "recounting the painful SaaS gross-margin surprise hitting companies right now",
+          "trigger_word": "margin",
+          "pause_after_ms": 400,
+          "text": "Look at what just happened to a fast-growing software company! Product launched an 'unlimited AI assistant' inside their forty-nine dollar per seat plan. Customers loved it! Usage tripled in thirty days, and suddenly SaaS gross margin crashed from eighty-one percent down to fifty-four percent!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing the metered electric grid mental model cleanly",
+          "trigger_word": "buffet",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: Metered Electric Grid versus All-You-Can-Eat Buffet. <short pause> Classic SaaS software behaved like a digital textbook: once written, serving user ten thousand cost pennies. Generative AI behaves like electricity! Every single button click spins a real GPU meter. Sell unlimited electricity at a flat buffet price, and your heaviest fans quietly bankrupt your margin!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Four Numbers Every Leader Must Read on a FinOps Sheet",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 CFO Cloud Numbers",
+        "rungs": [
+          "Fixed vs. Metered",
+          "Cost Per Workflow",
+          "P99 Whale Cost",
+          "Spend By Feature"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "unpacking the exact four FinOps metrics in crisp financial English",
+          "trigger_word": "workflow",
+          "pause_after_ms": 1100,
+          "text": "Stop reading raw AWS or OpenAI invoices full of confusing SKU names! Ask Engineering for four business-readable numbers instead. <short pause> Number One: Fixed Base Cost (databases and servers running at zero users) versus Variable Meter Cost. Number Two: Cost Per Completed Workflow, like twelve cents per analyzed contract. Number Three: P99 Power-User Cost, because the top one percent of heavy users often drive forty percent of your AI bill! Number Four: Cost Tagged by Feature and Customer!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting why raw total cloud spend tells you nothing useful",
+          "trigger_word": "revenue",
+          "pause_after_ms": 400,
+          "text": "That is huge! Total cloud spend going up twenty percent is awesome if revenue grew fifty percent and Cost Per Workflow dropped in half! Without unit economics, Finance ends up cutting the exact infrastructure powering profitable growth."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Three Engineering Levers That Cut AI Spend by 70 Percent",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "3 Margin Levers",
+        "nodes": [
+          "Route Fast Models",
+          "Cache Static Context",
+          "Cap Loops & Retries",
+          "70% Lower Bill"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how Engineering drops an expensive AI prototype bill without hurting quality",
+          "trigger_word": "levers",
+          "pause_after_ms": 400,
+          "text": "When our CFO sees a forty-cent Cost Per Workflow in a prototype, what are the three fastest engineering levers to cut that bill before we raise prices?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "laying out model routing, prompt caching, and loop caps cleanly",
+          "trigger_word": "routing",
+          "pause_after_ms": 750,
+          "text": "Lever One is Model Routing! Send eighty percent of simple classification, tagging, and extraction tasks to tiny fast models costing ten X less, and reserve frontier reasoning models only for hard synthesis steps! Lever Two is Prompt Caching, so you stop paying full price to re-read the exact same thirty-page company handbook on every user question! Lever Three is Hard Loop and Output Caps, stopping runaway retries and multi-agent loops dead in their tracks!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "mentioning deterministic code replacing pointless LLM calls",
+          "trigger_word": "deterministic",
+          "pause_after_ms": 400,
+          "text": "Plus my favorite zero-cost lever from Series Seven: move repeatable cron scrapes, sorting, and math back into plain deterministic Python! Zero tokens beats cheap tokens every single time."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Aligning Pricing Models With Metered Reality",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Pricing Must Match",
+        "left_tag": "FLAT SEAT",
+        "left_text": "Include Fair-Use Cap",
+        "wall_text": "ALIGN",
+        "right_tag": "HEAVY AI",
+        "right_text": "Credits or Outcome Tier",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining how Product and Finance align packaging cleanly",
+          "trigger_word": "packaging",
+          "pause_after_ms": 750,
+          "text": "Once Engineering cuts unit cost by seventy percent, Product and Finance match the commercial packaging! <short pause> For lightweight AI features, bundle a generous visible Fair-Use Cap into the flat seat price so normal users never feel nickeled-and-dimed while whales cannot drain margin. For heavy autonomous runs like deep contract audits or video generation, price cleanly by usage credits or completed outcomes!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding automated anomaly alerts so CFOs never face end-of-month surprises",
+          "trigger_word": "anomaly",
+          "pause_after_ms": 400,
+          "text": "And wire a twenty-four-hour Spend Anomaly Alert straight into a shared Finance and Engineering Slack channel! Catching a runaway staging script at two hundred dollars on Tuesday beats finding a twenty-thousand-dollar surprise on the first of the month."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Blind Flat Pricing vs. Metered FinOps Discipline",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Buffet vs. Meter",
+        "bad_tag": "UNLIMITED AI",
+        "bad_text": "Untagged Spend",
+        "bad_meta": "MARGIN CRASH",
+        "good_tag": "UNIT FINOPS",
+        "good_text": "Tiered + Capped",
+        "good_meta": "HEALTHY GROSS MARGIN",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "highlighting how shared unit metrics end Finance vs. Engineering friction",
+          "trigger_word": "spreadsheet",
+          "pause_after_ms": 400,
+          "text": "Put Cost Per Workflow and P99 Whale Cost onto one shared quarterly spreadsheet! Suddenly Finance stops treating Engineering as a mystery black hole, and Engineering designs leaner architectures on Day One."
+        },
+        {
+          "speaker": "Clara",
+          "style": "summarizing the strategic edge of FinOps literacy",
+          "trigger_word": "profitable",
+          "pause_after_ms": 750,
+          "text": "Every AI feature is both a product design decision and a gross-margin decision. Leaders who model both together build profitable AI businesses while competitors bleed cash on viral demos."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Price the Meter Before You Flip the Switch",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Protect Every Margin",
+        "stamp": "UNIT ECONOMICAL",
+        "sub": "COST PER RUN · ROUTE TIERS · HARD CAPS",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "delivering the crisp closing rule",
+          "trigger_word": "tag",
+          "pause_after_ms": 400,
+          "text": "Model Cost Per Workflow and P99 whales before launch, tag spend by feature and tenant, route smartly with caching, and never sell uncapped GPU buffets!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "setting up Episode Sixteen on Platform Engineering and Paved Roads",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Episode Fifteen Unit Economics Worksheet in the guide. Next in Episode Sixteen, we decode why engineering VPs keep asking to fund Platform Teams and Golden Paths, and how Paved Roads multiply company velocity!"
+        }
+      ]
+    }
+  ]
+}

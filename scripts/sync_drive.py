@@ -28,6 +28,10 @@ SERIES_DRIVE_NAMES = {
     "s08_build_it_right": "S08 - Build It Right Blueprints",
     "s09_the_arb_room": "S09 - The ARB Room",
     "s10_decode_engineering": "S10 - Decode Engineering",
+    "s11_outage_autopsies": "S11 - Outage Autopsies & Postmortems",
+    "s12_build_it_right_s2_agentic": "S12 - Build It Right S2 (Agentic & Vertical AI)",
+    "s13_modern_data_bi_governance": "S13 - Modern Data Platforms, dbt & BI Governance",
+    "s14_enterprise_ai_governance": "S14 - Enterprise AI Governance & Org Playbooks",
 }
 
 

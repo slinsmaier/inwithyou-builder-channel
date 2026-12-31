@@ -1,0 +1,261 @@
+{
+  "series_id": "s11",
+  "series_title": "Outage Autopsies: Corporate Software & AI Meltdowns",
+  "ep_num": "03",
+  "slug": "the_cdn_cache_header_that_leaked_ceo_pay",
+  "format": "forensic_autopsy",
+  "phase": "Season 2 · Caching, Edge & Identity Leaks",
+  "title": "The Single CDN Cache Header That Exposed Executive Salaries to Every Employee",
+  "youtube_title": "Outage Autopsies Ep 03: How One Misconfigured CDN Cache Header Leaked Private Employee Data",
+  "mental_model": "NTSB Black-Box Investigation of a Photocopier Taping One VIP's Medical Chart to the Lobby Wall",
+  "accent": "slate",
+  "clara_label": "CLARA · CHIEF INVESTIGATOR",
+  "sam_label": "SAM · INCIDENT ANALYST",
+  "estimated_duration_sec": 345,
+  "corporate_hook": "To speed up a sluggish internal HR benefits portal before open enrollment, a builder enables 'Cache Everything' on the CDN and adds `Cache-Control: public, max-age=300` in middleware. The CFO logs in at 8:01 AM to check her equity vesting. For the next five minutes, every employee who opens the portal receives the CFO's exact compensation JSON straight from the CDN edge without ever hitting the backend! Clara and Sam open the black box.",
+  "tags": [
+    "cdn web cache deception leak postmortem",
+    "cache control private no store auth",
+    "cloudflare cache everything data leak",
+    "authenticated route caching vulnerability",
+    "outage autopsies non engineers",
+    "infosec caching best practices",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "AUTOPSY · 03",
+    "phase_tag": "OUTAGE AUTOPSIES",
+    "headline": "The CDN Data Leak",
+    "graphic_kicker": "1 CACHE HEADER · 800 LEAKS",
+    "graphic_big": "NO-STORE",
+    "graphic_sub": "NEVER EDGE-CACHE AUTH"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Adding blanket `Cache-Control: public` headers or aggressive CDN 'Cache Everything' page rules to speed up an app that serves authenticated, user-specific JSON or HTML.",
+    "production_fix": "Strictly separate public hashed static assets (`/assets/app-a91f.js`, CDN-cached 1 year) from authenticated routes (`/api/*`, `/app/*`), enforce `Cache-Control: private, no-store` plus `Vary: Cookie, Authorization` via global auth middleware, and add an automated CI test checking headers on every private route.",
+    "prompt_to_probe_ai": "Audit our web framework middleware and CDN rules to guarantee zero authenticated HTML pages or API responses can ever be stored by a shared proxy or CDN edge. Add global `Cache-Control: private, no-store` on all logged-in routes plus an automated test verifying it.",
+    "arb_infosec_question": "Does every authenticated API and SSR route emit `Cache-Control: private, no-store`, and does our CDN explicitly bypass edge caching whenever a session cookie or Authorization header is present?",
+    "agent_rule": "Never edge-cache authenticated user data. Serve only immutable hashed static assets on the CDN, enforce `Cache-Control: private, no-store` globally on every logged-in route, and assert that header in automated CI tests."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box 08:02 AM: An Intern Opens Benefits and Sees the CFO's Pay",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Wrong Profile On Screen",
+        "stat": "800 Employees",
+        "stat_label": "Served CFO's Cached JSON For 5 Min",
+        "sub": "BACKEND NEVER EVEN SAW THEM",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp forensic investigator opening Autopsy Three",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Autopsy Three! Today we dissect one of the scariest breaches in modern web architecture. Your database, Okta login, and Postgres RLS can all be 100 percent perfect, yet you can STILL leak executive payroll!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "setting the chilling 8:01 AM open-enrollment scene",
+          "trigger_word": "enrollment",
+          "pause_after_ms": 400,
+          "text": "Black-box timestamp: eight oh-one AM on Open Enrollment Monday! The HR portal felt sluggish during testing, so a well-meaning builder flipped on aggressive CDN caching to make pages snap open fast! At eight oh-one, the CFO logs in and loads her compensation and equity summary. At eight oh-two, an intern in Austin refreshes the portal and stares directly at the CFO's salary, bonus target, and vesting schedule!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "revealing the terrifying 5-minute blast window",
+          "trigger_word": "five",
+          "pause_after_ms": 750,
+          "text": "For the next five agonizing minutes, every single employee routed through that regional CDN edge received the exact same cached snapshot of the CFO's private JSON! Not a single request even reached the backend authorization code!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: Taping a VIP's Chart to the Lobby Photocopier",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Edge Bypassed Auth",
+        "left_tag": "CDN EDGE LOBBY",
+        "left_text": "Serves Saved Copy By URL",
+        "wall_text": "LEAK",
+        "right_tag": "SECURE VAULT",
+        "right_text": "Okta + RLS Never Called",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "unveiling the lobby photocopier mental model crisply",
+          "trigger_word": "photocopier",
+          "pause_after_ms": 1100,
+          "text": "Picture our mental model: A Lobby Receptionist With a Photocopier! <short pause> A Content Delivery Network sits OUTSIDE your bank vault to hand out public brochures like your company logo and JavaScript files in twenty milliseconds. Now suppose you tell that lobby receptionist `Cache-Control: public` on `/api/my-comp`. The receptionist photocopies the first person's private chart, tapes it up, and hands copies to everyone for five minutes!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining why the exact same URL path tricked the CDN completely",
+          "trigger_word": "url",
+          "pause_after_ms": 400,
+          "text": "Notice why `/api/my-comp` triggered the catastrophe! Every employee calls the EXACT same URL path! The server tells Jane apart from the CFO using a private session cookie, NOT the URL! By default, a shared CDN ignores cookies when `Cache-Control: public` is turned on, so it treats the URL as one shared public page!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: One Copy-Pasted Performance Snippet",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "One Toxic Header",
+        "slip_title": "PERFORMANCE_MIDDLEWARE.TS",
+        "lines": [
+          "// AI suggested for fast loads:",
+          "res.setHeader('Cache-Control',",
+          "  'public, s-maxage=300');"
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing how an innocent prompt caused the security disaster",
+          "trigger_word": "faster",
+          "pause_after_ms": 400,
+          "text": "Look at the prompt that created this breach! The builder asked their coding assistant, 'make my Next. js portal load faster on Cloudflare!' The AI dropped global middleware stamping `Cache-Control: public, s-maxage=300` onto EVERY GET response, including authenticated HR APIs!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why single-user laptop testing never caught it",
+          "trigger_word": "localhost",
+          "pause_after_ms": 750,
+          "text": "On localhost there is NO CDN edge sitting in front of your server! Even in staging, if only ONE developer logs in to test speed, seeing their own cached profile looks completely normal! The cross-user bleed ONLY exposes itself when User B hits the exact same edge server right after User A!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Hard Architectural Wall Between Public Assets and Private Data",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Two Separate Lanes",
+        "nodes": [
+          "/assets/* -> Public 1yr",
+          "/api/* -> private no-store",
+          "CDN Bypass On Cookie",
+          "CI Asserts Headers"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "defining the clean two-lane caching architecture simply",
+          "trigger_word": "assets",
+          "pause_after_ms": 750,
+          "text": "Prevent this forever by enforcing a razor-sharp two-lane rule! <short pause> Lane One is Public Immutable Static Assets: logos, CSS, and hashed JavaScript files under `/assets/` or `/_next/static/`. Cache those on the CDN for a full year! Lane Two is EVERY authenticated HTML page and API route: wire global auth middleware that stamps `Cache-Control: private, no-store` on every single logged-in response!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding the belt-and-suspenders CDN rule and private Redis alternative",
+          "trigger_word": "redis",
+          "pause_after_ms": 400,
+          "text": "Add belt and suspenders right at your CDN config too: explicitly bypass edge cache whenever a session cookie or `Authorization` header is present! If an HR dashboard truly needs speed, cache safe lookups inside your backend in user-prefixed Redis keys behind server AuthZ. Never put private responses on a public CDN edge!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The Two-User Staging Drill That Catches Edge Bleed Instantly",
+      "visual": {
+        "layout": "ladder",
+        "headline": "2-Browser Leak Check",
+        "rungs": [
+          "Assert no-store",
+          "User A Hits Edge",
+          "User B Hits 1s Later",
+          "Zero Shared Hit"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sharing the dead-simple automated test that makes edge leaks impossible",
+          "trigger_word": "checks",
+          "pause_after_ms": 400,
+          "text": "Put two checks into automated CI! Check One inspects the HTTP response header on every authenticated route and FAILS the build if `Cache-Control` does not contain `no-store`! Check Two logs in as User A and User B back-to-back through your staging CDN. It verifies User B never receives User A's payload or a shared cache `HIT`!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting that browser back-button privacy is protected by `no-store` too",
+          "trigger_word": "shared",
+          "pause_after_ms": 750,
+          "text": "Bonus win: `no-store` also tells shared office computers and conference-room laptops never to save sensitive HR screens onto local disk cache after someone signs out."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Blanket Public Caching vs. Strict Private No-Store",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Speed vs. Privacy",
+        "bad_tag": "PUBLIC CDN",
+        "bad_text": "Caches Auth JSON",
+        "bad_meta": "DATA BREACH",
+        "good_tag": "NO-STORE",
+        "good_text": "Assets Edge Only",
+        "good_meta": "ZERO LEAKS",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "reinforcing why performance optimization always requires security sign-off",
+          "trigger_word": "speed",
+          "pause_after_ms": 400,
+          "text": "Never let a last-minute speed tweak override security boundaries! A fast page that serves someone else's payroll data is a board-level crisis."
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the unforgettable one-line rule",
+          "trigger_word": "brochures",
+          "pause_after_ms": 750,
+          "text": "CDNs cache public brochures, never private bank statements. Always stamp `private, no-store` on every authenticated byte!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Lock Every Authenticated Route to No-Store",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Case 03 Closed",
+        "stamp": "NO-STORE LOCKED",
+        "sub": "CDN ASSETS ONLY · AUTH PRIVATE · CI TESTED",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Autopsy Three crisply",
+          "trigger_word": "bypass",
+          "pause_after_ms": 400,
+          "text": "Keep CDN caching strictly on hashed public static files, bypass edge cache on cookies, stamp `Cache-Control: private, no-store` on every logged-in route, and assert it in CI!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Autopsy Four on the AI chatbot that hallucinated a legally binding refund policy",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Case 03 Edge Caching Audit Checklist in the guide. Next in Autopsy Four, we open the black box on an AI customer support bot. It invented a generous 90-day refund policy and triggered one hundred eighty thousand dollars in legal claims!"
+        }
+      ]
+    }
+  ]
+}

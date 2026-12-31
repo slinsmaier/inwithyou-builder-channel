@@ -1,0 +1,260 @@
+{
+  "series_id": "s11",
+  "series_title": "Outage Autopsies: Corporate Software & AI Meltdowns",
+  "ep_num": "06",
+  "slug": "the_cascade_delete_that_erased_audit_history",
+  "format": "forensic_autopsy",
+  "phase": "Season 2 · Data Loss, Soft Deletes & Backup Drills",
+  "title": "The ON DELETE CASCADE Click That Vaporized 5 Years of SOX Audit History",
+  "youtube_title": "Outage Autopsies Ep 06: How One Offboarding Click & ON DELETE CASCADE Wiped 18,400 Invoices",
+  "mental_model": "NTSB Black-Box Investigation of a Building Demolition Charge Wired to One Light Switch",
+  "accent": "teal",
+  "clara_label": "CLARA · CHIEF INVESTIGATOR",
+  "sam_label": "SAM · INCIDENT ANALYST",
+  "estimated_duration_sec": 350,
+  "corporate_hook": "Three weeks before an annual Big-4 SOX audit, an IT admin deletes a former regional sales VP's user profile from an internal Deal Desk portal. Because the AI-generated Prisma/SQL schema put `ON DELETE CASCADE` on `users -> approvals -> invoices -> audit_logs`, that single button click silently wiped 18,400 historical invoices and approval records in 400 milliseconds, and nobody noticed for 11 days! Clara and Sam dissect the black box and enforce `ON DELETE RESTRICT` + soft deletes + PITR restore drills.",
+  "tags": [
+    "on delete cascade data loss postmortem",
+    "soft delete archived_at vs hard delete",
+    "on delete restrict postgres foreign keys",
+    "sox audit log retention database design",
+    "pitr backup restore drill testing",
+    "outage autopsies non engineers",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "AUTOPSY · 06",
+    "phase_tag": "OUTAGE AUTOPSIES",
+    "headline": "The Cascade Wipeout",
+    "graphic_kicker": "1 USER CLICK · 18,400 ROWS",
+    "graphic_big": "WIPED",
+    "graphic_sub": "RESTRICT + SOFT DELETE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Letting ORMs or coding agents default foreign keys to `ON DELETE CASCADE` so deleting a user account cleanly removes child records without throwing a foreign-key error.",
+    "production_fix": "Enforce `ON DELETE RESTRICT` on every financial, legal, approval, and audit foreign key, implement soft deactivation (`status = 'deactivated'`, `archived_at = NOW()`) for employees/vendors, keep `audit_logs` append-only with revoked `DELETE`/`UPDATE` permissions, and test quarterly Point-in-Time Recovery (PITR) restores.",
+    "prompt_to_probe_ai": "Audit every foreign key in our SQL schema for `ON DELETE CASCADE` traps. Replace cascades on financial, contract, approval, and audit tables with `ON DELETE RESTRICT`, add `archived_at` soft-delete workflows for users, and revoke `DELETE` on `audit_logs` for the app database role.",
+    "arb_infosec_question": "If an admin offboards a former manager or vendor tomorrow, does Postgres strictly block hard deletion of any linked approvals or invoices via `ON DELETE RESTRICT`, and is our `audit_logs` table append-only?",
+    "agent_rule": "Never put `ON DELETE CASCADE` on financial, approval, customer, or audit tables. Enforce `ON DELETE RESTRICT`, deactivate users via `archived_at` soft deletes, revoke `DELETE` on `audit_logs`, and drill Point-in-Time Recovery restores quarterly."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box Day 11: Big-4 Auditors Find 18,400 Missing Invoices",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Five Years Gone",
+        "stat": "18,400 Rows",
+        "stat_label": "Silently Wiped By 1 Offboarding",
+        "sub": "UNDETECTED FOR 11 DAYS",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp forensic investigator opening Autopsy Six",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Autopsy Six! Today we open the black box on a quiet catastrophe! It never trips a crash alarm or error page, yet it can blow up a public company's SOX audit."
+        },
+        {
+          "speaker": "Sam",
+          "style": "setting the chilling 11-day delayed discovery timeline",
+          "trigger_word": "black",
+          "pause_after_ms": 400,
+          "text": "Black-box timestamp: three weeks before year-end SOX audit testing, a regional VP of Sales leaves the company. An IT admin opens the internal Deal Desk admin panel and clicks 'Delete User' to tidy up the seat list! The screen flashes a cheerful green toast: 'User deleted!' Eleven days later, external auditors pull revenue samples and discover eighteen thousand four hundred historical approvals and signed invoices from the entire West region have VANISHED!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why nobody noticed for eleven full days",
+          "trigger_word": "zero",
+          "pause_after_ms": 750,
+          "text": "Zero 500 errors! Zero PagerDuty alerts! Postgres obeyed the exact schema rule the builder had accidentally approved, silently wiping five years of financial evidence in four hundred milliseconds!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: Demolition Charges Wired to One Office Light Switch",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "The Domino Chain",
+        "nodes": [
+          "Delete 1 User",
+          "CASCADE -> Approvals",
+          "CASCADE -> Invoices",
+          "CASCADE -> Audit Logs"
+        ],
+        "highlight_index": 3,
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "unveiling the demolition charge mental model vividly",
+          "trigger_word": "demolition",
+          "pause_after_ms": 1100,
+          "text": "Picture our mental model: Wiring Building Demolition Charges Straight Into One Office Light Switch! <short pause> In relational databases, `ON DELETE CASCADE` tells Postgres: whenever a parent row is deleted, automatically destroy EVERY child row pointing to it, and every grandchild pointing to those children! Flip off one departing manager's account, and the detonation chain races down through `approvals`, into `invoices`, and straight through your `audit_logs` table!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining the exact lazy AI shortcut that created the bomb",
+          "trigger_word": "error",
+          "pause_after_ms": 400,
+          "text": "And look WHY that cascade got written in the first place! During prototype testing, the builder clicked 'Delete Test User' and Postgres properly threw a foreign-key violation error! The builder pasted that error into their coding assistant, and the AI politely 'fixed' it by adding `ON DELETE CASCADE` to every table in the schema!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: One Dangerous ORM Line + Broken Backup Retention",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "One Lethal Schema Line",
+        "slip_title": "SCHEMA.SQL",
+        "lines": [
+          "approver_id UUID REFERENCES users(id)",
+          "  ON DELETE CASCADE;  -- NEVER ON MONEY!"
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "exposing the devastating second blow when they reached for backups",
+          "trigger_word": "seven",
+          "pause_after_ms": 400,
+          "text": "Here came the brutal second punch! Nobody noticed the missing West region rows until Day Eleven. When they checked cloud database backups, their starter plan only retained Point-in-Time Recovery for SEVEN days! Eleven days had passed, so the pre-deletion snapshot had already rolled off!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting how painful manual reconstruction is after silent data loss",
+          "trigger_word": "finance",
+          "pause_after_ms": 750,
+          "text": "Finance and Engineering spent two miserable weeks scraping old email PDFs and Stripe webhooks by hand to reconstruct five years of approvals, delaying the company's audit sign-off!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 4-Wall Vault Design That Makes Audit Erasure Impossible",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 Anti-Erasure Walls",
+        "rungs": [
+          "ON DELETE RESTRICT",
+          "archived_at Soft Delete",
+          "Append-Only Audit",
+          "35-Day PITR Drill"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "laying out all four ironclad data-integrity walls cleanly",
+          "trigger_word": "restrict",
+          "pause_after_ms": 750,
+          "text": "Lock all four vault walls before any corporate app stores regulated business data! <short pause> Wall One: set `ON DELETE RESTRICT` on every foreign key touching invoices, contracts, approvals, expenses, or customers! If anybody tries to hard-delete a user linked to history, Postgres slams the vault door shut and refuses!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "delivering Walls Two, Three, and Four cleanly",
+          "trigger_word": "revoke",
+          "pause_after_ms": 400,
+          "text": "Wall Two: offboarding NEVER deletes a user row! Clicking offboard flips `status = 'deactivated'` and stamps `archived_at = NOW()`, revoking login instantly via Okta SCIM while preserving every historical approval signature forever! Wall Three: REVOKE `DELETE` and `UPDATE` privileges on `audit_logs` from the app database user so even a code bug cannot alter history! Wall Four: retain at least thirty-five days of Point-in-Time Recovery plus long-term immutable snapshots, and test a live restore drill every quarter!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "What About GDPR 'Right to Be Forgotten' Requests?",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "GDPR vs. SOX Solved",
+        "left_tag": "PII FIELDS",
+        "left_text": "Scrub Name & Email",
+        "wall_text": "KEEP ID",
+        "right_tag": "LEDGER ROWS",
+        "right_text": "Intact Accounting Totals",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "raising the sharp legal follow-up every General Counsel asks",
+          "trigger_word": "gdpr",
+          "pause_after_ms": 400,
+          "text": "Smart follow-up question! What if an EU customer invokes GDPR Right to Erasure while tax law requires us to keep financial invoices for seven years? How do both rules coexist?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining PII pseudonymization cleanly",
+          "trigger_word": "anonymize",
+          "pause_after_ms": 750,
+          "text": "You anonymize personal identifiers instead of deleting ledger rows! Replace `name` and `email` with `Deleted User #8841` and scrub personal contact columns, while keeping the opaque UUID and exact invoice dollar amounts intact! Both Privacy Law AND SOX Accounting stay 100 percent compliant!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Lazy Cascade Shortcut vs. Append-Only Vault Integrity",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Wipe vs. Preserve",
+        "bad_tag": "CASCADE DELETE",
+        "bad_text": "Silent 18K Wipe",
+        "bad_meta": "FAILED SOX AUDIT",
+        "good_tag": "RESTRICT + SOFT",
+        "good_text": "Deactivate + Append Log",
+        "good_meta": "AUDIT PROOF",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "giving leaders one quick CI grep check to catch cascades instantly",
+          "trigger_word": "tell",
+          "pause_after_ms": 400,
+          "text": "Tell Engineering to add one two-line CI check! Block any pull request adding `ON DELETE CASCADE` on a core business table without written Principal Architect sign-off."
+        },
+        {
+          "speaker": "Clara",
+          "style": "reinforcing that offboarding revokes access, never erases corporate memory",
+          "trigger_word": "offboarding",
+          "pause_after_ms": 750,
+          "text": "Offboarding takes away the building keycard. It NEVER burns the filing cabinet of contracts that employee signed over the last five years."
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Restrict Deletes, Soft-Archive Users, Drill Backups",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Case 06 Closed",
+        "stamp": "HISTORY LOCKED",
+        "sub": "ON DELETE RESTRICT · ARCHIVED_AT · 35D PITR",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Autopsy Six crisply",
+          "trigger_word": "deactivate",
+          "pause_after_ms": 400,
+          "text": "Ban `ON DELETE CASCADE` on regulated tables, enforce `ON DELETE RESTRICT`, deactivate users via `archived_at`, revoke `DELETE` on `audit_logs`, and run quarterly PITR restore drills!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "celebrating the first six Outage Autopsies shipped and teasing Ep 07",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Case 06 Anti-Erasure & Backup Checklist in the guide. Next in Autopsy Seven, we open the black box on an expired TLS certificate and hard-coded OAuth secret that silently knocked out every partner integration at midnight!"
+        }
+      ]
+    }
+  ]
+}

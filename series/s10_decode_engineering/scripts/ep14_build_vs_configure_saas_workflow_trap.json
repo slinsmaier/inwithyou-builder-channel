@@ -1,0 +1,237 @@
+{
+  "series_id": "s10",
+  "series_title": "Decode Engineering: Executive Tech Fluency",
+  "ep_num": "14",
+  "slug": "build_vs_configure_saas_workflow_trap",
+  "format": "executive_briefing",
+  "phase": "Season 1 · Bridging Business & Engineering",
+  "title": "The SaaS Customization Trap: When Low-Code Workflows Turn Into Spaghetti",
+  "youtube_title": "Decode Engineering Ep 14: Salesforce Flows, Zapier Chains & Escaping the Low-Code Spaghetti Trap",
+  "mental_model": "Daisy-Chaining Twelve Extension Cords Behind a Conference Room Wall",
+  "accent": "plum",
+  "clara_label": "CLARA · VP ARCHITECTURE",
+  "sam_label": "SAM · PRODUCT & OPS LEAD",
+  "estimated_duration_sec": 312,
+  "corporate_hook": "To avoid waiting for Engineering, RevOps stitches together 47 Zapier zaps, 22 Salesforce Flows, and 9 Airtable automations to run commission payouts and renewal billing. One day an admin renames a picklist value, three silent loops fire 12,000 duplicate invoices, and nobody owns a version-controlled rollback. Clara maps the exact Complexity Line showing where low-code shines and when clean governed code is cheaper and safer.",
+  "tags": [
+    "low code spaghetti trap enterprise",
+    "salesforce flow zapier governance",
+    "when to move from zapier to code",
+    "revops architecture best practices",
+    "saas customization technical debt",
+    "executive tech fluency",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "DECODE · 14",
+    "phase_tag": "EXECUTIVE BRIEFING",
+    "headline": "Low-Code Spaghetti",
+    "graphic_kicker": "ZAPIER · FLOWS · CODE",
+    "graphic_big": "47 ZAPS",
+    "graphic_sub": "KNOW WHEN TO GRADUATE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Piling mission-critical financial rules, multi-step branching logic, and chained webhooks into unversioned SaaS point-and-click workflows with zero automated tests or Git history.",
+    "production_fix": "Use low-code/iPaaS tools strictly for linear, low-blast-radius glue (alerts, routing, simple syncs); graduate any workflow with money math, >3 systems, complex branching, or audit requirements into version-controlled backend code with unit tests and idempotency.",
+    "prompt_to_probe_ai": "Score this proposed RevOps or Ops automation across five criteria (money/audit risk, branching depth, system hops, volume/rate limits, and rollback need). Recommend cleanly whether it stays in SaaS low-code or graduates to versioned backend code.",
+    "arb_infosec_question": "Does this automated business workflow live in Git with peer review, automated regression tests, and idempotent retries, or can a single admin click silently break billing with no diff history?",
+    "agent_rule": "Keep low-code SaaS workflows linear, simple, and non-financial. Graduate multi-hop, money-moving, or complex branching automations into Git-versioned, tested backend code before extension-cord spaghetti locks up the business."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "How 47 Helpful Zaps Became an Unstoppable Billing Fire",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Silent Loop Disaster",
+        "stat": "12,000 Invoices",
+        "stat_label": "One Picklist Edit Triggered Loop",
+        "sub": "NO GIT · NO TESTS · NO DIFF",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, sharp host opening Episode Fourteen",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Fourteen of Decode Engineering! Today we look at a hidden monster living inside almost every scaling company. The SaaS Customization and Low-Code Spaghetti Trap."
+        },
+        {
+          "speaker": "Sam",
+          "style": "recounting the hyper-real RevOps automation meltdown",
+          "trigger_word": "revops",
+          "pause_after_ms": 400,
+          "text": "Every Ops leader recognizes how innocently this starts! Engineering is busy, so RevOps connects Salesforce to Slack with one Zap. Next month someone adds Airtable, a Salesforce Flow, and an invoicing hook. Two years later forty-seven invisible workflows run quarterly renewals. One admin edits a dropdown label, triggers a hidden loop, and fires twelve thousand duplicate invoices!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling the extension-cord mental model vividly",
+          "trigger_word": "cords",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: Daisy-Chaining Twelve Extension Cords Behind a Conference Room Wall. <short pause> Plugging one projector into one surge strip is smart and fast. Running an entire office floor through twelve hidden extension cords plugged into each other eventually trips the breaker, and nobody knows which cord feeds which room!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Why Point-and-Click Tools Hide Engineering Debt",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 Hidden Blind Spots",
+        "rungs": [
+          "No Git Diff or Rollback",
+          "Zero Automated Unit Tests",
+          "Hidden Trigger Chains",
+          "Personal Admin Tokens"
+        ],
+        "highlight_index": 0,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the four invisible missing guardrails inside low-code tools",
+          "trigger_word": "blind",
+          "pause_after_ms": 1100,
+          "text": "Low-code platforms feel simple on Day One because they hide four critical engineering guardrails! <short pause> Blind Spot One: no Git pull request history, so you cannot see who changed rule four last Tuesday or roll back in one click. Blind Spot Two: zero automated regression tests before saving straight to production. Blind Spot Three: hidden trigger chains where Flow A updates a row that secretly wakes up Zap B. Blind Spot Four: workflows tied to one former employee's personal OAuth token!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting the ironic twist when teams refuse to buy standard software cleanly",
+          "trigger_word": "inside",
+          "pause_after_ms": 400,
+          "text": "And inside giant tools like Salesforce, Workday, or NetSuite, heavy point-and-click customization actually breaks future vendor upgrades! You end up paying full enterprise consultants just to keep custom spaghetti alive."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 4-Signal Graduation Line (Low-Code vs. Governed Code)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "The Graduation Line",
+        "left_tag": "STAY LOW-CODE",
+        "left_text": "1-Hop Alerts · Simple Routing",
+        "wall_text": "GRADUATE",
+        "right_tag": "MOVE TO CODE",
+        "right_text": "Money · Loops · 3+ Systems",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "clarifying that we are NOT banning Zapier or Salesforce Flows",
+          "trigger_word": "awesome",
+          "pause_after_ms": 400,
+          "text": "To be super clear, low-code tools are awesome when used inside their sweet spot! Posting a new enterprise lead to Slack or creating a Jira ticket from a form takes ten minutes and saves days. Where exactly is the graduation line?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "laying out the crisp 4-signal graduation test",
+          "trigger_word": "four",
+          "pause_after_ms": 750,
+          "text": "Use our Four-Signal Graduation Test! <short pause> Signal One: money, billing, commissions, or regulated PII touches the flow. Signal Two: the logic requires loops, nested if-else branches, or multi-record reconciliation. Signal Three: more than three systems pass state back and forth. Signal Four: a silent double-fire would force manual cleanup by Finance or Support!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting how AI coding tools flip the old low-code cost math",
+          "trigger_word": "look",
+          "pause_after_ms": 400,
+          "text": "Look how AI coding tools flip the old math too! Three years ago, writing a tiny tested Python webhook service took two weeks, so teams settled for messy Zapier chains. Today, an engineer with AI builds that clean, Git-versioned, idempotent service in one afternoon!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "How to Govern the Low-Code Automations You Keep",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Safe Ops Automation",
+        "nodes": [
+          "Service Accounts",
+          "Named Owner Tag",
+          "Dead-Letter Alert",
+          "Quarterly Prune"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how Ops leaders clean up existing SaaS workflows safely",
+          "trigger_word": "hygiene",
+          "pause_after_ms": 400,
+          "text": "For the healthy simple automations we decide to keep in Workato, Zapier, or HubSpot, what four hygiene rules prevent future spaghetti?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the four crisp Ops governance habits",
+          "trigger_word": "service",
+          "pause_after_ms": 750,
+          "text": "Habit One: bind every automation to a shared team service account, never Jane's personal login! Habit Two: stamp every workflow description with a named owner, business purpose, and upstream/downstream list. Habit Three: pipe every failed run into one monitored Ops Slack alert so failures never die silently. Habit Four: run a thirty-minute quarterly prune to delete zombie workflows!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Extension-Cord Chaos vs. Right Tool for the Complexity",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Glue vs. Engine",
+        "bad_tag": "47 ZAPS",
+        "bad_text": "Hidden Loops",
+        "bad_meta": "FRAGILE · NO ROLLBACK",
+        "good_tag": "CLEAN SPLIT",
+        "good_text": "Alerts + Git Code",
+        "good_meta": "TESTED · AUDITABLE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "celebrating the partnership between RevOps and Engineering",
+          "trigger_word": "even",
+          "pause_after_ms": 400,
+          "text": "Even better, RevOps can prove business value fast with a simple low-code flow in Week One. Once volume scales, Engineering graduates that proven workflow into clean tested code!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reinforcing that low-code is an incubator, not a bank vault",
+          "trigger_word": "vault",
+          "pause_after_ms": 750,
+          "text": "Treat low-code like a fast sketchpad and notification bell, never as your company's financial vault."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Keep Glue Simple; Put Core Logic in Versioned Code",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Cut the Spaghetti",
+        "stamp": "CLEAN BOUNDARY",
+        "sub": "LINEAR GLUE · GIT CODE FOR MONEY",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Episode Fourteen cleanly",
+          "trigger_word": "graduate",
+          "pause_after_ms": 400,
+          "text": "Keep linear notifications in low-code under shared service accounts, and graduate money, loops, and multi-system state straight into Git-versioned code with real tests!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Episode Fifteen on Cloud & AI Unit Economics",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Episode Fourteen Graduation Scorecard in the guide. Next in Episode Fifteen, we translate Cloud and AI Unit Economics so Finance and Product leaders can read an engineering FinOps forecast like a CFO!"
+        }
+      ]
+    }
+  ]
+}

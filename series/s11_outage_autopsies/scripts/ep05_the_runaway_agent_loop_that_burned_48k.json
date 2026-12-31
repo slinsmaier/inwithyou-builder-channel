@@ -1,0 +1,278 @@
+{
+  "series_id": "s11",
+  "series_title": "Outage Autopsies: Corporate Software & AI Meltdowns",
+  "ep_num": "05",
+  "slug": "the_runaway_agent_loop_that_burned_48k",
+  "format": "forensic_autopsy",
+  "phase": "Season 2 · Agent Loops, Tool Caps & FinOps Blowups",
+  "title": "The Runaway Multi-Agent Loop That Burned $48,000 Over a Holiday Weekend",
+  "youtube_title": "Outage Autopsies Ep 05: How Two Uncapped AI Agents Burned $48,000 in Tokens Over One Weekend",
+  "mental_model": "NTSB Black-Box Investigation of a Self-Driving Delivery Truck Circling a Closed Roundabout Until Empty",
+  "accent": "clay",
+  "clara_label": "CLARA · CHIEF INVESTIGATOR",
+  "sam_label": "SAM · INCIDENT ANALYST",
+  "estimated_duration_sec": 355,
+  "corporate_hook": "On Friday evening before a 3-day holiday weekend, a newly launched multi-agent research workflow hits a 429 rate-limit error on an external data MCP tool. Because the Builder Agent and Reviewer Agent have no max-turn cap, no per-run token budget, no tool-output truncation, and an unlimited corporate credit card tied to the API key, the two agents politely bounce growing 120K-token error transcripts back and forth 41,000 times, burning $48,200 by Monday 8 AM. Crediting governance patterns from Shubham Saboo's awesome-llm-apps, Clara and Sam show the 4 hard circuit breakers every agent needs.",
+  "tags": [
+    "runaway ai agent loop bill shock postmortem",
+    "llm token budget circuit breaker",
+    "ai agent governance yaml policy engine",
+    "mcp tool call budget bounded output",
+    "awesome llm apps shubham saboo",
+    "outage autopsies non engineers",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "ai_agent_governance",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance",
+        "note": "Declarative YAML policy engine enforcing tool allow/deny lists, per-session rate limits, and immutable audit trails"
+      },
+      {
+        "name": "openai_remote_mcp_bridge",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/openai_remote_mcp_bridge",
+        "note": "Hard per-turn tool-call budgets, tool allowlisting, and bounded model-safe tool output truncation"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "AUTOPSY · 05",
+    "phase_tag": "OUTAGE AUTOPSIES",
+    "headline": "The $48K Agent Loop",
+    "graphic_kicker": "41,000 RETRIES · 0 CAPS",
+    "graphic_big": "$48,200",
+    "graphic_sub": "CAP TURNS · CAP DOLLARS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Launching autonomous or multi-agent loops wired to uncapped corporate LLM API keys with `while not done:` retry logic, unbounded context histories, and zero per-run token or dollar ceilings.",
+    "production_fix": "Enforce four hard non-LLM circuit breakers: (1) hard `max_steps` (e.g., 8) and `max_tool_calls` per run, (2) hard per-run and per-user dollar/token budgets in a declarative YAML governance wrapper, (3) bounded tool-output truncation plus duplicate-error circuit breaker (abort after 2 identical errors), and (4) hard monthly spend caps + webhook kill alerts on the LLM provider account.",
+    "prompt_to_probe_ai": "Audit our multi-agent workflow for infinite loops and bill-shock failure modes. Wrap every LLM and MCP tool call in a deterministic governance layer enforcing max steps, max tool calls, bounded tool outputs, duplicate-error termination, per-run dollar caps, and provider billing limits.",
+    "arb_infosec_question": "If an upstream MCP server returns HTTP 429 or malformed JSON all weekend, what exact hard dollar limit and max-step circuit breaker stops our agent loop inside 30 seconds?",
+    "agent_rule": "Never run an agent loop without hard deterministic bounds: enforce `max_steps`, `max_tool_calls`, duplicate-error circuit breakers, truncated tool outputs, declarative YAML per-session budgets, and provider-level hard monthly spend caps."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box Monday 08:00 AM: Finance Calls About a $48,200 API Charge",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Holiday Weekend Burn",
+        "stat": "$48,200",
+        "stat_label": "41,000 Agent Turns · 0 Reports Done",
+        "sub": "UNBOUNDED RETRY LOOP",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp forensic investigator opening Autopsy Five",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Autopsy Five! Today we open the black box on the fastest-growing surprise invoice in enterprise AI: the Holiday-Weekend Runaway Multi-Agent Loop."
+        },
+        {
+          "speaker": "Sam",
+          "style": "recounting the painful Tuesday-after-a-holiday CFO phone call",
+          "trigger_word": "holiday",
+          "pause_after_ms": 400,
+          "text": "Black-box timestamp: Friday five PM before a three-day holiday weekend! A Strategy team deploys a two-agent market-research crew. A Researcher pulls vendor filings via MCP, while a Reviewer rejects drafts until every table is complete! At six twelve PM, the external vendor API returns a temporary rate-limit error. Nobody checks Slack until Tuesday morning, when Finance flags a forty-eight-thousand-two-hundred-dollar LLM bill for ONE unfinished report!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting the brutal math of compounding context windows",
+          "trigger_word": "even",
+          "pause_after_ms": 750,
+          "text": "Even worse than looping forty-one thousand times, every single retry appended the previous failed tool dump onto the conversation history! Context size snowballed to one hundred twenty thousand tokens per call, burning twenty cents on every single polite 'sorry, let me try again' message!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: A Self-Driving Truck Circling a Closed Roundabout",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "The Polite Ping-Pong",
+        "nodes": [
+          "Tool Hits 429 Error",
+          "Researcher Sends Blank",
+          "Reviewer Says 'Retry!'",
+          "41,000 Loops Burn $48K"
+        ],
+        "highlight_index": 2,
+        "accent": "clay"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "unveiling the roundabout delivery truck mental model vividly",
+          "trigger_word": "roundabout",
+          "pause_after_ms": 1100,
+          "text": "Picture our mental model: A Self-Driving Delivery Truck Circling a Closed Roundabout With an Unlimited Fuel Card! <short pause> The Researcher sees a blocked gate and hands back an incomplete draft. The Reviewer's system prompt says, 'Never approve an incomplete draft; politely ask the Researcher to try again!' Neither agent realizes the bridge is closed, and nobody set a ten-mile fuel gauge!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "pointing out why prompt instructions like 'stop if stuck' NEVER count as a safety cap",
+          "trigger_word": "prompt",
+          "pause_after_ms": 400,
+          "text": "Notice the classic prompt trap! The builder actually wrote inside the prompt, 'do not repeat yourself if a tool fails.' Asking an LLM inside English prose to police its own budget is like taping a sticky note to a runaway accelerator pedal!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: `while not approved` Plus an Uncapped Credit Card",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Zero Hard Ceilings",
+        "slip_title": "BAD_AGENT_LOOP.PY",
+        "lines": [
+          "while not draft.approved:",
+          "  draft = researcher.run(history)",
+          "  review = reviewer.run(draft) # NO CAP!"
+        ],
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "reading the exact 3 lines of dangerous loop code",
+          "trigger_word": "while",
+          "pause_after_ms": 400,
+          "text": "Opening the orchestrator revealed three lines straight out of a weekend demo: `while not draft.approved`, run Researcher, pass the full growing history to Reviewer, repeat! Zero `max_turns` counter, zero tool output truncation, zero duplicate-error detector, and a production API key linked straight to an unlimited corporate billing tier!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "crediting Shubham Saboo and awesome-llm-apps cleanly for the governance pattern",
+          "trigger_word": "saboo",
+          "pause_after_ms": 750,
+          "text": "Again, huge credit to Shubham Saboo and `awesome-llm-apps`! Look at `ai_agent_governance` and `openai_remote_mcp_bridge` in that repository! Both prove that deterministic code wrappers, never polite prompt sentences, must own tool budgets, rate limits, and output caps."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 4 Non-Negotiable Circuit Breakers Every Agent Needs",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 Hard Agent Breakers",
+        "rungs": [
+          "Max 8 Steps",
+          "2-Error Trip",
+          "YAML Dollar Cap",
+          "Provider Spend Cap"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering all four deterministic circuit breakers crisply",
+          "trigger_word": "breakers",
+          "pause_after_ms": 750,
+          "text": "Wire all four deterministic circuit breakers outside the LLM before any agent ever runs unattended! <short pause> Breaker One: enforce hard `max_steps=8` and a hard `max_tool_calls` budget per run; on Step Nine, exit cleanly with a `BLOCKED` status! Breaker Two: track consecutive tool errors in code, and trip a Duplicate-Error Circuit Breaker the instant the same tool fails twice in a row!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "delivering Breakers Three and Four on output caps, YAML governance, and billing ceilings",
+          "trigger_word": "ceiling",
+          "pause_after_ms": 400,
+          "text": "Breaker Three: truncate raw MCP tool outputs to bounded token limits! Then enforce a declarative YAML policy wrapper setting a hard per-run dollar ceiling, like two dollars max per report. Breaker Four: configure a hard monthly spend ceiling AND automated twenty-four-hour anomaly alerts directly inside your OpenAI, Anthropic, or Google Cloud billing console, separate for staging versus production!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Why 'Graceful BLOCKED Status' Beats Stubborn Autonomy",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Fail Fast, Spend $0.14",
+        "left_tag": "UPSTREAM DOWN",
+        "left_text": "2 Errors In 12 Seconds",
+        "wall_text": "STOP",
+        "right_tag": "CLEAN EXIT",
+        "right_text": "Status: BLOCKED · Cost $0.14",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing what that exact same Friday outage looks like with all 4 breakers live",
+          "trigger_word": "fourteen",
+          "pause_after_ms": 400,
+          "text": "Replay that exact Friday six twelve PM API hiccup with all four breakers installed! The MCP tool hits HTTP 429 twice inside twelve seconds. Breaker Two trips immediately, logs a clean `BLOCKED: upstream_rate_limit` verdict, alerts Ops Slack, and shuts down cleanly! Total weekend spend: fourteen cents instead of forty-eight thousand two hundred dollars!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding one crucial staging test every team should run before enabling cron agents",
+          "trigger_word": "mock",
+          "pause_after_ms": 750,
+          "text": "Test this offline with a mock broken tool in unit tests! Force your tool mock to return `429` forever and assert that your orchestrator halts in under three calls with a `BLOCKED` status!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Uncapped Multi-Agent Loops vs. Bounded Policy Wrappers",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Runaway vs. Governed",
+        "bad_tag": "NO CAPS",
+        "bad_text": "Infinite Loop",
+        "bad_meta": "$48K SHOCK",
+        "good_tag": "4 BREAKERS",
+        "good_text": "YAML + Hard Cap",
+        "good_meta": "$0.14 STOP",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "linking back to our universal principle on deterministic wrappers",
+          "trigger_word": "probabilistic",
+          "pause_after_ms": 400,
+          "text": "Never let probabilistic AI models hold an unguarded loop or an unlimited fuel card! Deterministic code holds the stopwatch, the error counter, and the dollar ceiling."
+        },
+        {
+          "speaker": "Clara",
+          "style": "making the executive ask effortless to remember",
+          "trigger_word": "before",
+          "pause_after_ms": 750,
+          "text": "Before approving any autonomous agent, ask one CFO-saving question: if an API returns errors all weekend, what exact hard cap stops this agent under two dollars?"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Cap Turns, Cap Outputs, Cap Dollars in Code",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Case 05 Closed",
+        "stamp": "LOOP CAPPED",
+        "sub": "MAX STEPS · 2-ERROR TRIP · HARD DOLLAR CAP",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wrapping Autopsy Five sharply with attribution",
+          "trigger_word": "breakers",
+          "pause_after_ms": 400,
+          "text": "Enforce `max_steps`, duplicate-error circuit breakers, bounded MCP outputs, declarative YAML budgets inspired by Shubham Saboo's `awesome-llm-apps`, and hard provider spend caps on every single agent!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Autopsy Six on the ON DELETE CASCADE click that erased five years of SOX audit records",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Case 05 Agent Circuit-Breaker Checklist in the guide. Next in Autopsy Six, we open the black box on ONE routine employee offboarding click that silently triggered `ON DELETE CASCADE` and vaporized five years of SOX invoice history!"
+        }
+      ]
+    }
+  ]
+}

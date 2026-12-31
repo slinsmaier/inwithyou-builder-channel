@@ -1,0 +1,251 @@
+{
+  "series_id": "s10",
+  "series_title": "Decode Engineering: Executive Tech Fluency",
+  "ep_num": "11",
+  "slug": "how_engineering_estimates_actually_work",
+  "format": "executive_briefing",
+  "phase": "Season 1 · Bridging Business & Engineering",
+  "title": "Why Engineering Estimates Slip (Cone of Uncertainty & Spike Tickets)",
+  "youtube_title": "Decode Engineering Ep 11: Why Software Estimates Slip & How to Ask for Ranges That Hold",
+  "mental_model": "Remodeling a 1920s House Before Opening the Drywall",
+  "accent": "ochre",
+  "clara_label": "CLARA · VP ARCHITECTURE",
+  "sam_label": "SAM · PRODUCT & OPS LEAD",
+  "estimated_duration_sec": 315,
+  "corporate_hook": "A business leader asks how long a new billing integration will take, hears 'probably three weeks' in a hallway chat, and puts that date on the board slide. Six weeks later the team is still wrestling with undocumented NetSuite tax rules and trust evaporates. Clara decodes why software estimation behaves like opening drywall in a 1920s house, and gives leaders the exact three-step habit (Spikes, P50/P90 ranges, and Scope Dial) that turns fuzzy guesses into credible commitments.",
+  "tags": [
+    "software engineering estimation explained",
+    "cone of uncertainty product management",
+    "spike tickets non technical leaders",
+    "why engineering deadlines slip",
+    "p50 vs p90 software estimates",
+    "executive tech fluency",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "DECODE · 11",
+    "phase_tag": "EXECUTIVE BRIEFING",
+    "headline": "Why Estimates Slip",
+    "graphic_kicker": "SPIKE · RANGE · SCOPE",
+    "graphic_big": "P50 / P90",
+    "graphic_sub": "OPEN THE WALL FIRST"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Treating an AI builder's 40-minute prototype or an engineer's off-the-cuff hallway guess as a firm production launch date before inspecting legacy APIs, edge cases, and compliance gates.",
+    "production_fix": "Fund a timeboxed 2-day Discovery Spike before locking external dates, ask for a P50 likely date plus a P90 safe commitment range, and keep one flexible Scope Dial (must-have vs. Phase 2) agreed upfront.",
+    "prompt_to_probe_ai": "Break this project into known work versus hidden-wall unknowns (legacy API quirks, data edge cases, auth, migration, compliance). Propose a 2-day Discovery Spike checklist that eliminates the top three schedule risks before we commit to a launch date.",
+    "arb_infosec_question": "Was this target launch date anchored after a real Discovery Spike on live sandbox APIs and data samples, or was it committed before checking integration and security unknowns?",
+    "agent_rule": "Never convert an unverified estimate or fast AI prototype into a firm external launch date. Run a timeboxed Discovery Spike first, communicate P50 and P90 ranges explicitly, and define a pre-approved Scope Dial for schedule safety."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Hallway Estimate That Landed on a Board Slide",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "The Hallway Trap",
+        "stat": "3 Wks -> 7 Wks",
+        "stat_label": "Guess Treated as Contract",
+        "sub": "UNOPENED DRYWALL RISK",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, direct host opening Episode Eleven",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Eleven of Decode Engineering! Today we untangle the single biggest source of friction between business leaders and engineering teams. Why software estimates slip, and how to get dates you can actually take to the board."
+        },
+        {
+          "speaker": "Sam",
+          "style": "recounting the classic estimation blowup vividly",
+          "trigger_word": "hallway",
+          "pause_after_ms": 400,
+          "text": "Every executive has lived this exact moment. You ask an engineer in the hallway how long a new NetSuite invoice sync will take. They squint and say, probably three weeks. You put three weeks on the Q3 board deck, and seven weeks later nothing has shipped!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing the 1920s house mental model crisply",
+          "trigger_word": "drywall",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: Remodeling a 1920s House Before Opening the Drywall. <short pause> If a contractor quotes a bathroom remodel from the driveway without opening the walls, they assume clean modern copper pipes. The day they swing the hammer, they find rusted galvanized plumbing and cloth wiring from 1924!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Why Software Looks Like Plumbing Behind Walls",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Cone of Uncertainty",
+        "rungs": [
+          "Idea: 4x Swing",
+          "After Spike: 1.5x",
+          "Slice 1: +/- 15%",
+          "Lock After Spike"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the Cone of Uncertainty in plain English",
+          "trigger_word": "cone",
+          "pause_after_ms": 1100,
+          "text": "Engineers call this physics the Cone of Uncertainty. <short pause> On Day One, before anyone inspects the legacy database or tests the vendor sandbox, estimates routinely swing by four X in either direction! Not because engineers are lazy or hiding work. Because software is never identical factory assembly. You are wiring brand-new logic into ten-year-old pipes."
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting fast AI prototypes to false schedule confidence",
+          "trigger_word": "prototype",
+          "pause_after_ms": 400,
+          "text": "AI coding tools actually make this optical illusion even sharper! A PM builds a gorgeous working prototype in Cursor over a weekend using fake JSON data. Everyone assumes the real version takes five days. Then Engineering opens the drywall and discovers four EU VAT edge cases, broken ERP webhooks, and a SOC2 audit requirement!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing out the difference between happy-path speed and production finish",
+          "trigger_word": "percent",
+          "pause_after_ms": 750,
+          "text": "The happy path is always twenty percent of the calendar time. The other eighty percent is dirty data, permission checks, failure retries, and vendor sandbox surprises."
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 2-Day Discovery Spike That Saves Six Weeks",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Open Drywall First",
+        "nodes": [
+          "2-Day Spike",
+          "Hit Real Sandbox",
+          "List Top 3 Risks",
+          "Commit Date Range"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking what smart executives ask for instead of an instant single date",
+          "trigger_word": "habit",
+          "pause_after_ms": 400,
+          "text": "So when I genuinely need a credible launch date for a sales kickoff or customer contract, what is the smarter habit?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing the timeboxed Discovery Spike cleanly",
+          "trigger_word": "spike",
+          "pause_after_ms": 750,
+          "text": "Ask for a two-day Discovery Spike before anyone names a calendar date! <short pause> A Spike is a tiny, timeboxed inspection ticket with one job: open the drywall. The engineer authenticates to the real NetSuite sandbox, pulls fifty ugly production records, checks the InfoSec gate, and writes a half-page findings note."
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting how dramatically a tiny spike shrinks uncertainty",
+          "trigger_word": "shrinks",
+          "pause_after_ms": 400,
+          "text": "Spending forty-eight hours up front shrinks a wild four-X guess down to a tight twenty-percent window! That single habit beats six weeks of awkward status meetings."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "P50 vs. P90 Dates and the Pre-Agreed Scope Dial",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Two Honest Dates",
+        "left_tag": "P50 · LIKELY",
+        "left_text": "Target For Internal Team",
+        "wall_text": "BUFFER",
+        "right_tag": "P90 · SAFE",
+        "right_text": "Date For Board & Press",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining why single numbers guarantee disappointment",
+          "trigger_word": "fifty",
+          "pause_after_ms": 750,
+          "text": "Next, stop asking for one single number! When you force one date, engineers usually give you their P50 estimate, meaning a fifty-fifty coin flip if zero surprises appear. Take a coin-flip date to a customer launch and you miss half the time!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "contrasting internal P50 targets against external P90 commitments",
+          "trigger_word": "explicit",
+          "pause_after_ms": 400,
+          "text": "Ask for two explicit dates instead. P50 is the internal team pace if pipes are clean, say four weeks. P90 is the high-confidence external commitment with real room for one nasty surprise, say six weeks! You push internally for four and promise customers six."
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding the Scope Dial as the third executive superpower",
+          "trigger_word": "dial",
+          "pause_after_ms": 750,
+          "text": "And always lock a Scope Dial on Day One! Agree upfront which features are Must-Ship for launch versus Phase Two nice-to-haves. If a surprise hits in Week Three, you do not silently slip the date or skip security tests. You turn the Scope Dial down cleanly and ship the core on time!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Hallway Guessing vs. Spike-Backed Commitments",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Guess vs. Plan",
+        "bad_tag": "HALLWAY DATE",
+        "bad_text": "Unopened Walls",
+        "bad_meta": "SLIPS · BLAME",
+        "good_tag": "SPIKE + P90",
+        "good_text": "Verified Range",
+        "good_meta": "CREDIBLE · ON TIME",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "comparing how both teams feel under each approach",
+          "trigger_word": "trust",
+          "pause_after_ms": 400,
+          "text": "Notice what happens to executive trust the instant you run Spike, P50/P90, and Scope Dial! Engineers stop padding estimates defensively because ranges are respected. Business leaders stop getting blindsided two days before launch!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding one crisp check for AI-assisted timelines",
+          "trigger_word": "cut",
+          "pause_after_ms": 750,
+          "text": "Even with AI coding tools accelerating raw typing speed by two X, never cut the Spike! Faster drywall tools still cannot see rusted pipes before you look inside the wall."
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Fund the Spike, Publish Ranges, Protect Trust",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Earn Real Dates",
+        "stamp": "SPIKE BEFORE DATE",
+        "sub": "2-DAY CHECK · P50 / P90 · SCOPE DIAL",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "delivering the punchy takeaway for leaders",
+          "trigger_word": "never",
+          "pause_after_ms": 400,
+          "text": "Never lock an external date from a hallway guess or a weekend prototype! Run a two-day Spike, separate internal P50 from external P90, and pre-agree your Scope Dial."
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Episode Twelve smoothly",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Episode Eleven Spike Checklist in the guide. Next in Episode Twelve, we walk straight into a Sev-1 Incident War Room and show how business leaders actually help instead of slowing responders down!"
+        }
+      ]
+    }
+  ]
+}

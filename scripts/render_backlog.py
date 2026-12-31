@@ -30,6 +30,13 @@ FULL_COUNTS = {
     "s05_enterprise_integrations": 18,
     "s06_cloud_ops_finops": 18,
     "s07_production_ai_agents": 22,
+    "s08_build_it_right": 16,
+    "s09_the_arb_room": 14,
+    "s10_decode_engineering": 18,
+    "s11_outage_autopsies": 16,
+    "s12_build_it_right_s2_agentic": 16,
+    "s13_modern_data_bi_governance": 16,
+    "s14_enterprise_ai_governance": 16,
 }
 
 
