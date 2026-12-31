@@ -1,0 +1,143 @@
+{
+  "series_id": "s06",
+  "ep_num": "11",
+  "slug": "reading_production_logs_and_traces",
+  "title": "Reading Production Logs & Error Traces Without Panic",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 253.804,
+  "act_starts": [
+    0.35,
+    67.29,
+    131.392,
+    172.408,
+    227.526
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Four Hundred Thousand Messy Log Lines & Leaked Passwords In Datadog",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Structured JSON Logs + Propagated Trace IDs (90-Second Debugging)",
+      "start_sec": 67.29
+    },
+    {
+      "act_num": 3,
+      "label": "Centralized PII & Secret Scrubbing (Never Rely On Human Memory)",
+      "start_sec": 131.392
+    },
+    {
+      "act_num": 4,
+      "label": "How A Non-Engineer Reads A Scary Error Stack Trace In 30 Seconds",
+      "start_sec": 172.408
+    },
+    {
+      "act_num": 5,
+      "label": "Tag Every Bag, Scrub Every Secret",
+      "start_sec": 227.526
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "cfo",
+      "start": 0.35,
+      "end": 20.822,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "datadog",
+      "start": 21.222,
+      "end": 43.662,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "barcode",
+      "start": 44.412,
+      "end": 66.54,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "banner",
+      "start": 67.29,
+      "end": 100.002,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "seconds",
+      "start": 100.402,
+      "end": 130.642,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "cannot",
+      "start": 131.392,
+      "end": 140.344,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "redaction",
+      "start": 140.744,
+      "end": 171.308,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "stack",
+      "start": 172.408,
+      "end": 182.8,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "top",
+      "start": 183.2,
+      "end": 213.824,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "clean",
+      "start": 214.574,
+      "end": 227.126,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "cleanly",
+      "start": 227.526,
+      "end": 237.006,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "backups",
+      "start": 237.406,
+      "end": 252.454,
+      "pause_after_ms": 750
+    }
+  ]
+}

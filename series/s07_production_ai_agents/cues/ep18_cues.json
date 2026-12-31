@@ -1,0 +1,151 @@
+{
+  "series_id": "s07",
+  "ep_num": "18",
+  "slug": "prompt_versioning_and_silent_regressions",
+  "title": "Prompt Versioning & Avoiding Silent Regressions",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 234.342,
+  "act_starts": [
+    0.35,
+    51.052,
+    114.476,
+    169.426,
+    210.992
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Unversioned Thursday Edit That Broke Friday Morning",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Git-Tracked Prompts & Pinned Dated Model Snapshots",
+      "start_sec": 51.052
+    },
+    {
+      "act_num": 3,
+      "label": "Trace Stamping, Canary Flags & 10-Second Rollbacks",
+      "start_sec": 114.476
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Code-Disciplined Prompt Releases",
+      "start_sec": 169.426
+    },
+    {
+      "act_num": 5,
+      "label": "Every Prompt Change Earns A Diff, A Golden Pass, And A Tag",
+      "start_sec": 210.992
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "text",
+      "start": 0.35,
+      "end": 25.238,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "code",
+      "start": 25.638,
+      "end": 44.094,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "habits",
+      "start": 44.844,
+      "end": 50.652,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "dated",
+      "start": 51.052,
+      "end": 82.096,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "alias",
+      "start": 83.196,
+      "end": 99.492,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "schemas",
+      "start": 99.892,
+      "end": 114.076,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "stamp",
+      "start": 114.476,
+      "end": 139.244,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "verifier",
+      "start": 139.994,
+      "end": 154.946,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "shadow",
+      "start": 155.346,
+      "end": 169.026,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "putting",
+      "start": 169.426,
+      "end": 188.938,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "calendar",
+      "start": 189.338,
+      "end": 210.242,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "revert",
+      "start": 210.992,
+      "end": 219.992,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "episode",
+      "start": 220.392,
+      "end": 232.992,
+      "pause_after_ms": 750
+    }
+  ]
+}

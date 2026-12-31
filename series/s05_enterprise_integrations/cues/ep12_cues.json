@@ -1,0 +1,151 @@
+{
+  "series_id": "s05",
+  "ep_num": "12",
+  "slug": "slack_teams_bots_and_transactional_email",
+  "title": "Slack/Teams Bots & Transactional Email (SPF/DKIM Without Spam)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 245.396,
+  "act_starts": [
+    0.35,
+    44.892,
+    98.892,
+    174.248,
+    220.654
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "900 Slack Pings In Ten Minutes & Emails Trapped In Junk Folders",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "SPF, DKIM & DMARC In 60 Seconds (Verified Corporate Letterhead)",
+      "start_sec": 44.892
+    },
+    {
+      "act_num": 3,
+      "label": "Slack & Teams Bots: Quiet Digests & 3-Second Signed Buttons",
+      "start_sec": 98.892
+    },
+    {
+      "act_num": 4,
+      "label": "Never Leak Secrets Or PII Into Public Slack Channels",
+      "start_sec": 174.248
+    },
+    {
+      "act_num": 5,
+      "label": "Be The Quiet Executive Assistant",
+      "start_sec": 220.654
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "mutes",
+      "start": 0.35,
+      "end": 20.75,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "junk",
+      "start": 21.15,
+      "end": 44.142,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "acronyms",
+      "start": 44.892,
+      "end": 56.412,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "letterhead",
+      "start": 56.812,
+      "end": 97.792,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "button",
+      "start": 98.892,
+      "end": 112.14,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "three",
+      "start": 112.54,
+      "end": 143.86,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "clicked",
+      "start": 144.61,
+      "end": 161.89,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "verified",
+      "start": 162.29,
+      "end": 173.498,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "privacy",
+      "start": 174.248,
+      "end": 191.336,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "link",
+      "start": 191.736,
+      "end": 206.208,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "bounce",
+      "start": 206.958,
+      "end": 220.254,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "dedicated",
+      "start": 220.654,
+      "end": 229.798,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "sftp",
+      "start": 230.198,
+      "end": 244.046,
+      "pause_after_ms": 750
+    }
+  ]
+}

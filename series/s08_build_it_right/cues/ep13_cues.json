@@ -1,0 +1,195 @@
+{
+  "series_id": "s08",
+  "ep_num": "13",
+  "slug": "field_ops_offline_inspection_app",
+  "title": "Blueprint 13: Offline-First Field Ops Inspection & Photo Capture App",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 351.844,
+  "act_starts": [
+    0.35,
+    65.31,
+    133.222,
+    188.444,
+    255.826,
+    298.832,
+    324.846
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: 45 Minutes Of Vault Readings Lost To Zero Bars",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Local IndexedDB Outbox & Client-Generated Idempotency UUIDs",
+      "start_sec": 65.31
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Resumable Presigned S3 Photo Sync (Zero Base64 Bloat)",
+      "start_sec": 133.222
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: Idempotent Reconnects, Conflict Safety & Deterministic Alerts",
+      "start_sec": 188.444
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Lost-Tablet MDM Security & Optional Live Voice Notes",
+      "start_sec": 255.826
+    },
+    {
+      "act_num": 6,
+      "label": "AI Default Trap vs. Offline-First Field Architecture",
+      "start_sec": 298.832
+    },
+    {
+      "act_num": 7,
+      "label": "Final Sign-Off: Zero Signal, Zero Lost Readings, Zero Duplicates",
+      "start_sec": 324.846
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 20.198,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "basement",
+      "start": 20.948,
+      "end": 44.252,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "waterproof",
+      "start": 44.652,
+      "end": 64.56,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "indexeddb",
+      "start": 65.31,
+      "end": 93.906,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "honest",
+      "start": 95.006,
+      "end": 117.47,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "cache",
+      "start": 117.87,
+      "end": 132.822,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "megabytes",
+      "start": 133.222,
+      "end": 149.47,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "split",
+      "start": 149.87,
+      "end": 187.694,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "version",
+      "start": 188.444,
+      "end": 217.94,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "hazard",
+      "start": 218.69,
+      "end": 240.626,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "hashed",
+      "start": 241.026,
+      "end": 255.426,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "stolen",
+      "start": 255.826,
+      "end": 265.09,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "purge",
+      "start": 265.49,
+      "end": 298.082,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "airplane",
+      "start": 298.832,
+      "end": 317.744,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "week",
+      "start": 318.144,
+      "end": 324.096,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "durable",
+      "start": 324.846,
+      "end": 337.662,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "procurement",
+      "start": 338.062,
+      "end": 350.494,
+      "pause_after_ms": 750
+    }
+  ]
+}

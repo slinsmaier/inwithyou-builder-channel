@@ -1,0 +1,35 @@
+{
+  "playlist_id": "PLDX9qEPvnGUU",
+  "videos": {
+    "01": {
+      "video_id": "9sFcusk1n7A",
+      "title": "S02 Ep 01: Why Vibe-Coding Breaks Inside Real Companies | AI Building",
+      "url": "https://www.youtube.com/watch?v=9sFcusk1n7A"
+    },
+    "02": {
+      "video_id": "NSS2eGXGTLU",
+      "title": "S02 Ep 02: The One-Page Spec Before Prompt One | AI Building",
+      "url": "https://www.youtube.com/watch?v=NSS2eGXGTLU"
+    },
+    "03": {
+      "video_id": "f0EWvdqwu8w",
+      "title": "S02 Ep 03: Context Windows & Why Coding Agents Forget | AI Building",
+      "url": "https://www.youtube.com/watch?v=f0EWvdqwu8w"
+    },
+    "04": {
+      "video_id": "HhAR3xJvnHM",
+      "title": "S02 Ep 04: Writing AGENTS.md Standing Orders That Stick | AI Building",
+      "url": "https://www.youtube.com/watch?v=HhAR3xJvnHM"
+    },
+    "05": {
+      "video_id": "n_q64kvyUhw",
+      "title": "S02 Ep 05: Thin Vertical Slices vs. Big-Bang AI Prompts | AI Building",
+      "url": "https://www.youtube.com/watch?v=n_q64kvyUhw"
+    },
+    "06": {
+      "video_id": "-JohTzuBEqI",
+      "title": "S02 Ep 06: Plan Mode \u2014 Make Your AI Interview You First | AI Building",
+      "url": "https://www.youtube.com/watch?v=-JohTzuBEqI"
+    }
+  }
+}

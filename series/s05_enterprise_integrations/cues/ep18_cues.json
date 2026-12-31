@@ -1,0 +1,159 @@
+{
+  "series_id": "s05",
+  "ep_num": "18",
+  "slug": "enterprise_integration_contract_checklist",
+  "title": "The Enterprise Integration Contract Checklist (S05 Capstone)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 259.404,
+  "act_starts": [
+    0.35,
+    42.66,
+    83.842,
+    139.714,
+    217.366
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Congratulations: You Just Built An Armored Postal Network",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Pillar 1 & Pillar 2: Ownership, Auth & Pacing Locked On Paper",
+      "start_sec": 42.66
+    },
+    {
+      "act_num": 3,
+      "label": "Pillar 3 & Pillar 4: Integrity, Recovery & Daily Proof",
+      "start_sec": 83.842
+    },
+    {
+      "act_num": 4,
+      "label": "Drop The 18-Rule Series 05 AGENTS.md Pack Into Your Repo",
+      "start_sec": 139.714
+    },
+    {
+      "act_num": 5,
+      "label": "Series 05 Complete: Next Stop: Cloud Ops, CI/CD & FinOps",
+      "start_sec": 217.366
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 29.006,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "treaty",
+      "start": 29.756,
+      "end": 42.26,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "pillar",
+      "start": 42.66,
+      "end": 63.372,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "pacing",
+      "start": 64.122,
+      "end": 83.442,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "integrity",
+      "start": 83.842,
+      "end": 125.686,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "interlocks",
+      "start": 126.786,
+      "end": 139.314,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "pack",
+      "start": 139.714,
+      "end": 156.226,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "board",
+      "start": 156.626,
+      "end": 169.946,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "already",
+      "start": 170.696,
+      "end": 189.68,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "incremental",
+      "start": 190.08,
+      "end": 202.464,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "keep",
+      "start": 203.214,
+      "end": 216.966,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "armored",
+      "start": 217.366,
+      "end": 227.086,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "airport",
+      "start": 227.486,
+      "end": 245.702,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "share",
+      "start": 246.452,
+      "end": 258.404,
+      "pause_after_ms": 400
+    }
+  ]
+}

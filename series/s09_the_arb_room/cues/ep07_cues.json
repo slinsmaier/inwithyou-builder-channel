@@ -1,0 +1,263 @@
+{
+  "series_id": "s09",
+  "ep_num": "07",
+  "slug": "voice_and_mcp_agent_security_review",
+  "title": "Defending a Live Voice + Multi-MCP Agent at Architecture Review",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 514.918,
+  "act_starts": [
+    0.35,
+    79.338,
+    139.464,
+    204.844,
+    272.336,
+    326.942,
+    376.26,
+    411.466,
+    483.432
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Opens: The Flashy FieldVoice Live Copilot Pitch",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Trap 1: Raw Model API Key Shipped Inside Browser JavaScript",
+      "start_sec": 79.338
+    },
+    {
+      "act_num": 3,
+      "label": "Trap 2: The 120-Tool Mega-Agent With All Six MCP Servers",
+      "start_sec": 139.464
+    },
+    {
+      "act_num": 4,
+      "label": "Trap 3: Duplicate Live Voice Tool Calls & 40 Micro-Tools",
+      "start_sec": 204.844
+    },
+    {
+      "act_num": 5,
+      "label": "Trap 4: Prompt-Only Security Rules Instead Of YAML Policy Governance",
+      "start_sec": 272.336
+    },
+    {
+      "act_num": 6,
+      "label": "Trap 5 & 6: Unverified Part Pricing Math & Zero Offline Tests",
+      "start_sec": 326.942
+    },
+    {
+      "act_num": 7,
+      "label": "Pass One Verdict: Conditional Hold With Six Crisp Remediations",
+      "start_sec": 376.26
+    },
+    {
+      "act_num": 8,
+      "label": "Pass Two Return: Six Invariants Verified & Offline Suite Green",
+      "start_sec": 411.466
+    },
+    {
+      "act_num": 9,
+      "label": "Pass Two Approved: Live Voice + MCP Done Right",
+      "start_sec": 483.432
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 28.43,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "hands",
+      "start": 29.18,
+      "end": 55.796,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "vault",
+      "start": 56.196,
+      "end": 78.588,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "tablet",
+      "start": 79.338,
+      "end": 91.674,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "browser",
+      "start": 92.424,
+      "end": 102.912,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "ephemeral",
+      "start": 103.312,
+      "end": 138.364,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "billing",
+      "start": 139.464,
+      "end": 161.112,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "clean",
+      "start": 161.862,
+      "end": 175.422,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "router",
+      "start": 175.822,
+      "end": 204.094,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "wind",
+      "start": 204.844,
+      "end": 227.524,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "twice",
+      "start": 228.274,
+      "end": 239.41,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "six",
+      "start": 239.81,
+      "end": 271.586,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "question",
+      "start": 272.336,
+      "end": 284.912,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "caps",
+      "start": 285.662,
+      "end": 293.006,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "yaml",
+      "start": 293.406,
+      "end": 325.842,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "price",
+      "start": 326.942,
+      "end": 350.846,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "verifier",
+      "start": 351.596,
+      "end": 375.86,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "hold",
+      "start": 376.26,
+      "end": 400.596,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "punch",
+      "start": 401.346,
+      "end": 411.066,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "green",
+      "start": 411.466,
+      "end": 435.514,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "third",
+      "start": 435.914,
+      "end": 465.218,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "approved",
+      "start": 465.618,
+      "end": 482.682,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "playbook",
+      "start": 483.432,
+      "end": 501.456,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 9,
+      "speaker": "Clara",
+      "trigger_word": "study",
+      "start": 501.856,
+      "end": 513.568,
+      "pause_after_ms": 750
+    }
+  ]
+}

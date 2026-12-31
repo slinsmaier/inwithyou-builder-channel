@@ -1,0 +1,151 @@
+{
+  "series_id": "s05",
+  "ep_num": "05",
+  "slug": "pagination_cursors_and_missing_rows",
+  "title": "Pagination, Cursor Tokens & Why Page 2 Drops Records",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 244.774,
+  "act_starts": [
+    0.35,
+    50.532,
+    117.614,
+    176.06,
+    221.376
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Demo Worked On 60 Accounts: Then Silently Chopped At 100",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Why Naive OFFSET Page Loops Drop & Duplicate Live Rows",
+      "start_sec": 50.532
+    },
+    {
+      "act_num": 3,
+      "label": "Incremental High-Water Marks: Stop Re-Pulling 50,000 Rows Every Hour",
+      "start_sec": 117.614
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Production Cursor Sync",
+      "start_sec": 176.06
+    },
+    {
+      "act_num": 5,
+      "label": "Follow Every Ribbon Until Null",
+      "start_sec": 221.376
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "hundred",
+      "start": 0.35,
+      "end": 22.286,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "cap",
+      "start": 22.686,
+      "end": 49.782,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "offset",
+      "start": 50.532,
+      "end": 67.332,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "parade",
+      "start": 67.732,
+      "end": 97.744,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "bookmark",
+      "start": 98.494,
+      "end": 117.214,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "water",
+      "start": 117.614,
+      "end": 141.182,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "servers",
+      "start": 141.932,
+      "end": 150.308,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "upsert",
+      "start": 150.708,
+      "end": 174.96,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "test",
+      "start": 176.06,
+      "end": 189.956,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "two",
+      "start": 190.356,
+      "end": 200.196,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "guard",
+      "start": 200.946,
+      "end": 220.626,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "ribbon",
+      "start": 221.376,
+      "end": 230.616,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "doorbell",
+      "start": 231.016,
+      "end": 243.424,
+      "pause_after_ms": 750
+    }
+  ]
+}

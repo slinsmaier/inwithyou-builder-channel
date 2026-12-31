@@ -1,0 +1,151 @@
+{
+  "series_id": "s07",
+  "ep_num": "09",
+  "slug": "generative_ui_and_sandboxed_builders",
+  "title": "Generative UI: Shared State, MCP Apps & E2B Sandboxes",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 239.214,
+  "act_starts": [
+    0.35,
+    48.676,
+    115.098,
+    175.978,
+    212.912
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The AI Dashboard Builder That Ran Generated Code On Prod",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Tier 1 & Tier 2: Shared-State Canvases & MCP Apps Iframes",
+      "start_sec": 48.676
+    },
+    {
+      "act_num": 3,
+      "label": "Tier 3: E2B Sandboxes & Never Mutating User Docs Unasked",
+      "start_sec": 115.098
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Isolated Generative UI",
+      "start_sec": 175.978
+    },
+    {
+      "act_num": 5,
+      "label": "Rich Interactive Surfaces Without Host Exposure",
+      "start_sec": 212.912
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "bubbles",
+      "start": 0.35,
+      "end": 22.142,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "three",
+      "start": 22.542,
+      "end": 37.614,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "through",
+      "start": 38.364,
+      "end": 48.276,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "shared",
+      "start": 48.676,
+      "end": 76.948,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "iframe",
+      "start": 77.698,
+      "end": 97.426,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "single",
+      "start": 97.826,
+      "end": 114.698,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "sandbox",
+      "start": 115.098,
+      "end": 139.47,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "click",
+      "start": 140.57,
+      "end": 158.522,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "quota",
+      "start": 158.922,
+      "end": 175.578,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "eighty",
+      "start": 175.978,
+      "end": 190.402,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "shared",
+      "start": 191.152,
+      "end": 212.512,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "mutate",
+      "start": 212.912,
+      "end": 223.4,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "debate",
+      "start": 223.8,
+      "end": 237.864,
+      "pause_after_ms": 750
+    }
+  ]
+}

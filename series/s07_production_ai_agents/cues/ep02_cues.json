@@ -1,0 +1,167 @@
+{
+  "series_id": "s07",
+  "ep_num": "02",
+  "slug": "deterministic_cron_vs_chat_agents",
+  "title": "Dual-Surface Always-On Agents: Zero-Token Cron & Safe Chat",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 235.722,
+  "act_starts": [
+    0.35,
+    47.644,
+    128.018,
+    176.862,
+    217.46
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 6 AM Automated Alert That Panicked 400 Customers",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Dual-Surface Design: Interactive Chat vs. Deterministic Cron",
+      "start_sec": 47.644
+    },
+    {
+      "act_num": 3,
+      "label": "Four Non-Negotiable Safety Locks On Scheduled Delivery",
+      "start_sec": 128.018
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Dual-Surface Always-On Safety",
+      "start_sec": 176.862
+    },
+    {
+      "act_num": 5,
+      "label": "Keep Cron Boring, Free, And Two-Gate Locked",
+      "start_sec": 217.46
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "six",
+      "start": 0.35,
+      "end": 22.574,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "radar",
+      "start": 22.974,
+      "end": 38.886,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "surfaces",
+      "start": 39.636,
+      "end": 47.244,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "core",
+      "start": 47.644,
+      "end": 76.528,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "negated",
+      "start": 77.628,
+      "end": 90.516,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "weekly",
+      "start": 90.916,
+      "end": 111.436,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "pages",
+      "start": 112.186,
+      "end": 127.618,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "accidentally",
+      "start": 128.018,
+      "end": 135.938,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "locks",
+      "start": 136.338,
+      "end": 156.018,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "freeze",
+      "start": 156.768,
+      "end": 176.112,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "offline",
+      "start": 176.862,
+      "end": 191.766,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "infosec",
+      "start": 192.166,
+      "end": 199.918,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "git",
+      "start": 200.668,
+      "end": 217.06,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "human",
+      "start": 217.46,
+      "end": 225.764,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "ladder",
+      "start": 226.164,
+      "end": 234.372,
+      "pause_after_ms": 750
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "series_id": "s07",
+  "ep_num": "11",
+  "slug": "agent_skills_plugins_and_5_tier_evals",
+  "title": "Agent Skills, Plugins & The 5-Tier Eval Pyramid",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 248.502,
+  "act_starts": [
+    0.35,
+    58.66,
+    118.58,
+    189.778,
+    226.28
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 12-Page Prompt Dump That Silently Broke Fifty Laptops",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 5-Tier Skill Eval Pyramid (Four Tiers Are Free In CI)",
+      "start_sec": 58.66
+    },
+    {
+      "act_num": 3,
+      "label": "Tiered Execution, Self-Improving Loops & Privacy-First Plugins",
+      "start_sec": 118.58
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Eval-Gated Skills & Local-First Plugins",
+      "start_sec": 189.778
+    },
+    {
+      "act_num": 5,
+      "label": "Move Heavy Work To Scripts And Gate Every Skill In CI",
+      "start_sec": 226.28
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "twelve",
+      "start": 0.35,
+      "end": 21.59,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "lean",
+      "start": 21.99,
+      "end": 45.918,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "payload",
+      "start": 46.668,
+      "end": 58.26,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "pyramid",
+      "start": 58.66,
+      "end": 85.048,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "tests",
+      "start": 86.148,
+      "end": 101.652,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "trigger",
+      "start": 102.052,
+      "end": 118.18,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "advisor",
+      "start": 118.58,
+      "end": 145.844,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "bundling",
+      "start": 146.594,
+      "end": 169.202,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "emails",
+      "start": 169.602,
+      "end": 189.378,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "infosec",
+      "start": 189.778,
+      "end": 204.922,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "skill",
+      "start": 205.672,
+      "end": 225.88,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "portable",
+      "start": 226.28,
+      "end": 235.4,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "invariants",
+      "start": 235.8,
+      "end": 247.152,
+      "pause_after_ms": 750
+    }
+  ]
+}

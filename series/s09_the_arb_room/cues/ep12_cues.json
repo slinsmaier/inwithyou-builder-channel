@@ -1,0 +1,217 @@
+{
+  "series_id": "s09",
+  "ep_num": "12",
+  "slug": "generative_ui_and_sandboxed_code_security_review",
+  "title": "Defending a Generative UI & Code-Running App Builder at AppSec Review",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 412.058,
+  "act_starts": [
+    0.35,
+    74.334,
+    139.446,
+    199.196,
+    248.442,
+    294.16,
+    328.382,
+    382.972
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Opens: The DashForge Live Prompt-To-App Pitch",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Traps 1 & 2: Host-Side Code Execution & Missing Sandbox Access Token",
+      "start_sec": 74.334
+    },
+    {
+      "act_num": 3,
+      "label": "Trap 3: Raw dangerouslySetInnerHTML XSS Inside The Parent Page",
+      "start_sec": 139.446
+    },
+    {
+      "act_num": 4,
+      "label": "Traps 4 & 5: Generating Code For Routine Charts & Silent Edits",
+      "start_sec": 199.196
+    },
+    {
+      "act_num": 5,
+      "label": "Trap 6: Missing Sandbox Escape & CSP Verification Tests",
+      "start_sec": 248.442
+    },
+    {
+      "act_num": 6,
+      "label": "Pass One Verdict: Conditional Hold Pending Glass-Hood Isolation",
+      "start_sec": 294.16
+    },
+    {
+      "act_num": 7,
+      "label": "Pass Two Return: Shared State, Sandboxed Iframes & E2B Proofs Green",
+      "start_sec": 328.382
+    },
+    {
+      "act_num": 8,
+      "label": "Pass Two Approved: Rich Generative UI With Zero Host Exposure",
+      "start_sec": 382.972
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 25.814,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "charts",
+      "start": 26.564,
+      "end": 50.06,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "gloves",
+      "start": 50.46,
+      "end": 73.584,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "metadata",
+      "start": 74.334,
+      "end": 109.842,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "ephemeral",
+      "start": 110.942,
+      "end": 139.046,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "blocker",
+      "start": 139.446,
+      "end": 161.598,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "iframe",
+      "start": 162.348,
+      "end": 183.972,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "allowlist",
+      "start": 184.372,
+      "end": 198.796,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "eighty",
+      "start": 199.196,
+      "end": 219.068,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "copilotkit",
+      "start": 219.818,
+      "end": 248.042,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "final",
+      "start": 248.442,
+      "end": 284.418,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "red",
+      "start": 285.168,
+      "end": 293.76,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "hold",
+      "start": 294.16,
+      "end": 316.936,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "faster",
+      "start": 317.686,
+      "end": 327.982,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "welcome",
+      "start": 328.382,
+      "end": 348.998,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "blocked",
+      "start": 349.398,
+      "end": 370.782,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "approved",
+      "start": 371.182,
+      "end": 382.222,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "shared",
+      "start": 382.972,
+      "end": 397.732,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "episode",
+      "start": 398.132,
+      "end": 410.708,
+      "pause_after_ms": 750
+    }
+  ]
+}

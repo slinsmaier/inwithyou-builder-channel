@@ -1,0 +1,289 @@
+{
+  "series_id": "s10",
+  "ep_num": "03",
+  "slug": "how_to_read_an_engineering_rfc",
+  "title": "How to Read an Engineering RFC & PR Without Coding",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 524.078,
+  "act_starts": [
+    0.35,
+    81.094,
+    182.052,
+    282.624,
+    357.394,
+    401.76,
+    453.94,
+    491.498
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 12-Page RFC Tag That Makes Business Leaders Freeze",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Four Sections Of An RFC That Belong To You",
+      "start_sec": 81.094
+    },
+    {
+      "act_num": 3,
+      "label": "The Five-Minute Non-Coder GitHub Pull Request Inspection",
+      "start_sec": 182.052
+    },
+    {
+      "act_num": 4,
+      "label": "Six Questions That Make Senior Engineers Respect Your Review",
+      "start_sec": 282.624
+    },
+    {
+      "act_num": 5,
+      "label": "Three Review Anti-Patterns That Destroy Trust",
+      "start_sec": 357.394
+    },
+    {
+      "act_num": 6,
+      "label": "Using AI As Your Private RFC & PR Translator",
+      "start_sec": 401.76
+    },
+    {
+      "act_num": 7,
+      "label": "Applying The Exact Same Lens To Your Own AI-Built PRs",
+      "start_sec": 453.94
+    },
+    {
+      "act_num": 8,
+      "label": "The 10-Minute Review Habit That Pays Off All Year",
+      "start_sec": 491.498
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 21.89,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "honest",
+      "start": 22.64,
+      "end": 44.888,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "shocked",
+      "start": 45.288,
+      "end": 58.584,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "permit",
+      "start": 58.984,
+      "end": 80.344,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "minute",
+      "start": 81.094,
+      "end": 91.654,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "non",
+      "start": 92.054,
+      "end": 114.398,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "nouns",
+      "start": 115.148,
+      "end": 142.124,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "checkpoints",
+      "start": 142.874,
+      "end": 150.674,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "down",
+      "start": 151.074,
+      "end": 181.302,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "github",
+      "start": 182.052,
+      "end": 198.876,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "four",
+      "start": 199.276,
+      "end": 221.092,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "migrations",
+      "start": 221.842,
+      "end": 239.842,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "tests",
+      "start": 240.242,
+      "end": 267.218,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "secrets",
+      "start": 267.968,
+      "end": 282.224,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "tone",
+      "start": 282.624,
+      "end": 296.736,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "historical",
+      "start": 297.136,
+      "end": 323.248,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "relax",
+      "start": 323.998,
+      "end": 344.062,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "ally",
+      "start": 344.462,
+      "end": 356.294,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "three",
+      "start": 357.394,
+      "end": 363.226,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "bikeshedding",
+      "start": 363.626,
+      "end": 388.106,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "borrowed",
+      "start": 388.856,
+      "end": 401.36,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "translator",
+      "start": 401.76,
+      "end": 422.88,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 423.63,
+      "end": 442.422,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "prepared",
+      "start": 442.822,
+      "end": 453.19,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "your",
+      "start": 453.94,
+      "end": 467.548,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "branch",
+      "start": 467.948,
+      "end": 490.748,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "tagged",
+      "start": 491.498,
+      "end": 504.938,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "guide",
+      "start": 505.338,
+      "end": 522.378,
+      "pause_after_ms": 1100
+    }
+  ]
+}

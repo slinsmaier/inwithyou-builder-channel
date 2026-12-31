@@ -1,0 +1,159 @@
+{
+  "series_id": "s07",
+  "ep_num": "19",
+  "slug": "ai_observability_traces_and_hallucinations",
+  "title": "AI Observability: Tracing Prompts, Tool Calls & Hallucinations",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 241.102,
+  "act_starts": [
+    0.35,
+    55.468,
+    118.028,
+    181.154,
+    219.168
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why 'HTTP 200 OK' Tells You Zero About A Bad AI Answer",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Anatomy Of A 60-Second PII-Scrubbed AI Trace",
+      "start_sec": 55.468
+    },
+    {
+      "act_num": 3,
+      "label": "Five Live AI Health Metrics That Catch Drift Early",
+      "start_sec": 118.028
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Scrubbed End-to-End Tracing",
+      "start_sec": 181.154
+    },
+    {
+      "act_num": 5,
+      "label": "If You Cannot Trace The Chunks And Tools, You Are Flying Blind",
+      "start_sec": 219.168
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "yesterday",
+      "start": 0.35,
+      "end": 23.174,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "opposite",
+      "start": 23.574,
+      "end": 47.094,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "exact",
+      "start": 47.844,
+      "end": 55.068,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "linked",
+      "start": 55.468,
+      "end": 79.576,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "three",
+      "start": 80.676,
+      "end": 99.204,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "seconds",
+      "start": 99.604,
+      "end": 117.628,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "complain",
+      "start": 118.028,
+      "end": 125.66,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "five",
+      "start": 126.06,
+      "end": 152.604,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "spikes",
+      "start": 153.354,
+      "end": 167.466,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "display",
+      "start": 167.866,
+      "end": 180.754,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "deterministic",
+      "start": 181.154,
+      "end": 196.01,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "thumbs",
+      "start": 196.41,
+      "end": 218.418,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "blind",
+      "start": 219.168,
+      "end": 228.192,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "privacy",
+      "start": 228.592,
+      "end": 239.752,
+      "pause_after_ms": 750
+    }
+  ]
+}

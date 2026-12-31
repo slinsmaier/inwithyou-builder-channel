@@ -1,0 +1,203 @@
+{
+  "series_id": "s10",
+  "ep_num": "06",
+  "slug": "picking_ai_agent_frameworks_without_hype",
+  "title": "Picking AI Agent Frameworks Without Hype (ADK, OpenAI SDK, LangGraph, PydanticAI or Zero)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 350.136,
+  "act_starts": [
+    0.35,
+    72.702,
+    141.01,
+    207.338,
+    242.328,
+    292.636,
+    322.994
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Three-Week Framework Debate That Shipped Zero User Value",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Core Enterprise Frameworks: ADK, OpenAI SDK & LangGraph",
+      "start_sec": 72.702
+    },
+    {
+      "act_num": 3,
+      "label": "The Precision Specialists: PydanticAI, CopilotKit & Zero-Framework",
+      "start_sec": 141.01
+    },
+    {
+      "act_num": 4,
+      "label": "The Real Secret: Isolate Business Logic From Every Framework",
+      "start_sec": 207.338
+    },
+    {
+      "act_num": 5,
+      "label": "AI Default Trap vs. Calm Executive Stack Selection",
+      "start_sec": 242.328
+    },
+    {
+      "act_num": 6,
+      "label": "Why The 12 Invariants Matter 10x More Than Any SDK Name",
+      "start_sec": 292.636
+    },
+    {
+      "act_num": 7,
+      "label": "Pick Narrow, Keep Core Plain, And Audit Invariants",
+      "start_sec": 322.994
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 30.086,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "acronyms",
+      "start": 30.836,
+      "end": 52.748,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "crane",
+      "start": 53.148,
+      "end": 71.952,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "translate",
+      "start": 72.702,
+      "end": 82.998,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "thirty",
+      "start": 83.398,
+      "end": 118.726,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "cyclic",
+      "start": 119.476,
+      "end": 140.26,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "surgical",
+      "start": 141.01,
+      "end": 149.506,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "validators",
+      "start": 149.906,
+      "end": 183.326,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "where",
+      "start": 184.426,
+      "end": 206.938,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "shell",
+      "start": 207.338,
+      "end": 228.962,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "swap",
+      "start": 229.712,
+      "end": 241.928,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "questions",
+      "start": 242.328,
+      "end": 250.008,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "five",
+      "start": 250.408,
+      "end": 273.52,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "engineering",
+      "start": 274.27,
+      "end": 291.886,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "incidents",
+      "start": 292.636,
+      "end": 312.1,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "spend",
+      "start": 312.5,
+      "end": 322.244,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "wrench",
+      "start": 322.994,
+      "end": 338.474,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "rubric",
+      "start": 338.874,
+      "end": 348.786,
+      "pause_after_ms": 750
+    }
+  ]
+}

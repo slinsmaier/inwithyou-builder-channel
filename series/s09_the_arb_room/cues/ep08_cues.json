@@ -1,0 +1,249 @@
+{
+  "series_id": "s09",
+  "ep_num": "08",
+  "slug": "legacy_erp_and_salesforce_sync_review",
+  "title": "Surviving an Enterprise Integration Review: NetSuite ERP & Salesforce Sync",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 442.726,
+  "act_starts": [
+    0.35,
+    65.43,
+    129.66,
+    193.208,
+    262.126,
+    324.492,
+    358.618,
+    414.504
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Opens: The 'Simple Three-API Sync' OrderBridge Pitch",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Traps 1 & 2: Synchronous ERP Calls & The Dual-Write Drift Trap",
+      "start_sec": 65.43
+    },
+    {
+      "act_num": 3,
+      "label": "Trap 3: Missing Cross-System Idempotency-Keys (Double Invoicing)",
+      "start_sec": 129.66
+    },
+    {
+      "act_num": 4,
+      "label": "Traps 4 & 5: Unsigned Webhooks & 429 Rate-Limit Crash Storms",
+      "start_sec": 193.208
+    },
+    {
+      "act_num": 5,
+      "label": "Trap 6: Testing Against Real Customer Emails & Missing Reconciliation",
+      "start_sec": 262.126
+    },
+    {
+      "act_num": 6,
+      "label": "Pass One Verdict: Conditional Hold Pending Outbox & DLQ Proof",
+      "start_sec": 324.492
+    },
+    {
+      "act_num": 7,
+      "label": "Pass Two Return: Outbox, Idempotency & Reconciliation Verified",
+      "start_sec": 358.618
+    },
+    {
+      "act_num": 8,
+      "label": "Pass Two Approved: Zero Double Invoices, Zero Silent Drift",
+      "start_sec": 414.504
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 18.158,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "thanks",
+      "start": 18.908,
+      "end": 42.476,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "postal",
+      "start": 42.876,
+      "end": 64.68,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "halfway",
+      "start": 65.43,
+      "end": 82.374,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "salesforce",
+      "start": 83.124,
+      "end": 95.82,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "outbox",
+      "start": 96.22,
+      "end": 128.56,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "question",
+      "start": 129.66,
+      "end": 151.068,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "duplicate",
+      "start": 151.818,
+      "end": 167.106,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "exactly",
+      "start": 167.506,
+      "end": 178.882,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "validate",
+      "start": 179.632,
+      "end": 192.808,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "blockers",
+      "start": 193.208,
+      "end": 221.456,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "jitter",
+      "start": 222.206,
+      "end": 248.222,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "finance",
+      "start": 248.622,
+      "end": 261.726,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "sandbox",
+      "start": 262.126,
+      "end": 287.662,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "blocker",
+      "start": 288.412,
+      "end": 308.836,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "rotation",
+      "start": 309.236,
+      "end": 324.092,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "hold",
+      "start": 324.492,
+      "end": 347.268,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "sprint",
+      "start": 348.018,
+      "end": 358.218,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "passed",
+      "start": 358.618,
+      "end": 381.898,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "penny",
+      "start": 382.298,
+      "end": 404.306,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "approved",
+      "start": 404.706,
+      "end": 413.754,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "crossings",
+      "start": 414.504,
+      "end": 428.976,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "privacy",
+      "start": 429.376,
+      "end": 441.376,
+      "pause_after_ms": 750
+    }
+  ]
+}

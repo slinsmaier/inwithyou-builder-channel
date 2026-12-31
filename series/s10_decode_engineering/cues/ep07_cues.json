@@ -1,0 +1,189 @@
+{
+  "series_id": "s10",
+  "ep_num": "07",
+  "slug": "technical_debt_and_refactoring_plain_english",
+  "title": "Technical Debt & Refactoring in Plain English (Without the Eye-Rolls)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 292.852,
+  "act_starts": [
+    0.35,
+    59.67,
+    135.94,
+    183.186,
+    237.56,
+    265.878
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Quarterly Standoff: 'We Need Six Weeks To Refactor'",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Good Debt vs. Bad Slop (And The Interest Rate Test)",
+      "start_sec": 59.67
+    },
+    {
+      "act_num": 3,
+      "label": "Why 'Stop-The-World Cleanup Sprints' Fail (Use The 15% Rule)",
+      "start_sec": 135.94
+    },
+    {
+      "act_num": 4,
+      "label": "Four Sharp Questions Before Funding Any Major Refactor",
+      "start_sec": 183.186
+    },
+    {
+      "act_num": 5,
+      "label": "AI Coding Speed Multiplies Debt If Nobody Guards The Kitchen",
+      "start_sec": 237.56
+    },
+    {
+      "act_num": 6,
+      "label": "Wash Pans Nightly, Measure Interest, Fund Smart Cleanups",
+      "start_sec": 265.878
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 11.558,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "picture",
+      "start": 12.308,
+      "end": 32.732,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "kitchen",
+      "start": 33.132,
+      "end": 58.92,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "technical",
+      "start": 59.67,
+      "end": 70.998,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "think",
+      "start": 71.398,
+      "end": 98.458,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "biggest",
+      "start": 99.558,
+      "end": 119.19,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "annual",
+      "start": 119.94,
+      "end": 135.54,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "features",
+      "start": 135.94,
+      "end": 143.62,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "fifteen",
+      "start": 144.02,
+      "end": 169.028,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "product",
+      "start": 169.778,
+      "end": 182.786,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 183.186,
+      "end": 195.042,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "these",
+      "start": 195.442,
+      "end": 224.386,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "great",
+      "start": 225.136,
+      "end": 237.16,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "volume",
+      "start": 237.56,
+      "end": 253.952,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "tests",
+      "start": 254.352,
+      "end": 265.128,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "pans",
+      "start": 265.878,
+      "end": 277.902,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "vendor",
+      "start": 278.302,
+      "end": 291.502,
+      "pause_after_ms": 750
+    }
+  ]
+}

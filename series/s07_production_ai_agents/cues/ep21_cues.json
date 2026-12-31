@@ -1,0 +1,159 @@
+{
+  "series_id": "s07",
+  "ep_num": "21",
+  "slug": "measuring_real_enterprise_ai_roi",
+  "title": "Measuring Real Enterprise AI ROI (Beyond Demo Vibes)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 230.086,
+  "act_starts": [
+    0.35,
+    49.612,
+    116.804,
+    180.218,
+    204.624
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The '90% Pilot Adoption' Bot That Saved Zero Minutes",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Four CFO-Grade AI ROI Metrics (And One Baseline Rule)",
+      "start_sec": 49.612
+    },
+    {
+      "act_num": 3,
+      "label": "Measure Edit Distance & Kill Low-ROI Bots Cleanly",
+      "start_sec": 116.804
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Unit-Economics AI Scorecard",
+      "start_sec": 180.218
+    },
+    {
+      "act_num": 5,
+      "label": "Baseline Early, Count Verified Outcomes, Scale What Retains",
+      "start_sec": 204.624
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "months",
+      "start": 0.35,
+      "end": 22.646,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "rework",
+      "start": 23.046,
+      "end": 42.054,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 42.804,
+      "end": 49.212,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "baseline",
+      "start": 49.612,
+      "end": 75.28,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "retention",
+      "start": 76.38,
+      "end": 97.836,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "minutes",
+      "start": 98.236,
+      "end": 116.404,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "distance",
+      "start": 116.804,
+      "end": 133.868,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "sunset",
+      "start": 134.268,
+      "end": 152.676,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "bottleneck",
+      "start": 153.426,
+      "end": 167.25,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "honest",
+      "start": 167.65,
+      "end": 179.818,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "errors",
+      "start": 180.218,
+      "end": 193.706,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "one",
+      "start": 194.106,
+      "end": 203.874,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "baseline",
+      "start": 204.624,
+      "end": 214.272,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "capstone",
+      "start": 214.672,
+      "end": 228.736,
+      "pause_after_ms": 750
+    }
+  ]
+}

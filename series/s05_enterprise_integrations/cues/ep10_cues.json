@@ -1,0 +1,143 @@
+{
+  "series_id": "s05",
+  "ep_num": "10",
+  "slug": "salesforce_and_crm_integration_traps",
+  "title": "Salesforce & CRM Traps: Governors, Custom Fields & Sandboxes",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 241.276,
+  "act_starts": [
+    0.35,
+    44.484,
+    113.56,
+    169.192,
+    219.174
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "How One Innocent Sync Triggered 1,400 Duplicate Customer Emails",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Trap 1 & Trap 2: Custom __c Fields & Hardcoded Environment IDs",
+      "start_sec": 44.484
+    },
+    {
+      "act_num": 3,
+      "label": "Trap 3 & Trap 4: Validation Rules, Governors & Infinite Echo Loops",
+      "start_sec": 113.56
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Sandbox-First CRM Integration",
+      "start_sec": 169.192
+    },
+    {
+      "act_num": 5,
+      "label": "Respect The Crowded City Hall",
+      "start_sec": 219.174
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "never",
+      "start": 0.35,
+      "end": 24.23,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "hall",
+      "start": 24.63,
+      "end": 43.734,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "custom",
+      "start": 44.484,
+      "end": 65.364,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "hardcoded",
+      "start": 66.114,
+      "end": 90.426,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "governor",
+      "start": 90.826,
+      "end": 112.81,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "ping",
+      "start": 113.56,
+      "end": 136.384,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "ignore",
+      "start": 136.784,
+      "end": 168.092,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "honestly",
+      "start": 169.192,
+      "end": 187.72,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "describe",
+      "start": 188.12,
+      "end": 201.848,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "refreshes",
+      "start": 202.598,
+      "end": 218.774,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "guard",
+      "start": 219.174,
+      "end": 227.742,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "erps",
+      "start": 228.142,
+      "end": 239.926,
+      "pause_after_ms": 750
+    }
+  ]
+}

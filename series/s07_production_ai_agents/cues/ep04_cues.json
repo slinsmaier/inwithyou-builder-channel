@@ -1,0 +1,175 @@
+{
+  "series_id": "s07",
+  "ep_num": "04",
+  "slug": "post_generation_claim_verification",
+  "title": "Post-Generation Verification: Why Right Pages Give Wrong Math",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 245.026,
+  "act_starts": [
+    0.35,
+    54.22,
+    117.29,
+    175.774,
+    222.372
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "100% Retrieval Accuracy And Still A 420-Basis-Point Error",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Stage 8: Deterministic Post-Generation Claim Auditing",
+      "start_sec": 54.22
+    },
+    {
+      "act_num": 3,
+      "label": "Quote-Anchored Media Workspaces & Hiding Empty Chrome",
+      "start_sec": 117.29
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Post-Verified Executive Output",
+      "start_sec": 175.774
+    },
+    {
+      "act_num": 5,
+      "label": "Check The Numbers After The Model Finishes Talking",
+      "start_sec": 222.372
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "fourteen",
+      "start": 0.35,
+      "end": 22.598,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "verifier",
+      "start": 22.998,
+      "end": 46.638,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "after",
+      "start": 47.388,
+      "end": 53.82,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "recomputes",
+      "start": 54.22,
+      "end": 75.88,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "verifier",
+      "start": 76.98,
+      "end": 84.276,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "mismatch",
+      "start": 84.676,
+      "end": 99.676,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "millions",
+      "start": 100.426,
+      "end": 116.89,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "earnings",
+      "start": 117.29,
+      "end": 127.85,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "boilerplate",
+      "start": 128.25,
+      "end": 146.178,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "hide",
+      "start": 146.928,
+      "end": 162.264,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "analyst",
+      "start": 163.014,
+      "end": 175.374,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "cfo",
+      "start": 175.774,
+      "end": 191.758,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "calculator",
+      "start": 192.158,
+      "end": 199.334,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "speculative",
+      "start": 200.084,
+      "end": 221.972,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "after",
+      "start": 222.372,
+      "end": 231.9,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "charts",
+      "start": 232.3,
+      "end": 243.676,
+      "pause_after_ms": 750
+    }
+  ]
+}

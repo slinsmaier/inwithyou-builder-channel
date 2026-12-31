@@ -1,0 +1,151 @@
+{
+  "series_id": "s05",
+  "ep_num": "02",
+  "slug": "rest_graphql_and_soap_plain_english",
+  "title": "REST, GraphQL, SOAP & Bulk APIs in Plain English",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 253.582,
+  "act_starts": [
+    0.35,
+    45.48,
+    104.476,
+    174.274,
+    226.44
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "How One Overnight Sync Locked The Whole Sales Org Out Of Salesforce",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "REST & GraphQL: Standard Envelopes vs. Custom Packing Lists",
+      "start_sec": 45.48
+    },
+    {
+      "act_num": 3,
+      "label": "SOAP XML & Bulk Freight Trucks: Talking To Legacy ERPs",
+      "start_sec": 104.476
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Quota-Safe Selection",
+      "start_sec": 174.274
+    },
+    {
+      "act_num": 5,
+      "label": "Check The Vendor Quota Dashboard First",
+      "start_sec": 226.44
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "quota",
+      "start": 0.35,
+      "end": 22.118,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "postcards",
+      "start": 22.518,
+      "end": 44.73,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "fixed",
+      "start": 45.48,
+      "end": 67.248,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "second",
+      "start": 67.998,
+      "end": 88.638,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "great",
+      "start": 89.038,
+      "end": 103.726,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "soap",
+      "start": 104.476,
+      "end": 118.468,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "registered",
+      "start": 118.868,
+      "end": 145.676,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "freight",
+      "start": 146.426,
+      "end": 173.174,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "coding",
+      "start": 174.274,
+      "end": 186.562,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "thousand",
+      "start": 186.962,
+      "end": 206.45,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "smart",
+      "start": 207.2,
+      "end": 226.04,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "shared",
+      "start": 226.44,
+      "end": 240.528,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "accounts",
+      "start": 240.928,
+      "end": 252.232,
+      "pause_after_ms": 750
+    }
+  ]
+}

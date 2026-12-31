@@ -1,0 +1,241 @@
+{
+  "series_id": "s08",
+  "ep_num": "09",
+  "slug": "it_access_request_and_jit_bot",
+  "title": "Blueprint 09: IT Access Request & Just-In-Time (JIT) Privilege Bot",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 408.496,
+  "act_starts": [
+    0.35,
+    59.526,
+    115.278,
+    172.172,
+    255.088,
+    308.862,
+    355.124,
+    379.266
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: 300 Slack Pings & 60 Forgotten Admin Accounts",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Risk-Tiered Access Catalog & Non-Self-Approval Law",
+      "start_sec": 59.526
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Slack Intake Security & Signed Webhook Buttons",
+      "start_sec": 115.278
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: Durable Auto-Revocation (Never Use setTimeout In RAM!)",
+      "start_sec": 172.172
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Emergency Break-Glass & Instant Offboarding",
+      "start_sec": 255.088
+    },
+    {
+      "act_num": 6,
+      "label": "Layer 5: One-Click SOC2 & ISO 27001 Auditor Evidence Packet",
+      "start_sec": 308.862
+    },
+    {
+      "act_num": 7,
+      "label": "AI Default Trap vs. Crash-Proof JIT Access Vault",
+      "start_sec": 355.124
+    },
+    {
+      "act_num": 8,
+      "label": "Final Sign-Off: Time-Boxed, Dual-Approved, Auto-Revoked",
+      "start_sec": 379.266
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 16.454,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "permanent",
+      "start": 17.204,
+      "end": 38.3,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "badge",
+      "start": 38.7,
+      "end": 58.776,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "catalog",
+      "start": 59.526,
+      "end": 77.142,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "segregation",
+      "start": 77.542,
+      "end": 114.178,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "employees",
+      "start": 115.278,
+      "end": 128.79,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "signature",
+      "start": 129.19,
+      "end": 157.966,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "justification",
+      "start": 158.716,
+      "end": 171.772,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "exact",
+      "start": 172.172,
+      "end": 193.94,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "sweeper",
+      "start": 194.34,
+      "end": 220.884,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "critical",
+      "start": 221.634,
+      "end": 241.314,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "engineer",
+      "start": 242.064,
+      "end": 254.688,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "payment",
+      "start": 255.088,
+      "end": 265.12,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "glass",
+      "start": 265.52,
+      "end": 293.72,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "scope",
+      "start": 294.47,
+      "end": 308.462,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "weeks",
+      "start": 308.862,
+      "end": 329.982,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "seconds",
+      "start": 330.732,
+      "end": 339.396,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "drift",
+      "start": 339.796,
+      "end": 354.724,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "tests",
+      "start": 355.124,
+      "end": 370.868,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "three",
+      "start": 371.268,
+      "end": 378.516,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "deactivates",
+      "start": 379.266,
+      "end": 393.21,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "escalation",
+      "start": 393.61,
+      "end": 407.146,
+      "pause_after_ms": 750
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "series_id": "s05",
+  "ep_num": "03",
+  "slug": "api_keys_oauth_and_service_accounts",
+  "title": "API Keys, OAuth Apps & Dedicated Service Accounts",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 239.47,
+  "act_starts": [
+    0.35,
+    44.604,
+    100.132,
+    143.62,
+    212.376
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "5:01 PM Friday: One Employee Resigns And Six Automations Die",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Three Ways Systems Authenticate: Static Keys, OAuth & Service Accounts",
+      "start_sec": 44.604
+    },
+    {
+      "act_num": 3,
+      "label": "Least-Privilege Scopes & Naming Your Integration Clearly",
+      "start_sec": 100.132
+    },
+    {
+      "act_num": 4,
+      "label": "Secrets Managers & Zero-Downtime 90-Day Rotation",
+      "start_sec": 143.62
+    },
+    {
+      "act_num": 5,
+      "label": "The Offboarding Immunity Test",
+      "start_sec": 212.376
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "friday",
+      "start": 0.35,
+      "end": 21.494,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "badge",
+      "start": 21.894,
+      "end": 43.854,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "vendor",
+      "start": 44.604,
+      "end": 56.508,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "think",
+      "start": 56.908,
+      "end": 80.848,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "courier",
+      "start": 81.598,
+      "end": 99.382,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "scopes",
+      "start": 100.132,
+      "end": 112.468,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "audit",
+      "start": 112.868,
+      "end": 142.52,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "client",
+      "start": 143.62,
+      "end": 150.772,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "overlap",
+      "start": 151.172,
+      "end": 175.388,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "inventory",
+      "start": 176.138,
+      "end": 195.746,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "alias",
+      "start": 196.146,
+      "end": 211.626,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "friday",
+      "start": 212.376,
+      "end": 225.24,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "courier",
+      "start": 225.64,
+      "end": 238.12,
+      "pause_after_ms": 750
+    }
+  ]
+}

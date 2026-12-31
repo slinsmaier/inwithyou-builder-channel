@@ -1,0 +1,151 @@
+{
+  "series_id": "s07",
+  "ep_num": "12",
+  "slug": "agent_frameworks_and_12_invariants",
+  "title": "Choosing An Agent Framework & The 12 Production Invariants",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 256.58,
+  "act_starts": [
+    0.35,
+    44.788,
+    114.042,
+    176.818,
+    225.766
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Four Weeks Of Framework Churn And Still Zero Offline Tests",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 7-Option Framework Fit Map (Including Zero-Framework)",
+      "start_sec": 44.788
+    },
+    {
+      "act_num": 3,
+      "label": "Agent Economics (x402) & Offline-First Testability",
+      "start_sec": 114.042
+    },
+    {
+      "act_num": 4,
+      "label": "The 5-Layer Production Agent Verification Checklist",
+      "start_sec": 176.818
+    },
+    {
+      "act_num": 5,
+      "label": "Frameworks Rotate; The 12 Production Invariants Endure",
+      "start_sec": 225.766
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "rewrites",
+      "start": 0.35,
+      "end": 16.79,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "empirical",
+      "start": 17.19,
+      "end": 33.294,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "cheat",
+      "start": 34.044,
+      "end": 44.388,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "sweet",
+      "start": 44.788,
+      "end": 70.54,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "zero",
+      "start": 71.29,
+      "end": 95.986,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "plain",
+      "start": 96.386,
+      "end": 113.642,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "offline",
+      "start": 114.042,
+      "end": 151.878,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "five",
+      "start": 152.978,
+      "end": 161.858,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "caps",
+      "start": 162.258,
+      "end": 176.418,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "layers",
+      "start": 176.818,
+      "end": 200.242,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "smoke",
+      "start": 200.992,
+      "end": 225.016,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "endure",
+      "start": 225.766,
+      "end": 237.934,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "pack",
+      "start": 238.334,
+      "end": 255.23,
+      "pause_after_ms": 750
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "series_id": "s11",
+  "ep_num": "05",
+  "slug": "the_runaway_agent_loop_that_burned_48k",
+  "title": "The Runaway Multi-Agent Loop That Burned $48,000 Over a Holiday Weekend",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 293.516,
+  "act_starts": [
+    0.35,
+    61.674,
+    104.418,
+    147.256,
+    200.834,
+    239.64,
+    263.278
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box Monday 08:00 AM: Finance Calls About a $48,200 API Charge",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: A Self-Driving Truck Circling a Closed Roundabout",
+      "start_sec": 61.674
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: `while not approved` Plus an Uncapped Credit Card",
+      "start_sec": 104.418
+    },
+    {
+      "act_num": 4,
+      "label": "The 4 Non-Negotiable Circuit Breakers Every Agent Needs",
+      "start_sec": 147.256
+    },
+    {
+      "act_num": 5,
+      "label": "Why 'Graceful BLOCKED Status' Beats Stubborn Autonomy",
+      "start_sec": 200.834
+    },
+    {
+      "act_num": 6,
+      "label": "Uncapped Multi-Agent Loops vs. Bounded Policy Wrappers",
+      "start_sec": 239.64
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Cap Turns, Cap Outputs, Cap Dollars in Code",
+      "start_sec": 263.278
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 11.75,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "holiday",
+      "start": 12.5,
+      "end": 42.284,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "even",
+      "start": 42.684,
+      "end": 60.924,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "roundabout",
+      "start": 61.674,
+      "end": 87.486,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "prompt",
+      "start": 88.586,
+      "end": 104.018,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "while",
+      "start": 104.418,
+      "end": 124.362,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "saboo",
+      "start": 124.762,
+      "end": 146.506,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "breakers",
+      "start": 147.256,
+      "end": 175.132,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "ceiling",
+      "start": 175.882,
+      "end": 200.434,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "fourteen",
+      "start": 200.834,
+      "end": 225.434,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "mock",
+      "start": 225.834,
+      "end": 238.89,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "probabilistic",
+      "start": 239.64,
+      "end": 250.488,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "before",
+      "start": 250.888,
+      "end": 262.528,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "breakers",
+      "start": 263.278,
+      "end": 275.854,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 276.254,
+      "end": 292.166,
+      "pause_after_ms": 750
+    }
+  ]
+}

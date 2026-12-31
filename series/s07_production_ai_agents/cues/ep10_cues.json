@@ -1,0 +1,159 @@
+{
+  "series_id": "s07",
+  "ep_num": "10",
+  "slug": "blind_panels_and_elastic_agent_fleets",
+  "title": "Multi-Agent Topologies: Blind Panels & Elastic Fleets",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 239.892,
+  "act_starts": [
+    0.35,
+    46.42,
+    103.172,
+    182.464,
+    218.462
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Rubber-Stamp Reviewer & The 100 Idle Agent Servers",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Blind Panel + Anonymized Round 2 Debate",
+      "start_sec": 46.42
+    },
+    {
+      "act_num": 3,
+      "label": "Elastic Snapshot Fleets & Fast/Strong Pipelines",
+      "start_sec": 103.172
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Purpose-Built Multi-Agent Topologies",
+      "start_sec": 182.464
+    },
+    {
+      "act_num": 5,
+      "label": "Debate Blindly For Precision, Snapshot Idle Fleets For Cost",
+      "start_sec": 218.462
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "rubber",
+      "start": 0.35,
+      "end": 25.166,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "topologies",
+      "start": 25.566,
+      "end": 39.51,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "panel",
+      "start": 40.26,
+      "end": 46.02,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "round",
+      "start": 46.42,
+      "end": 70.336,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "beats",
+      "start": 71.436,
+      "end": 83.436,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "think",
+      "start": 83.836,
+      "end": 102.772,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "compute",
+      "start": 103.172,
+      "end": 116.3,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "agents",
+      "start": 116.7,
+      "end": 144.036,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "flash",
+      "start": 144.786,
+      "end": 163.386,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "liability",
+      "start": 164.136,
+      "end": 182.064,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "remember",
+      "start": 182.464,
+      "end": 196.024,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "handoff",
+      "start": 196.424,
+      "end": 217.712,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "concede",
+      "start": 218.462,
+      "end": 228.95,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "pyramid",
+      "start": 229.35,
+      "end": 238.542,
+      "pause_after_ms": 750
+    }
+  ]
+}

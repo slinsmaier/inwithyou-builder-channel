@@ -1,0 +1,159 @@
+{
+  "series_id": "s07",
+  "ep_num": "13",
+  "slug": "streaming_ux_and_background_ai_jobs",
+  "title": "Streaming UX, Time-to-First-Token & Background AI Jobs",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 236.47,
+  "act_starts": [
+    0.35,
+    53.548,
+    118.028,
+    172.186,
+    214.248
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 42-Second Frozen Spinner That Charged Three Times",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Under 8 Seconds: Stream Tokens & Live Step Cards",
+      "start_sec": 53.548
+    },
+    {
+      "act_num": 3,
+      "label": "Over 10 Seconds: Async Queues, 202 Accepted & Claim Tickets",
+      "start_sec": 118.028
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Latency-Split Execution",
+      "start_sec": 172.186
+    },
+    {
+      "act_num": 5,
+      "label": "Stream Fast Replies; Queue Heavy Thinking Behind 202",
+      "start_sec": 214.248
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "spinner",
+      "start": 0.35,
+      "end": 24.782,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "counter",
+      "start": 25.182,
+      "end": 44.982,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "thresholds",
+      "start": 45.732,
+      "end": 53.148,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "first",
+      "start": 53.548,
+      "end": 82.336,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "always",
+      "start": 83.436,
+      "end": 97.548,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "buffered",
+      "start": 97.948,
+      "end": 117.628,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "minutes",
+      "start": 118.028,
+      "end": 125.876,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "accepted",
+      "start": 126.276,
+      "end": 154.572,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "backoff",
+      "start": 155.322,
+      "end": 171.786,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "thirty",
+      "start": 172.186,
+      "end": 186.946,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "lock",
+      "start": 187.696,
+      "end": 200.92,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "eta",
+      "start": 201.32,
+      "end": 213.848,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "stream",
+      "start": 214.248,
+      "end": 223.128,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "routing",
+      "start": 223.528,
+      "end": 235.12,
+      "pause_after_ms": 750
+    }
+  ]
+}

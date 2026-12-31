@@ -1,0 +1,151 @@
+{
+  "series_id": "s06",
+  "ep_num": "06",
+  "slug": "custom_domains_dns_and_tls",
+  "title": "Custom Domains, DNS Propagation & TLS Certificates",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 248.53,
+  "act_starts": [
+    0.35,
+    50.868,
+    95.41,
+    170.024,
+    224.364
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Launch Morning Red Browser Warnings & Sketchy Random Cloud URLs",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Only Four DNS Words You Need To Speak With IT",
+      "start_sec": 50.868
+    },
+    {
+      "act_num": 3,
+      "label": "The 48-Hour TTL Trick For Zero-Drama DNS Cutovers",
+      "start_sec": 95.41
+    },
+    {
+      "act_num": 4,
+      "label": "Auto-Renewing Managed TLS Certificates & Strict HTTPS (Never Expire Yearly)",
+      "start_sec": 170.024
+    },
+    {
+      "act_num": 5,
+      "label": "Phase One Cleared For Takeoff",
+      "start_sec": 224.364
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "watch",
+      "start": 0.35,
+      "end": 29.654,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "radar",
+      "start": 30.054,
+      "end": 50.118,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "cname",
+      "start": 50.868,
+      "end": 62.22,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "phonebook",
+      "start": 62.62,
+      "end": 94.66,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "propagation'",
+      "start": 95.41,
+      "end": 111.61,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "forty",
+      "start": 112.01,
+      "end": 140.486,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "smart",
+      "start": 141.586,
+      "end": 155.962,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "week",
+      "start": 156.362,
+      "end": 169.274,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "expires",
+      "start": 170.024,
+      "end": 177.488,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "hsts",
+      "start": 177.888,
+      "end": 206.04,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "canonical",
+      "start": 206.79,
+      "end": 223.614,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "official",
+      "start": 224.364,
+      "end": 233.292,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "rollbacks",
+      "start": 233.692,
+      "end": 247.18,
+      "pause_after_ms": 750
+    }
+  ]
+}

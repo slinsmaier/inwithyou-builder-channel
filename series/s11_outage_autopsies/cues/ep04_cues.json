@@ -1,0 +1,179 @@
+{
+  "series_id": "s11",
+  "ep_num": "04",
+  "slug": "the_hallucinated_refund_policy_bot",
+  "title": "The AI Support Bot That Invented a 90-Day Refund Policy ($180K Legal Bill)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 298.916,
+  "act_starts": [
+    0.35,
+    57.402,
+    111.954,
+    148.888,
+    209.57,
+    241.512,
+    264.118
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box: One Viral Screenshot Triggers $180,000 in Binding Claims",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: A Polite Junior Clerk Who Hates Saying 'I Do Not Know'",
+      "start_sec": 57.402
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Free-Text RAG Without a Refusal Contract",
+      "start_sec": 111.954
+    },
+    {
+      "act_num": 4,
+      "label": "The 3-Layer Cure: Typed Citations, Fail-Closed Refusal & Claim Verifier",
+      "start_sec": 148.888
+    },
+    {
+      "act_num": 5,
+      "label": "Why Red-Teaming Refusals Beats Testing Happy Questions",
+      "start_sec": 209.57
+    },
+    {
+      "act_num": 6,
+      "label": "Free-Text Improvisation vs. Fail-Closed Typed Verification",
+      "start_sec": 241.512
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Cite Verbatim, Verify Numbers, or Escalate Cleanly",
+      "start_sec": 264.118
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 13.862,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "screenshot",
+      "start": 14.612,
+      "end": 42.476,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "legal",
+      "start": 42.876,
+      "end": 56.652,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "clerk",
+      "start": 57.402,
+      "end": 85.566,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "archived",
+      "start": 86.666,
+      "end": 111.554,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "tutorial",
+      "start": 111.954,
+      "end": 129.618,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "saboo",
+      "start": 130.018,
+      "end": 148.138,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "verbatim",
+      "start": 148.888,
+      "end": 185.644,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "layer",
+      "start": 186.394,
+      "end": 209.17,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "look",
+      "start": 209.57,
+      "end": 227.018,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "half",
+      "start": 227.418,
+      "end": 240.762,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "honest",
+      "start": 241.512,
+      "end": 253.56,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "clause",
+      "start": 253.96,
+      "end": 263.368,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "refusal",
+      "start": 264.118,
+      "end": 278.374,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 278.774,
+      "end": 297.566,
+      "pause_after_ms": 750
+    }
+  ]
+}

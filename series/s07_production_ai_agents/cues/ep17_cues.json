@@ -1,0 +1,159 @@
+{
+  "series_id": "s07",
+  "ep_num": "17",
+  "slug": "llm_judge_vs_deterministic_rubrics",
+  "title": "LLM-as-a-Judge vs. Deterministic Rubrics & Human Audits",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 239.398,
+  "act_starts": [
+    0.35,
+    49.684,
+    103.964,
+    173.098,
+    218.04
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Self-Grading Bot That Gave Itself 9.4 Out Of 10",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Deterministic Code Assertions Always Grade First",
+      "start_sec": 49.684
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2 & 3: Cross-Vendor Binary Judges & Human Calibration",
+      "start_sec": 103.964
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Calibrated 3-Layer Grading",
+      "start_sec": 173.098
+    },
+    {
+      "act_num": 5,
+      "label": "Grade With Code First, Binary Cross-Judges Second, Humans Third",
+      "start_sec": 218.04
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "homework",
+      "start": 0.35,
+      "end": 19.766,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "verbose",
+      "start": 20.166,
+      "end": 41.382,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "base",
+      "start": 42.132,
+      "end": 49.284,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "free",
+      "start": 49.684,
+      "end": 78.952,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "subjective",
+      "start": 80.052,
+      "end": 88.764,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "milliseconds",
+      "start": 89.164,
+      "end": 103.564,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "binary",
+      "start": 103.964,
+      "end": 135.188,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "layer",
+      "start": 135.938,
+      "end": 155.042,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "diagnoser",
+      "start": 155.442,
+      "end": 172.698,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "twenty",
+      "start": 173.098,
+      "end": 185.938,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "dashboard",
+      "start": 186.338,
+      "end": 198.386,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "store",
+      "start": 199.136,
+      "end": 217.64,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "honest",
+      "start": 218.04,
+      "end": 227.136,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "episode",
+      "start": 227.536,
+      "end": 238.048,
+      "pause_after_ms": 750
+    }
+  ]
+}

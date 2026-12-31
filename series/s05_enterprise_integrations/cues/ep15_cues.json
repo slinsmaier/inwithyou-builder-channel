@@ -1,0 +1,151 @@
+{
+  "series_id": "s05",
+  "ep_num": "15",
+  "slug": "dead_letter_queues_and_replay_dashboards",
+  "title": "Dead-Letter Queues, Partial Failures & Safe Replay Dashboards",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 231.19,
+  "act_starts": [
+    0.35,
+    45.648,
+    82.654,
+    140.836,
+    207.024
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Unmonitored Dead-Letter Queue That Became A Six-Week Black Hole",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Stopping Poison-Pill Messages From Blocking The Whole Conveyor Belt",
+      "start_sec": 45.648
+    },
+    {
+      "act_num": 3,
+      "label": "Three Pieces Every Production DLQ Needs: Alert, Diagnose & Replay",
+      "start_sec": 82.654
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Complete DLQ Operations",
+      "start_sec": 140.836
+    },
+    {
+      "act_num": 5,
+      "label": "Turn Outages Into Routine Five-Minute Clicks",
+      "start_sec": 207.024
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "proudly",
+      "start": 0.35,
+      "end": 20.702,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "counter",
+      "start": 21.102,
+      "end": 44.898,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "first",
+      "start": 45.648,
+      "end": 65.064,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "error",
+      "start": 65.464,
+      "end": 81.904,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "three",
+      "start": 82.654,
+      "end": 102.346,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "replay",
+      "start": 103.446,
+      "end": 126.654,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "age",
+      "start": 127.054,
+      "end": 140.086,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "audit",
+      "start": 140.836,
+      "end": 159.364,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "second",
+      "start": 160.114,
+      "end": 177.058,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "friday",
+      "start": 177.458,
+      "end": 192.074,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "test",
+      "start": 192.824,
+      "end": 206.624,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "depth",
+      "start": 207.024,
+      "end": 215.928,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "drift",
+      "start": 216.328,
+      "end": 229.84,
+      "pause_after_ms": 750
+    }
+  ]
+}

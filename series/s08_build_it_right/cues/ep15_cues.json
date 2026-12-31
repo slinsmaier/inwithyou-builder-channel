@@ -1,0 +1,195 @@
+{
+  "series_id": "s08",
+  "ep_num": "15",
+  "slug": "renewal_risk_radar_and_health_engine",
+  "title": "Blueprint 15: Customer Renewal Risk Radar & Account Health Engine",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 313.756,
+  "act_starts": [
+    0.35,
+    63.918,
+    122.158,
+    173.132,
+    235.618,
+    264.992,
+    289.446
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: The 'Green' $600K Account That Quietly Cancelled",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Explainable Deterministic Telemetry Comes First (Zero Black Boxes)",
+      "start_sec": 63.918
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Quote-Anchored Call Synthesis & Hiding Unresolved Panels",
+      "start_sec": 122.158
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: Dual-Surface $0 Weekly Executive Radar & 90/60/30 Playbooks",
+      "start_sec": 173.132
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Scoped Portfolio Visibility & Real NRR ROI Tracking",
+      "start_sec": 235.618
+    },
+    {
+      "act_num": 6,
+      "label": "AI Default Trap vs. Explainable Renewal Risk Radar",
+      "start_sec": 264.992
+    },
+    {
+      "act_num": 7,
+      "label": "Final Sign-Off: Hard Vitals, Verbatim Quotes, $0 Weekly Radar",
+      "start_sec": 289.446
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 20.942,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "green",
+      "start": 21.692,
+      "end": 44.036,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "buoy",
+      "start": 44.436,
+      "end": 63.168,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "explainable",
+      "start": 63.918,
+      "end": 92.922,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "deterministic",
+      "start": 94.022,
+      "end": 108.662,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "holiday",
+      "start": 109.062,
+      "end": 121.758,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "quiet",
+      "start": 122.158,
+      "end": 136.294,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "hide",
+      "start": 136.694,
+      "end": 172.382,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "monday",
+      "start": 173.132,
+      "end": 202.388,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "playbook",
+      "start": 203.138,
+      "end": 218.57,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "write",
+      "start": 218.97,
+      "end": 235.218,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "enforce",
+      "start": 235.618,
+      "end": 254.938,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "pays",
+      "start": 255.338,
+      "end": 264.242,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "verify",
+      "start": 264.992,
+      "end": 282.776,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "calm",
+      "start": 283.176,
+      "end": 288.696,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "explainable",
+      "start": 289.446,
+      "end": 298.974,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "grand",
+      "start": 299.374,
+      "end": 312.406,
+      "pause_after_ms": 750
+    }
+  ]
+}

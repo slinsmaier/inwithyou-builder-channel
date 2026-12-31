@@ -1,0 +1,159 @@
+{
+  "series_id": "s07",
+  "ep_num": "07",
+  "slug": "declarative_yaml_agent_governance",
+  "title": "Declarative YAML Policy Wrappers & Deterministic Guards",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 238.726,
+  "act_starts": [
+    0.35,
+    44.596,
+    109.58,
+    165.202,
+    215.184
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Prompt Rules Melt Under One Injected CSV Row",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Three-Way Policy Gate: Allow, Deny, Or Escalate",
+      "start_sec": 44.596
+    },
+    {
+      "act_num": 3,
+      "label": "Separating Policy From Physics (The Chess Proxy Rule)",
+      "start_sec": 109.58
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Declarative YAML Governance",
+      "start_sec": 165.202
+    },
+    {
+      "act_num": 5,
+      "label": "Governance Lives In Deterministic Wrappers, Never Prompts",
+      "start_sec": 215.184
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "injected",
+      "start": 0.35,
+      "end": 22.886,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "prompts",
+      "start": 23.286,
+      "end": 37.806,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "wrapper",
+      "start": 38.556,
+      "end": 44.196,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "single",
+      "start": 44.596,
+      "end": 69.784,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "jails",
+      "start": 70.884,
+      "end": 90.54,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "delegation",
+      "start": 90.94,
+      "end": 109.18,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "board",
+      "start": 109.58,
+      "end": 130.796,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "refund",
+      "start": 131.546,
+      "end": 148.658,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "policy",
+      "start": 149.058,
+      "end": 164.802,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "think",
+      "start": 165.202,
+      "end": 181.09,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "deny",
+      "start": 181.49,
+      "end": 193.97,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "diff",
+      "start": 194.72,
+      "end": 214.784,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "intercept",
+      "start": 215.184,
+      "end": 224.856,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "voice",
+      "start": 225.256,
+      "end": 237.376,
+      "pause_after_ms": 750
+    }
+  ]
+}

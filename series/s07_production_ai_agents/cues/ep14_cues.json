@@ -1,0 +1,159 @@
+{
+  "series_id": "s07",
+  "ep_num": "14",
+  "slug": "model_routing_fast_vs_frontier",
+  "title": "Model Routing: Fast Cheap Models vs. Frontier Reasoning",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 236.098,
+  "act_starts": [
+    0.35,
+    51.88,
+    113.408,
+    172.142,
+    215.124
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $9,600 Monthly Bill For Sorting Five Support Tags",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Task-Split Routing & Advisor-Orchestrator-Worker",
+      "start_sec": 51.88
+    },
+    {
+      "act_num": 3,
+      "label": "Keep Model IDs In Config & Prove Parity With Evals",
+      "start_sec": 113.408
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Eval-Backed Model Routing",
+      "start_sec": 172.142
+    },
+    {
+      "act_num": 5,
+      "label": "Use Fast Models For Volume, Frontier Models For Judgment",
+      "start_sec": 215.124
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "tags",
+      "start": 0.35,
+      "end": 21.686,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "partner",
+      "start": 22.086,
+      "end": 44.13,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "production",
+      "start": 44.88,
+      "end": 51.48,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "extraction",
+      "start": 51.88,
+      "end": 78.148,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "escalate",
+      "start": 79.248,
+      "end": 97.944,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "snappier",
+      "start": 98.344,
+      "end": 113.008,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "blindly",
+      "start": 113.408,
+      "end": 122.36,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "fifty",
+      "start": 122.76,
+      "end": 146.88,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "escalation",
+      "start": 147.63,
+      "end": 159.51,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "cheaper",
+      "start": 159.91,
+      "end": 171.742,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "outage",
+      "start": 172.142,
+      "end": 188.894,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "finops",
+      "start": 189.294,
+      "end": 214.374,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "judgment",
+      "start": 215.124,
+      "end": 224.412,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "caching",
+      "start": 224.812,
+      "end": 234.748,
+      "pause_after_ms": 750
+    }
+  ]
+}

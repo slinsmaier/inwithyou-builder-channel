@@ -1,0 +1,151 @@
+{
+  "series_id": "s06",
+  "ep_num": "15",
+  "slug": "right_sizing_internal_apps",
+  "title": "Right-Sizing Internal Apps: $20/mo vs. $4,000/mo Stacks",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 241.628,
+  "act_starts": [
+    0.35,
+    45.396,
+    96.082,
+    155.93,
+    219.406
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $4,100/Month Cloud Bill For A 180-Employee Intake Form",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Three Honest Size Tiers (With Real Monthly Cloud Math)",
+      "start_sec": 45.396
+    },
+    {
+      "act_num": 3,
+      "label": "Four Services You Can Almost Always Cut Before Launch",
+      "start_sec": 96.082
+    },
+    {
+      "act_num": 4,
+      "label": "Sleep Non-Prod Overnight & Climb Only When Gauges Demand It",
+      "start_sec": 155.93
+    },
+    {
+      "act_num": 5,
+      "label": "Drive The Sprinter Van Until You Outgrow It",
+      "start_sec": 219.406
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "oversized",
+      "start": 0.35,
+      "end": 24.086,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "van",
+      "start": 24.486,
+      "end": 44.646,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "benchmarks",
+      "start": 45.396,
+      "end": 76.932,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "external",
+      "start": 77.682,
+      "end": 95.682,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "replaces",
+      "start": 96.082,
+      "end": 107.122,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "four",
+      "start": 107.522,
+      "end": 136.79,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "upgrade",
+      "start": 137.89,
+      "end": 155.53,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "hours",
+      "start": 155.93,
+      "end": 171.458,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "surface",
+      "start": 171.858,
+      "end": 186.93,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "minutes",
+      "start": 187.68,
+      "end": 201.912,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "savings",
+      "start": 202.662,
+      "end": 219.006,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "demand",
+      "start": 219.406,
+      "end": 228.958,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "lock",
+      "start": 229.358,
+      "end": 240.278,
+      "pause_after_ms": 750
+    }
+  ]
+}

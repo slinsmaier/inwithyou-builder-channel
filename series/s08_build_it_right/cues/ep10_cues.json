@@ -1,0 +1,241 @@
+{
+  "series_id": "s08",
+  "ep_num": "10",
+  "slug": "customer_escalation_triage_hub",
+  "title": "Blueprint 10: Customer Escalation & SLA Triage Command Center",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 389.954,
+  "act_starts": [
+    0.35,
+    64.494,
+    123.308,
+    171.524,
+    239.378,
+    287.368,
+    335.238,
+    364.708
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Stopping Silent $400K SLA Breaches",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Hardened Multi-System Webhook Ingestion",
+      "start_sec": 64.494
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Deterministic Vital Signs Own Severity & SLA Clocks",
+      "start_sec": 123.308
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: Supervised Flash-Tier AI Briefs (Read-Only, Verbatim Quotes)",
+      "start_sec": 171.524
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: War-Room Handoff, Deduplicated Slack Cards & Privacy",
+      "start_sec": 239.378
+    },
+    {
+      "act_num": 6,
+      "label": "Layer 5: Post-Escalation Root-Cause Taxonomy & CFO ROI",
+      "start_sec": 287.368
+    },
+    {
+      "act_num": 7,
+      "label": "AI Default Trap vs. ER-Grade Escalation Command Center",
+      "start_sec": 335.238
+    },
+    {
+      "act_num": 8,
+      "label": "Final Sign-Off: Vital Signs In Code, Scribe In AI, Send By Human",
+      "start_sec": 364.708
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 16.19,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "month",
+      "start": 16.94,
+      "end": 39.668,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "hospital",
+      "start": 40.068,
+      "end": 63.744,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "events",
+      "start": 64.494,
+      "end": 82.23,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "verify",
+      "start": 82.63,
+      "end": 108.598,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "sequence",
+      "start": 109.348,
+      "end": 122.908,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "vital",
+      "start": 123.308,
+      "end": 149.384,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "elapsed",
+      "start": 150.484,
+      "end": 171.124,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "forty",
+      "start": 171.524,
+      "end": 181.652,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "asynchronous",
+      "start": 182.052,
+      "end": 207.036,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "scribe",
+      "start": 207.786,
+      "end": 223.074,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "internal",
+      "start": 223.474,
+      "end": 238.978,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "thread",
+      "start": 239.378,
+      "end": 258.41,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "before",
+      "start": 259.16,
+      "end": 272.984,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "watch",
+      "start": 273.384,
+      "end": 286.968,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "taxonomy",
+      "start": 287.368,
+      "end": 307.384,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "forty",
+      "start": 307.784,
+      "end": 319.112,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "blameless",
+      "start": 319.862,
+      "end": 334.838,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "proofs",
+      "start": 335.238,
+      "end": 353.238,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "support",
+      "start": 353.638,
+      "end": 363.958,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "vitals",
+      "start": 364.708,
+      "end": 376.012,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "ten",
+      "start": 376.412,
+      "end": 388.604,
+      "pause_after_ms": 750
+    }
+  ]
+}

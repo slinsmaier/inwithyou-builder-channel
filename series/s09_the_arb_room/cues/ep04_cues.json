@@ -1,0 +1,381 @@
+{
+  "series_id": "s09",
+  "ep_num": "04",
+  "slug": "sales_pricing_app_scale_review",
+  "title": "Surviving Quarter-End Traffic & Cache Staleness at ARB",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 722.46,
+  "act_starts": [
+    0.35,
+    101.404,
+    191.898,
+    264.938,
+    324.99,
+    393.79,
+    476.088,
+    532.636,
+    579.766,
+    663.426
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Begins: The Deal-Desk Quote App Pitch Before Q4 Close",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Trap 1: Stale 24-Hour Redis Discount Cache Giving Away Expired Promos",
+      "start_sec": 101.404
+    },
+    {
+      "act_num": 3,
+      "label": "Trap 2: The Hidden N+1 ORM Query Storm Inside Quote History",
+      "start_sec": 191.898
+    },
+    {
+      "act_num": 4,
+      "label": "Trap 3: Missing PgBouncer Pooling Hitting Postgres Connection Limits",
+      "start_sec": 264.938
+    },
+    {
+      "act_num": 5,
+      "label": "Trap 4: Unindexed Filter & Sort Columns Failing At 100x Scale",
+      "start_sec": 324.99
+    },
+    {
+      "act_num": 6,
+      "label": "Trap 5: Synchronous 18-Second PDF Exports Freezing Web Workers",
+      "start_sec": 393.79
+    },
+    {
+      "act_num": 7,
+      "label": "Trap 6: In-Memory Quote Drafts & Missing Load-Balancer Health Checks",
+      "start_sec": 476.088
+    },
+    {
+      "act_num": 8,
+      "label": "Pass One Verdict: Conditional Hold: Six Reliability Fixes Required",
+      "start_sec": 532.636
+    },
+    {
+      "act_num": 9,
+      "label": "Pass Two Return: Verified Under 250-Rep Synthetic Quarter-End Load",
+      "start_sec": 579.766
+    },
+    {
+      "act_num": 10,
+      "label": "Final Verdict: Approved For Q4 Launch & The Reliability Playbook",
+      "start_sec": 663.426
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.858,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "spreadsheets",
+      "start": 27.608,
+      "end": 54.536,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "killing",
+      "start": 54.936,
+      "end": 77.16,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "tiny",
+      "start": 77.91,
+      "end": 88.062,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "six",
+      "start": 88.462,
+      "end": 100.654,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "redis",
+      "start": 101.404,
+      "end": 117.268,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "hour",
+      "start": 118.018,
+      "end": 138.25,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "margin",
+      "start": 138.65,
+      "end": 160.814,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "final",
+      "start": 161.564,
+      "end": 170.948,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "bypass",
+      "start": 171.348,
+      "end": 191.148,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "dashboard",
+      "start": 191.898,
+      "end": 211.482,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "loop",
+      "start": 212.232,
+      "end": 227.592,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "query",
+      "start": 227.992,
+      "end": 249.436,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "join",
+      "start": 250.186,
+      "end": 264.538,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "autoscale",
+      "start": 264.938,
+      "end": 283.826,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "hundred",
+      "start": 284.576,
+      "end": 302.264,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "pooling",
+      "start": 302.664,
+      "end": 324.24,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "indexes",
+      "start": 324.99,
+      "end": 352.734,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "foreign",
+      "start": 353.484,
+      "end": 360.396,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "explain",
+      "start": 360.796,
+      "end": 393.04,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "pdf",
+      "start": 393.79,
+      "end": 411.55,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "eighteen",
+      "start": 412.3,
+      "end": 421.444,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "memory",
+      "start": 421.844,
+      "end": 441.908,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "accepted",
+      "start": 442.658,
+      "end": 464.618,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "dead",
+      "start": 465.018,
+      "end": 475.338,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "wizard",
+      "start": 476.088,
+      "end": 492.432,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "map",
+      "start": 493.182,
+      "end": 509.934,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "stateless",
+      "start": 510.334,
+      "end": 531.886,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "hold",
+      "start": 532.636,
+      "end": 550.732,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "tickets",
+      "start": 551.482,
+      "end": 564.682,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "proof",
+      "start": 565.082,
+      "end": 578.666,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 9,
+      "speaker": "Clara",
+      "trigger_word": "thursday",
+      "start": 579.766,
+      "end": 586.798,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "invalidated",
+      "start": 587.548,
+      "end": 614.692,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "worker",
+      "start": 615.092,
+      "end": 638.924,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 9,
+      "speaker": "Clara",
+      "trigger_word": "killed",
+      "start": 639.324,
+      "end": 662.676,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 10,
+      "speaker": "Clara",
+      "trigger_word": "approved",
+      "start": 663.426,
+      "end": 681.018,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 10,
+      "speaker": "Sam",
+      "trigger_word": "checklist",
+      "start": 681.768,
+      "end": 702.408,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 10,
+      "speaker": "Clara",
+      "trigger_word": "guide",
+      "start": 702.808,
+      "end": 720.76,
+      "pause_after_ms": 1100
+    }
+  ]
+}

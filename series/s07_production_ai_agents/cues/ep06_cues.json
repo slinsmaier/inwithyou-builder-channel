@@ -1,0 +1,167 @@
+{
+  "series_id": "s07",
+  "ep_num": "06",
+  "slug": "mcp_bridges_and_least_privilege_routers",
+  "title": "MCP Architecture: Bounded Bridges & Least-Privilege Routers",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 238.18,
+  "act_starts": [
+    0.35,
+    53.62,
+    105.716,
+    177.688,
+    216.774
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 120-Tool Mega-Agent That Poked Billing During A Code Review",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Least-Privilege Multi-MCP Intent Routing",
+      "start_sec": 53.62
+    },
+    {
+      "act_num": 3,
+      "label": "Five Rules For Clean Remote MCP Bridges",
+      "start_sec": 105.716
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Scoped & Bounded MCP",
+      "start_sec": 177.688
+    },
+    {
+      "act_num": 5,
+      "label": "Route Narrow, Allowlist Tools, And Bound Every Loop",
+      "start_sec": 216.774
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "mega",
+      "start": 0.35,
+      "end": 25.142,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "analyst",
+      "start": 25.542,
+      "end": 44.07,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "router",
+      "start": 44.82,
+      "end": 53.22,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "specialist",
+      "start": 53.62,
+      "end": 78.184,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "physically",
+      "start": 79.284,
+      "end": 88.308,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "tokens",
+      "start": 88.708,
+      "end": 105.316,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "bridge",
+      "start": 105.716,
+      "end": 117.236,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "paginate",
+      "start": 117.636,
+      "end": 143.124,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "secrets",
+      "start": 143.874,
+      "end": 162.186,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "browser",
+      "start": 162.936,
+      "end": 177.288,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "keyless",
+      "start": 177.688,
+      "end": 186.928,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "scoping",
+      "start": 187.328,
+      "end": 196.784,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "halt",
+      "start": 197.534,
+      "end": 216.374,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "route",
+      "start": 216.774,
+      "end": 225.03,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "yaml",
+      "start": 225.43,
+      "end": 236.83,
+      "pause_after_ms": 750
+    }
+  ]
+}

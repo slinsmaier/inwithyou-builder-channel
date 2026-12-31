@@ -1,0 +1,143 @@
+{
+  "series_id": "s06",
+  "ep_num": "18",
+  "slug": "go_live_runbook_capstone",
+  "title": "The Go-Live Runbook Every Non-Technical Owner Needs (S06 Capstone)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 245.908,
+  "act_starts": [
+    0.35,
+    46.308,
+    88.474,
+    147.514,
+    209.046
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Vacation Test: Can Your Teammate Land The Plane Without You?",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Quadrants 1 & 2: Runways, CI/CD & Fearless Rollbacks Locked",
+      "start_sec": 46.308
+    },
+    {
+      "act_num": 3,
+      "label": "Quadrants 3 & 4: Observability, Backups, FinOps Caps & Shared Ownership",
+      "start_sec": 88.474
+    },
+    {
+      "act_num": 4,
+      "label": "Walk Into Go-Live Review With Your Captain's Binder Ready",
+      "start_sec": 147.514
+    },
+    {
+      "act_num": 5,
+      "label": "Series 06 Complete: Next Stop: Production AI & Agentic Systems Deep Dive",
+      "start_sec": 209.046
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.774,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "vacation",
+      "start": 27.524,
+      "end": 45.908,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "quadrant",
+      "start": 46.308,
+      "end": 66.66,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "quadrant",
+      "start": 67.41,
+      "end": 88.074,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "quadrant",
+      "start": 88.474,
+      "end": 132.046,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "pack",
+      "start": 133.146,
+      "end": 147.114,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "boring",
+      "start": 147.514,
+      "end": 159.97,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "six",
+      "start": 160.37,
+      "end": 180.986,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "taking",
+      "start": 181.736,
+      "end": 198.992,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "rehearsal",
+      "start": 199.392,
+      "end": 208.296,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "airport",
+      "start": 209.046,
+      "end": 222.27,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "agentic",
+      "start": 222.67,
+      "end": 244.558,
+      "pause_after_ms": 750
+    }
+  ]
+}

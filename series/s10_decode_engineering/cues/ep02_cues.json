@@ -1,0 +1,273 @@
+{
+  "series_id": "s10",
+  "ep_num": "02",
+  "slug": "buy_vs_build_vs_ai_prototype",
+  "title": "Buy vs. Build vs. AI Prototype: The Executive Decision Matrix",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 504.472,
+  "act_starts": [
+    0.35,
+    69.15,
+    165.318,
+    225.466,
+    293.274,
+    361.454,
+    406.548,
+    462.1
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Weekend AI Clone vs. The $65,000 SaaS Renewal Quote",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 3-Year Total Cost Of Ownership Iceberg",
+      "start_sec": 69.15
+    },
+    {
+      "act_num": 3,
+      "label": "Commodity Plumbing vs. Competitive Edge",
+      "start_sec": 165.318
+    },
+    {
+      "act_num": 4,
+      "label": "The Hidden Third Path: Disposable AI Prototypes",
+      "start_sec": 225.466
+    },
+    {
+      "act_num": 5,
+      "label": "The Three-Path Executive Decision Matrix",
+      "start_sec": 293.274
+    },
+    {
+      "act_num": 6,
+      "label": "Real Negotiation Power: Using AI To Cut SaaS Renewals By 40%",
+      "start_sec": 361.454
+    },
+    {
+      "act_num": 7,
+      "label": "The Five-Question Executive Rubric Before Any Build Or Buy Vote",
+      "start_sec": 406.548
+    },
+    {
+      "act_num": 8,
+      "label": "The Bottom Line For Your Next Staff Meeting",
+      "start_sec": 462.1
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 20.522,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "renewal",
+      "start": 21.272,
+      "end": 46.232,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "puppy",
+      "start": 46.632,
+      "end": 68.4,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "numbers",
+      "start": 69.15,
+      "end": 77.502,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "five",
+      "start": 77.902,
+      "end": 102.982,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "salesforce",
+      "start": 103.732,
+      "end": 120.196,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "leaves",
+      "start": 120.596,
+      "end": 151.76,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "quarter",
+      "start": 152.51,
+      "end": 164.918,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "edge",
+      "start": 165.318,
+      "end": 183.678,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "payroll",
+      "start": 184.428,
+      "end": 200.436,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "sweet",
+      "start": 200.836,
+      "end": 224.716,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "third",
+      "start": 225.466,
+      "end": 234.73,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "foam",
+      "start": 235.13,
+      "end": 256.142,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "clickable",
+      "start": 256.892,
+      "end": 275.444,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "guilt",
+      "start": 275.844,
+      "end": 292.524,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "sneaks",
+      "start": 293.274,
+      "end": 309.066,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "permanent",
+      "start": 309.466,
+      "end": 327.946,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "project",
+      "start": 328.696,
+      "end": 336.088,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "three",
+      "start": 336.488,
+      "end": 360.704,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "renewal",
+      "start": 361.454,
+      "end": 378.854,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "vendors",
+      "start": 379.254,
+      "end": 405.798,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "five",
+      "start": 406.548,
+      "end": 428.016,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "pager",
+      "start": 428.766,
+      "end": 449.454,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "minute",
+      "start": 449.854,
+      "end": 461.35,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "going",
+      "start": 462.1,
+      "end": 484.588,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "guide",
+      "start": 484.988,
+      "end": 502.772,
+      "pause_after_ms": 1100
+    }
+  ]
+}

@@ -96,7 +96,7 @@ def main() -> None:
     parser.add_argument("--series", required=True)
     parser.add_argument("--playlist-title", help="Playlist title if creating new")
     parser.add_argument("--privacy", choices=("unlisted", "private", "public"), default="unlisted")
-    parser.add_argument("--max-uploads", type=int, default=8)
+    parser.add_argument("--max-uploads", type=int, default=22)
     args = parser.parse_args()
 
     sdir = SERIES_DIR / args.series
@@ -109,17 +109,33 @@ def main() -> None:
         sys.exit(1)
 
     first_data = json.loads(scripts[0].read_text(encoding="utf-8"))
+    pl_title = args.playlist_title or f"{first_data['series_title']} (Free Corporate Builder Course)"
     if not state.get("playlist_id"):
-        pl_title = args.playlist_title or f"{first_data['series_title']} (Free Corporate Builder Course)"
-        res = run_yt([
-            "playlists", "create",
-            "--title", pl_title,
-            "--description", f"Free enablement series for non-technical corporate builders: {first_data['series_title']}. Companion guides & AGENTS.md rules at https://github.com/slinsmaier/inwithyou-builder-channel",
-            "--privacy", args.privacy,
-        ])
-        state["playlist_id"] = res["playlist_id"]
+        existing_pls = run_yt(["playlists", "list", "--max", "50"])
+        matched = next((p["playlist_id"] for p in existing_pls if p.get("title") == pl_title), None) if isinstance(existing_pls, list) else None
+        if matched:
+            state["playlist_id"] = matched
+        else:
+            res = run_yt([
+                "playlists", "create",
+                "--title", pl_title,
+                "--description", f"Free enablement series for non-technical corporate builders: {first_data['series_title']}. Companion guides & AGENTS.md rules at https://github.com/slinsmaier/inwithyou-builder-channel",
+                "--privacy", args.privacy,
+            ])
+            state["playlist_id"] = res["playlist_id"]
         state_path.write_text(json.dumps(state, indent=2), encoding="utf-8")
-        print(f"[YT] Created playlist {state['playlist_id']}: {pl_title}")
+        print(f"[YT] Playlist {state['playlist_id']}: {pl_title}", flush=True)
+
+    # Guard against duplicates already live on channel
+    existing_map = {}
+    try:
+        vlist = run_yt(["videos", "list", "--max", "50"])
+        vids = vlist.get("videos", vlist) if isinstance(vlist, dict) else vlist
+        for v in vids:
+            if isinstance(v, dict) and v.get("title") and v.get("video_id"):
+                existing_map[v["title"]] = v["video_id"]
+    except Exception:
+        pass
 
     uploaded = 0
     for sp in scripts:
@@ -134,7 +150,16 @@ def main() -> None:
         thumb = BUILD_DIR / args.series / "thumbnails" / f"{stem}.png"
         cue_path = sdir / "cues" / f"ep{ep}_cues.json"
         if not mp4.exists() or not cue_path.exists():
-            print(f"[SKIP] {stem}: missing mp4 or cues")
+            print(f"[SKIP] {stem}: missing mp4 or cues", flush=True)
+            continue
+
+        yt_title = data.get("youtube_title") or f"{data['series_id'].upper()} Ep {ep}: {data['title']}"
+        yt_title = yt_title[:98]
+        if yt_title in existing_map:
+            vid = existing_map[yt_title]
+            state["videos"][ep] = {"video_id": vid, "title": yt_title, "url": f"https://www.youtube.com/watch?v={vid}"}
+            state_path.write_text(json.dumps(state, indent=2), encoding="utf-8")
+            print(f"[YT REUSED] {stem} -> https://www.youtube.com/watch?v={vid}", flush=True)
             continue
 
         cue_data = json.loads(cue_path.read_text(encoding="utf-8"))
@@ -142,8 +167,6 @@ def main() -> None:
         desc_file = BUILD_DIR / args.series / f"{stem}_desc.txt"
         desc_file.write_text(desc, encoding="utf-8")
 
-        yt_title = data.get("youtube_title") or f"{data['series_id'].upper()} Ep {ep}: {data['title']}"
-        yt_title = yt_title[:98]
         tags = ",".join(data.get("tags", ["non technical builders", "AI coding", "enterprise software", "inwithyou"]))
 
         cmd = [
@@ -160,19 +183,21 @@ def main() -> None:
         try:
             res = run_yt(cmd)
         except Exception as exc:
-            print(f"[YT STOP] Upload halted on {stem}: {exc}")
+            print(f"[YT STOP] Upload halted on {stem}: {exc}", flush=True)
             break
 
-        vid = res["video_id"]
+        vid = res.get("video_id") or (res.get("video") or {}).get("video_id")
+        if not vid:
+            raise RuntimeError(f"Could not extract video_id from upload response: {json.dumps(res)[:300]}")
         pos = int(ep) - 1
         try:
-            run_yt(["playlists", "add-item", state["playlist_id"], vid, "--position", str(max(0, pos))])
+            run_yt(["playlists", "add-item", "--position", str(max(0, pos)), "--", state["playlist_id"], vid])
         except Exception as exc:
-            print(f"[YT WARN] Playlist add-item warning for {vid}: {exc}")
+            print(f"[YT WARN] Playlist add-item warning for {vid}: {exc}", flush=True)
 
         state["videos"][ep] = {"video_id": vid, "title": yt_title, "url": f"https://www.youtube.com/watch?v={vid}"}
         state_path.write_text(json.dumps(state, indent=2), encoding="utf-8")
-        print(f"[YT UPLOADED] {stem} -> https://www.youtube.com/watch?v={vid}")
+        print(f"[YT UPLOADED] {stem} -> https://www.youtube.com/watch?v={vid}", flush=True)
         uploaded += 1
 
 

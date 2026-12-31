@@ -1,0 +1,159 @@
+{
+  "series_id": "s06",
+  "ep_num": "05",
+  "slug": "serverless_vs_containers_vs_paas",
+  "title": "Serverless vs. Containers vs. Managed PaaS Trade-Offs",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 250.49,
+  "act_starts": [
+    0.35,
+    44.172,
+    78.682,
+    164.96,
+    224.956
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Two Classic Hosting Mistakes: 10-Second Timeouts vs. Kubernetes Overkill",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Serverless Functions (AWS Lambda / Vercel): Great For Short Bursts, Tricky For AI",
+      "start_sec": 44.172
+    },
+    {
+      "act_num": 3,
+      "label": "Why Managed Containers (Cloud Run / ECS Fargate) Win 95% Of Corporate Apps",
+      "start_sec": 78.682
+    },
+    {
+      "act_num": 4,
+      "label": "When Kubernetes Actually Makes Sense (And When To Say No)",
+      "start_sec": 164.96
+    },
+    {
+      "act_num": 5,
+      "label": "Pack One Dockerfile, Ride A Managed Port",
+      "start_sec": 224.956
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "jargon",
+      "start": 0.35,
+      "end": 22.358,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "taxi",
+      "start": 22.758,
+      "end": 43.422,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "serverless",
+      "start": 44.172,
+      "end": 59.772,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "corporate",
+      "start": 60.522,
+      "end": 78.282,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "container",
+      "start": 78.682,
+      "end": 108.55,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "managed",
+      "start": 109.65,
+      "end": 129.546,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "cost",
+      "start": 129.946,
+      "end": 141.562,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "hundred",
+      "start": 141.962,
+      "end": 164.21,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "platform",
+      "start": 164.96,
+      "end": 173.528,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "paved",
+      "start": 173.928,
+      "end": 190.824,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "state",
+      "start": 191.574,
+      "end": 208.278,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "that",
+      "start": 209.028,
+      "end": 224.556,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "default",
+      "start": 224.956,
+      "end": 234.436,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "container",
+      "start": 234.836,
+      "end": 249.14,
+      "pause_after_ms": 750
+    }
+  ]
+}

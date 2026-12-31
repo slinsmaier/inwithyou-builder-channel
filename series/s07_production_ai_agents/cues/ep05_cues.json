@@ -1,0 +1,167 @@
+{
+  "series_id": "s07",
+  "ep_num": "05",
+  "slug": "cross_modal_and_knowledge_graph_rag",
+  "title": "Native Cross-Modal RAG & Knowledge Graph Provenance",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 241.334,
+  "act_starts": [
+    0.35,
+    51.028,
+    114.98,
+    178.13,
+    219.088
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Text-Only OCR Goes Blind On Charts, Slides & Video",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Stage 6: Native Cross-Modal Embeddings (Zero OCR Loss)",
+      "start_sec": 51.028
+    },
+    {
+      "act_num": 3,
+      "label": "Stage 5: Multi-Hop Knowledge Graphs With Passage Provenance",
+      "start_sec": 114.98
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Native Multimodal & Provenance Graph",
+      "start_sec": 178.13
+    },
+    {
+      "act_num": 5,
+      "label": "Embed Rich Media Directly And Keep Every Proof Link",
+      "start_sec": 219.088
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "diagrams",
+      "start": 0.35,
+      "end": 22.046,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "stages",
+      "start": 22.446,
+      "end": 41.646,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "search",
+      "start": 42.396,
+      "end": 50.628,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "shared",
+      "start": 51.028,
+      "end": 77.176,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "detail",
+      "start": 78.276,
+      "end": 96.132,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "seconds",
+      "start": 96.532,
+      "end": 114.58,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "hops",
+      "start": 114.98,
+      "end": 128.108,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "provenance",
+      "start": 128.508,
+      "end": 149.124,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "receipt",
+      "start": 149.874,
+      "end": 162.69,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "document",
+      "start": 163.09,
+      "end": 177.73,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "only",
+      "start": 178.13,
+      "end": 196.85,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "having",
+      "start": 197.6,
+      "end": 209.168,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "filter",
+      "start": 209.568,
+      "end": 218.688,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "embed",
+      "start": 219.088,
+      "end": 228.664,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "mcp",
+      "start": 229.064,
+      "end": 239.984,
+      "pause_after_ms": 750
+    }
+  ]
+}

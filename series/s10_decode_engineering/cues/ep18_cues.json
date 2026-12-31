@@ -1,0 +1,157 @@
+{
+  "series_id": "s10",
+  "ep_num": "18",
+  "slug": "the_corporate_builder_exec_handbook_capstone",
+  "title": "Decode Engineering Capstone: The 1-Page Executive Tech Fluency Operating System",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 253.174,
+  "act_starts": [
+    0.35,
+    57.198,
+    101.646,
+    144.592,
+    194.186,
+    227.04
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Ten Series, 186 Episodes, Distilled Into One Monday Page",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Rituals 1 & 2: Classify the Lane & Open the Drywall First",
+      "start_sec": 57.198
+    },
+    {
+      "act_num": 3,
+      "label": "Rituals 3 & 4: Guard the Build & Pass the Calm ARB Check",
+      "start_sec": 101.646
+    },
+    {
+      "act_num": 4,
+      "label": "Ritual 5: Own Day-2 Operations Like a Veteran Leader",
+      "start_sec": 144.592
+    },
+    {
+      "act_num": 5,
+      "label": "What Comes Next: Season 2 of the InWithYou Builder Channel",
+      "start_sec": 194.186
+    },
+    {
+      "act_num": 6,
+      "label": "Print the 1-Page Atlas and Ship With Confidence",
+      "start_sec": 227.04
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 13.958,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "monday",
+      "start": 14.708,
+      "end": 33.284,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "atlas",
+      "start": 33.684,
+      "end": 56.448,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "classify",
+      "start": 57.198,
+      "end": 81.786,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "drywall",
+      "start": 82.886,
+      "end": 101.246,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "paved",
+      "start": 101.646,
+      "end": 123.114,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "deterministic",
+      "start": 123.864,
+      "end": 144.192,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "day",
+      "start": 144.592,
+      "end": 168.964,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "card",
+      "start": 169.714,
+      "end": 193.786,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "fluent",
+      "start": 194.186,
+      "end": 209.93,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "autopsies",
+      "start": 210.33,
+      "end": 226.29,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "print",
+      "start": 227.04,
+      "end": 239.736,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "season",
+      "start": 240.136,
+      "end": 251.824,
+      "pause_after_ms": 750
+    }
+  ]
+}

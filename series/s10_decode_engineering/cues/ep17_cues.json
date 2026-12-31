@@ -1,0 +1,157 @@
+{
+  "series_id": "s10",
+  "ep_num": "17",
+  "slug": "security_compliance_debt_and_pen_test_findings",
+  "title": "Reading a Pen-Test or SOC2 Audit Report Without Panicking",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 245.746,
+  "act_starts": [
+    0.35,
+    58.974,
+    111.918,
+    152.128,
+    193.79,
+    217.644
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 42-Page Pen-Test PDF That Froze an Entire Quarter",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "How to Read CVSS, Exploitability, and Real Blast Radius",
+      "start_sec": 58.974
+    },
+    {
+      "act_num": 3,
+      "label": "Compensating Controls: Buying Safe Time Without Breaking Customers",
+      "start_sec": 111.918
+    },
+    {
+      "act_num": 4,
+      "label": "Handling SOC2 Exceptions and Enterprise Customer Security Reviews",
+      "start_sec": 152.128
+    },
+    {
+      "act_num": 5,
+      "label": "Roadmap Freeze Panic vs. Calm SLA Remediation",
+      "start_sec": 193.79
+    },
+    {
+      "act_num": 6,
+      "label": "Cut the Chained Fire Exit First; Schedule the Paint Touch-Ups",
+      "start_sec": 217.644
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 18.254,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "seen",
+      "start": 19.004,
+      "end": 35.996,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "marshal",
+      "start": 36.396,
+      "end": 58.224,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "scores",
+      "start": 58.974,
+      "end": 94.314,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "context",
+      "start": 95.414,
+      "end": 111.518,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "tester",
+      "start": 111.918,
+      "end": 123.222,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "compensating",
+      "start": 123.622,
+      "end": 151.378,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "sales",
+      "start": 152.128,
+      "end": 165.04,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "attestation",
+      "start": 165.44,
+      "end": 193.04,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "debt",
+      "start": 193.79,
+      "end": 205.55,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "trust",
+      "start": 205.95,
+      "end": 216.894,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "triage",
+      "start": 217.644,
+      "end": 228.204,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "finale",
+      "start": 228.604,
+      "end": 244.396,
+      "pause_after_ms": 750
+    }
+  ]
+}

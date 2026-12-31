@@ -1,0 +1,151 @@
+{
+  "series_id": "s05",
+  "ep_num": "08",
+  "slug": "cross_system_idempotency_keys",
+  "title": "Idempotency Keys Across Two Separate Systems",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 250.244,
+  "act_starts": [
+    0.35,
+    51.396,
+    106.586,
+    166.578,
+    224.686
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $96,000 Triple-Invoice Caused By One 5-Second Network Blip",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Numbered Check Stub: Deterministic Keys Saved Before Calling",
+      "start_sec": 51.396
+    },
+    {
+      "act_num": 3,
+      "label": "Two Vendor Patterns: Header Keys vs. External ID Upsert",
+      "start_sec": 106.586
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Deterministic Key Architecture",
+      "start_sec": 166.578
+    },
+    {
+      "act_num": 5,
+      "label": "Save The Stub Before You Mail The Check",
+      "start_sec": 224.686
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "timeout",
+      "start": 0.35,
+      "end": 20.582,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "blind",
+      "start": 20.982,
+      "end": 50.646,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "cannot",
+      "start": 51.396,
+      "end": 61.212,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "before",
+      "start": 61.612,
+      "end": 85.756,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "inside",
+      "start": 86.506,
+      "end": 106.186,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "header",
+      "start": 106.586,
+      "end": 119.09,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "upsert",
+      "start": 119.49,
+      "end": 152.91,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "rusty",
+      "start": 154.01,
+      "end": 166.178,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "twice",
+      "start": 166.578,
+      "end": 182.85,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "hours",
+      "start": 183.6,
+      "end": 206.088,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "reconcile",
+      "start": 206.488,
+      "end": 223.936,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "reuse",
+      "start": 224.686,
+      "end": 236.11,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "crashes",
+      "start": 236.51,
+      "end": 248.894,
+      "pause_after_ms": 750
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "series_id": "s09",
+  "ep_num": "10",
+  "slug": "vp_engineering_handoff_and_production_readiness",
+  "title": "The VP of Engineering Production Readiness & Handoff Review",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 426.634,
+  "act_starts": [
+    0.35,
+    74.79,
+    131.18,
+    176.754,
+    237.37,
+    310.776,
+    343.174,
+    399.612
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Opens: Scaling A Hit 30-User Pilot To 800 Employees",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Traps 1 & 2: Unprotected Main Branch & Unpinned Dependencies",
+      "start_sec": 74.79
+    },
+    {
+      "act_num": 3,
+      "label": "Trap 3: Zero /health Endpoint, Unstructured Logs & Missing Alerts",
+      "start_sec": 131.18
+    },
+    {
+      "act_num": 4,
+      "label": "Trap 4: Destructive Schema Migrations Breaking Rolling Deploys",
+      "start_sec": 176.754
+    },
+    {
+      "act_num": 5,
+      "label": "Traps 5 & 6: Untested Backups & Missing On-Call Ownership Runbook",
+      "start_sec": 237.37
+    },
+    {
+      "act_num": 6,
+      "label": "Pass One Verdict: Conditional Hold Until Airworthiness Checks Pass",
+      "start_sec": 310.776
+    },
+    {
+      "act_num": 7,
+      "label": "Pass Two Return: Timed PITR Drill, Alerts & Runbook Live",
+      "start_sec": 343.174
+    },
+    {
+      "act_num": 8,
+      "label": "Pass Two Approved: Commercial Airworthiness Certified",
+      "start_sec": 399.612
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 27.494,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "hundred",
+      "start": 28.244,
+      "end": 48.356,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "airworthiness",
+      "start": 48.756,
+      "end": 74.04,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "gates",
+      "start": 74.79,
+      "end": 94.758,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "classic",
+      "start": 95.508,
+      "end": 117.18,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "enable",
+      "start": 117.58,
+      "end": 130.78,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "three",
+      "start": 131.18,
+      "end": 149.996,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "alerts",
+      "start": 150.746,
+      "end": 176.354,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "rename",
+      "start": 176.754,
+      "end": 200.742,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "expand",
+      "start": 201.842,
+      "end": 224.882,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "rehearse",
+      "start": 225.282,
+      "end": 236.97,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "vacation",
+      "start": 237.37,
+      "end": 264.946,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "runbook",
+      "start": 265.696,
+      "end": 292.936,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "hours",
+      "start": 293.336,
+      "end": 310.376,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "hold",
+      "start": 310.776,
+      "end": 334.608,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 335.358,
+      "end": 342.774,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "welcome",
+      "start": 343.174,
+      "end": 367.822,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "signed",
+      "start": 368.222,
+      "end": 388.214,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "cleared",
+      "start": 388.614,
+      "end": 398.862,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "crew",
+      "start": 399.612,
+      "end": 412.74,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "checklist",
+      "start": 413.14,
+      "end": 425.284,
+      "pause_after_ms": 750
+    }
+  ]
+}

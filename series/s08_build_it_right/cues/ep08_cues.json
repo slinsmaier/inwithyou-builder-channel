@@ -1,0 +1,241 @@
+{
+  "series_id": "s08",
+  "ep_num": "08",
+  "slug": "headcount_and_comp_planning_portal",
+  "title": "Blueprint 08: Headcount & Compensation Band Planning Portal",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 449.498,
+  "act_starts": [
+    0.35,
+    56.334,
+    131.252,
+    203.436,
+    272.426,
+    324.456,
+    379.694,
+    423.34
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Killing The Terrifying Salary Spreadsheet",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Tier 3 Classification & Five Normalized Ledger Tables",
+      "start_sec": 56.334
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Org-Tree Authorization & Postgres FORCE RLS",
+      "start_sec": 131.252
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: ACID Budget-Slot Locking (Zero Double-Booked Hires)",
+      "start_sec": 203.436
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Zero Salary Leaks In Logs, Caches, Or AI Prompts",
+      "start_sec": 272.426
+    },
+    {
+      "act_num": 6,
+      "label": "Layer 5: Transactional Outbox Sync To Workday & Greenhouse",
+      "start_sec": 324.456
+    },
+    {
+      "act_num": 7,
+      "label": "AI Default Trap vs. Treasury-Grade Headcount Architecture",
+      "start_sec": 379.694
+    },
+    {
+      "act_num": 8,
+      "label": "Final Sign-Off: Locked Safes, Atomic Slots, Clean HRIS Sync",
+      "start_sec": 423.34
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 14.75,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "reply",
+      "start": 15.5,
+      "end": 37.34,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "safes",
+      "start": 37.74,
+      "end": 55.584,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "restricted",
+      "start": 56.334,
+      "end": 81.99,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "cents",
+      "start": 82.39,
+      "end": 114.622,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "equity",
+      "start": 115.372,
+      "end": 130.852,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "guesses",
+      "start": 131.252,
+      "end": 151.364,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "never",
+      "start": 151.764,
+      "end": 188.16,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "scoped",
+      "start": 189.26,
+      "end": 203.036,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "double",
+      "start": 203.436,
+      "end": 216.396,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "update",
+      "start": 216.796,
+      "end": 254.212,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "engineering",
+      "start": 254.962,
+      "end": 272.026,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "channels",
+      "start": 272.426,
+      "end": 296.138,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "third",
+      "start": 296.888,
+      "end": 324.056,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "workday",
+      "start": 324.456,
+      "end": 334.032,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "outbox",
+      "start": 334.432,
+      "end": 364.624,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "backfill",
+      "start": 365.374,
+      "end": 379.294,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "automated",
+      "start": 379.694,
+      "end": 398.246,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "proofs",
+      "start": 398.646,
+      "end": 407.814,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "kms",
+      "start": 408.564,
+      "end": 422.94,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "postgres",
+      "start": 423.34,
+      "end": 435.604,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "access",
+      "start": 436.004,
+      "end": 448.148,
+      "pause_after_ms": 750
+    }
+  ]
+}

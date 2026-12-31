@@ -1,0 +1,159 @@
+{
+  "series_id": "s05",
+  "ep_num": "01",
+  "slug": "why_enterprise_integrations_break",
+  "title": "Why Enterprise Integrations Break Silently At 2 AM",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 246.628,
+  "act_starts": [
+    0.35,
+    61.458,
+    107.722,
+    162.28,
+    220.374
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Silent $420K Sync Failure Nobody Noticed Until Month-End",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Four Reasons Point-To-Point Glue Snaps In Real Enterprises",
+      "start_sec": 61.458
+    },
+    {
+      "act_num": 3,
+      "label": "The Four Armored Postal Guarantees Every Integration Needs",
+      "start_sec": 107.722
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Loud, Recoverable Integration Design",
+      "start_sec": 162.28
+    },
+    {
+      "act_num": 5,
+      "label": "Your Pre-Integration Contract Checklist",
+      "start_sec": 220.374
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 17.294,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "invoices",
+      "start": 17.694,
+      "end": 41.43,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "postal",
+      "start": 42.18,
+      "end": 60.708,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "four",
+      "start": 61.458,
+      "end": 81.03,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "swallowed",
+      "start": 81.78,
+      "end": 95.58,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "receipts",
+      "start": 95.98,
+      "end": 106.972,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "fragile",
+      "start": 107.722,
+      "end": 114.274,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "build",
+      "start": 114.674,
+      "end": 133.274,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "reconciliation",
+      "start": 134.024,
+      "end": 161.18,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "loudly",
+      "start": 162.28,
+      "end": 179.392,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "seventeen",
+      "start": 179.792,
+      "end": 199.136,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "slack",
+      "start": 199.886,
+      "end": 219.974,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "before",
+      "start": 220.374,
+      "end": 233.31,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "envelope",
+      "start": 233.71,
+      "end": 245.278,
+      "pause_after_ms": 750
+    }
+  ]
+}

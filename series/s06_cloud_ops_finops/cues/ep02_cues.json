@@ -1,0 +1,159 @@
+{
+  "series_id": "s06",
+  "ep_num": "02",
+  "slug": "dev_staging_and_production_envs",
+  "title": "Dev vs. Staging vs. Production Environments",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 239.752,
+  "act_starts": [
+    0.35,
+    44.844,
+    105.042,
+    174.566,
+    214.914
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $40/Month Shortcut That Wiped 14,000 Live Customer Records",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "What Each Runway Owns (And Why Zero Pipes May Cross Walls)",
+      "start_sec": 44.844
+    },
+    {
+      "act_num": 3,
+      "label": "Visual Environment Banners & Read-Only Production Discipline",
+      "start_sec": 105.042
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Isolated Runways",
+      "start_sec": 174.566
+    },
+    {
+      "act_num": 5,
+      "label": "Never Let A Test Pipe Touch Live Passengers",
+      "start_sec": 214.914
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "forty",
+      "start": 0.35,
+      "end": 25.046,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "runways",
+      "start": 25.446,
+      "end": 44.094,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "locally",
+      "start": 44.844,
+      "end": 70.284,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "teams",
+      "start": 71.034,
+      "end": 81.522,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "synthetic",
+      "start": 81.922,
+      "end": 103.942,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "tabs",
+      "start": 105.042,
+      "end": 119.706,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "render",
+      "start": 120.106,
+      "end": 138.61,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "sandbox",
+      "start": 139.36,
+      "end": 160.528,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "always",
+      "start": 160.928,
+      "end": 173.816,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "sleeping",
+      "start": 174.566,
+      "end": 189.446,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "cheap",
+      "start": 189.846,
+      "end": 198.63,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "callback",
+      "start": 199.38,
+      "end": 214.164,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "three",
+      "start": 214.914,
+      "end": 222.306,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "exact",
+      "start": 222.706,
+      "end": 238.402,
+      "pause_after_ms": 750
+    }
+  ]
+}

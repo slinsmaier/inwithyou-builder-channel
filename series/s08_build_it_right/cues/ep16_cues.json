@@ -1,0 +1,173 @@
+{
+  "series_id": "s08",
+  "ep_num": "16",
+  "slug": "internal_knowledge_wiki_and_verified_rag_hub",
+  "title": "Blueprint 16: Enterprise Knowledge Wiki & Permission-Aware Verified RAG Hub (Capstone)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 333.03,
+  "act_starts": [
+    0.35,
+    73.542,
+    144.358,
+    194.18,
+    255.73,
+    300.656
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Season 1 Finale: One Company Brain That Never Leaks Or Lies",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Single Postgres + pgvector & Pre-Retrieval FORCE RLS ACLs",
+      "start_sec": 73.542
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Hybrid BM25 + Cross-Modal Search & Typed Verbatim Refusal",
+      "start_sec": 144.358
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: Killing The Wiki Graveyard (Doc Owners & 90-Day Freshness)",
+      "start_sec": 194.18
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Enterprise ZDR, FinOps Routing, Scrubbed Traces & Golden CI",
+      "start_sec": 255.73
+    },
+    {
+      "act_num": 6,
+      "label": "Season 1 Complete: All 16 Corporate App Blueprints Built Right",
+      "start_sec": 300.656
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.462,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "right",
+      "start": 27.212,
+      "end": 50.924,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "library",
+      "start": 51.324,
+      "end": 72.792,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "before",
+      "start": 73.542,
+      "end": 110.13,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "pre",
+      "start": 111.23,
+      "end": 128.054,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "sha",
+      "start": 128.454,
+      "end": 143.958,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "climb",
+      "start": 144.358,
+      "end": 166.75,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "validator",
+      "start": 167.15,
+      "end": 193.43,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "perfect",
+      "start": 194.18,
+      "end": 205.508,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "owner",
+      "start": 205.908,
+      "end": 242.7,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "hires",
+      "start": 243.45,
+      "end": 255.33,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "route",
+      "start": 255.73,
+      "end": 277.954,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "golden",
+      "start": 278.704,
+      "end": 300.256,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "sixteen",
+      "start": 300.656,
+      "end": 315.704,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "pack",
+      "start": 316.104,
+      "end": 331.68,
+      "pause_after_ms": 750
+    }
+  ]
+}

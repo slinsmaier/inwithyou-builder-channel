@@ -146,7 +146,7 @@ def main():
                 print(f"[HALT] Upload stopped on Mod {key}: {exc}", flush=True)
                 break
 
-            vid_id = res["video_id"]
+            vid_id = res.get("video_id") or (res.get("video") or {}).get("video_id")
             if key != "full":
                 try:
                     run_yt(["playlists", "add-item", PLAYLIST_ID, vid_id, "--position", str(int(key))])

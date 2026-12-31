@@ -1,0 +1,157 @@
+{
+  "series_id": "s10",
+  "ep_num": "16",
+  "slug": "platform_teams_golden_paths_and_paved_roads",
+  "title": "Platform Engineering & Golden Paths: Why Engineers Want 'Paved Roads'",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 244.81,
+  "act_starts": [
+    0.35,
+    59.43,
+    107.742,
+    148.408,
+    188.534,
+    215.58
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Annual Budget Clash Over Platform Headcount",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "What a Golden Path Actually Hands Every Builder on Day One",
+      "start_sec": 59.43
+    },
+    {
+      "act_num": 3,
+      "label": "Voluntary Adoption Beats Bureaucratic Mandates",
+      "start_sec": 107.742
+    },
+    {
+      "act_num": 4,
+      "label": "Three Metrics That Prove Platform Team ROI to Any CFO",
+      "start_sec": 148.408
+    },
+    {
+      "act_num": 5,
+      "label": "Eight Private Generators vs. Shared Municipal Power",
+      "start_sec": 188.534
+    },
+    {
+      "act_num": 6,
+      "label": "Solve Plumbing Once; Ship Business Value Every Week",
+      "start_sec": 215.58
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 15.902,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "features",
+      "start": 16.652,
+      "end": 35.156,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "utilities",
+      "start": 35.556,
+      "end": 58.68,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "paved",
+      "start": 59.43,
+      "end": 85.722,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "wait",
+      "start": 86.822,
+      "end": 107.342,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "ivory",
+      "start": 107.742,
+      "end": 122.718,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "easiest",
+      "start": 123.118,
+      "end": 147.658,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "scorecard",
+      "start": 148.408,
+      "end": 156.52,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "adoption",
+      "start": 156.92,
+      "end": 187.784,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "look",
+      "start": 188.534,
+      "end": 201.998,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "great",
+      "start": 202.398,
+      "end": 214.83,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "measure",
+      "start": 215.58,
+      "end": 227.628,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 228.028,
+      "end": 243.46,
+      "pause_after_ms": 750
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "series_id": "s08",
+  "ep_num": "06",
+  "slug": "always_on_release_radar_agent",
+  "title": "Blueprint 06: Always-On Corporate Release Radar & Briefing Agent",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 497.876,
+  "act_starts": [
+    0.35,
+    71.334,
+    164.548,
+    241.224,
+    307.566,
+    358.388,
+    397.146,
+    462.502
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Tracking 45 Critical Vendor Releases Without Panic",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: V1 Scope Fence & Dual-Surface Topology",
+      "start_sec": 71.334
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Server-Owned Manifests & Deterministic Negation Ranking",
+      "start_sec": 164.548
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: The Two-Gate Delivery Lock & Constant-Time Trigger Auth",
+      "start_sec": 241.224
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Post-Verification & Graceful Partial Degradation",
+      "start_sec": 307.566
+    },
+    {
+      "act_num": 6,
+      "label": "Layer 5: Cost Math & Deployment Footprint ($12/Month Total)",
+      "start_sec": 358.388
+    },
+    {
+      "act_num": 7,
+      "label": "Layer 6: The 5-Layer Offline Verification & Eval Suite",
+      "start_sec": 397.146
+    },
+    {
+      "act_num": 8,
+      "label": "Final Architecture Sign-Off: Boring, Deterministic, Audited",
+      "start_sec": 462.502
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 25.67,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "forty",
+      "start": 26.42,
+      "end": 51.188,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "desk",
+      "start": 51.588,
+      "end": 70.584,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "coding",
+      "start": 71.334,
+      "end": 84.102,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "three",
+      "start": 84.502,
+      "end": 111.934,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "dual",
+      "start": 112.684,
+      "end": 142.024,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "fence",
+      "start": 143.124,
+      "end": 164.148,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "through",
+      "start": 164.548,
+      "end": 177.796,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "strips",
+      "start": 178.196,
+      "end": 201.884,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "manifest",
+      "start": 202.634,
+      "end": 221.666,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "store",
+      "start": 222.066,
+      "end": 240.474,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "compare",
+      "start": 241.224,
+      "end": 261.9,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "freeze",
+      "start": 263.0,
+      "end": 286.496,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "meanwhile",
+      "start": 286.896,
+      "end": 306.816,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "happens",
+      "start": 307.566,
+      "end": 322.542,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "degrade",
+      "start": 322.942,
+      "end": 343.03,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "whenever",
+      "start": 343.78,
+      "end": 357.988,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "twelve",
+      "start": 358.388,
+      "end": 380.252,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "thirty",
+      "start": 380.652,
+      "end": 396.396,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "offline",
+      "start": 397.146,
+      "end": 418.842,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "patch",
+      "start": 419.592,
+      "end": 444.432,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "staging",
+      "start": 444.832,
+      "end": 461.752,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "keys",
+      "start": 462.502,
+      "end": 479.014,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "github",
+      "start": 479.414,
+      "end": 496.526,
+      "pause_after_ms": 750
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "series_id": "s06",
+  "ep_num": "14",
+  "slug": "preventing_15k_cloud_and_ai_bills",
+  "title": "Preventing Surprise $15K Cloud & AI API Bills (Hard Caps & Alerts)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 226.73,
+  "act_starts": [
+    0.35,
+    48.216,
+    93.79,
+    152.966,
+    197.5
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Holiday Weekend Loop That Burned $15,200 While Everyone Slept",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Lock 1 & Lock 2: Max-Instances Ceilings & Hard AI Gateway Caps",
+      "start_sec": 48.216
+    },
+    {
+      "act_num": 3,
+      "label": "Lock 3: In-App Redis Velocity Breakers & 50/80/100% Budget Alerts",
+      "start_sec": 93.79
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Bounded Blast-Radius Billing",
+      "start_sec": 152.966
+    },
+    {
+      "act_num": 5,
+      "label": "Never Ship An Uncapped Credit Card",
+      "start_sec": 197.5
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "weekend",
+      "start": 0.35,
+      "end": 23.678,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "valve",
+      "start": 24.078,
+      "end": 47.466,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "instances",
+      "start": 48.216,
+      "end": 70.08,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "stops",
+      "start": 70.83,
+      "end": 93.39,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "minutes",
+      "start": 93.79,
+      "end": 103.846,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "increment",
+      "start": 104.246,
+      "end": 134.378,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "staging",
+      "start": 135.478,
+      "end": 152.566,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "recursive",
+      "start": 152.966,
+      "end": 167.414,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "cfo",
+      "start": 167.814,
+      "end": 181.398,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "anomaly",
+      "start": 182.148,
+      "end": 197.1,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "sleep",
+      "start": 197.5,
+      "end": 211.948,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "stacks",
+      "start": 212.348,
+      "end": 225.38,
+      "pause_after_ms": 750
+    }
+  ]
+}

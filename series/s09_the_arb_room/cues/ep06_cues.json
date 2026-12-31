@@ -1,0 +1,317 @@
+{
+  "series_id": "s09",
+  "ep_num": "06",
+  "slug": "finops_cloud_and_llm_bill_shock_review",
+  "title": "Surviving a FinOps Audit Before Launching an AI App",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 579.608,
+  "act_starts": [
+    0.35,
+    94.468,
+    151.772,
+    216.768,
+    268.012,
+    316.034,
+    377.754,
+    415.6,
+    450.018,
+    531.734
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Begins: The '$200 A Month' AI Document Analyzer Pitch",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Cost Bomb 1: Using A Frontier Reasoning Model For Simple Classification",
+      "start_sec": 94.468
+    },
+    {
+      "act_num": 3,
+      "label": "Cost Bomb 2: Re-Sending A 30,000-Token Policy Prefix Without Caching",
+      "start_sec": 151.772
+    },
+    {
+      "act_num": 4,
+      "label": "Cost Bomb 3: Zero Hard Token Budgets Or Per-User Rate Caps",
+      "start_sec": 216.768
+    },
+    {
+      "act_num": 5,
+      "label": "Cost Bomb 4: Unbounded Timeout Retries Re-Sending Massive PDFs",
+      "start_sec": 268.012
+    },
+    {
+      "act_num": 6,
+      "label": "Cost Bomb 5: Cloud Infrastructure Waste (Oversized Staging & NAT Egress)",
+      "start_sec": 316.034
+    },
+    {
+      "act_num": 7,
+      "label": "Cost Bomb 6: Zero Unit-Economics Telemetry (Cost Per Document)",
+      "start_sec": 377.754
+    },
+    {
+      "act_num": 8,
+      "label": "Pass One Verdict: Conditional Hold: Fix Six Fuel Leaks First",
+      "start_sec": 415.6
+    },
+    {
+      "act_num": 9,
+      "label": "Pass Two Return: From $18,400/Month Down To $640/Month (-96%)",
+      "start_sec": 450.018
+    },
+    {
+      "act_num": 10,
+      "label": "Final Verdict: Budget Approved & The Six-Point FinOps Playbook",
+      "start_sec": 531.734
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 30.362,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "thanks",
+      "start": 31.112,
+      "end": 53.36,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "fourteen",
+      "start": 53.76,
+      "end": 74.904,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "eighteen",
+      "start": 75.654,
+      "end": 83.886,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "six",
+      "start": 84.286,
+      "end": 93.718,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "opened",
+      "start": 94.468,
+      "end": 115.324,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "coding",
+      "start": 116.074,
+      "end": 122.866,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "jet",
+      "start": 123.266,
+      "end": 151.022,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "time",
+      "start": 151.772,
+      "end": 176.564,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "timestamp",
+      "start": 177.314,
+      "end": 183.362,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "prefix",
+      "start": 183.762,
+      "end": 216.018,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "three",
+      "start": 216.768,
+      "end": 231.744,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "gateway",
+      "start": 232.494,
+      "end": 242.574,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "tiers",
+      "start": 242.974,
+      "end": 267.262,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "timeout",
+      "start": 268.012,
+      "end": 295.636,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "paying",
+      "start": 296.386,
+      "end": 315.634,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "staging",
+      "start": 316.034,
+      "end": 339.746,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "nat",
+      "start": 340.496,
+      "end": 347.312,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "endpoint",
+      "start": 347.712,
+      "end": 377.004,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "visibility",
+      "start": 377.754,
+      "end": 392.01,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "cents",
+      "start": 392.76,
+      "end": 415.2,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "hold",
+      "start": 415.6,
+      "end": 431.8,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "honestly",
+      "start": 432.55,
+      "end": 448.918,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 9,
+      "speaker": "Clara",
+      "trigger_word": "numbers",
+      "start": 450.018,
+      "end": 457.842,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "steps",
+      "start": 458.592,
+      "end": 481.704,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "six",
+      "start": 482.104,
+      "end": 517.672,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 9,
+      "speaker": "Clara",
+      "trigger_word": "ninety",
+      "start": 518.072,
+      "end": 530.984,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 10,
+      "speaker": "Clara",
+      "trigger_word": "approved",
+      "start": 531.734,
+      "end": 539.966,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 10,
+      "speaker": "Sam",
+      "trigger_word": "six",
+      "start": 540.716,
+      "end": 560.324,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 10,
+      "speaker": "Clara",
+      "trigger_word": "guide",
+      "start": 560.724,
+      "end": 577.908,
+      "pause_after_ms": 1100
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "series_id": "s08",
+  "ep_num": "05",
+  "slug": "legal_contract_redline_reviewer",
+  "title": "Blueprint 05: Legal Contract & MSA Redline Triage Reviewer",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 575.038,
+  "act_starts": [
+    0.35,
+    79.414,
+    145.898,
+    209.104,
+    263.006,
+    307.86,
+    350.866,
+    417.208,
+    461.102,
+    504.324
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Clearing A 10-Day Legal Bottleneck Safely",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: The One-Page SPEC.md & Hard Out-of-Scope Fence",
+      "start_sec": 79.414
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Tier 3 Privilege Vault, KMS Storage & Enterprise ZDR",
+      "start_sec": 145.898
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: Five Normalized Postgres Tables For Playbooks & Audit Trails",
+      "start_sec": 209.104
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Deterministic Document Parsing With Exact Paragraph Coordinates",
+      "start_sec": 263.006
+    },
+    {
+      "act_num": 6,
+      "label": "Layer 5: Playbook-Grounded Analysis & Prompt Injection Sandboxing",
+      "start_sec": 307.86
+    },
+    {
+      "act_num": 7,
+      "label": "Layer 6: Deterministic Verbatim-Quote & Missing-Clause Verification",
+      "start_sec": 350.866
+    },
+    {
+      "act_num": 8,
+      "label": "Layer 7: The Attorney-In-The-Loop Workbench & Safe DOCX Export",
+      "start_sec": 417.208
+    },
+    {
+      "act_num": 9,
+      "label": "Layer 8: The 50-Contract Golden Legal Eval Suite & Recall Floor",
+      "start_sec": 461.102
+    },
+    {
+      "act_num": 10,
+      "label": "The 4-Slice Build Plan & Exact Day-0 Build Prompt",
+      "start_sec": 504.324
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 14.054,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "attorneys",
+      "start": 14.804,
+      "end": 38.876,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "privilege",
+      "start": 39.276,
+      "end": 53.556,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "paralegal",
+      "start": 53.956,
+      "end": 78.664,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "twelve",
+      "start": 79.414,
+      "end": 112.846,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "strictly",
+      "start": 113.596,
+      "end": 131.356,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "sixty",
+      "start": 131.756,
+      "end": 145.148,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "confidentiality",
+      "start": 145.898,
+      "end": 159.218,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "strict",
+      "start": 159.618,
+      "end": 187.53,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "retention",
+      "start": 188.28,
+      "end": 208.704,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "version",
+      "start": 209.104,
+      "end": 234.664,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "findings",
+      "start": 235.414,
+      "end": 262.606,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "layer",
+      "start": 263.006,
+      "end": 279.734,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "anchor",
+      "start": 280.134,
+      "end": 307.11,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "remember",
+      "start": 307.86,
+      "end": 321.708,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "delimiters",
+      "start": 322.108,
+      "end": 350.116,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "verbatim",
+      "start": 350.866,
+      "end": 379.174,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "catches",
+      "start": 380.274,
+      "end": 399.978,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "absent",
+      "start": 400.378,
+      "end": 416.458,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "word",
+      "start": 417.208,
+      "end": 429.4,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "pane",
+      "start": 429.8,
+      "end": 460.352,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "recall",
+      "start": 461.102,
+      "end": 476.918,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 9,
+      "speaker": "Clara",
+      "trigger_word": "fifty",
+      "start": 477.318,
+      "end": 503.574,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 10,
+      "speaker": "Sam",
+      "trigger_word": "slices",
+      "start": 504.324,
+      "end": 510.78,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 10,
+      "speaker": "Clara",
+      "trigger_word": "slice",
+      "start": 511.18,
+      "end": 532.18,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 10,
+      "speaker": "Sam",
+      "trigger_word": "export",
+      "start": 532.93,
+      "end": 551.41,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 10,
+      "speaker": "Clara",
+      "trigger_word": "guide",
+      "start": 551.81,
+      "end": 573.338,
+      "pause_after_ms": 1100
+    }
+  ]
+}

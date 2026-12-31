@@ -1,0 +1,159 @@
+{
+  "series_id": "s05",
+  "ep_num": "09",
+  "slug": "dual_write_trap_and_outbox_pattern",
+  "title": "The Dual-Write Trap & Outbox Pattern in Plain English",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 243.266,
+  "act_starts": [
+    0.35,
+    63.58,
+    130.354,
+    178.416,
+    221.092
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Line 10 Committed, Line 12 Crashed: Two Systems Out Of Sync Forever",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Sealed Outbox Basket Inside Your Own Postgres Vault",
+      "start_sec": 63.58
+    },
+    {
+      "act_num": 3,
+      "label": "What Happens When Workday Goes Down For Two Hours",
+      "start_sec": 130.354
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Outbox Pattern",
+      "start_sec": 178.416
+    },
+    {
+      "act_num": 5,
+      "label": "Commit Locally, Deliver Reliably",
+      "start_sec": 221.092
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "innocent",
+      "start": 0.35,
+      "end": 18.686,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "straight",
+      "start": 19.086,
+      "end": 43.662,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "inside",
+      "start": 44.412,
+      "end": 63.18,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "basket",
+      "start": 63.58,
+      "end": 87.856,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "atomic",
+      "start": 88.956,
+      "end": 109.884,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "relay",
+      "start": 110.284,
+      "end": 129.604,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "maintenance",
+      "start": 130.354,
+      "end": 143.458,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "backlog",
+      "start": 143.858,
+      "end": 160.826,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "quick",
+      "start": 161.576,
+      "end": 178.016,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "pragmatic",
+      "start": 178.416,
+      "end": 187.512,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "money",
+      "start": 187.912,
+      "end": 203.44,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "outbox",
+      "start": 204.19,
+      "end": 220.342,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "basket",
+      "start": 221.092,
+      "end": 230.524,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "salesforce",
+      "start": 230.924,
+      "end": 241.916,
+      "pause_after_ms": 750
+    }
+  ]
+}

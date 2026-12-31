@@ -1,0 +1,159 @@
+{
+  "series_id": "s05",
+  "ep_num": "16",
+  "slug": "surviving_saas_schema_drift",
+  "title": "Surviving Schema Drift When a SaaS Vendor Renames a Field",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 243.854,
+  "act_starts": [
+    0.35,
+    43.512,
+    103.852,
+    165.812,
+    220.12
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "One Field Rename In A Vendor Webhook Broke Fourteen Files At Once",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Single-File Adapter Boundary: Keep Vendor Jargon At The Door",
+      "start_sec": 43.512
+    },
+    {
+      "act_num": 3,
+      "label": "Strict Border Validation: Ignore Safe Additions, Catch Missing Required Fields",
+      "start_sec": 103.852
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Version-Pinned Adapter Architecture",
+      "start_sec": 165.812
+    },
+    {
+      "act_num": 5,
+      "label": "Plug Every Vendor Through One Adapter",
+      "start_sec": 220.12
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "renamed",
+      "start": 0.35,
+      "end": 20.534,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "plug",
+      "start": 20.934,
+      "end": 42.762,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "border",
+      "start": 43.512,
+      "end": 66.72,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "one",
+      "start": 67.47,
+      "end": 82.014,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "swap",
+      "start": 82.414,
+      "end": 103.102,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "stripe",
+      "start": 103.852,
+      "end": 116.404,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "harmless",
+      "start": 116.804,
+      "end": 147.464,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "anonymized",
+      "start": 148.564,
+      "end": 165.412,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "deprecation",
+      "start": 165.812,
+      "end": 179.876,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "notice",
+      "start": 180.276,
+      "end": 188.244,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "pydantic",
+      "start": 188.994,
+      "end": 205.554,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "even",
+      "start": 206.304,
+      "end": 219.72,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "clean",
+      "start": 220.12,
+      "end": 229.576,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "retries",
+      "start": 229.976,
+      "end": 242.504,
+      "pause_after_ms": 750
+    }
+  ]
+}

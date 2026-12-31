@@ -1,0 +1,241 @@
+{
+  "series_id": "s09",
+  "ep_num": "09",
+  "slug": "hr_headcount_app_gdpr_and_rls_audit",
+  "title": "Defending a Global Headcount & Comp App at HR Privacy & RLS Review",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 442.864,
+  "act_starts": [
+    0.35,
+    68.838,
+    135.098,
+    185.16,
+    249.064,
+    320.166,
+    351.172,
+    413.178
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Opens: The Global Salary & Headcount App Pitch",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Trap 1: Manual WHERE Filters & Superuser DB Connection",
+      "start_sec": 68.838
+    },
+    {
+      "act_num": 3,
+      "label": "Traps 2 & 3: Shared Redis Salary Caching & Raw JSON Payload Logs",
+      "start_sec": 135.098
+    },
+    {
+      "act_num": 4,
+      "label": "Trap 4: ON DELETE CASCADE vs. 7-Year Pay-Equity Retention",
+      "start_sec": 185.16
+    },
+    {
+      "act_num": 5,
+      "label": "Traps 5 & 6: German Works Council Rules & Consumer AI Memo Helper",
+      "start_sec": 249.064
+    },
+    {
+      "act_num": 6,
+      "label": "Pass One Verdict: Conditional Hold Across All Six Privacy Walls",
+      "start_sec": 320.166
+    },
+    {
+      "act_num": 7,
+      "label": "Pass Two Return: Six Privacy Proofs Green In CI",
+      "start_sec": 351.172
+    },
+    {
+      "act_num": 8,
+      "label": "Pass Two Approved: Diplomatic-Grade HR Privacy",
+      "start_sec": 413.178
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 22.022,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "spreadsheets",
+      "start": 22.772,
+      "end": 45.212,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "diplomatic",
+      "start": 45.612,
+      "end": 68.088,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "routes",
+      "start": 68.838,
+      "end": 91.566,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "superuser",
+      "start": 92.316,
+      "end": 112.404,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "exactly",
+      "start": 112.804,
+      "end": 121.06,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "transfers",
+      "start": 121.81,
+      "end": 134.698,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "redis",
+      "start": 135.098,
+      "end": 159.842,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "datadog",
+      "start": 160.592,
+      "end": 184.76,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "cascade",
+      "start": 185.16,
+      "end": 207.588,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "pseudonym",
+      "start": 208.688,
+      "end": 234.032,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "rolling",
+      "start": 234.432,
+      "end": 248.664,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "berlin",
+      "start": 249.064,
+      "end": 274.288,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "flags",
+      "start": 275.038,
+      "end": 304.942,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "idle",
+      "start": 305.342,
+      "end": 319.766,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "hold",
+      "start": 320.166,
+      "end": 341.142,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "grateful",
+      "start": 341.892,
+      "end": 350.772,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "verified",
+      "start": 351.172,
+      "end": 379.564,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "entity",
+      "start": 379.964,
+      "end": 399.212,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "textbook",
+      "start": 399.612,
+      "end": 412.428,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "pouch",
+      "start": 413.178,
+      "end": 427.698,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "episode",
+      "start": 428.098,
+      "end": 441.514,
+      "pause_after_ms": 750
+    }
+  ]
+}

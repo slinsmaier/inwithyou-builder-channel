@@ -1,0 +1,135 @@
+{
+  "series_id": "s06",
+  "ep_num": "08",
+  "slug": "feature_flags_and_gradual_rollouts",
+  "title": "Feature Flags & Gradual Rollouts Without Breaking Everyone",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 227.41,
+  "act_starts": [
+    0.35,
+    54.552,
+    105.19,
+    147.166,
+    200.604
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Big-Bang Monday Launch vs. The Two-Second Circuit Breaker",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Four-Stage Gradual Rollout Ladder (Dark -> Pilot -> 25% -> 100%)",
+      "start_sec": 54.552
+    },
+    {
+      "act_num": 3,
+      "label": "Keep Feature Flags Simple (Start With A Postgres Table, Not Expensive SaaS)",
+      "start_sec": 105.19
+    },
+    {
+      "act_num": 4,
+      "label": "The Hidden Trap: Flag Debt (Always Set A 30-Day Expiry Date)",
+      "start_sec": 147.166
+    },
+    {
+      "act_num": 5,
+      "label": "Deploy Boring, Release Boldly",
+      "start_sec": 200.604
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "big",
+      "start": 0.35,
+      "end": 24.494,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "breaker",
+      "start": 24.894,
+      "end": 53.802,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "dark",
+      "start": 54.552,
+      "end": 76.176,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "gauges",
+      "start": 76.576,
+      "end": 104.44,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "vendor",
+      "start": 105.19,
+      "end": 112.39,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "table",
+      "start": 112.79,
+      "end": 146.066,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "zombie",
+      "start": 147.166,
+      "end": 163.462,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "deleting",
+      "start": 163.862,
+      "end": 184.19,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "every",
+      "start": 184.94,
+      "end": 200.204,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "features",
+      "start": 200.604,
+      "end": 213.396,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "rollbacks",
+      "start": 213.796,
+      "end": 226.06,
+      "pause_after_ms": 750
+    }
+  ]
+}

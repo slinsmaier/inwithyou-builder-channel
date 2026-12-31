@@ -1,0 +1,151 @@
+{
+  "series_id": "s07",
+  "ep_num": "15",
+  "slug": "token_budgets_caching_and_loop_caps",
+  "title": "Token Budgets, Prompt Caching & Runaway Loop Caps",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 225.654,
+  "act_starts": [
+    0.35,
+    55.756,
+    111.164,
+    163.626,
+    204.776
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 47-Turn Weekend Retry Loop That Cost $4,800",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Prompt Caching: Put Static Docs First, Dynamic Text Last",
+      "start_sec": 55.756
+    },
+    {
+      "act_num": 3,
+      "label": "Hard Step Caps, Bounded Payloads & Dollar Circuit Breakers",
+      "start_sec": 111.164
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Cached & Circuit-Broken Runtime",
+      "start_sec": 163.626
+    },
+    {
+      "act_num": 5,
+      "label": "Cache Static Prefixes And Cap Every Step, Byte & Dollar",
+      "start_sec": 204.776
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "forty",
+      "start": 0.35,
+      "end": 26.726,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "bounds",
+      "start": 27.126,
+      "end": 47.67,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 48.42,
+      "end": 55.356,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "major",
+      "start": 55.756,
+      "end": 77.632,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "bottom",
+      "start": 78.732,
+      "end": 97.908,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "always",
+      "start": 98.308,
+      "end": 110.764,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "steps",
+      "start": 111.164,
+      "end": 140.876,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "breaker",
+      "start": 141.626,
+      "end": 163.226,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "check",
+      "start": 163.626,
+      "end": 179.13,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "ceiling",
+      "start": 179.88,
+      "end": 192.168,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "output",
+      "start": 192.568,
+      "end": 204.376,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "static",
+      "start": 204.776,
+      "end": 213.176,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "golden",
+      "start": 213.576,
+      "end": 224.304,
+      "pause_after_ms": 750
+    }
+  ]
+}

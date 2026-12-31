@@ -1,0 +1,165 @@
+{
+  "series_id": "s10",
+  "ep_num": "14",
+  "slug": "build_vs_configure_saas_workflow_trap",
+  "title": "The SaaS Customization Trap: When Low-Code Workflows Turn Into Spaghetti",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 251.234,
+  "act_starts": [
+    0.35,
+    60.894,
+    108.99,
+    169.424,
+    206.214,
+    225.196
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "How 47 Helpful Zaps Became an Unstoppable Billing Fire",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Why Point-and-Click Tools Hide Engineering Debt",
+      "start_sec": 60.894
+    },
+    {
+      "act_num": 3,
+      "label": "The 4-Signal Graduation Line (Low-Code vs. Governed Code)",
+      "start_sec": 108.99
+    },
+    {
+      "act_num": 4,
+      "label": "How to Govern the Low-Code Automations You Keep",
+      "start_sec": 169.424
+    },
+    {
+      "act_num": 5,
+      "label": "Extension-Cord Chaos vs. Right Tool for the Complexity",
+      "start_sec": 206.214
+    },
+    {
+      "act_num": 6,
+      "label": "Keep Glue Simple; Put Core Logic in Versioned Code",
+      "start_sec": 225.196
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 13.142,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "revops",
+      "start": 13.892,
+      "end": 38.828,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "cords",
+      "start": 39.228,
+      "end": 60.144,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "blind",
+      "start": 60.894,
+      "end": 94.002,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "inside",
+      "start": 95.102,
+      "end": 108.59,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "awesome",
+      "start": 108.99,
+      "end": 123.246,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "four",
+      "start": 123.646,
+      "end": 151.138,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "look",
+      "start": 151.888,
+      "end": 169.024,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "hygiene",
+      "start": 169.424,
+      "end": 178.04,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "service",
+      "start": 178.44,
+      "end": 205.464,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "even",
+      "start": 206.214,
+      "end": 217.566,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "vault",
+      "start": 217.966,
+      "end": 224.446,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "graduate",
+      "start": 225.196,
+      "end": 234.604,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 235.004,
+      "end": 249.884,
+      "pause_after_ms": 750
+    }
+  ]
+}

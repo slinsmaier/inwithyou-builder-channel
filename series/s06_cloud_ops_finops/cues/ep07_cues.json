@@ -1,0 +1,143 @@
+{
+  "series_id": "s06",
+  "ep_num": "07",
+  "slug": "preview_deployments_for_stakeholders",
+  "title": "Preview Deployments: Testing Changes Safely With Stakeholders",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 238.694,
+  "act_starts": [
+    0.35,
+    58.42,
+    107.738,
+    166.466,
+    211.24
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Static Screenshots Always Miss Real Workflow Bugs",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "How Ephemeral PR Preview Links Transform Stakeholder UAT",
+      "start_sec": 58.42
+    },
+    {
+      "act_num": 3,
+      "label": "Three Non-Negotiable InfoSec Locks On Preview URLs",
+      "start_sec": 107.738
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Protected Preview Sign-Off",
+      "start_sec": 166.466
+    },
+    {
+      "act_num": 5,
+      "label": "Let Stakeholders Fly Before Merging",
+      "start_sec": 211.24
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "screenshots",
+      "start": 0.35,
+      "end": 19.886,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "minutes",
+      "start": 20.286,
+      "end": 35.334,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "cabin",
+      "start": 35.734,
+      "end": 57.67,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "automatically",
+      "start": 58.42,
+      "end": 81.532,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "click",
+      "start": 82.282,
+      "end": 107.338,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "public",
+      "start": 107.738,
+      "end": 127.418,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "lock",
+      "start": 127.818,
+      "end": 165.366,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "verify",
+      "start": 166.466,
+      "end": 183.53,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "migrations",
+      "start": 183.93,
+      "end": 197.178,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "drop",
+      "start": 197.928,
+      "end": 210.84,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "link",
+      "start": 211.24,
+      "end": 222.904,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "flags",
+      "start": 223.304,
+      "end": 237.344,
+      "pause_after_ms": 750
+    }
+  ]
+}

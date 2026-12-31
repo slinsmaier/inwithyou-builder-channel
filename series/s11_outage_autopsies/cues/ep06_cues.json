@@ -1,0 +1,179 @@
+{
+  "series_id": "s11",
+  "ep_num": "06",
+  "slug": "the_cascade_delete_that_erased_audit_history",
+  "title": "The ON DELETE CASCADE Click That Vaporized 5 Years of SOX Audit History",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 280.796,
+  "act_starts": [
+    0.35,
+    57.714,
+    108.018,
+    139.768,
+    194.858,
+    230.088,
+    251.062
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box Day 11: Big-4 Auditors Find 18,400 Missing Invoices",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: Demolition Charges Wired to One Office Light Switch",
+      "start_sec": 57.714
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: One Dangerous ORM Line + Broken Backup Retention",
+      "start_sec": 108.018
+    },
+    {
+      "act_num": 4,
+      "label": "The 4-Wall Vault Design That Makes Audit Erasure Impossible",
+      "start_sec": 139.768
+    },
+    {
+      "act_num": 5,
+      "label": "What About GDPR 'Right to Be Forgotten' Requests?",
+      "start_sec": 194.858
+    },
+    {
+      "act_num": 6,
+      "label": "Lazy Cascade Shortcut vs. Append-Only Vault Integrity",
+      "start_sec": 230.088
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Restrict Deletes, Soft-Archive Users, Drill Backups",
+      "start_sec": 251.062
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 13.43,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "black",
+      "start": 14.18,
+      "end": 41.636,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "zero",
+      "start": 42.036,
+      "end": 56.964,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "demolition",
+      "start": 57.714,
+      "end": 87.486,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "error",
+      "start": 88.586,
+      "end": 107.618,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "seven",
+      "start": 108.018,
+      "end": 126.69,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "finance",
+      "start": 127.09,
+      "end": 139.018,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "restrict",
+      "start": 139.768,
+      "end": 161.86,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "revoke",
+      "start": 162.61,
+      "end": 194.458,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "gdpr",
+      "start": 194.858,
+      "end": 207.674,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "anonymize",
+      "start": 208.074,
+      "end": 229.338,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "tell",
+      "start": 230.088,
+      "end": 240.552,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "offboarding",
+      "start": 240.952,
+      "end": 250.312,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "deactivate",
+      "start": 251.062,
+      "end": 263.014,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 263.414,
+      "end": 279.446,
+      "pause_after_ms": 750
+    }
+  ]
+}

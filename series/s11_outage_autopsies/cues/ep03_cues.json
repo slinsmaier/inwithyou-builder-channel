@@ -1,0 +1,179 @@
+{
+  "series_id": "s11",
+  "ep_num": "03",
+  "slug": "the_cdn_cache_header_that_leaked_ceo_pay",
+  "title": "The Single CDN Cache Header That Exposed Executive Salaries to Every Employee",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 289.244,
+  "act_starts": [
+    0.35,
+    59.682,
+    112.938,
+    153.592,
+    206.378,
+    239.616,
+    259.39
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box 08:02 AM: An Intern Opens Benefits and Sees the CFO's Pay",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: Taping a VIP's Chart to the Lobby Photocopier",
+      "start_sec": 59.682
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: One Copy-Pasted Performance Snippet",
+      "start_sec": 112.938
+    },
+    {
+      "act_num": 4,
+      "label": "The Hard Architectural Wall Between Public Assets and Private Data",
+      "start_sec": 153.592
+    },
+    {
+      "act_num": 5,
+      "label": "The Two-User Staging Drill That Catches Edge Bleed Instantly",
+      "start_sec": 206.378
+    },
+    {
+      "act_num": 6,
+      "label": "Blanket Public Caching vs. Strict Private No-Store",
+      "start_sec": 239.616
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Lock Every Authenticated Route to No-Store",
+      "start_sec": 259.39
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 16.43,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "enrollment",
+      "start": 17.18,
+      "end": 43.052,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "five",
+      "start": 43.452,
+      "end": 58.932,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "photocopier",
+      "start": 59.682,
+      "end": 88.902,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "url",
+      "start": 90.002,
+      "end": 112.538,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "faster",
+      "start": 112.938,
+      "end": 132.666,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "localhost",
+      "start": 133.066,
+      "end": 152.842,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "assets",
+      "start": 153.592,
+      "end": 184.684,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "redis",
+      "start": 185.434,
+      "end": 205.978,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "checks",
+      "start": 206.378,
+      "end": 227.45,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "shared",
+      "start": 227.85,
+      "end": 238.866,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "speed",
+      "start": 239.616,
+      "end": 248.928,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "brochures",
+      "start": 249.328,
+      "end": 258.64,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "bypass",
+      "start": 259.39,
+      "end": 269.974,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 270.374,
+      "end": 287.894,
+      "pause_after_ms": 750
+    }
+  ]
+}

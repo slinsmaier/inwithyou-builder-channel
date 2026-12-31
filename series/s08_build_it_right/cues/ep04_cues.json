@@ -1,0 +1,317 @@
+{
+  "series_id": "s08",
+  "ep_num": "04",
+  "slug": "sales_pricing_deal_desk_calculator",
+  "title": "Blueprint 04: Enterprise Sales Pricing & Deal-Desk Calculator",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 618.542,
+  "act_starts": [
+    0.35,
+    82.934,
+    140.922,
+    217.858,
+    282.374,
+    327.276,
+    385.97,
+    447.558,
+    507.438,
+    551.644
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Stopping $380K/Year In Excel Pricing Leakage",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: The One-Page SPEC.md & Hard Out-of-Scope Fence",
+      "start_sec": 82.934
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Five Normalized Postgres Tables With Point-In-Time Price Snapshots",
+      "start_sec": 140.922
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: Server-Enforced Margin Math & Multi-Tier Approval Matrix",
+      "start_sec": 217.858
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Smart Catalog Caching With Live DB Verification At Lock",
+      "start_sec": 282.374
+    },
+    {
+      "act_num": 6,
+      "label": "Layer 5: Quarter-End Scale Rails (PgBouncer, Composite Indexes & Zero N+1)",
+      "start_sec": 327.276
+    },
+    {
+      "act_num": 7,
+      "label": "Layer 6: Async 202 PDF Proposal Print Room & Private S3 Links",
+      "start_sec": 385.97
+    },
+    {
+      "act_num": 8,
+      "label": "Layer 7: Transactional Outbox Write-Back To Salesforce CRM",
+      "start_sec": 447.558
+    },
+    {
+      "act_num": 9,
+      "label": "Layer 8: Automated Margin, Security & 250-Rep Load Proof",
+      "start_sec": 507.438
+    },
+    {
+      "act_num": 10,
+      "label": "The 4-Slice Build Plan & Exact Day-0 Build Prompt",
+      "start_sec": 551.644
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 12.206,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "excel",
+      "start": 12.956,
+      "end": 32.324,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "leakage",
+      "start": 32.724,
+      "end": 50.388,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "ledger",
+      "start": 50.788,
+      "end": 70.576,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "layers",
+      "start": 71.326,
+      "end": 82.534,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "scope",
+      "start": 82.934,
+      "end": 108.014,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "docusign",
+      "start": 108.764,
+      "end": 127.028,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "cutting",
+      "start": 127.428,
+      "end": 140.172,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "layer",
+      "start": 140.922,
+      "end": 156.786,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "immutable",
+      "start": 157.186,
+      "end": 197.926,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "outbox",
+      "start": 199.026,
+      "end": 217.458,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "tampering",
+      "start": 217.858,
+      "end": 232.81,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "matrix",
+      "start": 233.56,
+      "end": 261.952,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "distinct",
+      "start": 262.352,
+      "end": 281.624,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "caching",
+      "start": 282.374,
+      "end": 299.318,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "three",
+      "start": 299.718,
+      "end": 326.526,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "friday",
+      "start": 327.276,
+      "end": 339.396,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "rail",
+      "start": 339.796,
+      "end": 368.188,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "stateless",
+      "start": 368.938,
+      "end": 385.57,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "print",
+      "start": 385.97,
+      "end": 402.818,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "worker",
+      "start": 403.568,
+      "end": 431.624,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "version",
+      "start": 432.024,
+      "end": 446.808,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "salesforce",
+      "start": 447.558,
+      "end": 463.542,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "upsert",
+      "start": 463.942,
+      "end": 506.338,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "prove",
+      "start": 507.438,
+      "end": 515.79,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 9,
+      "speaker": "Clara",
+      "trigger_word": "four",
+      "start": 516.19,
+      "end": 550.894,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 10,
+      "speaker": "Sam",
+      "trigger_word": "slices",
+      "start": 551.644,
+      "end": 558.124,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 10,
+      "speaker": "Clara",
+      "trigger_word": "slice",
+      "start": 558.524,
+      "end": 578.468,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 10,
+      "speaker": "Sam",
+      "trigger_word": "pilot",
+      "start": 579.218,
+      "end": 596.786,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 10,
+      "speaker": "Clara",
+      "trigger_word": "guide",
+      "start": 597.186,
+      "end": 616.842,
+      "pause_after_ms": 1100
+    }
+  ]
+}

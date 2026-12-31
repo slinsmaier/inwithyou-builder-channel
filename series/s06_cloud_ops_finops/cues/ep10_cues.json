@@ -1,0 +1,143 @@
+{
+  "series_id": "s06",
+  "ep_num": "10",
+  "slug": "uptime_monitoring_health_and_alert_fatigue",
+  "title": "Uptime Monitoring, Health Checks & Alert Fatigue",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 239.116,
+  "act_starts": [
+    0.35,
+    43.5,
+    105.634,
+    153.97,
+    213.318
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Muted #alerts Channels & Learning About Outages From Angry DMs",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Four Golden Signals: Measure Real User Pain, Not Random Noise",
+      "start_sec": 43.5
+    },
+    {
+      "act_num": 3,
+      "label": "Liveness (/healthz) vs. Readiness (/readyz) & External Synthetic Probes",
+      "start_sec": 105.634
+    },
+    {
+      "act_num": 4,
+      "label": "The Golden Anti-Fatigue Law: Every Alert Must Link To A Runbook",
+      "start_sec": 153.97
+    },
+    {
+      "act_num": 5,
+      "label": "Build A Quiet Cockpit That Catches Real Fires Fast",
+      "start_sec": 213.318
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "extremes",
+      "start": 0.35,
+      "end": 22.91,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "cockpit",
+      "start": 23.31,
+      "end": 42.75,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "golden",
+      "start": 43.5,
+      "end": 80.46,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "symptoms",
+      "start": 81.21,
+      "end": 105.234,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "earlier",
+      "start": 105.634,
+      "end": 116.386,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "storm",
+      "start": 116.786,
+      "end": 152.87,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "runbook",
+      "start": 153.97,
+      "end": 171.106,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "alerts",
+      "start": 171.506,
+      "end": 185.786,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "split",
+      "start": 186.536,
+      "end": 200.552,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "quick",
+      "start": 200.952,
+      "end": 212.568,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 213.318,
+      "end": 221.91,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "trace",
+      "start": 222.31,
+      "end": 237.766,
+      "pause_after_ms": 750
+    }
+  ]
+}

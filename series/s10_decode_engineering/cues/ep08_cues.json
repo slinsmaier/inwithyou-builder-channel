@@ -1,0 +1,181 @@
+{
+  "series_id": "s10",
+  "ep_num": "08",
+  "slug": "vendor_tech_diligence_for_non_engineers",
+  "title": "Running Vendor & SaaS Tech Diligence Without Being an Engineer",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 294.406,
+  "act_starts": [
+    0.35,
+    62.166,
+    124.846,
+    173.436,
+    242.738,
+    267.72
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $120K Demo That Hid Four Expensive Technical Traps",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Checks 1, 2 & 3: Security Trust, The SSO Tax & AI ZDR",
+      "start_sec": 62.166
+    },
+    {
+      "act_num": 3,
+      "label": "Checks 4 & 5: Real API / Webhook Plumbing & Tenant Isolation",
+      "start_sec": 124.846
+    },
+    {
+      "act_num": 4,
+      "label": "Checks 6 & 7: Honest Status History & Exit Door Rights",
+      "start_sec": 173.436
+    },
+    {
+      "act_num": 5,
+      "label": "AI Default Trap vs. 20-Minute Technical Home Inspection",
+      "start_sec": 242.738
+    },
+    {
+      "act_num": 6,
+      "label": "Inspect The Plumbing Before Signing Any 3-Year Lease",
+      "start_sec": 267.72
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 18.23,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "signed",
+      "start": 18.98,
+      "end": 42.188,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "inspection",
+      "start": 42.588,
+      "end": 61.416,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "type",
+      "start": 62.166,
+      "end": 89.73,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "check",
+      "start": 90.83,
+      "end": 109.358,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "progress",
+      "start": 109.758,
+      "end": 124.446,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "single",
+      "start": 124.846,
+      "end": 134.278,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "webhooks",
+      "start": 134.678,
+      "end": 161.102,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "pilot",
+      "start": 161.852,
+      "end": 173.036,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "status",
+      "start": 173.436,
+      "end": 209.316,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "notice",
+      "start": 210.066,
+      "end": 226.602,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "think",
+      "start": 227.002,
+      "end": 242.338,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "filled",
+      "start": 242.738,
+      "end": 257.93,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "code",
+      "start": 258.68,
+      "end": 267.32,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "check",
+      "start": 267.72,
+      "end": 279.648,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "strangler",
+      "start": 280.048,
+      "end": 293.056,
+      "pause_after_ms": 750
+    }
+  ]
+}

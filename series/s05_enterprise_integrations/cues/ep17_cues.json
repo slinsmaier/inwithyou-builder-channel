@@ -1,0 +1,151 @@
+{
+  "series_id": "s05",
+  "ep_num": "17",
+  "slug": "testing_integrations_without_touching_prod",
+  "title": "Testing External Integrations Safely Without Touching Prod",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 248.54,
+  "act_starts": [
+    0.35,
+    45.372,
+    96.874,
+    163.226,
+    223.558
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Lunchtime Test That Emailed 'TEST IGNORE' To 320 Real Clients",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Recorded JSON Fixtures In CI (Testing Chaos In 2 Seconds)",
+      "start_sec": 45.372
+    },
+    {
+      "act_num": 3,
+      "label": "Layers 2 & 3: Dedicated Sandboxes & Hard Anti-Prod Startup Locks",
+      "start_sec": 96.874
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Three-Layer Safe Testing",
+      "start_sec": 163.226
+    },
+    {
+      "act_num": 5,
+      "label": "Practice Emergencies In The Simulator First",
+      "start_sec": 223.558
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "lunch",
+      "start": 0.35,
+      "end": 24.878,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "simulator",
+      "start": 25.278,
+      "end": 44.622,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "fixtures",
+      "start": 45.372,
+      "end": 68.244,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "five",
+      "start": 68.994,
+      "end": 96.474,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "fixtures",
+      "start": 96.874,
+      "end": 111.37,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "interlocks",
+      "start": 111.77,
+      "end": 144.878,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "cli",
+      "start": 145.978,
+      "end": 162.826,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "synthetic",
+      "start": 163.226,
+      "end": 177.41,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "offline",
+      "start": 177.81,
+      "end": 191.13,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "fear",
+      "start": 191.88,
+      "end": 208.176,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "verify",
+      "start": 208.576,
+      "end": 222.808,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "crash",
+      "start": 223.558,
+      "end": 234.502,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "ready",
+      "start": 234.902,
+      "end": 247.19,
+      "pause_after_ms": 750
+    }
+  ]
+}

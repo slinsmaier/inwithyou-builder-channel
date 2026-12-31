@@ -1,0 +1,195 @@
+{
+  "series_id": "s08",
+  "ep_num": "14",
+  "slug": "procurement_rfp_bid_comparer",
+  "title": "Blueprint 14: Procurement RFP Bid Comparer & Multi-Vendor Scorecard",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 327.34,
+  "act_starts": [
+    0.35,
+    69.582,
+    125.132,
+    188.612,
+    246.202,
+    273.704,
+    300.846
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Five 60-Page Vendor Bids & One Sneaky Unit Trap",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Sealed Per-Vendor Isolation & Zero Cross-Bid Leaks",
+      "start_sec": 69.582
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Structured Extraction + Deterministic 3-Year TCO Audit",
+      "start_sec": 125.132
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: SQL Weighted Scorecards & Blind Red-Flag Risk Checks",
+      "start_sec": 188.612
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Committee Audit Trail & Human Final Award Gate",
+      "start_sec": 246.202
+    },
+    {
+      "act_num": 6,
+      "label": "AI Default Trap vs. Verified Procurement TCO Engine",
+      "start_sec": 273.704
+    },
+    {
+      "act_num": 7,
+      "label": "Final Sign-Off: Sealed Vaults, Verified TCO, Human Award",
+      "start_sec": 300.846
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 18.47,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "escalator",
+      "start": 19.22,
+      "end": 45.476,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "scale",
+      "start": 45.876,
+      "end": 68.832,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "competing",
+      "start": 69.582,
+      "end": 91.35,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "native",
+      "start": 91.75,
+      "end": 109.27,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "currency",
+      "start": 110.02,
+      "end": 124.732,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "enterprise",
+      "start": 125.132,
+      "end": 172.376,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "vendor",
+      "start": 173.476,
+      "end": 188.212,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "weights",
+      "start": 188.612,
+      "end": 208.988,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "blind",
+      "start": 209.388,
+      "end": 228.852,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "explicit",
+      "start": 229.602,
+      "end": 245.802,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "single",
+      "start": 246.202,
+      "end": 263.626,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "catching",
+      "start": 264.376,
+      "end": 273.304,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "three",
+      "start": 273.704,
+      "end": 291.104,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "verified",
+      "start": 291.504,
+      "end": 300.096,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "apples",
+      "start": 300.846,
+      "end": 314.382,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "renewal",
+      "start": 314.782,
+      "end": 325.99,
+      "pause_after_ms": 750
+    }
+  ]
+}

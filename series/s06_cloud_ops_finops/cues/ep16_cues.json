@@ -1,0 +1,151 @@
+{
+  "series_id": "s06",
+  "ep_num": "16",
+  "slug": "vendor_lock_in_vs_speed",
+  "title": "Vendor Lock-In vs. Speed: Pragmatic Cloud Decisions",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 242.156,
+  "act_starts": [
+    0.35,
+    42.588,
+    95.458,
+    155.81,
+    214.078
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Two Opposite Traps: Four-Month Multi-Cloud Overkill vs. Hotel California Data",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Three Universal Portability Anchors (Docker, Postgres & S3)",
+      "start_sec": 42.588
+    },
+    {
+      "act_num": 3,
+      "label": "Where Managed Cloud 'Lock-In' Is Actually A Smart Speed Trade",
+      "start_sec": 95.458
+    },
+    {
+      "act_num": 4,
+      "label": "The Data Exit Test Every Procurement Review Should Demand",
+      "start_sec": 155.81
+    },
+    {
+      "act_num": 5,
+      "label": "Anchor On Standards, Fly Fast On Managed Rails",
+      "start_sec": 214.078
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "meeting",
+      "start": 0.35,
+      "end": 27.638,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "anchors",
+      "start": 28.038,
+      "end": 41.838,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "standard",
+      "start": 42.588,
+      "end": 68.34,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "modern",
+      "start": 69.09,
+      "end": 95.058,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "natively",
+      "start": 95.458,
+      "end": 108.346,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "embrace",
+      "start": 108.746,
+      "end": 136.502,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "notice",
+      "start": 137.602,
+      "end": 155.41,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "export",
+      "start": 155.81,
+      "end": 175.37,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "freedom",
+      "start": 175.77,
+      "end": 185.778,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "schema",
+      "start": 186.528,
+      "end": 201.024,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "restore",
+      "start": 201.774,
+      "end": 213.678,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "multi",
+      "start": 214.078,
+      "end": 225.502,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "postmortems",
+      "start": 225.902,
+      "end": 240.806,
+      "pause_after_ms": 750
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "series_id": "s10",
+  "ep_num": "05",
+  "slug": "handing_off_an_ai_prototype_cleanly",
+  "title": "Handing Off an AI Prototype to Engineering Without Friction",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 377.224,
+  "act_starts": [
+    0.35,
+    78.91,
+    128.924,
+    195.78,
+    241.234,
+    281.168,
+    316.71,
+    344.308
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Four Words That Trigger An Instant Engineering Turf War",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Why '90% Done' Prototype Code Usually Costs MORE To Patch Than Rebuild",
+      "start_sec": 78.91
+    },
+    {
+      "act_num": 3,
+      "label": "The 5-File Handoff Kit That Makes Engineers Celebrate Your Prototype",
+      "start_sec": 128.924
+    },
+    {
+      "act_num": 4,
+      "label": "The Opening Sentence That Transforms The Kickoff Meeting",
+      "start_sec": 195.78
+    },
+    {
+      "act_num": 5,
+      "label": "When Prototype Code CAN Be Kept (The Three Strict Conditions)",
+      "start_sec": 241.234
+    },
+    {
+      "act_num": 6,
+      "label": "The 20-Minute Joint Handoff Walkthrough Agenda",
+      "start_sec": 281.168
+    },
+    {
+      "act_num": 7,
+      "label": "Stay Engaged As Product Owner Through Slice One Testing",
+      "start_sec": 316.71
+    },
+    {
+      "act_num": 8,
+      "label": "Hand Over Scale Models, Ship Real Skyscrapers Faster",
+      "start_sec": 344.308
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 16.382,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "friday",
+      "start": 17.132,
+      "end": 37.196,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "instantly",
+      "start": 37.596,
+      "end": 51.588,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "model",
+      "start": 51.988,
+      "end": 78.16,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "inside",
+      "start": 78.91,
+      "end": 90.19,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "mismatch",
+      "start": 90.59,
+      "end": 128.174,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "script",
+      "start": 128.924,
+      "end": 138.236,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "artifact",
+      "start": 138.636,
+      "end": 173.736,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "matrix",
+      "start": 174.836,
+      "end": 195.38,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "opener",
+      "start": 195.78,
+      "end": 223.26,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "ambiguity",
+      "start": 223.66,
+      "end": 240.484,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "business",
+      "start": 241.234,
+      "end": 254.17,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "template",
+      "start": 254.57,
+      "end": 280.418,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "twenty",
+      "start": 281.168,
+      "end": 300.656,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "slice",
+      "start": 301.406,
+      "end": 316.31,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "vanish",
+      "start": 316.71,
+      "end": 334.446,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "partner",
+      "start": 334.846,
+      "end": 343.558,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "done'",
+      "start": 344.308,
+      "end": 358.42,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "guide",
+      "start": 358.82,
+      "end": 375.524,
+      "pause_after_ms": 1100
+    }
+  ]
+}

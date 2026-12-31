@@ -1,0 +1,143 @@
+{
+  "series_id": "s06",
+  "ep_num": "13",
+  "slug": "cloud_billing_anatomy",
+  "title": "Cloud Billing Anatomy: Compute, Storage, Egress & Database",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 236.02,
+  "act_starts": [
+    0.35,
+    45.132,
+    88.642,
+    164.464,
+    211.926
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $1,950 Cloud Bill On A Tiny $120 Internal Document App",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Buckets 1, 2 & 3: Predictable Compute, Managed DB & Log Creep",
+      "start_sec": 45.132
+    },
+    {
+      "act_num": 3,
+      "label": "Three Simple Architectural Rules That Slash Hidden Cloud Taxes",
+      "start_sec": 88.642
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. FinOps-Clean Cloud Blueprint",
+      "start_sec": 164.464
+    },
+    {
+      "act_num": 5,
+      "label": "Master All Four Buckets Before You Scale",
+      "start_sec": 211.926
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "shock",
+      "start": 0.35,
+      "end": 21.11,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "buckets",
+      "start": 21.51,
+      "end": 44.382,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "predictable",
+      "start": 45.132,
+      "end": 69.756,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "egress",
+      "start": 70.506,
+      "end": 88.242,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "region",
+      "start": 88.642,
+      "end": 126.022,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "tags",
+      "start": 127.122,
+      "end": 143.61,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "debug",
+      "start": 144.01,
+      "end": 163.714,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "friday",
+      "start": 164.464,
+      "end": 178.024,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "finance",
+      "start": 178.424,
+      "end": 191.48,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "orphan",
+      "start": 192.23,
+      "end": 211.526,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 211.926,
+      "end": 220.83,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "caps",
+      "start": 221.23,
+      "end": 234.67,
+      "pause_after_ms": 750
+    }
+  ]
+}

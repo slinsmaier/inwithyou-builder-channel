@@ -1,0 +1,159 @@
+{
+  "series_id": "s06",
+  "ep_num": "04",
+  "slug": "cicd_automated_gatekeepers",
+  "title": "CI/CD Pipelines: Automated Gatekeepers Before Deploy",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 250.886,
+  "act_starts": [
+    0.35,
+    41.808,
+    86.686,
+    161.06,
+    224.704
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Innocent Friday Typo That Locked Out 1,200 Staff All Weekend",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "CI vs. CD In 30 Seconds Flat",
+      "start_sec": 41.808
+    },
+    {
+      "act_num": 3,
+      "label": "The Five Automated CI Gates Every Corporate App Needs",
+      "start_sec": 86.686
+    },
+    {
+      "act_num": 4,
+      "label": "Keep CI Under Three Minutes (Why Slow Pipelines Get Bypassed)",
+      "start_sec": 161.06
+    },
+    {
+      "act_num": 5,
+      "label": "Never Deploy Manually From A Laptop Again",
+      "start_sec": 224.704
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "typo",
+      "start": 0.35,
+      "end": 20.246,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "commercial",
+      "start": 20.646,
+      "end": 41.058,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "engineers",
+      "start": 41.808,
+      "end": 51.936,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "robot",
+      "start": 52.336,
+      "end": 85.936,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "five",
+      "start": 86.686,
+      "end": 93.142,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "gate",
+      "start": 93.542,
+      "end": 130.874,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "deployment",
+      "start": 131.974,
+      "end": 150.574,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "automated",
+      "start": 150.974,
+      "end": 160.31,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "bypass",
+      "start": 161.06,
+      "end": 181.436,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "evidence",
+      "start": 181.836,
+      "end": 192.324,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "day",
+      "start": 193.074,
+      "end": 210.618,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "wire",
+      "start": 211.368,
+      "end": 224.304,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "deploying",
+      "start": 224.704,
+      "end": 235.912,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "gates",
+      "start": 236.312,
+      "end": 249.536,
+      "pause_after_ms": 750
+    }
+  ]
+}

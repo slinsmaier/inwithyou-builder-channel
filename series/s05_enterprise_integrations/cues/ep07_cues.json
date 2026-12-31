@@ -1,0 +1,167 @@
+{
+  "series_id": "s05",
+  "ep_num": "07",
+  "slug": "webhook_signatures_and_replay_guards",
+  "title": "Inbound Webhooks: HMAC Signatures, Timestamps & Replay Guards",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 250.054,
+  "act_starts": [
+    0.35,
+    57.498,
+    112.078,
+    181.844,
+    227.112
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Fake $50,000 Payment Posted To An Open Webhook URL",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Lock 1: Verify The Raw-Body HMAC Cryptographic Seal",
+      "start_sec": 57.498
+    },
+    {
+      "act_num": 3,
+      "label": "Locks 2 & 3: Five-Minute Freshness Window & Event ID Dedup",
+      "start_sec": 112.078
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Hardened Webhook Handler",
+      "start_sec": 181.844
+    },
+    {
+      "act_num": 5,
+      "label": "Never Act On An Unsealed Letter",
+      "start_sec": 227.112
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "public",
+      "start": 0.35,
+      "end": 15.662,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "fake",
+      "start": 16.062,
+      "end": 36.342,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "wax",
+      "start": 37.092,
+      "end": 56.748,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "secret",
+      "start": 57.498,
+      "end": 75.45,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "watch",
+      "start": 76.2,
+      "end": 91.32,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "constant",
+      "start": 91.72,
+      "end": 111.328,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "replay",
+      "start": 112.078,
+      "end": 119.254,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "minutes",
+      "start": 119.654,
+      "end": 146.114,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "unique",
+      "start": 147.214,
+      "end": 166.246,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "rotating",
+      "start": 166.646,
+      "end": 181.094,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "queue",
+      "start": 181.844,
+      "end": 196.076,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "tests",
+      "start": 196.826,
+      "end": 210.818,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "separate",
+      "start": 211.218,
+      "end": 226.362,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "three",
+      "start": 227.112,
+      "end": 236.712,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "outbound",
+      "start": 237.112,
+      "end": 248.704,
+      "pause_after_ms": 750
+    }
+  ]
+}

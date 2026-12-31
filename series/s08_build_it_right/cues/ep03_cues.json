@@ -1,0 +1,413 @@
+{
+  "series_id": "s08",
+  "ep_num": "03",
+  "slug": "vendor_onboarding_portal",
+  "title": "Blueprint 03: External Supplier & Vendor Onboarding Portal",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 807.508,
+  "act_starts": [
+    0.35,
+    89.75,
+    152.49,
+    240.496,
+    346.81,
+    423.714,
+    507.998,
+    584.602,
+    666.56,
+    738.69
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Replacing 600 Risky Supplier Email Threads",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: The One-Page SPEC.md & Hard Out-of-Scope Fence",
+      "start_sec": 89.75
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Six Normalized Postgres Tables With Audit Retention",
+      "start_sec": 152.49
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: Postgres FORCE RLS & PgBouncer Transaction Isolation",
+      "start_sec": 240.496
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Dual Auth Boundaries (External Invite MFA vs. Corporate SSO)",
+      "start_sec": 346.81
+    },
+    {
+      "act_num": 6,
+      "label": "Layer 5: Private S3 Document Vault, Malware Scanning & Presigned URLs",
+      "start_sec": 423.714
+    },
+    {
+      "act_num": 7,
+      "label": "Layer 6: Async OFAC Sanctions & Tax ID Verification Webhooks",
+      "start_sec": 507.998
+    },
+    {
+      "act_num": 8,
+      "label": "Layer 7: Dual-Control Bank Verification & Anti-BEC Guard",
+      "start_sec": 584.602
+    },
+    {
+      "act_num": 9,
+      "label": "Layer 8: Automated Two-Vendor Zero-Leak CI Security Suite",
+      "start_sec": 666.56
+    },
+    {
+      "act_num": 10,
+      "label": "The 4-Slice Build Plan & Exact Day-0 Build Prompt",
+      "start_sec": 738.69
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 17.558,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "email",
+      "start": 18.308,
+      "end": 36.332,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "fraudster",
+      "start": 36.732,
+      "end": 50.868,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "embassy",
+      "start": 51.268,
+      "end": 75.664,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "tier",
+      "start": 76.414,
+      "end": 89.35,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "invite",
+      "start": 89.75,
+      "end": 114.806,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "signup",
+      "start": 115.556,
+      "end": 136.22,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "invoice",
+      "start": 136.62,
+      "end": 151.74,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "table",
+      "start": 152.49,
+      "end": 169.29,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "six",
+      "start": 169.69,
+      "end": 194.122,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "documents",
+      "start": 194.872,
+      "end": 216.04,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "restrict",
+      "start": 216.44,
+      "end": 239.396,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "tenant",
+      "start": 240.496,
+      "end": 258.232,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "force",
+      "start": 258.632,
+      "end": 279.656,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "three",
+      "start": 280.406,
+      "end": 298.862,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "local",
+      "start": 299.262,
+      "end": 321.654,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "internal",
+      "start": 322.404,
+      "end": 329.268,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "internal",
+      "start": 329.668,
+      "end": 346.06,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "password",
+      "start": 346.81,
+      "end": 364.594,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "doors",
+      "start": 364.994,
+      "end": 388.334,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "cookies",
+      "start": 389.084,
+      "end": 406.652,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "rate",
+      "start": 407.052,
+      "end": 422.964,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "uploads",
+      "start": 423.714,
+      "end": 442.866,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "bucket",
+      "start": 443.266,
+      "end": 465.442,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "antivirus",
+      "start": 466.192,
+      "end": 485.968,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "sixty",
+      "start": 486.368,
+      "end": 507.248,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "sanctions",
+      "start": 507.998,
+      "end": 524.702,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "never",
+      "start": 525.102,
+      "end": 543.606,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "signature",
+      "start": 544.356,
+      "end": 562.068,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "replay",
+      "start": 562.468,
+      "end": 583.852,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "wire",
+      "start": 584.602,
+      "end": 603.418,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "checker",
+      "start": 604.168,
+      "end": 623.464,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "callback",
+      "start": 623.864,
+      "end": 649.172,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "sox",
+      "start": 649.922,
+      "end": 665.81,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "proving",
+      "start": 666.56,
+      "end": 679.4,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 9,
+      "speaker": "Clara",
+      "trigger_word": "cedar",
+      "start": 679.8,
+      "end": 694.872,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 695.622,
+      "end": 722.238,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 9,
+      "speaker": "Clara",
+      "trigger_word": "green",
+      "start": 722.638,
+      "end": 737.59,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 10,
+      "speaker": "Sam",
+      "trigger_word": "slices",
+      "start": 738.69,
+      "end": 745.338,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 10,
+      "speaker": "Clara",
+      "trigger_word": "foundation",
+      "start": 745.738,
+      "end": 767.314,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 10,
+      "speaker": "Sam",
+      "trigger_word": "webhooks",
+      "start": 768.064,
+      "end": 784.96,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 10,
+      "speaker": "Clara",
+      "trigger_word": "prompt",
+      "start": 785.36,
+      "end": 805.808,
+      "pause_after_ms": 1100
+    }
+  ]
+}

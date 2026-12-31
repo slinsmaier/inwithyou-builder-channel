@@ -1,0 +1,167 @@
+{
+  "series_id": "s07",
+  "ep_num": "08",
+  "slug": "voice_ai_three_architectures",
+  "title": "Voice AI Systems: Direct WebRTC, Live Teams & Pipeline TTS",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 235.674,
+  "act_starts": [
+    0.35,
+    61.132,
+    139.322,
+    192.118,
+    212.444
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Scraped Browser Key & The Double-Booked Field Ticket",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Tier 3: Direct WebRTC & Server-Minted Ephemeral Tokens",
+      "start_sec": 61.132
+    },
+    {
+      "act_num": 3,
+      "label": "Three Hard-Won Tool Rules For Live Voice Models",
+      "start_sec": 139.322
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Production Voice Architecture",
+      "start_sec": 192.118
+    },
+    {
+      "act_num": 5,
+      "label": "Ephemeral Auth, Silent Sync, Coarse Deduped Tools",
+      "start_sec": 212.444
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "scraped",
+      "start": 0.35,
+      "end": 21.782,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "tiers",
+      "start": 22.182,
+      "end": 36.246,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "async",
+      "start": 36.996,
+      "end": 60.732,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "ephemeral",
+      "start": 61.132,
+      "end": 91.648,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "clicks",
+      "start": 92.748,
+      "end": 102.588,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "snapshots",
+      "start": 102.988,
+      "end": 120.676,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "minutes",
+      "start": 121.426,
+      "end": 138.922,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "duplicate",
+      "start": 139.322,
+      "end": 145.538,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "coarse",
+      "start": 145.938,
+      "end": 167.01,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "verified",
+      "start": 167.76,
+      "end": 178.104,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "diagram",
+      "start": 178.854,
+      "end": 191.718,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "packet",
+      "start": 192.118,
+      "end": 203.038,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "audio",
+      "start": 203.438,
+      "end": 211.694,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "tokens",
+      "start": 212.444,
+      "end": 221.54,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "episode",
+      "start": 221.94,
+      "end": 234.324,
+      "pause_after_ms": 750
+    }
+  ]
+}

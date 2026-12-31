@@ -1,0 +1,151 @@
+{
+  "series_id": "s07",
+  "ep_num": "22",
+  "slug": "enterprise_ai_launch_gate_capstone",
+  "title": "The Enterprise AI Launch Gate Capstone",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 247.796,
+  "act_starts": [
+    0.35,
+    48.306,
+    101.216,
+    152.408,
+    217.918
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Twenty-Two Episodes Complete: Walking The Full Analyst Floor",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Walls 1 & 2: Narrow Core, Typed Refusals & Post-Verification",
+      "start_sec": 48.306
+    },
+    {
+      "act_num": 3,
+      "label": "Walls 3 & 4: Scoped Governance, Ephemeral Auth, Cost & ZDR Privacy",
+      "start_sec": 101.216
+    },
+    {
+      "act_num": 4,
+      "label": "Wall 5: Versioned Releases, Scrubbed Traces, 5 Proofs & Real ROI",
+      "start_sec": 152.408
+    },
+    {
+      "act_num": 5,
+      "label": "Drop In The Series 07 AGENTS.md Pack And Build Fearlessly",
+      "start_sec": 217.918
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "twenty",
+      "start": 0.35,
+      "end": 22.142,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "calm",
+      "start": 22.892,
+      "end": 39.236,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "five",
+      "start": 39.636,
+      "end": 47.556,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "narrowest",
+      "start": 48.306,
+      "end": 66.834,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "columns",
+      "start": 67.234,
+      "end": 89.29,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "passing",
+      "start": 90.04,
+      "end": 100.816,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "governed",
+      "start": 101.216,
+      "end": 127.364,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "ceilings",
+      "start": 128.464,
+      "end": 152.008,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "offline",
+      "start": 152.408,
+      "end": 175.856,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "scorecard",
+      "start": 176.606,
+      "end": 188.15,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "pilot",
+      "start": 188.55,
+      "end": 217.518,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "community",
+      "start": 217.918,
+      "end": 230.566,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "series",
+      "start": 230.966,
+      "end": 246.446,
+      "pause_after_ms": 750
+    }
+  ]
+}

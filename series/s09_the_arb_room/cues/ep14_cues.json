@@ -1,0 +1,205 @@
+{
+  "series_id": "s09",
+  "ep_num": "14",
+  "slug": "the_final_arb_gauntlet_capstone",
+  "title": "The Final ARB Gauntlet: Surviving All 6 Reviewers In One Room (Capstone)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 371.042,
+  "act_starts": [
+    0.35,
+    65.286,
+    137.676,
+    209.034,
+    290.99,
+    342.1
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Season Finale: Six Review Chairs, One Unified Go/No-Go Poll",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Desk 1 (CISO) & Desk 2 (Data / ERP): Identity, RLS, ACID & Outbox",
+      "start_sec": 65.286
+    },
+    {
+      "act_num": 3,
+      "label": "Desk 3 (Privacy / Legal) & Desk 4 (FinOps): ZDR, Retention & Hard Caps",
+      "start_sec": 137.676
+    },
+    {
+      "act_num": 4,
+      "label": "Desk 5 (AI Governance) & Desk 6 (VP Eng Ops): Evals, YAML & PITR",
+      "start_sec": 209.034
+    },
+    {
+      "act_num": 5,
+      "label": "The Secret Behind Pass-One Approval: Ask The Hard Questions On Day One",
+      "start_sec": 290.99
+    },
+    {
+      "act_num": 6,
+      "label": "Season 1 Complete: 14 Boardroom Stress-Tests Mastered",
+      "start_sec": 342.1
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 24.374,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "flashy",
+      "start": 25.124,
+      "end": 45.548,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "liftoff",
+      "start": 45.948,
+      "end": 64.536,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "supplier",
+      "start": 65.286,
+      "end": 84.438,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "nobypassrls",
+      "start": 85.188,
+      "end": 107.34,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "reconciler",
+      "start": 107.74,
+      "end": 130.252,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "security",
+      "start": 130.652,
+      "end": 137.276,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "retention",
+      "start": 137.676,
+      "end": 158.628,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "three",
+      "start": 159.378,
+      "end": 201.078,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "finops",
+      "start": 202.178,
+      "end": 208.634,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "final",
+      "start": 209.034,
+      "end": 230.13,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "proof",
+      "start": 230.88,
+      "end": 254.16,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "runbook",
+      "start": 254.56,
+      "end": 279.208,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "unanimous",
+      "start": 279.608,
+      "end": 290.24,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "pause",
+      "start": 290.99,
+      "end": 312.23,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "ally",
+      "start": 312.98,
+      "end": 330.116,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "saves",
+      "start": 330.516,
+      "end": 341.7,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "fourteen",
+      "start": 342.1,
+      "end": 352.492,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "download",
+      "start": 352.892,
+      "end": 369.692,
+      "pause_after_ms": 750
+    }
+  ]
+}

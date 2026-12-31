@@ -1,0 +1,151 @@
+{
+  "series_id": "s05",
+  "ep_num": "11",
+  "slug": "erp_batch_windows_and_reconciliation",
+  "title": "ERP & Finance Glue (NetSuite, SAP, Workday): Batch Windows & Tie-Outs",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 242.074,
+  "act_starts": [
+    0.35,
+    41.724,
+    80.938,
+    148.37,
+    199.998
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The April 5 Rejection: Why ERPs Hate Backdated Edits",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Law 1 & Law 2: Never Mutate Posted Entries & Respect Open Periods",
+      "start_sec": 41.724
+    },
+    {
+      "act_num": 3,
+      "label": "Law 3: Numbered Batches & Penny-For-Penny Control Totals",
+      "start_sec": 80.938
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Controller-Grade ERP Bridge",
+      "start_sec": 148.37
+    },
+    {
+      "act_num": 5,
+      "label": "Win Over The Corporate Controller On Day One",
+      "start_sec": 199.998
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "march",
+      "start": 0.35,
+      "end": 18.206,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "sealed",
+      "start": 18.606,
+      "end": 40.974,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "reversing",
+      "start": 41.724,
+      "end": 61.956,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "posting",
+      "start": 62.706,
+      "end": 80.538,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "batches",
+      "start": 80.938,
+      "end": 93.058,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "control",
+      "start": 93.458,
+      "end": 134.246,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "single",
+      "start": 135.346,
+      "end": 147.97,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "windows",
+      "start": 148.37,
+      "end": 170.762,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "currency",
+      "start": 171.512,
+      "end": 186.008,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "auditors",
+      "start": 186.408,
+      "end": 199.248,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "controller",
+      "start": 199.998,
+      "end": 211.422,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "notifications",
+      "start": 211.822,
+      "end": 225.502,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "rehearse",
+      "start": 226.252,
+      "end": 240.724,
+      "pause_after_ms": 750
+    }
+  ]
+}

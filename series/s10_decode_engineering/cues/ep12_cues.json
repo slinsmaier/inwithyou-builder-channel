@@ -1,0 +1,181 @@
+{
+  "series_id": "s10",
+  "ep_num": "12",
+  "slug": "incident_war_rooms_and_blameless_postmortems",
+  "title": "How to Show Up in a Sev-1 War Room (Without Slowing Engineers Down)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 261.468,
+  "act_starts": [
+    0.35,
+    57.678,
+    118.932,
+    161.198,
+    211.888,
+    234.734
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "When Executive Panic Doubles an Outage's Duration",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Three Roles That Bring Instant Order to Chaos",
+      "start_sec": 57.678
+    },
+    {
+      "act_num": 3,
+      "label": "Stop the Bleeding First; Investigate Root Cause Tomorrow",
+      "start_sec": 118.932
+    },
+    {
+      "act_num": 4,
+      "label": "Blameless Postmortems (Not Soft, Actually Brutally Rigorous)",
+      "start_sec": 161.198
+    },
+    {
+      "act_num": 5,
+      "label": "Panic and Blame vs. Calm Command and Compounding Safety",
+      "start_sec": 211.888
+    },
+    {
+      "act_num": 6,
+      "label": "Protect the Responders, Own the Comms, Fix the System",
+      "start_sec": 234.734
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 15.734,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "bridge",
+      "start": 16.484,
+      "end": 34.82,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "trauma",
+      "start": 35.22,
+      "end": 56.928,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "commander",
+      "start": 57.678,
+      "end": 86.754,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "impact",
+      "start": 87.854,
+      "end": 106.022,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "mute",
+      "start": 106.422,
+      "end": 118.182,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "executives",
+      "start": 118.932,
+      "end": 128.46,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "rollback",
+      "start": 128.86,
+      "end": 149.368,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "tested",
+      "start": 150.118,
+      "end": 160.798,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "soft",
+      "start": 161.198,
+      "end": 171.974,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "armed",
+      "start": 172.374,
+      "end": 189.138,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "blameless",
+      "start": 189.888,
+      "end": 211.488,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "surface",
+      "start": 211.888,
+      "end": 224.128,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "tuition",
+      "start": 224.528,
+      "end": 233.984,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "protect",
+      "start": 234.734,
+      "end": 245.342,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 245.742,
+      "end": 260.118,
+      "pause_after_ms": 750
+    }
+  ]
+}

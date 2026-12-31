@@ -1,0 +1,181 @@
+{
+  "series_id": "s10",
+  "ep_num": "11",
+  "slug": "how_engineering_estimates_actually_work",
+  "title": "Why Engineering Estimates Slip (Cone of Uncertainty & Spike Tickets)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 269.222,
+  "act_starts": [
+    0.35,
+    55.734,
+    117.42,
+    157.526,
+    213.882,
+    242.968
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Hallway Estimate That Landed on a Board Slide",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Why Software Looks Like Plumbing Behind Walls",
+      "start_sec": 55.734
+    },
+    {
+      "act_num": 3,
+      "label": "The 2-Day Discovery Spike That Saves Six Weeks",
+      "start_sec": 117.42
+    },
+    {
+      "act_num": 4,
+      "label": "P50 vs. P90 Dates and the Pre-Agreed Scope Dial",
+      "start_sec": 157.526
+    },
+    {
+      "act_num": 5,
+      "label": "Hallway Guessing vs. Spike-Backed Commitments",
+      "start_sec": 213.882
+    },
+    {
+      "act_num": 6,
+      "label": "Fund the Spike, Publish Ranges, Protect Trust",
+      "start_sec": 242.968
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 15.926,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "hallway",
+      "start": 16.676,
+      "end": 33.476,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "drywall",
+      "start": 33.876,
+      "end": 54.984,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "cone",
+      "start": 55.734,
+      "end": 81.21,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "prototype",
+      "start": 82.31,
+      "end": 104.558,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "percent",
+      "start": 104.958,
+      "end": 116.67,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "habit",
+      "start": 117.42,
+      "end": 124.38,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "spike",
+      "start": 124.78,
+      "end": 146.344,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "shrinks",
+      "start": 147.094,
+      "end": 157.126,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "fifty",
+      "start": 157.526,
+      "end": 174.374,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "explicit",
+      "start": 175.124,
+      "end": 193.628,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "dial",
+      "start": 194.028,
+      "end": 213.132,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "trust",
+      "start": 213.882,
+      "end": 229.794,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "cut",
+      "start": 230.194,
+      "end": 242.218,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "never",
+      "start": 242.968,
+      "end": 254.296,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 254.696,
+      "end": 267.872,
+      "pause_after_ms": 750
+    }
+  ]
+}

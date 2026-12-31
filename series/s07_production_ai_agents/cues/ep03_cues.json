@@ -1,0 +1,167 @@
+{
+  "series_id": "s07",
+  "ep_num": "03",
+  "slug": "typed_rag_and_honest_refusal",
+  "title": "The 8-Stage RAG Ladder & Typed Citation Refusal",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 238.41,
+  "act_starts": [
+    0.35,
+    47.98,
+    95.072,
+    167.022,
+    215.3
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Confident $3,000 Orthodontics Hallucination",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Climbing The RAG Ladder Only As High As Accuracy Needs",
+      "start_sec": 47.98
+    },
+    {
+      "act_num": 3,
+      "label": "Typed Citations & Deterministic Refusal In Code",
+      "start_sec": 95.072
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Fail-Closed Typed RAG",
+      "start_sec": 167.022
+    },
+    {
+      "act_num": 5,
+      "label": "Cite Verbatim Chunks Or Refuse Deterministically",
+      "start_sec": 215.3
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "dental",
+      "start": 0.35,
+      "end": 19.742,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "language",
+      "start": 20.142,
+      "end": 38.43,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "dozens",
+      "start": 39.18,
+      "end": 47.58,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "think",
+      "start": 47.98,
+      "end": 68.116,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "routing",
+      "start": 68.866,
+      "end": 83.554,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "high",
+      "start": 83.954,
+      "end": 94.322,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "validator",
+      "start": 95.072,
+      "end": 119.828,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "verbatim",
+      "start": 120.928,
+      "end": 133.984,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "footnote",
+      "start": 134.384,
+      "end": 147.512,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "legal",
+      "start": 148.262,
+      "end": 166.622,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "gives",
+      "start": 167.022,
+      "end": 179.502,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "trust",
+      "start": 179.902,
+      "end": 192.022,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "gaps",
+      "start": 192.772,
+      "end": 214.9,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "narrow",
+      "start": 215.3,
+      "end": 224.42,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "page",
+      "start": 224.82,
+      "end": 237.06,
+      "pause_after_ms": 750
+    }
+  ]
+}

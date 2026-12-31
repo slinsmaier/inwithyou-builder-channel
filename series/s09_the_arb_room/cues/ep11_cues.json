@@ -1,0 +1,225 @@
+{
+  "series_id": "s09",
+  "ep_num": "11",
+  "slug": "shadow_it_ai_app_ciso_intervention",
+  "title": "The Shadow IT Intervention: Rescuing an Unapproved Team AI App",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 394.098,
+  "act_starts": [
+    0.35,
+    73.182,
+    128.14,
+    178.036,
+    253.33,
+    285.128,
+    343.03,
+    367.604
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Opens: The Expense Report That Uncovered A Rogue AI App",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Traps 1 & 2: Personal Cloud Ownership & Public Anon Storage Keys",
+      "start_sec": 73.182
+    },
+    {
+      "act_num": 3,
+      "label": "Traps 3 & 4: Shared Password Login & Consumer AI Retention Terms",
+      "start_sec": 128.14
+    },
+    {
+      "act_num": 4,
+      "label": "Traps 5 & 6: Zero Audit Logs, Unscanned Code & Lingering Personal Copies",
+      "start_sec": 178.036
+    },
+    {
+      "act_num": 5,
+      "label": "Pass One Verdict: 10-Day Amnesty Remediation (No Shutdown Needed)",
+      "start_sec": 253.33
+    },
+    {
+      "act_num": 6,
+      "label": "Day 10 Return: Official Lane-2 Launch & Certified Personal Wipe",
+      "start_sec": 285.128
+    },
+    {
+      "act_num": 7,
+      "label": "The Cultural Lesson: Amnesty Beats Punishment Every Time",
+      "start_sec": 343.03
+    },
+    {
+      "act_num": 8,
+      "label": "Pass Two Approved: From Credit Card Hack To Inspected Corporate App",
+      "start_sec": 367.604
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.87,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "eighteen",
+      "start": 24.62,
+      "end": 47.468,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "truck",
+      "start": 47.868,
+      "end": 72.432,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "personal",
+      "start": 73.182,
+      "end": 102.894,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "tonight",
+      "start": 103.644,
+      "end": 127.74,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "departed",
+      "start": 128.14,
+      "end": 155.344,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "deleting",
+      "start": 156.444,
+      "end": 177.636,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "leftover",
+      "start": 178.036,
+      "end": 203.668,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "wipe",
+      "start": 204.418,
+      "end": 227.794,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "immediate",
+      "start": 228.194,
+      "end": 242.042,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "finance",
+      "start": 242.442,
+      "end": 252.93,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "amnesty",
+      "start": 253.33,
+      "end": 273.346,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "thank",
+      "start": 274.096,
+      "end": 284.728,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "migrated",
+      "start": 285.128,
+      "end": 310.184,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "deleted",
+      "start": 310.584,
+      "end": 326.952,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "graduated",
+      "start": 327.352,
+      "end": 342.28,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "underground",
+      "start": 343.03,
+      "end": 359.062,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "other",
+      "start": 359.812,
+      "end": 367.204,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "commissary",
+      "start": 367.604,
+      "end": 380.324,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "episode",
+      "start": 380.724,
+      "end": 392.748,
+      "pause_after_ms": 750
+    }
+  ]
+}

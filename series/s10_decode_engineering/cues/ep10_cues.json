@@ -1,0 +1,181 @@
+{
+  "series_id": "s10",
+  "ep_num": "10",
+  "slug": "how_ai_changes_pm_ops_and_engineering_teams",
+  "title": "How AI Coding Tools Redraw the Line Between Product, Ops & Engineering",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 326.868,
+  "act_starts": [
+    0.35,
+    69.342,
+    146.772,
+    208.85,
+    273.568,
+    301.742
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Elephant In Every Executive Staff Meeting Today",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 3-Lane Corporate Builder Operating Model",
+      "start_sec": 69.342
+    },
+    {
+      "act_num": 3,
+      "label": "What Changes Inside Daily PM, Ops & Engineering Workflows",
+      "start_sec": 146.772
+    },
+    {
+      "act_num": 4,
+      "label": "Four Rules To Roll Out The 3-Lane Model Without Friction",
+      "start_sec": 208.85
+    },
+    {
+      "act_num": 5,
+      "label": "AI Default Trap vs. High-Trust Shared Craft",
+      "start_sec": 273.568
+    },
+    {
+      "act_num": 6,
+      "label": "Give Builders 3D Printers; Let Engineers Build The Steel Core",
+      "start_sec": 301.742
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 19.238,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "extremes",
+      "start": 19.988,
+      "end": 40.82,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "printing",
+      "start": 41.22,
+      "end": 68.592,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "lanes",
+      "start": 69.342,
+      "end": 94.194,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "blessed",
+      "start": 95.294,
+      "end": 118.838,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "durability",
+      "start": 119.238,
+      "end": 146.022,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "think",
+      "start": 146.772,
+      "end": 169.164,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "guardrails",
+      "start": 169.564,
+      "end": 189.724,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "evals",
+      "start": 190.474,
+      "end": 208.45,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "quarter",
+      "start": 208.85,
+      "end": 219.29,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "graduation",
+      "start": 219.69,
+      "end": 259.914,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "office",
+      "start": 260.664,
+      "end": 273.168,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "vocabulary",
+      "start": 273.568,
+      "end": 289.888,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "bridge",
+      "start": 290.288,
+      "end": 300.992,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "charter",
+      "start": 301.742,
+      "end": 313.166,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "ten",
+      "start": 313.566,
+      "end": 325.518,
+      "pause_after_ms": 750
+    }
+  ]
+}

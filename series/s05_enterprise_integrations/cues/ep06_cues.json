@@ -1,0 +1,151 @@
+{
+  "series_id": "s05",
+  "ep_num": "06",
+  "slug": "webhooks_vs_polling_architecture",
+  "title": "Webhooks vs. Polling: Choosing Push, Pull, Or Both",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 234.344,
+  "act_starts": [
+    0.35,
+    47.328,
+    96.518,
+    183.252,
+    210.106
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 12-Minute Deploy Outage That Locked Out 19 Paying Customers",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "When Pure Polling Wins vs. When Push Webhooks Win",
+      "start_sec": 47.328
+    },
+    {
+      "act_num": 3,
+      "label": "The Enterprise Gold Standard: Instant Webhooks + Reconciliation Sweep",
+      "start_sec": 96.518
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Self-Healing Event Architecture",
+      "start_sec": 183.252
+    },
+    {
+      "act_num": 5,
+      "label": "Your Push vs. Pull Decision Rule",
+      "start_sec": 210.106
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "developer",
+      "start": 0.35,
+      "end": 25.742,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "mailbox",
+      "start": 26.142,
+      "end": 46.578,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "plain",
+      "start": 47.328,
+      "end": 51.624,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "three",
+      "start": 52.024,
+      "end": 78.664,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "meanwhile",
+      "start": 79.414,
+      "end": 96.118,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "hybrid",
+      "start": 96.518,
+      "end": 120.29,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "sweep",
+      "start": 121.39,
+      "end": 143.614,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "lines",
+      "start": 144.014,
+      "end": 160.502,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "watch",
+      "start": 161.252,
+      "end": 182.852,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "sleeps",
+      "start": 183.252,
+      "end": 194.556,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "better",
+      "start": 194.956,
+      "end": 209.356,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "rule",
+      "start": 210.106,
+      "end": 219.97,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "phase",
+      "start": 220.37,
+      "end": 232.994,
+      "pause_after_ms": 750
+    }
+  ]
+}

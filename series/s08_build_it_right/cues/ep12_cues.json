@@ -1,0 +1,195 @@
+{
+  "series_id": "s08",
+  "ep_num": "12",
+  "slug": "meeting_to_crm_sync_copilot",
+  "title": "Blueprint 12: Meeting Transcript-to-Salesforce CRM Sync Copilot",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 306.892,
+  "act_starts": [
+    0.35,
+    58.518,
+    116.492,
+    166.676,
+    226.858,
+    258.2,
+    281.19
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Clean CRM Forecasts Without Rogue AI Edits",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: Consent Verification & Signed Deduplicated Call Ingestion",
+      "start_sec": 58.518
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: Verbatim-Quoted Flash Extraction & Blank-On-Uncertainty",
+      "start_sec": 116.492
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: The 2-Second Signed Slack Approval Card & Outbox Sync",
+      "start_sec": 166.676
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Measuring Real Forecast Lift & Edit Distance",
+      "start_sec": 226.858
+    },
+    {
+      "act_num": 6,
+      "label": "AI Default Trap vs. Human-Verified CRM Sync Copilot",
+      "start_sec": 258.2
+    },
+    {
+      "act_num": 7,
+      "label": "Final Sign-Off: Quote Every Claim, Tap To Approve, Outbox To CRM",
+      "start_sec": 281.19
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 13.934,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "joked",
+      "start": 14.684,
+      "end": 37.1,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "sticky",
+      "start": 37.5,
+      "end": 57.768,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "consent",
+      "start": 58.518,
+      "end": 84.246,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "match",
+      "start": 84.646,
+      "end": 101.662,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "internal",
+      "start": 102.412,
+      "end": 116.092,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "explicitly",
+      "start": 116.492,
+      "end": 148.088,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "better",
+      "start": 149.188,
+      "end": 166.276,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "adoption",
+      "start": 166.676,
+      "end": 187.7,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "owner",
+      "start": 188.1,
+      "end": 211.572,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "append",
+      "start": 212.322,
+      "end": 226.458,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "track",
+      "start": 226.858,
+      "end": 244.234,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "flywheel",
+      "start": 244.634,
+      "end": 257.45,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "three",
+      "start": 258.2,
+      "end": 273.704,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "trusts",
+      "start": 274.104,
+      "end": 280.44,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "timestamps",
+      "start": 281.19,
+      "end": 292.158,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "offline",
+      "start": 292.558,
+      "end": 305.542,
+      "pause_after_ms": 750
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "series_id": "s10",
+  "ep_num": "09",
+  "slug": "legacy_migrations_and_strangler_fig",
+  "title": "Why Legacy Migrations Drag On (And The Strangler Fig Escape Hatch)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 298.63,
+  "act_starts": [
+    0.35,
+    71.142,
+    126.694,
+    188.124,
+    246.434,
+    273.768
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Month 18 Of The '6-Month Big Bang Migration'",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Why 'Big Bang Cutover Weekends' Almost Always Fail",
+      "start_sec": 71.142
+    },
+    {
+      "act_num": 3,
+      "label": "The Escape Hatch: The Strangler Fig Pattern In 4 Steps",
+      "start_sec": 126.694
+    },
+    {
+      "act_num": 4,
+      "label": "The Executive Secret: Freeze Scope & Celebrate Turning Off Old Iron",
+      "start_sec": 188.124
+    },
+    {
+      "act_num": 5,
+      "label": "AI Default Trap vs. Sliced Zero-Downtime Modernization",
+      "start_sec": 246.434
+    },
+    {
+      "act_num": 6,
+      "label": "Slice Thin, Shadow Reconcile, Freeze Old Iron, Shut It Down",
+      "start_sec": 273.768
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 21.182,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "exact",
+      "start": 21.932,
+      "end": 48.212,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "subway",
+      "start": 48.612,
+      "end": 70.392,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "project",
+      "start": 71.142,
+      "end": 81.63,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "parity",
+      "start": 82.03,
+      "end": 112.066,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "dirty",
+      "start": 113.166,
+      "end": 126.294,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "fig",
+      "start": 126.694,
+      "end": 148.534,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "shadow",
+      "start": 149.284,
+      "end": 173.284,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "slice",
+      "start": 173.684,
+      "end": 187.724,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "watch",
+      "start": 188.124,
+      "end": 202.74,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "business",
+      "start": 203.14,
+      "end": 229.54,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "burndown",
+      "start": 230.29,
+      "end": 246.034,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "coding",
+      "start": 246.434,
+      "end": 264.194,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "six",
+      "start": 264.944,
+      "end": 273.368,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "replace",
+      "start": 273.768,
+      "end": 284.04,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "episode",
+      "start": 284.44,
+      "end": 297.28,
+      "pause_after_ms": 750
+    }
+  ]
+}

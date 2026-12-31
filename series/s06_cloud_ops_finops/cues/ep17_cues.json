@@ -1,0 +1,135 @@
+{
+  "series_id": "s06",
+  "ep_num": "17",
+  "slug": "blameless_incident_postmortems",
+  "title": "Blameless Incident Postmortems for Internal App Owners",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 228.754,
+  "act_starts": [
+    0.35,
+    44.448,
+    94.03,
+    148.15,
+    195.06
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why 'Be More Careful Next Time' Guarantees The Exact Same Outage Twice",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "During The Fire: Calm 30-Minute Updates Beat Silent Panic",
+      "start_sec": 44.448
+    },
+    {
+      "act_num": 3,
+      "label": "The 1-Page Blameless Postmortem Within 48 Hours",
+      "start_sec": 94.03
+    },
+    {
+      "act_num": 4,
+      "label": "How Sharing Postmortems Openly Multiplies Executive Credibility",
+      "start_sec": 148.15
+    },
+    {
+      "act_num": 5,
+      "label": "Fix The Guardrail, Never Scapegoat The Human",
+      "start_sec": 195.06
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "picture",
+      "start": 0.35,
+      "end": 22.454,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "ntsb",
+      "start": 22.854,
+      "end": 43.698,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "update",
+      "start": 44.448,
+      "end": 66.6,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "template",
+      "start": 67.0,
+      "end": 93.28,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "forty",
+      "start": 94.03,
+      "end": 127.234,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "mechanical",
+      "start": 128.334,
+      "end": 147.75,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "trusts",
+      "start": 148.15,
+      "end": 166.534,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "outage",
+      "start": 166.934,
+      "end": 175.382,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "tickets",
+      "start": 176.132,
+      "end": 194.66,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "guardrail",
+      "start": 195.06,
+      "end": 211.092,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "runbook",
+      "start": 211.492,
+      "end": 227.404,
+      "pause_after_ms": 750
+    }
+  ]
+}

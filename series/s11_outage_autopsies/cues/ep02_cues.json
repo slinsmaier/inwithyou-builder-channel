@@ -1,0 +1,179 @@
+{
+  "series_id": "s11",
+  "ep_num": "02",
+  "slug": "the_retried_webhook_that_charged_40x",
+  "title": "The Retried Webhook That Double-Charged 1,400 Enterprise Accounts",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 285.932,
+  "act_starts": [
+    0.35,
+    48.234,
+    103.986,
+    141.304,
+    195.626,
+    233.016,
+    256.774
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box 10:15 AM: Support Phones Explode With Duplicate Bills",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: A Mailroom That Re-Sends Until Signed",
+      "start_sec": 48.234
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Everything Stuffed Into One HTTP Handler",
+      "start_sec": 103.986
+    },
+    {
+      "act_num": 4,
+      "label": "Why 'At-Least-Once' Delivery Makes Idempotency Mandatory",
+      "start_sec": 141.304
+    },
+    {
+      "act_num": 5,
+      "label": "The Replay Test Every Builder Should Run Before Launch",
+      "start_sec": 195.626
+    },
+    {
+      "act_num": 6,
+      "label": "Synchronous Retry Storm vs. Fast Deduplicated Inbox",
+      "start_sec": 233.016
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Sign Fast, Deduplicate Hard, Process Async",
+      "start_sec": 256.774
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 10.478,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "renewal",
+      "start": 11.228,
+      "end": 34.508,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "zero",
+      "start": 34.908,
+      "end": 47.484,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "courier",
+      "start": 48.234,
+      "end": 80.958,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "finished",
+      "start": 82.058,
+      "end": 103.586,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "mistakes",
+      "start": 103.986,
+      "end": 126.09,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "developer",
+      "start": 126.49,
+      "end": 140.554,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "inbox",
+      "start": 141.304,
+      "end": 179.284,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "downstream",
+      "start": 180.034,
+      "end": 195.226,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "replay",
+      "start": 195.626,
+      "end": 215.018,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "letter",
+      "start": 215.418,
+      "end": 232.266,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "twenty",
+      "start": 233.016,
+      "end": 243.504,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "make",
+      "start": 243.904,
+      "end": 256.024,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "verify",
+      "start": 256.774,
+      "end": 269.518,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 269.918,
+      "end": 284.582,
+      "pause_after_ms": 750
+    }
+  ]
+}

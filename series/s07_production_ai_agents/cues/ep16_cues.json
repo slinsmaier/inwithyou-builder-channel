@@ -1,0 +1,159 @@
+{
+  "series_id": "s07",
+  "ep_num": "16",
+  "slug": "golden_evaluation_datasets",
+  "title": "Golden Evaluation Datasets: Testing AI Before Shipping",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 234.19,
+  "act_starts": [
+    0.35,
+    54.508,
+    116.42,
+    175.802,
+    211.56
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Two-Sentence Prompt Edit That Broke 30% Of Answers",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 5 Must-Have Buckets In Every 50-Case Golden Dataset",
+      "start_sec": 54.508
+    },
+    {
+      "act_num": 3,
+      "label": "The Bug-To-Eval Flywheel: Never Suffer The Same Bug Twice",
+      "start_sec": 116.42
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Eval-Gated Releases",
+      "start_sec": 175.802
+    },
+    {
+      "act_num": 5,
+      "label": "No Prompt Edit Ships Without A Green Golden Score",
+      "start_sec": 211.56
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "whack",
+      "start": 0.35,
+      "end": 22.886,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "exam",
+      "start": 23.286,
+      "end": 44.766,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "buckets",
+      "start": 45.516,
+      "end": 54.108,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "mix",
+      "start": 54.508,
+      "end": 80.152,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "adversarial",
+      "start": 81.252,
+      "end": 99.996,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "notice",
+      "start": 100.396,
+      "end": 116.02,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "launch",
+      "start": 116.42,
+      "end": 123.572,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "flywheel",
+      "start": 123.972,
+      "end": 146.868,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "parallel",
+      "start": 147.618,
+      "end": 161.994,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "slice",
+      "start": 162.394,
+      "end": 175.402,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "holdout",
+      "start": 175.802,
+      "end": 189.866,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "fifty",
+      "start": 190.266,
+      "end": 210.81,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "buckets",
+      "start": 211.56,
+      "end": 220.512,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "judge",
+      "start": 220.912,
+      "end": 232.84,
+      "pause_after_ms": 750
+    }
+  ]
+}

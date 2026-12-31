@@ -1,0 +1,217 @@
+{
+  "series_id": "s09",
+  "ep_num": "13",
+  "slug": "blind_multi_agent_due_diligence_committee",
+  "title": "Defending a Multi-Agent M&A Due Diligence Team at Legal & Investment Review",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 400.394,
+  "act_starts": [
+    0.35,
+    74.574,
+    119.164,
+    176.452,
+    252.498,
+    288.328,
+    316.166,
+    370.732
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Opens: Pitching DiligenceAI For $50M Acquisitions",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Trap 1: Sequential Reviewer Anchoring Bias",
+      "start_sec": 74.574
+    },
+    {
+      "act_num": 3,
+      "label": "Traps 2 & 3: Missing Verbatim Citations & Unverified EBITDA Math",
+      "start_sec": 119.164
+    },
+    {
+      "act_num": 4,
+      "label": "Traps 4 & 5: 80 Idle Deal-Room VMs & Unannounced M&A Crown Jewels",
+      "start_sec": 176.452
+    },
+    {
+      "act_num": 5,
+      "label": "Trap 6: Autonomous 'Buy / Pass' Verdict Liability",
+      "start_sec": 252.498
+    },
+    {
+      "act_num": 6,
+      "label": "Pass One Verdict: Conditional Hold Across All Six Deal Walls",
+      "start_sec": 288.328
+    },
+    {
+      "act_num": 7,
+      "label": "Pass Two Return: Blind Debate, Verified Math & Zero Cross-Deal Leaks",
+      "start_sec": 316.166
+    },
+    {
+      "act_num": 8,
+      "label": "Pass Two Approved: Institutional M&A Multi-Agent Architecture",
+      "start_sec": 370.732
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 27.71,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "thousand",
+      "start": 28.46,
+      "end": 51.62,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "envelopes",
+      "start": 52.02,
+      "end": 73.824,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "rubber",
+      "start": 74.574,
+      "end": 93.39,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "straight",
+      "start": 94.14,
+      "end": 118.764,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "ebitda",
+      "start": 119.164,
+      "end": 146.68,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "recomputes",
+      "start": 147.78,
+      "end": 176.052,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "blockers",
+      "start": 176.452,
+      "end": 202.732,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "multiplex",
+      "start": 203.482,
+      "end": 232.594,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "purge",
+      "start": 232.994,
+      "end": 252.098,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "fiduciary",
+      "start": 252.498,
+      "end": 273.882,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "packet",
+      "start": 274.632,
+      "end": 287.928,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "hold",
+      "start": 288.328,
+      "end": 307.096,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "institutional",
+      "start": 307.846,
+      "end": 315.766,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "historical",
+      "start": 316.166,
+      "end": 340.358,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "automated",
+      "start": 340.758,
+      "end": 357.822,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "approved",
+      "start": 358.222,
+      "end": 369.982,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "envelopes",
+      "start": 370.732,
+      "end": 385.108,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "gauntlet",
+      "start": 385.508,
+      "end": 399.044,
+      "pause_after_ms": 750
+    }
+  ]
+}

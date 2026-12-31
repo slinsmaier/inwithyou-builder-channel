@@ -1,0 +1,143 @@
+{
+  "series_id": "s05",
+  "ep_num": "04",
+  "slug": "rate_limits_429_and_backoff",
+  "title": "Rate Limits, HTTP 429 & Exponential Backoff With Jitter",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 242.066,
+  "act_starts": [
+    0.35,
+    47.172,
+    104.87,
+    150.374,
+    211.564
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "How Promise.all Got Our HubSpot Sync Throttled For An Hour",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Obey Retry-After & Cap Outbound Concurrency First",
+      "start_sec": 47.172
+    },
+    {
+      "act_num": 3,
+      "label": "Exponential Backoff With Random Jitter (Stopping The Thundering Herd)",
+      "start_sec": 104.87
+    },
+    {
+      "act_num": 4,
+      "label": "Which HTTP Codes To Retry vs. Fail Loudly Immediately",
+      "start_sec": 150.374
+    },
+    {
+      "act_num": 5,
+      "label": "The Polite Courier Checklist",
+      "start_sec": 211.564
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "parallel",
+      "start": 0.35,
+      "end": 19.718,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "camera",
+      "start": 20.118,
+      "end": 46.422,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "enough",
+      "start": 47.172,
+      "end": 53.58,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "header",
+      "start": 53.98,
+      "end": 84.808,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "shared",
+      "start": 85.558,
+      "end": 104.47,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "jitter",
+      "start": 104.87,
+      "end": 117.998,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "synchronized",
+      "start": 118.398,
+      "end": 149.274,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "subtle",
+      "start": 150.374,
+      "end": 166.478,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "transient",
+      "start": 166.878,
+      "end": 197.982,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "retries",
+      "start": 198.732,
+      "end": 211.164,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "whenever",
+      "start": 211.564,
+      "end": 227.092,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "courier",
+      "start": 227.492,
+      "end": 240.716,
+      "pause_after_ms": 750
+    }
+  ]
+}

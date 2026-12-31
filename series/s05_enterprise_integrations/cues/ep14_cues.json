@@ -1,0 +1,151 @@
+{
+  "series_id": "s05",
+  "ep_num": "14",
+  "slug": "ipaas_workato_zapier_vs_custom_code",
+  "title": "iPaaS (Workato, Zapier, n8n) vs. Custom Integration Code",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 250.796,
+  "act_starts": [
+    0.35,
+    50.124,
+    95.986,
+    159.698,
+    225.262
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $4,200/Month 40-Step Zap vs. The Three-Week Slack Script",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "When Approved iPaaS (Workato, Zapier, n8n) Wins Hands-Down",
+      "start_sec": 50.124
+    },
+    {
+      "act_num": 3,
+      "label": "Four Triggers To Move Out Of iPaaS Into Custom Versioned Code",
+      "start_sec": 95.986
+    },
+    {
+      "act_num": 4,
+      "label": "The Hybrid Pattern: Custom Code Core + Thin iPaaS Edge",
+      "start_sec": 159.698
+    },
+    {
+      "act_num": 5,
+      "label": "Pick The Tool That Matches The Blast Radius",
+      "start_sec": 225.262
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "sides",
+      "start": 0.35,
+      "end": 25.142,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "fedex",
+      "start": 25.542,
+      "end": 49.374,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "connectors",
+      "start": 50.124,
+      "end": 77.988,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "approved",
+      "start": 78.738,
+      "end": 95.586,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "graduate",
+      "start": 95.986,
+      "end": 103.33,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "triggers",
+      "start": 103.73,
+      "end": 138.23,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "recipes",
+      "start": 139.33,
+      "end": 159.298,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "hybrid",
+      "start": 159.698,
+      "end": 178.898,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "core",
+      "start": 179.298,
+      "end": 193.554,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "catalog",
+      "start": 194.304,
+      "end": 209.472,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "review",
+      "start": 210.222,
+      "end": 224.862,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "volume",
+      "start": 225.262,
+      "end": 236.734,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "failed",
+      "start": 237.134,
+      "end": 249.446,
+      "pause_after_ms": 750
+    }
+  ]
+}

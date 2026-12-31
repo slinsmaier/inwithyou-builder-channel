@@ -1,0 +1,249 @@
+{
+  "series_id": "s08",
+  "ep_num": "07",
+  "slug": "qbr_executive_metrics_hub",
+  "title": "Blueprint 07: Executive QBR Metrics Hub & Single Source of Truth",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 454.33,
+  "act_starts": [
+    0.35,
+    61.734,
+    119.684,
+    196.442,
+    265.112,
+    324.142,
+    388.262,
+    423.9
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Stopping The 25-Minute QBR Number Fight",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layer 1: V1 Scope Fence & Read-Only Warehouse Isolation",
+      "start_sec": 61.734
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 2: The Canonical Metric Layer & Grain-Safe SQL",
+      "start_sec": 119.684
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: Freshness Stamps, Pre-Computed Snapshots & Speed",
+      "start_sec": 196.442
+    },
+    {
+      "act_num": 5,
+      "label": "Layer 4: Business Unit Row Scoping & Zero PII Exposure",
+      "start_sec": 265.112
+    },
+    {
+      "act_num": 6,
+      "label": "Layer 5: Automated Reconciliation & Data Quality Contracts",
+      "start_sec": 324.142
+    },
+    {
+      "act_num": 7,
+      "label": "AI Default Trap vs. Single-Source QBR Architecture",
+      "start_sec": 388.262
+    },
+    {
+      "act_num": 8,
+      "label": "Final Architecture Sign-Off: One Tower, Zero Number Fights",
+      "start_sec": 423.9
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 15.566,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "minutes",
+      "start": 16.316,
+      "end": 40.628,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "departure",
+      "start": 41.028,
+      "end": 60.984,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "prompt",
+      "start": 61.734,
+      "end": 74.91,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "locks",
+      "start": 75.31,
+      "end": 94.006,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "fence",
+      "start": 94.756,
+      "end": 119.284,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "three",
+      "start": 119.684,
+      "end": 147.056,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "views",
+      "start": 148.156,
+      "end": 168.34,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "guard",
+      "start": 168.74,
+      "end": 195.692,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "badge",
+      "start": 196.442,
+      "end": 210.938,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "amber",
+      "start": 211.338,
+      "end": 228.57,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "materialized",
+      "start": 229.32,
+      "end": 245.712,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "closed",
+      "start": 246.112,
+      "end": 264.712,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "inspect",
+      "start": 265.112,
+      "end": 287.744,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "emails",
+      "start": 288.494,
+      "end": 307.79,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "exports",
+      "start": 308.19,
+      "end": 323.742,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "contracts",
+      "start": 324.142,
+      "end": 356.098,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "atomic",
+      "start": 357.198,
+      "end": 372.678,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "quiet",
+      "start": 373.078,
+      "end": 387.862,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "simple",
+      "start": 388.262,
+      "end": 404.75,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "executives",
+      "start": 405.15,
+      "end": 423.15,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "tower",
+      "start": 423.9,
+      "end": 438.9,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "headcount",
+      "start": 439.3,
+      "end": 452.98,
+      "pause_after_ms": 750
+    }
+  ]
+}

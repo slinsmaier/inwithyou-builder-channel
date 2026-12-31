@@ -1,0 +1,151 @@
+{
+  "series_id": "s06",
+  "ep_num": "09",
+  "slug": "one_click_rollbacks_and_db_compatibility",
+  "title": "One-Click Rollbacks & Database Compatibility Rules",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 248.264,
+  "act_starts": [
+    0.35,
+    48.816,
+    92.494,
+    148.846,
+    221.962
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Rollback That Crashed Too Because Someone Dropped A Column",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Rule 1: Immutable Build Artifacts (Never Overwrite ':latest')",
+      "start_sec": 48.816
+    },
+    {
+      "act_num": 3,
+      "label": "Rule 2: Expand-And-Contract Migrations (Zero-Downtime Schema Changes)",
+      "start_sec": 92.494
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Go-Around Ready Releases",
+      "start_sec": 148.846
+    },
+    {
+      "act_num": 5,
+      "label": "Always Keep The Go-Around Runway Open",
+      "start_sec": 221.962
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "modern",
+      "start": 0.35,
+      "end": 25.766,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "around",
+      "start": 26.166,
+      "end": 48.066,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "docker",
+      "start": 48.816,
+      "end": 77.904,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "traffic",
+      "start": 78.654,
+      "end": 92.094,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "rename",
+      "start": 92.494,
+      "end": 107.422,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "expand",
+      "start": 107.822,
+      "end": 147.746,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "scan",
+      "start": 148.846,
+      "end": 169.894,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "practice",
+      "start": 170.294,
+      "end": 181.862,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "check",
+      "start": 182.612,
+      "end": 198.236,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "catching",
+      "start": 198.636,
+      "end": 211.044,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "document",
+      "start": 211.794,
+      "end": 221.562,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "bridge",
+      "start": 221.962,
+      "end": 232.786,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "thirty",
+      "start": 233.186,
+      "end": 246.914,
+      "pause_after_ms": 750
+    }
+  ]
+}

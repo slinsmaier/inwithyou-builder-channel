@@ -1,0 +1,233 @@
+{
+  "series_id": "s10",
+  "ep_num": "04",
+  "slug": "slas_slos_and_error_budgets",
+  "title": "SLAs, SLOs, 99.9% Uptime & Error Budgets in Plain English",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 425.14,
+  "act_starts": [
+    0.35,
+    69.282,
+    133.306,
+    200.534,
+    271.942,
+    308.54,
+    358.938,
+    396.28
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Innocent Sentence That Turned An $800 App Into A $240,000 Quote",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "SLI vs. SLO vs. SLA In 45 Seconds Flat",
+      "start_sec": 69.282
+    },
+    {
+      "act_num": 3,
+      "label": "The Exact Downtime Math Behind 'The Nines' (And Why Each Nine Costs 10x)",
+      "start_sec": 133.306
+    },
+    {
+      "act_num": 4,
+      "label": "Error Budgets: Turning Speed vs. Stability Fights Into Clean Math",
+      "start_sec": 200.534
+    },
+    {
+      "act_num": 5,
+      "label": "Beware Of 'Silent Green' Metrics (Uptime Without Latency Or Freshness)",
+      "start_sec": 271.942
+    },
+    {
+      "act_num": 6,
+      "label": "How To Negotiate Real Vendor SLAs (Beyond Useless 10% Credit Coupons)",
+      "start_sec": 308.54
+    },
+    {
+      "act_num": 7,
+      "label": "Choosing The Right Tier For Your Own Internal Apps",
+      "start_sec": 358.938
+    },
+    {
+      "act_num": 8,
+      "label": "Spend Your Reliability Budget On What Truly Hurts",
+      "start_sec": 396.28
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 16.718,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "hundred",
+      "start": 17.468,
+      "end": 44.54,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "airline",
+      "start": 44.94,
+      "end": 68.532,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "cheat",
+      "start": 69.282,
+      "end": 79.386,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "gauge",
+      "start": 79.786,
+      "end": 114.214,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "buffer",
+      "start": 115.314,
+      "end": 132.906,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "minutes",
+      "start": 133.306,
+      "end": 156.226,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "four",
+      "start": 156.976,
+      "end": 176.728,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "extra",
+      "start": 177.128,
+      "end": 199.784,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "budget",
+      "start": 200.534,
+      "end": 209.606,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "tug",
+      "start": 210.006,
+      "end": 232.602,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "freeze",
+      "start": 233.352,
+      "end": 258.336,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "politics",
+      "start": 258.736,
+      "end": 271.192,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "furious",
+      "start": 271.942,
+      "end": 288.334,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "three",
+      "start": 288.734,
+      "end": 307.79,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "credit'",
+      "start": 308.54,
+      "end": 330.548,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "exit",
+      "start": 330.948,
+      "end": 358.188,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "tiers",
+      "start": 358.938,
+      "end": 383.922,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "changing",
+      "start": 384.672,
+      "end": 395.88,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "asking",
+      "start": 396.28,
+      "end": 409.336,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "guide",
+      "start": 409.736,
+      "end": 423.44,
+      "pause_after_ms": 1100
+    }
+  ]
+}

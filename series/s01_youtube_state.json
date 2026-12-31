@@ -1,0 +1,121 @@
+{
+  "playlist_id": "PLAjQhtx44Yr0",
+  "privacy": "public",
+  "uploaded": {
+    "00": {
+      "video_id": "mUcsF76PWNw",
+      "title": "Mod 00: The 5-Room Bank Model of System Architecture (Prologue)",
+      "url": "https://www.youtube.com/watch?v=mUcsF76PWNw"
+    },
+    "01": {
+      "video_id": "t62vKx7ab1A",
+      "title": "Mod 01: Frontend vs. Backend vs. Servers Explained | System Architecture",
+      "url": "https://www.youtube.com/watch?v=t62vKx7ab1A"
+    },
+    "02": {
+      "video_id": "h3L6WIF2bVA",
+      "title": "Mod 02: What Is an API? HTTP Verbs, JSON & Status Codes | System Architecture",
+      "url": "https://www.youtube.com/watch?v=h3L6WIF2bVA"
+    },
+    "03": {
+      "video_id": "-9Im-Flcy4g",
+      "title": "Mod 03: What Is a Database? RAM vs. Disk vs. Object Storage | Architecture",
+      "url": "https://www.youtube.com/watch?v=-9Im-Flcy4g"
+    },
+    "04": {
+      "video_id": "I3P3CLnHL-4",
+      "title": "Mod 04: Trace One Click from Browser to Database in 180ms | Architecture",
+      "url": "https://www.youtube.com/watch?v=I3P3CLnHL-4"
+    },
+    "05": {
+      "video_id": "HWAo2hJL8c0",
+      "title": "Mod 05: Why Every System Is a Trade-Off (Speed, Safety, Cost, Simplicity)",
+      "url": "https://www.youtube.com/watch?v=HWAo2hJL8c0"
+    },
+    "06": {
+      "video_id": "UgT2NAhwhqM",
+      "title": "Mod 06: DNS, HTTPS, Load Balancers & CDNs Explained | System Architecture",
+      "url": "https://www.youtube.com/watch?v=UgT2NAhwhqM"
+    },
+    "07": {
+      "video_id": "O2BKCZU2MUs",
+      "title": "Mod 07: Stateless vs. Stateful Architecture Explained | System Architecture",
+      "url": "https://www.youtube.com/watch?v=O2BKCZU2MUs"
+    },
+    "08": {
+      "video_id": "xxIEYGZAF6s",
+      "title": "Mod 08: Caching & Redis: Speed vs. Stale Data | System Architecture",
+      "url": "https://www.youtube.com/watch?v=xxIEYGZAF6s"
+    },
+    "09": {
+      "video_id": "n-ouNAUB06E",
+      "title": "Mod 09: Race Conditions, Locks & Idempotency Explained | System Architecture",
+      "url": "https://www.youtube.com/watch?v=n-ouNAUB06E"
+    },
+    "10": {
+      "video_id": "y9pGUm3CVwM",
+      "title": "Mod 10: Relational Databases & Postgres vs. NoSQL | System Architecture",
+      "url": "https://www.youtube.com/watch?v=y9pGUm3CVwM"
+    },
+    "11": {
+      "video_id": "kHzbN5S8lVg",
+      "title": "Mod 11: Schemas, Relationships & Foreign Keys Explained | System Architecture",
+      "url": "https://www.youtube.com/watch?v=kHzbN5S8lVg"
+    },
+    "12": {
+      "video_id": "QQ7-BhN1s8Y",
+      "title": "Mod 12: Database Indexes, B-Trees & Query Performance | System Architecture",
+      "url": "https://www.youtube.com/watch?v=QQ7-BhN1s8Y"
+    },
+    "13": {
+      "video_id": "1HnfFgFgHik",
+      "title": "Mod 13: Database Transactions & ACID Guarantees | System Architecture",
+      "url": "https://www.youtube.com/watch?v=1HnfFgFgHik"
+    },
+    "14": {
+      "video_id": "iIundrPk8cQ",
+      "title": "Mod 14: Authentication vs. Authorization (AuthN, AuthZ & IDOR) | Architecture",
+      "url": "https://www.youtube.com/watch?v=iIundrPk8cQ"
+    },
+    "15": {
+      "video_id": "4oGp2Ya3sN8",
+      "title": "Mod 15: Sessions, Cookies, JWTs & OAuth Explained | System Architecture",
+      "url": "https://www.youtube.com/watch?v=4oGp2Ya3sN8"
+    },
+    "16": {
+      "video_id": "B6pOqV_0Hio",
+      "title": "Mod 16: Multi-Tenancy & Postgres Row-Level Security (RLS) | Architecture",
+      "url": "https://www.youtube.com/watch?v=B6pOqV_0Hio"
+    },
+    "17": {
+      "video_id": "_yp0qT12azQ",
+      "title": "Mod 17: Top 4 Web Security Vulnerabilities & Exposed Keys | Architecture",
+      "url": "https://www.youtube.com/watch?v=_yp0qT12azQ"
+    },
+    "18": {
+      "video_id": "jqeEyyVKr_I",
+      "title": "Mod 18: Queues, Background Jobs & Webhooks Explained | System Architecture",
+      "url": "https://www.youtube.com/watch?v=jqeEyyVKr_I"
+    },
+    "19": {
+      "video_id": "8fpLD8JmpDU",
+      "title": "Mod 19: Scaling Up vs. Scaling Out & The Database Ladder | Architecture",
+      "url": "https://www.youtube.com/watch?v=8fpLD8JmpDU"
+    },
+    "20": {
+      "video_id": "JNVPRR1WSqI",
+      "title": "Mod 20: Observability, Backups & Zero-Downtime Migrations | Architecture",
+      "url": "https://www.youtube.com/watch?v=JNVPRR1WSqI"
+    },
+    "21": {
+      "video_id": "rNOsqfetORQ",
+      "title": "Mod 21: Modern AI & Agentic Systems Architecture (Capstone)",
+      "url": "https://www.youtube.com/watch?v=rNOsqfetORQ"
+    },
+    "full": {
+      "video_id": "0eKsf3GgRlA",
+      "title": "System Architecture for Non-Engineers | Full Course (22 Modules, 75 Min)",
+      "url": "https://www.youtube.com/watch?v=0eKsf3GgRlA"
+    }
+  }
+}

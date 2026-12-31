@@ -1,0 +1,349 @@
+{
+  "series_id": "s09",
+  "ep_num": "05",
+  "slug": "ai_agent_refund_cap_committee",
+  "title": "Asking Legal & Finance to Approve Autonomous AI Refunds",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 657.304,
+  "act_starts": [
+    0.35,
+    92.764,
+    158.828,
+    221.088,
+    293.432,
+    354.396,
+    415.372,
+    475.88,
+    524.618,
+    601.486
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pass One Begins: Pitching An Autonomous Refund Agent To Legal & CISO",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Trap 1: Direct Stripe Write Tool With Zero Hard Dollar Cap In Code",
+      "start_sec": 92.764
+    },
+    {
+      "act_num": 3,
+      "label": "Trap 2: Indirect Prompt Injection Hidden Inside Customer Support Emails",
+      "start_sec": 158.828
+    },
+    {
+      "act_num": 4,
+      "label": "Trap 3: Putting Refund Eligibility Policy In English Instead Of SQL",
+      "start_sec": 221.088
+    },
+    {
+      "act_num": 5,
+      "label": "Trap 4: Missing Stripe Idempotency Keys Causing Double Refunds",
+      "start_sec": 293.432
+    },
+    {
+      "act_num": 6,
+      "label": "Trap 5: Zero Hourly Circuit Breaker Letting $49 Loops Drain $19,600",
+      "start_sec": 354.396
+    },
+    {
+      "act_num": 7,
+      "label": "Trap 6: Zero Adversarial Injection Evals Or Audit Evidence",
+      "start_sec": 415.372
+    },
+    {
+      "act_num": 8,
+      "label": "Pass One Verdict: Blocked: High Financial & Legal Risk",
+      "start_sec": 475.88
+    },
+    {
+      "act_num": 9,
+      "label": "Pass Two Return: Deterministic Gate + 7-Day Shadow Mode Proof",
+      "start_sec": 524.618
+    },
+    {
+      "act_num": 10,
+      "label": "Final Verdict: Approved With $50 Auto-Cap & Rollout Ladder",
+      "start_sec": 601.486
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.546,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "tickets",
+      "start": 24.296,
+      "end": 47.408,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "turning",
+      "start": 47.808,
+      "end": 67.632,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "prompt",
+      "start": 68.382,
+      "end": 78.75,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "wish",
+      "start": 79.15,
+      "end": 92.014,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "stripe",
+      "start": 92.764,
+      "end": 113.164,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "prose",
+      "start": 113.914,
+      "end": 129.946,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "proposer",
+      "start": 130.346,
+      "end": 158.078,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "override",
+      "start": 158.828,
+      "end": 185.684,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "concatenates",
+      "start": 186.434,
+      "end": 198.818,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "isolate",
+      "start": 199.218,
+      "end": 220.338,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "second",
+      "start": 221.088,
+      "end": 233.784,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "deterministic",
+      "start": 234.184,
+      "end": 251.188,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "verifies",
+      "start": 251.938,
+      "end": 275.77,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "thinking",
+      "start": 276.17,
+      "end": 292.682,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "times",
+      "start": 293.432,
+      "end": 314.144,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "idempotency",
+      "start": 314.894,
+      "end": 329.822,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "unique",
+      "start": 330.222,
+      "end": 353.646,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "scenario",
+      "start": 354.396,
+      "end": 375.084,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "breaker",
+      "start": 375.834,
+      "end": 385.818,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "switch",
+      "start": 386.218,
+      "end": 414.622,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "scenario",
+      "start": 415.372,
+      "end": 433.372,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "eval",
+      "start": 434.122,
+      "end": 457.57,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "decision",
+      "start": 457.97,
+      "end": 475.13,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "blocked",
+      "start": 475.88,
+      "end": 493.664,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "shadow",
+      "start": 494.414,
+      "end": 510.542,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "smartest",
+      "start": 510.942,
+      "end": 523.518,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 9,
+      "speaker": "Clara",
+      "trigger_word": "shadow",
+      "start": 524.618,
+      "end": 533.714,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "five",
+      "start": 534.464,
+      "end": 557.12,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 9,
+      "speaker": "Sam",
+      "trigger_word": "agreed",
+      "start": 557.52,
+      "end": 584.52,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 9,
+      "speaker": "Clara",
+      "trigger_word": "adversarial",
+      "start": 584.92,
+      "end": 600.736,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 10,
+      "speaker": "Clara",
+      "trigger_word": "approved",
+      "start": 601.486,
+      "end": 620.734,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 10,
+      "speaker": "Sam",
+      "trigger_word": "rails",
+      "start": 621.484,
+      "end": 636.508,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 10,
+      "speaker": "Clara",
+      "trigger_word": "guide",
+      "start": 636.908,
+      "end": 655.604,
+      "pause_after_ms": 1100
+    }
+  ]
+}

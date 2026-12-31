@@ -1,0 +1,151 @@
+{
+  "series_id": "s06",
+  "ep_num": "12",
+  "slug": "backups_pitr_and_disaster_drills",
+  "title": "Backups, Point-in-Time Recovery & Disaster Drills",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 238.652,
+  "act_starts": [
+    0.35,
+    46.428,
+    85.066,
+    128.434,
+    212.758
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Backup Script That Had Silently Failed For Four Straight Months",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "RPO & RTO In 30 Seconds (The Only Two Numbers Executives Care About)",
+      "start_sec": 46.428
+    },
+    {
+      "act_num": 3,
+      "label": "Point-In-Time Recovery (PITR): Rewinding Postgres To 2:13:55 PM",
+      "start_sec": 85.066
+    },
+    {
+      "act_num": 4,
+      "label": "The 15-Minute Quarterly Restore Drill (Plus Separate S3 Versioning)",
+      "start_sec": 128.434
+    },
+    {
+      "act_num": 5,
+      "label": "Phase Two Cleared: Fearless Releases & Rewindable Data",
+      "start_sec": 212.758
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "zeroed",
+      "start": 0.35,
+      "end": 24.35,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "drills",
+      "start": 24.75,
+      "end": 45.678,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "corporate",
+      "start": 46.428,
+      "end": 57.324,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "recovery",
+      "start": 57.724,
+      "end": 84.316,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "minute",
+      "start": 85.066,
+      "end": 98.194,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "dialed",
+      "start": 98.594,
+      "end": 127.334,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "versioning",
+      "start": 128.434,
+      "end": 144.01,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "quarter",
+      "start": 144.41,
+      "end": 167.93,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "check",
+      "start": 168.68,
+      "end": 184.664,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "cross",
+      "start": 185.064,
+      "end": 199.2,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "auditor",
+      "start": 199.95,
+      "end": 212.358,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "managed",
+      "start": 212.758,
+      "end": 222.262,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "billing",
+      "start": 222.662,
+      "end": 237.302,
+      "pause_after_ms": 750
+    }
+  ]
+}

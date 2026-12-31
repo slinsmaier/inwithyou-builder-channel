@@ -1,0 +1,159 @@
+{
+  "series_id": "s06",
+  "ep_num": "01",
+  "slug": "git_branches_commits_and_prs",
+  "title": "Git Branches, Commits & Pull Requests in Plain English",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 235.322,
+  "act_starts": [
+    0.35,
+    63.066,
+    105.832,
+    172.574,
+    215.02
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Two Days Of Clean Code Erased By One Uncommitted AI Prompt",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Commits, Branches & Pull Requests In 60 Seconds Flat",
+      "start_sec": 63.066
+    },
+    {
+      "act_num": 3,
+      "label": "The Two-Minute AI Checkpoint Habit (Never Lose Work Again)",
+      "start_sec": 105.832
+    },
+    {
+      "act_num": 4,
+      "label": "AI Default Trap vs. Protected Branch Workflow",
+      "start_sec": 172.574
+    },
+    {
+      "act_num": 5,
+      "label": "Turn On Your Flight Recorder From Commit One",
+      "start_sec": 215.02
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 16.502,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "vanished",
+      "start": 16.902,
+      "end": 37.782,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "airport",
+      "start": 38.532,
+      "end": 62.316,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "recorder",
+      "start": 63.066,
+      "end": 86.946,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "soc2",
+      "start": 87.696,
+      "end": 105.432,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "often",
+      "start": 105.832,
+      "end": 112.072,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "before",
+      "start": 112.472,
+      "end": 141.476,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "messages",
+      "start": 142.576,
+      "end": 156.04,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "revert",
+      "start": 156.44,
+      "end": 171.824,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "small",
+      "start": 172.574,
+      "end": 185.414,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "protection",
+      "start": 185.814,
+      "end": 198.078,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "clean",
+      "start": 198.828,
+      "end": 214.62,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "branch",
+      "start": 215.02,
+      "end": 221.764,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "staging",
+      "start": 222.164,
+      "end": 233.972,
+      "pause_after_ms": 750
+    }
+  ]
+}

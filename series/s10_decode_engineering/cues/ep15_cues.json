@@ -1,0 +1,165 @@
+{
+  "series_id": "s10",
+  "ep_num": "15",
+  "slug": "cloud_and_ai_unit_economics_for_finance",
+  "title": "Cloud & AI Unit Economics: Reading a FinOps Forecast Like a CFO",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 263.618,
+  "act_starts": [
+    0.35,
+    60.366,
+    114.174,
+    168.284,
+    210.054,
+    237.028
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Viral AI Feature That Wrecked Gross Margin",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Four Numbers Every Leader Must Read on a FinOps Sheet",
+      "start_sec": 60.366
+    },
+    {
+      "act_num": 3,
+      "label": "Three Engineering Levers That Cut AI Spend by 70 Percent",
+      "start_sec": 114.174
+    },
+    {
+      "act_num": 4,
+      "label": "Aligning Pricing Models With Metered Reality",
+      "start_sec": 168.284
+    },
+    {
+      "act_num": 5,
+      "label": "Blind Flat Pricing vs. Metered FinOps Discipline",
+      "start_sec": 210.054
+    },
+    {
+      "act_num": 6,
+      "label": "Price the Meter Before You Flip the Switch",
+      "start_sec": 237.028
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 12.278,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "margin",
+      "start": 13.028,
+      "end": 31.796,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "buffet",
+      "start": 32.196,
+      "end": 59.616,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "workflow",
+      "start": 60.366,
+      "end": 97.41,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "revenue",
+      "start": 98.51,
+      "end": 113.774,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "levers",
+      "start": 114.174,
+      "end": 122.958,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "routing",
+      "start": 123.358,
+      "end": 154.942,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "deterministic",
+      "start": 155.692,
+      "end": 167.884,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "packaging",
+      "start": 168.284,
+      "end": 195.176,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "anomaly",
+      "start": 195.926,
+      "end": 209.654,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "spreadsheet",
+      "start": 210.054,
+      "end": 223.278,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "profitable",
+      "start": 223.678,
+      "end": 236.278,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "tag",
+      "start": 237.028,
+      "end": 246.436,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 246.836,
+      "end": 262.268,
+      "pause_after_ms": 750
+    }
+  ]
+}

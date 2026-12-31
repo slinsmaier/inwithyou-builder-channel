@@ -1,0 +1,151 @@
+{
+  "series_id": "s05",
+  "ep_num": "13",
+  "slug": "sftp_drops_sharepoint_and_legacy_bridges",
+  "title": "SFTP Drops, SharePoint & Legacy Enterprise File Bridges",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 257.098,
+  "act_starts": [
+    0.35,
+    48.876,
+    134.266,
+    182.048,
+    227.844
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Half-Uploaded Bank CSV That Paid Only 110 Of 600 Employees",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Atomic Rename Pattern (.tmp -> .csv) & Done Manifests",
+      "start_sec": 48.876
+    },
+    {
+      "act_num": 3,
+      "label": "SSH Keys, PGP Encryption & Folder Lifecycle Isolation",
+      "start_sec": 134.266
+    },
+    {
+      "act_num": 4,
+      "label": "Bridging Corporate SharePoint & Google Drive Without Fragile Scraping",
+      "start_sec": 182.048
+    },
+    {
+      "act_num": 5,
+      "label": "Treat File Bridges Like First-Class APIs",
+      "start_sec": 227.844
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "banking",
+      "start": 0.35,
+      "end": 20.63,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "sharepoint",
+      "start": 21.03,
+      "end": 48.126,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "locked",
+      "start": 48.876,
+      "end": 54.348,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "rename",
+      "start": 54.748,
+      "end": 95.656,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "encoding",
+      "start": 96.756,
+      "end": 116.508,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "missing",
+      "start": 116.908,
+      "end": 133.516,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "stops",
+      "start": 134.266,
+      "end": 144.802,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "checksum",
+      "start": 145.202,
+      "end": 181.298,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "sharepoint",
+      "start": 182.048,
+      "end": 192.44,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "delta",
+      "start": 192.84,
+      "end": 210.888,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "sites",
+      "start": 211.638,
+      "end": 227.094,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "clean",
+      "start": 227.844,
+      "end": 242.1,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "workato",
+      "start": 242.5,
+      "end": 255.748,
+      "pause_after_ms": 750
+    }
+  ]
+}
