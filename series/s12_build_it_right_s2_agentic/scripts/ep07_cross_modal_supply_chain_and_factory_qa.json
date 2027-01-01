@@ -1,0 +1,313 @@
+{
+  "series_id": "s12",
+  "series_title": "Build It Right S2: Agentic & Vertical AI Apps",
+  "ep_num": "07",
+  "slug": "cross_modal_supply_chain_and_factory_qa",
+  "format": "blueprint",
+  "phase": "Season 2 · Native Multimodal & Knowledge-Graph RAG",
+  "title": "Blueprint 23: Cross-Modal Supply Chain, Shipping Docs & Video QA Assistant",
+  "youtube_title": "Build It Right S2 Ep 07: Cross-Modal Supply Chain & Factory Video QA (Gemini Embedding 2 + KG RAG)",
+  "mental_model": "Customs Inspector Matching Bill of Lading, X-Ray Photo & Dock Camera Timestamp Together",
+  "accent": "clay",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · SUPPLY CHAIN BUILDER",
+  "estimated_duration_sec": 495,
+  "corporate_hook": "Global logistics, manufacturing, and warehouse ops do not live inside clean text documents: truth is scattered across scanned Bills of Lading, pallet damage photos, forklift camera clips, and supplier shift-handoff voice memos. Traditional OCR pipelines strip diagrams, miss damaged seals, and lose multi-hop supplier links. Inspired by Shubham Saboo's awesome-llm-apps (`multimodal_agentic_rag`, `multimodal_video_moment_finder`, and `knowledge_graph_rag_citations`), Clara and Sam build a Cross-Modal Supply Chain QA Hub.",
+  "tags": [
+    "multimodal agentic rag supply chain",
+    "gemini embedding 2 pdf image video search",
+    "multimodal video moment finder warehouse",
+    "knowledge graph rag passage provenance",
+    "awesome llm apps shubham saboo",
+    "build it right corporate ai",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "multimodal_agentic_rag",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/multimodal_agentic_rag",
+        "note": "Native cross-modal retrieval embedding PDF pages, images, audio, and video directly with Gemini Embedding 2 and clean separated citations"
+      },
+      {
+        "name": "multimodal_video_moment_finder",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps/multimodal_video_moment_finder",
+        "note": "1fps video frame + audio embedding returning exact clickable playback timestamps for physical inspection incidents"
+      },
+      {
+        "name": "knowledge_graph_rag_citations",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/knowledge_graph_rag_citations",
+        "note": "Multi-hop entity-relation graph with passage provenance so supplier-to-part-to-shipment chains still cite exact source documents"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "BUILD S2 · 07",
+    "phase_tag": "AGENTIC BLUEPRINT",
+    "headline": "Cross-Modal Ops QA",
+    "graphic_kicker": "PDF · PHOTO · VIDEO · GRAPH",
+    "graphic_big": "1 SPACE",
+    "graphic_sub": "ZERO OCR LOSS · EXACT TS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Running brittle OCR and speech-to-text transcripts over warehouse PDFs, damage photos, and dock camera videos (destroying visual layout, labels, and timestamps) and dumping unlinked chunks into one flat text index.",
+    "production_fix": "Use Native Cross-Modal Embeddings (`gemini-embedding-2`) directly into Postgres `pgvector` across PDF page renders, photos, audio clips, and 1fps video frames; link `supplier -> batch -> shipment -> dock_event` via a lightweight Knowledge Graph table carrying strict passage provenance; and render clickable media citations + timestamps in a clean side drawer separate from narrative prose.",
+    "prompt_to_probe_ai": "Design our Cross-Modal Supply Chain & Factory QA Assistant using `multimodal_agentic_rag`, `multimodal_video_moment_finder`, and `knowledge_graph_rag_citations` from Shubhamsaboo/awesome-llm-apps: (1) native `gemini-embedding-2` ingestion of PDF pages, damage photos, shift audio, and 1fps video frames into Postgres `pgvector` + encrypted S3 media keys, (2) SQL entity-relation graph storing exact `source_doc_id` and `timestamp_sec` provenance on every edge, (3) tenant/plant RLS isolation, and (4) clean separated citation cards with instant video jump-to-second playback.",
+    "arb_infosec_question": "How do we search across factory video, inspection photos, and scanned customs PDFs without losing visual defects to broken OCR, and how do we prove exact source provenance across multi-hop supplier recalls?",
+    "agent_rule": "For physical operations spanning PDFs, images, audio, and video, embed modalities natively into one shared vector space instead of lossy OCR chains, pair with a provenance-linked entity graph for multi-hop recall queries, and render media citations separately from prose."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Tracing One Defective Batch Across 4 Media Types",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 23: Factory",
+        "stat": "4 Media Types",
+        "stat_label": "PDF · Photo · Audio · Dock Video",
+        "sub": "ONE SHARED VECTOR SPACE",
+        "accent": "clay"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp host opening Blueprint Twenty-Three with open-source credit",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Seven of Build It Right Season Two! Today we build Blueprint Twenty-Three: a Cross-Modal Supply Chain, Shipping Docs, and Factory Video QA Assistant! This blueprint weaves together three remarkable builds from Shubham Saboo's open-source `awesome-llm-apps`: `multimodal_agentic_rag`, `multimodal_video_moment_finder`, and `knowledge_graph_rag_citations`."
+        },
+        {
+          "speaker": "Sam",
+          "style": "setting up the hyper-real warehouse and manufacturing recall investigation",
+          "trigger_word": "walk",
+          "pause_after_ms": 400,
+          "text": "Walk onto a real factory floor or distribution dock! A customer reports water damage on Battery Lot 409! The evidence lives across FOUR completely different formats: a stamped German Bill of Lading PDF. Three phone photos of crushed shrink-wrap, a ninety-second shift-lead voice note, and four hours of loading-dock camera video! Traditional text-only search finds almost NONE of it!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling our Customs Inspector mental model sharply",
+          "trigger_word": "customs",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: A Veteran Customs Inspector Matching the Paper Manifest, the X-Ray Photo, and the Dock Camera Timestamp Side by Side on One Desk! <short pause> One single search question pulls the exact PDF page, the damaged pallet photo, AND jumps the dock video straight to minute forty-two, second fourteen!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Why OCR Chains Break on Real Physical Operations",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Lossy OCR vs. Native",
+        "left_tag": "OLD OCR CHAIN",
+        "left_text": "PDF -> Messy Text -> Lost",
+        "wall_text": "UPGRADE",
+        "right_tag": "NATIVE EMBEDDING",
+        "right_text": "Embed Pixels & Audio Direct",
+        "accent": "clay"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining why native cross-modal embeddings beat brittle OCR+caption pipelines",
+          "trigger_word": "ocr",
+          "pause_after_ms": 1100,
+          "text": "Old AI tutorials try to convert everything into plain text first. Run OCR on scanned PDFs, run an image captioner on photos, run speech-to-text on voice notes! <short pause> That brittle telephone game destroys visual truth! An image captioner writes 'cardboard box on wooden pallet' and completely misses the torn red tamper seal in the corner! Following `multimodal_agentic_rag` and `multimodal_video_moment_finder`, we embed PDF page images, inspection photos, audio clips. 1fps video frames DIRECTLY using `gemini-embedding-2` into ONE unified cross-modal vector space!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing the magic of querying across all four media types with one plain-English question",
+          "trigger_word": "tamper",
+          "pause_after_ms": 400,
+          "text": "Now a QA engineer types ONE English query: 'show broken tamper seals or wet shrink-wrap on Dock Four shipments from Supplier K! ' Because text, PDFs, photos, and video frames live in the exact same vector space. Retrieval surfaces the exact photo AND the exact video second natively, zero lossy captions!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Video Ingestion Without Blowing Up Compute (1fps Keyframes + S3 Pointers)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Smart Video Indexing",
+        "nodes": [
+          "MP4 -> S3",
+          "Pull 1fps Clips",
+          "Embed Native",
+          "Save Start Sec"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking how we avoid bankrupting storage or blocking HTTP uploads on 2GB warehouse videos",
+          "trigger_word": "wait",
+          "pause_after_ms": 400,
+          "text": "Wait: factory dock videos are gigabytes! How do we ingest video without stuffing blobs into Postgres or crashing our app server?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "laying out the clean async presigned-S3 + 1fps frame indexing pipeline",
+          "trigger_word": "presigned",
+          "pause_after_ms": 750,
+          "text": "Follow our durable vault pattern! Raw MP4s, photos, and PDFs upload straight to encrypted Object Storage via presigned URLs, NEVER touching our app server RAM or SQL blobs! An async background worker pulls the S3 key, extracts scene-changed 1fps frames plus short audio windows (using `multimodal_video_moment_finder`), embeds each clip natively. Stores ONLY the lightweight vector, `s3_key`, `plant_id`, and exact `start_sec` / `end_sec` inside Postgres `pgvector`!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Multi-Hop Recall Queries: Adding a Provenance Knowledge Graph",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Multi-Hop Recall Graph",
+        "rungs": [
+          "Supplier -> Lot 409",
+          "Lot 409 -> Run 88",
+          "Run 88 -> 14 Pallets",
+          "Cite Source Doc"
+        ],
+        "highlight_index": 3,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining why vector search alone fails multi-hop supply chain recall questions",
+          "trigger_word": "vector",
+          "pause_after_ms": 750,
+          "text": "Vector similarity is awesome for finding one photo or video clip, yet fails cold on multi-hop recall questions like. 'Which final customer orders contain valves from Sub-Supplier K's humid April lot? ' No single PDF contains BOTH Sub-Supplier K AND the final customer's name! Borrowing `knowledge_graph_rag_citations`, we extract clean `(entity_a, relation. Entity_b)` edges directly into a Postgres `kg_edges` table where EVERY single edge stores exact `source_doc_id` and `excerpt` provenance!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing how Postgres handles vectors AND graph hops in ONE single database",
+          "trigger_word": "single",
+          "pause_after_ms": 400,
+          "text": "Notice our simplicity win from Module Ten! We do NOT spin up three exotic databases on Day One! One single managed Postgres database runs structured ERP shipment tables, `pgvector` cross-modal embeddings. Our recursive SQL `kg_edges` graph under ONE unified transaction and `FORCE RLS` wall!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Clean Operator UX: Separate Citations From Prose & Jump-to-Timestamp",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Clean Evidence Drawer",
+        "left_tag": "PLAIN ANSWER",
+        "left_text": "Crisp 3-Bullet Summary",
+        "wall_text": "LINKS",
+        "right_tag": "MEDIA DRAWER",
+        "right_text": "PDF Pg 4 · Photo · 42:14 Clip",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "spotlighting the sharp UX lesson from multimodal_agentic_rag",
+          "trigger_word": "look",
+          "pause_after_ms": 400,
+          "text": "Look at a tiny UX detail from `multimodal_agentic_rag` that operators immediately love! Never pollute readable incident prose with ugly raw chunk IDs like `[chunk_8812_frame_491]`! Keep the answer clean and human-readable on the left. Render rich visual Evidence Cards on the right: clickable PDF page thumbnails, high-res damage photos, and a video player pre-cued right to `42:14`!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding privacy blurring for factory floor workers captured on dock cameras",
+          "trigger_word": "privacy",
+          "pause_after_ms": 750,
+          "text": "And respect EU works-council and worker-privacy rules! Run automated face and license-plate blurring inside the video ingestion worker BEFORE saving inspection clips. Lock every plant's media behind plant-scoped Okta RLS so Plant Munich never queries Plant Austin's camera feeds!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Deterministic Recall Verification & Retention Governance",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Verify Every Recall ID",
+        "slip_title": "RECALL_VERIFIER.PY",
+        "lines": [
+          "lots = sql_kg('409')",
+          "assert llm == lots",
+          "# 0 MISSED SERIALS!"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "making sure regulatory recall lists come from exact SQL traversal, never LLM guesswork",
+          "trigger_word": "safety",
+          "pause_after_ms": 750,
+          "text": "When safety or FDA/ISO recalls trigger, NEVER let an LLM list affected serial numbers from memory! Deterministic SQL walks `kg_edges` to produce the exact exhaustive manifest of affected serials. While cross-modal retrieval attaches the exact visual evidence and dock video timestamps for investigators!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "verifying offline multimodal and multi-hop evals before rollout",
+          "trigger_word": "test",
+          "pause_after_ms": 400,
+          "text": "Test offline in CI with ten sample shipments (scanned PDFs, blurry vs. crisp damage photos, 60-second test clips) asserting exact timestamp accuracy within two seconds and 100 percent multi-hop recall precision!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Lossy OCR Chains vs. Unified Cross-Modal Graph Hub",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Blind OCR vs. Native",
+        "bad_tag": "OCR TEXT",
+        "bad_text": "Misses Seals",
+        "bad_meta": "DAYS LOST",
+        "good_tag": "NATIVE + KG",
+        "good_text": "Embed + Graph",
+        "good_meta": "EXACT 42:14",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "summarizing the massive operational win across physical industries",
+          "trigger_word": "teams",
+          "pause_after_ms": 400,
+          "text": "QA teams cut root-cause claim and recall investigations from three days of digging through shared drives and raw CCTV footage down to two minutes with indisputable visual proof!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "locking in the cross-modal architecture rule",
+          "trigger_word": "pixels",
+          "pause_after_ms": 750,
+          "text": "When truth lives in pixels, audio, and timestamps, embed those modalities natively and anchor every multi-hop link to exact source provenance."
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Blueprint 23 Approved: Native Cross-Modal Embeds + Provenance Graph",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Blueprint 23 Ready",
+        "stamp": "MULTIMODAL LIVE",
+        "sub": "NATIVE EMBED 2 · KG PROVENANCE · S3 + PGVECTOR",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "delivering the crisp closing blueprint rule with open-source credit",
+          "trigger_word": "embed",
+          "pause_after_ms": 400,
+          "text": "Embed PDFs, photos, audio, and 1fps video natively into Postgres `pgvector`. Pair with a provenance-linked Knowledge Graph inspired by Shubham Saboo's `awesome-llm-apps`, scrub worker faces, and render clean jump-to-second evidence drawers!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Episode Eight on the Internal Agent Skill Factory & 5-Tier Eval CI",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Blueprint Twenty-Three Cross-Modal Schema and `awesome-llm-apps` credit links in the guide! Next in Episode Eight, we build a Corporate Agent Skill Factory, Cross-IDE Plugin Hub, and 5-Tier Eval CI Pipeline!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# AGENTS.md — Build It Right S2: Agentic & Vertical AI Apps Guardrails Pack
+
+Drop these rules into your project's `AGENTS.md`, `CLAUDE.md`, or `.cursorrules` so your coding agent probes you on every Build It Right S2: Agentic & Vertical AI Apps risk before writing code.
+
+> **Open-Source Attribution:** Architectural patterns and canonical reference implementations credited to **Shubham Saboo** and [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps).
+
+## Mandatory Pre-Flight Checklist
+
+- [ ] **S12-01 (Blueprint 17: Live Voice & Camera Insurance / Warranty Intake Desk):** Architect live voice + camera workflows at Two Speeds: mint ephemeral interaction-scoped WebRTC tokens server-side with coarse deduplicated tools, and decouple all slow policy, fraud, and compliance assembly into an async background team behind a human approval gate.
+- [ ] **S12-02 (Blueprint 18: Month-End Finance Close & Earnings Claim Verifier):** Never trust LLM arithmetic or table column reads in financial reporting. Compute every KPI deterministically in SQL/Python, run a post-generation Financial Claim Verifier over every draft number and period, and hide unresolved explanations for human input.
+- [ ] **S12-03 (Blueprint 19: Sandboxed Executive Dashboard & Generative UI Canvas):** Never execute LLM-generated code on your app server or inject raw AI HTML into your authenticated DOM. Prefer typed AG-UI shared state, isolate custom widgets in cookie-less MCP Apps iframes, and run dynamic scripts strictly inside ephemeral E2B sandboxes.
+- [ ] **S12-04 (Blueprint 20: Blind-Panel M&A & Legal Due Diligence Data Room):** For high-stakes M&A, legal, and compliance reviews, eliminate single-model blind spots and anchoring bias via Round-1 blind parallel multi-vendor review followed by anonymized Round-2 cross-examination, strictly inside per-deal ZDR/RLS vaults under human counsel sign-off.
+- [ ] **S12-05 (Blueprint 21: Guarded Customer Support Triage & Auto-Refund Agent):** Never give an LLM direct money-moving authority governed only by prompt prose. Treat the LLM strictly as an untrusted proposer behind a declarative YAML policy proxy enforcing ownership, hard dollar/velocity caps, daily circuit breakers, and Postgres idempotency.
+- [ ] **S12-06 (Blueprint 22: Least-Privilege Multi-MCP DevOps & On-Call Copilot):** Never attach all corporate MCP servers to one mega-agent. Route intent to least-privilege specialists mounting only read-only allowlisted tools with bounded payload truncation, hard call budgets, and human-approved drafts for any change.
+- [ ] **S12-07 (Blueprint 23: Cross-Modal Supply Chain, Shipping Docs & Video QA Assistant):** For physical operations spanning PDFs, images, audio, and video, embed modalities natively into one shared vector space instead of lossy OCR chains, pair with a provenance-linked entity graph for multi-hop recall queries, and render media citations separately from prose.
+- [ ] **S12-08 (Blueprint 24: Internal Agent Skill Factory, Plugin Hub & 5-Tier Eval CI):** Treat corporate agent skills and plugins like production software: bundle deterministic `scripts/` inside lean cross-IDE `SKILL.md` packages, keep evals out of install payloads, gate merges on a 5-Tier Eval Pyramid (including security scans and negative-trigger tests), and default to local human drafts.

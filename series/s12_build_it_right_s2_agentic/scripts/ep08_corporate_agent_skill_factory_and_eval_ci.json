@@ -1,0 +1,321 @@
+{
+  "series_id": "s12",
+  "series_title": "Build It Right S2: Agentic & Vertical AI Apps",
+  "ep_num": "08",
+  "slug": "corporate_agent_skill_factory_and_eval_ci",
+  "format": "blueprint",
+  "phase": "Season 2 · Reusable Agent Skills, Plugins & 5-Tier Evals",
+  "title": "Blueprint 24: Internal Agent Skill Factory, Plugin Hub & 5-Tier Eval CI",
+  "youtube_title": "Build It Right S2 Ep 08: Corporate Agent Skills, Cross-IDE Plugins & 5-Tier Eval CI Blueprint",
+  "mental_model": "Aviation Flight Simulator Testing Every Autopilot Software Patch Before Fleet Rollout",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · AI PLATFORM BUILDER",
+  "estimated_duration_sec": 495,
+  "corporate_hook": "Once 200 employees adopt Antigravity, Claude Code, Codex, and Cursor, every team starts pasting stale 400-line prompt docs into Slack with zero version control, zero security review, and zero testing. Inspired by Shubham Saboo's awesome-llm-apps (`agent_skills/evals`, `advisor-orchestrator-worker`, `self-improving-agent-skills`, and `plugins/open-capture`), Clara and Sam build a portable Corporate Skill Factory with a 5-Tier CI Eval Pyramid.",
+  "tags": [
+    "agent skills architecture agentskills io",
+    "5 tier agent skill eval pyramid ci",
+    "cross ide coding agent plugin json",
+    "advisor orchestrator worker model tiering",
+    "awesome llm apps shubham saboo",
+    "build it right corporate ai",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "agent_skills/evals",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/evals",
+        "note": "5-Tier Skill Eval Pyramid (Structural, Security, Trigger Routing, Deterministic Scripts, Live Behavioral) mirrored outside the runtime install payload"
+      },
+      {
+        "name": "advisor-orchestrator-worker",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/advisor-orchestrator-worker",
+        "note": "Tiered multi-model routing: fast parallel workers on the hot path escalating hard plan reviews to a stronger advisor model"
+      },
+      {
+        "name": "self-improving-agent-skills",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/self-improving-agent-skills",
+        "note": "3-agent ADK optimization loop (Executor/Scorer -> Failure Diagnoser -> Patch Editor) gated on eval scores and changelogs"
+      },
+      {
+        "name": "plugins/open-capture",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture",
+        "note": "Cross-IDE plugin packaging (plugin.json + mcp_config.json + skills/ + local CLI), 100% local human drafts, and two-pass privacy redaction"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "BUILD S2 · 08",
+    "phase_tag": "AGENTIC BLUEPRINT",
+    "headline": "Agent Skill Factory",
+    "graphic_kicker": "5-TIER EVALS · 1 PLUGIN",
+    "graphic_big": "5 TIERS",
+    "graphic_sub": "TEST EVERY SKILL IN CI"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Sharing unreviewed giant prompt-only markdown files across Slack (causing skill trigger collisions, hidden shell lures, and brittle prose instead of deterministic scripts) while editing instructions blindly with zero evaluation suite.",
+    "production_fix": "Ship one portable internal Plugin & Skill Registry (`plugin.json` + `skills/<name>/SKILL.md` + `scripts/` + `references/`), keep evals cleanly outside the install payload under `evals/<name>/`, gate every PR on the free 4-tier offline CI checks (Structural, Security scan, Trigger/Collision routing, Script unit tests) plus Tier-3 live rubric evals on release, use Advisor-Orchestrator-Worker tiering, and default plugins to local human drafts with two-pass privacy redaction.",
+    "prompt_to_probe_ai": "Scaffold our Corporate Agent Skill Factory using `agent_skills/evals`, `advisor-orchestrator-worker`, `self-improving-agent-skills`, and `plugins/open-capture` from Shubhamsaboo/awesome-llm-apps: (1) lean `SKILL.md` + deterministic `scripts/` + cross-IDE `plugin.json`, (2) mirrored `evals/` directory outside runtime payloads running all 5 eval tiers in GitHub Actions (structural, security scan, positive vs. near-miss negative routing, offline script tests, live behavioral rubric), and (3) local-draft-first human approval + two-pass PII redaction.",
+    "arb_infosec_question": "Before a team publishes an internal AI coding skill or plugin across Antigravity, Claude Code, and Cursor, what automated security scan catches undeclared network calls or credential reads, and what routing test prevents it from hijacking unrelated prompts?",
+    "agent_rule": "Treat corporate agent skills and plugins like production software: bundle deterministic `scripts/` inside lean cross-IDE `SKILL.md` packages, keep evals out of install payloads, gate merges on a 5-Tier Eval Pyramid (including security scans and negative-trigger tests), and default to local human drafts."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Taming 80 Ad-Hoc Company Prompts Across 4 AI IDEs",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 24: Skills",
+        "stat": "1 Registry, 4 IDEs",
+        "stat_label": "Portable Skills · 5-Tier Eval CI",
+        "sub": "TEST PROMPTS LIKE CODE",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp host opening Blueprint Twenty-Four with open-source credit",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Eight of Build It Right Season Two! Today we build Blueprint Twenty-Four: an Internal Corporate Agent Skill Factory, Cross-IDE Plugin Hub, and 5-Tier Eval CI Pipeline! This blueprint brings together four powerhouse patterns from Shubham Saboo's open-source `awesome-llm-apps`. `agent_skills/evals`, `advisor-orchestrator-worker`, `self-improving-agent-skills`, and `plugins/open-capture`."
+        },
+        {
+          "speaker": "Sam",
+          "style": "describing the exact scaling chaos hitting every enterprise adopting AI coding tools right now",
+          "trigger_word": "slack",
+          "pause_after_ms": 400,
+          "text": "Six months after rolling out Antigravity, Claude Code, Codex, and Cursor across two hundred builders, chaos strikes! Eighty different prompt snippets float around Slack and Notion! Half are outdated, two accidentally tell agents to read `. env` secrets, and when Finance publishes a new 'SQL Audit' skill, it hijacks every unrelated marketing prompt! Platform Engineering wants ONE governed Skill Factory that works across every IDE cleanly!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling our Aviation Flight Simulator mental model crisply",
+          "trigger_word": "simulator",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: An Aviation Flight Simulator Testing Every Autopilot Software Patch Before It Ever Reaches the Fleet! <short pause> Nobody ships a new autopilot rule by emailing PDF instructions to pilots! Every single skill enters a five-tier automated simulator BEFORE a single company laptop installs it!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Packaging Standard: Lean `SKILL.md` + Deterministic `scripts/` + Cross-IDE `plugin.json`",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "One Cross-IDE Repo",
+        "slip_title": "CORP_PLUGIN_LAYOUT/",
+        "lines": [
+          "plugin.json + mcp_config.json",
+          "skills/arb-check/SKILL.md (Lean!)",
+          "skills/arb-check/scripts/audit.py",
+          "evals/arb-check/ (Outside Payload!)"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "laying out the exact clean agentskills.io + open-capture packaging layout",
+          "trigger_word": "scripts",
+          "pause_after_ms": 1100,
+          "text": "Adopt two golden packaging rules from `agentskills. io` and `plugins/open-capture`! <short pause> Rule One: reject giant text-only prompt dumps! Keep `SKILL. md` razor-lean with crisp workflow steps, and put heavy deterministic checks (manifest parsing, git diff inspection, schema validation, claim math) into real executable Python scripts under `scripts/`! Rule Two: wrap the whole toolkit with `plugin. json` and `mcp_config. json` so Antigravity, Claude Code, Codex, and Cursor consume the EXACT same verified capability from one repo! And keep `evals/` mirrored OUTSIDE the runtime install folder so eval test fixtures never bloat user context windows!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting the privacy and local-draft defaults from plugins/open-capture",
+          "trigger_word": "redaction",
+          "pause_after_ms": 400,
+          "text": "Borrow two killer trust defaults straight from `plugins/open-capture` too! First: every plugin outputs a 100 percent LOCAL draft for human inspection before posting anything to GitHub, Jira, or Slack! Second: any screenshot or terminal capture tool runs automatic Two-Pass Privacy Redaction stripping tokens, emails, and internal hostnames before anything leaves the laptop!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 5-Tier Skill Eval Pyramid Running on Every CI Pull Request",
+      "visual": {
+        "layout": "ladder",
+        "headline": "5-Tier Eval Pyramid",
+        "rungs": [
+          "T1/1b: Structure & Security Scan",
+          "T2: Trigger & Collision Routing",
+          "T2b: Offline Script Unit Tests",
+          "T3: Live Behavioral Rubric"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking cleanly through all five tiers from agent_skills/evals",
+          "trigger_word": "pyramid",
+          "pause_after_ms": 750,
+          "text": "Now inspect the crown jewel from `agent_skills/evals`: the Five-Tier Skill Eval Pyramid! Tiers One through Two-B cost ZERO LLM tokens and run on EVERY single commit! Tier One (Structural) checks YAML frontmatter, verifies folder name matches skill name, bans placeholders, and rejects pure prose dumps! Tier One-B (Security) scans every script and markdown line for install lures, undeclared network calls, credential reads, or obfuscated base64 payloads!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining Tier 2 trigger collisions, Tier 2b offline tests, and Tier 3 live grading",
+          "trigger_word": "tier",
+          "pause_after_ms": 400,
+          "text": "Tier Two (Trigger Routing) tests positive prompts against sneaky near-miss negative prompts so your `sql-audit` skill ranks number one for SQL reviews while NEVER hijacking marketing copywriting! Tier Two-B runs offline `pytest` unit tests on every bundled script in `scripts/`! And Tier Three runs end-to-end live LLM rubric grading on release tags before publishing to the company registry!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Model Tiering Inside Skills: Advisor-Orchestrator-Worker",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Smart Model Tiering",
+        "nodes": [
+          "Orchestrator Hot Path",
+          "Parallel Fast Workers",
+          "Hard Blocker Escalation",
+          "Frontier Advisor Review"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "introducing the Advisor-Orchestrator-Worker cost-and-speed pattern cleanly",
+          "trigger_word": "advisor",
+          "pause_after_ms": 400,
+          "text": "Look how `advisor-orchestrator-worker` solves the classic speed-versus-intelligence trade-off inside enterprise coding workflows! Running a slow expensive frontier model on every file read and grep wastes five minutes and ten times the budget! Yet running ONLY a tiny fast model misses subtle database locking or RLS flaws!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining the exact 3-tier execution split simply",
+          "trigger_word": "hot",
+          "pause_after_ms": 750,
+          "text": "In the Advisor-Orchestrator-Worker pattern, the Orchestrator owns the main hot path, fans out fast repetitive reads and searches across cheap parallel Flash workers. Escalates ONLY high-stakes architecture plans, security diffs, and hard debugging blockers up to a Frontier Advisor model! Result: three X faster execution and sixty percent lower AI IDE spend!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Controlled Self-Improving Skills (Offline Optimization Loop + Human Merge)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Guided Skill Tuning",
+        "left_tag": "LAB LOOP",
+        "left_text": "Score -> Patch",
+        "wall_text": "PR GATE",
+        "right_tag": "5-TIER CI",
+        "right_text": "Human + Score",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "introducing the controlled 3-agent optimization loop from self-improving-agent-skills cleanly",
+          "trigger_word": "diagnoser",
+          "pause_after_ms": 750,
+          "text": "Once your Five-Tier Eval Suite exists, you unlock the secret weapon from `self-improving-agent-skills`: a controlled three-agent offline optimization loop! An Executor/Scorer runs your skill against real failure scenarios. A Failure Diagnoser pinpoints the exact ambiguous line causing misses; and a Patch Editor proposes a tight diff plus changelog!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "making sure self-editing skills NEVER auto-push straight to employee laptops",
+          "trigger_word": "sandboxed",
+          "pause_after_ms": 400,
+          "text": "Crucial corporate lock: that optimization loop runs strictly inside a sandboxed offline branch and opens a standard Git Pull Request! A human Platform Engineer reviews the diff, confirms all five eval tiers rose with zero regressions, and merges cleanly!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Governance, Version Pinning & Instant Skill Kill Switch",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Fleet Governance Controls",
+        "rungs": [
+          "Signed SemVer Skill Releases",
+          "Org-Wide Approved Registry",
+          "Telemetry On Trigger Accuracy",
+          "1-Click Deprecate / Kill Flag"
+        ],
+        "highlight_index": 0,
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining version pinning and rollback for internal company skills",
+          "trigger_word": "semver",
+          "pause_after_ms": 400,
+          "text": "Treat internal skills like versioned packages (`v1. 4. 2` SemVer), never floating mutable Notion links! If a new `v1. 5. 0` skill triggers a subtle regression on Monday morning, Platform Ops reverts the company registry pointer back to `v1. 4. 2` in thirty seconds!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting that business domain owners co-author the Tier-2 and Tier-3 test prompts",
+          "trigger_word": "owners",
+          "pause_after_ms": 750,
+          "text": "Best part: Finance, Legal, and Ops domain owners write the plain-English positive and negative test cases inside `evals/` while engineers maintain the scripts and CI runners!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Slack Prompt Chaos vs. Governed Cross-IDE Skill Factory",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Chaos vs. Factory",
+        "bad_tag": "SLACK PROMPTS",
+        "bad_text": "Stale · Unscanned",
+        "bad_meta": "COLLISIONS · LEAKS",
+        "good_tag": "SKILL FACTORY",
+        "good_text": "5-Tier CI + 1 Plugin",
+        "good_meta": "SAFE · 4 IDES · FAST",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "capturing how one Skill Factory multiplies every builder in the entire enterprise",
+          "trigger_word": "time",
+          "pause_after_ms": 400,
+          "text": "Every time a senior architect solves one hard corporate pattern, they package it ONCE into a tested Skill with bundled deterministic scripts. All two hundred builders across four IDEs inherit that craft automatically!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "closing on why tested skills are the ultimate Paved Road for the AI era",
+          "trigger_word": "software",
+          "pause_after_ms": 750,
+          "text": "Stop treating agent instructions like casual Slack notes. Package them, scan them, eval-test them, and ship them with the exact same rigor as production software."
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Blueprint 24 Approved: Lean Skills, Bundled Scripts, 5-Tier CI",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Blueprint 24 Ready",
+        "stamp": "5-TIER VERIFIED",
+        "sub": "CROSS-IDE PLUGIN · SECURITY SCAN · EVAL CI",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "delivering the crisp closing blueprint rule with open-source credit",
+          "trigger_word": "package",
+          "pause_after_ms": 400,
+          "text": "Package lean cross-IDE skills with deterministic `scripts/`, mirror evals outside runtime payloads. Gate every merge on the 5-Tier Eval Pyramid inspired by Shubham Saboo's `awesome-llm-apps`, and default to local redacted human drafts!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "celebrating the first half of Build It Right Season 2 shipped and teasing Ep 09",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Eight vertical Agentic AI blueprints in Season Two complete! Grab our Blueprint Twenty-Four 5-Tier CI Starter and `awesome-llm-apps` credit links in the guide. Next in Episode Nine, we build an Agent-to-API Pay-Per-Call Research Desk powered by `x402` bounded spend caps!"
+        }
+      ]
+    }
+  ]
+}

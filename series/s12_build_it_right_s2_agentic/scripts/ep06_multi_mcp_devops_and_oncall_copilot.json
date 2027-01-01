@@ -1,0 +1,313 @@
+{
+  "series_id": "s12",
+  "series_title": "Build It Right S2: Agentic & Vertical AI Apps",
+  "ep_num": "06",
+  "slug": "multi_mcp_devops_and_oncall_copilot",
+  "format": "blueprint",
+  "phase": "Season 2 · Least-Privilege MCP Routers & Autonomous QA",
+  "title": "Blueprint 22: Least-Privilege Multi-MCP DevOps & On-Call Copilot",
+  "youtube_title": "Build It Right S2 Ep 06: Multi-MCP DevOps & On-Call Copilot (Scoped Routers + Read-Only Bot Team)",
+  "mental_model": "Hospital Specialist Referral Desk Giving Each Doctor Only Their Own Instruments",
+  "accent": "slate",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · SRE & OPS BUILDER",
+  "estimated_duration_sec": 495,
+  "corporate_hook": "When alerts fire at 2 AM or pull requests pile up before release, engineers waste 40 minutes tab-hopping across Datadog, GitHub, PagerDuty, Jira, and AWS CloudWatch. Connecting all 6 MCP servers to one single mega-agent creates massive schema bloat and catastrophic blast radius if a tool call goes wrong. Inspired by Shubham Saboo's awesome-llm-apps (`multi_mcp_agent_router`, `openai_remote_mcp_bridge`, and `ai_pr_review_agent_team`), Clara and Sam build a Least-Privilege Multi-MCP DevOps Copilot.",
+  "tags": [
+    "multi mcp agent router architecture",
+    "least privilege mcp devops copilot",
+    "openai remote mcp bridge tool budget",
+    "autonomous pr review agent team",
+    "awesome llm apps shubham saboo",
+    "build it right corporate ai",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "multi_mcp_agent_router",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/multi_mcp_agent_router",
+        "note": "Intent router mounting ONLY the exact MCP servers needed by each specialist role to minimize schema bloat and blast radius"
+      },
+      {
+        "name": "openai_remote_mcp_bridge",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/openai_remote_mcp_bridge",
+        "note": "Paginated tool discovery, --tools allowlisting, bounded model-safe tool outputs, hard per-turn tool-call budgets, and keyless --list-tools"
+      },
+      {
+        "name": "ai_pr_review_agent_team",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_pr_review_agent_team",
+        "note": "Strict PM -> Engineer -> Reporter read-only external bot team bridged via a shared verdict store keyed by review_id"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "BUILD S2 · 06",
+    "phase_tag": "AGENTIC BLUEPRINT",
+    "headline": "Multi-MCP Ops Copilot",
+    "graphic_kicker": "INTENT ROUTER · READ-ONLY",
+    "graphic_big": "SCOPED",
+    "graphic_sub": "ZERO PROD WRITE KEYS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Mounting 6 different MCP servers (GitHub, AWS, Datadog, PagerDuty, Jira, Slack) with broad write tokens onto one giant agent, causing 120-tool schema confusion, context overflows from giant log dumps, and dangerous accidental mutations.",
+    "production_fix": "Use a Least-Privilege Intent Router + Bounded MCP Bridge: (1) classify intent first (`Incident Triage`, `Security Audit`, `PR Verification`) and mount ONLY the 1–2 read-only MCP servers needed for that specialist, (2) allowlist exact safe tool names (`--tools`), truncate every raw log/diff payload to 4KB, and cap tool calls at 8 per turn, (3) run scheduled PR QA teams strictly read-only with a shared `review_id` verdict store, and (4) output local/Slack fix PR drafts requiring human merge.",
+    "prompt_to_probe_ai": "Design our Multi-MCP DevOps & On-Call Copilot based on `multi_mcp_agent_router`, `openai_remote_mcp_bridge`, and `ai_pr_review_agent_team` in Shubhamsaboo/awesome-llm-apps: (1) lightweight intent router isolating Triage, Security, and PR-QA specialists, (2) strict `--tools` allowlist with read-only credentials only, (3) 4KB bounded tool output truncation + 8-call turn budget + keyless `--list-tools` audit mode, and (4) shared verdict store bridging multi-step QA drafts before human approval.",
+    "arb_infosec_question": "Does our DevOps MCP copilot hold zero production write, restart, or GitHub merge permissions, and how do we prevent one huge stack trace from blowing out context or looping across all 6 connected MCP servers?",
+    "agent_rule": "Never attach all corporate MCP servers to one mega-agent. Route intent to least-privilege specialists mounting only read-only allowlisted tools with bounded payload truncation, hard call budgets, and human-approved drafts for any change."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Cutting 2 AM On-Call Triage From 40 Minutes to 4",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 22: Ops MCP",
+        "stat": "40m -> 4m",
+        "stat_label": "Read-Only Multi-MCP Triage",
+        "sub": "SCOPED SPECIALISTS · 0 PROD WRITES",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp host opening Blueprint Twenty-Two with open-source credit",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Six of Build It Right Season Two! Today we build Blueprint Twenty-Two: a Least-Privilege Multi-MCP DevOps and On-Call Copilot! This design distills three rock-solid implementations from Shubham Saboo's open-source `awesome-llm-apps`. `multi_mcp_agent_router`, `openai_remote_mcp_bridge`, and `ai_pr_review_agent_team`."
+        },
+        {
+          "speaker": "Sam",
+          "style": "painting the exact 2 AM alert tab-hopping pain every SRE team lives through",
+          "trigger_word": "tabs",
+          "pause_after_ms": 400,
+          "text": "At two AM when checkout latency spikes, your on-call engineer opens six browser tabs: Datadog logs, GitHub recent deploys, PagerDuty history, AWS metrics, Jira incidents, and Slack! Putting an MCP copilot right in Slack that correlates those signals in sixty seconds sounds magical. Until someone hands ONE giant agent admin keys to ALL six MCP servers and watches it pick the wrong tool or accidentally restart the primary database!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling our Hospital Specialist Referral Desk mental model crisply",
+          "trigger_word": "specialist",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: A Hospital Specialist Referral Desk Giving Each Doctor Only Their Own Instruments! <short pause> The radiologist holds ONLY the X-ray viewer, never a scalpel. The cardiologist reads ONLY the ECG monitor. Route the request first, then unlock ONLY the exact narrow read-only tools that specialist needs!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Why Mega-Agents Fail on MCP (Schema Bloat + Blast Radius)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Mega-Agent vs. Router",
+        "left_tag": "1 MEGA-AGENT",
+        "left_text": "120 Tools · Confused · Risky",
+        "wall_text": "ROUTE",
+        "right_tag": "3 SPECIALISTS",
+        "right_text": "6 Read-Only Tools Each",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the two fatal flaws of mounting every MCP server onto one agent",
+          "trigger_word": "bloat",
+          "pause_after_ms": 1100,
+          "text": "Mounting six enterprise MCP servers onto one mega-agent triggers two immediate failures! <short pause> Failure One is Schema Bloat: one hundred twenty JSON tool definitions eat fifteen thousand input tokens on EVERY single turn, confusing the LLM into picking wrong parameters! Failure Two is Blast Radius: a prompt injection buried inside an untrusted external error log or GitHub issue suddenly has live reach across your entire cloud estate!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "introducing the Intent Router from multi_mcp_agent_router cleanly",
+          "trigger_word": "following",
+          "pause_after_ms": 400,
+          "text": "Following `multi_mcp_agent_router`, our fast cheap classifier reads the Slack question FIRST and routes strictly to ONE of three narrow specialists. Specialist One (`Incident Triage`) mounts ONLY read-only Datadog + GitHub Commits! Specialist Two (`Security Audit`) mounts ONLY dependency scanners + IAM read-only! Specialist Three (`PR Quality`) mounts ONLY sandboxed git test runners!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Framework-Free Bounded MCP Bridge (Allowlists, Truncation & Budgets)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Bounded MCP Bridge",
+        "slip_title": "MCP_BRIDGE_CONFIG.YAML",
+        "lines": [
+          "tools: [get_logs, deploys]",
+          "max_calls: 8 · cap: 4KB",
+          "secrets: vault_only"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking through all four production guards from openai_remote_mcp_bridge cleanly",
+          "trigger_word": "bridge",
+          "pause_after_ms": 750,
+          "text": "Now inspect the MCP Bridge layer inspired directly by `openai_remote_mcp_bridge`! Guard One: always paginate `list_tools()` properly and enforce an explicit `--tools` allowlist! If a vendor adds a dangerous `delete_cluster` tool next month, our bridge NEVER exposes it. Guard Two: cap every raw tool output to four kilobytes of clean model-safe text so one giant fifty-megabyte stack trace never crashes the context window! Guard Three: enforce a hard eight-tool-call budget per turn! Guard Four: ship a keyless `--list-tools` discovery mode so InfoSec can audit every mounted tool offline in CI!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting separation of secrets from topology config",
+          "trigger_word": "topology",
+          "pause_after_ms": 400,
+          "text": "And keep server topology (`mcp_config. yaml`, committed cleanly in Git) strictly separated from read-only OAuth tokens (`mcp_secrets. yaml`, injected from Secrets Manager at runtime)!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Read-Only Autonomous QA & PR Review Team + Shared Verdict Store",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Weekly Read-Only QA",
+        "nodes": [
+          "PM Picks Risky PRs",
+          "Eng Runs Sandbox Tests",
+          "Write Shared Verdict",
+          "Reporter Posts Draft"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "weaving in the autonomous weekly PR testing pattern from ai_pr_review_agent_team cleanly",
+          "trigger_word": "verdict",
+          "pause_after_ms": 400,
+          "text": "Alongside 2 AM triage, look how our copilot ALSO runs weekly autonomous PR testing straight from `ai_pr_review_agent_team`! Three clean roles run in sequence: a Product Manager role selects open PRs touching billing or auth. An Engineer role clones the branch into a disposable sandbox to run real unit tests and diagnose failures, and a Reporter summarizes the pass/fail brief! Because bot handoffs are one-way, all three roles write to ONE shared Verdict Store keyed by `review_id` so zero test evidence gets dropped in handoff!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "enforcing the strict read-only GitHub permission rule",
+          "trigger_word": "approve",
+          "pause_after_ms": 750,
+          "text": "Crucial safety boundary from `ai_pr_review_agent_team`: our GitHub token is strictly READ-ONLY! The QA team CANNOT approve PRs, CANNOT merge code, and CANNOT spam public customer comments! It posts a concise private summary into `#eng-triage` for human engineers to act on!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Observability, PII Log Scrubbing & Incident Action Drafts",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 Safe Ops Guards",
+        "rungs": [
+          "Scrub PII From Logs",
+          "0 Prod Write Keys",
+          "Draft Rollback Command",
+          "Immutable Audit Log"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "catching the subtle PII-in-logs leak before Datadog snippets hit the LLM",
+          "trigger_word": "catch",
+          "pause_after_ms": 750,
+          "text": "Catch one huge InfoSec detail on log triage! Application logs occasionally contain stray customer emails, IP addresses, or bearer headers! Our MCP Bridge runs a fast regex PII scrubber across every Datadog log line BEFORE passing those four kilobytes to our Zero-Data-Retention LLM!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing how human-in-the-loop rollback commands feel blazingly fast without giving AI the trigger",
+          "trigger_word": "rollback",
+          "pause_after_ms": 400,
+          "text": "At two oh-three AM, the copilot hands the sleepy SRE a crystal-clear diagnosis: 'Commit `9f3a` deployed 6 minutes ago added a non-concurrent index locking `orders`. Suggested rollback command: `kubectl rollout undo deployment/api`. ' The human engineer verifies in ten seconds and runs the rollback cleanly!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Offline Testing & Keyless CI Tool-Allowlist Audits",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Zero-Drift CI Audit",
+        "left_tag": "CI GATE",
+        "left_text": "Run --list-tools Offline",
+        "wall_text": "DIFF",
+        "right_tag": "ASSERT SAFE",
+        "right_text": "0 Write Tools · 4KB Cap",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "highlighting the keyless discovery test in CI",
+          "trigger_word": "list",
+          "pause_after_ms": 400,
+          "text": "Run `--list-tools` offline on every CI pull request! Assert that zero mounted tools match `write`, `delete`, `merge`, `restart`, or `exec`, assert that a mock 50KB log dump truncates cleanly to 4KB. Assert a looping mock tool stops cleanly at Call Eight!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting graceful degradation when one upstream MCP server is down during an outage",
+          "trigger_word": "apply",
+          "pause_after_ms": 750,
+          "text": "And apply Invariant Twelve! If Datadog itself is degraded during an incident, the copilot marks `Datadog: UNREACHABLE` cleanly and still analyzes GitHub deploys and AWS CloudWatch without halting the whole triage run!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "All-Keys Mega-Agent vs. Least-Privilege Scoped Specialists",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Blast vs. Precision",
+        "bad_tag": "ALL KEYS",
+        "bad_text": "120 Tools",
+        "bad_meta": "CONFUSED · RISKY",
+        "good_tag": "ROUTER",
+        "good_text": "Read-Only + 8 Cap",
+        "good_meta": "4M · ZERO RISK",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "celebrating the huge MTTR reduction with zero added outage risk",
+          "trigger_word": "sres",
+          "pause_after_ms": 400,
+          "text": "SREs slash Mean Time to Diagnose from forty bleary-eyed minutes down to four calm minutes. InfoSec approves it rapidly because the copilot physically holds ZERO production write keys!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "closing on the specialist principle",
+          "trigger_word": "great",
+          "pause_after_ms": 750,
+          "text": "Great ops tools act like sharp diagnostic monitors, never unguarded hands near the production kill switch."
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Blueprint 22 Approved: Route Narrowly, Allowlist Read-Only, Bound Everything",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Blueprint 22 Ready",
+        "stamp": "LEAST PRIVILEGE",
+        "sub": "INTENT ROUTER · READ-ONLY MCP · 4KB & 8-CALL CAP",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "delivering the crisp closing blueprint rule with open-source credit",
+          "trigger_word": "route",
+          "pause_after_ms": 400,
+          "text": "Route intent to narrow read-only specialists, enforce `--tools` allowlists, 4KB payload caps. 8-call turn budgets inspired by Shubham Saboo's `awesome-llm-apps`, and keep humans on every merge and rollback!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Episode Seven on the Cross-Modal Supply Chain & Factory QA Assistant",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Blueprint Twenty-Two MCP Allowlist Config and `awesome-llm-apps` credit links in the guide! Next in Episode Seven, we build a Cross-Modal Supply Chain and Factory QA Assistant searching PDFs, dock photos, audio notes, and 1fps video frames natively!"
+        }
+      ]
+    }
+  ]
+}

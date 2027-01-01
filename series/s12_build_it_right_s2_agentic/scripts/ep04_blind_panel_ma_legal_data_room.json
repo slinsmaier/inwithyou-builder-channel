@@ -1,0 +1,313 @@
+{
+  "series_id": "s12",
+  "series_title": "Build It Right S2: Agentic & Vertical AI Apps",
+  "ep_num": "04",
+  "slug": "blind_panel_ma_legal_data_room",
+  "format": "blueprint",
+  "phase": "Season 2 · High-Stakes Review & Multi-Agent Panels",
+  "title": "Blueprint 20: Blind-Panel M&A & Legal Due Diligence Data Room",
+  "youtube_title": "Build It Right S2 Ep 04: Blind Multi-Agent M&A Data Room (3-Vendor Debate + Elastic Fleet)",
+  "mental_model": "Three Independent Law Firms Reviewing Sealed Binders Before Anonymized Cross-Examination",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · CORP DEV & LEGAL BUILDER",
+  "estimated_duration_sec": 495,
+  "corporate_hook": "During a $120M acquisition with a 14-day exclusivity clock, Corp Dev and outside counsel must screen 1,800 vendor contracts, IP assignments, and change-of-control clauses. Relying on one single LLM misses subtle liabilities and exhibits blind spots, while letting models see each other's drafts causes groupthink anchoring. Inspired by Shubham Saboo's awesome-llm-apps (`llm_panel_agent_team`, `ai_legal_agent_team`, and `agent_substrate_fleet`), Clara and Sam build a Blind-Panel Due Diligence Data Room.",
+  "tags": [
+    "blind llm panel multi agent review",
+    "m and a due diligence ai architecture",
+    "ai legal data room zero data retention",
+    "elastic agent snapshot fleet architecture",
+    "awesome llm apps shubham saboo",
+    "build it right corporate ai",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "llm_panel_agent_team",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team",
+        "note": "Round 1 blind parallel fan-out across 3 vendors followed by anonymized Round 2 cross-examination with UPHOLD/REJECT/CONCEDE/MISSED verdicts"
+      },
+      {
+        "name": "ai_legal_agent_team",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team",
+        "note": "Specialized legal extraction roles keeping final legal advice and sign-off strictly with human counsel, plus local/ZDR privacy options"
+      },
+      {
+        "name": "agent_substrate_fleet",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_substrate_fleet",
+        "note": "Multiplexing hundreds of long-running deal-room agents onto bounded workers by snapshotting idle state and restoring on demand"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "BUILD S2 · 04",
+    "phase_tag": "AGENTIC BLUEPRINT",
+    "headline": "Blind Deal Room",
+    "graphic_kicker": "3 VENDORS · ANONYMIZED DEBATE",
+    "graphic_big": "3-BLIND",
+    "graphic_sub": "NO ANCHORING · COUNSEL GATE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Running one single LLM sequentially over 1,800 M&A contracts (creating single-model blind spots) or chaining models where Reviewer B sees Reviewer A's name and lazily agrees, while keeping 200 idle deal containers burning cloud compute.",
+    "production_fix": "Architect a Deal-Isolated Blind Panel: (1) isolate each acquisition in a KMS-encrypted per-deal vault with Postgres `FORCE RLS` and strict ZDR / local Ollama tiering, (2) run Round 1 blind parallel extraction across 3 distinct model vendors on identical prompts, (3) strip vendor identities in Round 2 requiring explicit `UPHOLD / REJECT / CONCEDE / MISSED` verdicts on conflicts, (4) multiplex deal workers via snapshot-on-pause Elastic Fleets, and (5) require licensed human counsel sign-off on every red flag.",
+    "prompt_to_probe_ai": "Design our Blind-Panel M&A Data Room based on `llm_panel_agent_team`, `ai_legal_agent_team`, and `agent_substrate_fleet` in Shubhamsaboo/awesome-llm-apps: (1) per-deal `FORCE RLS` + ZDR/local model routing, (2) Round 1 blind parallel 3-vendor clause review with verbatim page citations, (3) anonymized Round 2 conflict debate emitting UPHOLD/REJECT/CONCEDE/MISSED verdicts (no naive majority vote), (4) snapshot-based elastic worker queue, and (5) human counsel sign-off queue.",
+    "arb_infosec_question": "How do we guarantee Deal Alpha's NDA documents never bleed into Deal Beta or LLM provider training logs, how do we eliminate single-model blind spots without anchoring bias, and who holds final legal sign-off?",
+    "agent_rule": "For high-stakes M&A, legal, and compliance reviews, eliminate single-model blind spots and anchoring bias via Round-1 blind parallel multi-vendor review followed by anonymized Round-2 cross-examination, strictly inside per-deal ZDR/RLS vaults under human counsel sign-off."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Screening 1,800 M&A Contracts Inside 14 Days",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 20: Deals",
+        "stat": "1,800 Contracts",
+        "stat_label": "14-Day Exclusivity Clock",
+        "sub": "BLIND 3-VENDOR CROSS-EXAM",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp host opening Blueprint Twenty with open-source credit",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Four of Build It Right Season Two! Today we architect Blueprint Twenty: a Blind-Panel M&A and Legal Due Diligence Data Room! This build synthesizes three remarkable open-source patterns from Shubham Saboo's `awesome-llm-apps`: `llm_panel_agent_team`, `ai_legal_agent_team`, and `agent_substrate_fleet`."
+        },
+        {
+          "speaker": "Sam",
+          "style": "setting the ultra-high-stakes corporate acquisition deadline vividly",
+          "trigger_word": "acquisition",
+          "pause_after_ms": 400,
+          "text": "Imagine your company enters a fourteen-day exclusivity window on a one-hundred-twenty-million-dollar acquisition! The target dumps eighteen hundred customer agreements, IP assignments, and supplier leases into a virtual data room. Missing ONE buried change-of-control termination clause or uncapped indemnity can cost twenty million dollars after closing! Yet one single AI model has silent blind spots, and paying outside counsel to read all eighteen hundred pages line by line blows past the deadline!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling our three independent law firms mental model crisply",
+          "trigger_word": "binders",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: Three Independent Law Firms Reviewing Identical Sealed Binders in Separate Rooms Before Anonymized Cross-Examination! <short pause> Nobody peeks at another firm's notes in Round One, nobody knows which big-name firm wrote which critique in Round Two. ONLY issues that survive cross-examination reach your General Counsel!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Round 1 & Round 2: Eliminating Both Single-Model Blind Spots & Groupthink",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Blind Panel Protocol",
+        "nodes": [
+          "R1: 3 Vendors Blind",
+          "Strip Model Names",
+          "R2: Uphold / Concede",
+          "Counsel Final Verdict"
+        ],
+        "highlight_index": 2,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking through Round 1 blind parallel fan-out and Round 2 anonymized debate from llm_panel_agent_team",
+          "trigger_word": "anchoring",
+          "pause_after_ms": 1100,
+          "text": "Watch how `llm_panel_agent_team` eliminates anchoring bias cleanly! <short pause> In Round One, our orchestrator fans out the EXACT same contract and structured risk rubric in parallel to three distinct frontier model vendors, with ZERO cross-visibility! Each reviewer returns typed findings anchored to exact verbatim page-and-clause quotes! In Round Two, we strip ALL model identities, labeling them strictly `Reviewer A`, `Reviewer B`, and `Reviewer C`! Wherever findings disagree, each model MUST examine the competing citations and emit an explicit structured verdict: `UPHOLD`, `REJECT`, `CONCEDE`, or `MISSED`!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining why structured cross-examination crushes naive 2-out-of-3 majority voting",
+          "trigger_word": "majority",
+          "pause_after_ms": 400,
+          "text": "Notice why cross-examination beats naive two-out-of-three voting! Suppose ONLY Reviewer C spotted a subtle change-of-control poison pill buried in Exhibit D! Under majority vote, two models outvote one and bury a twenty-million-dollar bomb! Under Round Two cross-examination, Reviewers A and B read Reviewer C's exact Exhibit D quote and both return `MISSED -> CONCEDE`, immediately promoting that clause to High Severity!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Zero-Data-Retention, Local Ollama Tier & Deal-Walled Vaults",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Sealed Deal Vaults",
+        "left_tag": "DEAL ALPHA",
+        "left_text": "KMS Key A · Deal RLS · ZDR",
+        "wall_text": "AIRGAP",
+        "right_tag": "DEAL BETA",
+        "right_text": "KMS Key B · Zero Cross-Link",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "tackling the #1 General Counsel objection on confidential M&A NDAs",
+          "trigger_word": "nda",
+          "pause_after_ms": 400,
+          "text": "Every M&A lawyer immediately asks two hard NDA questions: first, do any target documents ever train external AI models? Second, what prevents Deal Alpha's secret valuation from leaking into Deal Beta's search results?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "wiring strict per-deal isolation, ZDR contracts, and local private-model routing",
+          "trigger_word": "enforce",
+          "pause_after_ms": 750,
+          "text": "We enforce strict Deal-Level Isolation! Every acquisition gets its own `deal_id` locked inside Postgres `FORCE RLS` (checking explicit `deal_memberships` per Okta user! ), its own KMS-encrypted S3 prefix, and its own isolated search index! All three cloud vendors run strictly under signed Enterprise Zero-Data-Retention API agreements, AND following `ai_legal_agent_team`. Our routing policy offers a 100 percent VPC-hosted local model tier for ultra-restricted defense or patent filings where NDAs forbid external APIs!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Compute Economics: Elastic Snapshot Fleets (Don't Pay for Idle Waiters!)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Elastic Actor Fleet",
+        "slip_title": "SUBSTRATE_FLEET.YAML",
+        "lines": [
+          "agents: 180 · workers: 20",
+          "pause: snapshot_to_s3()",
+          "resume: restore_worker()"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "connecting agent_substrate_fleet to real FinOps savings across 1,800 contracts",
+          "trigger_word": "idle",
+          "pause_after_ms": 400,
+          "text": "Now look at the infrastructure trap when reviewing eighteen hundred contracts over fourteen days! Teams spin up one dedicated container per deal workflow. Leaving two hundred containers sitting idle 92 percent of the day while waiting on external APIs or lawyer review clicks!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining the snapshot-on-pause Elastic Actor Fleet cleanly",
+          "trigger_word": "snapshot",
+          "pause_after_ms": 750,
+          "text": "Borrow the Elastic Actor pattern from `agent_substrate_fleet`! Multiplex two hundred stateful review agents cleanly onto just TWENTY shared workers! The instant an agent finishes a batch or pauses awaiting lawyer input, snapshot its workspace and state cleanly to encrypted Object Storage and free the worker! When the lawyer clicks 'Re-check Exhibit C' three hours later, restore that exact actor onto ANY free worker in two seconds! You pay for active concurrency, never idle wall-clock time!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Deterministic Routing & Cost Tiering Across 1,800 Documents",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Smart 2-Stage Funnel",
+        "rungs": [
+          "1. Fast Triage (1,800)",
+          "2. Blind Panel (Top 220)",
+          "3. Verify Dollar Caps",
+          "4. Counsel Sign-Off"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing how smart funneling cuts token costs by 80% without missing high-risk clauses",
+          "trigger_word": "funnel",
+          "pause_after_ms": 400,
+          "text": "Do we run three expensive frontier models across all eighteen hundred standard non-disclosure templates and office copier leases? No! Run a smart Two-Stage Funnel! Stage One uses fast cheap extraction plus deterministic keyword rules to tag all eighteen hundred files and flag every non-standard indemnity. IP assignment, MFN clause, or change-of-control trigger! Stage Two sends ONLY the two hundred twenty material contracts into the full Blind Three-Vendor Panel!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding post-generation numeric verification on liability caps and earn-out formulas",
+          "trigger_word": "deterministic",
+          "pause_after_ms": 750,
+          "text": "And run our deterministic Financial Claim Verifier over every extracted dollar liability cap, notice period. Earn-out percentage so zero swapped digits ever sneak into the acquisition summary!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "The Human Counsel Liability Boundary & Clean Deal Destruction",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Humans Own Legal Advice",
+        "left_tag": "BLIND AI PANEL",
+        "left_text": "Extract · Cross-Exam · Cite",
+        "wall_text": "SIGN-OFF",
+        "right_tag": "LICENSED COUNSEL",
+        "right_text": "Approve Risk · Edit SPA",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "keeping legal liability crystal clear and planning post-deal NDA destruction",
+          "trigger_word": "final",
+          "pause_after_ms": 750,
+          "text": "Two final legal locks make General Counsel cheer! Lock One: the AI panel ONLY surfaces cited risks and debate transcripts; licensed M&A attorneys mark every finding `Cleared`, `Renegotiate`, or `Price Chip`! Lock Two: if the acquisition is called off, our NDA obligates us to certify destruction of target files within ten days! Because every deal lives under its own isolated `deal_id` and KMS encryption key, cryptographic shredding plus certified deletion generates a signed Destruction Certificate in one click!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming offline legal-trap unit testing before any live deal runs",
+          "trigger_word": "poison",
+          "pause_after_ms": 400,
+          "text": "Test your Blind Panel offline against twenty synthetic M&A contracts seeded with hidden poison pills (buried Exhibit D assignment blocks. Silent auto-renewals, missing founder IP assignments) and verify Round Two cross-examination catches every single planted trap!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Single-Model Skim vs. Blind-Panel Elastic Data Room",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Skim vs. Cross-Exam",
+        "bad_tag": "1 LLM",
+        "bad_text": "Blind Spots",
+        "bad_meta": "$20M MISS",
+        "good_tag": "3-BLIND",
+        "good_text": "Debate + ZDR",
+        "good_meta": "FAST · SAFE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "summarizing the strategic deal edge",
+          "trigger_word": "corp",
+          "pause_after_ms": 400,
+          "text": "Corp Dev screens eighteen hundred files in forty-eight hours instead of two weeks, catches hidden poison pills one model alone misses. Walks into price negotiation armed with verbatim page citations!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "closing on the beauty of anonymized debate",
+          "trigger_word": "whenever",
+          "pause_after_ms": 750,
+          "text": "Whenever one missed detail can cost twenty million dollars, never trust a single voice. Run a blind panel and make every finding survive anonymized cross-examination."
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Blueprint 20 Approved: Blind Fan-Out, Anonymized Debate, Deal Vaults",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Blueprint 20 Ready",
+        "stamp": "PANEL VERIFIED",
+        "sub": "3-VENDOR BLIND · ELASTIC FLEET · DEAL ZDR",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "delivering the crisp closing blueprint rule with open-source credit",
+          "trigger_word": "isolate",
+          "pause_after_ms": 400,
+          "text": "Isolate every deal under per-deal `FORCE RLS` and ZDR. Run Round-1 blind 3-vendor reviews plus anonymized Round-2 cross-examination on an Elastic Snapshot Fleet inspired by Shubham Saboo's `awesome-llm-apps`. Keep final sign-off with human counsel!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Episode Five on the Guarded Support Triage & Refund Agent",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Blueprint Twenty Blind-Panel Rubric and `awesome-llm-apps` credit links in the guide! Next in Episode Five, we build a Guarded Customer Support Triage and Refund Agent behind a hard declarative YAML $50 counter cap!"
+        }
+      ]
+    }
+  ]
+}

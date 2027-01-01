@@ -1,0 +1,307 @@
+{
+  "series_id": "s12",
+  "series_title": "Build It Right S2: Agentic & Vertical AI Apps",
+  "ep_num": "02",
+  "slug": "autonomous_month_end_finance_verifier",
+  "format": "blueprint",
+  "phase": "Season 2 · Finance Close & Deterministic Verification",
+  "title": "Blueprint 18: Month-End Finance Close & Earnings Claim Verifier",
+  "youtube_title": "Build It Right S2 Ep 02: Finance Close & Earnings Narrative Verifier (Deterministic Post-Check)",
+  "mental_model": "Forensic CPA Red-Penciling Every Draft Footnote Against the Signed General Ledger",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · FP&A OPS BUILDER",
+  "estimated_duration_sec": 495,
+  "corporate_hook": "Every month-end close, FP&A teams spend four stressful nights explaining budget variances across 25 business units. When a team asks an LLM to draft the CFO board memo, the model pulls the right spreadsheet tab yet picks Q2 instead of Q3 and miscomputes YoY margin by 140 basis points. Inspired by Shubham Saboo's awesome-llm-apps (`financial_claim_verifier` & `earnings_call_analyst_agent`), Clara and Sam build a bullet-proof Finance Close Verifier.",
+  "tags": [
+    "finance close ai verifier architecture",
+    "financial claim verifier deterministic check",
+    "fp and a variance narrative llm",
+    "earnings call analyst quote timestamps",
+    "awesome llm apps shubham saboo",
+    "build it right corporate ai",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "financial_claim_verifier",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier",
+        "note": "Post-generation deterministic verification catching wrong fiscal column picks, unit errors, and miscomputed margins"
+      },
+      {
+        "name": "earnings_call_analyst_agent",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/earnings_call_analyst_agent",
+        "note": "Boilerplate filtering, quote-anchored insight cards with exact source timestamps, and hiding unresolved panels instead of fabricating chrome"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "BUILD S2 · 02",
+    "phase_tag": "AGENTIC BLUEPRINT",
+    "headline": "Finance Claim Verifier",
+    "graphic_kicker": "SQL LEDGER · PYTHON CHECK",
+    "graphic_big": "0.00 DRIFT",
+    "graphic_sub": "VERIFY EVERY DIGIT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Feeding raw ERP CSV exports or earnings transcripts into an LLM and pasting its fluent financial commentary straight into an executive board deck without deterministic arithmetic or fiscal-column verification.",
+    "production_fix": "Separate math from prose completely: (1) compute every variance, YoY delta, and gross margin in deterministic SQL/Python over integer-cent ERP tables, (2) let the LLM draft narrative referencing explicit typed `metric_id` tokens only, (3) run a post-generation deterministic Financial Claim Verifier over every extracted number, percentage, and period before rendering, and (4) hide unresolved variance panels cleanly for human FP&A comment instead of letting the LLM speculate.",
+    "prompt_to_probe_ai": "Design our Month-End Finance Close & Narrative Verifier using `financial_claim_verifier` and `earnings_call_analyst_agent` patterns from Shubhamsaboo/awesome-llm-apps: (1) deterministic SQL/Python engine computing all `BIGINT` cent totals and bps margins, (2) LLM narrative generator anchored strictly to verified `metric_id` citations and exact quote spans, (3) post-generation Python numeric/column verifier failing closed on any mismatch > 0.01%, and (4) UI hiding unresolved variance explanations rather than rendering speculative filler.",
+    "arb_infosec_question": "Can a single misread fiscal column or hallucinated margin percentage ever reach a CFO board memo without deterministic Python code flagging and blocking that sentence first?",
+    "agent_rule": "Never trust LLM arithmetic or table column reads in financial reporting. Compute every KPI deterministically in SQL/Python, run a post-generation Financial Claim Verifier over every draft number and period, and hide unresolved explanations for human input."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Turning 4 Nights of Variance Memos Into 40 Minutes",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 18: Finance",
+        "stat": "140 bps Error",
+        "stat_label": "Right Table · Wrong Fiscal Column",
+        "sub": "POST-GENERATION VERIFIER",
+        "accent": "brick"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm, crisp host opening Blueprint Eighteen with open-source credit",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Two of Build It Right Season Two! Today we architect Blueprint Eighteen: a Month-End Finance Close and Earnings Claim Verifier! This build draws directly from two brilliant open-source implementations by Shubham Saboo in `awesome-llm-apps`: `financial_claim_verifier` and `earnings_call_analyst_agent`."
+        },
+        {
+          "speaker": "Sam",
+          "style": "recounting the exact CFO horror story that kills naive FP&A AI tools",
+          "trigger_word": "cfo",
+          "pause_after_ms": 400,
+          "text": "Every FP&A Director wants AI to speed up month-end variance memos across twenty-five cost centers! So a builder feeds the NetSuite trial balance and Slack department updates into an LLM! The draft reads like Goldman Sachs prose. Then the CFO spots it five minutes before the Board meeting: the model retrieved the EXACT right page. Yet read Q2 instead of Q3 and overstated gross margin by one hundred forty basis points!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling our Forensic CPA mental model crisply",
+          "trigger_word": "forensic",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: A Forensic CPA Red-Penciling Every Draft Footnote Against the Signed General Ledger! <short pause> The junior writer drafts crisp executive prose, while deterministic Python acts as the merciless CPA ticking and tying every single dollar sign, basis point. Fiscal quarter BEFORE the page leaves the printer!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Core Discovery: Perfect Retrieval Still Fails Without Post-Verification",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Retrieval Is Not Proof",
+        "left_tag": "LLM PROSER",
+        "left_text": "Picks Wrong Column Or Unit",
+        "wall_text": "CHECK",
+        "right_tag": "PYTHON CPA",
+        "right_text": "Verifies Every Digit & Period",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the central insight from financial_claim_verifier sharply",
+          "trigger_word": "insight",
+          "pause_after_ms": 1100,
+          "text": "Here is the crucial insight highlighted in `financial_claim_verifier`! <short pause> Most teams think hallucinations happen because RAG retrieved the wrong document. In finance, EVEN WHEN retrieval finds the 100 percent exact right 10-Q table or trial balance. LLMs routinely pick the adjacent fiscal column, confuse millions with thousands, or miss a minus sign on negative margin deltas! Pre-retrieval RAG alone NEVER solves financial accuracy!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing why deterministic SQL must calculate all numbers before the LLM speaks",
+          "trigger_word": "compute",
+          "pause_after_ms": 400,
+          "text": "So our Rule One in Blueprint Eighteen is ruthless: the LLM computes ZERO math! Deterministic SQL and Python compute every actual, budget, dollar variance, percentage delta. Gross margin in `BIGINT` cents FIRST, stamping each verified number with a unique `metric_id` like `M_EMEA_GM_Q3`!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 1 & 2: Certified Ledger Snapshot + Quote-Anchored Context",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Certified Input Pipeline",
+        "nodes": [
+          "Freeze Close Snapshot",
+          "SQL Computes All KPIs",
+          "Strip Call Boilerplate",
+          "Anchor Every Quote + TS"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "walking through the frozen period snapshot and quote-anchored transcript ingestion",
+          "trigger_word": "step",
+          "pause_after_ms": 400,
+          "text": "Step One freezes an immutable Postgres close snapshot tagged `close_period = '2026-Q4'` and `snapshot_hash`, so numbers never shift mid-review while accountants post late accruals! Step Two ingests department heads' Slack updates or earnings-call transcripts using the exact pattern from `earnings_call_analyst_agent`. Filter out safe-harbor boilerplate and greetings first, then anchor every qualitative driver card to an exact verbatim quote plus source message link or playback timestamp!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing out how clean structured inputs shrink prompt tokens and noise",
+          "trigger_word": "noise",
+          "pause_after_ms": 750,
+          "text": "Stripping legal safe-harbor boilerplate and feeding pre-computed metric JSON cuts token noise by sixty percent! It also removes the messy multi-column ASCII tables that trip up language models."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: The Post-Generation Deterministic Financial Claim Verifier",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Tick-and-Tie Verifier",
+        "slip_title": "CLAIM_VERIFIER.PY",
+        "lines": [
+          "for c in parse_claims(draft):",
+          "  assert c.val == ledger[c.id]"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the exact post-generation verification loop cleanly",
+          "trigger_word": "watch",
+          "pause_after_ms": 750,
+          "text": "Now watch the magic of Layer Three: the Deterministic Post-Generation Verifier! <short pause> The LLM drafts a clean executive paragraph embedding explicit tags like `[M_EMEA_REV_Q4]` alongside every figure. Before any human sees that draft, pure Python scans the text for EVERY dollar figure, percentage, basis-point shift, and quarter name! It matches each one against the certified Postgres ledger! If the prose wrote `14. 2%` when `M_EMEA_GM_Q4` is `12. 8%`, or wrote `Q2` instead of `Q4`, Python rejects that claim with a red `NUMERIC_MISMATCH` flag and triggers one bounded repair pass!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming what happens if a second repair still fails",
+          "trigger_word": "second",
+          "pause_after_ms": 400,
+          "text": "If the second repair pass still fails verification, the sentence is quarantined with a loud yellow human-edit banner and NEVER ships into the board PDF export! Zero silent drift, zero embarrassing boardroom corrections!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Invariant 12 in Action: Hide Unresolved Chrome Instead of Fabricating",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "No Speculative Filler",
+        "left_tag": "MISSING DRIVER",
+        "left_text": "No Quote For -$420K Shift",
+        "wall_text": "HIDE",
+        "right_tag": "CLEAN ACTION",
+        "right_text": "Flag Owner · Hide Fake AI",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "spotlighting one of the smartest UI rules from earnings_call_analyst_agent",
+          "trigger_word": "emea",
+          "pause_after_ms": 400,
+          "text": "What if EMEA travel spend spiked four hundred twenty thousand dollars this quarter, yet zero Slack messages or transcripts explain WHY? A standard chatbot panics and invents plausible-sounding fluff like 'seasonal conference activity! '."
+        },
+        {
+          "speaker": "Clara",
+          "style": "enforcing Invariant 12 cleanly in the product UI",
+          "trigger_word": "unresolved",
+          "pause_after_ms": 750,
+          "text": "Follow Invariant Twelve from `earnings_call_analyst_agent`: hide unresolved narrative panels completely instead of fabricating filler! Render ONLY the verified numeric variance (`+$420,000`) plus one crisp button: `Request Explanation From EMEA VP`! Finance leaders trust software that admits cleanly what it does not know!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Vault Schema, SOX Audit Trail & Zero-Data-Retention Security",
+      "visual": {
+        "layout": "ladder",
+        "headline": "SOX-Ready Finance Vault",
+        "rungs": [
+          "close_snapshots (Immutable Hash)",
+          "verified_metrics (BIGINT Cents)",
+          "narrative_claims (Pass / Reject Log)",
+          "Zero-Data-Retention LLM Gateway"
+        ],
+        "highlight_index": 0,
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking through the SOX compliance and ZDR guardrails needed for material non-public financials",
+          "trigger_word": "material",
+          "pause_after_ms": 750,
+          "text": "Pre-release quarterly financials are Material Non-Public Information under SEC insider-trading rules! So four security locks are mandatory: Okta SSO restricted strictly to the `fpa-close-insider` group, Postgres `FORCE RLS` separating divisional views. An enterprise Zero-Data-Retention LLM endpoint so zero earnings figures ever touch provider logs or training sets. An append-only `narrative_claims` audit table recording every verified calculation and human CFO sign-off!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming offline regression testing on tricky historical earnings quarters",
+          "trigger_word": "golden",
+          "pause_after_ms": 400,
+          "text": "Build an offline Golden Eval set from four prior closed quarters with deliberate traps: negative margin swings, currency conversions from EUR to USD, and swapped Q2/Q3 columns! Assert 100 percent verifier catch rate in CI before any prompt update ships!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Raw Spreadsheet Chat vs. Verified CPA Close Workbench",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Guesswork vs. Audited",
+        "bad_tag": "CHAT + CSV",
+        "bad_text": "LLM Math",
+        "bad_meta": "140 BPS ERROR",
+        "good_tag": "VERIFIER",
+        "good_text": "Python Check",
+        "good_meta": "0.00 DRIFT",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "celebrating the real-world close acceleration",
+          "trigger_word": "cuts",
+          "pause_after_ms": 400,
+          "text": "FP&A cuts variance commentary prep from four late nights down to forty calm minutes. Every single digit inside the board deck carries clickable SQL lineage plus a verified CPA checksum!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "locking in the core rule for financial AI",
+          "trigger_word": "never",
+          "pause_after_ms": 750,
+          "text": "Let LLMs explain verified variances in clean executive English, NEVER let an LLM own a calculator or invent an unverified reason."
+        }
+      ]
+    },
+    {
+      "act_num": 8,
+      "label": "Blueprint 18 Approved: Compute in SQL, Verify Every Digit in Python",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Blueprint 18 Ready",
+        "stamp": "CPA VERIFIED",
+        "sub": "BIGINT SQL · POST-VERIFIER · ZDR · HIDE UNRESOLVED",
+        "tone": "pass",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "delivering the punchy closing blueprint rule with open-source credit",
+          "trigger_word": "compute",
+          "pause_after_ms": 400,
+          "text": "Freeze immutable close snapshots, compute every KPI in deterministic SQL. Run a post-generation Financial Claim Verifier inspired by Shubham Saboo's `awesome-llm-apps`, and hide unresolved drivers cleanly!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "teasing Episode Three on Sandboxed Executive BI Dashboards & Generative UI",
+          "trigger_word": "next",
+          "pause_after_ms": 750,
+          "text": "Grab our Blueprint Eighteen Claim-Verifier Spec and `awesome-llm-apps` credit links in the guide! Next in Episode Three, we build a Sandboxed Executive Dashboard and Generative UI Canvas using shared AG-UI state, MCP Apps iframes, and isolated E2B sandboxes!"
+        }
+      ]
+    }
+  ]
+}
