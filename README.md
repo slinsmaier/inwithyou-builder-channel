@@ -3,13 +3,14 @@
 **An open, free enablement channel and production factory building 25.0 hours of practical, zero-fluff video, audio, and written guardrails for non-technical corporate builders (PMs, Ops, Finance, Strategy, Legal, Internal Innovators) using AI coding tools inside real enterprises.**
 
 - **Studio Hub:** https://inwithyou.com/
-- **Series 01 Flagship Repo:** https://github.com/slinsmaier/System-arch-non-eng (`1.25h`, 22 modules, live at https://inwithyou.com/architecture/)
+- **Drop-In Master Operating System:** [`MASTER_25H_AGENTS.md`](MASTER_25H_AGENTS.md) *(Unified 7-Pillar Enterprise Guardrail Pack distilled from all 15 series / 294 episodes!)*
+- **Series 01 Flagship Repo:** https://github.com/slinsmaier/System-arch-non-eng (`1.24h`, 22 modules, live at https://inwithyou.com/architecture/)
 - **House Style:** InWithYou Editorial System (`#faf7f1` Editorial Paper / `#111815` Forest Cinema · `Fraunces` + `Inter` + `IBM Plex Mono` · `visual-explainer-designer` <= 20 words per 1080p frame)
 - **Locked Content Voice:** Two-host `Clara` (`en-US-AriaNeural`) + `Sam` (`en-US-GuyNeural`) at natural `1.0x` with deterministic `400ms / 750ms / 1100ms` cognitive-density pauses (`-16 LUFS`).
 
 ---
 
-## 25-Hour Multi-Series Slate (14 Full Series Complete + S15 Capstone Halfway · 87.6%)
+## 25-Hour Multi-Series Slate (ALL 15 Full Series Complete · 294 Eps · 92.2%!)
 
 | # | Series | Physical Mental Model | Format | Exact Runtime | Status |
 | :---: | :--- | :--- | :--- | :---: | :--- |
@@ -27,14 +28,14 @@
 | **S12** | ["Build It Right" S2 — Agentic & Vertical AI Apps](series/s12_build_it_right_s2_agentic/README.md) | Live Vertical Agentic Blueprints (17–32) | Applied Deep Dive (16 eps) | `1.57 h` | **16/16 + 94.3m Cut 100% RENDERED & ARCHIVED ON DRIVE** |
 | **S13** | [Modern Data Platforms, dbt, Warehouses & BI Governance](series/s13_modern_data_bi_governance/README.md) | Municipal Water Treatment Plant | Punchy Data Track (18 eps) | `1.29 h` | **18/18 + 77.2m Cut 100% RENDERED & ARCHIVED ON DRIVE** |
 | **S14** | [Enterprise AI Governance, Legal, Procurement & Org Playbooks](series/s14_enterprise_ai_governance/README.md) | Corporate Boardroom & Regulatory Counsel | Punchy Exec Track (22 eps) | `1.53 h` | **22/22 + 91.6m Cut 100% RENDERED & ARCHIVED ON DRIVE** |
-| **S15** | [The Corporate Builder Capstone: Meridian Global End-to-End Build](series/s15_corporate_builder_capstone/README.md) | Skyscraper Build: Bedrock -> Ribbon Cutting | Flagship Capstone (18/36 ch) | `1.33 h` | **18/36 (Phases 1–3) 100% RENDERED & ARCHIVED ON DRIVE · Phases 4–6 Next!** |
-| | **TOTAL** | **14 Full Series + S15 Capstone Halfway (`S01–S15`)!** | **276 Episodes Validated** | **21.90 h / 25.00 h (`87.6%`)** | **276/276 Rendered & Drive-Archived (`0` backlog) · 28 Live on YouTube (`1.68 h`)** |
+| **S15** | [The Corporate Builder Capstone: Meridian Global End-to-End Build](series/s15_corporate_builder_capstone/README.md) | Skyscraper Build: Bedrock -> Ribbon Cutting | Flagship Capstone (36/36 ch) | `2.46 h` | **36/36 COMPLETE!** (`Ch 01–18` Rendered + Drive · `Ch 19–36` Queued TTS · [`MASTER_25H_AGENTS.md`](MASTER_25H_AGENTS.md)) |
+| | **TOTAL** | **15 FULL SERIES COMPLETE (`S01–S15`)!** | **294 Episodes Validated** | **23.04 h / 25.00 h (`92.2%`)** | **276 Rendered & Drive (`21.90 h`) · 18 Queued TTS (`S15 Ch 19–36`) · 28 Live YT (`1.68 h`)** |
 
 ---
 
 ## Open-Source Credits & Attribution
 
-- **[`Shubhamsaboo/awesome-llm-apps`](https://github.com/Shubhamsaboo/awesome-llm-apps)** created by **Shubham Saboo**: The 11 agent & app archetypes, canonical open-source reference builds (including `release_radar_agent`, `always_on_hn_briefing_agent`, `agentic_typed_rag_pydanticai`, `financial_claim_verifier`, `multimodal_agentic_rag`, `multimodal_video_moment_finder`, `knowledge_graph_rag_citations`, `corrective_rag`, `rag_database_routing`, `local_hybrid_search_rag`, `openai_remote_mcp_bridge`, `multi_mcp_agent_router`, `ai_agent_governance`, `ai_chess_agent`, `excaliflow_live`, `insurance_claim_live_agent_team`, `earnings_call_analyst_agent`, `ai-dashboard-canvas-agent`, `ai-deep-research-agent`, `ai-knowledge-explorer`, `mcp-apps-generative-ui-showcase`, `ai-mcp-app-builder`, `needle`, `ripple`, `llm_panel_agent_team`, `ai_vc_due_diligence_agent_team`, `ai_recruitment_agent_team`, `ai_legal_agent_team`, `agent_substrate_fleet`, `ai_pr_review_agent_team`, `ai_x402_paying_agent`, `agent_skills/evals`, `advisor-orchestrator-worker`, `self-improving-agent-skills`, and `plugins/open-capture`), empirical framework selection guide, 12 universal production invariants, and 5-layer testing checklist are credited across **55 episodes** spanning **S07 (`Ep 01–22`)**, **S08 (`Ep 06, 14–16`)**, **S09 (`Ep 07, 12–13`)**, **S10 (`Ep 06`)**, **S11 (`Ep 04–05, 10, 14`)**, **S12 (`Ep 01–16`)**, and **S15 Capstone (`Ch 14–18`)**. See the complete mapping in [series/s07_production_ai_agents/AWESOME_LLM_APPS_ATTRIBUTION.md](series/s07_production_ai_agents/AWESOME_LLM_APPS_ATTRIBUTION.md).
+- **[`Shubhamsaboo/awesome-llm-apps`](https://github.com/Shubhamsaboo/awesome-llm-apps)** created by **Shubham Saboo**: The 11 agent & app archetypes, canonical open-source reference builds (including `release_radar_agent`, `always_on_hn_briefing_agent`, `agentic_typed_rag_pydanticai`, `financial_claim_verifier`, `multimodal_agentic_rag`, `multimodal_video_moment_finder`, `knowledge_graph_rag_citations`, `corrective_rag`, `rag_database_routing`, `local_hybrid_search_rag`, `openai_remote_mcp_bridge`, `multi_mcp_agent_router`, `ai_agent_governance`, `ai_chess_agent`, `excaliflow_live`, `insurance_claim_live_agent_team`, `earnings_call_analyst_agent`, `ai-dashboard-canvas-agent`, `ai-deep-research-agent`, `ai-knowledge-explorer`, `mcp-apps-generative-ui-showcase`, `ai-mcp-app-builder`, `needle`, `ripple`, `llm_panel_agent_team`, `ai_vc_due_diligence_agent_team`, `ai_recruitment_agent_team`, `ai_legal_agent_team`, `agent_substrate_fleet`, `ai_pr_review_agent_team`, `ai_x402_paying_agent`, `agent_skills/evals`, `advisor-orchestrator-worker`, `self-improving-agent-skills`, and `plugins/open-capture`), empirical framework selection guide, 12 universal production invariants, and 5-layer testing checklist are credited across **56 episodes** spanning **S07 (`Ep 01–22`)**, **S08 (`Ep 06, 14–16`)**, **S09 (`Ep 07, 12–13`)**, **S10 (`Ep 06`)**, **S11 (`Ep 04–05, 10, 14`)**, **S12 (`Ep 01–16`)**, and **S15 Capstone (`Ch 14–18, 36`)**. See the complete mapping in [series/s07_production_ai_agents/AWESOME_LLM_APPS_ATTRIBUTION.md](series/s07_production_ai_agents/AWESOME_LLM_APPS_ATTRIBUTION.md).
 
 ---
 

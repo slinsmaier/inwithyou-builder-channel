@@ -1,0 +1,222 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "33",
+  "slug": "cloning_golden_template_and_builder_guild",
+  "format": "capstone",
+  "phase": "Phase 6 · Boardroom ROI, V2 Roadmap & Master 25-Hour OS",
+  "title": "Capstone Ch 33: Extracting Our Golden Template & Launching Meridian's 30-Day Builder Guild",
+  "youtube_title": "Corporate Builder Capstone Ch 33: Scaling From 1 Hero App To 10 Safe Corporate Apps Via Golden Templates",
+  "mental_model": "Pre-Approved Architectural Blueprint Kit Letting Every Regional Builder Pour Safe Foundations Day 1",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 370,
+  "corporate_hook": "One hero app saves $1.4M; a reusable Golden Starter Template transforms the whole company! Clara and Sam strip Meridian Spend Hub's core plumbing into `meridian-app-starter` (SSO, FORCE RLS, ZDR Gateway, 6 CI Gates, AGENTS.md) and train 20 business builders through a safe 30-day guild.",
+  "tags": [
+    "enterprise golden template repo ai",
+    "30 day corporate builder guild training",
+    "scaling citizen builders safely infosec",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 33",
+    "phase_tag": "ORG MULTIPLIER",
+    "headline": "Clone Golden Starter",
+    "graphic_kicker": "1 HERO APP -> 10 SAFE APPS",
+    "graphic_big": "10X TEAM",
+    "graphic_sub": "PRE-CLEARED REPO + 30D GUILD"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Letting every eager Operations, Finance, and Marketing lead open AI coding tools from a blank folder, repeating the exact same localStorage, superuser SQL, and leaked-key mistakes ten times over.",
+    "production_fix": "Extract Meridian's battle-tested plumbing into ONE InfoSec-pre-cleared `meridian-app-starter` GitHub template (Okta OIDC, `NOBYPASSRLS` + `FORCE RLS`, regional ZDR Gateway, YAML Policy Gate, 6 CI Gates, Terraform FinOps caps, and tailored `AGENTS.md`) and certify new business builders through a hands-on 30-day Corporate Builder Guild.",
+    "prompt_to_probe_ai": "Design Meridian Global's reusable `meridian-app-starter` template repository and 30-Day Builder Guild curriculum (`docs/GOLDEN_STARTER.md`): list the 7 pre-wired security and ops modules inherited automatically on `Use This Template`, outline the 4-week hands-on builder certification project, and define our Hub-and-Spoke graduation path.",
+    "arb_infosec_question": "When Finance or HR spins up App Number Two next month, how much of our InfoSec, SSO, RLS, and ZDR review comes pre-cleared automatically by inheriting the Golden Template?",
+    "agent_rule": "Multiply enterprise builder velocity safely by extracting proven SSO, RLS, ZDR Gateway, Policy Gate, FinOps, and CI scaffolding into one pre-cleared Golden Template paired with hands-on builder certification."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Moving From One Hero Builder To A Safe Company-Wide Capability",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Kit Beats Chaos",
+        "bad_tag": "BLANK",
+        "bad_text": "10 Repeat Bugs",
+        "bad_meta": "InfoSec Flood",
+        "good_tag": "STARTER",
+        "good_text": "SSO + RLS Ready",
+        "good_meta": "80% Pre-Cleared",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "zooming out from one app to enterprise-wide operating leverage",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Thirty-Three! After Meridian's boardroom win, Supply Chain, Customer Success, and HR all ask the same question: 'How do WE build safe internal AI tools like Spend Hub?' Watch the organizational fork in the road! If twenty eager managers start from blank folders with raw AI coding tools, InfoSec drowns in twenty repeat reviews!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the pre-approved architectural blueprint kit mental model cleanly",
+          "trigger_word": "kit",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A City-Approved Master Blueprint Kit Where Plumbing, Fire Sprinklers, Electrical Breakers, And Seismic Steel Come Pre-Certified Out Of The Box! Builders focus 100 percent on their business problem instead of reinventing authentication!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Inside `meridian-app-starter`: 7 Pre-Cleared Guardrails In One Click",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Starter Kit",
+        "slip_title": "starter/",
+        "lines": [
+          "1-2. SSO + RLS",
+          "3-4. ZDR + Policy",
+          "5-6. CI + 0-PII",
+          "7. AGENTS + Caps"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "packaging Meridian's proven plumbing into a 1-click GitHub Template repo",
+          "trigger_word": "click",
+          "pause_after_ms": 400,
+          "text": "Together with Core Engineering and InfoSec, we strip Spend Hub's vendor logic out and publish `meridian-app-starter`! One click on 'Use This Template' gives certified builders Okta OIDC cookies, `NOBYPASSRLS` Postgres, regional ZDR Gateway, and our YAML Policy Gate! It also wires zero-PII JSON logging, six fast CI gates, Terraform FinOps caps, and Meridian's Master `AGENTS. md`!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing the massive InfoSec review acceleration from pre-cleared templates",
+          "trigger_word": "certified",
+          "pause_after_ms": 1100,
+          "text": "Watch what happens to security review speed! <short pause> Because InfoSec already certified `meridian-app-starter`, eighty percent of every new app's architecture comes pre-cleared on Day One! Security reviews ONLY the twenty percent net-new data sources and `policy. yaml` permissions, cutting approval time from six weeks down to two days!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Running Meridian's Hands-On 30-Day Corporate Builder Guild",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "30-Day Guild",
+        "nodes": [
+          "W1: PRD + Threat",
+          "W2: Starter + SQL",
+          "W3: AI + Evals",
+          "W4: Mock ARB"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structuring a practical 4-week hands-on certification cohort for non-engineers",
+          "trigger_word": "guild",
+          "pause_after_ms": 750,
+          "text": "Never hand out cloud sandbox keys without practical safety training! Launch Meridian's thirty-day Corporate Builder Guild taking twenty sharp Operations, Finance, Legal, and Supply Chain builders through four practical weeks! Week One: lock a 1-page PRD, P&L baseline, and Threat Model. Week Two: clone `meridian-app-starter` and model clean Postgres tables. Week Three: wire guarded RAG and golden evals. Week Four: present a ten-minute Mock ARB Demo!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "issuing real staging sandbox clearance strictly upon graduation",
+          "trigger_word": "certified",
+          "pause_after_ms": 400,
+          "text": "Graduates who pass Mock ARB with zero leaked secrets and green CI earn certified Builder Sandbox access, turning shadow AI risk into governed internal innovation!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Hub-And-Spoke Graduation Pipeline (Keeping Quality High At Scale)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "3-Tier Ladder",
+        "rungs": [
+          "T1: Sandbox (<15)",
+          "T2: Pilot (15-50)",
+          "T3: Core Eng (>50)",
+          "Sunset On Kill"
+        ],
+        "highlight_index": 2,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "locking clear lifecycle rules so pilot prototypes never rot into zombie apps",
+          "trigger_word": "lifecycle",
+          "pause_after_ms": 400,
+          "text": "Our Hub-and-Spoke governance sets a crystal-clear three-tier app lifecycle! Tier One: small team tools under fifteen users run safely inside capped Guild sandboxes. Tier Two: departmental pilots pass our InfoSec packet and 60-day CFO charter. Tier Three: winners crossing fifty daily staff graduate into Core Engineering co-ownership just like Spend Hub, while underperforming pilots sunset cleanly at Day Sixty!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting zero zombie apps piling up unmaintained cloud spend",
+          "trigger_word": "zombie",
+          "pause_after_ms": 750,
+          "text": "Every sandbox tool carries an automatic ninety-day renewal check! Either a real business owner confirms active ROI or Terraform tears it down cleanly, zero forgotten zombie apps! Clean template inheritance plus automatic ninety-day lifecycle checks keep Meridian fast and secure simultaneously!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Cohort One Ships 3 Safe High-ROI Tools In 60 Days!",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Cohort 1 Output",
+        "stat": "3 Safe Apps Live",
+        "stat_label": "Customs · Renewals · Quality",
+        "sub": "ZERO SECURITY INCIDENTS",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "celebrating real enterprise transformation across Meridian Global",
+          "trigger_word": "cohort",
+          "pause_after_ms": 750,
+          "text": "Watch Cohort One's real output inside sixty days! Supply Chain ships a Customs Tariff Verifier, Customer Success ships a Renewal Radar, and Manufacturing ships a Quality Spec Finder! All three run on `meridian-app-starter` with Okta SSO, `FORCE RLS`, ZDR gateways, and zero security incidents!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "bridging into Chapter 34's M&A integration stress test",
+          "trigger_word": "acquisition",
+          "pause_after_ms": 400,
+          "text": "And six months later, Meridian Global announces a major European acquisition, putting our multi-region architecture to the ultimate real-world growth test in Chapter Thirty-Four!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 33 Locked: Golden Starter Kit & 30-Day Builder Guild Live!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 33 Complete",
+        "stamp": "GUILD & KIT LIVE",
+        "sub": "Pre-Cleared Starter · 30d Guild · 3 New Safe Apps",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close transitioning into Chapter 34 (M&A Onboarding & Multi-Region Scale)",
+          "trigger_word": "blueprint",
+          "pause_after_ms": 1100,
+          "text": "Chapter Thirty-Three is locked! <short pause> One pre-certified blueprint kit and a thirty-day guild multiplied Meridian's safe builder output tenfold! Next up in Chapter Thirty-Four: onboarding a newly acquired 600-person European logistics firm onto Meridian Spend Hub in fourteen days flat!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our `meridian-app-starter` manifest and 30-Day Builder Guild syllabus inside the Chapter Thirty-Three study guide! See you in Chapter Thirty-Four!"
+        }
+      ]
+    }
+  ]
+}

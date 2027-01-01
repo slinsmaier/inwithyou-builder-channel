@@ -1,0 +1,222 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "24",
+  "slug": "production_finops_and_22_point_preflight_gate",
+  "format": "capstone",
+  "phase": "Phase 4 · InfoSec, ARB, Chaos Testing, Observability & FinOps",
+  "title": "Capstone Ch 24: Production FinOps Breakers & Our 22-Point Pre-Flight Launch Gate",
+  "youtube_title": "Corporate Builder Capstone Ch 24: Final Cloud FinOps Caps & 22-Point Go-Live Flight Check",
+  "mental_model": "Commercial Pilot Reading Every Single Pre-Flight Switch Out Loud Before Requesting Runway Clearance",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "Phase Four wraps up! Before Meridian's Spend Hub opens its doors to live Procurement, Finance, and Legal staff in Phase Five, Clara and Sam lock hard cloud + AI FinOps budget alerts and walk through our complete 22-Point Enterprise Pre-Flight Checklist with zero skipped boxes.",
+  "tags": [
+    "cloud finops budget alerts llm caps",
+    "production readiness 22 point checklist",
+    "enterprise software go live gate",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 24",
+    "phase_tag": "PHASE 4 FINALE",
+    "headline": "22-Point Launch Gate",
+    "graphic_kicker": "FINOPS CAPS · ALL 5 WINGS GREEN",
+    "graphic_big": "22 / 22",
+    "graphic_sub": "CLEARED FOR PILOT TAKEOFF!"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Launching into production with uncapped cloud autoscaling, zero billing alerts, and informal verbal 'looks ready to me!' sign-offs that overlook one critical cookie flag or backup check.",
+    "production_fix": "Tag every Meridian resource (`cost_center=spend_hub`, `env=prod`, `region=us|eu`), set hard cloud + AI billing alerts at 50%/80%/100% plus automated container max-instance caps, and complete a signed 22-Point Pre-Flight Go-Live Checklist spanning all 5 Bank Headquarters Wings before opening traffic.",
+    "prompt_to_probe_ai": "Audit Meridian Global's Spend Hub against the full 22-Point Corporate System Architecture Pre-Flight Checklist (Wings 1–5) plus Cloud/AI FinOps controls: verify resource cost tags, max Cloud Run container caps, 50/80/100% billing alerts, Redis daily AI token breakers, and generate a signed `docs/GO_LIVE_CHECKLIST.md` readiness report.",
+    "arb_infosec_question": "What is our exact worst-case monthly cloud plus AI bill if a runaway bug fires all weekend, and have all 22 pre-flight readiness checks been verified with links before takeoff?",
+    "agent_rule": "Lock FinOps cost tags, max autoscaling caps, 50/80/100% billing alerts, and a signed 22-Point Pre-Flight Readiness Checklist spanning all 5 architectural wings before opening production to users."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Zero Surprise $15K Cloud Bills: Meridian's 4-Layer FinOps Fence",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "4 Cost Fences",
+        "slip_title": "FINOPS.yaml",
+        "lines": [
+          "tags: app + region",
+          "pods: max=10 HARD",
+          "ai: $25/sub/day",
+          "alerts: 50/80/100%"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "opening the Phase 4 finale with concrete FinOps cost armor",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Twenty-Four, closing out Phase Four of our Meridian Global Capstone! Tomorrow we open Meridian Spend Hub to real pilot employees! First, lock down FinOps so a weekend traffic loop can NEVER hand our CFO a fifteen-thousand-dollar surprise invoice! We build a four-layer cost fence right inside Terraform!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "listing every hard ceiling protecting our $600/month run rate",
+          "trigger_word": "ceiling",
+          "pause_after_ms": 400,
+          "text": "Fence One: mandatory cost tags (`app=spend_hub`, `region=us|eu`) on every single database, bucket, and container so Finance sees exact unit cost automatically! Fence Two: hard Cloud Run `max_instances = 10` autoscaling ceiling! Fence Three: our twenty-five-dollar daily AI gateway breaker per subsidiary! Fence Four: automated cloud billing alerts at fifty, eighty, and one hundred percent of our monthly budget!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Our Final Pre-Flight Check: Wings 1 & 2 (Boundaries, Contracts, State & Locks)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Wings 1-2",
+        "nodes": [
+          "W1: 5 Layers",
+          "W1: 4 UI + S3",
+          "W2: CDN + Private",
+          "W2: Stateless + Keys"
+        ],
+        "highlight_index": 3,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "anchoring the commercial pilot pre-flight checklist mental model cleanly",
+          "trigger_word": "runway",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Commercial Airline Captain Reading Every Single Pre-Flight Switch Out Loud With Their Co-Pilot BEFORE Requesting Runway Takeoff Clearance! Even experienced pilots never rely on memory! Let us verify all five wings of our 22-Point Pre-Flight Checklist live!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "checking off Wings 1 and 2 cleanly with exact verified proofs",
+          "trigger_word": "stateless",
+          "pause_after_ms": 750,
+          "text": "Wing One, Core Foundations: five clean layers, server rules, typed `4xx`/`5xx` contracts, encrypted S3, four UI states, and our Monolith charter, ALL GREEN! Wing Two, Traffic and State: CDN hashed assets, `Cache-Control: private, no-store`, HTTPS plus `/health`, and stateless boxes! Add tenant-prefixed TTL Redis caches plus database `Idempotency-Key` locks, and Wing Two stands ALL GREEN!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Pre-Flight Check: Wings 3 & 4 (Postgres Integrity, SSO, FORCE RLS & Web Security)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Wings 3-4",
+        "rungs": [
+          "W3: Cents + FKs",
+          "W3: Index + ACID",
+          "W4: SSO + 60s",
+          "W4: RLS + SQL"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "verifying Data Integrity and Identity/Security wings thoroughly",
+          "trigger_word": "integrity",
+          "pause_after_ms": 1100,
+          "text": "Wing Three, Data Integrity: single managed Postgres with `BIGINT` cents, `CHECK` rules, and `ON DELETE RESTRICT` soft deletes! Pair that with 100x-tested composite indexes and single-transaction ACID variance writes, ALL GREEN! <short pause> Wing Four, Identity and Security: 4-role RBAC on every route, Okta SSO with `HttpOnly` cookies, and 60-second SCIM revocation! Verify `FORCE RLS` via `NOBYPASSRLS`, zero client secrets, parameterized SQL, CSP headers, and per-user rate limits, ALL GREEN!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting zero skipped switches across the entire security perimeter",
+          "trigger_word": "perimeter",
+          "pause_after_ms": 400,
+          "text": "Every single security perimeter switch links directly to an automated green CI test, never a manual pinkie promise!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Pre-Flight Check: Wing 5 (Queues, Scaling, PITR, Migrations & Supervised AI)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Wing 5 Green",
+        "bad_tag": "DEMO",
+        "bad_text": "No DLQ · No PITR",
+        "bad_meta": "Fails Week 1",
+        "good_tag": "MERIDIAN",
+        "good_text": "DLQ + 11m + Evals",
+        "good_meta": "Cleared Takeoff",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "completing Wing 5 (Production Ops & AI Boundaries) decisively",
+          "trigger_word": "verified",
+          "pause_after_ms": 400,
+          "text": "Wing Five, Production Ops and AI Boundaries! Async PDF queues returning `202 Accepted` with exponential backoff and DLQ plus HMAC webhook verification, GREEN! Scaling headroom proved to 10x load with PgBouncer, GREEN! Zero-PII structured JSON logs with `trace_id`, 11-minute verified PITR backup restore, and Expand-And-Contract SQL linting, GREEN! Regional ZDR AI Gateway, verified Hybrid RAG, Post-Generation Verifier, Blind Legal Panel, YAML Policy Gate, and 5-Tier 60-case Eval Suite, ALL GREEN!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "committing our signed GO_LIVE_CHECKLIST.md permanently into Git",
+          "trigger_word": "commit",
+          "pause_after_ms": 750,
+          "text": "Sam, InfoSec, and Engineering commit their co-signed `docs/GO_LIVE_CHECKLIST. md` straight into Git! Twenty-two out of twenty-two switches verified green!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Runway Cleared! Ready For Live Pilot Users In Phase 5",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Cleared For Launch",
+        "stat": "22 / 22 Switches",
+        "stat_label": "FinOps, InfoSec & ARB Signed",
+        "sub": "NEXT: PILOT, RED-TEAM & LAUNCH",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "celebrating finishing Phase 4 with rock-solid confidence",
+          "trigger_word": "cleared",
+          "pause_after_ms": 750,
+          "text": "Phase Four is 100 percent complete! Meridian Global's Spend Hub is officially cleared for takeoff across InfoSec, DPO, ARB, Chaos/PITR drills, Observability, Release Safety, and FinOps!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "teasing Phase 5's real-world launch and organizational adoption journey",
+          "trigger_word": "adoption",
+          "pause_after_ms": 400,
+          "text": "Now comes the moment of truth in Phase Five! We put real Procurement, Finance, and Legal staff into a friendly pilot and run a Red-Team Bash! Then we handle our first live incident cleanly and drive genuine global adoption!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Phase 4 Complete! Next Up: Phase 5, Friendly Pilot, Red-Team Bash & Handoff",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Phase 4 Complete!",
+        "stamp": "22 / 22 GO-LIVE GREEN",
+        "sub": "FinOps Locked · All 5 Wings Verified · Launch Next!",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp celebratory Phase 4 wrap bridging into Chapter 25 (Friendly Pilot Rollout)",
+          "trigger_word": "takeoff",
+          "pause_after_ms": 1100,
+          "text": "Phase Four of our Meridian Global Capstone is complete! <short pause> FinOps fences are armed and all twenty-two pre-flight switches stand green for takeoff! Next up in Chapter Twenty-Five, kicking off Phase Five: running Meridian's 2-Week Friendly Pilot with fifteen frontline buyers, Finance AP analysts, and Legal counsel!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Download our complete signed 22-Point `GO_LIVE_CHECKLIST. md` and FinOps Terraform caps inside the Chapter Twenty-Four study guide! See you in Phase Five!"
+        }
+      ]
+    }
+  ]
+}

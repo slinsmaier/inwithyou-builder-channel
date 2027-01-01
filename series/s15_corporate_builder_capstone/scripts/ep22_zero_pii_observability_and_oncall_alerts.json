@@ -1,0 +1,222 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "22",
+  "slug": "zero_pii_observability_and_oncall_alerts",
+  "format": "capstone",
+  "phase": "Phase 4 · InfoSec, ARB, Chaos Testing, Observability & FinOps",
+  "title": "Capstone Ch 22: Zero-PII Structured Logs, Trace IDs & High-Signal On-Call Alerts",
+  "youtube_title": "Corporate Builder Capstone Ch 22: Debugging One Failed Request In 60 Seconds Without Leaking PII",
+  "mental_model": "Aircraft Cockpit Flight Recorder Tracking Every Switch With Zero Passenger Names Printed On Tape",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "When a Frankfurt buyer says 'My contract upload failed ten minutes ago,' how does on-call pinpoint the exact root cause in 60 seconds without ever dumping confidential pricing or PII into Datadog or Cloud Logging? Clara and Sam wire Meridian's clean 3-pillar observability stack.",
+  "tags": [
+    "structured json logging traceid",
+    "pii scrubbing production logs enterprise",
+    "actionable on call alerts slos",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 22",
+    "phase_tag": "OBSERVABILITY",
+    "headline": "Zero-PII Flight Recorder",
+    "graphic_kicker": "TRACEID · ZERO PII · 5 ALERTS",
+    "graphic_big": "60 SEC",
+    "graphic_sub": "DEBUG ANY FAILURE CLEANLY"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Scattering unstructured `print()` or `console.log(req.body)` calls that dump supplier bank IBANs and contract pricing into shared log buckets, while setting 40 noisy CPU alerts everybody mutes.",
+    "production_fix": "Emit structured JSON logs propagating one `trace_id` across Browser -> API -> Postgres -> Redis Worker -> AI Gateway, attach an automated PII/secret redactor before log emission, and configure exactly 5 high-signal SLO alerts (5xx burn rate, p95 latency, DLQ growth, daily AI spend spike, and `POLICY_DENY` security events).",
+    "prompt_to_probe_ai": "Implement Meridian Global's structured observability middleware (`governance/telemetry.py`): generate/propagate `X-Trace-Id` across HTTP requests and Redis background jobs, emit structured JSON logs with automated regex/field scrubbing stripping IBANs, emails, and raw contract text, expose a `trace_id` error code in user UI banners, and define 5 actionable alert rules.",
+    "arb_infosec_question": "If an on-call engineer searches production logs to debug a failed PDF upload, is it guaranteed that zero supplier bank IBANs, employee emails, or raw contract paragraphs appear in log search?",
+    "agent_rule": "Emit PII-scrubbed structured JSON logs carrying a single end-to-end `trace_id` across web, queue, and AI layers, and alert strictly on user-facing symptoms, DLQ growth, spend spikes, and security blocks."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Raw console.log() Creates Both Blindness AND Privacy Breaches",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Zero-PII Logs",
+        "bad_tag": "RAW LOG",
+        "bad_text": "Dumps IBANs",
+        "bad_meta": "Privacy Breach",
+        "good_tag": "JSON+ID",
+        "good_text": "Scrubbed Trace",
+        "good_meta": "60s Debug",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calling out the silent corporate logging privacy trap clearly",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Twenty-Two! Watch one of the sneakiest ways otherwise secure apps fail privacy audits! A helpful builder prints `logger. info(request_payload)` while debugging! Suddenly confidential German pricing clauses, supplier bank IBANs, and employee emails sit in plain text inside shared cloud logs for ninety days!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the cockpit flight recorder mental model cleanly",
+          "trigger_word": "recorder",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: An Aircraft Cockpit Flight Recorder Tracking Every Exact Switch, Timestamp, And Pressure Reading With ZERO Passenger Names Or Private Conversations Printed On Tape! Today we wire Meridian's zero-PII observability!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "One Distributed trace_id Linking Browser Click To Background Worker",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "1 Trace ID",
+        "nodes": [
+          "UI #tr_9f4a",
+          "API sub_de",
+          "Worker OCR",
+          "Gateway 4c"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "tracing how one tiny trace_id saves hours of frantic Slack debugging",
+          "trigger_word": "generates",
+          "pause_after_ms": 400,
+          "text": "When any user clicks a button in Meridian Spend Hub, Layer Two generates one short unique `trace_id` like `tr_9f4a21`! That exact ID flows through FastAPI logs, travels inside our Redis PDF job payload, and tags our AI Gateway receipt. It even displays calmly on any amber user error banner as `Support Ref: tr_9f4a21`!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing the 60-second debugging magic when support pastes that one ID",
+          "trigger_word": "pastes",
+          "pause_after_ms": 1100,
+          "text": "Now picture Friday afternoon! <short pause> A Frankfurt buyer messages support: 'Upload failed, Ref `tr_9f4a21`!' On-call pastes ONE string into log search and views the full stitched timeline in five seconds! They see 180ms presigned upload, ClamAV clean, encrypted PDF OCR timeout, and clean DLQ quarantine. Total diagnosis: under sixty seconds!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Automated PII & Secret Scrubbing Middleware (Tested In CI!)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Clean JSON",
+        "slip_title": "log.json",
+        "lines": [
+          "trace_id: tr_9f4a",
+          "event: pdf_ok",
+          "ms: 14200 | tok: 4k",
+          "iban: [REDACTED]"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "making zero-PII logging automatic in code rather than relying on developer memory",
+          "trigger_word": "redactor",
+          "pause_after_ms": 750,
+          "text": "Never rely on humans remembering not to log sensitive fields! We wrap Python's JSON logger inside an allowlist serializer plus an automated PII redactor! Log lines emit ONLY numeric metrics, UUIDs, status codes, and event names, while regex scrubbers automatically replace any stray email address, IBAN, or bearer token with `[REDACTED]`!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "proving zero PII log leaks with an automated unit test",
+          "trigger_word": "asserts",
+          "pause_after_ms": 400,
+          "text": "Our CI test deliberately passes a fake German IBAN and contract clause through error handlers and asserts zero sensitive bytes ever reach stdout! That automated log-hygiene test guarantees no future pull request ever leaks customer data into Datadog or Cloud Logging!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Kill Alert Fatigue: Wire Strictly 5 High-Signal Actionable Alerts",
+      "visual": {
+        "layout": "ladder",
+        "headline": "5 Real Alerts",
+        "rungs": [
+          "5xx >1% (5m)",
+          "p95 >500ms",
+          "DLQ >5 Jobs",
+          "Spend + DENY"
+        ],
+        "highlight_index": 3,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "eliminating noisy CPU pings so every single page actually gets answered",
+          "trigger_word": "fatigue",
+          "pause_after_ms": 400,
+          "text": "Nothing ruins production ops faster than alert fatigue! When Slack fires forty trivial warnings a day about sixty-percent CPU blips, everyone mutes the channel and misses the real outage! Meridian configures strictly FIVE high-signal alerts tied straight to real user pain or security!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "linking every alert straight to a 1-click runbook URL",
+          "trigger_word": "runbook",
+          "pause_after_ms": 750,
+          "text": "Alert One: HTTP `5xx` error rate exceeds one percent for five minutes. Alert Two: dashboard p95 latency passes five hundred milliseconds. Alert Three: Dead-Letter Queue grows above five stuck contracts. Alert Four: daily AI gateway spend hits eighty percent of cap. Alert Five: ANY `POLICY_DENY` injection attempt! And EVERY alert includes a direct one-click link to its exact troubleshooting runbook! Keeping alerts tightly tied to user pain ensures on-call engineers act in seconds rather than muting Slack!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "A Live Health Dashboard That Even Non-Engineers Understand At A Glance",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "1 Glance Status",
+        "stat": "5 Green Lights",
+        "stat_label": "API · DB · Queue · AI · dbt",
+        "sub": "CLEAR FOR EXECS & ON-CALL",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "designing one clean operations cockpit understandable by both SREs and business owners",
+          "trigger_word": "cockpit",
+          "pause_after_ms": 750,
+          "text": "Finally, pin ONE clean five-panel operations cockpit showing API uptime, Postgres pool utilization, Redis queue depth, AI token burn, and overnight `dbt` test status! Both Sam AND Meridian's VP of Engineering can check system health in five seconds every morning!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting zero blind spots before inviting real pilot users",
+          "trigger_word": "blind",
+          "pause_after_ms": 400,
+          "text": "Zero blind spots, zero leaked customer data in logs, and zero noisy alert spam! Every morning at standup, business owners and platform engineers look at the exact same five green health lights!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 22 Locked: Zero-PII Flight Recorder, Trace IDs & 5 Actionable Alerts",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 22 Complete",
+        "stamp": "FLIGHT RECORDER ON",
+        "sub": "End-to-End Trace ID · PII Redacted · 5 SLO Alerts",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close transitioning into Chapter 23 (Zero-Downtime Migrations & Rollbacks)",
+          "trigger_word": "recorder",
+          "pause_after_ms": 1100,
+          "text": "Chapter Twenty-Two is locked! <short pause> Meridian's zero-PII flight recorder stitches every browser click through workers and AI calls cleanly with five actionable alerts! Next up in Chapter Twenty-Three: shipping database changes and new releases safely with zero-downtime Expand-And-Contract migrations and one-click rollbacks!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab `telemetry. py` and our 5-Alert SLO config inside the Chapter Twenty-Two study guide! See you in Chapter Twenty-Three!"
+        }
+      ]
+    }
+  ]
+}

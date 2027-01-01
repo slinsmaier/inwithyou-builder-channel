@@ -1,0 +1,220 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "31",
+  "slug": "day_60_cfo_board_pitch_and_verified_roi",
+  "format": "capstone",
+  "phase": "Phase 6 · Boardroom ROI, V2 Roadmap & Master 25-Hour OS",
+  "title": "Capstone Ch 31: The Day-60 CFO Board Pitch (Proving Verified P&L ROI With Zero Fluff)",
+  "youtube_title": "Corporate Builder Capstone Ch 31: Presenting Verified Hard-Dollar AI ROI To The CFO & Board",
+  "mental_model": "Audited Quarterly Earnings Packet Co-Signed By FP&A Letting Hard Ledger Numbers Speak",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 390,
+  "corporate_hook": "Phase Six begins! Day 60 has arrived. Sam walks back into Meridian Global's CFO office with our original Chapter 01 Pilot Charter in one hand and FP&A-audited Semantic Layer numbers in the other: $680K in verified annualized cash saved against $24K total build and run cost.",
+  "tags": [
+    "presenting ai roi to cfo and board",
+    "enterprise ai business case results",
+    "fp&a verified software savings",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 31",
+    "phase_tag": "PHASE 6 · BOARDROOM",
+    "headline": "Day-60 CFO ROI Pitch",
+    "graphic_kicker": "VERIFIED LEDGER · ZERO HYPE",
+    "graphic_big": "28X ROI",
+    "graphic_sub": "$680K SAVED · $24K COST"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Walking into a Day-60 executive review bragging about '4,200 AI prompts answered' and 'estimated hours saved' that the CFO immediately dismisses as soft unprovable vanity metrics.",
+    "production_fix": "Present a crisp 1-Page Board Scorecard co-signed by FP&A straight from the Certified Semantic Layer: compare Day-60 actuals directly against Day-0 Pilot Charter Scale and Kill Gates, separate hard P&L cash savings from operational speedups, disclose total fully loaded run cost honestly, and request a crisp V2 investment decision.",
+    "prompt_to_probe_ai": "Draft Meridian Global's 1-Page Day-60 Board & CFO ROI Memo (`docs/DAY60_BOARD_MEMO.md`): align directly against Chapter 01's Pilot Charter gates (`>=$250K` Scale Gate, `<2%` Math Error Kill Gate), pull FP&A-certified numbers from `fct_verified_savings`, disclose full cloud + token + engineering TCO transparently, and frame a sharp Go/No-Go ask for V2.",
+    "arb_infosec_question": "If the Board Audit Committee challenges our reported $680K savings figure tomorrow, can FP&A trace every single dollar back to a cancelled renewal notice or confirmed supplier credit memo in Postgres?",
+    "agent_rule": "Report Day-60 business impact strictly against Day-0 co-signed Pilot Charter gates using FP&A-verified ledger numbers, full transparent TCO, and zero speculative hours-saved vanity math."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Welcome To Phase 6: Walking Back Into The CFO's Office On Day 60",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Day-60 CFO Audit",
+        "stat": "$680K Verified",
+        "stat_label": "vs. $250K Scale Gate",
+        "sub": "CO-SIGNED BY FP&A",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "energetic Phase 6 launch returning full-circle to Chapter 01's CFO charter",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Phase Six, the Grand Finale of our Meridian Global Capstone! Sixty days ago in Chapter One, Meridian's CFO approved our eighteen-thousand-dollar pilot in twelve minutes flat! She set one crisp Scale Gate: prove at least two hundred fifty thousand dollars in verified savings with math error rates under two percent!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the audited earnings packet mental model cleanly",
+          "trigger_word": "ledger",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: An Audited Quarterly Earnings Packet Co-Signed By FP&A Where Hard Ledger Numbers Do Every Ounce Of Talking! Zero hand-waving, zero made-up 'hours saved' multipliers! Every single dollar links back to a real invoice credit or signed cancellation notice!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 1-Page Board Scorecard: Pilot Charter Targets vs. Audited Actuals",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Day-60 Results",
+        "slip_title": "BOARD.yaml",
+        "lines": [
+          "saved: $680K (2.7x)",
+          "cost: $24K (28x ROI)",
+          "errors: 0.14% (<2%)",
+          "audit: 0 Exceptions"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "presenting crisp audited figures straight from our dbt Gold Semantic Layer",
+          "trigger_word": "scorecard",
+          "pause_after_ms": 400,
+          "text": "Slide One puts our Day-Zero Pilot Charter directly beside our Day-Sixty FP&A-audited scorecard! Verified annualized savings from our `dbt` Gold mart: six hundred eighty thousand dollars across twelve countries, beating our two-hundred-fifty-thousand-dollar Scale Gate by nearly three-to-one! Three hundred ninety thousand came from halted unwanted auto-renewals, and two hundred ninety thousand came from recovered freight and SaaS overcharges!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "disclosing full honest TCO including cloud, tokens, and engineering time",
+          "trigger_word": "openly",
+          "pause_after_ms": 1100,
+          "text": "Now watch the move that earns instant boardroom respect: radical TCO honesty! <short pause> Sam reports EVERY cost openly: eighteen thousand pilot budget, six thousand in cloud containers, Postgres, Redis, and regional ZDR tokens, plus exact engineering hours! Even fully loaded, Meridian cleared a twenty-eight-to-one cash payback in sixty days, with zero security leaks and zero audit exceptions!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Separate Hard P&L Dollars From Secondary Operational Wins Cleanly",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Hard Cash First",
+        "bad_tag": "SOFT",
+        "bad_text": "'Saved 3K Hours'",
+        "bad_meta": "CFO Ignores",
+        "good_tag": "HARD P&L",
+        "good_text": "Credits + Cancels",
+        "good_meta": "Real Cash Flow",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining why keeping hard cash and speedups in two distinct tables wins CFOs",
+          "trigger_word": "table",
+          "pause_after_ms": 750,
+          "text": "Smart corporate builders NEVER mix hard cash savings with soft productivity estimates in one inflated headline! Put audited P&L cash impacts strictly in Table One. Put real operational speedups, Legal clause audits dropping from five days to ten seconds, and Procurement reviews dropping to thirty-four seconds, cleanly below as Table Two bonus proof!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing FP&A speaking up in the room to co-sign every figure",
+          "trigger_word": "confirms",
+          "pause_after_ms": 400,
+          "text": "Even better, our embedded FP&A partner sits right beside Sam in the boardroom and confirms every number live! When Finance presents your ROI alongside you, nobody doubts the spreadsheet!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Reporting Honest Operational Reality (Include Incident One & Lessons Learned!)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Radical Honesty",
+        "left_tag": "RISK BOX",
+        "left_text": "14m EU Failover + 2 P1s",
+        "wall_text": "PROVEN",
+        "right_tag": "HARDENED",
+        "right_text": "Auto-Breaker + 65 Evals",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "including a crisp Risk & Resilience box proving mature governance",
+          "trigger_word": "resilience",
+          "pause_after_ms": 400,
+          "text": "We dedicate one crisp box on Page One to Operational Resilience! We report our fourteen-minute Frankfurt AI failover honestly alongside the automated circuit breaker shipped afterward. Right below sit our eleven-minute PITR restore and our zero-exception SOC2 plus ISO 42001 audit result!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why executives trust leaders who surface bumps and fixes openly",
+          "trigger_word": "mature",
+          "pause_after_ms": 750,
+          "text": "Seasoned board members immediately recognize mature execution when a team shares a minor hiccup and the permanent systemic fix without hiding behind perfection!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Closing With One Crisp Ask: Funding V2 & Scaling Meridian's Builder Guild",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Board Asks",
+        "rungs": [
+          "1. $12K/yr Run Ops",
+          "2. Sharp V2 Wedge",
+          "3. 30d Builder Guild",
+          "4. Clone For App 2"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "closing the board pitch with three sharp, funded next decisions",
+          "trigger_word": "decisions",
+          "pause_after_ms": 750,
+          "text": "Never leave an executive meeting with 'Any questions?' End on three crisp funding decisions! One: lock twelve thousand dollars per year in durable cloud and AI operating budget under Core Engineering. Two: greenlight our tightly scoped V2 wedge covering duplicate SaaS seats and ERP draft sync. Three: fund Meridian's thirty-day Corporate Builder Guild so Finance, Ops, and Legal build safely using our golden template!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "reporting the unanimous boardroom green light",
+          "trigger_word": "approved",
+          "pause_after_ms": 400,
+          "text": "Every single request gets approved on the spot! Our CFO even asks how fast we can clone this exact architecture for Meridian's next internal bottleneck! Clean discovery, honest TCO, and FP&A co-ownership turn technical builds into effortless executive approvals!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 31 Locked: $680K Audited ROI, 28x Payback & V2 Greenlit!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 31 Complete",
+        "stamp": "BOARD APPROVED V2!",
+        "sub": "$680K Verified · 28x ROI · Guild Funded",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp wrap transitioning into Chapter 32 (Disciplined V2 Roadmap Without Scope Creep)",
+          "trigger_word": "earnings",
+          "pause_after_ms": 1100,
+          "text": "Chapter Thirty-One is locked! <short pause> Hard FP&A-audited earnings proof turned a sixty-day pilot into a twenty-eight-to-one boardroom victory! Next up in Chapter Thirty-Two: unlocking Meridian's V2 Roadmap safely without letting post-launch excitement destroy our clean architecture!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our exact 1-Page `DAY60_BOARD_MEMO. md` template inside the Chapter Thirty-One study guide! See you in Chapter Thirty-Two!"
+        }
+      ]
+    }
+  ]
+}

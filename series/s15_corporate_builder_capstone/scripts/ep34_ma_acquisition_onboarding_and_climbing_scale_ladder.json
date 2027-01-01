@@ -1,0 +1,220 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "34",
+  "slug": "ma_acquisition_onboarding_and_climbing_scale_ladder",
+  "format": "capstone",
+  "phase": "Phase 6 · Boardroom ROI, V2 Roadmap & Master 25-Hour OS",
+  "title": "Capstone Ch 34: M&A Acquisition Onboarding & Climbing One Rung On The Scaling Ladder",
+  "youtube_title": "Corporate Builder Capstone Ch 34: Onboarding An Acquired 600-Person Company Onto Your Architecture In 14 Days",
+  "mental_model": "Plugging A Brand-New Office Wing Straight Into Pre-Wired Regional Power And Security Mains",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 370,
+  "corporate_hook": "Meridian Global acquires NordFreight, a 600-person German and Dutch logistics firm with 2,500 legacy vendor contracts and SAP invoices! Watch how our Day-1 decisions, FORCE RLS, Frankfurt EU Terraform, dbt Bronze staging, and numeric revisit triggers, onboard an entire acquisition cleanly in 14 days.",
+  "tags": [
+    "m&a enterprise software onboarding architecture",
+    "climbing postgres scaling ladder read replica",
+    "multi region eu data residency terraform",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 34",
+    "phase_tag": "ENTERPRISE SCALE",
+    "headline": "Onboard 600 Staff Fast",
+    "graphic_kicker": "M&A INTEGRATION IN 14 DAYS",
+    "graphic_big": "14 DAYS",
+    "graphic_sub": "DAY-1 DESIGN PAYS OFF BIG"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Hardcoding single-company assumptions, one ERP adapter, and one US database region so an M&A acquisition forces a 9-month complete rebuild.",
+    "production_fix": "Onboard acquired subsidiaries cleanly through Day-1 architecture seams: add 2 new `subsidiaries` rows inheriting `FORCE RLS` automatically, deploy inside our existing Frankfurt EU-Central Terraform stack, map SAP invoice feeds into the same Bronze dbt schema via a clean adapter, and climb strictly ONE proven scaling rung (adding a Postgres Read Replica only when CPU crosses our 60% revisit trigger).",
+    "prompt_to_probe_ai": "Create Meridian Global's M&A Acquisition Integration Plan (`docs/MA_ONBOARDING_PLAYBOOK.md`) for onboarding NordFreight (600 EU staff, 2,500 contracts, SAP ERP): provision 2 new RLS subsidiaries in Frankfurt EU-Central, map Okta federated groups, add an `invoices/adapters/sap.py` connector feeding our existing deterministic variance engine, throttle bulk PDF ingestion via Redis queues, and evaluate climbing Rung 2 (Postgres Read Replica).",
+    "arb_infosec_question": "When Meridian acquires a European company using SAP instead of NetSuite, can we isolate their contracts cleanly inside Frankfurt and absorb 2,500 PDFs without rewriting our core Spend Hub?",
+    "agent_rule": "Absorb enterprise M&A growth cleanly by onboarding acquired entities as isolated RLS subsidiaries inside regional Terraform stacks, plugging new ERPs in via thin adapters, and climbing strictly one scaling rung when telemetry crosses numeric triggers."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Ultimate Architecture Test: Meridian Acquires A 600-Person European Firm!",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "M&A Stress Test",
+        "stat": "+600 EU Staff",
+        "stat_label": "+2,500 Contracts · SAP ERP",
+        "sub": "ONBOARDED IN 14 DAYS FLAT",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "setting up the ultimate real-world corporate scale stress test cleanly",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Thirty-Four! Every corporate architect eventually faces the ultimate growth stress test! Meridian Global just acquired NordFreight, a 600-person German and Dutch carrier with 2,500 contracts running SAP instead of NetSuite! Normally M&A IT integration drags on for nine agonizing months!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the pre-wired regional power mains mental model cleanly",
+          "trigger_word": "mains",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Plugging A Brand-New Office Wing Straight Into Pre-Wired Regional Power, Security, And Water Mains! Watch EVERY boring Day-One choice we made back in Phases One and Two pay off massively right now!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Days 1–4: Zero-Rewrite Multi-Subsidiary Isolation In Frankfurt EU-Central",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Zero-Rewrite Tenant",
+        "nodes": [
+          "Insert 2 EU Subsidiaries",
+          "Map Okta Federation",
+          "FORCE RLS Auto-Active!",
+          "Frankfurt ZDR Already Live"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing instant zero-code tenant onboarding via FORCE RLS + Frankfurt stack",
+          "trigger_word": "provision",
+          "pause_after_ms": 400,
+          "text": "Days One through Four: how do we provision NordFreight Germany and Netherlands with airtight EU residency? ZERO architectural rewrites! Our Frankfurt EU-Central Terraform stack is ALREADY running! We insert two new `subsidiaries` rows and map NordFreight's Okta groups, letting `FORCE RLS` isolate every contract, vector, S3 prefix, and Redis key automatically!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming zero EU Works Council or DPO surprise blockers",
+          "trigger_word": "clears",
+          "pause_after_ms": 750,
+          "text": "Even better, because our Chapter Nineteen DPO privacy dossier and Frankfurt ZDR pinning already satisfy strict German regulatory requirements, European Legal clears NordFreight onboarding in forty-eight hours!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Days 5–9: Plugging SAP In Via One Clean Adapter + Throttled Bulk Queue",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Thin SAP Adapter",
+        "left_tag": "SAP + NETSUITE",
+        "left_text": "2 Thin ERP Adapters",
+        "wall_text": "SHARED MODEL",
+        "right_tag": "CORE ENGINE",
+        "right_text": "Exact Same Variance Math",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "showing why our Modular Monolith folder structure makes adding SAP effortless",
+          "trigger_word": "adapter",
+          "pause_after_ms": 1100,
+          "text": "Now handle the SAP surprise cleanly! <short pause> Remember our Modular Monolith folders from Chapter Two? Instead of baking NetSuite field names inside our variance math, `invoices/` consumes one standard internal `InvoiceLine` contract! Adding SAP takes writing ONE tiny adapter (`adapters/sap. py`) translating SAP fields into `InvoiceLine`! Our deterministic integer-cent variance engine, bank-swap fraud holds, and `dbt` Gold marts work untouched!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "ingesting 2,500 historical NordFreight PDFs calmly overnight via Redis queues",
+          "trigger_word": "throttled",
+          "pause_after_ms": 400,
+          "text": "Next, how do we ingest two thousand five hundred legacy NordFreight PDFs without slowing down existing buyers? We feed them into a dedicated low-priority throttled Redis queue running calmly overnight! Total EU ZDR extraction cost for all 2,500 contracts: roughly one hundred twenty dollars! Throttling historical backfills protects daytime European buyers from ever noticing a single millisecond of latency lag!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Days 10–14: Telemetry Crosses 62% DB CPU, Climbing Strictly ONE Scaling Rung!",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Climb 1 Rung",
+        "rungs": [
+          "4. Sharding (No)",
+          "3. Microservices (No)",
+          "2. Read Replica <- NOW",
+          "1. Indexes + Pool"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "watching our Chapter 02 numeric revisit trigger fire right on cue",
+          "trigger_word": "trigger",
+          "pause_after_ms": 400,
+          "text": "Watch our disciplined Scaling Ladder from Series One Module Nineteen shine! Over one thousand total staff across fourteen countries now run heavy clause searches. Frankfurt Postgres peak CPU ticks up to sixty-two percent, crossing our exact Chapter Two sixty-percent revisit trigger!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding ONE managed read replica in 20 minutes via Terraform instead of rewriting anything",
+          "trigger_word": "replica",
+          "pause_after_ms": 750,
+          "text": "Do we rewrite into microservices or shard databases? NO! We climb strictly ONE cheap rung by flipping ONE Terraform flag for a Frankfurt managed Postgres Read Replica! Routing read-only Legal searches there drops primary write CPU right back to nineteen percent!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Instant M&A Synergy: $520K In Duplicate Carrier Contracts Spotted Week One!",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "14-Day M&A Synergy",
+        "bad_tag": "OLD WAY",
+        "bad_text": "9 Months Consultants",
+        "bad_meta": "$400K Integration Fee",
+        "good_tag": "MERIDIAN",
+        "good_text": "14 Days · 1 Replica",
+        "good_meta": "$520K Synergy Found!",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering an unforgettable executive M&A synergy payoff cleanly",
+          "trigger_word": "overlapping",
+          "pause_after_ms": 750,
+          "text": "By Day Fourteen, our unified `dbt` Gold mart compares Meridian and NordFreight supplier rate cards side-by-side! It immediately spots five hundred twenty thousand dollars in overlapping European freight contracts where Meridian pays eighteen percent less per pallet! That single M&A win pays for the entire platform forty times over!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "reflecting on how boring Day-One fundamentals beat trendy complexity every time",
+          "trigger_word": "fundamentals",
+          "pause_after_ms": 400,
+          "text": "Boring Day-One fundamentals, `FORCE RLS`, regional Terraform, clean module adapters, and numeric scaling triggers, just absorbed a 600-person acquisition in two weeks flat! Clean seams built calmly on Day One beat heroic nine-month consultant rewrites every single time! Scaling cleanly becomes a calm Terraform change rather than a panic rewrite!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 34 Locked: 600-Person M&A Onboarded In 14 Days + 1 Clean Read Replica!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 34 Complete",
+        "stamp": "M&A SCALED IN 14D",
+        "sub": "SAP Adapter · Frankfurt RLS · 1 Read Replica · $520K Found",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close transitioning into Chapter 35 (The Corporate Builder Career Operating Model)",
+          "trigger_word": "mains",
+          "pause_after_ms": 1100,
+          "text": "Chapter Thirty-Four is locked! <short pause> Plugging a 600-person acquisition straight into our pre-wired regional mains delivered half a million dollars in instant contract savings! Next up in Chapter Thirty-Five, our penultimate chapter: how building like an architect transforms your career, credibility, and executive influence as a non-engineer!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our M&A Onboarding Playbook and Scaling Ladder decision sheet inside the Chapter Thirty-Four study guide! See you in Chapter Thirty-Five!"
+        }
+      ]
+    }
+  ]
+}

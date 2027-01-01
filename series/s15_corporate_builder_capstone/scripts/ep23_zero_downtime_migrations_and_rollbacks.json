@@ -1,0 +1,224 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "23",
+  "slug": "zero_downtime_migrations_and_rollbacks",
+  "format": "capstone",
+  "phase": "Phase 4 · InfoSec, ARB, Chaos Testing, Observability & FinOps",
+  "title": "Capstone Ch 23: Zero-Downtime Expand-And-Contract Migrations & One-Click Rollbacks",
+  "youtube_title": "Corporate Builder Capstone Ch 23: Never Break Production With A Bad SQL Migration Again",
+  "mental_model": "Building A New Highway Bridge Lane Beside Traffic Before Closing The Old Asphalt",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "Day-1 launch is easy; Day-14 updates are where naive teams accidentally lock tables for 10 minutes or crash live containers by renaming a column! Clara and Sam lock Meridian's safe release pipeline: Expand-and-Contract SQL migrations, CI lock linters, canary rollouts, and instant rollbacks.",
+  "tags": [
+    "expand and contract database migrations",
+    "zero downtime postgres schema changes",
+    "canary deploy instant rollback enterprise",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 23",
+    "phase_tag": "SAFE RELEASES",
+    "headline": "Zero-Downtime Deploys",
+    "graphic_kicker": "EXPAND -> MIGRATE -> CONTRACT",
+    "graphic_big": "0 DOWNTIME",
+    "graphic_sub": "SAFE SQL + 30S ROLLBACK"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Generating destructive `ALTER TABLE RENAME COLUMN` or `DROP COLUMN` migrations that immediately crash currently running containers during rolling deploys and make rolling back code impossible.",
+    "production_fix": "Enforce the 3-step Expand-and-Contract pattern for every breaking Postgres schema edit (add nullable new column + dual-write -> backfill + switch reads -> drop old column in a later release), block locking DDL statements in CI Gate Five, and use versioned Cloud Run revisions with 10% canary traffic and instant 30-second rollbacks.",
+    "prompt_to_probe_ai": "Configure Meridian Global's zero-downtime deployment guardrails: add a Postgres migration linter in CI Gate Five rejecting destructive `RENAME`/`DROP` or non-`CONCURRENTLY` index builds, document our 3-PR Expand-and-Contract workflow with a concrete example, and configure immutable container revisions with 10% canary rollout and 30-second rollback triggers.",
+    "arb_infosec_question": "If we deploy a broken feature release on Tuesday morning at 10 AM, can we revert to the previous healthy version in under 60 seconds without corrupting database columns?",
+    "agent_rule": "Run all breaking schema changes via 3-step Expand-and-Contract migrations, use `CREATE INDEX CONCURRENTLY`, lint against locking DDL in CI, and keep container revisions instantly rollback-safe."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Naive 'ALTER TABLE RENAME' Crashes Live Production Mid-Deploy",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Safe Live SQL",
+        "bad_tag": "RENAME",
+        "bad_text": "Old Pods Crash",
+        "bad_meta": "500 Storm",
+        "good_tag": "EXPAND",
+        "good_text": "Both Work Live",
+        "good_meta": "Zero Downtime",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "illustrating the classic rolling-deploy schema outage vividly",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Twenty-Three! Launching Version One is clean because the database starts empty. Watch what breaks teams two weeks AFTER launch! Suppose Procurement asks to rename `notice_days` to `cancellation_window_days`. An AI coding tool writes `ALTER TABLE contracts RENAME COLUMN`! During a rolling deploy, live containers running Version One still query `notice_days` and instantly spray HTTP `500` errors across every screen!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the parallel highway bridge mental model cleanly",
+          "trigger_word": "bridge",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Building A New Highway Bridge Lane Right Next To Live Traffic, Shifting Cars Smoothly Over, And ONLY Demolishing The Old Asphalt Weeks Later! Engineers call this Expand-And-Contract!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 3-Step Expand-And-Contract Playbook (Zero Downtime, 100% Rollback-Safe)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Expand-Contract",
+        "nodes": [
+          "1. Add Column",
+          "2. Dual-Write",
+          "3. Flip Reads",
+          "4. Drop Old"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "walking through the clean 3-phase bridge move in plain English",
+          "trigger_word": "expand",
+          "pause_after_ms": 400,
+          "text": "Watch how calm and safe Expand-And-Contract works! Release One, Expand: add the new nullable `cancellation_window_days` column alongside the old column and dual-write both values! Every running container stays 100 percent happy, and rolling back breaks nothing!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "completing Backfill, Switch, and Contract cleanly",
+          "trigger_word": "contract",
+          "pause_after_ms": 1100,
+          "text": "Next, run a throttled background backfill populating historical rows without locking the table! <short pause> Release Two switches app reads cleanly over to the new column while verifying dashboards stay green for forty-eight hours! ONLY in Release Three, Contract: drop the unused old column safely once zero live code references it!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "CI Gate Five Linter: Automatically Catch Locking Table Changes Pre-Merge",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "SQL Linter",
+        "slip_title": "sql_lint.yaml",
+        "lines": [
+          "DENY RENAME/DROP",
+          "REQUIRE CONCURRENTLY",
+          "lock_timeout = 3s",
+          "Backward Safe"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "automating Series 11 Autopsy 01's exact Postgres lock lesson inside CI",
+          "trigger_word": "concurrently",
+          "pause_after_ms": 750,
+          "text": "Remember Autopsy One from Series Eleven, where one regular `CREATE INDEX` froze an entire enterprise database for five brutal minutes? We wire an automated SQL linter straight into CI Gate Five! It rejects any bare `CREATE INDEX` missing `CONCURRENTLY`, blocks unsafe `RENAME` or `DROP` statements, and forces `SET lock_timeout = '3s'` so migrations fail safely instead of queuing every live buyer!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming every migration is dry-run against a realistic staging copy first",
+          "trigger_word": "rehearsed",
+          "pause_after_ms": 400,
+          "text": "Every single migration also runs rehearsed against our staging database first before touching US or Frankfurt production! Catching locking SQL migrations automatically in CI protects live buyers from five-minute table freezes forever! No risky Friday schema surprises ever slip past Gate Five!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "10% Canary Rollouts & One-Click 30-Second Revision Rollbacks",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Canary + 30s Undo",
+        "left_tag": "CANARY 10%",
+        "left_text": "Watch 5xx & p95 For 10m",
+        "wall_text": "AUTO GATE",
+        "right_tag": "IF RED",
+        "right_text": "Revert Traffic In 30s",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wiring progressive Cloud Run / ECS traffic splits cleanly",
+          "trigger_word": "canary",
+          "pause_after_ms": 400,
+          "text": "Now protect application code releases the exact same way! Never slam 100 percent of Meridian users onto a brand-new container image instantly. Our deploy script routes ten percent canary traffic first and watches all five SLO alerts for ten minutes!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing the calm 30-second traffic revert when a canary ever hiccups",
+          "trigger_word": "shifts",
+          "pause_after_ms": 750,
+          "text": "If `5xx` errors tick up even half a percent, ONE command shifts 100 percent of traffic right back to the previous immutable container revision in thirty seconds flat! Because our database follows Expand-And-Contract, the old container runs flawlessly against the database immediately!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Feature Flags Decouple Shipping Code From Exposing Features To Staff",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Decouple Deploy",
+        "rungs": [
+          "Merge Small Safe PRs Daily",
+          "Hidden Behind Tenant Flag",
+          "Enable For Pilot Group First",
+          "Instant Off Without Redeploy"
+        ],
+        "highlight_index": 2,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "teaching builders the calm superpower of decoupling deploy from release",
+          "trigger_word": "combine",
+          "pause_after_ms": 750,
+          "text": "Combine canary deploys with clean tenant feature flags! Engineering merges small safe Pull Requests into production every day behind flags turned OFF! Then Procurement enables a new feature for five friendly pilot buyers on Tuesday morning, with an instant zero-deploy off switch if anything feels clunky!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "removing the fear of Friday deploys forever",
+          "trigger_word": "calm",
+          "pause_after_ms": 400,
+          "text": "Releasing updates stops feeling like defusing a bomb and becomes calm, boring, repeatable routine! Small daily merges behind clean flags cut release risk down to near zero while speeding up real user feedback! Every migration also runs cleanly forward and backward inside staging first!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 23 Locked: Expand-And-Contract SQL, Lock Linting & 30s Rollbacks",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 23 Complete",
+        "stamp": "ZERO-DOWNTIME CI",
+        "sub": "Expand-Contract SQL · Canary 10% · 30s Rollback",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close transitioning into Chapter 24 (Production FinOps & 22-Point Launch Gate)",
+          "trigger_word": "bridge",
+          "pause_after_ms": 1100,
+          "text": "Chapter Twenty-Three is locked! <short pause> Our parallel highway bridge pattern, CI lock linter, canary splits, and thirty-second rollbacks keep production calm long after launch day! Next up in Chapter Twenty-Four, closing Phase Four: wiring Meridian's Production FinOps Breakers and passing our final 22-Point Pre-Flight Launch Gate! You ship improvements every single week without ever taking Meridian offline for a maintenance window!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our CI SQL lock linter and Expand-And-Contract checklist inside the Chapter Twenty-Three study guide! See you in Chapter Twenty-Four!"
+        }
+      ]
+    }
+  ]
+}

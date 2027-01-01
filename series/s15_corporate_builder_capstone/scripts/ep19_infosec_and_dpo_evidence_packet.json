@@ -1,0 +1,224 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "19",
+  "slug": "infosec_and_dpo_evidence_packet",
+  "format": "capstone",
+  "phase": "Phase 4 · InfoSec, ARB, Chaos Testing, Observability & FinOps",
+  "title": "Capstone Ch 19: Meridian's 1-Page InfoSec & DPO Evidence Packet (Pass On Round One)",
+  "youtube_title": "Corporate Builder Capstone Ch 19: How To Clear Enterprise InfoSec & Privacy Review On Pass One",
+  "mental_model": "Pre-Cleared Customs Dossier With Every X-Ray, Stamp & Signed Permit Clipped In Exact Order",
+  "accent": "crimson",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "Phase Four begins! Most corporate AI projects stall for 8 weeks in Security and Privacy review because builders show up with slideware instead of verifiable artifacts. Clara and Sam assemble Meridian's crisp 1-Page InfoSec & DPO Evidence Packet so CISO and Data Protection sign off in 30 minutes.",
+  "tags": [
+    "enterprise infosec review checklist ai",
+    "dpo privacy impact assessment evidence",
+    "passing security review corporate builder",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 19",
+    "phase_tag": "PHASE 4 · INFOSEC",
+    "headline": "Clear InfoSec Pass 1",
+    "graphic_kicker": "EVIDENCE BEATS SLIDEWARE",
+    "graphic_big": "30 MIN",
+    "graphic_sub": "CISO + DPO FAST SIGN-OFF"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Walking into a Security and DPO review two days before launch with only a pitch deck, forcing CISO staff to hunt through Slack for 6 weeks asking where data lives and how offboarding works.",
+    "production_fix": "Ship a crisp 1-Page InfoSec & DPO Evidence Packet linking directly to 6 verifiable Git/CI artifacts: `docs/ARCHITECTURE.md`, Data Classification + Threat Model, green CI RLS/RBAC/injection test logs, signed ZDR + EU residency vendor addenda, CycloneDX SBOM report, and our AI System Registry entry.",
+    "prompt_to_probe_ai": "Generate Meridian Global's 1-Page InfoSec & DPO Evidence Packet (`docs/INFOSEC_PACKET.md`) indexing exact proof links for our 6 security gates: 5-Layer data-flow map, Restricted/Confidential field handling, green CI proof for Postgres `FORCE RLS` + 60s Okta revoke + YAML injection blocks, Frankfurt ZDR subprocessor addendum, permissive-only SBOM output, and DPO Limited-Risk EU AI Act determination.",
+    "arb_infosec_question": "Rather than promising our controls work, which exact green CI test output and signed vendor addendum prove subsidiary isolation, zero LLM training, and 60-second employee offboarding today?",
+    "agent_rule": "Prepare a 1-page InfoSec and DPO Evidence Packet linking directly to verifiable Git docs, signed ZDR addenda, SBOM scans, and live CI security test logs before requesting corporate launch sign-off."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Welcome To Phase 4: Why Slideware Stalls InfoSec For 8 Weeks",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Proof Beats Slides",
+        "bad_tag": "SLIDE DECK",
+        "bad_text": "'We Use Best Practices'",
+        "bad_meta": "8-Week Stall",
+        "good_tag": "EVIDENCE",
+        "good_text": "6 Live CI Artifacts",
+        "good_meta": "30-Min Sign-Off",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "energetic Phase 4 launch tackling corporate Security review head-on",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Phase Four of our Meridian Global Capstone! Across Phases One through Three, we built an enterprise-grade Spend Hub. Now comes the gate where eighty percent of corporate builder apps stall for two months: InfoSec and Data Privacy review! Why do most builders get stuck? They book a meeting holding only a glossy PowerPoint promising 'We follow security best practices!'"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the pre-cleared customs dossier mental model cleanly",
+          "trigger_word": "dossier",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Pre-Cleared International Customs Dossier With Every X-Ray, Stamp, And Signed Permit Clipped In Exact Order! Security engineers do not hate builders; they hate guessing! Hand them verifiable proof up front, and watch doors fly open!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Evidence Items 1 & 2: Data-Flow Diagram + Live CI Isolation Proof",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "6 Proof Items",
+        "nodes": [
+          "1. 5-Layer Map",
+          "2. RLS/403 CI",
+          "3. ZDR Addenda",
+          "4-6. SBOM + DPO"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "walking through the first two artifacts inside Meridian's 1-page packet",
+          "trigger_word": "artifacts",
+          "pause_after_ms": 400,
+          "text": "Our entire InfoSec Evidence Packet fits cleanly on ONE scannable Markdown page inside `docs/INFOSEC_PACKET. md` linking to six hard artifacts! Artifact One: our Chapter Five architecture diagram showing exact storage buckets, Frankfurt vs US borders, and zero browser secrets. Artifact Two: a direct link to last night's green GitHub Actions run proving `FORCE RLS` cross-entity blocks, `403` RBAC isolation, and 60-second Okta session revocation!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting why linking actual CI test logs transforms the room dynamic",
+          "trigger_word": "dynamic",
+          "pause_after_ms": 750,
+          "text": "Notice how linking live green CI logs flips the room dynamic instantly! Instead of interrogating Sam with skepticism, the InfoSec lead clicks straight into `test_rls_isolation. py`, verifies our `NOBYPASSRLS` Postgres role, and checks off ten questionnaire rows in ninety seconds flat!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Evidence Items 3 & 4: Signed ZDR Subprocessor Contracts + Clean SBOM",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Vendor Proof",
+        "slip_title": "INFOSEC.md",
+        "lines": [
+          "zdr: EU/US Signed",
+          "pin: EU Test PASS",
+          "sbom: 0 GPL/CVE",
+          "git: 0 Key Leaks"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "supplying the exact contractual and supply-chain proof Legal and InfoSec demand",
+          "trigger_word": "addendum",
+          "pause_after_ms": 1100,
+          "text": "Artifacts Three and Four handle supply-chain and legal vendor risk cleanly! <short pause> Artifact Three attaches Procurement's signed Zero Data Retention enterprise addendum for our cloud AI provider PLUS our green `test_eu_gateway_pin` log proving German prompts never touch US endpoints! Artifact Four attaches Gate Three's CycloneDX Software Bill of Materials confirming zero viral copyleft GPL licenses and zero unpatched critical CVEs!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding our gitleaks scan proof confirming zero keys ever touched Git",
+          "trigger_word": "history",
+          "pause_after_ms": 400,
+          "text": "We pair that with our full-repo `gitleaks` report proving zero API tokens, database passwords, or NetSuite keys ever entered Meridian's Git history!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Evidence Items 5 & 6: YAML Policy Gate + DPO Privacy & Works Council Memo",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "DPO & Works Council",
+        "left_tag": "EU PRIVACY",
+        "left_text": "B2B Only · Zero HR Tracking",
+        "wall_text": "VERIFIED",
+        "right_tag": "AI POLICY",
+        "right_text": "YAML Gate + Human Sign-Off",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "clearing Germany's Data Protection Officer and Works Council proactively",
+          "trigger_word": "council",
+          "pause_after_ms": 400,
+          "text": "Artifacts Five and Six speak directly to our European Data Protection Officer and German Works Council! Artifact Five links straight to `policy. yaml` plus our ten blocked prompt-injection tests proving AI cannot send external emails or touch NetSuite! Artifact Six attaches our plain-English DPO Privacy Memo proving strictly B2B supplier data, zero employee performance scoring, and clean Frankfurt residency!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "sending the packet 48 hours BEFORE the review meeting",
+          "trigger_word": "advance",
+          "pause_after_ms": 750,
+          "text": "Pro move from seasoned corporate architects: send that one-page packet forty-eight hours in advance! Reviewers read asynchronously, bring only two minor clarifications to the call, and spend the meeting approving rather than discovering!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Live Verdict: Conditional Green Light In 28 Minutes Flat!",
+      "visual": {
+        "layout": "ladder",
+        "headline": "28-Min Pass",
+        "rungs": [
+          "CISO: RLS OK",
+          "DPO: EU Cleared",
+          "Legal: ZDR OK",
+          "Gate: PITR Drill"
+        ],
+        "highlight_index": 3,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "reporting the realistic, earned security sign-off with one healthy condition",
+          "trigger_word": "earned",
+          "pause_after_ms": 750,
+          "text": "Watch what happens inside Meridian's Tuesday review! Because every risk was engineered on Day One instead of taped on at launch, InfoSec, DPO, and Legal move fast! They grant earned approval in twenty-eight minutes with ONE crisp condition: prove a live backup restore drill and kill-switch test before opening to users!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "celebrating how clean prep turns gatekeepers into true partners",
+          "trigger_word": "gold",
+          "pause_after_ms": 400,
+          "text": "InfoSec even asks permission to share Meridian's `INFOSEC_PACKET. md` across the company as the gold-standard template for every future internal AI team! That single one-page evidence habit turns Security from an eight-week blocker into an energized launch partner!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 19 Locked: InfoSec & DPO Cleared On Pass One With Live Proof",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 19 Complete",
+        "stamp": "INFOSEC CLEARED!",
+        "sub": "6 Verified Artifacts · DPO Signed · 28-Min Review",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close transitioning into Chapter 20 (Live Architecture Review Board)",
+          "trigger_word": "customs",
+          "pause_after_ms": 1100,
+          "text": "Chapter Nineteen is locked! <short pause> Our pre-cleared customs dossier earned InfoSec and DPO sign-off on pass one in under thirty minutes! Next up in Chapter Twenty: walking Meridian Spend Hub live into the Architecture Review Board to answer the six toughest Principal-Engineer stress questions!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Download Meridian's exact 1-Page `INFOSEC_PACKET. md` template inside the Chapter Nineteen study guide! See you in Chapter Twenty!"
+        }
+      ]
+    }
+  ]
+}

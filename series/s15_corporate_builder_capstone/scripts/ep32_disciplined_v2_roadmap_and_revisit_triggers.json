@@ -1,0 +1,224 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "32",
+  "slug": "disciplined_v2_roadmap_and_revisit_triggers",
+  "format": "capstone",
+  "phase": "Phase 6 · Boardroom ROI, V2 Roadmap & Master 25-Hour OS",
+  "title": "Capstone Ch 32: Unlocking V2 Safely (Duplicate SaaS Radar, ERP Drafts & Zero Bloat)",
+  "youtube_title": "Corporate Builder Capstone Ch 32: Planning Version 2 Without Destroying Your Clean V1 Architecture",
+  "mental_model": "Adding A Approved Second Wing To A Solid Building Without Removing Load-Bearing Columns",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 370,
+  "corporate_hook": "Success creates its own danger: after Meridian's board win, ten departments flood Sam with forty feature requests! Clara and Sam apply ruthless V2 scoping to capture the remaining $1.0M duplicate SaaS leak and safe NetSuite draft writebacks while preserving every V1 security invariant.",
+  "tags": [
+    "version 2 product architecture roadmap",
+    "preventing feature creep enterprise software",
+    "safe erp writeback human approval",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 32",
+    "phase_tag": "V2 EVOLUTION",
+    "headline": "Ship V2 Without Bloat",
+    "graphic_kicker": "PLUG FINAL $1.0M SAAS LEAK",
+    "graphic_big": "V2 SMART",
+    "graphic_sub": "KEEP EVERY V1 STEEL WALL"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Saying 'yes' to all 40 post-launch executive wishes at once or relaxing `policy.yaml` to let AI push autonomous payments straight into NetSuite.",
+    "production_fix": "Rank V2 strictly by hard-dollar ROI and operational risk: ship (1) Okta/SSO license utilization sync catching Meridian's final $1.0M duplicate SaaS seat leak deterministically, (2) NetSuite *draft* credit-memo creation strictly behind human AP approval + idempotency keys, and (3) keep autonomous wire execution permanently in the Non-Goals wall.",
+    "prompt_to_probe_ai": "Design Meridian Global's V2 Architecture Addendum (`docs/V2_SPEC.md`): integrate read-only Okta/IdP seat-usage sync into Postgres + dbt Gold marts to expose duplicate SaaS licenses across 12 entities, add human-approved NetSuite *draft* dispute writeback with `Idempotency-Key` and audit trail, check all Chapter 02 scaling revisit triggers, and preserve zero autonomous payout walls.",
+    "arb_infosec_question": "Now that V2 introduces our very first outbound write call into NetSuite, what guarantees that neither a buggy retry nor a hijacked AI agent can ever post a live bank payout?",
+    "agent_rule": "Evolve successful V1 apps into V2 through strict ROI ranking and Architecture Addenda; gate every new outbound ERP write behind draft-only API scopes, human approval, idempotency keys, and re-verified security tests."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Second-System Trap: How Success Quietly Ruined Great V1 Apps",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Avoid V2 Bloat",
+        "bad_tag": "YES ALL",
+        "bad_text": "40 Wishes + Pay",
+        "bad_meta": "Breaks Walls",
+        "good_tag": "SHARP V2",
+        "good_text": "2 High-ROI Wins",
+        "good_meta": "100% V1 Safety",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warning builders against the famous 'Second-System Effect' after a big win",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Thirty-Two! Right after a big boardroom victory hits the most dangerous moment in software architecture: the Second-System Trap! Suddenly ten vice presidents ping Sam asking for forty brand-new features, custom ERP replacements, and 'Can the AI just auto-pay small vendor bills?'"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the approved second-wing construction mental model cleanly",
+          "trigger_word": "column",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Adding A Clean, Engineered Second Wing To A Rock-Solid Building Without Ever Knocking Out A Single Load-Bearing Column! Every new V2 capability must clear the EXACT same spec, threat model, and eval bar as V1! Disciplined V2 evolution protects everything that earned CFO and InfoSec trust in the first place!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "V2 Pillar 1: Catching The Final $1.0M Duplicate SaaS Leak Deterministically",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Duplicate SaaS Radar",
+        "nodes": [
+          "Sync Okta App Usage",
+          "Match Against Contracts",
+          "Flag 90d Unused Seats",
+          "Target: Final $1.0M Leak"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "targeting the exact third bucket from Chapter 01's $4.2M baseline cleanly",
+          "trigger_word": "bucket",
+          "pause_after_ms": 400,
+          "text": "Remember Chapter One's third cash-leak bucket: one million dollars in duplicate regional SaaS seats across twelve countries! Notice how cleanly V2 attacks it with ZERO AI hallucination risk! We add one read-only nightly Okta app-assignment sync pulling inactive seat counts straight into Postgres and joining them inside our `dbt` Gold mart against active software contracts!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting pure SQL value delivering instant six-figure consolidation wins",
+          "trigger_word": "consolidation",
+          "pause_after_ms": 750,
+          "text": "Instantly Procurement sees three separate Meridian subsidiaries paying full retail for identical project-management tools with forty percent inactive seats! Pure deterministic SQL uncovers the final million-dollar consolidation win cleanly!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "V2 Pillar 2: Safe NetSuite Draft Writebacks (NEVER Live Payouts!)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Draft-Only ERP Write",
+        "left_tag": "SPEND HUB",
+        "left_text": "AP Click -> Draft Memo",
+        "wall_text": "LEAST PRIV",
+        "right_tag": "NETSUITE",
+        "right_text": "Controller Posts Final",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "engineering V2's first outbound ERP write with ironclad least-privilege guardrails",
+          "trigger_word": "writeback",
+          "pause_after_ms": 1100,
+          "text": "V2 Pillar Two saves Finance AP five hours every week by pushing approved dispute credit memos straight into NetSuite! <short pause> Watch our iron security discipline on Meridian's very first outbound ERP writeback! First: our NetSuite OAuth service account holds ONLY `create_draft_credit_memo` scope, with ZERO permission to release bank wires! Second: ONLY a human Finance AP click invokes the write, NEVER an LLM tool! Third: every call sends a database-backed `Idempotency-Key` so retries never create duplicate memos!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "keeping autonomous wire execution permanently locked in our Non-Goals wall",
+          "trigger_word": "permanently",
+          "pause_after_ms": 400,
+          "text": "And we keep automated bank wires permanently inside our Non-Goals wall! NetSuite's treasury controls stay right where external auditors want them! Separating draft memo preparation from final treasury posting gives Finance AP huge speed gains with zero added payout risk!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Checking Our Chapter 02 Numeric Revisit Triggers Before Spending On Infra",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Trigger Check",
+        "slip_title": "Q2_LOAD.yaml",
+        "lines": [
+          "db_cpu: 24% (<60%)",
+          "vectors: 240K (<2M)",
+          "queue: 42/m (<500)",
+          "verdict: MONOLITH!"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "proving disciplined capacity management against real Chapter 02 thresholds",
+          "trigger_word": "thresholds",
+          "pause_after_ms": 400,
+          "text": "Before V2 ships, someone naturally asks 'Now that twelve countries run live, should we migrate to microservices yet?' Check our exact Chapter Two numeric thresholds! Peak Postgres CPU sits at twenty-four percent versus our sixty-percent trigger! Vector chunks sit at two hundred forty thousand versus two million! Peak PDF queue sits at forty-two jobs per minute versus five hundred!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reinforcing staying boring until telemetry demands climbing a scaling rung",
+          "trigger_word": "telemetry",
+          "pause_after_ms": 750,
+          "text": "Telemetry rules over hype! Our boring Modular Monolith still carries massive headroom, keeping cloud bills tiny and feature delivery blazing fast! Refusing premature complexity saves Meridian hundreds of thousands in unnecessary engineering overhead!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Updating Docs, Threat Model & Golden Evals Inside The Exact Same V2 PR",
+      "visual": {
+        "layout": "ladder",
+        "headline": "V2 Delta Checklist",
+        "rungs": [
+          "Update docs/ARCHITECTURE.md",
+          "Delta InfoSec Review (15 Min)",
+          "Add ERP Draft Idempotency Test",
+          "Zero Regression On 65 Evals"
+        ],
+        "highlight_index": 1,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "running a fast 15-minute delta InfoSec review strictly for the new ERP write scope",
+          "trigger_word": "delta",
+          "pause_after_ms": 750,
+          "text": "Because V2 adds ONE new outbound scope (`create_draft_credit_memo`), we update `docs/ARCHITECTURE. md` in the exact same PR and run a crisp fifteen-minute delta review with InfoSec! No starting from scratch, zero compliance drift!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "shipping V2 cleanly in three focused weeks via Expand-And-Contract",
+          "trigger_word": "weeks",
+          "pause_after_ms": 400,
+          "text": "V2 ships via zero-downtime canary deploys in three calm weeks, pushing Meridian's verified savings past one point four million dollars annualized!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 32 Locked: Sharp V2 Shipped, Draft-Only ERP & Zero Bloat!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 32 Complete",
+        "stamp": "V2 LIVE & CLEAN",
+        "sub": "SaaS Radar · Draft-Only ERP · Monolith Still Fast",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close transitioning into Chapter 33 (Cloning The Golden Template Across The Guild)",
+          "trigger_word": "column",
+          "pause_after_ms": 1100,
+          "text": "Chapter Thirty-Two is locked! <short pause> Our second wing captured Meridian's final million-dollar leak without removing a single load-bearing security column! Next up in Chapter Thirty-Three: cloning Meridian Spend Hub into a reusable Golden Starter Template powering Meridian's 30-Day Corporate Builder Guild! That turns one successful project into a repeatable enterprise playbook!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our V2 Architecture Addendum and Draft-Only ERP Writeback checklist inside the Chapter Thirty-Two study guide! See you in Chapter Thirty-Three!"
+        }
+      ]
+    }
+  ]
+}

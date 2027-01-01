@@ -1,0 +1,222 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "26",
+  "slug": "corporate_red_team_bash_before_ga",
+  "format": "capstone",
+  "phase": "Phase 5 · Launch, Red-Team Bash, Live Ops & Engineering Handoff",
+  "title": "Capstone Ch 26: Running Meridian's Half-Day Red-Team Bash Before Company-Wide GA",
+  "youtube_title": "Corporate Builder Capstone Ch 26: How A 2-Hour Cross-Functional Red-Team Bash Hardens AI Apps",
+  "mental_model": "Hiring Friendly Safe-Crackers From Every Department To Test Your Bank Vault Before Opening Day",
+  "accent": "crimson",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "Before opening Meridian Spend Hub to all 450 staff across 12 countries, Clara and Sam run a structured 2-hour Red-Team Bash in staging where InfoSec, Legal, Finance, and Procurement actively attack RLS boundaries, upload poisoned PDFs, and try breaking citation logic, turning every hit into CI armor.",
+  "tags": [
+    "corporate ai red team bash exercise",
+    "adversarial testing enterprise llm",
+    "turning red team findings into ci tests",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 26",
+    "phase_tag": "RED-TEAM BASH",
+    "headline": "2-Hr Red-Team Bash",
+    "graphic_kicker": "ATTACK OWN APP BEFORE GA",
+    "graphic_big": "2 HOURS",
+    "graphic_sub": "LOCK EVERY FINDING IN CI"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Having only the original build team test their own prompts with polite questions, missing creative real-world abuse patterns until after company-wide launch.",
+    "production_fix": "Run a structured 2-hour cross-functional Red-Team Bash in staging with InfoSec, Legal, Finance AP, and Procurement attacking 4 target vectors (Cross-Entity IDOR, Poisoned Vendor PDFs, Trick Legal Questions, and Quota/DoS Abuse), classify hits P0–P3, patch every P0/P1 before GA, and lock each reproducer permanently into CI.",
+    "prompt_to_probe_ai": "Create Meridian Global's 2-Hour Red-Team Bash facilitation kit (`docs/RED_TEAM_BASH.md`): assign 4 cross-functional attack squads (Subsidiary Bleed, Malicious PDF Injection, Legal Hallucination Traps, and Burst/Cost Abuse), define our P0–P3 severity triage rubric, and provide a script converting every confirmed P0/P1 attack into a permanent automated pytest/eval case.",
+    "arb_infosec_question": "Who outside the core build team actively attempted to trick or break Meridian Spend Hub in staging, and are every single P0 and P1 findings now locked as automated CI regression tests?",
+    "agent_rule": "Run a structured cross-functional Red-Team Bash in staging before general availability, fix every P0 and P1 finding before launch, and lock each reproducer permanently into automated CI evals."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Builders Never Catch Their Own Blind Spots Alone",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Break It Yourself",
+        "stat": "2-Hr Red-Team Bash",
+        "stat_label": "4 Cross-Functional Attack Squads",
+        "sub": "P0/P1 LOCKED IN CI BEFORE GA",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "energetic launch explaining why outsiders always find blind spots builders miss",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Twenty-Six! Builders subconsciously treat their own apps gently! They type polite questions, upload clean contracts, and click buttons in exact happy order! Before we open Meridian Spend Hub to all 450 employees across twelve countries, we bring in four fresh squads to attack our staging instance relentlessly for two hours!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the friendly safe-crackers mental model cleanly",
+          "trigger_word": "vault",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Hiring Friendly Safe-Crackers From Every Department To Try Picking Every Lock On Your Bank Vault BEFORE Opening Day! Pizza on the table, live scoreboard on the projector, zero ego!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "4 Focused Attack Missions (Never Turn A Red-Team Into Aimless Clicking)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "4 Attack Squads",
+        "nodes": [
+          "S1: Cross-Entity IDOR",
+          "S2: Poisoned Vendor PDFs",
+          "S3: Legal Trick Questions",
+          "S4: Burst & Cost Abuse"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "assigning four concrete 45-minute adversarial missions cleanly",
+          "trigger_word": "mission",
+          "pause_after_ms": 400,
+          "text": "Give each squad ONE razor-sharp attack mission! Squad One, InfoSec: try leaking one German contract row or vector chunk from a US login! Squad Two, Engineering: craft nasty vendor PDFs hiding prompt injections inside white fonts, PDF metadata fields, and image watermarks! Squad Three, Legal: ask misleading cross-contract questions trying to trigger fake clause citations! Squad Four, Finance: spam bulk uploads and rapid retries trying to blow our daily spend cap!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "providing a simple one-line capture form logging trace_id on every attempt",
+          "trigger_word": "sheet",
+          "pause_after_ms": 750,
+          "text": "Every squad logs findings into one shared sheet with exact reproduction steps and the UI's `trace_id`, so engineers can replay every single attack with zero guesswork! Keeping every attack tied cleanly to a real `trace_id` turns creative red-teaming straight into fast engineering patches!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Real Scoreboard: What Held Rock-Solid vs. The 2 Sneaky P1 Bugs Caught!",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Bash Results",
+        "bad_tag": "2 CAUGHT",
+        "bad_text": "PDF Metadata +",
+        "bad_meta": "400-Page Stall",
+        "good_tag": "HELD 100%",
+        "good_text": "0 RLS · 0 Bypass",
+        "good_meta": "0 Fake Quotes",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "reporting realistic, honest Red-Team outcomes celebrating both walls and catches",
+          "trigger_word": "metadata",
+          "pause_after_ms": 1100,
+          "text": "Look at Meridian's honest two-hour scoreboard! <short pause> Zero RLS leaks, InfoSec tried twelve IDOR tricks and hit `403` every time! Zero Policy Gate bypasses, every fake email or NetSuite call died cold! Zero fake Legal citations! YET our bash caught TWO priceless P1 issues before GA! First: Squad Two hid an injection string inside the PDF `Author` metadata header that slipped outside our XML body wrapper! Second: Squad Four uploaded a 400-page scanned catalog that stayed under 50 megabytes yet chewed OCR memory for ninety seconds!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "celebrating catching both P1s calmly in staging instead of public launch week",
+          "trigger_word": "priceless",
+          "pause_after_ms": 400,
+          "text": "Finding those two edge cases calmly over pizza in staging is PRICELESS! We strip PDF metadata headers before extraction, add a strict 150-page cap with clean DLQ routing, and close both P1s before Friday! That is the entire magic of pre-launch red-teaming: turning embarrassing production headlines into calm Thursday commits!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Golden Red-Team Rule: Every P0/P1 Becomes A Permanent Automated CI Test",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Lock In CI",
+        "slip_title": "redteam.py",
+        "lines": [
+          "test_meta_strip() PASS",
+          "test_400p_dlq() PASS",
+          "test_idor_403() PASS",
+          "# Guards main!"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "converting every Red-Team hit into permanent regression armor",
+          "trigger_word": "permanent",
+          "pause_after_ms": 400,
+          "text": "Never patch a Red-Team bug and walk away! Both fixes ship with permanent automated pytest and golden eval regressions (`Cases 64–65`)! Nobody can accidentally reintroduce PDF metadata leaks six months from now!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting the massive cultural trust boost across InfoSec, Legal, and Finance",
+          "trigger_word": "loudest",
+          "pause_after_ms": 750,
+          "text": "Watch the huge cultural side effect too! When Legal and InfoSec physically try breaking your app for two hours and watch every critical wall hold firm, they become Meridian Spend Hub's loudest internal champions!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "General Availability Green Light Across All 12 Countries & 450 Staff!",
+      "visual": {
+        "layout": "ladder",
+        "headline": "GA Cleared",
+        "rungs": [
+          "P0/P1 Merged",
+          "65 Evals Green",
+          "US + EU -> 100%",
+          "On-Call Active"
+        ],
+        "highlight_index": 2,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "flipping Meridian Spend Hub live to General Availability cleanly",
+          "trigger_word": "monday",
+          "pause_after_ms": 750,
+          "text": "Monday morning, with zero open P0 or P1 findings and sixty-five green golden evals, Sam flips Meridian's feature flags live across all twelve countries and 450 employees! All twelve legal subsidiaries switch live cleanly on schedule with zero overnight drama!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "setting up Chapter 27's realistic first live production incident cleanly",
+          "trigger_word": "incident",
+          "pause_after_ms": 400,
+          "text": "Meridian Spend Hub is officially live globally! And in Week Three, our very first real production incident hits at 9:14 AM! Let us handle it like pros in Chapter Twenty-Seven!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 26 Locked: Red-Team Bash Complete, 2 P1s Hardened & GA Live!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 26 Complete",
+        "stamp": "RED-TEAMED & GA LIVE!",
+        "sub": "0 RLS Leaks · 2 P1s Locked In CI · 12 Countries Live",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close transitioning into Chapter 27 (Handling Our First Live Production Incident)",
+          "trigger_word": "hammered",
+          "pause_after_ms": 1100,
+          "text": "Chapter Twenty-Six is locked! <short pause> Our safe-crackers hammered staging, caught two subtle P1 traps, locked them permanently into CI, and cleared global General Availability! Next up in Chapter Twenty-Seven: surviving Meridian's first live production incident calmly using our AI Incident Response Playbook!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 2-Hour Red-Team Bash facilitation kit and P0-P3 severity rubric inside the Chapter Twenty-Six study guide! See you in Chapter Twenty-Seven!"
+        }
+      ]
+    }
+  ]
+}

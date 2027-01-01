@@ -1,0 +1,220 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "20",
+  "slug": "live_arb_principal_engineer_review",
+  "format": "capstone",
+  "phase": "Phase 4 · InfoSec, ARB, Chaos Testing, Observability & FinOps",
+  "title": "Capstone Ch 20: Surviving Meridian's Live Architecture Review Board (6 Hard Questions)",
+  "youtube_title": "Corporate Builder Capstone Ch 20: Answering The 6 Toughest Principal-Engineer ARB Questions Live",
+  "mental_model": "Aircraft Airworthiness Board Inspecting Load Margins, Redundancy & Emergency Manual Overrides",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "InfoSec signed off; now Sam steps before Meridian's Architecture Review Board! Clara plays the skeptical Principal Engineer firing the 6 hardest real-world enterprise ARB questions: monolith scaling, pgvector ceilings, NetSuite outages, LLM deprecation, rollback safety, and Day-2 ownership.",
+  "tags": [
+    "architecture review board arb questions",
+    "principal engineer design review enterprise",
+    "monolith scaling pgvector arb defense",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 20",
+    "phase_tag": "LIVE ARB ROOM",
+    "headline": "Pass Live ARB Review",
+    "graphic_kicker": "6 PRINCIPAL-ENG STRESS QUESTIONS",
+    "graphic_big": "6 / 6 PASS",
+    "graphic_sub": "ZERO HAND-WAVING · PURE FACTS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Responding to tough Principal Engineer ARB questions with vague optimism ('Cloud Run auto-scales!' or 'We will refactor later!') instead of concrete failure modes, numeric limits, and day-two ownership.",
+    "production_fix": "Walk into ARB armed with crisp, quantitative answers to the 6 canonical enterprise design questions: (1) Monolith & PgBouncer concurrency math, (2) `pgvector` HNSW index ceiling & revisit trigger, (3) NetSuite API outage degradation, (4) Model deprecation portability via `gateway.py`, (5) Zero-downtime schema rollbacks, and (6) Clear Day-2 on-call ownership.",
+    "prompt_to_probe_ai": "Act as a skeptical Principal Engineer on Meridian Global's Architecture Review Board: stress-test our Spend Hub across 6 dimensions (DB connection pooling, `pgvector` scale limits, NetSuite ERP outage recovery, LLM deprecation failover, destructive migration prevention, and Day-2 SRE ownership) and draft concise, evidence-backed ARB answers.",
+    "arb_infosec_question": "What breaks first if Meridian acquires a 1,000-person European logistics firm next quarter and overnight document volume jumps 5x?",
+    "agent_rule": "Prepare quantitative, failure-mode-first answers for Architecture Review Boards covering connection pooling, database ceilings, upstream ERP outages, model swaps, rollback safety, and Day-2 ownership."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Step Inside The Live ARB Room: Clara Plays Meridian's Principal Engineer",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Live ARB Stress Test",
+        "stat": "6 Tough Questions",
+        "stat_label": "Principal Engineer Grill Session",
+        "sub": "NUMBERS BEAT HAND-WAVING",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "switching smoothly into crisp skeptical Principal Engineer mode for our live ARB roleplay",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Twenty! InfoSec gave us our green light yesterday. Today, Sam sits live in Meridian's Architecture Review Board! I am putting on my skeptical Principal Engineer hat! Hold our mental model: An Aircraft Airworthiness Board Testing Load Margins, Engine Outages, And Manual Overrides! Sam, pitch clean and leave buzzwords outside!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "calm, well-prepared corporate builder posture",
+          "trigger_word": "ready",
+          "pause_after_ms": 400,
+          "text": "Ready! Every decision sits backed by real numbers from Phases One through Three. Fire away with your toughest six architecture questions!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "ARB Questions 1 & 2: Connection Pooling Storms & The pgvector Ceiling",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Q1-2: DB Math",
+        "slip_title": "SCALING.md",
+        "lines": [
+          "PgBouncer: 250 pool",
+          "pgvector: <2M cap",
+          "Now: 180K (11x)",
+          ">60% CPU -> Replica"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "firing two sharp database-scaling challenges cleanly",
+          "trigger_word": "exhaust",
+          "pause_after_ms": 750,
+          "text": "Question One: Cloud Run auto-scales up to ten containers during quarter-end close; why will those containers not exhaust Postgres connections and crash? Question Two: you put `pgvector` inside our transactional database; when do vector index scans start starving Finance AP writes?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "answering with crisp quantitative pooling & HNSW index math",
+          "trigger_word": "headroom",
+          "pause_after_ms": 400,
+          "text": "Answer One: every container connects exclusively through managed PgBouncer in transaction-pooling mode, capping active Postgres sockets cleanly while our `SET LOCAL` RLS resets per transaction! Answer Two: fifteen thousand PDFs equal roughly one hundred eighty thousand chunks! With HNSW indexing, Postgres handles two million chunks under thirty milliseconds, giving us eleven-times headroom, plus our explicit sixty-percent CPU revisit trigger to add a read replica!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "ARB Questions 3 & 4: NetSuite 6-Hour Outage & Sudden Model Deprecation",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Q3-4: Outage Proof",
+        "left_tag": "NETSUITE DOWN",
+        "left_text": "Backoff + Replay By Date",
+        "wall_text": "DECOUPLED",
+        "right_tag": "MODEL SUNSET",
+        "right_text": "1-Line Swap + 60 Evals",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "probing external dependency failures next",
+          "trigger_word": "outage",
+          "pause_after_ms": 750,
+          "text": "Solid math! Question Three: NetSuite suffers a six-hour API outage overnight; do we silently miss fifty supplier invoices forever? Question Four: our LLM vendor deprecates our model snapshot on ninety days notice; how many sprints of rewrite pain does that trigger?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "demonstrating decoupled durability and clean gateway portability",
+          "trigger_word": "watermark",
+          "pause_after_ms": 1100,
+          "text": "Answer Three: our nightly sync stores a durable `last_synced_at` watermark inside Postgres! <short pause> If NetSuite goes dark, retries pause safely with backoff. Once NetSuite recovers, our catch-up job pulls every missed invoice cleanly, deduplicated by `UNIQUE external_invoice_id`! Answer Four: because every call flows through `gateway. py`, swapping models is ONE config line validated in three minutes against our sixty golden eval cases!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "ARB Questions 5 & 6: Instant Kill Switch & Day-2 Ownership Handoff",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Q5-6: Ops",
+        "rungs": [
+          "60s AI Flag Off",
+          "Vault + Math Up",
+          "Hub-Spoke On-Call",
+          "Eng At >50 Users"
+        ],
+        "highlight_index": 1,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "firing the final two production-ops governance questions",
+          "trigger_word": "garbled",
+          "pause_after_ms": 750,
+          "text": "Last two questions! Question Five: an upstream AI bug returns garbled drafts at two AM; can on-call kill AI without breaking Procurement's PDF vault or Finance's deterministic variance checks? Question Six: if Sam gets promoted in six months, who owns pager duty?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "nailing graceful degradation and Series 14's Hub-and-Spoke ownership rule",
+          "trigger_word": "flag",
+          "pause_after_ms": 400,
+          "text": "Answer Five: ONE runtime feature flag turns off LLM drafting in under sixty seconds with zero code deploy! Procurement still uploads PDFs to S3, Legal runs BM25 search, and nightly deterministic variance math never misses a beat! Answer Six: under Meridian's Hub-and-Spoke charter, once usage passes fifty daily staff, Core Platform Engineering co-owns pager duty via Chapter Twenty-Eight's handoff pack!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "ARB Verdict: Unanimous Approval With Zero Architectural Rework!",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "ARB Verdict",
+        "bad_tag": "TYPICAL",
+        "bad_text": "3 Months Redesign",
+        "bad_meta": "Missed Scale & Ops",
+        "good_tag": "MERIDIAN",
+        "good_text": "Unanimous Pass 1",
+        "good_meta": "Proven Trade-Offs",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "dropping back into Principal Architect mode praising the clean defense",
+          "trigger_word": "unanimous",
+          "pause_after_ms": 750,
+          "text": "Stepping out of roleplay: THAT is how a non-technical corporate builder earns unanimous Architecture Review Board sign-off on pass one! Notice Sam never pretended to know Linux kernel internals; Sam owned trade-offs, numeric headroom, graceful failure modes, and clear organizational handoff!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming both ARB and InfoSec are now officially cleared to proceed to chaos drills",
+          "trigger_word": "fire",
+          "pause_after_ms": 400,
+          "text": "Both InfoSec AND the Architecture Review Board are officially cleared! Now we prove every resilience promise live under simulated fire in Chapter Twenty-One! Every single scaling limit, outage recovery watermark, and runtime kill switch sits documented cleanly in Git for the whole org!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 20 Locked: 6/6 ARB Stress Questions Answered With Hard Math",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 20 Complete",
+        "stamp": "ARB UNANIMOUS PASS",
+        "sub": "PgBouncer · HNSW Headroom · Graceful AI Kill Switch",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close transitioning into Chapter 21 (Load Tests, Chaos & PITR Backup Drills)",
+          "trigger_word": "airworthiness",
+          "pause_after_ms": 1100,
+          "text": "Chapter Twenty is locked! <short pause> Meridian Spend Hub cleared the airworthiness board six-for-six with hard math and zero hand-waving! Next up in Chapter Twenty-One: running live 10x load tests, killing running containers mid-upload, and executing a real Point-In-Time Postgres backup restore drill!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our complete 6-Question ARB Defense Cheat Sheet inside the Chapter Twenty study guide! See you in Chapter Twenty-One!"
+        }
+      ]
+    }
+  ]
+}

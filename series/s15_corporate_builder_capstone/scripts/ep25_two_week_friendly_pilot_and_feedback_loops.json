@@ -1,0 +1,222 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "25",
+  "slug": "two_week_friendly_pilot_and_feedback_loops",
+  "format": "capstone",
+  "phase": "Phase 5 · Launch, Red-Team Bash, Live Ops & Engineering Handoff",
+  "title": "Capstone Ch 25: Running Meridian's 2-Week Friendly Pilot With Real Frontline Users",
+  "youtube_title": "Corporate Builder Capstone Ch 25: Launching A 15-User Friendly Pilot That Uncovers Real Bugs Early",
+  "mental_model": "Restaurant Soft Opening Inviting 15 Honest Regulars Before Opening The Doors To 450 Guests",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "Phase Five begins! Never blast a company-wide launch email on Day 1. Clara and Sam run Meridian's 2-Week Friendly Pilot across 15 real Procurement, Finance AP, and Legal staff processing Meridian's top 150 vendor contracts, turning real friction into Golden CI cases before GA.",
+  "tags": [
+    "enterprise software friendly pilot rollout",
+    "beta launch corporate ai feedback loop",
+    "measuring real pilot adoption",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 25",
+    "phase_tag": "PHASE 5 · LAUNCH",
+    "headline": "2-Week Friendly Pilot",
+    "graphic_kicker": "15 REAL USERS · 150 CONTRACTS",
+    "graphic_big": "15 PILOT",
+    "graphic_sub": "SOFT OPEN BEFORE ALL-HANDS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Blasting a company-wide all-hands email on Day 1 for 450 staff, flooding Slack with UX confusion and edge-case PDF failures that permanently burn internal trust.",
+    "production_fix": "Launch via a structured 2-Week Friendly Pilot behind tenant feature flags for 15 named frontline champions across US and Germany, run daily 15-minute triage huddles, convert every real PDF failure into a new Golden Eval case, and track actual confirmed rate cards rather than vanity login counts.",
+    "prompt_to_probe_ai": "Design Meridian Global's 2-Week Friendly Pilot playbook (`docs/PILOT_PLAYBOOK.md`): define our 15-user cohort across US + Frankfurt (Procurement, AP, Legal), 3 real adoption KPIs (confirmed rate cards, verified overcharges caught, weekly repeat usage), daily 15-minute bug triage protocol, and automatic conversion of pilot edge cases into `evals/golden_suite`.",
+    "arb_infosec_question": "What concrete exit criteria must our 15-user pilot hit at Day 14 before we flip feature flags on for all 450 Meridian employees?",
+    "agent_rule": "Always roll out internal corporate apps through a feature-flagged 2-week friendly pilot with named champions, daily bug triage, and strict exit metrics before company-wide launch."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Welcome To Phase 5: Why Soft Openings Beat Big-Bang All-Hands Launches",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Soft Open Wins",
+        "bad_tag": "BIG BANG",
+        "bad_text": "Email 450 Day 1",
+        "bad_meta": "Burns Trust",
+        "good_tag": "SOFT OPEN",
+        "good_text": "15 Users · 14d",
+        "good_meta": "Fix Quietly",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "energetic Phase 5 launch celebrating our live production opening",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Phase Five of our Meridian Global Capstone! All twenty-two pre-flight switches stand green! Watch the classic launch mistake builders make right here: emailing all 450 Meridian staff on Monday morning! One weird German scanned PDF table or confusing button label triggers fifty grumpy Slack threads and permanently kills trust!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the restaurant soft-opening mental model cleanly",
+          "trigger_word": "regulars",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Chef Hosting A Quiet Two-Week Soft Opening For Fifteen Honest Regulars BEFORE Inviting Four Hundred Fifty Guests On Grand Opening Night! We flip Meridian's tenant feature flags on strictly for fifteen frontline champions first!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Selecting Our 15-Person Pilot Cohort Across US & Frankfurt",
+      "visual": {
+        "layout": "ladder",
+        "headline": "15-User Cohort",
+        "rungs": [
+          "6 Buyers (US+DE)",
+          "5 AP Analysts",
+          "2 Legal Counsel",
+          "2 FP&A Auditors"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "picking a representative cross-border pilot group deliberately",
+          "trigger_word": "cohort",
+          "pause_after_ms": 400,
+          "text": "Pick your pilot cohort intentionally, NEVER just friendly tech fans! We onboard six Procurement buyers split between Chicago and Frankfurt, five Finance AP analysts, two Legal counsel, and two FP&A partners! Together they own Meridian's top one hundred fifty highest-spend supplier contracts!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "running a crisp 20-minute live hands-on kickoff instead of a 40-slide training deck",
+          "trigger_word": "kickoff",
+          "pause_after_ms": 750,
+          "text": "Skip forty-slide training decks! Run one crisp twenty-minute live kickoff where every champion uploads TWO real contracts straight into production, verifies highlighted rate cards, and asks Legal Search one live question!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "What Real Users Break In Week 1 (And Why Watching Over Shoulders Is Gold!)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Week 1 Catches",
+        "nodes": [
+          "Split PDF Tables",
+          "German Commas",
+          "Bulk 10-PDF Drop",
+          "-> Golden Evals!"
+        ],
+        "highlight_index": 3,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharing realistic week-one frontline discoveries cleanly",
+          "trigger_word": "beside",
+          "pause_after_ms": 1100,
+          "text": "Spend thirty minutes sitting beside pilot buyers watching them click without interrupting! <short pause> In week one, real Meridian contracts immediately expose three priceless things zero mock files caught! First: one German logistics vendor splits rate tables across page breaks! Second: European freight tiers use comma decimals (`1. 450,00 EUR`)! Third: Procurement wants drag-and-drop upload for ten renewals at once instead of clicking one by one!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "closing the loop within 48 hours and locking bugs into Golden CI",
+          "trigger_word": "anonymize",
+          "pause_after_ms": 400,
+          "text": "We fix all three inside forty-eight hours and anonymize those tricky split-table pages into `evals/golden_suite` as Cases Sixty-One through Sixty-Three! Pilot buyers immediately notice their real feedback shipping live the same week!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "First Hard Dollars Caught On Day 9 (Proving Real Value Early!)",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Day 9 First Win",
+        "stat": "$142K Caught!",
+        "stat_label": "1 Renewal + 2 Overcharges",
+        "sub": "VERIFIED BY FP&A LIVE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "reporting tangible verified pilot wins logged straight in dbt Gold marts",
+          "trigger_word": "forgotten",
+          "pause_after_ms": 400,
+          "text": "By Day Nine of our friendly pilot, hard verified money already hits our `dbt` Gold mart! Meridian flags ONE forgotten ninety-day warehouse software auto-renewal worth 95,000 dollars. It also catches two repeated freight fuel surcharges exceeding contracted caps by 47,000 dollars, totaling 142,000 dollars co-signed live by FP&A!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "contrasting real P&L metrics against hollow login counts",
+          "trigger_word": "vanity",
+          "pause_after_ms": 750,
+          "text": "Notice we never brag about vanity login counts! We report three hard pilot metrics: 148 of 150 contracts confirmed, math error rate at zero point one percent, and 142,000 dollars verified in fourteen days! That sits miles under our two-percent CFO Kill Gate!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Daily 15-Minute Triage & Day-14 Go/No-Go Gate",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Day-14 Exit",
+        "slip_title": "PILOT.yaml",
+        "lines": [
+          "confirmed: 148 / 150",
+          "math_err: 0.1% (<2%)",
+          "p95: 112ms | 5xx: 0.02%",
+          "verdict: PASS TO GA!"
+        ],
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "running a disciplined 15-minute daily triage huddle during the pilot",
+          "trigger_word": "huddle",
+          "pause_after_ms": 750,
+          "text": "Every morning at nine AM during those two weeks, Sam, Engineering, and FP&A run a fifteen-minute daily triage huddle! They review all five SLO alerts, DLQ depth, and live pilot feedback, clearing every single Day-Fourteen exit metric green!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "bridging cleanly into our pre-GA Half-Day Corporate Red-Team Bash",
+          "trigger_word": "bash",
+          "pause_after_ms": 400,
+          "text": "Before flipping flags on for all 450 Meridian employees, we invite Legal, InfoSec, Finance, and Operations into our staging room for a Half-Day Corporate Red-Team Bash! Every single pilot champion agrees the tool saves real hours weekly and catches real cash leaks accurately! Now we put our defenses under fire in staging! That fourteen-day rhythm builds unstoppable confidence across Procurement, AP, and Legal!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 25 Locked: 15-User Soft Open Delivers $142K & 3 New Golden Evals",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 25 Complete",
+        "stamp": "PILOT SMASHED!",
+        "sub": "148 Contracts · $142K Verified · 0.1% Error Rate",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close transitioning into Chapter 26 (Half-Day Corporate Red-Team Bash)",
+          "trigger_word": "verified",
+          "pause_after_ms": 1100,
+          "text": "Chapter Twenty-Five is locked! <short pause> Our two-week soft opening delivered 142,000 dollars in verified FP&A savings while catching real-world German PDF quirks quietly before all-hands launch! Next up in Chapter Twenty-Six: running Meridian's Half-Day Corporate Red-Team Bash trying actively to break our own Spend Hub!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab Meridian's 2-Week Friendly Pilot Playbook and Day-14 Exit Scorecard inside the Chapter Twenty-Five study guide! See you in Chapter Twenty-Six!"
+        }
+      ]
+    }
+  ]
+}

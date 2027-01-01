@@ -1,0 +1,222 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "30",
+  "slug": "soc2_and_iso_42001_continuous_audit_evidence",
+  "format": "capstone",
+  "phase": "Phase 5 · Launch, Red-Team Bash, Live Ops & Engineering Handoff",
+  "title": "Capstone Ch 30: Continuous SOC2 & ISO 42001 Audit Readiness (10-Minute Evidence Export)",
+  "youtube_title": "Corporate Builder Capstone Ch 30: Exporting SOC2 & ISO 42001 AI Audit Evidence In 10 Minutes Flat",
+  "mental_model": "Automated Bank Compliance Vault Printing Certified Audit Binders On Demand With Zero Manual Hunting",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "Phase Five wraps up! Six months after launch, Meridian's external SOC2 and ISO 42001 auditors arrive asking for proof of access reviews, AI prompt change approvals, PITR drills, and vendor ZDR reviews. Clara and Sam export the entire certified evidence bundle cleanly in 10 minutes.",
+  "tags": [
+    "iso 42001 ai audit evidence export",
+    "soc2 continuous compliance git postgres",
+    "enterprise ai governance audit readiness",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 30",
+    "phase_tag": "PHASE 5 FINALE",
+    "headline": "10-Min Audit Export",
+    "graphic_kicker": "SOC2 + ISO 42001 ZERO PANIC",
+    "graphic_big": "10 MIN",
+    "graphic_sub": "EVIDENCE PULLED FROM GIT & SQL"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Scrambling for three stressful weeks when external auditors arrive, manually screenshotting Slack chats, digging for missing vendor contracts, and guessing who approved last month's prompt change.",
+    "production_fix": "Treat compliance evidence strictly as an automated byproduct of disciplined engineering: Git PR history proves peer-reviewed prompt/policy/schema changes with green 5-tier eval logs, Postgres `audit_events` exports immutable access & approval logs, Okta exports quarterly RBAC reviews, and Terraform/CI logs prove PITR drills and clean SBOMs in 10 minutes flat.",
+    "prompt_to_probe_ai": "Create Meridian Global's Automated Audit Evidence Export script (`scripts/export_audit_bundle.py`) for SOC2 Type II and ISO 42001: compile read-only exports covering (1) last 90 days of merged PRs + green 6-Gate CI & eval logs, (2) redacted Postgres `audit_events` summary + RLS check logs, (3) Okta RBAC & offboarding revocations, (4) quarterly PITR drill timestamps, and (5) signed ZDR + AI System Registry snapshot.",
+    "arb_infosec_question": "If an ISO 42001 or SOC2 auditor requests proof of our last three AI prompt updates, eval passes, employee offboardings, and backup tests tomorrow morning, how many minutes does export take?",
+    "agent_rule": "Generate SOC2 and ISO 42001 audit evidence automatically from Git PR approvals, CI eval logs, immutable Postgres audit tables, Okta access logs, and quarterly PITR drill records instead of manual screenshots."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 3-Week Audit Panic Most Companies Suffer, And Why Meridian Skips It!",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Zero Audit Panic",
+        "bad_tag": "MANUAL",
+        "bad_text": "3 Wks Slack Hunt",
+        "bad_meta": "Missing Proof",
+        "good_tag": "AUTO",
+        "good_text": "Git + SQL Export",
+        "good_meta": "10-Min Certified",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp opening to Phase 5 finale contrasting chaotic audits vs automated evidence",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Thirty, closing out Phase Five of our Meridian Global Capstone! External SOC2 Type Two and ISO 42001 AI management auditors just emailed Meridian's CISO! At most companies, that single email triggers three miserable weeks of engineers hunting Slack threads for screenshots! Watch why Meridian exports the ENTIRE certified evidence bundle in ten calm minutes!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the automated bank compliance vault mental model cleanly",
+          "trigger_word": "binders",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: An Automated Compliance Vault Printing Timestamped, Certified Audit Binders On Demand With Zero Manual Scrambling! Because we built clean engineering habits from Day One, compliance evidence is already sitting cleanly inside Git, CI, Okta, and Postgres!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Evidence Bundles 1 & 2: Change Management & AI Lifecycle Proof Straight From Git",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Git Audit Pack",
+        "slip_title": "audit_q1/",
+        "lines": [
+          "01_prs.csv (Reviewed)",
+          "02_evals.json (65 Pass)",
+          "03_policy.diff",
+          "04_sbom.json (0 GPL)"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing how GitHub branch protection automatically satisfies change-management audits",
+          "trigger_word": "commit",
+          "pause_after_ms": 400,
+          "text": "Auditors ask first: 'Prove nobody pushed unreviewed code or untested prompt changes straight to production!' One CLI export pulls ninety days of merged Pull Requests on `main`, proving EVERY single commit, code, SQL migration, prompt edit, and `policy. yaml` update, carried peer approval plus green checks across all six CI gates and sixty-five golden evals!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pairing Git history with our CycloneDX SBOM and AI System Registry card",
+          "trigger_word": "card",
+          "pause_after_ms": 750,
+          "text": "Right beside Git history sits our automated CycloneDX license SBOM plus Meridian's versioned ISO 42001 AI System Card documenting risk tier, ZDR endpoints, and named executive owners! Every external reviewer sees crystal-clear ownership, model versions, and risk tiering straight from version-controlled Git!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Evidence Bundles 3 & 4: Immutable SQL Audit Logs, Okta Offboarding & PITR Drills",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Ops & Identity Proof",
+        "nodes": [
+          "Okta Quarterly Access Signoff",
+          "SCIM <60s Revoke Logs",
+          "Postgres audit_events CSV",
+          "Q1+Q2 PITR Restore Logs"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "pulling identity, access-review, and backup proofs cleanly in two minutes",
+          "trigger_word": "immutable",
+          "pause_after_ms": 1100,
+          "text": "Next, auditors test access control and continuity! <short pause> Okta exports our quarterly four-role RBAC recertification plus timestamped proof that three departing employees lost Spend Hub access within two seconds of HR termination! Postgres exports our immutable, PII-scrubbed `audit_events` log proving human Finance AP sign-off on every confirmed rate and dispute! And our ops folder supplies BOTH our pre-launch and quarterly eleven-minute PITR backup restore logs!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "including our Chapter 27 blameless postmortem as textbook ISO 42001 maturity proof",
+          "trigger_word": "theater",
+          "pause_after_ms": 400,
+          "text": "Auditors LOVE seeing our Chapter Twenty-Seven blameless postmortem too! Showing a real fourteen-minute EU failover followed by an automated circuit-breaker fix proves Meridian operates a genuine continuous-improvement AI system, never paper theater! Every control links directly to immutable system records instead of frantic screenshots assembled two hours before an audit!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "External Auditor Verdict: Zero Exceptions Across SOC2 & ISO 42001!",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Zero Exceptions!",
+        "stat": "0 Findings",
+        "stat_label": "SOC2 Type II + ISO 42001",
+        "sub": "EXPORTED IN 10 MINUTES FLAT",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "celebrating a clean zero-exception audit outcome honestly earned",
+          "trigger_word": "exceptions",
+          "pause_after_ms": 400,
+          "text": "External auditors inspect our ten-minute bundle and run two live spot checks confirming `NOBYPASSRLS` plus our YAML policy gate! They issue a clean report with ZERO material exceptions across both SOC2 Type Two and ISO 42001!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing the hidden commercial upside for Meridian's enterprise sales team",
+          "trigger_word": "advantage",
+          "pause_after_ms": 750,
+          "text": "Bonus enterprise payoff: Meridian's own Fortune 500 customers routinely send AI security questionnaires! InfoSec now attaches that clean ISO 42001 seal straight back as a competitive sales advantage! Continuous audit readiness turns enterprise compliance from a quarterly dread event into a calm ten-minute export script!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Phase 5 Complete! Only Phase 6 Remains: CFO ROI Proof, V2 & Master 25h OS!",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Phase 6 Ahead!",
+        "rungs": [
+          "P1-3: Built + AI",
+          "P4: ARB + Chaos",
+          "P5: Pilot + Audit",
+          "P6: CFO + 25h OS"
+        ],
+        "highlight_index": 3,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "building electric anticipation for Phase 6, the Grand Finale of the entire 25-Hour Channel",
+          "trigger_word": "finale",
+          "pause_after_ms": 750,
+          "text": "Five full Capstone phases stand complete! Thirty chapters shipped from CEO napkin brief straight through global adoption, Engineering handoff, and zero-exception ISO 42001 audit clearance! Only Phase Six, our six-chapter Grand Finale, stands ahead!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "previewing Phase 6's boardroom ROI pitch and the Master 25-Hour Operating System",
+          "trigger_word": "boardroom",
+          "pause_after_ms": 400,
+          "text": "In Phase Six, we walk straight into Meridian's Boardroom with FP&A-verified dollar ROI and unlock V2! We clone our golden template across the Builder Guild and hand you the Master 25-Hour InWithYou `AGENTS. md` Operating System! Zero frantic Slack archaeology, zero missed approvals, zero audit surprises!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Phase 5 Complete! Next Up: Phase 6, Boardroom ROI, V2 & Channel Grand Finale",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Phase 5 Complete!",
+        "stamp": "AUDIT READY IN 10M",
+        "sub": "0 Audit Exceptions · Clean Eng Handoff · Finale Next!",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp celebratory Phase 5 wrap bridging into Chapter 31 (Day-60 CFO Board Pitch)",
+          "trigger_word": "binders",
+          "pause_after_ms": 1100,
+          "text": "Phase Five of our Meridian Global Capstone is complete! <short pause> Automated compliance binders cleared SOC2 and ISO 42001 with zero exceptions! Next up in Chapter Thirty-One, opening our Grand Finale Phase Six: stepping into the CFO's office on Day Sixty with audited P&L results!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab `export_audit_bundle. py` and our ISO 42001 Evidence Checklist inside the Chapter Thirty study guide! See you in Phase Six!"
+        }
+      ]
+    }
+  ]
+}

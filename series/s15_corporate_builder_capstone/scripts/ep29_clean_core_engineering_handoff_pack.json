@@ -1,0 +1,224 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "29",
+  "slug": "clean_core_engineering_handoff_pack",
+  "format": "capstone",
+  "phase": "Phase 5 · Launch, Red-Team Bash, Live Ops & Engineering Handoff",
+  "title": "Capstone Ch 29: The Clean Core Engineering Handoff Pack (Zero Over-The-Wall Resentment)",
+  "youtube_title": "Corporate Builder Capstone Ch 29: How Corporate Builders Hand Production Apps To Core Engineering",
+  "mental_model": "Handing Over A Commercial Building With Full As-Built Blueprints, Labeled Breaker Panels & Spare Keys",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "Every VP of Engineering dreads inheriting undocumented AI prototypes from business teams! Clara and Sam deliver a textbook Core Engineering Handoff Pack, local 1-command onboarding, clean Architecture Decision Records, on-call runbooks, and crisp Product-vs-Platform shared ownership.",
+  "tags": [
+    "prototype to engineering handoff checklist",
+    "architecture decision records adr",
+    "corporate builder platform co ownership",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 29",
+    "phase_tag": "ENG HANDOFF",
+    "headline": "Zero-Drama Eng Handoff",
+    "graphic_kicker": "ADRS · 1-CMD LOCAL · RUNBOOKS",
+    "graphic_big": "15 MIN",
+    "graphic_sub": "NEW ENGINEER READY DAY 1"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Tossing a fragile prototype with zero tests, zero local setup docs, and hidden tribal knowledge over the wall to Engineering expecting them to own pager duty overnight.",
+    "production_fix": "Execute a clean 2-week Shadow-and-Reverse-Shadow handoff backed by 5 artifacts: 1-command local Docker onboarding (`make dev` running offline in <5 min), Architecture Decision Records (`docs/adr/`), alert-linked Runbooks, green 6-Gate CI + 65 Golden Evals, and an explicit Product-vs-Platform RACI dividing roadmap ownership from infra/on-call.",
+    "prompt_to_probe_ai": "Assemble Meridian Global's Core Engineering Handoff Pack (`docs/HANDOFF_PACK.md`): verify 1-command offline local setup (`make dev && make test`), generate 5 concise Architecture Decision Records (Monolith, Single Postgres + `pgvector`, `FORCE RLS`, Deterministic Reconciliation, ZDR AI Gateway), link all 5 alert runbooks, and define our clean Sam-vs-Core-Eng RACI.",
+    "arb_infosec_question": "Can a brand-new platform engineer clone `meridian-spend-hub`, run every offline unit and RLS test locally in under 15 minutes, and trace why every major architecture choice was made?",
+    "agent_rule": "Hand graduated apps to Core Engineering with 1-command offline local setup, concise Architecture Decision Records (ADRs), alert-linked runbooks, green CI evals, and a 2-week shadow/reverse-shadow transition."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why VPs Of Engineering Normally Dread 'Business-Built AI Apps'",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Respect Eng",
+        "bad_tag": "DUMP",
+        "bad_text": "No Tests Or Docs",
+        "bad_meta": "Resentment",
+        "good_tag": "MERIDIAN",
+        "good_text": "make dev + ADRs",
+        "good_meta": "Eng Loves It",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "nailing the real organizational tension between business builders and Core Eng",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Twenty-Nine! Ask any VP of Engineering their worst nightmare! A business team builds a hot AI prototype and signs up two hundred internal users. Then they toss an undocumented repo over the wall yelling \"Congrats, you own two-AM pager duty Monday!\" That single move poisons builder-engineering trust for years!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the commercial building turnover mental model cleanly",
+          "trigger_word": "breaker",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Handing Over A Completed Commercial Building With Full As-Built Blueprints, Every Breaker Labeled Clearly, And A Guided Walkthrough! Today we graduate Meridian Spend Hub with zero friction!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 5-Item Handoff Pack That Makes Senior Engineers Smile On Day 1",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "5 Handoff Items",
+        "nodes": [
+          "1. make dev <5m",
+          "2. 5 Short ADRs",
+          "3. 5 Runbooks",
+          "4-5. Evals + RACI"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "listing all five concrete engineering handoff artifacts cleanly",
+          "trigger_word": "local",
+          "pause_after_ms": 400,
+          "text": "Our Core Engineering Handoff Pack rests on five concrete artifacts right inside Git! First: one-command local onboarding (`make dev && make test`) spinning up Docker Postgres, Redis, mock Okta, and offline AI in under five minutes! Second: five crisp Architecture Decision Records explaining WHY we chose a Monolith, single Postgres `pgvector`, `FORCE RLS`, deterministic math, and regional ZDR routing!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why ADRs prevent new engineers from accidentally undoing vital trade-offs",
+          "trigger_word": "records",
+          "pause_after_ms": 1100,
+          "text": "Those five short Architecture Decision Records are pure gold! <short pause> Six months later, when a new engineer wonders 'Why did we put `pgvector` inside Postgres instead of spinning up Pinecone?' they read ADR-002 in sixty seconds, see the atomic `FORCE RLS` guarantee and our two-million-chunk revisit threshold, and never break a vital invariant by accident!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 2-Week Shadow & Reverse-Shadow Transition (Zero Cold Drops!)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "2-Week Transition",
+        "left_tag": "WEEK 1: SHADOW",
+        "left_text": "Sam Drives · Eng Watches",
+        "wall_text": "SWAP",
+        "right_tag": "WEEK 2: REVERSE",
+        "right_text": "Eng Drives · Sam Backs Up",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "structuring a calm two-week transition eliminating cold-drop anxiety",
+          "trigger_word": "shadow",
+          "pause_after_ms": 750,
+          "text": "Execute the transition cleanly across two calm weeks! Week One, Shadow: Sam and our pilot engineer lead deploys, DLQ checks, and weekly eval runs while our incoming Platform squad shadows live! Week Two, Reverse-Shadow: Platform engineers run a real canary deploy, a staging PITR restore, and one golden eval addition while Sam sits quietly in the co-pilot seat!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "testing our onboarding docs live on a fresh engineer laptop",
+          "trigger_word": "fresh",
+          "pause_after_ms": 400,
+          "text": "Every single snag a fresh engineer hits during Week One gets fixed straight in `README. md` the same afternoon until clone-to-green-tests takes under fifteen minutes! Watching a fresh platform engineer clone the repo, boot Docker Postgres, and pass sixty-five offline evals in fifteen minutes proves our handoff pack truly works!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Crisp Product-Vs-Platform RACI (Sam Stays Product Owner, Eng Owns Ops!)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Shared RACI",
+        "slip_title": "RACI.yaml",
+        "lines": [
+          "Sam: Scope + Evals",
+          "Eng: Infra + SLO",
+          "Sec: YAML + Audit",
+          "Joint: Roadmap"
+        ],
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "making ongoing roles crystal clear so Sam doesn't vanish OR micromanage servers",
+          "trigger_word": "raci",
+          "pause_after_ms": 400,
+          "text": "Notice we never vanish completely! Our one-page RACI divides duties cleanly! Sam stays Product Owner managing Procurement, AP, Legal priorities, CFO savings tracking, and curating new Golden Eval cases! Core Platform Engineering owns Terraform, on-call SLOs, Postgres upgrades, and security patches! InfoSec and Legal co-review `policy. yaml` edits!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting the genuine respect earned from Meridian's VP of Engineering",
+          "trigger_word": "velocity",
+          "pause_after_ms": 750,
+          "text": "Look at the reaction from Meridian's VP of Engineering! She tells the CEO directly: 'If every internal team delivered `FORCE RLS`, six CI gates, ADRs, and sixty-five golden evals like Sam's squad, we would double company velocity overnight!'"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Now Sam Has Bandwidth To Scale Meridian's Next High-ROI Workflow!",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Scale Loop",
+        "rungs": [
+          "Hub Runs Smooth",
+          "Eng Owns SLOs",
+          "Sam Leads V2",
+          "Clone For App 2"
+        ],
+        "highlight_index": 3,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "showing the career and organizational multiplier of graduating apps cleanly",
+          "trigger_word": "multiplier",
+          "pause_after_ms": 750,
+          "text": "That clean graduation is the ultimate corporate builder multiplier! Spend Hub runs durably under Platform SLOs, while Sam's golden template repo now powers Meridian's next internal AI initiative in half the time!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "setting up Chapter 30's ISO 42001 & SOC2 10-minute audit readiness wrap",
+          "trigger_word": "auditors",
+          "pause_after_ms": 400,
+          "text": "One final Phase Five milestone remains before our CFO Board Pitch! In Chapter Thirty, we prove external SOC2 and ISO 42001 auditors can verify Meridian Spend Hub in ten calm minutes with zero spreadsheet panic!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 29 Locked: 15-Min Onboarding, 5 ADRs & Clean Core Eng Co-Ownership!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 29 Complete",
+        "stamp": "CLEAN ENG HANDOFF",
+        "sub": "make dev · 5 ADRs · 2-Wk Shadow · Shared RACI",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close transitioning into Chapter 30 (SOC2 & ISO 42001 Continuous Audit Export)",
+          "trigger_word": "blueprints",
+          "pause_after_ms": 1100,
+          "text": "Chapter Twenty-Nine is locked! <short pause> Full as-built blueprints, labeled breaker panels, fifteen-minute local setup, and two-week reverse-shadowing graduated Spend Hub into Core Engineering with genuine pride! Next up in Chapter Thirty, closing Phase Five: exporting ten-minute SOC2 and ISO 42001 audit evidence automatically straight from Git and Postgres!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our Core Engineering Handoff Pack, 5 ADR templates, and RACI matrix inside the Chapter Twenty-Nine study guide! See you in Chapter Thirty!"
+        }
+      ]
+    }
+  ]
+}

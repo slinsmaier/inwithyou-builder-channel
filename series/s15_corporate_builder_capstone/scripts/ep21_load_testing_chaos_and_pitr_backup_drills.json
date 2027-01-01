@@ -1,0 +1,221 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "21",
+  "slug": "load_testing_chaos_and_pitr_backup_drills",
+  "format": "capstone",
+  "phase": "Phase 4 · InfoSec, ARB, Chaos Testing, Observability & FinOps",
+  "title": "Capstone Ch 21: 10x Load Tests, Container Chaos & Live PITR Backup Restore Drills",
+  "youtube_title": "Corporate Builder Capstone Ch 21: Proving RPO <= 5m & Zero Lost Uploads Before Launch Day",
+  "mental_model": "Scheduled Hospital Backup-Generator Fire Drill Pulling The Main Breaker Before Patients Arrive",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "Remember InfoSec's one launch condition from Chapter 19? An untested backup is NOT a backup! Clara and Sam run 3 live staging drills before Day-1 launch: a 10x quarter-end load burst, pulling the plug on a worker container mid-PDF, and restoring a wiped staging database via PITR under 30 minutes.",
+  "tags": [
+    "pitr postgres backup restore drill",
+    "load testing chaos engineering staging",
+    "rpo rto verification enterprise app",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 21",
+    "phase_tag": "CHAOS & PITR DRILL",
+    "headline": "Test Backups & Chaos",
+    "graphic_kicker": "10X LOAD · KILL BOX · PITR <30M",
+    "graphic_big": "11 MIN",
+    "graphic_sub": "PROVEN STAGING DB RESTORE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Assuming 'AWS RDS automated backups are checked green' guarantees recovery during a ransomware event or bad migration, while never load-testing peak quarter-end uploads.",
+    "production_fix": "Execute and record 3 pre-launch staging drills: (1) 10x quarter-end load test (`400` virtual users + `200` simultaneous PDF uploads) checking p95 < 300ms, (2) Chaos container kill mid-job proving zero lost uploads or logins, and (3) Timed Point-In-Time Recovery (PITR) restoring staging Postgres to 3 minutes prior and recording exact RPO/RTO timings.",
+    "prompt_to_probe_ai": "Create Meridian Global's Pre-Launch Resilience Drill runbook (`docs/RESILIENCE_DRILLS.md`) plus an automated `k6` load script simulating 400 concurrent quarter-end users and 200 PDF uploads, a container-termination verification check proving stateless session & queue recovery, and step-by-step Postgres PITR restore instructions recording actual RPO and RTO timestamps.",
+    "arb_infosec_question": "When was the last date a human engineer actually restored Meridian's PostgreSQL backup onto a clean instance and verified row counts, and how many minutes did it take?",
+    "agent_rule": "Never launch a regulated corporate app without executing and documenting three staging resilience drills: 10x load verification, mid-flight container kill recovery, and a timed end-to-end PITR database restore."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Golden SRE Law: An Untested Backup Is A Wish, NEVER A Backup!",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Pull The Breaker",
+        "stat": "Untested = Broken",
+        "stat_label": "Prove Recovery Before Launch",
+        "sub": "3 LIVE STAGING DRILLS",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "opening with Series 11's unforgettable backup-failure lesson",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Twenty-One! Remember Autopsy Fifteen from Series Eleven: a company paying for nightly cloud backups discovered DURING a real crisis that nobody held the decryption key! An untested backup is only a wish! Today we fulfill InfoSec's launch condition by running three live fire drills inside Meridian's staging environment!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the hospital backup-generator drill mental model cleanly",
+          "trigger_word": "breaker",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A New Hospital Pulling Its Main Electrical Breaker On Purpose To Time Its Backup Generators BEFORE A Single Patient Moves In! Better to spot a jammed valve calmly on Wednesday afternoon than at three AM during quarter-end!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Drill 1: 10x Quarter-End Load Burst (400 Virtual Users + 200 PDFs)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Drill 1: 10x Load",
+        "nodes": [
+          "400 Simulated Users",
+          "200 Concurrent PDFs",
+          "Dashboard p95 = 118ms",
+          "Zero 5xx / Zero OOM"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "running a realistic k6 load burst ten times heavier than expected Meridian peak",
+          "trigger_word": "traffic",
+          "pause_after_ms": 400,
+          "text": "Drill One: fire a fifteen-minute `k6` load script simulating ten-times expected peak traffic! Four hundred virtual Meridian users filter contracts, run clause searches, and upload two hundred sample PDFs simultaneously while nightly reconciliation runs in the background! Running ten-times realistic load inside staging exposes hidden bottlenecks cleanly before real buyers ever click a button!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reading real observed telemetry catching one sneaky missing index immediately",
+          "trigger_word": "spotted",
+          "pause_after_ms": 750,
+          "text": "Look why we ALWAYS load test before launch! On run one, our dashboard hit 118 milliseconds p95 with zero errors, EXCEPT our legal audit export query spiked to 1. 4 seconds! We spotted one missing composite index on `audit_events(subsidiary_id, created_at)`, added it cleanly, and watched p95 drop straight to 22 milliseconds!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Drill 2: Chaos Container Kill (Prove 100% Stateless Resilience Live!)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Drill 2: Kill Box",
+        "left_tag": "MID-UPLOAD",
+        "left_text": "Terminate 2 Containers",
+        "wall_text": "STATELESS",
+        "right_tag": "USER IMPACT",
+        "right_text": "0 Logouts · 0 Lost PDFs",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "testing our Series 01 Module 07 stateless architecture claim violently",
+          "trigger_word": "terminate",
+          "pause_after_ms": 750,
+          "text": "Drill Two: pure chaos! While Sam stays logged in reviewing an invoice variance and ten PDF extraction jobs sit mid-flight, we deliberately terminate BOTH running FastAPI containers and ONE background worker container!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "verifying zero lost sessions, zero lost uploads, and automatic job recovery",
+          "trigger_word": "untouched",
+          "pause_after_ms": 400,
+          "text": "Check the outcome! Because Okta sessions live in Redis, Sam stays logged in untouched! Because PDFs live in S3 and Redis requeues unacknowledged jobs automatically, all ten contracts complete cleanly within forty seconds on fresh replacement containers! Zero lost bytes! That live container-kill proof confirms Meridian stays 100 percent stateless under real quarter-end stress!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Drill 3: Live Timed PITR Postgres Restore (Beat Our 30-Minute RTO Budget!)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "PITR Restore",
+        "slip_title": "DRILL.md",
+        "lines": [
+          "NFR: RPO<=5m RTO<=30m",
+          "Wipe staging rows",
+          "PITR to T-2 min",
+          "Actual: 11m 40s!"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "executing a real timed Point-In-Time Recovery restore on staging Postgres",
+          "trigger_word": "stopwatch",
+          "pause_after_ms": 1100,
+          "text": "Drill Three: start a real stopwatch! <short pause> Inside staging, we deliberately run a simulated mistake wiping five hundred test contracts at 2:14 PM! Following our written runbook step-by-step, we launch a Point-In-Time Recovery clone targeting 2:12 PM. We verify our KMS decryption key, confirm exact row counts plus `FORCE RLS` policies, and point staging traffic straight to the restored database!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "logging our exact proven RPO and RTO times straight into InfoSec's file",
+          "trigger_word": "minutes",
+          "pause_after_ms": 400,
+          "text": "Stopwatch stopped at ELEVEN minutes and forty seconds with ZERO lost committed rows! That beats our Chapter Three NFR budget (RPO under five minutes, RTO under thirty minutes) by more than two-to-one!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Bonus Drill: 45-Second AI Kill Switch & Quarterly Calendar Lock",
+      "visual": {
+        "layout": "ladder",
+        "headline": "90-Day Rhythm",
+        "rungs": [
+          "AI Flag Off: 45s",
+          "Core Stays Green",
+          "Log Sent InfoSec",
+          "Repeat Every 90d"
+        ],
+        "highlight_index": 3,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "verifying our AI kill switch and putting quarterly drills on the calendar",
+          "trigger_word": "calendar",
+          "pause_after_ms": 750,
+          "text": "We finish with a forty-five-second test flipping `AI_EXTRACTION_ENABLED` off and confirming core PDF uploads and nightly variance checks stay 100 percent green! Then we attach the signed timestamps straight to InfoSec's ticket AND put a recurring ninety-day restore drill permanently on Meridian's engineering calendar!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "celebrating InfoSec closing their final pre-launch condition",
+          "trigger_word": "closed",
+          "pause_after_ms": 400,
+          "text": "InfoSec marks our final pre-launch condition CLOSED! Now we wire observability so on-call sees any future hiccup in seconds! Every single resilience promise now carries timestamped proof rather than hopeful cloud console checkboxes!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 21 Locked: 10x Load, Stateless Chaos & 11-Min PITR Proven Live!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 21 Complete",
+        "stamp": "RESILIENCE PROVEN",
+        "sub": "10x Load Pass · 0 Lost Jobs · 11m PITR Restore",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close transitioning into Chapter 22 (Zero-PII Observability & Alerts)",
+          "trigger_word": "generators",
+          "pause_after_ms": 1100,
+          "text": "Chapter Twenty-One is locked! <short pause> We pulled the breaker on purpose and proved our backup generators work under real load, container crashes, and an eleven-minute Postgres PITR restore! Next up in Chapter Twenty-Two: wiring zero-PII structured JSON logs, distributed `traceId` stitching, and low-noise on-call alerts!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our `k6` load script and PITR Restore Runbook inside the Chapter Twenty-One study guide! See you in Chapter Twenty-Two!"
+        }
+      ]
+    }
+  ]
+}
