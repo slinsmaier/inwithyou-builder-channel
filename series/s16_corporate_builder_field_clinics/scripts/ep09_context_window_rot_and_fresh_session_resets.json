@@ -1,0 +1,224 @@
+{
+  "series_id": "s16",
+  "series_title": "Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A",
+  "ep_num": "09",
+  "slug": "context_window_rot_and_fresh_session_resets",
+  "format": "clinic",
+  "phase": "Block 2 · AI Coding IDE & Prompt Rescue Clinics",
+  "title": "Field Clinic 09: Recognizing Context-Window Rot & Running Clean Session Resets",
+  "youtube_title": "Field Clinic 09: Why Long AI Coding Chats Get Dumb & How A 60-Second Reset Restores Genius Mode",
+  "mental_model": "Chef Wiping A Cluttered Cutting Board Clean Between Courses Instead Of Cooking On Old Scraps",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 256,
+  "corporate_hook": "Hour one with your coding agent feels brilliant; by message sixty it forgets your database schema, repeats old bugs, and ignores AGENTS.md! Clara and Sam teach the 3 warning signs of Context-Window Rot and the 60-second Handoff Note reset.",
+  "tags": [
+    "context window rot ai coding",
+    "when to start new chat cursor claude",
+    "context engineering handoff note",
+    "corporate builder field clinics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CLINIC · 09",
+    "phase_tag": "IDE RESCUE",
+    "headline": "Cure Context Rot",
+    "graphic_kicker": "1 FEATURE = 1 FRESH CHAT",
+    "graphic_big": "60 SEC",
+    "graphic_sub": "CLEAN RESET RESTORES IQ"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Staying inside one 90-message marathon chat thread packed with old stack traces, dead ideas, and reverted code until the model hallucinates constantly.",
+    "production_fix": "Treat chat sessions as disposable while Git docs stay permanent: start a fresh thread for every distinct feature or bug, and whenever a chat hits 20+ turns or repeats an error, ask the agent to write a 10-line `HANDOFF.md` summary and switch to a clean chat.",
+    "prompt_to_probe_ai": "Before I start a fresh chat session, summarize our current work into a crisp 10-line handoff note: (1) Exact goal, (2) Files changed & committed, (3) Verified working state, (4) Exact next single task, and (5) Any hard constraints to preserve.",
+    "arb_infosec_question": "Are our architectural decisions saved permanently inside `docs/` and `AGENTS.md` in Git rather than buried inside one builder's private chat history?",
+    "agent_rule": "Prevent context-window rot by capping sessions to one task per thread, saving durable decisions in Git files (`AGENTS.md`, `docs/`), and resetting via a crisp 10-line handoff note the moment repetition starts."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Your Brilliant AI Agent Suddenly Starts Acting Confused At Message 50",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Fresh Beats Stale",
+        "bad_tag": "MSG #60",
+        "bad_text": "Old Errors Pile Up",
+        "bad_meta": "Foggy AI",
+        "good_tag": "FRESH CHAT",
+        "good_text": "10-Line Handoff",
+        "good_meta": "Sharp AI",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining context degradation clearly without dense ML math",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Clinic Nine! Ever notice how your AI coding agent feels like a principal engineer during the first fifteen messages. Yet by message fifty-five it forgets your table names, resurrects deleted bugs, and ignores your instructions? You did NOT break the model! You hit Context-Window Rot!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the chef's cluttered cutting board mental model cleanly",
+          "trigger_word": "board",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Chef Cooking Five Straight Meals On One Unwashed Cutting Board Piled High With Onion Peels And Old Sauces! Every old error log, rejected idea, and pasted screenshot still sits inside the model's attention window poisoning its next answer!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 3 Unmistakable Symptoms That It Is Time To Reset Right Now",
+      "visual": {
+        "layout": "ladder",
+        "headline": "3 Rot Symptoms",
+        "rungs": [
+          "1. Repeats Same Failed Fix",
+          "2. Ignores AGENTS.md Rules",
+          "3. References Deleted Files",
+          "Rule: Reset Immediately!"
+        ],
+        "highlight_index": 0,
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "listing the three instant triage signs clearly",
+          "trigger_word": "symptoms",
+          "pause_after_ms": 400,
+          "text": "Watch for three unmistakable clinic symptoms! Symptom One: the model apologizes and suggests the EXACT same broken fix it tried ten minutes ago! Symptom Two: it stops obeying a clear rule sitting in `AGENTS. md`! Symptom Three: it edits a file name you renamed half an hour ago! The second ANY symptom flashes, STOP arguing with that thread!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reinforcing that long threads waste both tokens and wall-clock time",
+          "trigger_word": "tokens",
+          "pause_after_ms": 750,
+          "text": "Remember: every new message inside a bloated chat resends the ENTIRE noisy transcript back to the server, costing more tokens while producing worse code!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 60-Second Clean Reset: Write A 10-Line Handoff Note & Open Fresh!",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "10-Line Handoff",
+        "slip_title": "NOTE.md",
+        "lines": [
+          "Goal: Renewal Alert",
+          "Done: DB + API",
+          "Next: Cron + Test",
+          "Read: AGENTS.md"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "teaching the exact 60-second clean-slate transfer ritual",
+          "trigger_word": "ritual",
+          "pause_after_ms": 1100,
+          "text": "Execute our sixty-second Clean Reset ritual! <short pause> First, make sure your working code is committed to Git! Second, ask the tired chat: 'Write a crisp ten-line handoff summary listing our goal, exact files changed, verified tests. The ONE next task. ' Third, open a brand-new clean chat, paste those ten lines plus `@AGENTS. md`, and watch IQ snap straight back to one hundred percent!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "comparing that relief to wiping the kitchen counter spotless",
+          "trigger_word": "spotless",
+          "pause_after_ms": 400,
+          "text": "Opening a spotless fresh thread with ten sharp lines of truth often solves in ONE reply what a cluttered sixty-message thread failed to fix in forty minutes!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Rule Of Thumb: Chat History Is Ephemeral; Git Docs Are Permanent Memory!",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Permanent vs Temp",
+        "left_tag": "CHAT THREAD",
+        "left_text": "1 Task -> Throw Away",
+        "wall_text": "MEMORY",
+        "right_tag": "GIT FILES",
+        "right_text": "AGENTS.md + PRD + ADRs",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "distinguishing temporary conversation memory from durable repo memory",
+          "trigger_word": "durable",
+          "pause_after_ms": 400,
+          "text": "Never store important design choices strictly inside chat history! Whenever you make a real choice, like currency format, rate-limit thresholds, or API fields, save two clean lines inside `docs/DECISIONS. md` or `AGENTS. md`! Chat threads stay disposable; Git files stay durable for EVERY teammate and EVERY future session!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "setting the one-feature-one-chat discipline cleanly",
+          "trigger_word": "discipline",
+          "pause_after_ms": 750,
+          "text": "Adopt this golden builder discipline: ONE feature or bug equals ONE focused chat thread! Ship it, commit it, close the chat, and start fresh! Know the exact three early warning signs that context-window rot has already started. Sign One: your agent apologizes twice in a row for breaking a line it fixed five minutes ago. Sign Two: it hallucinates an old variable name you deleted half an hour earlier. Sign Three: it starts rewriting unrelated helper files you never asked it to touch. The second you spot any one of those three signs, stop typing prompts immediately."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Pin Strictly The 3–4 Relevant Files Instead Of Dumping The Whole Repo",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Surgical Context",
+        "nodes": [
+          "Fresh Chat Opened",
+          "Attach AGENTS.md",
+          "Attach Only 3 Target Files",
+          "Zero Noise = Peak Code"
+        ],
+        "highlight_index": 2,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "adding surgical file attachment hygiene on top of fresh chats",
+          "trigger_word": "surgical",
+          "pause_after_ms": 750,
+          "text": "Pair clean resets with surgical file selection! Point your fresh chat straight at `AGENTS. md` plus the two or three files actually involved in today's task! Less clutter inside context means sharper reasoning every single turn! Run your sixty-second reset ritual right then. Ask the outgoing chat for a ten-line Markdown handoff listing the exact goal, last passing commit hash, failing command output, and the three files to read next. Open a spotless brand-new chat, paste those ten lines plus your `AGENTS. md`, and watch accuracy snap back to one hundred percent on the very first turn."
+        },
+        {
+          "speaker": "Sam",
+          "style": "bridging neatly into Clinic 10 on reviewing AI Pull Requests fast",
+          "trigger_word": "review",
+          "pause_after_ms": 400,
+          "text": "Now that your fresh sessions ship clean code fast, how do you actually review an AI Pull Request without reading five hundred lines of syntax? Clinic Ten shows you in five minutes!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 09 Prescribed: Spot Rot Early, Dump 10-Line Handoff & Start Fresh!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Clinic 09 Cleared",
+        "stamp": "CONTEXT SPOTLESS",
+        "sub": "1 Task Per Chat · Git Memory · 60s Handoff Reset",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close into Clinic 10",
+          "trigger_word": "board",
+          "pause_after_ms": 1100,
+          "text": "Clinic Nine prescription locked! <short pause> Wipe the cutting board clean between courses: save decisions in Git, spot repetition early, and reset via a ten-line handoff! Next up in Clinic Ten: reviewing an AI Pull Request in five minutes without being a software engineer!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our copy-paste 10-Line Session Reset prompt inside the Clinic Nine study guide! See you in Clinic Ten!"
+        }
+      ]
+    }
+  ]
+}

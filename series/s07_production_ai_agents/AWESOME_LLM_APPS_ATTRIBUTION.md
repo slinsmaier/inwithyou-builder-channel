@@ -1,6 +1,6 @@
 # Open-Source Attribution & Architecture Playbook Index
 
-> **Primary Open-Source Credit:** All 11 agent archetypes, canonical subproject implementations, framework selection benchmarks, 12 universal production invariants, and 5-layer verification standards featured across **Series 07 (`Ep 01–22`)**, **Build It Right (`S08 Ep 06, 14–16`)**, **The ARB Room (`S09 Ep 07, 12–13`)**, **Decode Engineering (`S10 Ep 06`)**, **Outage Autopsies (`S11 Ep 04–05, 10, 14`)**, **Build It Right S2 (`S12 Ep 01–16`)**, and **The Corporate Builder Capstone (`S15 Ch 14–18, 36`)** (**56 credited episodes total**) are distilled from **[`Shubhamsaboo/awesome-llm-apps`](https://github.com/Shubhamsaboo/awesome-llm-apps)** (~155+ open-source implementations) created and maintained by **Shubham Saboo**.
+> **Primary Open-Source Credit:** All 11 agent archetypes, canonical subproject implementations, framework selection benchmarks, 12 universal production invariants, and 5-layer verification standards featured across **Series 07 (`Ep 01–22`)**, **Build It Right (`S08 Ep 06, 14–16`)**, **The ARB Room (`S09 Ep 07, 12–13`)**, **Decode Engineering (`S10 Ep 06`)**, **Outage Autopsies (`S11 Ep 04–05, 10, 14`)**, **Build It Right S2 (`S12 Ep 01–16`)**, **The Corporate Builder Capstone (`S15 Ch 14–18, 36`)**, and **Corporate Builder Field Clinics (`S16 Ep 22, 24, 28`)** (**59 credited episodes total**) are distilled from **[`Shubhamsaboo/awesome-llm-apps`](https://github.com/Shubhamsaboo/awesome-llm-apps)** (~155+ open-source implementations) created and maintained by **Shubham Saboo**.
 
 ---
 
@@ -55,6 +55,9 @@
 | **[S15 Ch 17](../s15_corporate_builder_capstone/docs/ep17_declarative_policy_gate_and_injection_armor.md)** | Capstone: Declarative YAML Tool Policy Gate | [ai_agent_governance](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance) |
 | **[S15 Ch 18](../s15_corporate_builder_capstone/docs/ep18_five_tier_eval_suite_and_golden_ci.md)** | Capstone: 5-Tier Eval Pyramid & Golden CI | [agent_skills/evals](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/evals) |
 | **[S15 Ch 36](../s15_corporate_builder_capstone/docs/ep36_grand_finale_master_agents_md_operating_system.md)** | Capstone Grand Finale: Master 25h `AGENTS.md` OS | [awesome-llm-apps (12 Universal Production Invariants)](https://github.com/Shubhamsaboo/awesome-llm-apps) |
+| **[S16 Ep 22](../s16_corporate_builder_field_clinics/docs/ep22_my_rag_bot_hallucinates_policy_answers.md)** | Field Clinic 22: Curing RAG Hallucinations | [agentic_typed_rag_pydanticai](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai), [local_hybrid_search_rag](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag) |
+| **[S16 Ep 24](../s16_corporate_builder_field_clinics/docs/ep24_handling_pii_in_uploaded_pdfs_and_screenshots.md)** | Field Clinic 24: Two-Pass Pre-LLM PII Redaction | [plugins/open-capture](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture) |
+| **[S16 Ep 28](../s16_corporate_builder_field_clinics/docs/ep28_channel_25_hour_completion_and_builder_oath.md)** | Field Clinic 28 (Channel Finale): 25h Atlas & Oath | [awesome-llm-apps (155+ Open-Source Agent Blueprints)](https://github.com/Shubhamsaboo/awesome-llm-apps) |
 
 ---
 

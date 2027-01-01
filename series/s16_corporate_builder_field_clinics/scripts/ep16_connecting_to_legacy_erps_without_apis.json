@@ -1,0 +1,220 @@
+{
+  "series_id": "s16",
+  "series_title": "Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A",
+  "ep_num": "16",
+  "slug": "connecting_to_legacy_erps_without_apis",
+  "format": "clinic",
+  "phase": "Block 3 · Data, Integration & Legacy ERP Clinics",
+  "title": "Field Clinic 16: Integrating 1990s Mainframes, SFTP CSV Drops & Legacy ERPs Safely",
+  "youtube_title": "Field Clinic 16: How To Build Modern AI Apps On Top Of Old AS/400 & SFTP Legacy Systems",
+  "mental_model": "Modern Airport Shuttle Bus Loading Cleanly From A Historic Train Station Platform",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 260,
+  "corporate_hook": "Real enterprises do not run purely on sleek GraphQL APIs! Half of manufacturing, banking, and logistics still runs on old SAP, Oracle, or AS/400 boxes dropping nightly SFTP CSV files. Clara and Sam teach the safe 4-Layer Air-Gap Adapter pattern.",
+  "tags": [
+    "integrating legacy erp without api",
+    "sftp csv ingestion architecture",
+    "modern ai app on old mainframe",
+    "corporate builder field clinics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CLINIC · 16",
+    "phase_tag": "DATA CLINIC",
+    "headline": "Tame Legacy ERPs",
+    "graphic_kicker": "SFTP CSV -> MODERN CLEAN APP",
+    "graphic_big": "AIR GAP",
+    "graphic_sub": "LAND · VALIDATE · DEDUPE · ISOLATE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Giving an AI app direct ODBC read/write access straight onto a fragile 25-year-old legacy ERP database or trusting raw SFTP CSV files without schema checks.",
+    "production_fix": "Wrap every legacy ERP behind a 4-Layer Air-Gap Adapter: (1) Land raw immutable nightly SFTP/CSV drops into encrypted S3 Bronze with SHA-256 hashes, (2) Validate headers, row counts, and encodings via strict schema contracts before parsing, (3) Upsert idempotently into modern Postgres, and (4) Keep outbound writes strictly as reviewed batch files or staging queues.",
+    "prompt_to_probe_ai": "Design a safe SFTP/CSV ingestion adapter (`adapters/legacy_sftp.py`) for a 1990s ERP lacking REST APIs: archive every raw file untouched to encrypted S3 Bronze with SHA-256 dedup, enforce strict header/encoding/row-count validation failing cleanly to quarantine on bad drops, and upsert idempotently into Postgres.",
+    "arb_infosec_question": "Does our modern app ever open direct live queries against the legacy ERP production database, or is it cleanly decoupled via encrypted batch files with strict validation?",
+    "agent_rule": "Never couple modern web or AI apps directly to fragile legacy ERP databases; decouple via encrypted Bronze S3 file landing, SHA-256 deduplication, strict schema quarantine gates, and idempotent Postgres upserts."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Reality Check: Your Best Enterprise Opportunity Runs On A 1998 SFTP Drop!",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Embrace Legacy Reality",
+        "stat": "No API? No Problem!",
+        "stat_label": "SFTP CSVs Power Real Fortune 500s",
+        "sub": "BUILD A CLEAN AIR-GAP",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "energizing realistic opening demystifying legacy corporate tech",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Clinic Sixteen! Silicon Valley tutorials assume every corporate tool offers sleek JSON webhooks! In real manufacturing, logistics, and finance, your highest-value data often sits inside a 1998 ERP or mainframe with ZERO APIs. Dropping one nightly CSV onto an SFTP server at two AM! Do NOT walk away!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the historic train platform + modern shuttle mental model cleanly",
+          "trigger_word": "shuttle",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Modern Electric Airport Shuttle Loading Passengers Cleanly From A Historic Train Platform! You NEVER touch the century-old locomotive engine; you build a clean, cushioned transfer dock right beside it!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Rule Zero: Never Run Direct Live Queries Or AI Agents Against Legacy Production DBs!",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Keep An Air Gap",
+        "left_tag": "1998 ERP",
+        "left_text": "Fragile Core System",
+        "wall_text": "S3 BRONZE",
+        "right_tag": "MODERN APP",
+        "right_text": "Postgres + AI + Web",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "protecting the fragile core ERP from accidental traffic or bad SQL locks",
+          "trigger_word": "fragile",
+          "pause_after_ms": 400,
+          "text": "Rule Zero earns instant love from veteran ERP admins! NEVER beg for direct live SQL credentials into a fragile twenty-five-year-old production database! One heavy search query from your new app could stall factory floor shipping labels nationwide! Instead, consume their existing scheduled SFTP export cleanly!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing why SFTP drops are actually wonderfully stable once fenced properly",
+          "trigger_word": "limits",
+          "pause_after_ms": 750,
+          "text": "Scheduled nightly SFTP files have zero API rate limits, zero risk of locking ERP screens. Run reliably for decades once you wrap them in four clean intake guards!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 4-Step Legacy SFTP Guard (Land Raw -> Hash Dedupe -> Validate -> Upsert)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "4 SFTP Guards",
+        "nodes": [
+          "Raw S3 Archive",
+          "SHA-256 Dedupe",
+          "Check Headers",
+          "Idempotent Upsert"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking cleanly through the four ironclad ingestion steps",
+          "trigger_word": "quarantine",
+          "pause_after_ms": 1100,
+          "text": "Wire four rock-solid ingestion steps inside your thin adapter! <short pause> Step One: copy the raw untouched CSV straight into encrypted S3 Bronze so you can always replay history! Step Two: hash the file (`sha256`) so an accidental double-drop from the mainframe never loads twice! Step Three: check exact column headers, character encoding. Minimum row count, if the mainframe dropped an empty zero-byte file, park it in quarantine and alert ops instead of wiping active tables!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "finishing Step 4 with clean idempotent Postgres upserts",
+          "trigger_word": "upsert",
+          "pause_after_ms": 400,
+          "text": "Step Four: upsert cleanly into your modern Postgres ledger keyed by the ERP's stable `external_id` inside one ACID transaction! Now your modern React UI, `FORCE RLS`, and AI agents run blazingly fast on top of clean Postgres!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Watch Out For The 3 Classic Legacy File Traps (Windows Encoding, Truncated Drops & Dates)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "3 SFTP Traps",
+        "slip_title": "SFTP.yaml",
+        "lines": [
+          "1. UTF-8 guard",
+          "2. Wait .DONE file",
+          "3. Check date format",
+          "4. 0 rows -> REJECT"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "saving builders hours of pain by flagging three real-world mainframe quirks",
+          "trigger_word": "quirks",
+          "pause_after_ms": 400,
+          "text": "Guard against three classic mainframe quirks on Day One! Quirk One: old European exports often use Windows `Latin-1` encoding instead of `UTF-8`, mangling German umlauts unless decoded explicitly! Quirk Two: reading a giant file WHILE the ERP is still uploading it! Always wait for a tiny companion `. DONE` sentinel file! Quirk Three: lock exact date formats (`YYYY-MM-DD`) so European day-month dates never flip silently!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "handling outbound writes back into legacy ERPs just as cleanly",
+          "trigger_word": "staging",
+          "pause_after_ms": 750,
+          "text": "Need to send data BACK into the old ERP? Export a cleanly validated, human-approved batch staging file following their exact spec, NEVER write blind SQL straight into core tables! Always prepare for the nastiest surprise with 1990s mainframe and ERP SFTP drops: silent empty files and half-written mid-transfer uploads. If your importer runs at 2:00 AM while the legacy ERP is only forty percent done writing the nightly CSV. Naive code ingests half your invoices and silently corrupts daily totals. Require the ERP team to drop a tiny zero-byte `. DONE` sentinel file right after the main CSV upload completes."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Bonus Win: When The Company Eventually Replaces That Old ERP, Only 1 Adapter Changes!",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Swap 1 Adapter Later",
+        "bad_tag": "TANGLED",
+        "bad_text": "ERP Fields Everywhere",
+        "bad_meta": "Full App Rewrite",
+        "good_tag": "ADAPTER",
+        "good_text": "1 File Swaps To API",
+        "good_meta": "App Untouched!",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "showing the long-term architectural payoff of clean adapter isolation",
+          "trigger_word": "isolated",
+          "pause_after_ms": 750,
+          "text": "Two years later, when your company finally upgrades that 1998 box to a modern cloud ERP, your UI, Postgres ledger, `dbt` marts. AI agents stay 100 percent untouched! You swap ONE tiny isolated adapter file! Add one simple Row-Count Circuit Breaker right inside your ingestion worker. Compare tonight's parsed row count against the trailing seven-day median. If tonight's file suddenly drops by more than thirty percent or arrives with zero rows, abort the database commit cleanly, keep yesterday's data intact. Fire one clear Slack alert to Operations."
+        },
+        {
+          "speaker": "Sam",
+          "style": "bridging neatly into Clinic 17 on rescuing 40-tab mission-critical Excel monsters",
+          "trigger_word": "excel",
+          "pause_after_ms": 400,
+          "text": "Speaking of 1990s survivors: what if your company's real 'database' is a forty-tab shared Excel monster nobody dares breathe near? Let us migrate it safely in Clinic Seventeen!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 16 Prescribed: Air-Gap To S3 Bronze, Wait For .DONE & Upsert Cleanly!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Clinic 16 Cleared",
+        "stamp": "LEGACY TAMED",
+        "sub": "S3 Bronze · SHA-256 Dedupe · Quarantine Gate",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close into Clinic 17",
+          "trigger_word": "shuttle",
+          "pause_after_ms": 1100,
+          "text": "Clinic Sixteen prescription locked! <short pause> Build a clean shuttle dock: archive raw drops to S3 Bronze, validate encodings and `. DONE` flags, quarantine bad files, and upsert cleanly! Next up in Clinic Seventeen: migrating a 40-tab Excel monster into Postgres!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our Legacy SFTP Ingestion Guard template inside the Clinic Sixteen study guide! See you in Clinic Seventeen!"
+        }
+      ]
+    }
+  ]
+}

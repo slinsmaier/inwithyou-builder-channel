@@ -33,6 +33,7 @@ SERIES_DRIVE_NAMES = {
     "s13_modern_data_bi_governance": "S13 - Modern Data Platforms, dbt & BI Governance",
     "s14_enterprise_ai_governance": "S14 - Enterprise AI Governance & Org Playbooks",
     "s15_corporate_builder_capstone": "S15 - The Corporate Builder Capstone",
+    "s16_corporate_builder_field_clinics": "S16 - Corporate Builder Field Clinics",
 }
 
 

@@ -1,0 +1,224 @@
+{
+  "series_id": "s16",
+  "series_title": "Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A",
+  "ep_num": "02",
+  "slug": "pricing_internal_ai_projects_for_cfos",
+  "format": "clinic",
+  "phase": "Block 1 · Pitching, Politics & Winning Skeptics",
+  "title": "Field Clinic 02: Pricing Internal AI Projects So Finance Never Cuts Your Budget",
+  "youtube_title": "Field Clinic 02: How To Budget Tokens, Cloud, Maintenance & Eval Costs For CFO Sign-Off",
+  "mental_model": "Transparent Restaurant Recipe Card Showing Every Ingredient Cost Including Dishwashing",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 267,
+  "corporate_hook": "Builders often pitch '$50/month in OpenAI tokens!' and then shock Finance six months later with hidden OCR, Postgres, SSO, eval, and maintenance bills. Clara and Sam show the clean 5-line Internal AI Budget Table CFOs immediately respect.",
+  "tags": [
+    "budgeting enterprise ai projects",
+    "ai total cost of ownership cfo",
+    "token and cloud budgeting",
+    "corporate builder field clinics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CLINIC · 02",
+    "phase_tag": "FIELD CLINICS",
+    "headline": "Price AI For CFOs",
+    "graphic_kicker": "ZERO HIDDEN RUN-RATE SURPRISES",
+    "graphic_big": "5 LINES",
+    "graphic_sub": "HONEST TCO WINS BUDGET FAST"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Estimating only raw LLM API token fees while hiding managed database hosting, evaluation runs, engineering maintenance, and peak-user variance.",
+    "production_fix": "Submit a clean 5-line annual budget table separating One-Time Build, Fixed Infra Floor (Postgres/Cloud Run/Redis), Variable Token Cost (with 3x peak stress buffer), Ongoing Maintenance (20% annual), and Hard Monthly Circuit-Breaker Ceiling.",
+    "prompt_to_probe_ai": "Build a CFO-ready 5-line Budget & Sensitivity Table for my internal AI workflow covering One-Time Build, Fixed Managed Cloud Floor, Variable LLM Tokens (base + 3x heavy-usage stress case), 20% Maintenance Allocation, and Hard Monthly Spend Caps.",
+    "arb_infosec_question": "If usage triples during quarter-end close, what exact dollar ceiling stops our monthly cloud and AI bill automatically?",
+    "agent_rule": "Budget internal AI apps across 5 transparent lines (Build, Fixed Infra, Stress-Tested Tokens, 20% Maintenance, Hard Ceiling) rather than citing token pennies alone."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why '$40 A Month In Tokens!' Destroys CFO Credibility In 10 Seconds",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Show Full Cost",
+        "bad_tag": "NAIVE",
+        "bad_text": "$40 In Tokens",
+        "bad_meta": "Misses 85%",
+        "good_tag": "CFO READY",
+        "good_text": "5-Line Full TCO",
+        "good_meta": "Fast Approval",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharp opening diagnosing naive AI budgeting",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Clinic Two! Watch the fastest way to lose your CFO's trust! A builder pitches an internal AI app claiming 'It only costs forty dollars a month in LLM tokens! ' Six months later, cloud hosting, managed Postgres, backups, eval tests. Maintenance total eighteen thousand dollars a year! Finance immediately freezes every future AI pitch!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the restaurant recipe card mental model",
+          "trigger_word": "recipe",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Transparent Restaurant Recipe Card Pricing Not Just The Raw Steak, Yet Also The Oven Gas, Prep Cook, AND Dishwashing! CFOs rarely reject honest costs; they punish hidden surprises!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Lines 1 & 2: One-Time Build Cost + Fixed Cloud Infrastructure Floor",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "5-Line Budget",
+        "slip_title": "TCO.yaml",
+        "lines": [
+          "1. Build: $18K",
+          "2. Cloud: $600/mo",
+          "3. Tokens: 3x Stress",
+          "4-5. Ops + Hard Cap"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "breaking down Lines 1 and 2 cleanly",
+          "trigger_word": "floor",
+          "pause_after_ms": 400,
+          "text": "Put all costs on ONE clean five-line table! Line One: One-Time Build covering pilot setup, security review prep, and golden eval creation. Line Two: Fixed Monthly Infrastructure Floor covering managed Postgres, encrypted S3 storage, Redis queue. Minimum two stateless containers, typically four hundred to eight hundred dollars monthly even when nobody clicks!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting why stating the fixed floor up front impresses FP&A",
+          "trigger_word": "fixed",
+          "pause_after_ms": 750,
+          "text": "Naming your fixed cloud floor up front shows Finance immediately that you understand real enterprise hosting rather than hobby free tiers!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Line 3: Variable Token Unit Economics With A 3x Heavy-User Stress Test",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Stress Test Tokens",
+        "nodes": [
+          "Cost Per Task ($0.04)",
+          "x Monthly Volume",
+          "x 3x Power-User Spike",
+          "Add Prompt Cache Save"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "teaching unit-cost math with a 3x stress multiplier",
+          "trigger_word": "stress",
+          "pause_after_ms": 1100,
+          "text": "Line Three models variable LLM tokens truthfully! <short pause> Calculate exact cost per single business workflow, say four cents per uploaded contract using Flash-tier models plus prompt caching! Multiply by expected monthly volume, then ALSO show a three-times heavy-usage stress column so Finance sees the worst-case bill BEFORE approving!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting how power users skew averages dramatically",
+          "trigger_word": "generate",
+          "pause_after_ms": 400,
+          "text": "In real companies, your top five percent power users generate half of all AI spend! Showing a three-times stress column proves you already planned for busy quarter-end spikes! Close your CFO pitch by offering an automatic thirty-day Checkpoint Gate right inside the pilot charter. Promise that if verified team hours saved or error reduction misses fifty percent of the conservative target at Day Thirty. You will sunset the pilot cleanly yourself and return unused cloud budget. Finance leaders fund accountable builders who respect capital discipline."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Lines 4 & 5: The 20% Annual Maintenance Rule + Hard Spend Breakers",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Cap Downside Risk",
+        "left_tag": "SOFT ESTIMATE",
+        "left_text": "'Probably ~$1K/Mo'",
+        "wall_text": "HARD CAP",
+        "right_tag": "GOVERNED",
+        "right_text": "$1,500 Auto-Breaker",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "adding honest day-two maintenance allocation",
+          "trigger_word": "maintenance",
+          "pause_after_ms": 400,
+          "text": "Line Four wins instant respect from both CFO and VP Engineering: budget twenty percent of initial build effort per year for ongoing maintenance! Model snapshots deprecate, API schemas evolve, and dependencies need security patches! Pretending maintenance equals zero guarantees mid-year budget fights!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "locking Line 5: hard automated circuit-breaker dollar ceilings",
+          "trigger_word": "ceiling",
+          "pause_after_ms": 750,
+          "text": "Finally, Line Five hands Finance a rock-solid worst-case ceiling. Automated cloud autoscaling caps plus daily Redis AI token breakers guaranteeing total monthly run cost can NEVER breach your pre-approved limit without executive sign-off! Here is the classic Finance Director objection during budget review. 'What stops a rogue employee from hammering this AI tool all Friday afternoon and running up a ten-thousand-dollar surprise invoice? ' Answer in ten seconds without blinking. 'Two hard controls sit in code before any model call fires. First, every employee hits a strict per-user daily call limit. Second, our gateway enforces a hard monthly spend ceiling that pauses non-critical AI routes at eighty percent budget. '"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Pair Your 5-Line Cost Table Directly With Payback Months & Kill Date",
+      "visual": {
+        "layout": "ladder",
+        "headline": "CFO Instant Yes",
+        "rungs": [
+          "5 Transparent Cost Lines",
+          "FP&A Co-Signed Cash Gain",
+          "Payback Under 90 Days",
+          "Day-60 Kill Gate Included"
+        ],
+        "highlight_index": 2,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "tying honest TCO straight back to fast CFO approval",
+          "trigger_word": "ninety",
+          "pause_after_ms": 750,
+          "text": "Now place your honest five-line TCO right beside your FP&A-verified cash target! Even fully loaded at twenty-four thousand dollars a year, catching one ninety-thousand-dollar vendor renewal pays back the ENTIRE year in ninety days! Then hand Finance a second gift nobody else brings: a one-page Unit Economics tracker updated automatically every Monday morning. It shows exact dollars spent on cloud and tokens right next to verified hours saved and dollars recovered. When the CFO can audit real ROI per dollar spent every week, funding Phase Two takes five minutes instead of three months."
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting zero mid-year funding surprises once honest TCO gets booked",
+          "trigger_word": "lines",
+          "pause_after_ms": 400,
+          "text": "Once Finance books all five lines cleanly into the department forecast, nobody ever pulls your plug in Q3!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 02 Prescribed: 5 Honest Lines, 3x Token Stress & Hard Dollar Caps!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Clinic 02 Cleared",
+        "stamp": "CFO BUDGET LOCKED",
+        "sub": "Fixed Floor · 3x Token Stress · 20% Maint · Hard Cap",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close into Clinic 03",
+          "trigger_word": "recipe",
+          "pause_after_ms": 1100,
+          "text": "Clinic Two prescription locked! <short pause> Hand Finance the full five-line recipe card with fixed hosting, three-times token stress, maintenance, and hard caps! Next up in Clinic Three: knowing the exact moment to throw your own AI prototype away instead of sinking six more weeks into a dead end!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 5-Line CFO AI Budget spreadsheet template inside the Clinic Two study guide! See you in Clinic Three!"
+        }
+      ]
+    }
+  ]
+}

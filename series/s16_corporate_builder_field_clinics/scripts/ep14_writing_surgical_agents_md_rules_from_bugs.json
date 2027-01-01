@@ -1,0 +1,224 @@
+{
+  "series_id": "s16",
+  "series_title": "Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A",
+  "ep_num": "14",
+  "slug": "writing_surgical_agents_md_rules_from_bugs",
+  "format": "clinic",
+  "phase": "Block 2 · AI Coding IDE & Prompt Rescue Clinics",
+  "title": "Field Clinic 14: Turning Every Production Bug Into A Surgical 1-Line AGENTS.md Rule",
+  "youtube_title": "Field Clinic 14: Why Bloated 10-Page AGENTS.md Files Fail & How Crisp Negative Rules Stick",
+  "mental_model": "Commercial Airline Pilot Checklist Keeping Strictly The 12 Switches That Prevent Crashes",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 261,
+  "corporate_hook": "Many teams paste 8 pages of vague philosophy into AGENTS.md and wonder why coding agents ignore half of it! Clara and Sam show how to prune bloated instruction files into crisp, testable 1-line rules born directly from real bugs.",
+  "tags": [
+    "writing effective agents md rules",
+    "cursorrules claude md best practices",
+    "compounding ai coding quality",
+    "corporate builder field clinics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CLINIC · 14",
+    "phase_tag": "IDE RESCUE",
+    "headline": "Surgical AGENTS.md",
+    "graphic_kicker": "EVERY BUG -> 1 CRISP LINE",
+    "graphic_big": "1 LINE",
+    "graphic_sub": "SHORT RULES BEAT 10-PAGE NOVELS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Writing a 600-line philosophical `AGENTS.md` full of vague wishes ('Write clean scalable code!') that bloats context and gets ignored by coding models.",
+    "production_fix": "Keep repo `AGENTS.md` files under ~120 lines of sharp, verifiable imperatives, whenever an AI agent makes a real mistake (e.g., using `FLOAT` for dollars or skipping `SET LOCAL`), add ONE concrete `NEVER X; ALWAYS Y` line paired with a CI linter check so the mistake dies forever.",
+    "prompt_to_probe_ai": "Audit my repository's `AGENTS.md` file: cut vague fluff ('write clean maintainable code'), compress duplicate rules under 120 lines, and convert the last 3 bugs our AI introduced into crisp `NEVER X; ALWAYS Y` standing orders plus matching CI lint checks.",
+    "arb_infosec_question": "Are our repository `AGENTS.md` rules backed by automated CI enforcement (linters, tests) rather than relying solely on the LLM remembering long prose?",
+    "agent_rule": "Keep `AGENTS.md` concise (<120 lines), concrete (`NEVER X; ALWAYS Y`), born from real observed AI mistakes, and paired with automated CI linters whenever possible."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why 600-Line Philosophical AGENTS.md Files Get Silently Ignored By Models",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Short Rules Stick",
+        "bad_tag": "10-PAGE NOVEL",
+        "bad_text": "'Write Clean Code'",
+        "bad_meta": "Model Skims Past",
+        "good_tag": "SURGICAL",
+        "good_text": "NEVER FLOAT; USE BIGINT",
+        "good_meta": "Obeyed 99% Of Time",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp Block 2 finale opening teaching meta-craft on AGENTS.md",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Clinic Fourteen, closing out Block Two! Teams fall in love with `AGENTS. md`, `CLAUDE. md`, and `. cursorrules`, and then accidentally ruin them! They paste six hundred lines of vague corporate essays saying 'Write clean, maintainable, scalable code! ' Models skim right past bloated philosophy and repeat the exact same bugs!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the cockpit emergency checklist mental model cleanly",
+          "trigger_word": "cockpit",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Cockpit Emergency Card Listing ONLY The Twelve Concrete Switches That Actually Prevent Crashes, ZERO Essays About The Joy Of Flying! Crisp surgical rules stick; bloated novels rot!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Exact Formula That Models Obey: 'NEVER [Exact Trap]; ALWAYS [Exact Pattern]'",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "The 1-Line Formula",
+        "slip_title": "AGENTS.md",
+        "lines": [
+          "NEVER use FLOAT for money;",
+          "ALWAYS store BIGINT cents.",
+          "NEVER raw SQL f-strings;",
+          "ALWAYS parameterized $1."
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "contrasting fuzzy advice against razor-sharp binary rules",
+          "trigger_word": "binary",
+          "pause_after_ms": 400,
+          "text": "Use ONE razor-sharp binary formula for every rule you ever add: `NEVER [Exact Trap]; ALWAYS [Exact Pattern]`! Compare 'Handle money carefully' against `NEVER use FLOAT for money; ALWAYS store BIGINT cents + ISO currency`! An AI coding tool can check the binary rule instantaneously with near-perfect compliance!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing how every real bug compounds your repo's intelligence permanently",
+          "trigger_word": "forgetting",
+          "pause_after_ms": 750,
+          "text": "Every time a coding agent makes a painful mistake once. Say forgetting `CONCURRENTLY` on a Postgres index or returning `200 OK` on an API error, add ONE binary line right inside `AGENTS. md`! Your repo literally gets smarter after every single bug!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Pair High-Stakes Rules With Deterministic CI Linters (Zero Relying On Memory!)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Rule + Linter Pair",
+        "left_tag": "AGENTS.MD",
+        "left_text": "Guides Agent Up Front",
+        "wall_text": "DOUBLE LOCK",
+        "right_tag": "CI LINTER",
+        "right_text": "Blocks Merge If Missed",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the unbeatable double-lock combo of AGENTS.md + CI checks",
+          "trigger_word": "double",
+          "pause_after_ms": 1100,
+          "text": "Now add the pro-level double lock! <short pause> `AGENTS. md` guides the AI agent up front so it writes right the first time ninety-five percent of the time. For the five percent when a model still slips, a five-line CI linter or pytest check catches it automatically before merge! Guide with `AGENTS. md`; enforce with CI!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting monthly pruning to keep AGENTS.md lean under 120 lines",
+          "trigger_word": "delete",
+          "pause_after_ms": 400,
+          "text": "And once a month, spend five minutes pruning `AGENTS. md`! Delete rules for retired libraries, merge duplicates, and keep your repo root instructions lean, punchy, and strictly under one hundred twenty lines! Keep a real example ready for your next code review. Suppose an AI agent accidentally left a debug print statement logging raw customer emails into production stdout. Do not write a three-paragraph lecture about privacy principles. Add one razor-sharp line under Security in `AGENTS. md`: 'Never log email, SSN, IBAN, or auth headers; pass all logs through `scrub_pii()`. ' Every future agent obeys that rule on Turn One."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Scope Subfolder Rules Cleanly (`web/AGENTS.md` vs `api/AGENTS.md`)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Scoped Folder Rules",
+        "nodes": [
+          "Root: Universal Laws",
+          "web/: UI + Zero Secrets",
+          "api/: RLS + SQL Cents",
+          "dbt/: Gold Contract Tests"
+        ],
+        "highlight_index": 0,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing folder-level modularity keeping context ultra-clean",
+          "trigger_word": "universal",
+          "pause_after_ms": 400,
+          "text": "Growing repo? Split folder-specific rules cleanly! Keep universal laws at root (`AGENTS. md`), put React accessibility rules inside `web/AGENTS. md`, and put Postgres RLS patterns inside `api/AGENTS. md`! Agents load ONLY the rules relevant to the folder they are editing!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting cross-tool compatibility via symlinks or shared references",
+          "trigger_word": "useless",
+          "pause_after_ms": 750,
+          "text": "Keep ONE single source of truth in `AGENTS. md` and point `CLAUDE. md` or `. cursorrules` right to it so you never maintain three drifting copies! Here is the easiest test to tell a great `AGENTS. md` rule from useless prose bloat. Read the line out loud and ask. 'Can an automated linter or a junior reviewer verify yes or no in five seconds? ' 'Write clean maintainable code' fails immediately because nobody can check it. 'Never return raw SQL exception text in HTTP 500 JSON responses' passes instantly because any code search verifies it cold."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Block 2 Complete: Your AI Coding Workflow Is Now Calm, Fast & Repeatable!",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Block 2 Mastered",
+        "rungs": [
+          "Small Fenced Bolts",
+          "60s Context Resets",
+          "5-Min PR Audits",
+          "3-Strike + 1-Line Rules"
+        ],
+        "highlight_index": 3,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "celebrating Block 2 wrap and setting up Block 3 Data & Legacy ERP Clinics",
+          "trigger_word": "workflow",
+          "pause_after_ms": 750,
+          "text": "Block Two is complete! You just transformed chaotic vibe coding into a calm, repeatable corporate engineering workflow! Schedule one ten-minute pruning ritual on the first Friday of every month. Open `AGENTS. md`, delete any rule already enforced automatically by your CI linter, and merge duplicate lines into crisp one-sentence invariants. Keep the root file strictly under sixty lines so every coding agent loads the whole rulebook at full attention on every single prompt."
+        },
+        {
+          "speaker": "Sam",
+          "style": "teasing Block 3's gritty real-world data and legacy ERP rescues",
+          "trigger_word": "legacy",
+          "pause_after_ms": 400,
+          "text": "Next up in Block Three: Data, Integration, and Legacy ERP Rescue Clinics, starting with Clinic Fifteen when Finance's revenue dashboard flatly disagrees with Sales!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 14 Prescribed: Short Binary Rules, Monthly Pruning & CI Double Locks!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Clinic 14 Cleared",
+        "stamp": "RULES SURGICAL",
+        "sub": "NEVER/ALWAYS Format · <120 Lines · CI Enforced",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close into Clinic 15",
+          "trigger_word": "cockpit",
+          "pause_after_ms": 1100,
+          "text": "Clinic Fourteen prescription locked! <short pause> Keep `AGENTS. md` like a crisp cockpit emergency card: under one hundred twenty binary lines backed by CI linters! See you in Block Three, Clinic Fifteen!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our `AGENTS. md` Pruning Audit prompt inside the Clinic Fourteen study guide! See you in Clinic Fifteen!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "series_id": "s16",
+  "series_title": "Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A",
+  "ep_num": "28",
+  "slug": "channel_25_hour_completion_and_builder_oath",
+  "format": "clinic",
+  "phase": "Block 4 · AI Security, Cost Blowups & Day-2 Survival",
+  "title": "Field Clinic 28 (25-Hour Channel Milestone!): The Corporate Builder Oath & 16-Series Atlas",
+  "youtube_title": "25-Hour Milestone Finale: The Complete 16-Series InWithYou Corporate Builder Atlas & Builder Oath",
+  "mental_model": "Master Library Card Opening All Sixteen Wings Of Enterprise Architecture Whenever You Need A Cure",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 274,
+  "corporate_hook": "We made it! Crossing 25.0+ full hours across 16 complete series and 322 episodes! Clara and Sam hand you the complete 16-Series Navigation Atlas, telling you which exact series to grab in any Monday crisis, and seal the channel with the 7-Line Corporate Builder Oath.",
+  "tags": [
+    "inwithyou 25 hour builder channel",
+    "corporate builder architecture atlas",
+    "system architecture for non engineers complete",
+    "corporate builder field clinics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "25H FINALE · 28",
+    "phase_tag": "25.0H MILESTONE!",
+    "headline": "25 Hours Complete!",
+    "graphic_kicker": "16 SERIES · 322 EPISODES · 25H+",
+    "graphic_big": "25.0 H!",
+    "graphic_sub": "THE COMPLETE BUILDER ATLAS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Trying to cram 25 hours of enterprise architecture sequentially like a college exam instead of treating it as a living, on-demand field library paired with `MASTER_25H_AGENTS.md`.",
+    "production_fix": "Use the 16-Series Navigation Atlas on demand whenever real corporate work strikes (Starting New App -> `S01/S02/S15`; Security Gate -> `S03/S09/S14`; Data/SQL/dbt -> `S04/S13`; ERP/Cloud Ops -> `S05/S06/S11`; AI Agents -> `S07/S12`; Wednesday Crisis -> `S16`), keep `MASTER_25H_AGENTS.md` pinned in every repo, and uphold the 7-Line Corporate Builder Oath.",
+    "prompt_to_probe_ai": "Map my current corporate initiative to the exact relevant series and `AGENTS.md` packs across the 16-Series InWithYou Corporate Builder Channel (`S01–S16`), verify `MASTER_25H_AGENTS.md` is installed at repo root, and run our 7-Pillar Pre-Code Interrogation right now.",
+    "arb_infosec_question": "Does our team treat architectural discipline, security proof, and financial rigor as permanent daily habits rather than a one-time training video?",
+    "agent_rule": "Treat the 16-Series InWithYou Channel and `MASTER_25H_AGENTS.md` as a living operational field atlas: start with P&L clarity, enforce boring durable foundations, verify with code and evals, credit open-source peers, and build systems that earn lasting trust."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "25.0+ Full Hours! 16 Complete Series & 322 Zero-Fluff Episodes!",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "25 Hours Complete!",
+        "stat": "16 Series · 322 Eps",
+        "stat_label": "Full Enterprise Builder Library",
+        "sub": "ZERO FLUFF · 100% APPLIED",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "joyful proud milestone opening celebrating crossing 25.0 full hours!",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Clinic Twenty-Eight, our historic twenty-five-hour milestone across the InWithYou Corporate Builder Channel! Pause and look at the library sitting at your fingertips right now. SIXTEEN complete series, THREE HUNDRED TWENTY-TWO strict-validated episodes, over twenty-five full hours of zero-fluff visual briefings. Three hundred twenty-two companion study guides, and our unified `MASTER_25H_AGENTS. md` Operating System!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the master library card mental model cleanly",
+          "trigger_word": "atlas",
+          "pause_after_ms": 400,
+          "text": "Hold this final mental model: A Master Library Card And Color-Coded Atlas Letting You Pull. The Exact Right Volume Off The Shelf In Ten Seconds Whenever Real Corporate Work Strikes! You do not memorize twenty-five hours, you navigate it!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Your On-Demand 16-Series Navigation Atlas (Grab The Exact Wing You Need!)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "16-Series Atlas",
+        "slip_title": "ATLAS.md",
+        "lines": [
+          "Core: S01 - S06",
+          "AI: S07, S08, S12",
+          "Ops: S09 - S11, S13",
+          "Exec: S14 - S16"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "mapping the exact series to grab for any real Monday-morning scenario",
+          "trigger_word": "grab",
+          "pause_after_ms": 400,
+          "text": "Keep this four-line map pinned to your desk! Starting your very first build or training a teammate? Grab Series One through Six covering architecture, context engineering, InfoSec, SQL, integrations, and cloud ops! Designing production AI agents? Grab Series Seven, Eight, and Twelve, honoring fifty-seven episodes of open-source invariants credited to Shubham Saboo's `awesome-llm-apps`!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "completing the second half of the 16-Series Atlas cleanly",
+          "trigger_word": "boardroom",
+          "pause_after_ms": 750,
+          "text": "Walking into an InfoSec or ARB meeting? Play Series Nine and Ten! Fixing a live outage or data warehouse metric fight? Grab Series Eleven and Thirteen! Writing company AI policy or following one complete enterprise build from CEO napkin brief to boardroom? Grab Series Fourteen and Fifteen! Hit a sudden Wednesday two-PM snag? Open Series Sixteen Field Clinics!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 7-Line InWithYou Corporate Builder Oath (Part 1: Craft & Integrity)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Builder Oath (1-4)",
+        "rungs": [
+          "1. Anchor In P&L",
+          "2. Verify Server-Side",
+          "3. Force RLS + SSO",
+          "4. Code Owns Math"
+        ],
+        "highlight_index": 3,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering lines 1 through 4 of the Corporate Builder Oath with conviction",
+          "trigger_word": "oath",
+          "pause_after_ms": 1100,
+          "text": "Seal this twenty-five-hour library with our Seven-Line Corporate Builder Oath! <short pause> Line One: I anchor every build in real human interviews, hard P&L baselines, and honest Kill Gates! Line Two: I never trust browser code with secrets, permissions, or dollar math! Line Three: I guard every subsidiary and customer behind corporate SSO, `BIGINT` cents, `RESTRICT` soft deletes, and database `FORCE RLS`! Line Four: I let deterministic code own math, cron, and policy walls while LLMs act strictly as verified proposers!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "delivering lines 5 through 7 with warm executive gravitas",
+          "trigger_word": "trust",
+          "pause_after_ms": 400,
+          "text": "Line Five: I test failure states, backups, and golden evals BEFORE asking colleagues to trust my work! Line Six: I treat InfoSec, Legal, Finance, and Core Engineering as respected co-architects with verifiable CI proof! Line Seven: I document cleanly, kill Bus-Factor-Of-One, and share credit generously!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Your Living Companion Toolkit: GitHub Repo + `MASTER_25H_AGENTS.md`",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Your Live Toolkit",
+        "nodes": [
+          "Clone Umbrella GitHub Repo",
+          "Drop MASTER_25H_AGENTS.md",
+          "Keep 16-Series Guides Close",
+          "Ship Safe Real Impact!"
+        ],
+        "highlight_index": 1,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "pointing every viewer directly to the open-source companion toolkit",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Remember: every single episode in this twenty-five-hour channel ships with a written Layer-Two guide. Exact prompts to probe your AI coding tools, ARB stress questions, and our unified drop-in `MASTER_25H_AGENTS. md` file right inside our GitHub repository!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reminding listeners that AI models evolve fast while core systems invariants endure",
+          "trigger_word": "endure",
+          "pause_after_ms": 750,
+          "text": "New models and slick IDEs will launch every quarter, yet clean layer boundaries, relational truth, least privilege, deterministic math, tested recovery, and radical financial honesty endure for decades! Take thirty seconds to plan your concrete Monday Morning Next Step so this twenty-five-hour library turns into real shipped business impact instead of passive knowledge. Pick ONE painful, repetitive corporate workflow costing your team at least five hours every week. Open our unified `MASTER_25H_AGENTS. md` guardrail pack in your repository root, run the six-question discovery interview before writing a line of code. Ship a ten-user safe pilot with Okta SSO, Postgres RLS, and offline CI tests inside two weeks."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "A New Kind Of Enterprise Leader: Bilingual, Grounded & Unstoppable",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Bridge Both Worlds",
+        "left_tag": "BOARDROOM",
+        "left_text": "P&L · Risk · Strategy",
+        "wall_text": "YOU",
+        "right_tag": "ENGINEERING",
+        "right_text": "SQL · RLS · CI · Evals",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "honoring the exact identity of the InWithYou corporate builder community",
+          "trigger_word": "bridge",
+          "pause_after_ms": 750,
+          "text": "You now bridge the two halves of modern companies that too rarely speak the same language. Boardroom P&L strategy on one side and real production engineering craft on the other! And remember our full ecosystem of references whenever you hit a new frontier pattern. Explore all sixteen companion playbooks in the InWithYou repository, inspect the one hundred fifty-five open-source agent blueprints created by Shubham Saboo at `github. com/Shubhamsaboo/awesome-llm-apps`. Share your wins back with your peers. You do not need permission to wait in a two-year IT queue anymore. You have the complete corporate architecture toolkit. Go build something real."
+        },
+        {
+          "speaker": "Sam",
+          "style": "cheering builders on toward their very next Monday ship",
+          "trigger_word": "monday",
+          "pause_after_ms": 400,
+          "text": "Pick ONE concrete bottleneck on Monday morning, drop `MASTER_25H_AGENTS. md` into your repo, and ship something genuinely worth running!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "25.0+ Hours Complete Across All 16 Series, Thank You From InWithYou!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "25.0+ Hours Shipped!",
+        "stamp": "CHANNEL COMPLETE!",
+        "sub": "16 Series · 322 Episodes · Master AGENTS.md OS",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm celebratory final sign-off of the 25-hour channel target",
+          "trigger_word": "library",
+          "pause_after_ms": 1100,
+          "text": "Twenty-five full hours across sixteen complete series are officially yours! <short pause> Bookmark the library, drop `MASTER_25H_AGENTS. md` into every workspace, and carry our seven-line Corporate Builder Oath proudly!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic warm farewell from Clara, Sam & InWithYou",
+          "trigger_word": "production",
+          "pause_after_ms": 400,
+          "text": "Thank you for building with craft, humility, and courage! From Clara, Sam, and everyone at InWithYou, we will see you in production!"
+        }
+      ]
+    }
+  ]
+}

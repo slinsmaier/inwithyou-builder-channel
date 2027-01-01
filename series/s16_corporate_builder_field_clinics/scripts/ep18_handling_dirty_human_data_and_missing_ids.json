@@ -1,0 +1,224 @@
+{
+  "series_id": "s16",
+  "series_title": "Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A",
+  "ep_num": "18",
+  "slug": "handling_dirty_human_data_and_missing_ids",
+  "format": "clinic",
+  "phase": "Block 3 · Data, Integration & Legacy ERP Clinics",
+  "title": "Field Clinic 18: Cleaning Dirty CRM & Vendor Duplicates Without Losing History",
+  "youtube_title": "Field Clinic 18: Solving 'Acme Corp' vs 'ACME LLC' Entity Resolution Safely With Crosswalk Tables",
+  "mental_model": "Post Office Forwarding Ledger Linking Three Old Nicknames To One Verified Street Address",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 248,
+  "corporate_hook": "You imported 3,000 customer or supplier records and found 'Acme Inc.', 'ACME Logistics', and 'Acme-EU' splitting spend across five rows! Clara and Sam teach the safe Surrogate-ID + Alias Crosswalk pattern that merges duplicates cleanly with zero lost audit lineage.",
+  "tags": [
+    "entity resolution deduplicating vendors",
+    "cleaning messy crm duplicates sql",
+    "crosswalk mapping table database",
+    "corporate builder field clinics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CLINIC · 18",
+    "phase_tag": "DATA CLINIC",
+    "headline": "Cure Dirty Duplicates",
+    "graphic_kicker": "NEVER OVERWRITE · USE CROSSWALK",
+    "graphic_big": "1 MASTER",
+    "graphic_sub": "MERGE CLEANLY · KEEP LINEAGE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Deleting duplicate vendor or customer rows directly in SQL (destroying foreign keys and audit history) OR trying to match messy names purely with fragile exact-string joins.",
+    "production_fix": "Create a clean Canonical Master table (`vendors` with UUID primary key) paired with a `vendor_aliases` crosswalk table mapping every raw ERP/CRM name, tax ID, and legacy string to one `canonical_vendor_id`, run deterministic normalization + tax-ID/domain matching first, then route fuzzy AI matches strictly to human review.",
+    "prompt_to_probe_ai": "Design an audit-safe Entity Resolution & Crosswalk schema (`vendors` + `vendor_aliases`) for deduplicating messy supplier names across NetSuite, SAP, and Salesforce: match deterministically on normalized Tax ID / domain first, propose fuzzy matches via review queue, never hard-delete old IDs, and preserve 100% historical invoice lineage.",
+    "arb_infosec_question": "When we merge three duplicate supplier records into one canonical vendor, can an auditor still trace every historical invoice back to the original raw ERP name?",
+    "agent_rule": "Never hard-delete or overwrite messy duplicate records in place; use a Canonical UUID Master table plus an Alias Crosswalk mapping raw source strings to canonical IDs with deterministic tax-ID/domain rules and human approval on fuzzy merges."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Universal Enterprise Data Headache: 5 Spellings For One Exact Supplier!",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Crosswalk Wins",
+        "bad_tag": "DELETE",
+        "bad_text": "Breaks Foreign Keys",
+        "bad_meta": "Loses 7y Audit",
+        "good_tag": "CROSSWALK",
+        "good_text": "3 Aliases -> 1 ID",
+        "good_meta": "Clean + Safe",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharp opening tackling the messiest real-world corporate data trap",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Clinic Eighteen! Open almost ANY company's Salesforce or NetSuite table and stare in horror! Your biggest vendor appears five separate times: `Acme Inc. `, `ACME Logistics LLC`, `Acme - Chicago`, `Acme Corp`, and a typo `Acmee`! Spend reports split five ways! Yet if you simply DELETE four rows, you shatter five years of historical invoice links!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the post office forwarding ledger mental model cleanly",
+          "trigger_word": "forwarding",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Post Office Forwarding Ledger Mapping Five Old Nicknames Cleanly To ONE Verified Street Address Without Ever Burning Old Envelopes! Data architects call this a Crosswalk Table!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 2-Table Crosswalk Pattern: Canonical Master + Alias Mapping Table",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Crosswalk SQL",
+        "slip_title": "crosswalk.sql",
+        "lines": [
+          "vendors(id, canonical_name)",
+          "vendor_aliases(",
+          "  source, raw -> vendor_id,",
+          "  UNIQUE(source, raw))"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "laying out the dead-simple two-table pattern cleanly",
+          "trigger_word": "aliases",
+          "pause_after_ms": 400,
+          "text": "Two tiny Postgres tables cure duplicate chaos forever! Table One, `vendors`, holds ONE clean canonical UUID row (`Acme Logistics Inc. `). Table Two, `vendor_aliases`, maps EVERY messy raw spelling from NetSuite, SAP, or Salesforce (`source_system`, `raw_id`, `raw_name`) straight to that single `canonical_vendor_id`!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining the dual win: clean dashboards PLUS unbroken raw audit trail",
+          "trigger_word": "unbroken",
+          "pause_after_ms": 750,
+          "text": "Now CFO dashboards roll up 100 percent of Acme's spend cleanly under one ID, while external auditors keep an unbroken link straight back to every original ERP spelling. Even better, tomorrow night's NetSuite sync automatically maps `Acmee` cleanly without re-breaking!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "3-Tier Matching Ladder: Exact Tax/Domain First, Human Review On Fuzzy Matches!",
+      "visual": {
+        "layout": "ladder",
+        "headline": "3-Tier Dedupe",
+        "rungs": [
+          "T1: Tax ID -> Auto",
+          "T2: Clean Name -> Auto",
+          "T3: AI -> Human",
+          "Never Auto-Guess"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "stopping dangerous false-positive auto-merges cleanly",
+          "trigger_word": "matching",
+          "pause_after_ms": 1100,
+          "text": "Watch out for a brutal trap: auto-merging two totally DIFFERENT companies because their names look similar! <short pause> Climb a strict three-tier matching ladder! Tier One: exact normalized Tax ID, DUNS number, or verified email domain merges automatically! Tier Two: lowercased, punctuation-stripped exact match (`LLC`/`Inc` removed) merges cleanly! Tier Three: fuzzy or LLM similarity candidates ALWAYS land in a fast human 'Approve Merge' queue!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "making un-merging trivial because raw records were never destroyed",
+          "trigger_word": "undo",
+          "pause_after_ms": 400,
+          "text": "And because we NEVER destroyed raw source rows, if a human accidentally merges two companies, un-merging takes editing ONE alias pointer row, instant clean undo!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Stop New Dirt At The Front Door With Normalized Autocomplete Dropdowns",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Stop New Dirt",
+        "left_tag": "FREE TEXT",
+        "left_text": "Staff Type 'Acmee'",
+        "wall_text": "FRONT DOOR",
+        "right_tag": "DROPDOWN",
+        "right_text": "Pick Master + Tax ID",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "preventing tomorrow's messy typos right inside the UI",
+          "trigger_word": "front",
+          "pause_after_ms": 400,
+          "text": "Cleaning old dirt only sticks if you close the front door! Replace free-text vendor name boxes in your web app with a live search dropdown backed by `vendors` plus `vendor_aliases`! Require a unique Tax ID or domain before creating any brand-new vendor record!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "catching missing IDs gracefully with an explicit 'Unmapped Review' bucket",
+          "trigger_word": "unmapped",
+          "pause_after_ms": 750,
+          "text": "Whenever a nightly import arrives with a blank vendor ID, NEVER drop that invoice silently or crash the batch! Route it to an explicit `UNMAPPED_VENDOR` bucket so totals still tie 100 percent and Ops fixes it in two minutes! Let us look at what happens on Day Two after you ship your vendor crosswalk table. New messy records keep arriving every week from newly signed regional vendors and sales reps typing fast in Salesforce. Build a tiny five-minute Friday Hygiene Queue screen inside your internal app. Whenever the nightly ingestion script spots an unfamiliar vendor string with fuzzy confidence between seventy and ninety-five percent, it parks the candidate cleanly in that queue."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Result: Clean Spend Rollups Today + Zero Lost Lineage Forever",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Clean Lineage Loop",
+        "nodes": [
+          "Raw ERP Names Kept",
+          "Crosswalk Maps -> 1 ID",
+          "Unmapped Flagged Loudly",
+          "Auditors & CFO Happy"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "summarizing the massive downstream win for both BI and AI RAG",
+          "trigger_word": "downstream",
+          "pause_after_ms": 750,
+          "text": "Clean entity resolution opens massive downstream value. Suddenly your BI rollups, renewal alerts, and AI contract search find EVERY contract belonging to Acme across all twelve countries on the first click! An Ops analyst spends three minutes every Friday clicking Approve Merge or Create New Canonical Vendor, logging their Okta user ID and timestamp on every decision. No AI guesses silently behind the scenes, no historical foreign keys ever break, and your corporate spend reporting gets cleaner automatically every single week."
+        },
+        {
+          "speaker": "Sam",
+          "style": "bridging into Clinic 19 on speeding up painfully slow internal apps in 20 minutes",
+          "trigger_word": "blazingly",
+          "pause_after_ms": 400,
+          "text": "Next up in Clinic Nineteen: your internal app worked blazingly fast on ten test rows, and now takes nine brutal seconds to load on ten thousand rows! Let us diagnose and fix it in twenty minutes!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 18 Prescribed: Master UUID + Alias Crosswalk + Human Fuzzy Queue!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Clinic 18 Cleared",
+        "stamp": "DATA DEDUPED",
+        "sub": "Canonical UUID · Alias Crosswalk · Reversible Merges",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close into Clinic 19",
+          "trigger_word": "forwarding",
+          "pause_after_ms": 1100,
+          "text": "Clinic Eighteen prescription locked! <short pause> Build a Post Office forwarding crosswalk, match exact tax IDs first, review fuzzy merges human-in-the-loop, and never drop unmapped rows silently! See you in Clinic Nineteen!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our `vendor_aliases` Crosswalk SQL migration inside the Clinic Eighteen study guide! See you in Clinic Nineteen!"
+        }
+      ]
+    }
+  ]
+}

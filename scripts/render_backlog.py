@@ -38,6 +38,7 @@ FULL_COUNTS = {
     "s13_modern_data_bi_governance": 18,
     "s14_enterprise_ai_governance": 22,
     "s15_corporate_builder_capstone": 36,
+    "s16_corporate_builder_field_clinics": 28,
 }
 
 

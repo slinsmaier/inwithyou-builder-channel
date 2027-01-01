@@ -1,0 +1,224 @@
+{
+  "series_id": "s16",
+  "series_title": "Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A",
+  "ep_num": "15",
+  "slug": "when_two_exec_dashboards_disagree",
+  "format": "clinic",
+  "phase": "Block 3 · Data, Integration & Legacy ERP Clinics",
+  "title": "Field Clinic 15: Solving 'Why Does Finance's Revenue Differ From Sales's Dashboard?'",
+  "youtube_title": "Field Clinic 15: A 15-Minute Forensic Protocol To Cure Conflicting Executive Dashboards",
+  "mental_model": "Two Airport Clocks Showing Different Times Because One Uses Local Time And One Uses UTC",
+  "accent": "crimson",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 257,
+  "corporate_hook": "Monday morning QBR panic: Sales reports $12.4M Q3 revenue while Finance reports $11.8M! Before rebuilding any dashboard, Clara and Sam run a 15-minute 4-Point Reconciliation Triage exposing the exact grain, timezone, or filter mismatch.",
+  "tags": [
+    "why two dashboards disagree",
+    "reconciling finance vs sales metrics",
+    "metric drift bi troubleshooting",
+    "corporate builder field clinics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CLINIC · 15",
+    "phase_tag": "DATA CLINIC",
+    "headline": "Fix Metric Drift",
+    "graphic_kicker": "4-POINT 15-MIN RECONCILIATION",
+    "graphic_big": "1 TRUTH",
+    "graphic_sub": "TIMEZONE · GRAIN · STATUS · JOIN"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Quickly patching one BI chart filter to force the numbers to match Finance this Monday without fixing the duplicated metric definitions underneath.",
+    "production_fix": "Reconcile conflicting dashboards cleanly in 15 minutes across 4 exact axes: (1) Cutoff timezone (UTC vs Pacific), (2) Status & refund inclusion (booked vs invoiced vs net of credits), (3) Accidental fan-out JOIN multiplying rows, and (4) Move the agreed formula permanently into one Git-reviewed dbt Gold Semantic model.",
+    "prompt_to_probe_ai": "Compare these two SQL queries producing conflicting Q3 revenue totals ($12.4M vs $11.8M): diff their timestamp timezones, WHERE status/refund exclusions, and JOIN cardinality (checking for 1:N row fan-out), then propose one canonical `dbt` Gold metric definition.",
+    "arb_infosec_question": "Are Finance, Sales, and our AI reporting agents reading revenue from one certified Gold metric definition, or three independent BI chart formulas?",
+    "agent_rule": "Debug conflicting dashboards systematically across Timezone, Status/Refund filters, Join fan-out, and Refresh lag, then consolidate the agreed formula permanently into one tested Gold Semantic Layer."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Welcome To Block 3: The Classic Monday QBR $600K Dashboard Fight",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "2 Conflicting Charts",
+        "bad_tag": "SALES BI",
+        "bad_text": "Q3 Rev: $12.4M",
+        "bad_meta": "Booked · Pacific",
+        "good_tag": "FINANCE",
+        "good_text": "Q3 Rev: $11.8M",
+        "good_meta": "Net · UTC",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharp relatable launch of Block 3 Data & Legacy ERP Clinics",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Block Three: Data, Integration, and Legacy ERP Clinics! Every corporate builder has survived this brutal Monday QBR freeze! Sales flashes a glossy chart showing 12. 4 million dollars in Q3 revenue! Finance opens their spreadsheet showing 11. 8 million! Instantly the CEO stops trusting BOTH decks!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the two airport clocks mental model cleanly",
+          "trigger_word": "clocks",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Two Airport Wall Clocks Showing Different Hours Simply Because One Runs On Local Time And One Runs On UTC! Ninety-five percent of executive metric fights come down to four quick forensic checks!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Checks 1 & 2: Timezone Cutoffs & Status/Refund Inclusion Rules",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 Forensic Checks",
+        "rungs": [
+          "1. Timezone Shift",
+          "2. Gross vs Net",
+          "3. Join Fan-Out",
+          "4. Sync Timestamp"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "walking through Checks 1 and 2 in two minutes flat",
+          "trigger_word": "cutoff",
+          "pause_after_ms": 400,
+          "text": "Run Checks One and Two first! Check One, Timezone Cutoff: did Sales filter September thirtieth in California Pacific time while Finance cut off at midnight UTC? One quarter-end evening deal shifts six figures across quarters! Check Two, Status and Credits: did Sales count closed-won bookings while Finance deducted cancelled renewals and credit memos?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing out that both numbers can be 'right' for two different definitions",
+          "trigger_word": "definitions",
+          "pause_after_ms": 750,
+          "text": "Half the time nobody even wrote buggy SQL! Two teams simply attached the exact same label, 'Revenue,' to two totally different business definitions!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Checks 3 & 4: The Silent Join Fan-Out Bug & Refresh Sync Lag",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Spot Join Fan-Out",
+        "slip_title": "RECONCILE.sql",
+        "lines": [
+          "SELECT COUNT(*),",
+          "COUNT(DISTINCT invoice_id)",
+          "FROM sales_report;",
+          "-- If Count > Distinct = FAN-OUT!"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "teaching the killer 2-line SQL check catching duplicated join totals instantly",
+          "trigger_word": "distinct",
+          "pause_after_ms": 1100,
+          "text": "Now run Check Three, the sneakiest SQL bug in corporate BI! <short pause> Run ONE tiny query comparing `COUNT(*)` against `COUNT(DISTINCT invoice_id)`! If one invoice joined against three payment rows, SQL silently tripled that customer's revenue! Check Four: compare each dashboard's `last_synced_at` stamp to confirm one table did not simply miss last night's batch run!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing how isolating ONE exact mismatched customer ID settles the debate fast",
+          "trigger_word": "customer",
+          "pause_after_ms": 400,
+          "text": "Pro move: NEVER compare two twelve-million-dollar grand totals! Subtract the two customer lists, grab ONE single customer ID that disagrees, and trace that single row in ninety seconds! Lock one final executive habit before ending the QBR reconciliation call: assign a single named Metric Owner for every board-level KPI inside your company metric catalog. When Revenue Recognized belongs explicitly to the VP of Finance and Qualified Pipeline belongs explicitly to RevOps, teams stop creating competing shadow formulas in local BI workbooks. Accountability kills dashboard drift permanently."
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Permanent Cure: Rename Clearly & Lock One Gold Semantic Model",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Lock 1 Gold Formula",
+        "left_tag": "CHART SQL",
+        "left_text": "Hidden BI Formulas",
+        "wall_text": "MOVE TO DBT",
+        "right_tag": "SEMANTIC",
+        "right_text": "1 Certified Gold Model",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "curing the disease permanently instead of hacking one chart filter",
+          "trigger_word": "cure",
+          "pause_after_ms": 400,
+          "text": "Now apply the permanent cure! Never band-aid one chart quietly! First, give distinct concepts explicit names: `gross_bookings_usd` versus `net_recognized_revenue_usd`! Second, move the exact Finance-approved SQL into ONE versioned `dbt` Gold table so Sales BI, Finance BI, and AI copilots query the EXACT same column!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding an automated dbt reconciliation test catching future drift automatically",
+          "trigger_word": "drift",
+          "pause_after_ms": 750,
+          "text": "Add one automated `dbt` test asserting zero duplicate invoice IDs and exact parity with the ERP ledger so metric drift dies permanently! Let us walk through the exact two-minute executive rescue script when Sales and Finance clash live in the Monday QBR. Do not guess which number is right on the spot. Say calmly, 'Both screens are pulling real records, just with different cutoff definitions. Give me twenty minutes after this call to run our four-point reconciliation check across timezone, credit memos, join cardinality, and sync lag. By noon both teams will share one certified SQL metric view. '"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Stamp Every Executive Chart With Metric Name, Definition & Sync Time",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Chart Hygiene",
+        "nodes": [
+          "Explicit Metric Name",
+          "Hover Formula Tooltip",
+          "Last Synced UTC Stamp",
+          "1 Certified Gold Source"
+        ],
+        "highlight_index": 2,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "putting clear visible labels right under every chart title",
+          "trigger_word": "tooltip",
+          "pause_after_ms": 750,
+          "text": "Stamp every executive chart subtitle cleanly with its exact metric definition and last sync timestamp! Zero ambiguity, zero QBR ambush! After you reconcile the exact gap down to the penny, lock the winning SQL definition inside your version-controlled `metrics/` folder with a human-readable owner, refresh timestamp. Plain-English formula tooltip right on both dashboards. Next quarter, nobody burns two hours debating whose spreadsheet won because both charts read one governed source of truth."
+        },
+        {
+          "speaker": "Sam",
+          "style": "bridging into Clinic 16 on connecting legacy 1990s ERPs lacking modern APIs",
+          "trigger_word": "sftp",
+          "pause_after_ms": 400,
+          "text": "Speaking of messy corporate data: what if your company's core ERP is a 1998 system with ZERO REST APIs, exporting only nightly SFTP CSV drops? Let us tame it cleanly in Clinic Sixteen!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 15 Prescribed: Check 4 Axes, Trace 1 Row & Lock 1 Gold Formula!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Clinic 15 Cleared",
+        "stamp": "1 TRUTH LOCKED",
+        "sub": "Timezone · Status · Fan-Out · Certified dbt Gold",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close into Clinic 16",
+          "trigger_word": "clocks",
+          "pause_after_ms": 1100,
+          "text": "Clinic Fifteen prescription locked! <short pause> Sync the clocks across Timezone, Status, Join Fan-Out, and Refresh Lag, trace one single row, and lock one certified Gold definition! See you in Clinic Sixteen for legacy ERPs!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 15-Minute Dashboard Reconciliation SQL snippet inside the Clinic Fifteen study guide! See you in Clinic Sixteen!"
+        }
+      ]
+    }
+  ]
+}

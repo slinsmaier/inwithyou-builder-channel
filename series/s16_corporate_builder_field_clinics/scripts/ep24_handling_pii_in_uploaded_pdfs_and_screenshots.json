@@ -1,0 +1,224 @@
+{
+  "series_id": "s16",
+  "series_title": "Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A",
+  "ep_num": "24",
+  "slug": "handling_pii_in_uploaded_pdfs_and_screenshots",
+  "format": "clinic",
+  "phase": "Block 4 · AI Security, Cost Blowups & Day-2 Survival",
+  "title": "Field Clinic 24: Redacting SSNs, IBANs & Sensitive Screenshots Before Any AI Sees Them",
+  "youtube_title": "Field Clinic 24: Building A Two-Pass Deterministic PII Redaction Wall For Text & Images",
+  "mental_model": "Airport Mail X-Ray Stamping Thick Black Marker Over Account Numbers Before Handing To Analysts",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 242,
+  "corporate_hook": "Even with a Zero Data Retention AI contract, your DPO says 'Never send employee SSNs, credit cards, or bank IBANs to an external LLM!' Clara and Sam prescribe deterministic Two-Pass Privacy Redaction for both PDFs and screenshots.",
+  "tags": [
+    "redacting pii before llm prompts",
+    "microsoft presidio pii scrubbing ai",
+    "two pass screenshot privacy redaction",
+    "corporate builder field clinics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CLINIC · 24",
+    "phase_tag": "AI RESCUE",
+    "headline": "Scrub PII Pre-LLM",
+    "graphic_kicker": "TWO-PASS TEXT + IMAGE REDACTION",
+    "graphic_big": "0 PII SENT",
+    "graphic_sub": "REDACT BEFORE PROMPTING"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Telling an LLM inside the prompt 'Please ignore any SSNs or bank numbers in this uploaded PDF', AFTER you already transmitted raw PII across the wire to the LLM.",
+    "production_fix": "Run deterministic local Pre-LLM Redaction BEFORE any outbound API call: Pass 1 applies fast regex + checksum validators (SSN, credit card Luhn, IBAN, emails, API keys); Pass 2 runs local NER/OCR bounding-box masking (Presidio / `open-capture` two-pass screenshot redaction pattern from `Shubhamsaboo/awesome-llm-apps`) swapping raw strings for reversible session placeholders (`[IBAN_1]`).",
+    "prompt_to_probe_ai": "Implement a deterministic Pre-LLM PII Redaction layer (`governance/pii_scrubber.py`) inspired by `plugins/open-capture` in `Shubhamsaboo/awesome-llm-apps`: run Pass 1 regex/checksum detection (SSN, Luhn cards, IBAN, bearer tokens) + Pass 2 local NER/image-box masking BEFORE calling `gateway.py`, replacing matches with clean tokens (`[IBAN_1]`) and testing zero-leak proof offline.",
+    "arb_infosec_question": "Does PII redaction happen locally inside our backend BEFORE any bytes leave our cloud VPC to an LLM, or are we relying on the LLM itself to ignore sensitive fields?",
+    "agent_rule": "Never ask an LLM to ignore PII after sending it; scrub SSNs, credit cards, IBANs, tokens, and sensitive screenshot regions locally via deterministic two-pass redaction BEFORE any outbound model call."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why 'Please Ignore Any SSNs' Inside A Prompt Fails Privacy Law Instantly!",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Scrub Pre-LLM",
+        "bad_tag": "TOO LATE",
+        "bad_text": "Send SSN To Cloud",
+        "bad_meta": "Left VPC",
+        "good_tag": "PRE-LLM",
+        "good_text": "Mask As [SSN_1]",
+        "good_meta": "0 PII Leaks",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "catching a classic well-meaning privacy mistake immediately",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Clinic Twenty-Four! Watch a mistake well-meaning builders make every week! They write inside their system prompt: 'Please ignore any Social Security numbers, bank IBANs, or passwords in uploaded files! ' Too late! The second you called the external LLM API, raw restricted PII ALREADY left your secure cloud boundary!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the airport mail black-marker mental model cleanly",
+          "trigger_word": "marker",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Cleared Mailroom Officer Stamping Thick Black Permanent Marker Over Every Account Number BEFORE Handing The Page To An Outside Analyst! Redaction MUST happen deterministically INSIDE your backend BEFORE a single byte leaves!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Pass 1: Lightning-Fast Deterministic Regex + Checksum Scrubbing (<2ms!)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Pass 1: Text",
+        "slip_title": "scrubber.py",
+        "lines": [
+          "Card -> [CARD_1]",
+          "IBAN -> [IBAN_1]",
+          "SSN  -> [SSN_1]",
+          "Key  -> [SECRET_1]"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "walking through Pass 1 deterministic pattern scrubbing cleanly",
+          "trigger_word": "checksum",
+          "pause_after_ms": 400,
+          "text": "Pass One runs locally in under two milliseconds using deterministic regex PLUS math checksums! It hunts credit card numbers using Luhn checksum validation, Social Security numbers, European bank IBANs, corporate bearer tokens. Phone numbers, swapping every hit cleanly with clean numbered tokens like `[IBAN_1]` or `[CARD_1]`!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why numbered placeholders beat ugly stars for AI comprehension",
+          "trigger_word": "numbered",
+          "pause_after_ms": 750,
+          "text": "Notice why numbered tokens (`[PERSON_1]`, `[IBAN_1]`) beat blanking everything to `****`! The LLM still understands sentence structure ('[VENDOR_1] updated [IBAN_1] on Page 4') WITHOUT ever seeing one real sensitive digit!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Pass 2: Local NER & Two-Pass Screenshot Redaction (Crediting awesome-llm-apps!)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Pass 2: Images",
+        "nodes": [
+          "Local OCR Boxes",
+          "Detect PII",
+          "Paint Black Box",
+          "Send Clean PNG"
+        ],
+        "highlight_index": 2,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crediting plugins/open-capture's two-pass screenshot privacy pattern cleanly",
+          "trigger_word": "pixels",
+          "pause_after_ms": 1100,
+          "text": "What if staff upload SCREENSHOTS of ERP screens or support tickets containing visible names and API keys? <short pause> Apply the exact two-pass privacy redaction pattern highlighted in `plugins/open-capture` inside Shubham Saboo's `awesome-llm-apps` repository! Pass One runs fast local OCR finding text bounding boxes matching secrets, emails, or account numbers. Pass Two paints opaque black rectangles straight over those exact pixels BEFORE any multimodal vision LLM sees the image!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding local open-source NER (like Microsoft Presidio) for names when strict GDPR applies",
+          "trigger_word": "presidio",
+          "pause_after_ms": 400,
+          "text": "For strict European HR or medical text. Layer a fast local container like Microsoft Presidio right inside Pass Two to catch free-text patient or employee names without calling any external cloud!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Bonus: Keep The Reversible Vault Map Strictly In Short-Lived Memory If Needed",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Re-Hydrate Locally",
+        "left_tag": "OUTBOUND AI",
+        "left_text": "Sees ONLY [IBAN_1]",
+        "wall_text": "VPC WALL",
+        "right_tag": "BACK OFFICE",
+        "right_text": "Matches Local DB Row",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "keeping raw sensitive values strictly inside the secure corporate VPC",
+          "trigger_word": "clause",
+          "pause_after_ms": 400,
+          "text": "Even better: for ninety percent of workflows like contract clause search or ticket triage, you NEVER even need to put the raw SSN or IBAN back! Keep restricted numbers cleanly inside your encrypted Postgres Vault, completely outside the AI lane!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "locking an automated CI test verifying zero raw PII ever reaches mock gateway calls",
+          "trigger_word": "outbound",
+          "pause_after_ms": 750,
+          "text": "Add one fast CI test passing a fake SSN, German IBAN. API key through your pipeline and asserting ZERO raw restricted strings appear in outbound mock gateway payloads! Keep one vital operational detail in mind when you swap raw PII for reversible placeholders like `[SSN_1]` or `[IBAN_1]` before calling an external LLM. Never store that plaintext mapping table in unencrypted logs or browser cookies. Keep the placeholder map strictly in short-lived server request memory or an encrypted ephemeral Redis entry with a five-minute TTL. Restore placeholders server-side only for authorized users holding the right RBAC role."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "DPOs & European Works Councils Immediately Love Deterministic Pre-Scrubbing",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Instant DPO Win",
+        "rungs": [
+          "Pass 1: Regex + Luhn",
+          "Pass 2: Black Boxes",
+          "0 Raw PII Outbound",
+          "Verified In CI"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "highlighting the massive compliance speed-up from pre-LLM scrubbing",
+          "trigger_word": "regression",
+          "pause_after_ms": 750,
+          "text": "Pair a signed Zero Data Retention contract WITH deterministic pre-LLM scrubbing, and Data Protection Officers stop stalling your launches, you gave them defense-in-depth! Add a dedicated CI Privacy Regression Test suite with twenty synthetic traps. Fake Visa Luhn numbers, German IBANs, US Social Security strings, AWS secret keys, and a test PNG screenshot containing a fake API token. Assert that zero raw trap strings survive past your scrubber into the mocked outbound LLM request. That automated test turns privacy from a verbal promise into verifiable proof."
+        },
+        {
+          "speaker": "Sam",
+          "style": "bridging into Clinic 25 on surviving surprise third-party API outages",
+          "trigger_word": "suddenly",
+          "pause_after_ms": 400,
+          "text": "Next up in Clinic Twenty-Five: OpenAI, Anthropic, Slack, or Salesforce suddenly goes red at eleven AM. How do you keep your employees smoothly working instead of staring at a broken white screen?"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 24 Prescribed: Two-Pass Local Redaction Before A Single Byte Leaves!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Clinic 24 Cleared",
+        "stamp": "PII SCRUBBED",
+        "sub": "Pass 1 Checksums · Pass 2 Image Boxes · CI Proven",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close into Clinic 25",
+          "trigger_word": "marker",
+          "pause_after_ms": 1100,
+          "text": "Clinic Twenty-Four prescription locked! <short pause> Stamp thick black marker locally in two deterministic passes BEFORE outbound AI calls ever fire! See you in Clinic Twenty-Five!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our `pii_scrubber. py` starter module and CI zero-leak test inside the Clinic Twenty-Four study guide! See you in Clinic Twenty-Five!"
+        }
+      ]
+    }
+  ]
+}

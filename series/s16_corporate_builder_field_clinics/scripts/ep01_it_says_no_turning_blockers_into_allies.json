@@ -1,0 +1,222 @@
+{
+  "series_id": "s16",
+  "series_title": "Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A",
+  "ep_num": "01",
+  "slug": "it_says_no_turning_blockers_into_allies",
+  "format": "clinic",
+  "phase": "Block 1 · Pitching, Politics & Winning Skeptics",
+  "title": "Field Clinic 01: 'IT Said No!' Turning Gatekeepers Into Co-Architects",
+  "youtube_title": "Field Clinic 01: What To Do When Corporate IT Or InfoSec Says No To Your AI App",
+  "mental_model": "Walk-In Clinic Triage Diagnosing The Real Fear Behind Every Corporate 'No'",
+  "accent": "crimson",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 262,
+  "corporate_hook": "You built a genuinely useful internal workflow prototype, showed IT, and got a cold two-word rejection: 'Not supported.' Clara and Sam diagnose the 3 hidden fears behind IT rejections and give you the exact 4-step script turning blockers into co-architects.",
+  "tags": [
+    "it said no corporate builder",
+    "winning over infosec and it",
+    "internal tools approval strategy",
+    "corporate builder field clinics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CLINIC · 01",
+    "phase_tag": "FIELD CLINICS",
+    "headline": "When IT Says No",
+    "graphic_kicker": "DIAGNOSE THE HIDDEN FEAR",
+    "graphic_big": "YES FAST",
+    "graphic_sub": "TURN BLOCKERS INTO ALLIES"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Arguing passionately about business ROI while ignoring IT's real fears of 2 AM pager duty, unvetted data leaks, and orphan software.",
+    "production_fix": "Pause defending your demo and ask IT one disarming question: 'What exact risk makes this unsafe today?' Then answer their three unspoken fears directly: SSO/data boundary, finite pilot blast radius, and clear ownership.",
+    "prompt_to_probe_ai": "Draft a concise 1-page 'IT Partnership Pre-Read' for my internal workflow app addressing IT's 3 core fears: corporate OIDC SSO + data residency, 15-user capped sandbox blast radius, and explicit zero-pager-duty pilot ownership.",
+    "arb_infosec_question": "Does this proposal ask IT to inherit 2 AM support overnight, or does it lock a bounded 15-user staging pilot behind existing SSO and clear exit gates?",
+    "agent_rule": "When corporate IT blocks an internal tool, diagnose their unspoken risk (pager burden, data leak, orphan ownership) and reply with a 1-page bounded pilot architecture rather than louder business pitches."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Welcome To Field Clinics: Fast 5-Minute Diagnosis & Prescription",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Field Clinic 01",
+        "stat": "IT Said No!",
+        "stat_label": "Diagnose The Real Fear",
+        "sub": "4-STEP ALLY SCRIPT",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "energetic launch of S16 Field Clinics",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Series Sixteen: Corporate Builder Field Clinics! Across fifteen series, you mastered full systems architecture and built Meridian Global end-to-end. Now we open our fast walk-in clinic! Every five-minute episode tackles ONE messy real-world pain point corporate builders hit at two PM on a Wednesday! First patient: 'IT just killed my prototype with a two-word email! '"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the clinic triage mental model",
+          "trigger_word": "exact",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Teaching Hospital Walk-In Clinic Running Fast Triage, Exact Root Diagnosis, And A Concrete Prescription You Can Use Today! Never treat an IT rejection as personal hostility! Every corporate 'no' hides a specific operational scar!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Diagnosing The 3 Unspoken Fears Behind 95% Of Corporate IT Rejections",
+      "visual": {
+        "layout": "ladder",
+        "headline": "3 IT Fears",
+        "rungs": [
+          "1. 2 AM Pager",
+          "2. Data Leak",
+          "3. Zombie App",
+          "Solve These First"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "naming the three unspoken scars IT leaders carry",
+          "trigger_word": "scars",
+          "pause_after_ms": 400,
+          "text": "Most IT and Security leaders carry three painful scars! Scar One: the last eager manager who built a side app quit six months later, dumping 2 AM pager duty straight onto IT! Scar Two: someone pasted customer data into a random SaaS wrapper with zero Zero Data Retention contract! Scar Three: fifty orphan tools already sit unpatched in their cloud console!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why pitching harder ROI misses the point completely",
+          "trigger_word": "volume",
+          "pause_after_ms": 750,
+          "text": "When builders respond to a 'no' by shouting louder about business ROI. IT hears only 'More risk with zero accountability! ' Turning up business volume NEVER solves an operational trust deficit!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 1-Question Reset That Instantly Changes The Temperature In The Room",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Flip The Room",
+        "bad_tag": "FIGHT",
+        "bad_text": "You Block ROI!",
+        "bad_meta": "Walls Rise",
+        "good_tag": "ALLY",
+        "good_text": "How Make Safe?",
+        "good_meta": "IT Joins You",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "giving the exact disarming question to send within 24 hours",
+          "trigger_word": "disarming",
+          "pause_after_ms": 1100,
+          "text": "Here is your exact disarming reply to send within twenty-four hours! <short pause> 'Thank you for flagging the risk early! I do NOT want to ship anything unsafe or hand your team surprise support load. Could I get fifteen minutes to ask which three guardrails would make a capped fifteen-person pilot safe to test? ' Watch how instantly the tone shifts!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting how rarely IT hears respectful engineering literacy from business teams",
+          "trigger_word": "twice",
+          "pause_after_ms": 400,
+          "text": "IT leaders hear that respectful question maybe twice a year! Immediately they stop playing defense and start telling you the exact checklist needed for approval!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 3-Box Safe-Pilot Compromise That Opens A 'Yes' In One Meeting",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Safe Pilot Box",
+        "slip_title": "PILOT.yaml",
+        "lines": [
+          "auth: Corp Okta SSO",
+          "blast: 15 Staff Read-Only",
+          "owner: Sam Support",
+          "kill: Day 60 Auto-Off"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "walking through the three concrete compromises",
+          "trigger_word": "approved",
+          "pause_after_ms": 400,
+          "text": "Walk into that fifteen-minute meeting carrying ONE clean page locking three promises! Promise One: zero custom passwords, using IT's existing Okta SSO and approved cloud AI region! Promise Two: read-only scope capped at fifteen named pilot users with zero production ERP writes! Promise Three: YOU own daytime support during the sixty-day pilot with an automatic Day-Sixty sunset unless Core Engineering co-signs graduation!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing out why removing permanent support fear wins fast sign-off",
+          "trigger_word": "sunset",
+          "pause_after_ms": 750,
+          "text": "Offering an automatic Day-Sixty sunset date eliminates IT's nightmare of inheriting an immortal zombie app! Suddenly approving a clean sandbox costs IT almost zero risk! Let us run the exact pushback you will hear on Tuesday. The IT manager says, 'Our backlog is booked until Q4, so we cannot even review this. ' Do not argue timeline. Say calmly, 'Totally fair. We are not asking IT to build or staff a single ticket. Send us your standard ten-point sandbox checklist. We will pass every automated check first and send back one green evidence packet in a week. '"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Prescription Summary: Ask First, Shrink Blast Radius, Share Credit",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "4-Step Prescription",
+        "nodes": [
+          "1. Validate Their Risk",
+          "2. Ask For 3 Guardrails",
+          "3. Cap 15-User Pilot",
+          "4. Credit IT To Execs"
+        ],
+        "highlight_index": 3,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "adding step four: publicly crediting IT partners in exec reviews",
+          "trigger_word": "asking",
+          "pause_after_ms": 750,
+          "text": "Step Four seals the alliance permanently! When your sixty-day pilot saves real cash, thank your IT and InfoSec reviewer BY NAME inside your CFO memo! Next time you pitch an idea, they will offer you a sandbox before you even finish asking! Watch what happens when you send that green packet with zero client secrets, Okta SSO wired, and a sixty-day auto-shutdown date. You just moved out of the risky hobbyist pile into the top one percent of business partners IT loves sponsoring. Even better, invite that IT lead into the pilot Slack channel as co-architect so their leadership sees their name on a clean enterprise win."
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming this exact move scales across every big company",
+          "trigger_word": "valued",
+          "pause_after_ms": 400,
+          "text": "Treating Security and IT as valued co-architects beats shadow workarounds every single time!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 01 Prescribed: Diagnose Scars, Shrink Scope, Credit Your Allies!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Clinic 01 Cleared",
+        "stamp": "IT ALLIANCE WON",
+        "sub": "Diagnose Risk · Cap Pilot · Share Credit",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close into Clinic 02",
+          "trigger_word": "prescription",
+          "pause_after_ms": 1100,
+          "text": "Clinic One prescription locked! <short pause> Diagnose the operational scar, ask for three exact guardrails, cap pilot blast radius, and share credit loudly! Next up in Clinic Two: pricing internal AI projects honestly so Finance never slashes your budget halfway through the year!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab the copy-paste 'IT Partnership Email' inside the Clinic One study guide! See you in Clinic Two!"
+        }
+      ]
+    }
+  ]
+}

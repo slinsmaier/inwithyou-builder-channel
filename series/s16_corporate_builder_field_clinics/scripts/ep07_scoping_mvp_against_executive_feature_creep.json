@@ -1,0 +1,220 @@
+{
+  "series_id": "s16",
+  "series_title": "Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A",
+  "ep_num": "07",
+  "slug": "scoping_mvp_against_executive_feature_creep",
+  "format": "clinic",
+  "phase": "Block 1 · Pitching, Politics & Winning Skeptics",
+  "title": "Field Clinic 07: Saying No To A VP's Pet Feature Without Losing Political Capital",
+  "youtube_title": "Field Clinic 07: Defending Your V1 Scope Wall Against Mid-Sprint Executive Feature Creep",
+  "mental_model": "Airline Cargo Weight Limit Where Adding One Extra Crate Requires Choosing Which Crate Stays Behind",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 260,
+  "corporate_hook": "You are two weeks from pilot launch when an enthusiastic VP says 'Love it! Let us also add Slack approvals, Salesforce sync, and a custom PDF editor before launch!' Clara and Sam teach the Zero-Friction Trade-Off Menu that protects V1 dates effortlessly.",
+  "tags": [
+    "managing executive feature creep",
+    "how to say no to vp product scope",
+    "protecting mvp launch date",
+    "corporate builder field clinics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CLINIC · 07",
+    "phase_tag": "FIELD CLINICS",
+    "headline": "Defeat Feature Creep",
+    "graphic_kicker": "NEVER SAY NO · OFFER 2 MENUS",
+    "graphic_big": "V1 SAFE",
+    "graphic_sub": "LET THE VP PICK THE TRADE-OFF"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Either nodding 'sure!' to every mid-sprint executive wish (delaying launch by 3 months) OR saying a blunt 'No, out of scope' that creates political friction.",
+    "production_fix": "Never say flat 'No', say 'Yes, AND here is the exact trade-off menu!' Offer Option A (keep Feb 15 launch capturing cash now, slot pet feature #1 in V2) vs Option B (add pet feature today, move launch to March 20 or drop Feature X) and let the executive choose openly.",
+    "prompt_to_probe_ai": "Draft a polite, executive-ready 'V1 Scope Trade-Off Reply' for a mid-sprint VP request: validate the feature enthusiastically, park it visibly at the top of the V2 Backlog, and present two crisp options (Option A: Keep V1 Launch Date vs Option B: Slip Date / Swap Scope) so leadership owns the trade-off.",
+    "arb_infosec_question": "Does adding this new integration mid-sprint require fresh OAuth scopes, threat-model updates, and new security sign-off that push our pilot launch date?",
+    "agent_rule": "Protect V1 launch dates from feature creep using a 2-option Trade-Off Menu ('Yes in V2 keeping Feb 15' vs 'Yes in V1 moving to March 20 + delta InfoSec') rather than flat refusals or silent scope bloat."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Week-4 Ambush: 'Just One Quick Addition Before Pilot Launch!'",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Week-4 Scope Creep",
+        "stat": "'Just 1 Quick Add'",
+        "stat_label": "Kills 70% Of Pilot Dates",
+        "sub": "USE THE TRADE-OFF MENU",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "vividly framing the classic corporate mid-sprint scope trap",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Clinic Seven, closing out Block One! You are ten days away from launching your crisp sixty-day pilot! During a quick preview, an enthusiastic VP lights up and says: 'This is awesome! Before Monday, can you just add live Salesforce writeback and custom Excel exports too? ' Saying yes silently kills your launch; saying blunt 'No' sparks office politics!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the airline cargo weight-limit mental model cleanly",
+          "trigger_word": "cargo",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: An Airline Cargo Pilot Showing The Exact Max Takeoff Weight! Nobody argues with physics! If you want to load one extra heavy crate, you simply ask which crate stays behind or which later flight you prefer!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Never Say 'No', Say 'Great Idea! Let Us Put Both Options On The Table!'",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Offer 2 Options",
+        "bad_tag": "TRAP",
+        "bad_text": "No, Out Of Scope",
+        "bad_meta": "Feels Stubborn",
+        "good_tag": "TRADE-OFF",
+        "good_text": "A: Feb 15 · B: Mar 20",
+        "good_meta": "VP Picks Safely",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "delivering the exact calm two-option script that works every time",
+          "trigger_word": "menu",
+          "pause_after_ms": 400,
+          "text": "Replace defensive 'No' with a crisp two-option Trade-Off Menu! Say warmly: 'Love that Salesforce idea, let us log it straight at the top of our V2 list! We have two clean paths. Option A: ship V1 on Monday capturing our renewal leak right now, and kick off Salesforce in Week Three. Option B: add Salesforce to V1, run a fresh InfoSec OAuth review, and shift launch out four weeks to March twentieth. Which do you prefer? '"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting that 9 times out of 10 executives instantly pick Option A",
+          "trigger_word": "option",
+          "pause_after_ms": 750,
+          "text": "Nine times out of ten, the VP immediately smiles and picks Option A! Why? Because you made the hidden security review and calendar cost visible without ever acting territorial!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Make The Hidden Security & Testing Tax Visible (It Is Never 'Just 1 Button')",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "True Add Cost",
+        "slip_title": "SCOPE_IMPACT.yaml",
+        "lines": [
+          "add: CRM Writeback",
+          "build: 5 days total",
+          "infosec_oauth: +2 weeks",
+          "verdict: #1 In V2"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "teaching builders to expose the invisible iceberg behind 'quick additions'",
+          "trigger_word": "iceberg",
+          "pause_after_ms": 1100,
+          "text": "Notice the smart move hidden inside Option B: name the invisible security iceberg! <short pause> Business leaders often assume an AI coding IDE builds a Salesforce button in thirty minutes! Calmly show the full reality: three days of code, two days of idempotency tests, PLUS two weeks for InfoSec to approve a brand-new production CRM write token!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing how visible V2 parking lots make stakeholders feel genuinely heard",
+          "trigger_word": "heard",
+          "pause_after_ms": 400,
+          "text": "Putting their request visibly at Slot One of our public `V2_ROADMAP. md` makes executives feel heard AND keeps your V1 launch train departing right on time!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "What If The VP Actually Picks Option B? Get The New Date In Writing!",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "If VP Picks B",
+        "left_tag": "SILENT YES",
+        "left_text": "Keep Old Date + New Scope",
+        "wall_text": "RULE",
+        "right_tag": "WRITTEN",
+        "right_text": "Update Charter Date Live",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "covering the 10% case where the VP genuinely wants to wait for the add-on",
+          "trigger_word": "writing",
+          "pause_after_ms": 400,
+          "text": "What about the one time out of ten when the VP genuinely says 'Actually, Salesforce is worth waiting four weeks! ' Great, you STILL win! Update your one-page Pilot Charter date cleanly in writing and send a quick recap to the CFO so nobody thinks you slipped silently!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing out the single fatal sin: absorbing scope while keeping the old deadline",
+          "trigger_word": "sin",
+          "pause_after_ms": 750,
+          "text": "The ONLY fatal sin is absorbing new features while keeping the old deadline, because teams inevitably cut tests, RLS checks, and error handling to survive! Let us rehearse what happens when the VP pushes back on your two-option trade-off and says. 'Can we just have both the original February fifteenth date AND the new Salesforce writeback? ' Stay completely warm and steady. Say, 'We can pull Salesforce writeback into February fifteenth if we swap out one equal-sized feature from Version One, like automated executive PDF exports. Which of the two delivers bigger cash impact for your Q1 target? '"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Block 1 Complete: You Now Navigate Enterprise Politics Like A Principal!",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Block 1 Mastered",
+        "nodes": [
+          "IT Ally Script",
+          "5-Line CFO TCO",
+          "Sunk-Cost Cure",
+          "2-Option Scope Menu"
+        ],
+        "highlight_index": 3,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "wrapping Block 1 cleanly and teasing Block 2 (AI Coding IDE Rescue Clinics)",
+          "trigger_word": "executive",
+          "pause_after_ms": 750,
+          "text": "Block One is complete! You now handle IT pushback, CFO budgeting, sunk-cost prototypes, vendor demo hype, shadow confessions, buzzword VPs, and scope creep like a veteran executive! Notice the quiet magic of that response. You never play bad cop, and you never silently accept hidden overtime that destroys quality tests. Keep a visible V2 Parking Lot table right at the top of your weekly status note with the VP's exact requested items ranked one through five. Executives relax immediately when they see their ideas captured visibly with a firm post-launch slot."
+        },
+        {
+          "speaker": "Sam",
+          "style": "bridging enthusiastically into Block 2's hands-on AI IDE rescue clinics",
+          "trigger_word": "ide",
+          "pause_after_ms": 400,
+          "text": "Next up in Block Two: hands-on AI Coding IDE Rescue Clinics, starting with Clinic Eight when your coding agent keeps breaking features that worked ten minutes ago!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 07 Prescribed: Validate, Park In V2, Present Two Clean Options!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Clinic 07 Cleared",
+        "stamp": "SCOPE WALL HELD",
+        "sub": "No Blunt 'No' · 2-Option Menu · Charter Updated",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close into Clinic 08",
+          "trigger_word": "cargo",
+          "pause_after_ms": 1100,
+          "text": "Clinic Seven prescription locked! <short pause> Respect the cargo weight limit, park great ideas visibly in V2, and let executives pick between Option A and Option B! See you in Clinic Eight to rescue your AI coding IDE!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our copy-paste 2-Option Trade-Off Email inside the Clinic Seven study guide! See you in Block Two!"
+        }
+      ]
+    }
+  ]
+}

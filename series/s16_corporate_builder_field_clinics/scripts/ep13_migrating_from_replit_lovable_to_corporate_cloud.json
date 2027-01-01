@@ -1,0 +1,224 @@
+{
+  "series_id": "s16",
+  "series_title": "Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A",
+  "ep_num": "13",
+  "slug": "migrating_from_replit_lovable_to_corporate_cloud",
+  "format": "clinic",
+  "phase": "Block 2 · AI Coding IDE & Prompt Rescue Clinics",
+  "title": "Field Clinic 13: Graduating A Lovable, Replit Or v0 Prototype Into Corporate Cloud",
+  "youtube_title": "Field Clinic 13: Safe 5-Step Migration From No-Code AI Builders To Enterprise AWS/GCP",
+  "mental_model": "Moving A Hit Pop-Up Food Truck Menu Into A Permitted Commercial Kitchen Without Losing Recipes",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 246,
+  "corporate_hook": "Browser builders like Lovable, Replit, Bolt, and v0 let non-engineers build gorgeous UIs in an afternoon, yet corporate InfoSec blocks hosting company data on personal consumer accounts! Clara and Sam map the clean 5-step graduation.",
+  "tags": [
+    "migrating lovable replit to aws gcp",
+    "graduating ai prototype to enterprise",
+    "v0 bolt corporate security migration",
+    "corporate builder field clinics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CLINIC · 13",
+    "phase_tag": "IDE RESCUE",
+    "headline": "Graduate Replit/Lovable",
+    "graphic_kicker": "KEEP THE UI · SWAP THE PLUMBING",
+    "graphic_big": "5 STEPS",
+    "graphic_sub": "POP-UP TO CORPORATE CLOUD"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Trying to paste live corporate customer data and production ERP keys straight into a personal Replit, Lovable, or Bolt sandbox because 'it already has a share link!'",
+    "production_fix": "Execute the 5-Step Graduation cleanly: (1) Export code into a private corporate GitHub repo, (2) Keep validated frontend UI screens while stripping consumer backend/auth shortcuts, (3) Re-point database to corporate managed Postgres with `FORCE RLS`, (4) Swap DIY/Supabase login for corporate Okta OIDC SSO, and (5) Deploy via CI onto corporate Cloud Run/ECS with Secret Manager.",
+    "prompt_to_probe_ai": "Audit this exported Lovable/Replit/v0 repository for corporate cloud graduation: list every hardcoded URL, client-side key, DIY auth hook, and direct browser DB call, then generate a clean migration plan preserving the React UI while moving auth, DB, and AI calls behind our corporate FastAPI + Postgres + Okta backend.",
+    "arb_infosec_question": "Have we stripped every personal-account webhook, client-side Supabase anon key, and direct browser database query before deploying this exported prototype into corporate cloud?",
+    "agent_rule": "Treat browser AI builders (Lovable, Replit, Bolt, v0) strictly for dummy-data UX validation; graduate winners by exporting to corporate GitHub, keeping the UI, and replacing auth, database, and secrets with corporate SSO, Postgres RLS, and server-only proxies."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pop-Up Food Truck vs. Permitted Corporate Kitchen (Both Have A Job!)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Keep UI Only",
+        "bad_tag": "SANDBOX",
+        "bad_text": "Corp Data Personal",
+        "bad_meta": "InfoSec Ban",
+        "good_tag": "GRADUATE",
+        "good_text": "UI -> Corp Stack",
+        "good_meta": "Clears ARB",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "validating browser AI builders warmly while drawing the clear enterprise boundary",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Clinic Thirteen! Tools like Lovable, Replit, Bolt, and v0 are AMAZING for turning a napkin sketch into a clickable prototype in two hours on fake dummy data! The trouble starts Monday morning when leadership loves your demo and says 'Awesome, let us load live customer contracts into it! ' Stop right there!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the pop-up food truck to commercial kitchen mental model cleanly",
+          "trigger_word": "kitchen",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Testing A Hit Menu Out Of A Weekend Pop-Up Food Truck, Then Moving Your Exact Winning Recipes Into A Permitted Commercial Kitchen! You KEEP the validated UI layout and user flows, and cleanly SWAP the backend plumbing!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Steps 1 & 2: Export To Corporate GitHub & Strip Client-Side DB Shortcuts",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Steps 1-2: Clean",
+        "nodes": [
+          "Corp GitHub",
+          "Kill Client DB",
+          "Strip Keys",
+          "Keep React UI"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "walking through the exact first two cleanup steps cleanly",
+          "trigger_word": "export",
+          "pause_after_ms": 400,
+          "text": "Step One: export the codebase straight into a private repository inside your company's GitHub organization and drop `MASTER_25H_AGENTS. md` at root! Step Two: hunt down every browser-to-database shortcut! Browser prototypes love putting Supabase or Firebase queries straight inside React components! Move ALL data fetching and business rules cleanly behind typed backend API routes!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "checking for leftover personal API keys or hardcoded preview URLs",
+          "trigger_word": "openai",
+          "pause_after_ms": 750,
+          "text": "Run `gitleaks` immediately to confirm zero personal OpenAI keys, personal database passwords, or hardcoded sandbox URLs rode along inside the export!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Steps 3 & 4: Swap Login To Corporate SSO & Move Data To Postgres FORCE RLS",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Steps 3-4: Rewire",
+        "left_tag": "SANDBOX",
+        "left_text": "Email/Pass + Flat Tables",
+        "wall_text": "REWIRE",
+        "right_tag": "CORP CLOUD",
+        "right_text": "Okta SSO + FORCE RLS",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "swapping out quick sandbox login and loose tables cleanly",
+          "trigger_word": "rewire",
+          "pause_after_ms": 1100,
+          "text": "Steps Three and Four rewire the two walls InfoSec inspects first! <short pause> Step Three: rip out sandbox email-and-password signup screens completely and plug straight into corporate Okta or Entra ID OIDC SSO with `HttpOnly` cookies! Step Four: migrate your loose sandbox tables into normalized corporate managed PostgreSQL with `BIGINT` cents, `ON DELETE RESTRICT`, and `FORCE ROW LEVEL SECURITY`!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "pointing out that moving binary uploads to encrypted S3/GCS takes under an hour",
+          "trigger_word": "uploads",
+          "pause_after_ms": 400,
+          "text": "If your prototype let users attach PDFs or images, point those uploads cleanly at corporate KMS-encrypted S3 or Cloud Storage in the exact same step!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Step 5: Deploy Through Corporate CI To Cloud Run/ECS With Regional ZDR AI",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Step 5: Deploy",
+        "slip_title": "GRADUATE.yaml",
+        "lines": [
+          "repo: Corp GitHub + CI",
+          "secrets: Secret Manager",
+          "ai: Corp ZDR Gateway",
+          "host: Corp Cloud Run"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "finishing deployment on approved corporate cloud with zero manual clicks",
+          "trigger_word": "pipeline",
+          "pause_after_ms": 400,
+          "text": "Step Five: kill manual 'click Deploy' buttons in personal dashboards! Wire our six-gate GitHub Actions pipeline deploying straight into your company's AWS ECS or Google Cloud Run project. Pulling every credential from corporate Secret Manager and routing every AI prompt through your company's Zero Data Retention gateway!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting the timeline — usually just 5 to 10 focused days!",
+          "trigger_word": "days",
+          "pause_after_ms": 750,
+          "text": "Because every layout, screen flow, and button label was already validated in the pop-up prototype, graduating cleanly into corporate cloud typically takes just five to ten calm days! Watch out for the hidden trap during Step Three when migrating out of Replit, Lovable, or v0: authentication middleware mismatches. Sandbox tools often wire client-side Supabase or Firebase auth helpers straight inside browser components. Strip every single client-side database call out of the React frontend and route every read. Write through your clean backend API server verified by corporate Okta OIDC sessions."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Always Use Synthetic Dummy Data Inside Browser Prototypes, Zero Exceptions!",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Golden Sandbox Law",
+        "rungs": [
+          "Personal Builder = Dummy Data",
+          "Zero Real Customer Names",
+          "Zero Real Vendor Contracts",
+          "Real Data ONLY Post-Step 5!"
+        ],
+        "highlight_index": 3,
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "nailing the single non-negotiable data rule for browser AI builders",
+          "trigger_word": "synthetic",
+          "pause_after_ms": 750,
+          "text": "Write this rule in bold above your monitor: browser AI sandboxes touch ONLY fake synthetic dummy data, NEVER one real employee email, customer name, or vendor contract! Real corporate data enters strictly AFTER Step Five clears! Before inviting your first five corporate pilot users onto the graduated staging URL, run two concrete verification commands. First, run `gitleaks detect` across the full Git history to prove zero personal sandbox keys survived inside earlier commits. Second, inspect Chrome Network DevTools to confirm zero outbound calls go to legacy third-party sandbox domains. Once both pass green, your prototype has officially graduated."
+        },
+        {
+          "speaker": "Sam",
+          "style": "bridging neatly into Clinic 14 on building surgical AGENTS.md rules",
+          "trigger_word": "block",
+          "pause_after_ms": 400,
+          "text": "Next up in Clinic Fourteen, wrapping Block Two: how to turn every annoying bug you ever catch into a permanent one-line `AGENTS. md` rule your AI never violates again!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 13 Prescribed: Keep Validated UI, Export & Swap Core Plumbing!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Clinic 13 Cleared",
+        "stamp": "CLOUD GRADUATED",
+        "sub": "Corp GitHub · Okta SSO · Postgres RLS · ZDR Proxy",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close into Clinic 14",
+          "trigger_word": "kitchen",
+          "pause_after_ms": 1100,
+          "text": "Clinic Thirteen prescription locked! <short pause> Validate fast on dummy data in the pop-up truck, then graduate cleanly into your permitted commercial kitchen in five calm steps! Next up in Clinic Fourteen: crafting surgical one-line `AGENTS. md` rules from real bugs!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 5-Step Replit/Lovable-to-Enterprise Graduation Checklist inside the Clinic Thirteen study guide! See you in Clinic Fourteen!"
+        }
+      ]
+    }
+  ]
+}

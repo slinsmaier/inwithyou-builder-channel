@@ -1,0 +1,222 @@
+{
+  "series_id": "s16",
+  "series_title": "Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A",
+  "ep_num": "22",
+  "slug": "my_rag_bot_hallucinates_policy_answers",
+  "format": "clinic",
+  "phase": "Block 4 · AI Security, Cost Blowups & Day-2 Survival",
+  "title": "Field Clinic 22: Fixing A Corporate RAG Bot That Keeps Hallucinating Policy Answers",
+  "youtube_title": "Field Clinic 22: Why Most RAG Bots Hallucinate & The 4-Fix Cure (Chunking, Hybrid, Citations, Refusal)",
+  "mental_model": "Optometrist Testing Four Exact Lenses Until The Eye Chart Snaps Into Razor Focus",
+  "accent": "crimson",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 244,
+  "corporate_hook": "You uploaded 300 HR and expense PDFs into a vector database, and your RAG chatbot STILL invents fake travel limits and cites expired 2022 policies! Clara and Sam diagnose the 4 exact failure stages and prescribe the verified cure from awesome-llm-apps.",
+  "tags": [
+    "fixing rag hallucinations enterprise",
+    "hybrid search chunking rerank rag",
+    "typed citation refusal awesome llm apps",
+    "corporate builder field clinics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CLINIC · 22",
+    "phase_tag": "AI RESCUE",
+    "headline": "Cure RAG Hallucinations",
+    "graphic_kicker": "90% OF 'LLM BUGS' ARE RETRIEVAL",
+    "graphic_big": "4 FIXES",
+    "graphic_sub": "CHUNKS · HYBRID · QUOTES · REFUSE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Blaming the LLM model and endlessly tweaking temperature or system-prompt adjectives while feeding stale, poorly chunked, un-reranked retrieval snippets.",
+    "production_fix": "Fix retrieval BEFORE blaming the model using 4 concrete upgrades modeled on `Shubhamsaboo/awesome-llm-apps` (`local_hybrid_search_rag`, `agentic_typed_rag_pydanticai`, `financial_claim_verifier`): (1) Prune expired docs & chunk by section headings (not blind 500-char splits), (2) Upgrade vector-only to Hybrid BM25 + vector + reranker, (3) Enforce Pydantic verbatim citations verified against chunks, and (4) Short-circuit deterministic refusals below relevance threshold.",
+    "prompt_to_probe_ai": "Diagnose our hallucinating policy RAG bot by logging the exact top-6 retrieved chunks first: prune expired policy versions, switch from naive character chunking to section-aware chunks with metadata, enable Hybrid BM25 + vector reranking, and add Pydantic verbatim quote validation plus deterministic insufficient-evidence refusal (inspired by `agentic_typed_rag_pydanticai` in `Shubhamsaboo/awesome-llm-apps`).",
+    "arb_infosec_question": "Before tuning prompts, did we inspect the actual retrieved chunks to prove stale documents were pruned and that weak retrieval triggers a hard refusal?",
+    "agent_rule": "Debug RAG hallucinations by inspecting retrieved chunks first: remove expired docs, chunk by logical sections, upgrade to Hybrid BM25 + vector + reranking, verify verbatim quotes in code, and fail closed when relevance is weak."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Stop Tweaking The Prompt! 80% Of RAG Hallucinations Are Retrieval Bugs",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Check Chunks First",
+        "stat": "80% = Bad Retrieval",
+        "stat_label": "Print Top-6 Chunks Before Tuning",
+        "sub": "4-LENS RAG DIAGNOSTIC",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "energetic Block 4 launch diagnosing the #1 corporate AI frustration",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Block Four: AI Security, Cost Blowups, and Day-Two Survival! First emergency patient: 'We uploaded three hundred HR and travel policy PDFs into a RAG bot. It STILL tells staff they can expense business-class flights on two-hour hops! ' Stop tweaking temperature! Eighty percent of RAG hallucinations are retrieval bugs, NEVER model bugs!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the optometrist four-lens eye test mental model cleanly",
+          "trigger_word": "lenses",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: An Optometrist Clicking Four Exact Diagnostic Lenses Until The Blurry Eye Chart Snaps Into Razor Focus! First step in every RAG clinic: print the exact top-six chunks handed to the model!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Fixes 1 & 2: Delete Stale 2022 Docs & Upgrade To Section Chunks + Hybrid Search",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Fixes 1-2: Search",
+        "nodes": [
+          "Purge Stale PDFs",
+          "Heading Chunks",
+          "Hybrid BM25+Vec",
+          "Rerank Top 6"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "spotting the two ugliest retrieval bugs hiding in corporate wikis",
+          "trigger_word": "contains",
+          "pause_after_ms": 400,
+          "text": "Print those retrieved chunks and watch two instant culprits jump right off the screen! Culprit One: your vector index STILL contains three conflicting outdated 2021 and 2022 PDFs alongside 2027 rules! Purge expired versions and filter strictly on `status = 'active'`! Culprit Two: naive 500-character chopping sliced a travel-limit table cleanly in half!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding section-aware chunking + Hybrid BM25 + reranking",
+          "trigger_word": "upgrade",
+          "pause_after_ms": 750,
+          "text": "Switch immediately to section-aware chunking keeping tables intact. Upgrade vector-only search to Hybrid BM25 keyword plus dense vector search with a fast reranker. Following `local_hybrid_search_rag` in Shubham Saboo's open-source `awesome-llm-apps` repository!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Fixes 3 & 4: Typed Verbatim Citations & Hard Deterministic Refusal!",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Fixes 3-4: Proof",
+        "slip_title": "rag_guard.py",
+        "lines": [
+          "if score < 0.65:",
+          "  return REFUSE_NOT_FOUND",
+          "assert quote in chunk_text",
+          "# Zero fake citations"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "applying typed citation verification & fail-closed refusals cleanly",
+          "trigger_word": "verbatim",
+          "pause_after_ms": 1100,
+          "text": "Now snap Lenses Three and Four in place using the `agentic_typed_rag_pydanticai` pattern from `awesome-llm-apps`! <short pause> Lens Three: require a typed `CitedAnswer` carrying an exact verbatim `quoted_span` verified by Python substring match against the retrieved chunk! Lens Four: if top rerank relevance drops below your threshold, short-circuit in deterministic code returning 'Not found in active policy documents' BEFORE the LLM even tries guessing!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding post-generation checks whenever numbers or policy caps appear",
+          "trigger_word": "caps",
+          "pause_after_ms": 400,
+          "text": "And whenever answers cite dollar caps or mileage rates, add a tiny deterministic post-check confirming the exact number exists verbatim on the cited policy page!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Measure Before & After On A 25-Question Golden Policy Sheet",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Measure The Cure",
+        "bad_tag": "BEFORE",
+        "bad_text": "62% Correct · 18% Fake",
+        "bad_meta": "Staff Distrust Bot",
+        "good_tag": "AFTER 4 FIXES",
+        "good_text": "97% Correct · 0% Fake",
+        "good_meta": "Clean Refusals!",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "locking a fast 25-question test set proving real hallucination drop",
+          "trigger_word": "sheet",
+          "pause_after_ms": 400,
+          "text": "Build a quick twenty-five-question test sheet containing fifteen real employee questions, five tricky version-change traps, and five completely unanswerable questions! Run it before and after our four fixes and watch fabricated policy answers plummet straight to ZERO!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming zero stale policies ever slip back via scheduled manifest sync",
+          "trigger_word": "sync",
+          "pause_after_ms": 750,
+          "text": "Pair that with nightly manifest sync deleting vector chunks whenever HR retires a SharePoint policy, and your RAG bot stays accurate all year! Here is the fastest twenty-minute diagnostic when an executive screenshots a wrong answer from your RAG policy bot. Never start by rewriting the system prompt! Open your retrieval trace log for that exact `trace_id` and inspect the raw Top-Six text chunks actually handed to the LLM. Eight times out of ten, you will see immediately either that an expired 2022 policy PDF outranked the current 2027 update. Or that the vital exception paragraph was sliced off at a naive token boundary."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Always Inspect Retrieved Chunks First, Every Single Time!",
+      "visual": {
+        "layout": "ladder",
+        "headline": "RAG Triage Rule",
+        "rungs": [
+          "1. Log Top-6 Chunks",
+          "2. Kill Stale Docs",
+          "3. Hybrid + Rerank",
+          "4. Verify + Refuse"
+        ],
+        "highlight_index": 0,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "cementing the #1 debugging reflex for every enterprise RAG builder",
+          "trigger_word": "reflex",
+          "pause_after_ms": 750,
+          "text": "Keep this reflex forever: whenever a RAG bot says something crazy, NEVER edit the prompt until you read the exact six chunks retrieved! Ninety percent of the time, the culprit stares right back at you! Fix retrieval first with heading-aware chunks, active-status metadata filters, and hybrid BM25 plus dense reranking. Then add our deterministic Citation Validator from `Shubhamsaboo/awesome-llm-apps`. Assert every quoted policy clause appears verbatim inside the retrieved source chunk before returning a single word to the employee. Zero fake policy quotes can ever slip past deterministic code."
+        },
+        {
+          "speaker": "Sam",
+          "style": "bridging into Clinic 23 on emergency triage when an LLM token bill triples overnight",
+          "trigger_word": "emails",
+          "pause_after_ms": 400,
+          "text": "Next emergency patient walking into Clinic Twenty-Three. Finance emails at eight AM screaming 'Why did our OpenAI and Vertex token bill just TRIPLE overnight?! ' Let us triage it in five minutes!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 22 Prescribed: Prune Stale Docs, Hybrid Search, Verbatim Quotes & Refusal!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Clinic 22 Cleared",
+        "stamp": "RAG GROUNDED",
+        "sub": "Active Docs · Hybrid Rerank · Verified Quotes · Refuse",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close into Clinic 23",
+          "trigger_word": "lenses",
+          "pause_after_ms": 1100,
+          "text": "Clinic Twenty-Two prescription locked! <short pause> Click all four optometrist lenses into place, clean chunks, hybrid reranking, verbatim quote checks, and deterministic refusals, and hallucinations evaporate! See you in Clinic Twenty-Three!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 4-Fix RAG Diagnostic Checklist inside the Clinic Twenty-Two study guide! See you in Clinic Twenty-Three!"
+        }
+      ]
+    }
+  ]
+}

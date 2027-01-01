@@ -1,0 +1,224 @@
+{
+  "series_id": "s16",
+  "series_title": "Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A",
+  "ep_num": "04",
+  "slug": "fighting_ai_vendor_hype_in_sales_demos",
+  "format": "clinic",
+  "phase": "Block 1 · Pitching, Politics & Winning Skeptics",
+  "title": "Field Clinic 04: 7 Questions That Expose Fake AI Vendor Demos In 10 Minutes",
+  "youtube_title": "Field Clinic 04: Stress-Testing Enterprise AI SaaS Sales Demos Before Signing A $100K Contract",
+  "mental_model": "Used-Car Mechanic Popping The Hood And Testing The Brakes On A Real Hill Instead Of The Showroom",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 267,
+  "corporate_hook": "Every SaaS vendor now slaps 'Autonomous Agentic AI' onto a curated 3-minute slide deck! Clara and Sam hand you the exact 7 live demo questions that separate real governed enterprise AI products from fragile GPT wrappers in ten minutes.",
+  "tags": [
+    "evaluating enterprise ai vendors",
+    "questions for ai saas sales demos",
+    "spotting fake ai wrappers",
+    "corporate builder field clinics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CLINIC · 04",
+    "phase_tag": "FIELD CLINICS",
+    "headline": "Expose AI Demo Hype",
+    "graphic_kicker": "7 LIVE HOOD-POP QUESTIONS",
+    "graphic_big": "7 TESTS",
+    "graphic_sub": "TEST WITH YOUR MESSY DATA"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Signing a $120K annual AI SaaS contract after watching a pre-recorded vendor demo on spotless sample data with zero permission, citation, or failure testing.",
+    "production_fix": "Interrupt every vendor demo politely with 7 live tests: (1) Run on our own messy anonymized file, (2) Ask an unanswerable question to test refusal, (3) Check sub-document RBAC permissions, (4) Verify subprocessor ZDR in the MSA, (5) Ask how deterministic math is checked, (6) Ask for export/exit lock-in terms, and (7) Demand a live latency + cost breakdown.",
+    "prompt_to_probe_ai": "Generate a 1-page 'AI Vendor Demo Stress-Test Scorecard' with 7 live questions (messy input test, forced refusal test, document-level ACL check, subprocessor ZDR clause, deterministic math verifier, data export rights, and overage pricing cap) plus red-flag vs green-flag answers.",
+    "arb_infosec_question": "Did we test the vendor's AI live on our own ugly real-world documents and verify their refusal behavior and subprocessor ZDR terms before Procurement signs?",
+    "agent_rule": "Never approve an AI SaaS contract from a rehearsed vendor demo; test live on messy anonymized company files, force an unanswerable refusal check, verify document ACLs, and confirm subprocessor ZDR in the signed MSA."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Every AI Vendor Demo Looks Magical On Pre-Cooked Showroom Data",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Pop The Hood",
+        "bad_tag": "SHOWROOM",
+        "bad_text": "Clean Sample PDF",
+        "bad_meta": "Hides Flaws",
+        "good_tag": "HILL TEST",
+        "good_text": "Your Ugly PDF",
+        "good_meta": "Truth Fast",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "playful sharp opening exposing polished sales theater",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Clinic Four! This week a sleek vendor pitches your leadership a hundred-twenty-thousand-dollar 'Autonomous Enterprise AI Platform! ' Their recorded demo clicks three clean buttons and nails every answer in two seconds! Stop! Never buy enterprise AI from a rehearsed showroom script!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the used-car mechanic mental model cleanly",
+          "trigger_word": "hood",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Seasoned Mechanic Popping The Hood And Testing The Brakes On A Real Steep Hill Instead Of Admiring Fresh Wax Under Showroom Lights! Here are seven polite questions that reveal truth in ten minutes!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Questions 1 & 2: The Messy File Test & The Forced Unanswerable Refusal Test",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Tests 1-2: Live Truth",
+        "nodes": [
+          "1. Drop Our Ugly PDF",
+          "2. Ask Absent Clause",
+          "Must Say 'Not Found'",
+          "Hallucination = Fail!"
+        ],
+        "highlight_index": 2,
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "running the two fastest live demo stress tests",
+          "trigger_word": "ugly",
+          "pause_after_ms": 400,
+          "text": "Question One: 'Can we run that exact flow live on ONE anonymized ugly scanned PDF from. Our team instead of your sample file? ' Real products gladly run it; fragile wrappers freeze immediately! Question Two: 'Ask your bot a question we KNOW is NOT inside that document! ' Watch closely: a production system cites zero pages and cleanly refuses. A sloppy wrapper cheerfully invents an answer!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "calling out Question 2 as the single fastest BS detector in AI buying",
+          "trigger_word": "detector",
+          "pause_after_ms": 750,
+          "text": "That forced refusal check is the fastest hype detector on earth! If a vendor's AI hallucinates confidently during their own sales call, imagine what happens on your real financial books!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Questions 3 & 4: Sub-Document Permissions (ACLs) & Subprocessor ZDR Ink",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Tests 3-4: Security",
+        "left_tag": "ACL CHECK",
+        "left_text": "Respects SharePoint ACL?",
+        "wall_text": "VERIFY",
+        "right_tag": "ZDR INK",
+        "right_text": "Covers LLM Subprocessor?",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "probing enterprise permission bleed and real ZDR contract language",
+          "trigger_word": "retrieval",
+          "pause_after_ms": 1100,
+          "text": "Question Three: 'When your connector indexes our SharePoint or Google Drive, does it enforce exact file-level permissions BEFORE retrieval. How fast does a revoked user lose access? ' <short pause> Question Four. 'Show me the exact Zero Data Retention clause in your MSA covering BOTH your servers AND. Your upstream LLM model subprocessors! ' Never accept a marketing trust-center badge instead of signed contract ink!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "watching how fast sales reps pivot when ZDR only covers their own app",
+          "trigger_word": "stammer",
+          "pause_after_ms": 400,
+          "text": "Watch how quickly weak vendors stammer on Question Four when they realize they are still piping customer prompts through consumer-tier model APIs!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Questions 5, 6 & 7: Math Verification, Exit Portability & Usage Overages",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Ops & Exit",
+        "slip_title": "TESTS.yaml",
+        "lines": [
+          "5. Code Or LLM?",
+          "6. Free Export?",
+          "7. Overage Cap?",
+          "Fail: Trust Magic"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking the final three commercial and engineering rigor checks",
+          "trigger_word": "overages",
+          "pause_after_ms": 400,
+          "text": "Finish strong with Questions Five, Six, and Seven! Five: 'Do deterministic scripts verify dollar math and tables, or does an LLM calculate totals? ' Six. 'If we cancel in twelve months, can we export 100 percent of our clean structured data in standard JSON or SQL with zero ransom fees? ' Seven. 'What happens if our usage doubles, do surprise token overages hit automatically or can we enforce a hard cap? '"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting that great vendors actually LOVE answering these seven questions",
+          "trigger_word": "smile",
+          "pause_after_ms": 750,
+          "text": "Here is the best part: genuinely strong enterprise AI vendors SMILE when you ask these seven questions. Why? Because they built real engineering walls and finally have a buyer smart enough to appreciate them! Watch out for the slickest sales deflection during your seven-test hill climb. The account executive smiles and says, 'Great question! Our next quarterly release adds strict row-level permissions and zero-data-retention guarantees. ' Never accept roadmap promises for Day-One security boundaries. Reply calmly: 'We love seeing progress on your roadmap. Put those two exact controls into the written contract order form as binding acceptance criteria before our first invoice clears. '"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Score Every Vendor Red/Amber/Green On One Shared Procurement Sheet",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Vendor Scorecard",
+        "rungs": [
+          "Fake Refusal -> Red",
+          "No ZDR -> Red",
+          "No ACLs -> Red",
+          "7/7 Green -> Pilot"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "converting demo impressions into an objective 30-day pilot gate",
+          "trigger_word": "vendors",
+          "pause_after_ms": 750,
+          "text": "Score every vendor honestly on one shared Procurement sheet! Any vendor failing refusal accuracy, document ACLs, or subprocessor ZDR gets an instant Red, saving your company a painful three-year contract! Vendors scoring seven-for-seven earn a clean thirty-day sandbox proof on real company data! Also test latency and export reality during the exact same live thirty-minute call. Upload a messy twenty-page scanned contract with crooked tables and watch the clock with your stopwatch running. If the vendor takes ninety seconds to return unverified numbers and refuses to show a raw JSON export button. Score them red immediately and thank them for saving your quarter."
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing how one 10-minute demo saves six figures effortlessly",
+          "trigger_word": "figures",
+          "pause_after_ms": 400,
+          "text": "Ten calm minutes of hood-popping routinely saves enterprises six figures and twelve months of vendor regret!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 04 Prescribed: Bring Ugly Files, Force Refusals, Demand ZDR Ink!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Clinic 04 Cleared",
+        "stamp": "HYPE EXPOSED",
+        "sub": "7 Live Demo Tests · Ugly Data · Signed ZDR",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close into Clinic 05",
+          "trigger_word": "brakes",
+          "pause_after_ms": 1100,
+          "text": "Clinic Four prescription locked! <short pause> Pop the hood, test the brakes on your own ugly documents, force an unanswerable refusal, and verify subprocessor ZDR ink! Next up in Clinic Five: the exact script for confessing an existing shadow spreadsheet or AI tool to IT safely without getting fired!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Download our printable 7-Question AI Vendor Demo Scorecard inside the Clinic Four study guide! See you in Clinic Five!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "series_id": "s16",
+  "series_title": "Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A",
+  "ep_num": "11",
+  "slug": "escaping_infinite_ai_debugging_loops",
+  "format": "clinic",
+  "phase": "Block 2 · AI Coding IDE & Prompt Rescue Clinics",
+  "title": "Field Clinic 11: Breaking Out Of Infinite AI Debugging Loops In 3 Steps",
+  "youtube_title": "Field Clinic 11: Stop The 'I Apologize, Try This!' Error Spiral In Cursor, Claude & Antigravity",
+  "mental_model": "Pulling Over To Check The Actual Map Instead Of Turning Left Three Times In A Foggy Alley",
+  "accent": "crimson",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 252,
+  "corporate_hook": "We have all been trapped here: you paste an error, the AI says 'Aha! Fixed it!', the exact same error returns ten times in a row, and your code turns into mangled spaghetti. Clara and Sam prescribe the exact 3-Strike Circuit Breaker.",
+  "tags": [
+    "ai debugging loop fix",
+    "escaping cursor error spiral",
+    "debugging ai code for non engineers",
+    "corporate builder field clinics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CLINIC · 11",
+    "phase_tag": "IDE RESCUE",
+    "headline": "Break Debug Loops",
+    "graphic_kicker": "3 STRIKES -> STOP & ISOLATE",
+    "graphic_big": "3 STRIKES",
+    "graphic_sub": "EVIDENCE BEATS BLIND GUESSES"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Pasting the same truncated error message 12 times while letting the AI randomly edit 8 files and install unnecessary libraries out of desperation.",
+    "production_fix": "Enforce the 3-Strike Rule: after 2 failed fixes, STOP letting the AI guess code edits! (1) Revert messy guesses cleanly via Git, (2) Force pure diagnosis first ('Write ZERO code, add 3 diagnostic print/log lines or inspect the exact full traceback and state 3 hypotheses'), and (3) Verify the minimal reproducer in a fresh session.",
+    "prompt_to_probe_ai": "STOP editing application code. Do NOT propose a fix yet. Read the complete error stack trace below, list 3 distinct root-cause hypotheses ranked by probability, and propose ONE tiny read-only check or log statement to prove which hypothesis is actually true.",
+    "arb_infosec_question": "When an AI coding agent struggles with a bug, do we stop it from installing random unapproved npm/pip packages just to make an error disappear?",
+    "agent_rule": "Enforce a strict 3-Strike Debugging Breaker: after 2 failed AI fixes, revert speculative edits, ban code changes until the model proves root cause with full trace evidence, and never let desperate loops install unvetted packages."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 'Aha! Now I See The Issue!' Loop That Burns Two Whole Hours",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Stop Guess Loops",
+        "stat": "2 Failed Tries = STOP",
+        "stat_label": "Never Let AI Guess 10 Times",
+        "sub": "DIAGNOSE BEFORE EDITING",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "hilariously accurate opening every AI builder instantly recognizes",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Clinic Eleven! You know this painful loop by heart! An error pops up. You paste it to your AI IDE. It cheerfully replies: 'Aha! Now I see the exact problem! ' It rewrites fifty lines, and the EXACT same error pops right back up! Ten tries later, your agent starts installing weird random packages and deleting working code out of sheer panic!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the foggy alley map mental model cleanly",
+          "trigger_word": "alley",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Stopping The Car In A Foggy Alley To Turn On The Dome. Light And Read The Real Map Instead Of Flooring The Gas Through Three More Wrong Turns! Enforce our strict Three-Strike Breaker!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Step 1: After Strike Two, Revert Messy Guesses & Ban Code Edits!",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Ban Edits First",
+        "left_tag": "DESPERATE AI",
+        "left_text": "Random Edits + New Pkgs",
+        "wall_text": "STRIKE 2",
+        "right_tag": "DIAGNOSIS",
+        "right_text": "Revert + Zero Code Mode",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "stopping the bleeding cleanly right after the second failed attempt",
+          "trigger_word": "revert",
+          "pause_after_ms": 400,
+          "text": "Step One fires automatically the instant Fix Two fails! STOP pasting errors! First, revert the two messy failed edits cleanly back to your last green Git commit so layers of broken band-aids vanish! Second, tell the agent in bold: 'DO NOT EDIT ANY CODE YET! Diagnosis ONLY! '"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why separating diagnosis from patching raises fix rate dramatically",
+          "trigger_word": "rushing",
+          "pause_after_ms": 750,
+          "text": "When you ban code edits temporarily, the model stops rushing to guess patches and actually reads the entire file, environment variables, and real network response!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Step 2: Feed Full Raw Evidence & Demand 3 Ranked Root-Cause Hypotheses",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Demand Proof",
+        "slip_title": "DEBUG.txt",
+        "lines": [
+          "1. Read full trace",
+          "2. List 3 causes",
+          "3. 1 read-only test",
+          "4. Edit after proof"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "fixing the #1 human mistake during debugging: pasting only the last 1 line",
+          "trigger_word": "traceback",
+          "pause_after_ms": 1100,
+          "text": "Step Two gives the doctor real X-rays! <short pause> Most builders paste ONLY the bottom single error line (`TypeError: undefined`), starving the model of clues! Paste the COMPLETE raw traceback, HTTP status code, and exact command run! Then ask: 'List three distinct hypotheses for why this happened, and give me ONE read-only diagnostic check proving which one is actually true! '"
+        },
+        {
+          "speaker": "Sam",
+          "style": "watching how often the real bug is something simple like a missing env var",
+          "trigger_word": "simple",
+          "pause_after_ms": 400,
+          "text": "Eight times out of ten, that single diagnostic check exposes something wonderfully simple. A missing environment variable, a wrong port, or a stale browser cache, without rewriting a single function!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Step 3: If Still Stuck, Isolate A 10-Line Minimal Reproducer In A Fresh Model!",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Break Stubborn Bugs",
+        "nodes": [
+          "1. Revert Band-Aids",
+          "2. Prove Root Cause",
+          "3. Switch Model Family",
+          "4. Lock Regression Test"
+        ],
+        "highlight_index": 2,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "breaking truly stubborn bugs by swapping model family in a clean chat",
+          "trigger_word": "different",
+          "pause_after_ms": 400,
+          "text": "What if one model STILL misses the root cause? Open a spotless fresh thread using a DIFFERENT frontier model family, paste ONLY your proven facts and the ten failing lines. Watch a fresh pair of eyes nail the exact bug on turn one!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "catching the hidden security hazard of desperate AI package installs",
+          "trigger_word": "packages",
+          "pause_after_ms": 750,
+          "text": "One huge security bonus: NEVER let a looping AI install brand-new unvetted npm or Python packages just trying to silence a compiler warning! Check `package. json` and `requirements. txt` whenever you escape a loop! When you hit Strike Three and open a spotless fresh thread with a different frontier model, give it pure evidence instead of your old theories. Paste only four things: the exact command you ran, the complete raw stack trace, the exact thirty lines of surrounding source code, and what you already ruled out. Never paste the noisy fifty-message history from the stuck session, or you will immediately poison the fresh model with the same bad assumptions."
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Lock Every Escaped Loop Into One Permanent Offline Regression Test",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Never Repeat Twice",
+        "rungs": [
+          "Root Cause Proven",
+          "1 Surgical Minimal Fix",
+          "Add 1 Unit Test Covering It",
+          "Commit Clean Green Bolt!"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "closing the loop with one surgical fix plus one permanent test",
+          "trigger_word": "surgical",
+          "pause_after_ms": 750,
+          "text": "Once evidence proves the exact cause, allow ONE surgical fix, confirm zero stray packages were added, lock one unit test covering that exact edge case, and commit cleanly! Ask the fresh model to write one read-only diagnostic script or one minimal isolated unit test that reproduces the exact error in two seconds. Once a tiny test reproduces the bug reliably on command, ninety percent of stubborn debugging loops collapse in a single clean fix. You leave with both a fixed app and a permanent regression test."
+        },
+        {
+          "speaker": "Sam",
+          "style": "bridging into Clinic 12 on testing your app like a ruthless QA pro",
+          "trigger_word": "break",
+          "pause_after_ms": 400,
+          "text": "Speaking of testing: how do non-coders ruthlessly break their own app BEFORE demoing to the boss? Clinic Twelve hands you six lethal five-minute smoke tests!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 11 Prescribed: Strike 2 -> Revert, Ban Code, Prove Root Cause!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Clinic 11 Cleared",
+        "stamp": "LOOP BROKEN",
+        "sub": "3-Strike Rule · Full Traceback · Evidence First",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close into Clinic 12",
+          "trigger_word": "map",
+          "pause_after_ms": 1100,
+          "text": "Clinic Eleven prescription locked! <short pause> Stop flooring the gas in the dark: after two failed fixes, revert guesses, read the real map with full tracebacks, and fix surgically! Next up in Clinic Twelve: six non-coder QA smoke tests catching ninety percent of AI bugs locally!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our Diagnosis-Only Rescue Prompt inside the Clinic Eleven study guide! See you in Clinic Twelve!"
+        }
+      ]
+    }
+  ]
+}

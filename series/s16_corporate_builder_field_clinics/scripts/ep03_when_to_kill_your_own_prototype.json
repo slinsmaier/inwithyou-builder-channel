@@ -1,0 +1,224 @@
+{
+  "series_id": "s16",
+  "series_title": "Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A",
+  "ep_num": "03",
+  "slug": "when_to_kill_your_own_prototype",
+  "format": "clinic",
+  "phase": "Block 1 · Pitching, Politics & Winning Skeptics",
+  "title": "Field Clinic 03: Knowing Exactly When To Kill Your Own AI Prototype (Sunk-Cost Cure)",
+  "youtube_title": "Field Clinic 03: Throw Away vs Harden — 4 Clear Signals To Kill A Corporate Prototype Early",
+  "mental_model": "ER Doctor Knowing When A Temporary Cardboard Splint Must Be Replaced With Real Plaster Cast",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 263,
+  "corporate_hook": "Builders fall emotionally in love with their weekend AI prototypes and spend months duct-taping broken foundations. Clara and Sam share the 4 objective signals telling you when to throw code away cleanly and rebuild or sunset.",
+  "tags": [
+    "when to throw away prototype",
+    "prototype vs production rebuild",
+    "sunk cost fallacy software",
+    "corporate builder field clinics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CLINIC · 03",
+    "phase_tag": "FIELD CLINICS",
+    "headline": "Kill Bad Prototypes",
+    "graphic_kicker": "4 SIGNALS TO REBUILD OR SUNSET",
+    "graphic_big": "4 SIGNALS",
+    "graphic_sub": "KILL SUNK-COST DUCT TAPE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Treating a quick weekend vibe-coded demo as production scaffolding and piling band-aids onto broken schemas, missing auth, and untestable spaghetti for months.",
+    "production_fix": "Audit every prototype honestly before scaling past 10 users against 4 crisp Kill-or-Rebuild tests: (1) Zero real user pull after 14 days, (2) Missing SSO/RLS/schema bedrock requiring >50% rewrite, (3) Off-the-shelf SaaS solves 90% cheaper, or (4) AI accuracy stays stuck below business kill threshold.",
+    "prompt_to_probe_ai": "Audit my current internal prototype honestly against 4 Keep-vs-Rebuild-vs-Sunset gates: real weekly user pull, foundational auth/Postgres/test hygiene, Buy-vs-Build TCO, and golden accuracy floor. Recommend clearly whether to harden, cleanly rewrite from our Golden Starter, or sunset.",
+    "arb_infosec_question": "Is hardening this weekend prototype actually faster than extracting its proven UX lessons and rebuilding cleanly on our pre-cleared Golden Template?",
+    "agent_rule": "Never defend fragile prototype code out of sunk-cost pride; extract the validated business spec and cleanly rebuild on a secure starter template (or sunset) whenever core auth, schema, or user pull fails."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Cardboard Splint Trap: Why Prototypes Are Built To Learn, Not To Last",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Learn vs. Last",
+        "bad_tag": "DUCT TAPE",
+        "bad_text": "Patch Demo 6 Mos",
+        "bad_meta": "Endless Debt",
+        "good_tag": "PRO MOVE",
+        "good_text": "Keep Lessons Only",
+        "good_meta": "Clean V2 Build",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharp opening breaking emotional attachment to demo code",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Clinic Three! You spent two exciting weekends building a slick prototype in an AI IDE. Everybody clapped on Zoom! Now three weeks later, every tiny edit breaks two old screens and InfoSec flags twelve security holes! Yet you feel sick thinking about throwing your code away!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the cardboard splint mental model cleanly",
+          "trigger_word": "splint",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Paramedic's Cardboard Splint Stabilizing An Arm For Ten Minutes Before Hospital Doctors Fit A Real Cast! Your prototype SUCCEEDED! Its entire job was proving user demand fast, NOT surviving five years in production!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Signals 1 & 2: Zero Unprompted User Pull OR Broken Security/Schema Bedrock",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 Kill Signals",
+        "rungs": [
+          "1. Zero Unprompted Use",
+          "2. Broken Auth/DB Core",
+          "3. SaaS Beats It 90%",
+          "4. Stuck Below Accuracy"
+        ],
+        "highlight_index": 1,
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "naming the first two unmistakable signals clearly",
+          "trigger_word": "fourteen",
+          "pause_after_ms": 400,
+          "text": "Apply four cold, objective Clinic tests! Signal One, Sunset: if fifteen pilot staff stop opening the tool once you stop reminding them in Slack for fourteen days, kill the project proudly! You just saved your company a hundred thousand dollars in dead maintenance! Signal Two, Rebuild: if the prototype used local SQLite, `localStorage` auth, no foreign keys. Zero tests, trying to retrofit `FORCE RLS` takes TWICE as long as starting clean!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "proving how fast a clean rebuild actually goes once the spec is known",
+          "trigger_word": "clean",
+          "pause_after_ms": 750,
+          "text": "Here is the secret veteran builders know. Building Version Two on a clean Golden Starter Template ALWAYS takes one-quarter the time of Version One because all the messy product discovery is already solved!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Signals 3 & 4: Commodity SaaS Exists OR AI Accuracy Plateaus Below Safe Floor",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Buy Or Sunset",
+        "left_tag": "CUSTOM BUILD",
+        "left_text": "Only If Differentiating",
+        "wall_text": "GATE",
+        "right_tag": "COMMODITY",
+        "right_text": "Buy $15/Seat SaaS",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "applying honest Buy-vs-Build and accuracy kill thresholds",
+          "trigger_word": "ships",
+          "pause_after_ms": 1100,
+          "text": "Now check Signals Three and Four! <short pause> Signal Three: during discovery, you realize a vetted vendor your company already pays for ships ninety percent of this workflow out of the box! Kill your custom build cleanly and turn on the vendor feature! Signal Four: after two disciplined rounds of deterministic verifiers and prompt fixes, AI accuracy STILL plateaus below your CFO Kill Gate! Pull the plug honestly!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting how executives celebrate builders who cancel bad bets early",
+          "trigger_word": "someone",
+          "pause_after_ms": 400,
+          "text": "Executives RARELY punish someone who spends five thousand dollars to disprove a bad bet in thirty days! They punish teams who hide weak results for nine months!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 1-Page Sunset Or Clean-Rebuild Memo (Save Every Lesson Permanently!)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Clean Exit Memo",
+        "slip_title": "EXIT_MEMO.md",
+        "lines": [
+          "verdict: REBUILD | SUNSET",
+          "kept: Validated 3 Workflows",
+          "tossed: Fragile Demo Code",
+          "next: Clean Golden Starter"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing the exact dignified exit memo that raises your credibility",
+          "trigger_word": "cleanly",
+          "pause_after_ms": 400,
+          "text": "Write a crisp half-page Decision Memo whenever you kill or rebuild! Document what users loved, why the demo code gets retired cleanly. Whether the team moves to a clean Golden Starter rebuild, an off-the-shelf vendor, or a clean sunset! Archive the old repo read-only and delete staging cloud resources the exact same afternoon!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting the immediate cloud-bill and mental-bandwidth relief",
+          "trigger_word": "prototype",
+          "pause_after_ms": 750,
+          "text": "Deleting dead prototypes keeps cloud bills clean and frees your brain immediately for the next genuinely high-ROI bottleneck! Picture the hardest objection when you propose killing a messy prototype. Your own sponsor says, 'We already spent six weeks building this demo, so why throw away working software? ' Use the Cardboard Floorplan analogy right in the meeting. 'We did not waste six weeks. Those six weeks proved the exact three screens users love and saved us six months of building the wrong product. Keeping the learning while discarding fragile prototype plumbing is how we reach production safely in three weeks instead of fighting fires for a year. '"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Why Killing Your Own Bad Bet Makes Leadership Trust Your Next Pitch 5x More",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Executive Trust",
+        "nodes": [
+          "Spot Weak Signal",
+          "Call Kill Gate Early",
+          "Save $100K Waste",
+          "Next Pitch Auto-Funded"
+        ],
+        "highlight_index": 3,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the long-term career payoff of ruthless intellectual honesty",
+          "trigger_word": "instantly",
+          "pause_after_ms": 750,
+          "text": "Think about what your CFO learns the day you proactively cancel a weak pilot at Day Thirty. 'This builder guards company capital like their own money! ' The very next time you walk in recommending a build, leadership trusts your judgment instantly! Before you archive the prototype repo, write a crisp ten-bullet Lessons Learned spec inside your new repository. Capture the exact workflow order, the two buttons nobody clicked, and the three ugly edge cases users hit during pilot sessions. That ten-bullet spec lets your clean rebuild inherit every ounce of real business insight with zero legacy bugs."
+        },
+        {
+          "speaker": "Sam",
+          "style": "reinforcing that code is disposable while verified learning is priceless",
+          "trigger_word": "disposable",
+          "pause_after_ms": 400,
+          "text": "Fall in love with solving the business problem, NEVER with disposable weekend code!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 03 Prescribed: Keep The Lessons, Kill Broken Code Without Ego!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Clinic 03 Cleared",
+        "stamp": "SUNK COST CURED",
+        "sub": "4 Objective Gates · Clean Rebuild Or Dignified Sunset",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close into Clinic 04",
+          "trigger_word": "splints",
+          "pause_after_ms": 1100,
+          "text": "Clinic Three prescription locked! <short pause> Treat prototypes like cardboard splints: keep every validated lesson, toss fragile code cleanly, and earn massive CFO trust! Next up in Clinic Four: seven razor-sharp questions that expose fake enterprise AI vendor demos in ten minutes flat!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our Keep-vs-Rebuild-vs-Sunset 1-page decision scorecard inside the Clinic Three study guide! See you in Clinic Four!"
+        }
+      ]
+    }
+  ]
+}
