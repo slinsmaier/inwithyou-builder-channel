@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "03",
+  "slug": "one_page_prd_and_non_functional_spec",
+  "title": "Capstone Ch 03: The 1-Page PRD & Non-Functional Requirements Spec",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 263.586,
+  "act_starts": [
+    0.35,
+    39.312,
+    100.32,
+    151.894,
+    191.444,
+    231.066
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Happy-Path Wishlists Make Coding Agents Invent Dangerous Defaults",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 4 Core V1 User Journeys (Crisp Given-When-Then Format)",
+      "start_sec": 39.312
+    },
+    {
+      "act_num": 3,
+      "label": "The 6-Row Non-Functional Requirements (NFR) Table That Wins ARB Reviews",
+      "start_sec": 100.32
+    },
+    {
+      "act_num": 4,
+      "label": "Explicit UI States For Every Critical Button (No Optimistic Green Lies)",
+      "start_sec": 151.894
+    },
+    {
+      "act_num": 5,
+      "label": "Converting Every Spec Line Into Automated Acceptance Tests",
+      "start_sec": 191.444
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 03 Locked: 1-Page PRD, 6 Hard NFRs & Testable Failure States",
+      "start_sec": 231.066
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.894,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "permit",
+      "start": 24.644,
+      "end": 38.912,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "journeys",
+      "start": 39.312,
+      "end": 63.216,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "failure",
+      "start": 63.616,
+      "end": 99.22,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "numbers",
+      "start": 100.32,
+      "end": 132.288,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "seven",
+      "start": 133.038,
+      "end": 151.494,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "states",
+      "start": 151.894,
+      "end": 179.806,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "swallowing",
+      "start": 180.206,
+      "end": 190.694,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "automated",
+      "start": 191.444,
+      "end": 220.196,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "sign",
+      "start": 220.946,
+      "end": 230.666,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "building",
+      "start": 231.066,
+      "end": 252.534,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 253.634,
+      "end": 262.586,
+      "pause_after_ms": 400
+    }
+  ]
+}

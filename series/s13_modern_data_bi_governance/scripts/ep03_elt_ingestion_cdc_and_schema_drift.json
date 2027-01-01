@@ -1,0 +1,222 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "03",
+  "slug": "elt_ingestion_cdc_and_schema_drift",
+  "format": "core_course",
+  "phase": "Phase 1 · Metric Drift & Modern Data Foundations",
+  "title": "ELT Pipes, Change Data Capture & Surviving Schema Drift",
+  "youtube_title": "Modern Data Platforms Ep 03: ELT, CDC & Schema Drift Explained For Corporate Builders",
+  "mental_model": "Sealed Intake Tank Receiving Raw Water Untouched Before Any Filtration Begins",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "A Salesforce admin renames one picklist field on Friday afternoon, and by Monday morning six executive revenue dashboards show zero pipeline. Clara and Sam demystify ETL vs. ELT, incremental Change Data Capture (CDC), and automated schema-drift alerts.",
+  "tags": [
+    "etl vs elt plain english",
+    "change data capture cdc explained",
+    "schema drift data pipeline failure",
+    "fivetran airbyte enterprise data",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 03",
+    "phase_tag": "DATA INGESTION",
+    "headline": "ELT, CDC & Drift",
+    "graphic_kicker": "RAW LANDING · INCREMENTAL SYNC",
+    "graphic_big": "EL -> T",
+    "graphic_sub": "LAND RAW · TRANSFORM IN SQL"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Writing fragile custom Python cron scripts that mutate business fields mid-flight before saving raw payloads, doing full-table daily wipes, and silently breaking whenever a SaaS vendor adds or renames a column.",
+    "production_fix": "Use ELT (Extract-Load raw untouched into a `raw_*` landing schema, then Transform inside SQL/dbt), prefer incremental watermark or Change Data Capture (CDC) syncing over full-table reloads, preserve `_loaded_at` metadata, and wire automated schema-drift alerts before downstream charts silently break.",
+    "prompt_to_probe_ai": "Review our data ingestion pipeline from Salesforce/Stripe/Postgres into our warehouse: verify we follow ELT (immutable raw landing tables), use incremental or CDC sync with idempotent merge keys rather than destructive daily truncates, record `_loaded_at` timestamps, and alert owners immediately on upstream schema drift.",
+    "arb_infosec_question": "If a SaaS admin renames or deletes a column upstream. or a sync fails at 3 AM. how do we detect stale or broken ingestion automatically before executives make decisions on yesterday's numbers?",
+    "agent_rule": "Land external source data raw and immutable via incremental ELT or CDC with `_loaded_at` watermarks, never transform destructively in transit, and monitor freshness plus schema drift automatically."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Friday Picklist Rename That Blanked Out Monday's Forecast",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Silent Schema Drift",
+        "stat": "1 Rename -> 0 Pipeline",
+        "stat_label": "Upstream SaaS Edit Breaks BI",
+        "sub": "WHY RAW LANDING SAVES YOU",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp story opening highlighting a classic corporate data outage",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Three! Picture a classic corporate horror story. On Friday at four PM, a RevOps admin renames one Salesforce field from `deal_stage` to `pipeline_stage`. Nobody tells the analytics team! Monday morning arrives, and the CEO's global forecast chart shows zero dollars!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining how old-school ETL made recovery brutal compared to ELT",
+          "trigger_word": "flipped",
+          "pause_after_ms": 400,
+          "text": "With old-school ETL. Extract, Transform, Load. brittle scripts tried transforming business logic IN TRANSIT before saving anything! When one column name changed, the pipe crashed and the raw Friday snapshot vanished! Modern teams flipped two letters to ELT!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "ETL vs. ELT: Why You Land Raw Water Untouched First",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "ETL vs ELT",
+        "bad_tag": "ETL",
+        "bad_text": "Mutate In Transit",
+        "bad_meta": "Snapshot Lost",
+        "good_tag": "ELT",
+        "good_text": "Land Raw -> SQL",
+        "good_meta": "Replay Anytime",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "anchoring ELT to our Municipal Water Plant mental model",
+          "trigger_word": "untouched",
+          "pause_after_ms": 1100,
+          "text": "Picture our Municipal Water Plant! <short pause> In modern ELT. Extract, Load, then Transform. pipes pump raw data from Stripe, Salesforce, and Workday straight into a sealed `raw` landing tank completely UNTOUCHED! Zero business math happens in transit! If a formula bug appears next Tuesday, you fix one SQL line inside your warehouse and replay the entire historical archive without ever re-scraping Salesforce!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "making the build-vs-buy call on connectors dead simple",
+          "trigger_word": "connectors",
+          "pause_after_ms": 400,
+          "text": "And rule of thumb for corporate builders: NEVER hand-code custom Python scrapers for standard SaaS APIs like Salesforce, HubSpot, Stripe, or NetSuite! Managed ELT connectors like Fivetran, Airbyte, or Stitch handle pagination, API rate limits, and OAuth refresh automatically for a tiny fraction of an engineer's salary!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Full Reload vs. Incremental Watermarks vs. Change Data Capture (CDC)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Smart Sync Modes",
+        "nodes": [
+          "Full Reload (Tiny Only)",
+          "updated_at Watermark",
+          "Log-Based CDC (Best)",
+          "Idempotent Warehouse Merge"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining the three ways pipes move rows without crashing source apps",
+          "trigger_word": "incremental",
+          "pause_after_ms": 400,
+          "text": "How should pipes move rows out of your production app database? Avoid full-table nightly reloads on anything over a million rows. they hammer disk I/O! Incremental sync copies only rows where `updated_at` moved forward, though it misses hard deletes! Best gold standard for Postgres and MySQL: log-based Change Data Capture, or CDC! It quietly tails the database's internal Write-Ahead Log, capturing every insert, update, and delete with near-zero load on your app!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting the mandatory audit timestamp columns",
+          "trigger_word": "freshness",
+          "pause_after_ms": 750,
+          "text": "Stamp every landed row with `_loaded_at` and `_source_deleted` metadata! That lets you run automated freshness checks every morning proving Salesforce actually synced within the last sixty minutes!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Surviving Schema Drift & Stale Pipes Before Executives Notice",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Drift Guard",
+        "slip_title": "SLA.yaml",
+        "lines": [
+          "warn: 60m stale",
+          "error: 180m stale",
+          "col_drop: PAGE_OPS",
+          "ui: SHOW_SYNC_TIME"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "putting two dead-simple visual and alert shields around ingestion",
+          "trigger_word": "shields",
+          "pause_after_ms": 750,
+          "text": "Lock two operational shields on every executive dashboard! First: configure your ELT tool to alert `#data-ops` in Slack the instant an upstream column disappears or changes type! Second: display a crisp `Data Fresh As Of: 7:02 AM` badge in the top corner of every executive dashboard. turning amber if stale! Honest timestamps build massive executive trust!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "reminding builders about PII filtering at the intake gate",
+          "trigger_word": "block",
+          "pause_after_ms": 400,
+          "text": "Grab a fast InfoSec win at the intake valve! Block `ssn`, `password_hash`, or raw credit notes inside your connector config BEFORE they ever land in the warehouse! Data you never ingest can never leak!"
+        }
+      ]
+    },
+    {
+      "label": "The Re-Ingestion Acid Test: Backfilling 2 Years Safely",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Safe Backfill Rules",
+        "rungs": [
+          "Idempotent Primary Key",
+          "Chunk By Month",
+          "Throttle SaaS API",
+          "Verify Row Counts"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining why idempotent keys make historical backfills stress-free",
+          "trigger_word": "backfill",
+          "pause_after_ms": 400,
+          "text": "Every corporate data team eventually needs a two-year historical backfill after discovering a missing Salesforce field! Use idempotent primary keys with SQL `MERGE` instead of blind `INSERT`. You can safely re-pull twenty-four months in monthly chunks without creating one duplicate row!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reminding builders to throttle backfills against production SaaS quotas",
+          "trigger_word": "quotas",
+          "pause_after_ms": 750,
+          "text": "Always run large backfills overnight with strict API throttling! Burning through Salesforce's daily API quotas at ten AM stops live sales reps from saving customer deals! After the backfill finishes, run an automated row-count reconciliation against the source system so nobody discovers a missing quarter during board prep! Save every reconciliation pass log cleanly for your next SOC2 audit!"
+        }
+      ],
+      "act_num": 5
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Land Raw, Sync Incrementally, Alert On Drift",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 03 Rule",
+        "stamp": "LAND RAW · WATCH DRIFT",
+        "sub": "ELT + CDC + Freshness SLA + Block Unneeded PII",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 04 (dbt Medallion layers)",
+          "trigger_word": "valve",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Three! <short pause> Land raw source tables untouched via managed ELT or CDC, block unneeded PII at the intake valve, and watch freshness plus schema drift automatically! Next up in Episode Four: how dbt transforms that messy raw reservoir through Bronze, Silver, and Gold filtration layers!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "clean wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our Ingestion SLA & PII Blocklist template inside the Episode Three study guide!"
+        }
+      ]
+    }
+  ]
+}

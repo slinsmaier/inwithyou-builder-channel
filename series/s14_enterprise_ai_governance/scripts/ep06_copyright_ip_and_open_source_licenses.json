@@ -1,0 +1,220 @@
+{
+  "series_id": "s14",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "ep_num": "06",
+  "slug": "copyright_ip_and_open_source_licenses",
+  "format": "core_course",
+  "phase": "Phase 2 · AI Procurement, Legal Contracts & IP Safety",
+  "title": "Copyright, IP Ownership & Open-Source License Traps In AI Code",
+  "youtube_title": "Enterprise AI Governance Ep 06: Who Owns AI Code & Assets? (Copyright, GPL & M&A Diligence)",
+  "mental_model": "Title Insurance Check Ensuring Your New Office Building Has Zero Hidden Land Liens",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · GOVERNANCE & OPS LEAD",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "During a $50M acquisition or enterprise deal audit, Legal runs a code scan and discovers an AI coding tool quietly pulled a copyleft GPL library and verbatim third-party snippets into your core product. Clara and Sam demystify AI copyright limits, permissive vs. copyleft licenses, and automated SBOM CI gates.",
+  "tags": [
+    "ai generated code copyright ownership enterprise",
+    "mit apache vs gpl agpl license trap",
+    "sbom license scanning ci github",
+    "ma due diligence ai code ip",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S14 · EP 06",
+    "phase_tag": "IP & LICENSING",
+    "headline": "Own Your AI Code",
+    "graphic_kicker": "MIT/APACHE · BLOCK GPL · SBOM",
+    "graphic_big": "CLEAN IP",
+    "graphic_sub": "PASS M&A & LEGAL AUDITS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Letting AI coding tools freely install any `npm` or `pip` package (including viral AGPL/GPL libraries) or ship purely AI-generated brand logos/copy without checking copyright registrability or license compatibility.",
+    "production_fix": "Turn on automated license scanning + SBOM generation in CI blocking disallowed copyleft (`GPL`/`AGPL`) packages automatically, enable public-code duplication filters in enterprise coding IDEs, keep meaningful human authorship on core IP assets, and track open-source attribution cleanly.",
+    "prompt_to_probe_ai": "Add an automated IP and Open-Source License Gate to our repo CI: generate a CycloneDX SBOM on every PR, allowlist permissive licenses (`MIT`, `Apache-2.0`, `BSD-3-Clause`, `ISC`), fail builds on unapproved copyleft (`GPL`, `AGPL`) or unknown licenses, and export a clean `THIRD_PARTY_NOTICES.md` attribution file.",
+    "arb_infosec_question": "If an acquirer or Fortune 500 customer runs a Black Duck or FOSSA IP scan on our AI-assisted codebase tomorrow, can we prove zero viral copyleft libraries and zero unattributed copied modules?",
+    "agent_rule": "Enforce automated CI open-source license allowlists (`MIT`/`Apache-2.0`/`BSD`) blocking viral copyleft packages, enable IDE duplication filters, document human authorship on core IP, and credit open-source work cleanly."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The M&A Code Scan That Nearly Froze A $50M Acquisition",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Hidden Code Liens",
+        "stat": "1 AGPL Lib -> Freeze",
+        "stat_label": "AI Installs Unvetted Packages Fast",
+        "sub": "SCAN LICENSES AUTOMATICALLY",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp high-stakes opening explaining why IP hygiene matters early",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Six! Picture a killer exit or Fortune 100 enterprise deal. Two weeks before closing, buyer lawyers run an automated code-origin scan over your AI-built app! Up pops a giant red banner: an AI coding assistant innocently ran `pip install` on a viral AGPL-licensed PDF library that legally requires open-sourcing your entire proprietary backend!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the real-estate title insurance mental model cleanly",
+          "trigger_word": "title",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Real-Estate Title Insurance Check Proving Your Building Has Zero Hidden Land Liens! <short pause> Cleaning up IP liens takes ten minutes in CI on day one, and two hundred thousand dollars of emergency legal refactoring right before an exit!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Permissive vs. Copyleft Open-Source Licenses In 30 Seconds",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Open-Source Lanes",
+        "bad_tag": "COPYLEFT",
+        "bad_text": "GPL / AGPL Code",
+        "bad_meta": "Source Risk",
+        "good_tag": "PERMISSIVE",
+        "good_text": "MIT / Apache / BSD",
+        "good_meta": "Credit & Ship",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining open-source licenses simply with zero lawyer jargon",
+          "trigger_word": "permissive",
+          "pause_after_ms": 1100,
+          "text": "Every corporate builder only needs to recognize two open-source license families! <short pause> Family One is Permissive. `MIT`, `Apache-2. 0`, `BSD`, and `ISC`: awesome for commercial apps! Give clean attribution, keep the notice file, and build proprietary software freely! Family Two is Strong Copyleft. `GPL` and especially `AGPL` for SaaS: embedding those inside commercial software can legally force you to publish your surrounding proprietary source code! Never pull copyleft packages without written Legal sign-off!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding the sneaky 'Source-Available' trap too",
+          "trigger_word": "commercial",
+          "pause_after_ms": 400,
+          "text": "Watch out for 'Non-Commercial' or 'Source-Available' licenses too. many flashy GitHub AI demos look free while banning commercial internal business use unless you buy a paid license!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Who Owns AI-Generated Code, Logos & Marketing Copy?",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Human Authorship Matters",
+        "left_tag": "PURE PROMPT",
+        "left_text": "1-Click Raw AI Output",
+        "wall_text": "NO © SHIELD",
+        "right_tag": "HUMAN CRAFT",
+        "right_text": "Edited & Architected",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "decoding current copyright law plainly without legal advice overreach",
+          "trigger_word": "copyright",
+          "pause_after_ms": 400,
+          "text": "Now address the big boardroom question: 'Do we actually own copyright on AI-generated assets?' Under current US Copyright Office guidance, purely machine-generated outputs created from one simple prompt generally CANNOT register standalone copyright! Anyone could legally copy a raw one-prompt AI brand logo!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the crisp practical corporate rule for brand and core IP",
+          "trigger_word": "trademarks",
+          "pause_after_ms": 750,
+          "text": "Easy corporate rule! Use human designers for flagship company logos, trademarks, and patentable core inventions! In software, human architecture choices, testing, and heavy iterative editing build real human authorship! Plus your competitive moat lives in live customer data, trade secrets, and speed, not raw boilerplate!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Automate Title Checks In CI: License Allowlist + SBOM + Duplication Filter",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Automated IP Gate",
+        "slip_title": "LICENSE_CI.yaml",
+        "lines": [
+          "allow: [MIT, Apache, BSD]",
+          "deny: [GPL, AGPL, SSPL]",
+          "ide: block_verbatim",
+          "build: auto_sbom"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "giving builders the 3-minute GitHub Action that solves license risk forever",
+          "trigger_word": "sbom",
+          "pause_after_ms": 750,
+          "text": "Never police licenses manually by hand! Drop a five-line License Check and SBOM. Software Bill of Materials. generator into GitHub Actions! Every time an AI coding agent tries adding an `npm` or Python dependency, CI checks its license in three seconds: `MIT` or `Apache-2. 0` passes green; `AGPL` or `UNKNOWN` blocks the Pull Request automatically! Also toggle ON your enterprise coding IDE's 'Block Verbatim Public Code' filter!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting authentic open-source credit as good ethics and clean law",
+          "trigger_word": "honoring",
+          "pause_after_ms": 400,
+          "text": "And when your team builds on great open-source architectures or repos. just like we credit Shubham Saboo's `awesome-llm-apps` across this channel. ship an automated `THIRD_PARTY_NOTICES. md` file honoring creators openly and accurately!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Preventing Trade-Secret Leakage Inside Marketing & Sales AI Assets",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Brand & Asset Hygiene",
+        "rungs": [
+          "No Rival Brand Prompts",
+          "No Unfiled Patents",
+          "Humans Design Logos",
+          "Log IP Indemnity Terms"
+        ],
+        "highlight_index": 0,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing two easy marketing & creative IP traps",
+          "trigger_word": "trademarks",
+          "pause_after_ms": 400,
+          "text": "Two quick rules for Marketing teams using generative image and video tools! First: NEVER prompt 'in the style of' living artists or include third-party brand trademarks! Second: use enterprise creative tools carrying contractual IP indemnification so Legal signs off on paid ad campaigns in five minutes!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "summarizing the calm M&A-ready payoff",
+          "trigger_word": "clean",
+          "pause_after_ms": 750,
+          "text": "With automated SBOMs, permissive license gates, IDE duplication filters, and human-owned brand marks, your company sails straight through enterprise deals and M&A diligence completely clean!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Allowlist Permissive Licenses, Filter Verbatim Code, Credit Creators",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 06 Rule",
+        "stamp": "CLEAN TITLE IN CI",
+        "sub": "MIT/Apache Allowlist · SBOM · Human Core IP",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and clean teaser for the next S14 episodes",
+          "trigger_word": "liens",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Six! <short pause> Keep zero hidden IP liens by gating Pull Requests on permissive open-source allowlists, generating SBOMs automatically, enabling IDE verbatim filters, and anchoring flagship brand assets in human craft! Coming up next in Series Fourteen: Build vs. Buy Economics, AI Centers of Excellence, Change Management, and Executive Steering Committees!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our GitHub Actions License Gate snippet and Open-Source Attribution checklist inside the Episode Six study guide!"
+        }
+      ]
+    }
+  ]
+}

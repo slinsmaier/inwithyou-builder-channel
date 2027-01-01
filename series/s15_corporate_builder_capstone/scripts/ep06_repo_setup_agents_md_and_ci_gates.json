@@ -1,0 +1,222 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "06",
+  "slug": "repo_setup_agents_md_and_ci_gates",
+  "format": "capstone",
+  "phase": "Phase 1 · Discovery, Sizing & Architecture Blueprint",
+  "title": "Capstone Ch 06: Day-1 Repo Setup, Master AGENTS.md & CI Quality Gates",
+  "youtube_title": "Corporate Builder Capstone Ch 06: Setting Up Git, AGENTS.md Standing Orders & CI Gates On Day 1",
+  "mental_model": "Automated Building Code Inspector Checking Every Brick On Delivery Before Any Mortar Dries",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 420,
+  "corporate_hook": "Before generating application code, Clara and Sam bootstrap Meridian Global's Git repository with branch protection, pre-commit secret scanning, license/SBOM checks, offline test harnesses, and a razor-sharp Master `AGENTS.md` so every AI coding session obeys corporate standards automatically.",
+  "tags": [
+    "agents md standing orders repo setup",
+    "github actions ci gates ai coding",
+    "pre commit secret scanning sbom",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 06",
+    "phase_tag": "PHASE 1 FINALE",
+    "headline": "Day-1 Repo & CI Gates",
+    "graphic_kicker": "AGENTS.MD · SECRETS · SBOM · CI",
+    "graphic_big": "6 GATES",
+    "graphic_sub": "PROTECT MAIN BEFORE LINE 1"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Coding straight on `main` with zero branch protection, zero `.gitignore` secret guards, zero `AGENTS.md` standing orders, and promising 'we will add tests and CI right before launch.'",
+    "production_fix": "Bootstrap the repo on Day 1 BEFORE writing features: lock `main` behind PR reviews, commit our tailored `AGENTS.md` + `docs/ARCHITECTURE.md`, wire 6 fast GitHub Actions CI gates (secret scan, linter/types, SBOM permissive-license check, offline unit tests, schema migration dry-run, and eval suite), and ship a working `/health` walking skeleton first.",
+    "prompt_to_probe_ai": "Bootstrap Meridian Global's monorepo (`meridian-spend-hub`) BEFORE feature code: create clean folder structure (`web/`, `api/`, `dbt/`, `evals/`, `docs/`), drop a tailored `AGENTS.md` enforcing our 5-Layer Forbidden list and RLS/ZDR rules, configure `.env.example` + `.gitignore` + pre-commit secret scanning, and write a GitHub Actions workflow enforcing 6 fast PR gates on a minimal `/health` walking skeleton.",
+    "arb_infosec_question": "Is our `main` branch locked against direct pushes, and does CI automatically reject leaked API keys, copyleft GPL packages, or failing offline tests on every Pull Request from Day 1?",
+    "agent_rule": "Bootstrap branch protection, secret scanning, license SBOM checks, tailored `AGENTS.md` standing orders, and a `/health` walking skeleton in CI on Day 1 before writing business features."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Walking Skeleton Rule: Wire All 6 CI Gates BEFORE Feature One",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Protect Main Day 1",
+        "stat": "6 Auto CI Gates",
+        "stat_label": "Catch Traps On Every Single PR",
+        "sub": "NEVER 'ADD CI LATER'",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp energetic opening completing Phase 1 of Meridian Global",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Six: closing out Phase One of our Meridian Global Capstone! Watch the mistake almost every enthusiastic builder makes on Day One: they skip CI, push straight to `main`, and promise 'We will wire tests and secret scanning right before launch!' Six weeks later, leaked tokens sit in Git history and refactoring takes twice as long!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the automated building-code inspector mental model cleanly",
+          "trigger_word": "inspector",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: An Automated Building Code Inspector Checking Every Pallet Of Bricks On Delivery BEFORE Any Mortar Dries! <short pause> Today takes two hours: and protects every single Pull Request for the next five years!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Meridian's Clean Monorepo Layout (`web/`, `api/`, `dbt/`, `evals/`, `docs/`)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Meridian Repo Layout",
+        "slip_title": "meridian-spend-hub/",
+        "lines": [
+          "AGENTS.md + docs/ARCHITECTURE.md",
+          "web/ (Next.js) | api/ (FastAPI)",
+          "dbt/ (Gold Marts) | infra/ (Terraform)",
+          "evals/ (Outside Runtime Payload!)"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "laying out the exact clean repository tree for Meridian Global",
+          "trigger_word": "folders",
+          "pause_after_ms": 400,
+          "text": "We create ONE clean private repository inside Meridian's GitHub org: `meridian-spend-hub`! At the root sit `AGENTS. md` and `docs/ARCHITECTURE. md` so EVERY AI coding tool reads our standing orders automatically on turn one! Five tidy top-level folders separate every concern cleanly: `web/` for our Next.js lobby, `api/` for our Modular Monolith, `dbt/` for Gold spend marts, `infra/` for Terraform, and `evals/` mirrored cleanly outside runtime containers!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "locking `.env.example` and `.gitignore` hygiene immediately",
+          "trigger_word": "gitignore",
+          "pause_after_ms": 750,
+          "text": "Commit `. env. example` showing required variable names with blank dummy values, add `. env*` strictly to `. gitignore`, and turn on GitHub Push Protection so an accidentally pasted Stripe or Vertex key is physically blocked from ever entering Git history!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Our Tailored `AGENTS.md`: Teaching AI Coding Tools Meridian's Exact Laws",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Meridian AGENTS.md",
+        "rungs": [
+          "1. Probe Before Edits",
+          "2. Cents + FORCE RLS",
+          "3. Zero Client Secrets",
+          "4. Offline CI Tests"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "showing how concise standing orders turn AI coding agents into disciplined teammates",
+          "trigger_word": "concrete",
+          "pause_after_ms": 1100,
+          "text": "Drop our crisp, tailored `AGENTS. md` right at repo root! <short pause> Keep it tight and concrete, not a ten-page novel! Interrogate before schema or auth edits, store money in `BIGINT` integer cents, and attach `FORCE ROW LEVEL SECURITY` to every tenant table. Never expose `NEXT_PUBLIC_` secrets, keep LLMs strictly as proposers behind deterministic code, and require offline zero-API-key tests!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting cross-IDE portability across Antigravity, Claude Code, and Cursor",
+          "trigger_word": "identically",
+          "pause_after_ms": 400,
+          "text": "Symlink or mirror that exact rule file cleanly so whether Sam opens Antigravity, an engineer opens Cursor, or Security runs Claude Code, every single agent follows Meridian's exact laws identically!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 6 Fast Automated GitHub Actions Gates Running On Every Pull Request",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "6 Fast CI Gates",
+        "nodes": [
+          "1-2. Secrets + Lint",
+          "3. SBOM Licenses",
+          "4. Offline Unit + RLS",
+          "5-6. SQL + Evals"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "listing all 6 CI checks running in under 90 seconds on every PR",
+          "trigger_word": "ninety",
+          "pause_after_ms": 400,
+          "text": "Lock the `main` branch so ZERO code merges without green checks across six fast CI gates running in under ninety seconds! Gate One: secret scanner (`gitleaks`)! Gate Two: strict TypeScript, Ruff, and static security lint! Gate Three: CycloneDX SBOM check allowing `MIT`, `Apache-2. 0`, and `BSD` while blocking `GPL`/`AGPL`! Gate Four: offline zero-API-key `pytest` suite! Gate Five: Postgres migration dry-run! Gate Six: our deterministic AI policy and refusal evals!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "emphasizing speed so developers never resent or bypass CI",
+          "trigger_word": "fast",
+          "pause_after_ms": 750,
+          "text": "Keeping offline CI fast: under ninety seconds with zero paid API keys: means builders actually LOVE running checks locally before pushing!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Ship The '/health' Walking Skeleton End-To-End On Day 2",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Walking Skeleton",
+        "bad_tag": "BIG BANG",
+        "bad_text": "Deploy Week 5",
+        "bad_meta": "IAM & CI Explode",
+        "good_tag": "SKELETON",
+        "good_text": "Deploy /health Day 2",
+        "good_meta": "Plumbing Proven",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "introducing the classic senior-engineer 'Walking Skeleton' habit",
+          "trigger_word": "staging",
+          "pause_after_ms": 750,
+          "text": "Finish Day Two with a 'Walking Skeleton'! Ship ONE tiny route: `GET /health` returning `{ status: 'ok', db: 'connected' }`: all the way through GitHub Actions into staging Cloud Run connected to staging Postgres! Proving DNS, HTTPS, IAM, migrations, and CI on Day Two kills ninety percent of last-minute deployment drama!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "celebrating Phase 1 completion with rock-solid foundations ready for Phase 2",
+          "trigger_word": "ready",
+          "pause_after_ms": 400,
+          "text": "Our Walking Skeleton is green in staging and all six CI gates guard `main` cleanly! Phase One is 100 percent complete, and we are ready to pour Meridian's real Postgres database foundation in Phase Two!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Phase 1 Complete! Next Up: Phase 2: Postgres Schema, RLS, SSO & dbt",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Phase 1 Complete!",
+        "stamp": "SKELETON LIVE IN CI",
+        "sub": "6 PR Gates · Master AGENTS.md · Onward To Phase 2!",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp celebratory Phase 1 wrap bridging straight to Chapter 07 (Postgres Schema)",
+          "trigger_word": "phase",
+          "pause_after_ms": 1100,
+          "text": "Phase One of our Meridian Global Capstone is complete! <short pause> Discovery locked, Monolith sized, 1-page PRD and Threat Model signed, 5-Layer Diagram committed, and our Walking Skeleton live behind six automated CI gates! Next up in Chapter Seven: kicking off Phase Two: designing Meridian's normalized Postgres Ledger Schema, Foreign Keys, and Soft Deletes!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab Meridian Global's starter `AGENTS. md` and 6-Gate GitHub Actions YAML inside the Chapter Six study guide! See you in Phase Two!"
+        }
+      ]
+    }
+  ]
+}

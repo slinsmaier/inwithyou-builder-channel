@@ -1,0 +1,201 @@
+{
+  "series_id": "s12",
+  "ep_num": "07",
+  "slug": "cross_modal_supply_chain_and_factory_qa",
+  "title": "Blueprint 23: Cross-Modal Supply Chain, Shipping Docs & Video QA Assistant",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 393.354,
+  "act_starts": [
+    0.35,
+    77.646,
+    142.47,
+    192.892,
+    253.514,
+    302.952,
+    340.102,
+    360.74
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Tracing One Defective Batch Across 4 Media Types",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Why OCR Chains Break on Real Physical Operations",
+      "start_sec": 77.646
+    },
+    {
+      "act_num": 3,
+      "label": "Video Ingestion Without Blowing Up Compute (1fps Keyframes + S3 Pointers)",
+      "start_sec": 142.47
+    },
+    {
+      "act_num": 4,
+      "label": "Multi-Hop Recall Queries: Adding a Provenance Knowledge Graph",
+      "start_sec": 192.892
+    },
+    {
+      "act_num": 5,
+      "label": "Clean Operator UX: Separate Citations From Prose & Jump-to-Timestamp",
+      "start_sec": 253.514
+    },
+    {
+      "act_num": 6,
+      "label": "Deterministic Recall Verification & Retention Governance",
+      "start_sec": 302.952
+    },
+    {
+      "act_num": 7,
+      "label": "Lossy OCR Chains vs. Unified Cross-Modal Graph Hub",
+      "start_sec": 340.102
+    },
+    {
+      "act_num": 8,
+      "label": "Blueprint 23 Approved: Native Cross-Modal Embeds + Provenance Graph",
+      "start_sec": 360.74
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 29.27,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "walk",
+      "start": 30.02,
+      "end": 55.508,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "customs",
+      "start": 55.908,
+      "end": 76.896,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "ocr",
+      "start": 77.646,
+      "end": 121.314,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "tamper",
+      "start": 122.414,
+      "end": 142.07,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "wait",
+      "start": 142.47,
+      "end": 151.422,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "presigned",
+      "start": 151.822,
+      "end": 192.142,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "vector",
+      "start": 192.892,
+      "end": 231.556,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "single",
+      "start": 232.306,
+      "end": 253.114,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "look",
+      "start": 253.514,
+      "end": 282.482,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "privacy",
+      "start": 282.882,
+      "end": 302.202,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "safety",
+      "start": 302.952,
+      "end": 325.704,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "test",
+      "start": 326.454,
+      "end": 339.702,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "teams",
+      "start": 340.102,
+      "end": 349.99,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "pixels",
+      "start": 350.39,
+      "end": 359.99,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "embed",
+      "start": 360.74,
+      "end": 376.652,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 377.052,
+      "end": 392.004,
+      "pause_after_ms": 750
+    }
+  ]
+}

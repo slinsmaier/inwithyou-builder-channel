@@ -1,0 +1,220 @@
+{
+  "series_id": "s14",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "ep_num": "20",
+  "slug": "preparing_for_iso_42001_and_enterprise_audits",
+  "format": "core_course",
+  "phase": "Phase 5 · Global Sovereignty, Audits & Governance Finale",
+  "title": "Preparing For ISO 42001 & Enterprise AI Audits (Zero Spreadsheet Panic)",
+  "youtube_title": "Enterprise AI Governance Ep 20: ISO 42001 AI Certification & Automated Audit Evidence Explained",
+  "mental_model": "Automated Flight Data Recorder Printing Auditor Proof Continuously Instead Of Cramming Before Exams",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · GOVERNANCE & OPS LEAD",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "Fortune 500 procurement teams now ask for ISO 42001. the new global AI Management System standard. right beside SOC2. Clara and Sam demystify what auditors actually inspect and how automated Git, CI, and Registry artifacts make audit week effortless.",
+  "tags": [
+    "iso 42001 ai management system plain english",
+    "enterprise ai compliance audit evidence",
+    "automate ai governance compliance ci",
+    "soc2 vs iso 42001 enterprise sales",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S14 · EP 20",
+    "phase_tag": "AUDIT READINESS",
+    "headline": "Ace ISO 42001 Audits",
+    "graphic_kicker": "AUTOMATE EVIDENCE · 0 CRAMMING",
+    "graphic_big": "ISO 42001",
+    "graphic_sub": "THE NEW SOC2 FOR ENTERPRISE AI"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Scrambling two weeks before an enterprise AI audit taking hundreds of manual screenshots of Slack messages and spreadsheets. only to repeat the painful fire drill every year.",
+    "production_fix": "Treat compliance evidence as automatic engineering exhaust: link your live AI System Registry, Git-versioned `AGENTS.md` / Policy docs, automated CI eval + SBOM logs, SCIM access reviews, Red-Team summaries, and incident drill logs directly into your Compliance Evidence Vault.",
+    "prompt_to_probe_ai": "Map our existing corporate AI engineering artifacts against ISO/IEC 42001 core clauses (AI Policy, AI System Inventory, Risk Impact Assessment, Data & Model Lifecycle Controls, Eval Monitoring, Incident Drills), identify any missing documentation gaps, and automate Git/CI evidence collection so audit prep takes days instead of months.",
+    "arb_infosec_question": "If an independent ISO 42001 auditor walks in next Monday and asks for proof of our last three prompt updates, eval passes, and vendor ZDR reviews, can we export that evidence cleanly in 10 minutes?",
+    "agent_rule": "Generate AI compliance evidence automatically from Git PRs, CI eval runs, SBOM scans, and your live AI System Registry so ISO 42001 and enterprise buyer audits run smoothly year-round."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Meet ISO 42001: The Fast-Rising 'SOC2 Of Enterprise AI'",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "The New AI Seal",
+        "stat": "ISO 42001",
+        "stat_label": "Global AI Management Standard",
+        "sub": "CLOSES ENTERPRISE DEALS FASTER",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp demystifying opening making ISO 42001 feel approachable and logical",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Twenty! Five years ago, SOC2 Type Two became table stakes to close Fortune 500 software deals. Today, ISO 42001. the first global AI Management System certification. is rapidly becoming the exact same gold seal for enterprise AI! And here is the great news: auditors are NOT testing frontier math; they simply verify you actually follow your own written AI rules consistently!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the automated flight data recorder mental model cleanly",
+          "trigger_word": "recorder",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: An Automated Flight Data Recorder Printing Proof Continuously Instead Of Cramming All Night Before Final Exams! <short pause> Smart teams turn normal Git commits and CI runs into effortless audit evidence!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 5 Core Artifacts Every AI Auditor Actually Inspects",
+      "visual": {
+        "layout": "ladder",
+        "headline": "5 Audit Folders",
+        "rungs": [
+          "1. Policy + Registry",
+          "2. Impact Docs",
+          "3. ZDR + Lineage",
+          "4-5. Evals + Drills"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "showing builders they already built every single ISO 42001 pillar across S14",
+          "trigger_word": "inspects",
+          "pause_after_ms": 1100,
+          "text": "Look at the five exact folders every ISO 42001 or Fortune 100 enterprise auditor inspects! <short pause> Folder One: your signed one-page AI Policy plus live AI System Registry! Folder Two: AI Impact Assessments for every customer or High-Risk app! Folder Three: signed vendor ZDR contracts, subprocessor list, and data lineage! Folder Four: automated CI eval pass logs proving you test prompts BEFORE shipping! Folder Five: quarterly Red-Team summaries, Guild training logs, and incident tabletop drills!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "delivering the huge realization that Series 14 already built all 5 folders",
+          "trigger_word": "folders",
+          "pause_after_ms": 400,
+          "text": "Pause and smile! Literally EVERY single one of those five folders is something we ALREADY designed across Episodes One through Nineteen! Zero busywork invented purely for auditors!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Automate Evidence As Engineering Exhaust (Zero Manual Screenshots!)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Auto vs Manual Audits",
+        "bad_tag": "FIRE DRILL",
+        "bad_text": "300 Screenshots",
+        "bad_meta": "6 Weeks Lost",
+        "good_tag": "AUTO",
+        "good_text": "Git + CI + Registry",
+        "good_meta": "10-Min Export",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "eliminating painful manual audit fire drills completely",
+          "trigger_word": "exhaust",
+          "pause_after_ms": 400,
+          "text": "Never assign an Ops manager to spend six weeks chasing engineers for manual screenshots! Collect compliance proof automatically as normal engineering exhaust! GitHub PR approvals prove human code review! GitHub Actions logs prove 5-Tier evals and SBOM license checks passed! Okta SCIM exports prove quarterly access cleanup! Your compliance platform pulls all four via API automatically!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "emphasizing immutable timestamps as an auditor's best friend",
+          "trigger_word": "timestamped",
+          "pause_after_ms": 750,
+          "text": "Auditors trust cryptographically timestamped Git commit histories and automated CI artifacts ten times more than manually pasted Word documents! Linking your Compliance platform straight to GitHub and Okta removes ninety percent of painful annual audit labor while catching configuration drift within days!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "When Should You Actually Pay For Formal ISO 42001 Certification?",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Time Your Seal Smartly",
+        "left_tag": "UNDER 100 STAFF",
+        "left_text": "Adopt Habits + Trust Pack",
+        "wall_text": "TIMING",
+        "right_tag": "ENTERPRISE SALES",
+        "right_text": "Certify When RFPs Demand",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "giving pragmatic CFO timing advice on paying audit firms",
+          "trigger_word": "timing",
+          "pause_after_ms": 750,
+          "text": "Be smart about timing formal certification fees! External ISO 42001 audits cost roughly twenty-five to sixty thousand dollars a year! If you are a fifty-person internal team, adopt the lightweight five-folder habits right now for free! Pay for the formal external certificate the moment enterprise RFPs start asking for it. because your clean habits will already pass on the first try!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting the massive sales acceleration payoff once certified",
+          "trigger_word": "ninety",
+          "pause_after_ms": 400,
+          "text": "Selling AI features to banks, hospitals, or European enterprises? Handing Procurement SOC2 Type Two plus ISO 42001 routinely cuts security review cycles from ninety days down to ten!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The 15-Minute Quarterly Self-Audit That Keeps You Permanently Ready",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Quarterly Self-Check",
+        "slip_title": "CHECK.md",
+        "lines": [
+          "[x] Registry live",
+          "[x] ZDR toggles on",
+          "[x] Last PRs passed CI",
+          "[x] 1 kill drill logged"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "giving teams one effortless quarterly habit before external auditors ever arrive",
+          "trigger_word": "quarter",
+          "pause_after_ms": 400,
+          "text": "Run one crisp fifteen-minute Self-Audit at the end of every quarter inside your Steering Committee! Check four boxes: does the AI System Registry match every live app? Are ZDR toggles verified? Did recent prompt edits pass CI evals? Was one kill-switch drill logged? Four green checks equal permanent audit readiness!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming calm confidence across Engineering, Security, and Sales",
+          "trigger_word": "confident",
+          "pause_after_ms": 750,
+          "text": "Instead of dreading audit season, your whole company walks into enterprise diligence calm, organized, and completely confident! Share that clean quarterly audit scorecard with your Board Risk Committee too, turning AI governance into visible executive confidence! Automated evidence turns painful audits into calm routine checks!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Automate Proof From Git & CI, Certify When Revenue Pulls",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 20 Rule",
+        "stamp": "AUTOMATE AUDIT PROOF",
+        "sub": "5 Evidence Folders · Git & CI Exhaust · 15m Quarterly Check",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 21 (Hiring & Career Paths)",
+          "trigger_word": "cramming",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Twenty! <short pause> Ditch manual screenshot cramming by collecting ISO 42001 proof straight from Git PRs, CI evals, and your live AI System Registry! Next up in Episode Twenty-One: hiring, interviewing, and building real career paths for hybrid Corporate AI Builders!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 5-Folder ISO 42001 Evidence Map and 15-Minute Quarterly Self-Audit inside the Episode Twenty study guide!"
+        }
+      ]
+    }
+  ]
+}

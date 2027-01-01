@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "05",
+  "slug": "five_layer_architecture_blueprint",
+  "title": "Capstone Ch 05: Meridian Global's Complete 5-Layer Architecture Blueprint",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 264.198,
+  "act_starts": [
+    0.35,
+    35.604,
+    86.722,
+    136.066,
+    195.32,
+    226.614
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Bringing Series 01's 5-Room Central Bank To Life On Meridian Global",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Layers 1 & 2: The Browser Lobby & The Typed API Teller Window",
+      "start_sec": 35.604
+    },
+    {
+      "act_num": 3,
+      "label": "Layers 3 & 4: Stateless Back Office & Durable Postgres + S3 Vault",
+      "start_sec": 86.722
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 5: The Async Mailroom & Supervised AI Analyst Wing",
+      "start_sec": 136.066
+    },
+    {
+      "act_num": 5,
+      "label": "Why This Single Diagram Cuts ARB Review Time By 80%",
+      "start_sec": 195.32
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 05 Locked: All 5 Layers Drawn, Traced & Hard-Walled",
+      "start_sec": 226.614
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 21.47,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "diagram",
+      "start": 22.22,
+      "end": 35.204,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "lobby",
+      "start": 35.604,
+      "end": 74.172,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "allowlisted",
+      "start": 74.922,
+      "end": 86.322,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "stateless",
+      "start": 86.722,
+      "end": 108.274,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "vault",
+      "start": 108.674,
+      "end": 134.966,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "proposers",
+      "start": 136.066,
+      "end": 169.474,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "trace",
+      "start": 170.224,
+      "end": 194.92,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "diagram",
+      "start": 195.32,
+      "end": 213.488,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "living",
+      "start": 213.888,
+      "end": 225.864,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "layers",
+      "start": 226.614,
+      "end": 251.226,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 252.326,
+      "end": 263.198,
+      "pause_after_ms": 400
+    }
+  ]
+}

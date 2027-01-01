@@ -1,0 +1,222 @@
+{
+  "series_id": "s14",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "ep_num": "09",
+  "slug": "token_unit_economics_and_margin_defense",
+  "format": "core_course",
+  "phase": "Phase 3 · AI Economics, TCO & Vendor Strategy",
+  "title": "Token Unit Economics, Caching & Defending SaaS Gross Margins",
+  "youtube_title": "Enterprise AI Governance Ep 09: AI Token Unit Economics, Prompt Caching & SaaS Margin Defense",
+  "mental_model": "Restaurant Menu Pricing Controlling Ingredient Cost Per Plate So Busy Nights Make Profit",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · GOVERNANCE & OPS LEAD",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "A SaaS company launches an 'unlimited AI assistant' inside its $29/month plan, power users run 400 agent loops a week, and gross margin plunges from 82% to 41% overnight. Clara and Sam break down cost-per-task telemetry, prompt caching, model routing, and usage packaging.",
+  "tags": [
+    "ai token unit economics saas gross margin",
+    "prompt caching llm cost reduction",
+    "pricing ai features usage caps",
+    "finops llm cost per task",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S14 · EP 09",
+    "phase_tag": "UNIT ECONOMICS",
+    "headline": "Defend AI Margins",
+    "graphic_kicker": "CACHE · ROUTE · METER",
+    "graphic_big": "80% MARGIN",
+    "graphic_sub": "NEVER LOSE CASH ON POWER USERS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Offering 'unlimited' frontier-model AI features inside flat-rate $29 subscriptions with zero cost-per-task tracking, no prompt caching, and no model tiering. turning your best power users into negative-margin accounts.",
+    "production_fix": "Instrument exact `cost_per_completed_task` per tenant/feature, apply the 4 Margin Levers (Prompt Caching for 70-90% input discounts, Model Tiering routing 80% of traffic to Flash models, bounded context/tool loops, and clear usage credits or fair-use tiers on heavy agent workflows).",
+    "prompt_to_probe_ai": "Build a Token Unit Economics dashboard and margin defense plan for our AI feature: log exact input/cached/output tokens and USD cents per `tenant_id` and `workflow_type`, model p50 and p99 user monthly cost against subscription ARPU, enable prompt caching on shared system/doc prefixes, and design fair-use caps protecting 75%+ gross margin.",
+    "arb_infosec_question": "What does our top 1 percent heaviest power user cost us in raw LLM tokens per month compared to what they pay us. and what automated circuit breaker stops one runaway workflow from wiping out account margin?",
+    "agent_rule": "Instrument exact USD cost per task and per tenant before shipping AI features, apply prompt caching plus Flash-first model routing, and never promise unbounded heavy agent loops inside flat low-tier pricing."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The '$29 Unlimited AI' Launch That Cut Gross Margin In Half",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "The Margin Cliff",
+        "stat": "82% -> 41% Margin",
+        "stat_label": "Top 5% Users Burn 60% Of Tokens",
+        "sub": "UNLIMITED AGENT LOOPS BLEED CASH",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp eye-opening opening grounded in real SaaS finance math",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Nine! Classic software enjoyed eighty-five percent gross margins because serving one extra user cost fractions of a cent! AI flips that math completely! Every single agent prompt, tool retry, and huge context window burns real variable dollars! Ship 'unlimited AI' inside a twenty-nine-dollar subscription, and your top five percent of power users quietly cost you ninety dollars a month each!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the restaurant food-cost mental model cleanly",
+          "trigger_word": "plate",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Restaurant Food-Cost Accounting Controlling Ingredient Spend Per Plate! <short pause> Nobody runs an all-you-can-eat lobster buffet for nineteen dollars and expects busy Friday nights to turn a profit!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Measure One North-Star Metric: Cost Per Completed Task (p50 & p99)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Task Unit Telemetry",
+        "slip_title": "ECON.json",
+        "lines": [
+          "task: redline",
+          "p50: $0.08 | p99: $1.40",
+          "cache_hit: 78%",
+          "cap: $40 / seat"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining why p99 tail cost matters way more than average cost",
+          "trigger_word": "tail",
+          "pause_after_ms": 750,
+          "text": "Never look ONLY at average cost per prompt! Log exact USD cents per completed business task. tagging `tenant_id`, `feature_name`, input tokens, cached tokens, and output tokens! Watch p99 tail cost closely! Your median user might cost eight cents per contract review while one customer uploading a four-hundred-page scan burns fourteen dollars!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting the brutal 3x-to-5x output-token price multiplier",
+          "trigger_word": "output",
+          "pause_after_ms": 400,
+          "text": "Remember one quick pricing quirk across almost every LLM vendor: OUTPUT tokens cost three to five times more than INPUT tokens! Concise structured JSON outputs beat verbose ten-paragraph essays on BOTH speed and margin!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 4 Engineering Levers That Slash Token Costs 80% Overnight",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 Margin Levers",
+        "rungs": [
+          "Prompt Caching (-75%)",
+          "Flash Routing (-80%)",
+          "Trim RAG Chunks",
+          "Hard Loop Caps"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "walking through the 4 proven engineering cost cutters cleanly",
+          "trigger_word": "caching",
+          "pause_after_ms": 1100,
+          "text": "Before raising prices, pull four engineering margin levers! <short pause> Lever One is Prompt Caching! Keep stable system rules, tool schemas, and policy docs at the TOP of every prompt. Providers discount repeated input tokens seventy-five to ninety percent! Lever Two is Model Tiering: route eighty percent of classification, extraction, and summaries to fast cheap Flash models, reserving expensive Frontier reasoning strictly for hard edge cases!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding context trimming and loop ceilings cleanly",
+          "trigger_word": "trim",
+          "pause_after_ms": 400,
+          "text": "Lever Three: trim bloated RAG retrieval from twenty messy chunks down to the top five reranked passages! Lever Four: cap agent tool loops at six steps and truncate giant API responses so one weird error never loops fifty times!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Pricing & Packaging AI So Customers Love It And Finance Wins",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Smart AI Packaging",
+        "bad_tag": "BROKEN",
+        "bad_text": "Flat Unlimited Agents",
+        "bad_meta": "Power Users Bleed Margin",
+        "good_tag": "SUSTAINABLE",
+        "good_text": "Included Credits + Packs",
+        "good_meta": "Predictable & Profitable",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the clean hybrid pricing model winning across B2B SaaS",
+          "trigger_word": "credits",
+          "pause_after_ms": 750,
+          "text": "How should you package customer-facing AI without scaring buyers with raw token jargon? Never bill executives per 'million input tokens'. nobody knows what a token is! Include generous monthly AI Action Credits inside each seat tier (like '200 contract reviews included') and sell clean top-up packs or outcome tiers for heavy automation teams!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming internal apps need department quotas too",
+          "trigger_word": "showback",
+          "pause_after_ms": 400,
+          "text": "For internal company apps, apply the exact same discipline: assign soft monthly token budgets per department cost center with friendly eighty-percent Slack warnings and monthly FinOps showback! Publishing transparent credit meters inside the product UI prevents bill shock and builds strong customer trust!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Checking Margin Health Every Month Alongside Cloud Hosting",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Monthly Margin Check",
+        "nodes": [
+          "Per-Tenant Token Ledger",
+          "Compare vs Seat ARPU",
+          "Spot Negative-Margin Top 5",
+          "Cache / Route / Upgrade"
+        ],
+        "highlight_index": 2,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "giving Product and Finance one quick monthly review habit",
+          "trigger_word": "margin",
+          "pause_after_ms": 400,
+          "text": "Review a tiny monthly AI Margin Report listing your top ten highest-token tenants beside their subscription revenue! Whenever an account drops below sixty-five percent gross margin, inspect whether a prompt bug is looping. OR celebrate and pitch them an Enterprise Automation add-on!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting that falling model prices widen margins over time when architecture stays clean",
+          "trigger_word": "tailwind",
+          "pause_after_ms": 750,
+          "text": "The best part: when your app already tracks cost per task and routes cleanly, every new faster, cheaper model release becomes an instant gross-margin tailwind! Pair that monthly review with automated Slack alerts whenever any single customer crosses fifty percent of their monthly credit allowance so nobody gets a surprise bill!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Meter Cost Per Task, Cache Prefixes, Route Flash-First",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 09 Rule",
+        "stamp": "PRICE EVERY TASK",
+        "sub": "Prompt Cache · Flash Routing · Fair-Use Credits",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 10 (Multi-Vendor Routing)",
+          "trigger_word": "profitable",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Nine! <short pause> Measure p50 and p99 cost per completed task, stack prompt caching with Flash-first routing, and package heavy workflows in clear Action Credits so growth stays wildly profitable! Next up in Episode Ten: Multi-Vendor Model Routing and avoiding foundation-model lock-in!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our AI Unit Economics Spreadsheet formula and Prompt Caching checklist inside the Episode Nine study guide!"
+        }
+      ]
+    }
+  ]
+}

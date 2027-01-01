@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "06",
+  "slug": "copyright_ip_and_open_source_licenses",
+  "title": "Copyright, IP Ownership & Open-Source License Traps In AI Code",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 261.282,
+  "act_starts": [
+    0.35,
+    43.848,
+    96.096,
+    139.774,
+    192.524,
+    225.306
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The M&A Code Scan That Nearly Froze A $50M Acquisition",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Permissive vs. Copyleft Open-Source Licenses In 30 Seconds",
+      "start_sec": 43.848
+    },
+    {
+      "act_num": 3,
+      "label": "Who Owns AI-Generated Code, Logos & Marketing Copy?",
+      "start_sec": 96.096
+    },
+    {
+      "act_num": 4,
+      "label": "Automate Title Checks In CI: License Allowlist + SBOM + Duplication Filter",
+      "start_sec": 139.774
+    },
+    {
+      "act_num": 5,
+      "label": "Preventing Trade-Secret Leakage Inside Marketing & Sales AI Assets",
+      "start_sec": 192.524
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Allowlist Permissive Licenses, Filter Verbatim Code, Credit Creators",
+      "start_sec": 225.306
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 27.23,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "title",
+      "start": 27.98,
+      "end": 43.448,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "permissive",
+      "start": 43.848,
+      "end": 83.556,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "commercial",
+      "start": 84.656,
+      "end": 95.696,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "copyright",
+      "start": 96.096,
+      "end": 115.416,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "trademarks",
+      "start": 115.816,
+      "end": 139.024,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "sbom",
+      "start": 139.774,
+      "end": 173.974,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "honoring",
+      "start": 174.724,
+      "end": 192.124,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "trademarks",
+      "start": 192.524,
+      "end": 211.508,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "clean",
+      "start": 211.908,
+      "end": 224.556,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "liens",
+      "start": 225.306,
+      "end": 252.126,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 253.226,
+      "end": 260.282,
+      "pause_after_ms": 400
+    }
+  ]
+}

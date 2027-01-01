@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "14",
+  "slug": "permissioned_hybrid_rag_and_citations",
+  "title": "Capstone Ch 14: Permissioned Hybrid RAG, Verbatim Page Citations & Clean Refusals",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 266.934,
+  "act_starts": [
+    0.35,
+    44.7,
+    84.994,
+    136.282,
+    184.328,
+    228.03
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Basic Vector Search Breaks Legal & Procurement Questions",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Step 1: Hybrid Search Inside Postgres FORCE RLS (Zero Permission Drift!)",
+      "start_sec": 44.7
+    },
+    {
+      "act_num": 3,
+      "label": "Step 2: Typed Verbatim Citation Enforcement (Crediting awesome-llm-apps!)",
+      "start_sec": 84.994
+    },
+    {
+      "act_num": 4,
+      "label": "Step 3: Fail-Closed Deterministic Refusals When Evidence Is Weak",
+      "start_sec": 136.282
+    },
+    {
+      "act_num": 5,
+      "label": "3 Mandatory RAG Regressions Wired Straight Into CI Gate Six",
+      "start_sec": 184.328
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 14 Locked: RLS Hybrid RAG, Verbatim Quotes & Honest Refusals",
+      "start_sec": 228.03
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 27.854,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "librarian",
+      "start": 28.604,
+      "end": 44.3,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "hybrid",
+      "start": 44.7,
+      "end": 67.092,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "prefilter",
+      "start": 67.492,
+      "end": 84.244,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "verbatim",
+      "start": 84.994,
+      "end": 112.678,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "substring",
+      "start": 113.778,
+      "end": 135.882,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "refusal",
+      "start": 136.282,
+      "end": 159.826,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "chips",
+      "start": 160.226,
+      "end": 183.578,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "locked",
+      "start": 184.328,
+      "end": 205.88,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "seconds",
+      "start": 206.63,
+      "end": 227.63,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "quotes",
+      "start": 228.03,
+      "end": 254.466,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 255.566,
+      "end": 265.934,
+      "pause_after_ms": 400
+    }
+  ]
+}

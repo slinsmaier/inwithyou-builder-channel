@@ -1,0 +1,201 @@
+{
+  "series_id": "s12",
+  "ep_num": "02",
+  "slug": "autonomous_month_end_finance_verifier",
+  "title": "Blueprint 18: Month-End Finance Close & Earnings Claim Verifier",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 388.11,
+  "act_starts": [
+    0.35,
+    74.622,
+    129.918,
+    174.82,
+    239.294,
+    279.708,
+    331.066,
+    353.984
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Turning 4 Nights of Variance Memos Into 40 Minutes",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Core Discovery: Perfect Retrieval Still Fails Without Post-Verification",
+      "start_sec": 74.622
+    },
+    {
+      "act_num": 3,
+      "label": "Layer 1 & 2: Certified Ledger Snapshot + Quote-Anchored Context",
+      "start_sec": 129.918
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 3: The Post-Generation Deterministic Financial Claim Verifier",
+      "start_sec": 174.82
+    },
+    {
+      "act_num": 5,
+      "label": "Invariant 12 in Action: Hide Unresolved Chrome Instead of Fabricating",
+      "start_sec": 239.294
+    },
+    {
+      "act_num": 6,
+      "label": "Vault Schema, SOX Audit Trail & Zero-Data-Retention Security",
+      "start_sec": 279.708
+    },
+    {
+      "act_num": 7,
+      "label": "Raw Spreadsheet Chat vs. Verified CPA Close Workbench",
+      "start_sec": 331.066
+    },
+    {
+      "act_num": 8,
+      "label": "Blueprint 18 Approved: Compute in SQL, Verify Every Digit in Python",
+      "start_sec": 353.984
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.87,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "cfo",
+      "start": 24.62,
+      "end": 51.644,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "forensic",
+      "start": 52.044,
+      "end": 73.872,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "insight",
+      "start": 74.622,
+      "end": 106.77,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "compute",
+      "start": 107.87,
+      "end": 129.518,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "step",
+      "start": 129.918,
+      "end": 160.806,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "noise",
+      "start": 161.206,
+      "end": 174.07,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "watch",
+      "start": 174.82,
+      "end": 224.512,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "second",
+      "start": 225.262,
+      "end": 238.894,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "emea",
+      "start": 239.294,
+      "end": 253.19,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "unresolved",
+      "start": 253.59,
+      "end": 278.958,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "material",
+      "start": 279.708,
+      "end": 312.9,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "golden",
+      "start": 313.65,
+      "end": 330.666,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "cuts",
+      "start": 331.066,
+      "end": 342.946,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "never",
+      "start": 343.346,
+      "end": 353.234,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "compute",
+      "start": 353.984,
+      "end": 367.64,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 368.04,
+      "end": 386.76,
+      "pause_after_ms": 750
+    }
+  ]
+}

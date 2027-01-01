@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "04",
+  "slug": "negotiating_ai_vendor_contracts_and_zdr",
+  "title": "Negotiating AI Vendor Contracts (ZDR, Training Opt-Outs & IP Indemnity)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 253.818,
+  "act_starts": [
+    0.35,
+    46.752,
+    102.072,
+    140.374,
+    179.708,
+    220.698
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Sales Call Promise vs. Section 11.4 Of The Click-Through Terms",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Clauses 1 & 2: Hard No-Training + Contractual Zero Data Retention (ZDR)",
+      "start_sec": 46.752
+    },
+    {
+      "act_num": 3,
+      "label": "Clause 3: Subprocessor Flow-Down (Who Actually Sees Your Prompts?)",
+      "start_sec": 102.072
+    },
+    {
+      "act_num": 4,
+      "label": "Clauses 4 & 5: Output Ownership, IP Indemnity & Verified Exit Deletion",
+      "start_sec": 140.374
+    },
+    {
+      "act_num": 5,
+      "label": "Your 3-Step Procurement Fast-Track Without Waiting 4 Months",
+      "start_sec": 179.708
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Lock All 5 Clauses In Writing Before Real Data Enters",
+      "start_sec": 220.698
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 29.558,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "lease",
+      "start": 30.308,
+      "end": 46.352,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "retention",
+      "start": 46.752,
+      "end": 85.068,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "vpc",
+      "start": 86.168,
+      "end": 101.672,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "wrapper",
+      "start": 102.072,
+      "end": 125.04,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "tracing",
+      "start": 125.44,
+      "end": 139.624,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "indemnity",
+      "start": 140.374,
+      "end": 168.262,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "overage",
+      "start": 169.012,
+      "end": 179.308,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "synthetic",
+      "start": 179.708,
+      "end": 200.132,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "unlock",
+      "start": 200.532,
+      "end": 219.948,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "promises",
+      "start": 220.698,
+      "end": 246.126,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 247.226,
+      "end": 252.818,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "11",
+  "slug": "ai_center_of_excellence_vs_federated_builders",
+  "title": "AI Center Of Excellence vs. Federated Builders (Hub-And-Spoke Playbook)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 236.874,
+  "act_starts": [
+    0.35,
+    43.656,
+    84.24,
+    127.39,
+    171.788,
+    207.858
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Both Pure Central CoEs And Wild-West Decentralization Fail",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "What The Lean Central Hub Owns (Paved Roads, NOT Department Apps)",
+      "start_sec": 43.656
+    },
+    {
+      "act_num": 3,
+      "label": "What Federated Domain Builders Own (Real Pain & Business Outcomes)",
+      "start_sec": 84.24
+    },
+    {
+      "act_num": 4,
+      "label": "The Graduation Contract: When A Spoke Prototype Hands Off To Core Eng",
+      "start_sec": 127.39
+    },
+    {
+      "act_num": 5,
+      "label": "How To Launch Hub-And-Spoke In 30 Days Without New Headcount",
+      "start_sec": 171.788
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Tiny Central Hub Owns Rails; Embedded Spokes Ship Value",
+      "start_sec": 207.858
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 29.918,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "tracks",
+      "start": 30.668,
+      "end": 43.256,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "paved",
+      "start": 43.656,
+      "end": 72.516,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "template",
+      "start": 73.616,
+      "end": 83.84,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "champions",
+      "start": 84.24,
+      "end": 103.608,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "demo",
+      "start": 104.008,
+      "end": 126.64,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "graduation",
+      "start": 127.39,
+      "end": 151.222,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "inherit",
+      "start": 151.972,
+      "end": 171.388,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "hires",
+      "start": 171.788,
+      "end": 187.772,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "grade",
+      "start": 188.172,
+      "end": 207.108,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "rails",
+      "start": 207.858,
+      "end": 228.894,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 229.994,
+      "end": 235.874,
+      "pause_after_ms": 400
+    }
+  ]
+}

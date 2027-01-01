@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "10",
+  "slug": "async_pdf_pipeline_s3_and_dlq",
+  "title": "Capstone Ch 10: Async PDF Intake, Encrypted S3 Vault, 202 Receipts & Dead-Letter Queues",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 251.358,
+  "act_starts": [
+    0.35,
+    41.124,
+    86.028,
+    144.73,
+    181.016,
+    215.43
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Inline PDF Parsing Kills Your Web App On Quarter-End Friday",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Step 1: Direct-To-S3 Presigned Uploads (Keep 50MB Files Out Of App RAM!)",
+      "start_sec": 41.124
+    },
+    {
+      "act_num": 3,
+      "label": "Step 2: Idempotent Workers With Virus Scan, OCR & Exponential Backoff",
+      "start_sec": 86.028
+    },
+    {
+      "act_num": 4,
+      "label": "Step 3: The Dead-Letter Queue (DLQ) & Clean Human Fallback UX",
+      "start_sec": 144.73
+    },
+    {
+      "act_num": 5,
+      "label": "Live Status Polling & Crash Recovery (Kill Any Worker Mid-Job!)",
+      "start_sec": 181.016
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 10 Locked: 180ms Uploads, Encrypted S3, Backoff & Clean DLQ",
+      "start_sec": 215.43
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.198,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "ticket",
+      "start": 26.948,
+      "end": 40.724,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "presigned",
+      "start": 41.124,
+      "end": 59.748,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "accepted",
+      "start": 60.148,
+      "end": 84.928,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "worker",
+      "start": 86.028,
+      "end": 113.94,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "backoff",
+      "start": 114.69,
+      "end": 144.33,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "corrupt",
+      "start": 144.73,
+      "end": 157.834,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "quarantine",
+      "start": 158.234,
+      "end": 180.266,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "unplug",
+      "start": 181.016,
+      "end": 200.336,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "progress",
+      "start": 201.086,
+      "end": 215.03,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "mailroom",
+      "start": 215.43,
+      "end": 240.426,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 241.526,
+      "end": 250.358,
+      "pause_after_ms": 400
+    }
+  ]
+}

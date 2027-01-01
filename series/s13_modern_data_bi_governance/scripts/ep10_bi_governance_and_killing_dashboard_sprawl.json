@@ -1,0 +1,222 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "10",
+  "slug": "bi_governance_and_killing_dashboard_sprawl",
+  "format": "core_course",
+  "phase": "Phase 4 · BI Governance, Security & Observability",
+  "title": "Killing Dashboard Sprawl: Certify, Deprecate & Archive 400 Zombie Charts",
+  "youtube_title": "Modern Data Platforms Ep 10: BI Governance & Killing Dashboard Sprawl (Certify vs Sandbox)",
+  "mental_model": "Well-Curated Public Library With Certified Reference Shelves And Auto-Archived Study Notes",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "Search 'Revenue' in your company's BI tool and 47 dashboards pop up. `Revenue_v2`, `Revenue_FINAL_Dave`, `Q3_Board_Copy`. and 44 of them are broken or stale. Clara and Sam lay out a 3-tier BI governance system that prunes zombie charts automatically without slowing self-serve exploration.",
+  "tags": [
+    "bi governance killing dashboard sprawl",
+    "certified vs sandbox dashboards",
+    "looker tableau power bi cleanup",
+    "self serve analytics governance",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 10",
+    "phase_tag": "BI GOVERNANCE",
+    "headline": "Kill Zombie Dashboards",
+    "graphic_kicker": "CERTIFIED · SANDBOX · 90D ARCHIVE",
+    "graphic_big": "3 SHELVES",
+    "graphic_sub": "PRUNE 400 CHARTS TO 20 GEMS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Giving every employee publish rights into one flat company BI folder with zero certification badges, zero owners, and zero expiration. causing 47 conflicting 'Revenue' charts and massive warehouse compute waste from scheduled zombie refreshes.",
+    "production_fix": "Separate BI into 3 explicit tiers (Certified Executive with owner + SLA + Git review, Team Operational, and Personal Sandbox auto-archived after 90 days of zero views), turn off scheduled refreshes on unread dashboards, and require every Certified chart to display owner, definition link, and last-verified timestamp.",
+    "prompt_to_probe_ai": "Build a BI Governance cleanup plan for our Looker/Tableau/Metabase workspace: query BI usage logs to identify every dashboard with zero human views in 90 days, calculate wasted warehouse query spend from zombie schedules, split surviving assets into Certified vs. Team vs. Sandbox folders, and enforce an automated 90-day sunset notice.",
+    "arb_infosec_question": "When an executive searches 'Gross Margin' in our BI portal, can they accidentally open an abandoned intern draft from 2024 and paste broken numbers into a board deck?",
+    "agent_rule": "Structure BI workspaces into Certified, Team, and Sandbox tiers, disable scheduled refreshes on zero-view charts, and auto-archive unviewed personal dashboards after 90 days."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 47-Revenue-Dashboard Search Result",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "47 Revenue Charts",
+        "stat": "80% Never Opened",
+        "stat_label": "Zombie BI Burns Cash & Trust",
+        "sub": "PRUNE TO RESTORE SIGNAL",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp relatable opening every corporate worker laughs at",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Ten! Try this painful test on Monday morning: type 'Revenue' into your company's BI search bar. Forty-seven dashboards pop up! `Revenue_Final`, `Revenue_Q2_Copy`, `Dave_Test_ARR_NEW`! Eighty percent have had zero human views in ninety days, yet half still run expensive hourly warehouse queries burning thousands of dollars a month!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "introducing the curated library mental model cleanly",
+          "trigger_word": "library",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Well-Curated Public Library With Locked Certified Reference Shelves And Auto-Cleared Study Tables! <short pause> You want everyone exploring freely at study tables, without letting random sticky notes get mixed onto the official reference shelf!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 3-Shelf BI System: Certified, Team Ops & Auto-Expiring Sandbox",
+      "visual": {
+        "layout": "ladder",
+        "headline": "3-Shelf BI Architecture",
+        "rungs": [
+          "1. Certified Exec (20)",
+          "2. Team Ops (Owner)",
+          "3. Sandbox (90d Sunset)",
+          "Search Certified First"
+        ],
+        "highlight_index": 0,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "laying out the crisp 3-shelf governance rule",
+          "trigger_word": "shelves",
+          "pause_after_ms": 750,
+          "text": "Divide every BI workspace into exactly three shelves! Shelf One is Certified Executive. strictly fifteen to twenty-five official company dashboards backed by tested Gold marts, a named human owner, and a green Verified badge! Shelf Two is Team Operational for department workflows! Shelf Three is Personal Sandbox. open to everyone, clearly badged 'Draft Only,' and automatically archived after ninety days of zero views!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting the search ranking trick that saves executives immediately",
+          "trigger_word": "search",
+          "pause_after_ms": 400,
+          "text": "And configure BI search defaults to hide Personal Sandbox drafts unless a user checks 'Include Drafts'! Now typing 'Revenue' surfaces ONE green-badged Certified Revenue Hub right at the top!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 4-Field Certified Dashboard Passport",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Certified Chart Header",
+        "slip_title": "CERTIFIED_BADGE.meta",
+        "lines": [
+          "owner: @sara_fpna",
+          "source: semantic.mart_arr",
+          "fresh_as_of: 07:05 UTC",
+          "last_audited: 2026-12-15"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "spelling out the four tiny fields every certified chart must show",
+          "trigger_word": "passport",
+          "pause_after_ms": 400,
+          "text": "Every Certified dashboard earns its badge with a tiny four-line header passport: named human owner, link to the official metric definition, live data-freshness timestamp, and quarterly audit date! If an owner leaves the company and nobody adopts the chart within thirty days, the badge turns amber automatically!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing why clear ownership beats anonymous 'Data Team' labels",
+          "trigger_word": "anonymous",
+          "pause_after_ms": 750,
+          "text": "Never list 'Data Team' as an anonymous owner! Real accountability happens when one named business partner and one analytics owner co-sign each board chart! Review those twenty Certified boards together once a quarter so executive priorities stay sharp and dead KPIs retire gracefully!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Turning Off Zombie Scheduled Refreshes (Instant 40% Warehouse Savings)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Stop Zombie Queries",
+        "bad_tag": "WASTE",
+        "bad_text": "400 Hourly Charts",
+        "bad_meta": "0 Human Views",
+        "good_tag": "FINOPS",
+        "good_text": "Pause At 30d Idle",
+        "good_meta": "40% Bill Drop",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharing the fastest FinOps win in BI governance",
+          "trigger_word": "zombie",
+          "pause_after_ms": 1100,
+          "text": "Want an instant forty-percent warehouse cost reduction this Friday? <short pause> Pull BI usage logs and find every scheduled hourly dashboard refresh or automated Slack PDF digest with zero clicks in the last thirty days! Pause those zombie schedules automatically and send the creator a polite note: 'Click Keep if you still use this, otherwise it archives cleanly next week!'"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting the calm non-destructive archive trick",
+          "trigger_word": "archive",
+          "pause_after_ms": 400,
+          "text": "Move unused charts into a hidden `Archive` folder instead of hard-deleting on day one! If one VP actually needed that quarterly chart on day ninety-five, you restore it in ten seconds. zero panic, zero angry emails! Track total monthly compute saved from paused schedules and share that win with Finance!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Design For Decisions, Not Vanity Cockpit Walls",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "5-Second Chart Rule",
+        "nodes": [
+          "1 Decision Per View",
+          "<= 6 KPIs Above Fold",
+          "Show Target vs Actual",
+          "Link Drill-Down Table"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "adding crisp design discipline so Certified dashboards actually get read",
+          "trigger_word": "cockpit",
+          "pause_after_ms": 400,
+          "text": "One final BI craft rule: reject forty-chart airplane-cockpit walls! Every Certified dashboard should answer ONE clear weekly decision with at most six numbers above the fold! Show Actual versus Target clearly, and link down to row-level tables when metrics turn red!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "tying tidy BI back to AI copilot accuracy",
+          "trigger_word": "signal",
+          "pause_after_ms": 750,
+          "text": "Pruning four hundred noisy charts down to twenty sharp certified views boosts both human executive clarity and AI assistant retrieval signal overnight! Schedule one thirty-minute quarterly BI spring cleaning with department leads to retire stale campaign boards and promote new high-value analyses! Lean workspaces stay fast, cheap, and easy to search!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: 3 Shelves, Named Owners, Auto-Archive At 90 Days",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 10 Rule",
+        "stamp": "CERTIFY OR ARCHIVE",
+        "sub": "3 BI Shelves · Pause Zombies · 90d Sunset",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 11 (Warehouse RBAC & PII Masking)",
+          "trigger_word": "shelf",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Ten! <short pause> Protect your Certified Reference Shelf fiercely, let teams explore freely in an auto-expiring Sandbox, and pause zombie refresh schedules at thirty days! Next up in Episode Eleven: Warehouse RBAC, Dynamic PII Masking, and Column-Level Security for HR and Finance data!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 90-Day Zombie Cleanup Script prompt and Certified Passport checklist inside the Episode Ten study guide!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "series_id": "s12",
+  "ep_num": "03",
+  "slug": "sandboxed_exec_bi_dashboard_builder",
+  "title": "Blueprint 19: Sandboxed Executive Dashboard & Generative UI Canvas",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 393.69,
+  "act_starts": [
+    0.35,
+    76.782,
+    134.094,
+    184.468,
+    242.738,
+    285.6,
+    322.198,
+    357.26
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Killing the 3-Week BI Dashboard Ticket Queue",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Tier 1 (85% of Needs): Shared-State AG-UI Typed Canvas (Zero Raw Code!)",
+      "start_sec": 76.782
+    },
+    {
+      "act_num": 3,
+      "label": "Tier 2 (Rich Tool Widgets): MCP Apps (SEP-1865) Sandboxed Iframes",
+      "start_sec": 134.094
+    },
+    {
+      "act_num": 4,
+      "label": "Tier 3 (Ad-Hoc Custom Scripts): Ephemeral E2B Micro-VM Sandboxes",
+      "start_sec": 184.468
+    },
+    {
+      "act_num": 5,
+      "label": "The Data Layer: Read-Only Semantic SQL + Tenant RLS (No Raw Table Soup!)",
+      "start_sec": 242.738
+    },
+    {
+      "act_num": 6,
+      "label": "Saving, Sharing & Exporting Boards Without Breaking Permissions",
+      "start_sec": 285.6
+    },
+    {
+      "act_num": 7,
+      "label": "Host `eval()` Chaos vs. 3-Tier Sandboxed Executive Canvas",
+      "start_sec": 322.198
+    },
+    {
+      "act_num": 8,
+      "label": "Blueprint 19 Approved: Typed AG-UI First, Sandboxed Iframes & E2B Only",
+      "start_sec": 357.26
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 25.55,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "watch",
+      "start": 26.3,
+      "end": 53.228,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "whiteboard",
+      "start": 53.628,
+      "end": 76.032,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "typed",
+      "start": 76.782,
+      "end": 118.17,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "silent",
+      "start": 119.27,
+      "end": 133.694,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "supply",
+      "start": 134.094,
+      "end": 146.334,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "iframe",
+      "start": 146.734,
+      "end": 183.718,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "handle",
+      "start": 184.468,
+      "end": 221.356,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "disposable",
+      "start": 222.106,
+      "end": 242.338,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "wait",
+      "start": 242.738,
+      "end": 252.554,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "certified",
+      "start": 252.954,
+      "end": 284.85,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "look",
+      "start": 285.6,
+      "end": 310.152,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "quota",
+      "start": 310.552,
+      "end": 321.448,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "assert",
+      "start": 322.198,
+      "end": 345.55,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "seconds",
+      "start": 345.95,
+      "end": 356.51,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "typed",
+      "start": 357.26,
+      "end": 373.34,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 373.74,
+      "end": 392.34,
+      "pause_after_ms": 750
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "06",
+  "slug": "repo_setup_agents_md_and_ci_gates",
+  "title": "Capstone Ch 06: Day-1 Repo Setup, Master AGENTS.md & CI Quality Gates",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 257.922,
+  "act_starts": [
+    0.35,
+    37.872,
+    91.174,
+    134.782,
+    182.252,
+    219.81
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Walking Skeleton Rule: Wire All 6 CI Gates BEFORE Feature One",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Meridian's Clean Monorepo Layout (`web/`, `api/`, `dbt/`, `evals/`, `docs/`)",
+      "start_sec": 37.872
+    },
+    {
+      "act_num": 3,
+      "label": "Our Tailored `AGENTS.md`: Teaching AI Coding Tools Meridian's Exact Laws",
+      "start_sec": 91.174
+    },
+    {
+      "act_num": 4,
+      "label": "The 6 Fast Automated GitHub Actions Gates Running On Every Pull Request",
+      "start_sec": 134.782
+    },
+    {
+      "act_num": 5,
+      "label": "Ship The '/health' Walking Skeleton End-To-End On Day 2",
+      "start_sec": 182.252
+    },
+    {
+      "act_num": 6,
+      "label": "Phase 1 Complete! Next Up: Phase 2: Postgres Schema, RLS, SSO & dbt",
+      "start_sec": 219.81
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.534,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "inspector",
+      "start": 24.284,
+      "end": 37.472,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "folders",
+      "start": 37.872,
+      "end": 69.216,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "gitignore",
+      "start": 69.616,
+      "end": 90.424,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "concrete",
+      "start": 91.174,
+      "end": 121.546,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "identically",
+      "start": 122.646,
+      "end": 134.382,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "ninety",
+      "start": 134.782,
+      "end": 170.974,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "fast",
+      "start": 171.374,
+      "end": 181.502,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "staging",
+      "start": 182.252,
+      "end": 206.108,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "ready",
+      "start": 206.858,
+      "end": 219.41,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "phase",
+      "start": 219.81,
+      "end": 245.454,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 246.554,
+      "end": 256.922,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "07",
+  "slug": "postgres_ledger_schema_and_soft_deletes",
+  "title": "Capstone Ch 07: Meridian's Normalized Postgres Schema, Integer Cents & Soft Deletes",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 263.094,
+  "act_starts": [
+    0.35,
+    43.236,
+    95.074,
+    141.97,
+    185.504,
+    227.694
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Welcome To Phase 2: Pouring Meridian's Postgres Vault Before Any UI Screen",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Our 6 Normalized Tables (Zero Giant Spreadsheet Blobs)",
+      "start_sec": 43.236
+    },
+    {
+      "act_num": 3,
+      "label": "Rule 1: BIGINT Integer Cents & SQL CHECK Constraints (Kill Float Drift)",
+      "start_sec": 95.074
+    },
+    {
+      "act_num": 4,
+      "label": "Rule 2: ON DELETE RESTRICT + Soft Deletes (Zero Accidental Audit Wipeouts)",
+      "start_sec": 141.97
+    },
+    {
+      "act_num": 5,
+      "label": "Rule 3: Index Top 5 Read Paths & Prove Performance At 100x Scale",
+      "start_sec": 185.504
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 07 Locked: 6 Clean Tables, Integer Cents & 7-Year Audit Safety",
+      "start_sec": 227.694
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 22.166,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "tables",
+      "start": 22.916,
+      "end": 42.836,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "six",
+      "start": 43.236,
+      "end": 66.156,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "variances",
+      "start": 66.556,
+      "end": 94.324,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "cents",
+      "start": 95.074,
+      "end": 120.286,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "constraints",
+      "start": 121.386,
+      "end": 141.57,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "cascade",
+      "start": 141.97,
+      "end": 156.874,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "restrict",
+      "start": 157.274,
+      "end": 184.754,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "indexes",
+      "start": 185.504,
+      "end": 211.16,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "synthetic",
+      "start": 211.91,
+      "end": 227.294,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "normalized",
+      "start": 227.694,
+      "end": 249.69,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 250.79,
+      "end": 262.094,
+      "pause_after_ms": 400
+    }
+  ]
+}

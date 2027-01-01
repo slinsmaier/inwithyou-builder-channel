@@ -1,0 +1,267 @@
+{
+  "series_id": "s12",
+  "series_title": "Build It Right S2: Agentic & Vertical AI Apps",
+  "ep_num": "16",
+  "slug": "twelve_universal_agent_invariants_capstone",
+  "format": "blueprint",
+  "phase": "Season 2 · Series 12 Finale & Production Audit Capstone",
+  "title": "Blueprint 32 (Finale): The 12 Universal Production Agent Invariants & 5-Layer Test Gate",
+  "youtube_title": "Build It Right S2 Ep 16 (Finale): 12 Universal Production AI Invariants & 5-Layer Testing Gate",
+  "mental_model": "Commercial Pilot Pre-Takeoff Twelve-Point Flight Deck Walkaround",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · AI PLATFORM BUILDER",
+  "estimated_duration_sec": 470,
+  "corporate_hook": "Across 32 total corporate app blueprints and 155+ open-source reference systems in Shubham Saboo's awesome-llm-apps, every production AI failure traces back to breaking the exact same twelve architectural laws. In the Series 12 Finale, Clara and Sam lock all 12 Universal Production Invariants and the 5-Layer Verification Checklist into one pocket audit you can run before any AI app ships.",
+  "tags": [
+    "12 universal ai agent production invariants",
+    "5 layer llm agent testing checklist",
+    "awesome llm apps shubham saboo",
+    "enterprise ai architecture review checklist",
+    "build it right season 2 finale",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "awesome-llm-apps (Full 155+ Module Catalog)",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+        "note": "Master distillation of 11 agent archetypes, 7 empirical framework tiers, 12 Universal Production Invariants, and the 5-Layer Verification & Testing Checklist"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "BUILD S2 · 16",
+    "phase_tag": "SEASON 2 FINALE",
+    "headline": "12 Agent Invariants",
+    "graphic_kicker": "32 BLUEPRINTS · 5 TEST GATES",
+    "graphic_big": "12 LAWS",
+    "graphic_sub": "SHIP SAFE AI EVERY TIME"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Treating every new AI app as a bespoke snowflake prompt experiment, shipping once the happy-path laptop demo looks impressive with zero offline tests, no refusal checks, no spend bounds, and no delivery guards.",
+    "production_fix": "Audit every AI app against the 12 Universal Production Invariants (code owns rules/math/cron, structured refusals + provenance, post-generation verification, observation vs. delivery split, least-privilege tool scoping, hard loop/budget bounds, streaming tool dedupe, ephemeral tokens, silent co-edit sync, blind multi-model panels, offline sample mode, hide unresolved panels) and enforce all 5 Verification Layers before launch.",
+    "prompt_to_probe_ai": "Run a strict pre-launch audit on our AI application against the 12 Universal Production Invariants and 5-Layer Verification Checklist distilled from Shubhamsaboo/awesome-llm-apps: list every violated invariant, generate offline zero-API-key unit tests, contract refusal tests, patched `dry_run` side-effect safety tests, skill trigger evals, and a bounded live smoke test before opening our production PR.",
+    "arb_infosec_question": "Before we approve production rollout, can your team demonstrate passing CI runs across all 5 test layers. including zero-API-key offline regressions, forced-refusal checks, and patched zero-outbound `dry_run` proofs?",
+    "agent_rule": "Never ship an AI agent or LLM app to corporate users until it passes all 12 Universal Production Invariants and all 5 Verification Layers (offline unit tests, refusal/contract tests, side-effect safety tests, skill evals, and bounded live smoke tests)."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "32 Blueprints Down: Why Every AI Failure Breaks The Same 12 Laws",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 32: 12 Laws",
+        "stat": "12 Laws · 5 Gates",
+        "stat_label": "Series 12 Finale Master Audit",
+        "sub": "AUDIT ANY AI APP IN 15 MIN",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "celebratory, razor-sharp finale opening honoring Shubham Saboo",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Sixteen. our Series Twelve Finale! Across Seasons One and Two of Build It Right, we have walked through thirty-two end-to-end corporate blueprints! Today we lock in Blueprint Thirty-Two: the Twelve Universal Production Invariants and Five-Layer Test Gate. Every law is distilled from over 155 real apps inside Shubham Saboo's `awesome-llm-apps`!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "setting up why a 12-point walkaround beats ad-hoc guesswork",
+          "trigger_word": "walkaround",
+          "pause_after_ms": 400,
+          "text": "Voice desks, finance verifiers, x402 researchers, or private HR screeners all share one pattern. Production meltdowns almost NEVER come from a brand-new bug! They come from skipping the exact same twelve laws! Picture a Commercial Airline Pilot's Twelve-Point Pre-Takeoff Walkaround. fast, physical, and non-negotiable before wheels ever leave the runway!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Invariants 1 To 4: Truth, Math & Side-Effect Walls",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Laws 1-4: Core Truth",
+        "rungs": [
+          "1. Code Owns Rules",
+          "2. Typed Refusals",
+          "3. Post-Gen Verify",
+          "4. Read vs Delivery"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering Laws 1 through 4 with punchy clarity",
+          "trigger_word": "invariants",
+          "pause_after_ms": 750,
+          "text": "Lock in Invariants One through Four. your Truth and Safety Foundation! Law One: deterministic code owns rules, math, permissions, and scheduled crons! Law Two: enforce typed refusals (`answered=False`) plus exact `chunk_id` and quote provenance! Law Three: verify numeric and tabular claims AFTER generation, because right-page retrieval still misreads fiscal columns! Law Four: separate read-only observation agents from side-effecting delivery gated behind `dry_run=false` and human drafts!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting how those 4 laws kill 80% of corporate AI embarrassment",
+          "trigger_word": "embarrassments",
+          "pause_after_ms": 400,
+          "text": "Those first four laws alone prevent eighty percent of public corporate AI embarrassments. wrong CFO numbers, hallucinated refund promises, runaway cron bills, and rogue auto-sent emails!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Invariants 5 To 8: Blast Radius, Bounds & Browser Trust",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Laws 5-8: Containment",
+        "rungs": [
+          "5. Scoped Tool Routing",
+          "6. Hard Call Budgets",
+          "7. Dedupe Live Tools",
+          "8. Ephemeral Tokens"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "delivering Laws 5 through 8 crisply",
+          "trigger_word": "containment",
+          "pause_after_ms": 400,
+          "text": "Now lock Invariants Five through Eight. your Containment Ring! Law Five: route to least-privilege specialists with only their needed MCP tools instead of one mega-agent! Law Six: cap every loop with hard tool-call budgets, rate limits, output byte limits, and timeouts! Law Seven: deduplicate mutating tool calls in live voice and streaming loops, resetting on interruption! Law Eight: NEVER ship long-lived API keys to browsers. mint short-lived ephemeral tokens from your server!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reminding builders how fast containment turns InfoSec from blocker to ally",
+          "trigger_word": "partner",
+          "pause_after_ms": 750,
+          "text": "Put hard call budgets, scoped MCP routers, and zero browser secrets on page one of your design doc. Watch InfoSec shift from roadblock to your fastest launch partner!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Invariants 9 To 12: Collaboration, Objectivity & Honest Degradation",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Laws 9-12: Craft",
+        "rungs": [
+          "9. Silent Co-Edit Sync",
+          "10. Blind Model Panels",
+          "11. Offline Mode Day 1",
+          "12. Hide Empty Panels"
+        ],
+        "highlight_index": 2,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering Laws 9 through 12 cleanly",
+          "trigger_word": "craft",
+          "pause_after_ms": 1100,
+          "text": "Finish the walkaround with Invariants Nine through Twelve. Production Craft! <short pause> Law Nine: sync human co-edits via silent state notes and animation-aware snapshots rather than interrupting users! Law Ten: run critical multi-model reviews blindly in parallel and strip vendor names during cross-debate to kill anchoring bias! Law Eleven: ship an offline deterministic sample mode from day one! Law Twelve: hide unresolved UI panels cleanly instead of fabricating filler!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "calling out Law 11 as the ultimate developer-speed superpower",
+          "trigger_word": "airplane",
+          "pause_after_ms": 400,
+          "text": "Law Eleven changes team velocity overnight! If your whole test suite and demo run cleanly on an airplane with zero paid API keys, every builder iterates ten times faster without burning a dime!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Picking The Narrowest Framework Without Hype",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Right Tool, Zero Bloat",
+        "bad_tag": "OVERBUILT",
+        "bad_text": "Heavy Stack Always",
+        "bad_meta": "Hides Plumbing",
+        "good_tag": "FIT",
+        "good_text": "Narrowest SDK",
+        "good_meta": "Raw / ADK / PydanticAI",
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "summarizing the empirical framework selection lesson cleanly",
+          "trigger_word": "narrowest",
+          "pause_after_ms": 400,
+          "text": "One bonus sanity check before testing: always pick the narrowest framework that fits the job! Use raw SDK plus standard Python for thin WebRTC token minters, MCP bridges, and scheduled crons! Pick PydanticAI for strict citation schemas and Google ADK or OpenAI Agents SDK for multi-agent guardrails. Use LangGraph for cyclic CRAG loops and CopilotKit over AG-UI for live canvases!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reinforcing that frameworks never replace invariants",
+          "trigger_word": "substitutes",
+          "pause_after_ms": 750,
+          "text": "No framework on earth substitutes for the Twelve Invariants! Pick simple boring plumbing, then prove your safety walls with tests!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "The 5-Layer Verification & Testing Gate Before Merge",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "5-Layer Test Gate",
+        "nodes": [
+          "1-2. Offline + Refusals",
+          "3. dry_run Safety",
+          "4. Skill Security CI",
+          "5. Bounded Smoke Test"
+        ],
+        "highlight_index": 1,
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "running down all 5 testing layers cleanly",
+          "trigger_word": "layers",
+          "pause_after_ms": 750,
+          "text": "Never declare ANY agent app done until all Five Verification Layers pass green! Layer One: offline unit tests with zero API keys covering parsers, negation edge cases, and math! Layer Two: contract and refusal tests proving weak evidence or out-of-policy calls fail closed! Layer Three: delivery safety tests patching sockets to assert `dry_run=true` and bad keys send zero outbound traffic!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "completing Layers 4 and 5 cleanly",
+          "trigger_word": "smoke",
+          "pause_after_ms": 400,
+          "text": "Layer Four: if packaged as an agent skill, pass structural lint, security scan, and negative-trigger disambiguation! Layer Five: run one bounded live smoke test verifying real model tool calling, clean timeout recovery, and capped token spend!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Series 12 Complete: What Comes Next On Our Road To 25 Hours",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Series 12 Complete!",
+        "stamp": "32 BLUEPRINTS SHIPPED",
+        "sub": "12 Invariants · 5 Test Layers · Drop-In AGENTS.md",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm celebratory series finale wrap and clean handoff to Series 13",
+          "trigger_word": "congratulations",
+          "pause_after_ms": 1100,
+          "text": "Congratulations. you just completed all sixteen blueprints of Build It Right Season Two! <short pause> Huge thank you again to Shubham Saboo and the entire `Shubhamsaboo/awesome-llm-apps` open-source community for proving these patterns in running code! Drop the complete Series Twelve `AGENTS. md` pack into your repo today, and join us in Series Thirteen as we decode Modern Data Platforms, dbt, Warehouses, and BI Governance!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "enthusiastic closing sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Print the one-page Twelve-Invariant Audit Sheet from the Episode Sixteen study guide before your next AI build! See you in Series Thirteen!"
+        }
+      ]
+    }
+  ]
+}

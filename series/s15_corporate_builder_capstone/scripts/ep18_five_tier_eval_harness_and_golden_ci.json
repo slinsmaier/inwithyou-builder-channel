@@ -1,0 +1,222 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "18",
+  "slug": "five_tier_eval_suite_and_golden_ci",
+  "format": "capstone",
+  "phase": "Phase 3 · Guarded AI Layer, Verified RAG, Blind Panels & Evals",
+  "title": "Capstone Ch 18: Meridian's 5-Tier AI Eval Suite & Golden Regression Suite In CI",
+  "youtube_title": "Corporate Builder Capstone Ch 18: Gating Every Prompt & Model Change With A 5-Tier Eval Pyramid",
+  "mental_model": "Crash-Test Proving Ground Scoring Every Car Modification Before It Ever Touches A Public Highway",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "Phase Three wraps up! Never edit a prompt or upgrade an LLM by eyeballing two happy examples. Clara and Sam wire Meridian's 5-Tier Eval Pyramid (modeled on agent_skills/evals in awesome-llm-apps) and a 60-case Golden Contract Regression Suite into GitHub Actions so regressions block merges automatically.",
+  "tags": [
+    "5 tier ai eval pyramid ci",
+    "golden regression dataset llm prompts",
+    "agent skills evals awesome llm apps",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 18",
+    "phase_tag": "PHASE 3 FINALE",
+    "headline": "5-Tier AI Eval CI",
+    "graphic_kicker": "60 GOLDEN CASES · ZERO VIBES",
+    "graphic_big": "5 TIERS",
+    "graphic_sub": "GATE EVERY PROMPT & MODEL EDIT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Tweaking a system prompt or swapping to a newer LLM model, checking two friendly sample PDFs manually, and pushing straight to production while silently breaking German currency extraction.",
+    "production_fix": "Store Meridian's eval suite strictly in `evals/` outside the runtime container and run a 5-Tier Eval Pyramid (`agent_skills/evals` pattern from `Shubhamsaboo/awesome-llm-apps`): Tiers 1–2b run free offline on every PR (schema structure, security scan, trigger routing, deterministic verifier unit tests), while Tier 3 runs our 60-case Golden Contract Suite on every prompt or model change blocking merge if accuracy drops below 97%.",
+    "prompt_to_probe_ai": "Create Meridian Global's `evals/` suite modeled on `agent_skills/evals` in `Shubhamsaboo/awesome-llm-apps`: keep eval fixtures outside runtime containers, wire free offline CI gates (Tier 1 schema/frontmatter, Tier 1b security/injection scan, Tier 2 routing precision, Tier 2b deterministic verifier tests), plus a 60-case Tier-3 Golden Contract Regression Runner blocking merges if citation accuracy or refusal precision dips below 97%.",
+    "arb_infosec_question": "When our LLM provider releases a new model snapshot next quarter, how do we prove objectively in 5 minutes that upgrading will NOT degrade German contract extraction or Legal refusals?",
+    "agent_rule": "Keep AI evaluation suites cleanly separated under `evals/`, run free deterministic/security tiers on every PR, and gate every prompt or model upgrade behind a golden regression dataset with hard numeric pass thresholds."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Kill 'Vibe Checking' Forever: Why 2 Happy Tests Hide 20 Silent Regressions",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Evals Beat Vibes",
+        "bad_tag": "VIBE CHECK",
+        "bad_text": "Test 2 Easy PDFs",
+        "bad_meta": "Breaks German EUR",
+        "good_tag": "EVAL GATE",
+        "good_text": "60 Golden Contracts",
+        "good_meta": "Blocks Regressions",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp Phase 3 finale opening eliminating guesswork in prompt engineering",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Eighteen, closing out Phase Three of our Meridian Global Capstone! Watch what destroys promising corporate AI projects in month two! Someone tweaks one sentence in a prompt to fix a US freight table, eyeballs two easy sample PDFs, says 'Looks great!' and pushes live! Overnight, German Euro comma decimals (`1. 250,00`) quietly break across forty contracts!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the crash-test proving ground mental model cleanly",
+          "trigger_word": "highway",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: An Automotive Crash-Test Proving Ground Scoring Every Single Brake Or Engine Change BEFORE Any Car Touches A Public Highway! Never ship prompt or model edits on vibes!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Meridian's 5-Tier Eval Pyramid (Crediting awesome-llm-apps!)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "5-Tier Pyramid",
+        "rungs": [
+          "T3: 60 Golden Live",
+          "T2b: Verifier Math",
+          "T2: Route + Refusal",
+          "T1: Schema + Sec"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "crediting Shubham Saboo's 5-tier eval pyramid from awesome-llm-apps cleanly",
+          "trigger_word": "pyramid",
+          "pause_after_ms": 400,
+          "text": "We wire Meridian's `evals/` folder directly around the Five-Tier Skill Eval Pyramid documented in Shubham Saboo's `awesome-llm-apps` repository! Notice our clean packaging rule: `evals/` lives right in Git yet stays strictly OUTSIDE production containers! Tiers One through Two-B cost ZERO dollars and run in thirty seconds on every single Pull Request!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "breaking down free offline Tiers 1 through 2b cleanly",
+          "trigger_word": "offline",
+          "pause_after_ms": 750,
+          "text": "Tier One checks prompt schemas and YAML structure. Tier One-B runs security scans hunting leaked secrets, unpinned regions, or undeclared tool calls! Tier Two tests specialist routing and near-miss refusal boundaries. Tier Two-B runs every deterministic verifier and invoice math test 100 percent offline!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Tier 3: Our 60-Case Golden Contract Regression Suite (Built From Real Pain!)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "60 Golden Cases",
+        "slip_title": "golden.yaml",
+        "lines": [
+          "20x Rate Tables",
+          "15x Renewal Traps",
+          "15x Must Refuse",
+          "10x Injection PDFs"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "curating a high-signal 60-case golden set with FP&A, Procurement, and Legal",
+          "trigger_word": "curated",
+          "pause_after_ms": 1100,
+          "text": "Now look at Tier Three: triggered automatically whenever a Pull Request edits a prompt file or bumps a model version! <short pause> Together with Procurement, Legal, and Finance AP, we curated sixty anonymized real-world Meridian edge cases! They cover twenty US and German rate cards, fifteen renewal traps, fifteen unanswerable Legal queries, and ten prompt-injection PDFs!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "growing the golden suite permanently whenever any new bug ever surfaces",
+          "trigger_word": "habit",
+          "pause_after_ms": 400,
+          "text": "Here is our best engineering habit: whenever pilot users spot one weird new PDF layout, we anonymize that page immediately! We lock it into `golden_suite` as Case Sixty-One so the exact same bug can NEVER happen twice!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Hard CI Pass Thresholds That Block Merging Silently Degraded Models",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Hard Merge Gates",
+        "nodes": [
+          "Rate Accuracy >= 98%",
+          "Citation Match = 100%",
+          "Refusal Precision >= 97%",
+          "Injection Bypass = 0%"
+        ],
+        "highlight_index": 3,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "setting crisp non-negotiable numeric CI gates",
+          "trigger_word": "thresholds",
+          "pause_after_ms": 400,
+          "text": "Our Tier-Three runner enforces four hard merge thresholds in GitHub Actions! Verified rate-card extraction accuracy must hit at least ninety-eight percent! Verbatim citation matching must hit 100 percent! Unanswerable refusal precision must stay above ninety-seven percent! And prompt-injection bypasses MUST equal strict ZERO!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing the massive operational superpower during model upgrades",
+          "trigger_word": "swaps",
+          "pause_after_ms": 750,
+          "text": "Next quarter when Google or Anthropic launches a faster model costing half as much, Sam swaps ONE string in `gateway. py`, runs Tier Three in three minutes for two dollars, sees ninety-nine percent green across all sixty cases, and ships a fifty-percent cost cut with zero fear!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Phase 3 Complete: Meridian's Full AI Analyst Wing Is Guarded & Proven!",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Halfway Milestone!",
+        "stat": "18 / 36 Chapters",
+        "stat_label": "Full App Built & Guarded",
+        "sub": "NEXT: INFOSEC, ARB & LAUNCH",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "celebrating the halfway milestone of our 36-chapter Corporate Builder Capstone",
+          "trigger_word": "halfway",
+          "pause_after_ms": 750,
+          "text": "Pause and admire our halfway mark across Meridian Global! Eighteen chapters complete! We built a scoped Monolith, Postgres `FORCE RLS`, Okta SSO, async PDF mailroom, deterministic variance math, and dbt Gold marts. On top sit our regional ZDR Gateway, verified Hybrid RAG, Post-Generation Verifier, Blind Legal Panel, YAML Policy Gate, and 5-Tier Eval Suite!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "building excitement for Phase 4's real-world corporate gauntlet",
+          "trigger_word": "skips",
+          "pause_after_ms": 400,
+          "text": "Now comes the part almost every coding tutorial skips: walking Meridian Spend Hub live through InfoSec, the Architecture Review Board, load/chaos testing, and production FinOps in Phase Four! Every executive review gate gets real evidence instead of slides!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Phase 3 Complete! Next Up: Phase 4, Live InfoSec, ARB, Chaos & FinOps",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Phase 3 Complete!",
+        "stamp": "5-TIER EVALS GREEN",
+        "sub": "60 Golden Cases · Zero-Bypass CI · Onward To Phase 4!",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp celebratory Phase 3 wrap bridging into Chapter 19 (Live InfoSec Package)",
+          "trigger_word": "proving",
+          "pause_after_ms": 1100,
+          "text": "Phase Three of our Meridian Global Capstone is complete! <short pause> Our 5-tier crash-test proving ground protects every prompt and model update automatically in CI! Next up in Chapter Nineteen, kicking off Phase Four: assembling Meridian's 1-Page InfoSec & ARB Evidence Packet to clear enterprise security review on the very first pass!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 5-Tier Eval CI workflow and 60-case Golden Suite template inside the Chapter Eighteen study guide! See you in Phase Four!"
+        }
+      ]
+    }
+  ]
+}

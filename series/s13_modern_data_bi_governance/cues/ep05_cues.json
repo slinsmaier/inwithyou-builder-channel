@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "05",
+  "slug": "data_contracts_and_dbt_tests",
+  "title": "Data Contracts & Automated dbt Tests (Catch Bad Numbers Before The CFO)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 263.118,
+  "act_starts": [
+    0.35,
+    46.884,
+    97.858,
+    144.658,
+    188.336,
+    228.654
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Fan-Out Join That Quietly Doubled Revenue Overnight",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 4 Built-In dbt Tests That Catch 90% Of Data Disasters",
+      "start_sec": 46.884
+    },
+    {
+      "act_num": 3,
+      "label": "Write-Audit-Publish (WAP): Keep Yesterday's Good Numbers If Today Fails",
+      "start_sec": 97.858
+    },
+    {
+      "act_num": 4,
+      "label": "Data Contracts: Ending Silent Breaking Changes From App Teams",
+      "start_sec": 144.658
+    },
+    {
+      "act_num": 5,
+      "label": "Alert Fatigue Killer: Severity Tiers For Data Tests",
+      "start_sec": 188.336
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: 4 Tests + WAP + 1-Page Contract = Trusted Board Data",
+      "start_sec": 228.654
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.87,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "valve",
+      "start": 27.62,
+      "end": 46.484,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "unique",
+      "start": 46.884,
+      "end": 80.244,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "reconciliation",
+      "start": 80.994,
+      "end": 97.458,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "atomic",
+      "start": 97.858,
+      "end": 133.414,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "verified",
+      "start": 134.514,
+      "end": 144.258,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "contract",
+      "start": 144.658,
+      "end": 162.874,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "owner",
+      "start": 163.274,
+      "end": 187.586,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "fatigue",
+      "start": 188.336,
+      "end": 213.152,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "routing",
+      "start": 213.902,
+      "end": 228.254,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "gate",
+      "start": 228.654,
+      "end": 252.738,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 253.838,
+      "end": 262.118,
+      "pause_after_ms": 400
+    }
+  ]
+}

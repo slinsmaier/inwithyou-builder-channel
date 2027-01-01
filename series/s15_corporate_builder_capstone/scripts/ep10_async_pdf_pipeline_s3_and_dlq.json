@@ -1,0 +1,224 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "10",
+  "slug": "async_pdf_pipeline_s3_and_dlq",
+  "format": "capstone",
+  "phase": "Phase 2 · Core Data Vault, Security, Async Workers & dbt",
+  "title": "Capstone Ch 10: Async PDF Intake, Encrypted S3 Vault, 202 Receipts & Dead-Letter Queues",
+  "youtube_title": "Corporate Builder Capstone Ch 10: Never Parse PDFs Inside HTTP Handlers (S3 + Redis Queue + DLQ)",
+  "mental_model": "Express Drop-Off Counter Handing Claim Tickets While The Back Mailroom Scans Packages",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "A 40-page scanned vendor contract takes 28 seconds to virus-scan, OCR, and parse. Clara and Sam build Meridian's stateless async intake pipeline: presigned S3 uploads, instant 202 Accepted receipts, Redis worker queues with exponential backoff, and a clean Dead-Letter Queue for broken files.",
+  "tags": [
+    "async pdf upload pipeline s3",
+    "202 accepted background queue pattern",
+    "dead letter queue dlq exponential backoff",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 10",
+    "phase_tag": "ASYNC MAILROOM",
+    "headline": "202 Async PDF Queue",
+    "graphic_kicker": "180MS RECEIPT · ZERO TIMEOUTS",
+    "graphic_big": "202 OK",
+    "graphic_sub": "S3 + REDIS WORKERS + DLQ"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Uploading 40MB scanned PDFs straight into the web server process memory, running OCR and LLM extraction inline inside the HTTP POST route, crashing containers and timing out user browsers at 30 seconds.",
+    "production_fix": "Stream PDFs directly to tenant-prefixed, KMS-encrypted S3/GCS via short-lived presigned URLs (capped at 50MB + PDF magic-byte check), record a `pending` Postgres row, enqueue a Redis job returning `202 Accepted` in under 200ms, process with bounded retries + exponential backoff, and route corrupted PDFs to a Dead-Letter Queue for manual review.",
+    "prompt_to_probe_ai": "Implement Meridian Global's stateless Async PDF Intake flow: generate 5-minute presigned S3 upload URLs enforcing 50MB max size and `sub_<id>/` tenant prefix, confirm upload with a `202 Accepted` job ID in Postgres, build an idempotent background worker performing AV scan + text extraction with 3 exponential-backoff retries, and route unreadable files cleanly to a Dead-Letter Queue with Procurement UI status updates.",
+    "arb_infosec_question": "What happens if Procurement uploads 50 vendor PDFs simultaneously or submits a password-protected corrupted scan, does the web UI stay fast and isolate bad files cleanly?",
+    "agent_rule": "Never run file parsing, OCR, or AI calls exceeding 500ms inside synchronous web routes; upload binaries to encrypted Object Storage, return `202 Accepted`, and process via idempotent background queues with backoff and a Dead-Letter Queue."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Inline PDF Parsing Kills Your Web App On Quarter-End Friday",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Never Block HTTP",
+        "bad_tag": "SYNC POST",
+        "bad_text": "35s -> 504 Crash",
+        "bad_meta": "Blocks All",
+        "good_tag": "ASYNC 202",
+        "good_text": "180ms -> Queue",
+        "good_meta": "Instant UI",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "vividly contrasting demo upload handlers vs production async queues",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Ten! Imagine twenty Meridian buyers uploading forty-page scanned supplier MSAs on Friday afternoon! Suppose your web server parses PDFs and calls LLMs synchronously inside the HTTP POST route. Every worker thread freezes for thirty seconds, browsers hit ugly `504 Gateway Timeout` walls, and container memory explodes!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the express claim-ticket mailroom mental model cleanly",
+          "trigger_word": "ticket",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: An Express Package Drop-Off Counter Handing You A Numbered Claim Ticket In Two Seconds While The Back Mailroom X-Rays And Sorts Every Box! Anything slower than five hundred milliseconds ALWAYS belongs in the back mailroom!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Step 1: Direct-To-S3 Presigned Uploads (Keep 50MB Files Out Of App RAM!)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Presigned S3",
+        "nodes": [
+          "1. Request Ticket",
+          "2. Direct To S3",
+          "3. Check 50MB PDF",
+          "4. Return 202 ID"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "walking through stateless presigned Object Storage uploads crisply",
+          "trigger_word": "presigned",
+          "pause_after_ms": 400,
+          "text": "First, keep heavy binary PDF bytes completely out of our stateless FastAPI container RAM! When Procurement picks a contract PDF, our API checks their Okta role and subsidiary scope. It then issues a five-minute presigned upload URL pointing directly to our KMS-encrypted S3 bucket!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "verifying file size, magic bytes, and returning 202 Accepted fast",
+          "trigger_word": "accepted",
+          "pause_after_ms": 1100,
+          "text": "The browser streams up to fifty megabytes straight to encrypted Object Storage! <short pause> Next, the browser confirms completion, and our API checks file size plus real PDF magic bytes. We insert a `pending` row in Postgres storing ONLY the S3 key, enqueue a Redis job, and return HTTP `202 Accepted` in 180 milliseconds!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Step 2: Idempotent Workers With Virus Scan, OCR & Exponential Backoff",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Resilient Worker",
+        "slip_title": "worker.py",
+        "lines": [
+          "1. AV Malware Scan",
+          "2. Page-Anchored OCR",
+          "3. Retry: 5s/25s/125s",
+          "4. Dedupe sha256"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking through each deterministic step inside our isolated worker",
+          "trigger_word": "worker",
+          "pause_after_ms": 750,
+          "text": "Now our Layer-Five background worker picks up that job cleanly! Step One: run an automated antivirus malware scan before opening the file. Step Two: extract page-anchored text keeping exact page numbers (`page_14`) intact for downstream citations! Step Three: compute the file `sha256` hash so re-uploading the exact same contract never creates duplicate work!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding exponential backoff with jitter for transient blips",
+          "trigger_word": "backoff",
+          "pause_after_ms": 400,
+          "text": "If an upstream OCR service hiccups briefly, the worker never gives up immediately and never hammers it every millisecond! It retries three times with clean exponential backoff: five seconds, twenty-five seconds, then two minutes! Every retry also adds small random jitter so fifty queued contracts never slam the OCR provider in one simultaneous burst! That keeps throughput smooth even during quarter-end spikes! No cascading retries, zero melted OCR endpoints!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Step 3: The Dead-Letter Queue (DLQ) & Clean Human Fallback UX",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Dead-Letter Safety",
+        "left_tag": "BAD PDF",
+        "left_text": "Locked Or Corrupt Scan",
+        "wall_text": "3 TRIES",
+        "right_tag": "DLQ + UI",
+        "right_text": "Amber 'Needs Manual' Flag",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing what happens when a supplier sends an encrypted or broken scan",
+          "trigger_word": "corrupt",
+          "pause_after_ms": 400,
+          "text": "What happens when a supplier emails a password-locked or corrupt scan that fails all three retries? Without a Dead-Letter Queue, that poison job loops forever, burning compute and clogging the queue behind fifty healthy contracts!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing the calm amber UI banner that closes the loop for Procurement",
+          "trigger_word": "quarantine",
+          "pause_after_ms": 750,
+          "text": "After retry three, our worker moves the poison job cleanly into a quarantine Dead-Letter Queue and logs the structured `traceId` without PII. It flips the contract row in Postgres to `needs_manual_review`. Procurement sees a calm amber badge requesting an unlocked copy, while every other contract flows unimpeded!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Live Status Polling & Crash Recovery (Kill Any Worker Mid-Job!)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Zero Lost Jobs",
+        "rungs": [
+          "PDF Safe In S3",
+          "Job In Postgres",
+          "Kill Box -> Requeue",
+          "Live UI Progress"
+        ],
+        "highlight_index": 2,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "proving stateless crash resilience cleanly",
+          "trigger_word": "unplug",
+          "pause_after_ms": 750,
+          "text": "Test our resilience rule: unplug a running worker container right in the middle of parsing a thirty-page contract! Because the PDF lives durably in S3 and the job stays acknowledged only AFTER completion, another healthy worker picks up the job automatically within thirty seconds with zero lost uploads!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting status transitions straight back to Procurement's UI",
+          "trigger_word": "progress",
+          "pause_after_ms": 400,
+          "text": "Meanwhile, Procurement watches a crisp live progress chip (`Uploaded -> Scanning -> Ready For Confirm`) without ever refreshing the page! That turns messy forty-page vendor scans into a calm, reliable corporate workflow!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 10 Locked: 180ms Uploads, Encrypted S3, Backoff & Clean DLQ",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 10 Complete",
+        "stamp": "ASYNC MAILROOM LIVE",
+        "sub": "Presigned S3 · 202 Receipt · Backoff + DLQ",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp wrap transitioning straight to Chapter 11 (NetSuite Sync & Idempotency)",
+          "trigger_word": "mailroom",
+          "pause_after_ms": 1100,
+          "text": "Chapter Ten is locked! <short pause> Our async mailroom keeps uploads under 200 milliseconds, streams binaries straight to encrypted S3, and isolates corrupt PDFs inside a clean Dead-Letter Queue! Next up in Chapter Eleven: wiring Meridian's nightly NetSuite invoice sync, `Idempotency-Key` locks, deterministic variance math, and bank-swap hard holds!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our presigned S3 upload flow and Redis DLQ worker pattern inside the Chapter Ten study guide! See you in Chapter Eleven!"
+        }
+      ]
+    }
+  ]
+}

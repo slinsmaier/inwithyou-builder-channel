@@ -1,0 +1,221 @@
+{
+  "series_id": "s14",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "ep_num": "13",
+  "slug": "ai_incident_response_playbook",
+  "format": "core_course",
+  "phase": "Phase 4 · Org Design, Training & Red-Teaming",
+  "title": "The Corporate AI Incident Response Playbook (When An Agent Goes Rogue)",
+  "youtube_title": "Enterprise AI Governance Ep 13: AI Incident Response Playbook (Kill Switch, Containment & Comms)",
+  "mental_model": "Hospital Code-Blue Crash Cart With One Red Shutoff Valve And Pre-Written Roles",
+  "accent": "crimson",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · GOVERNANCE & OPS LEAD",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "At 2:14 PM on Tuesday, a prompt regression causes your support agent to promise unauthorized refunds and expose private order notes. Nobody knows who can pull the plug, whether Legal must notify regulators in 72 hours, or how to preserve forensic traces. Clara and Sam build a calm 15-minute AI Incident Response Playbook.",
+  "tags": [
+    "ai incident response playbook enterprise",
+    "ai kill switch containment runbook",
+    "gdpr 72 hour breach notification ai",
+    "rogue ai agent rollback forensics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S14 · EP 13",
+    "phase_tag": "INCIDENT OPS",
+    "headline": "AI Incident Playbook",
+    "graphic_kicker": "KILL SWITCH · CONTAIN · LEARN",
+    "graphic_big": "15-MIN STOP",
+    "graphic_sub": "CALM RUNBOOK FOR ROGUE AGENTS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Having zero tested AI kill switch, overwriting broken prompt logs while panicking, and letting Support or Sales improvise external apologies before Legal assesses breach-notification rules.",
+    "production_fix": "Wire a 1-click Feature-Flag Kill Switch reverting any agent to safe human-queue fallback in 30 seconds; classify AI incidents into Sev-1 (Data/Money/Safety), Sev-2 (Wrong Policy/Hallucination), and Sev-3 (Latency/Quality); freeze immutable trace snapshots before rollback; and run a pre-drilled Legal/PR 72-hour notification clock.",
+    "prompt_to_probe_ai": "Write a 1-page AI Incident Response Runbook for our production agent: define Sev-1/2/3 criteria, wire a 30-second kill-switch flag reverting cleanly to human queue fallback, specify exact forensic traces to preserve before prompt rollback, include GDPR 72-hour Legal escalation triggers, and schedule a 30-minute quarterly tabletop drill.",
+    "arb_infosec_question": "If our customer-facing agent starts leaking another tenant's data at 2 AM, who on-call can disable it in under 60 seconds without a code deploy, and where are the forensic prompt/tool traces preserved?",
+    "agent_rule": "Ship every production AI agent with a tested 30-second kill switch reverting to human fallback, clear Sev-1/2/3 escalation owners, preserved forensic traces, and pre-approved Legal notification triggers."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Tuesday 2:14 PM: The Viral Screenshot Nobody Practiced For",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Agent Crisis Drill",
+        "stat": "30-Sec Kill Switch",
+        "stat_label": "Flip Flag -> Human Fallback",
+        "sub": "NEVER WAIT ON A CODE DEPLOY",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp urgent opening grounding AI incident prep in reality",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Thirteen! Picture Tuesday at 2:14 PM. A support rep drops a terrifying screenshot into `#incidents`. Your customer AI bot just promised ten angry buyers free annual upgrades AND echoed another customer's shipping address! Five teams jump on Zoom yelling, nobody knows how to turn the bot off without redeploying the entire site, and Legal is screaming about GDPR clocks!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the hospital code-blue crash cart mental model cleanly",
+          "trigger_word": "cart",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Hospital Code-Blue Crash Cart With One Big Red Shutoff Valve And Pre-Assigned Roles! <short pause> You never invent an emergency checklist AFTER the alarm rings! You wire a calm fifteen-minute AI Incident Playbook BEFORE launch day!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Minute 0 To 2: Pull The 30-Second Kill Switch (Zero Code Deploy)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "30-Second Kill Switch",
+        "left_tag": "ROGUE AGENT",
+        "left_text": "Toggle Flag OFF",
+        "wall_text": "INSTANT",
+        "right_tag": "SAFE FALLBACK",
+        "right_text": "Human Queue / Static UI",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "making the 1-click feature flag kill switch non-negotiable",
+          "trigger_word": "flag",
+          "pause_after_ms": 1100,
+          "text": "Step One happens in under sixty seconds: STOP THE BLEEDING! <short pause> Never rely on a twenty-minute Git rollback to shut down a misbehaving AI agent! Every production agent must sit behind a runtime feature flag (`AGENT_MODE = live | read_only | disabled`)! One click flips a refund bot straight to `read_only` or routes users calmly to a standard human ticket form while the rest of your app stays 100 percent online!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting the companion API-key revocation button for compromised tools",
+          "trigger_word": "revoking",
+          "pause_after_ms": 400,
+          "text": "Put a second emergency toggle right beside it: one-click scoped credential revocation for outbound write tools like Stripe, Slack, or Zendesk! Even if a weird queue worker keeps retrying old jobs, revoking its write token freezes outbound actions cold!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Classify Severity In 3 Minutes: Sev-1 vs. Sev-2 vs. Sev-3",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Severity Tiers",
+        "rungs": [
+          "Sev-1: Leak / Payout",
+          "Sev-2: Bad Policy",
+          "Sev-3: Slow / Tone",
+          "Sev-1 Pages Legal"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "defining crisp AI-specific severity definitions plainly",
+          "trigger_word": "severity",
+          "pause_after_ms": 400,
+          "text": "Classic IT severity rules miss AI bugs, so define three crisp AI severity tiers! Sev-One means cross-tenant data leakage, unauthorized money movement, or medical/safety harm. Page the Incident Commander, CISO, and General Counsel immediately! Sev-Two means hallucinated pricing or policy errors with no data leak. Flip to fallback and fix inside business hours! Sev-Three is slow responses or awkward wording. Log it into next week's eval backlog!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining the GDPR 72-hour legal clock clearly",
+          "trigger_word": "clock",
+          "pause_after_ms": 750,
+          "text": "Why page Legal on minute five of a Sev-One PII leak? Because GDPR and state privacy laws start a strict seventy-two-hour regulatory notification clock the moment your company confirms personal data exposure! Early clarity protects the board!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Preserve Forensic Traces BEFORE Rolling Back Prompts Or Indexes",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Forensic Snapshot",
+        "slip_title": "BUNDLE.json",
+        "lines": [
+          "trace: req_9921a",
+          "prompt: v1.8.3 (pinned)",
+          "chunks: [doc_44#c2]",
+          "calls: [refund_blocked]"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warning teams not to destroy evidence while rushing to fix",
+          "trigger_word": "forensic",
+          "pause_after_ms": 750,
+          "text": "Watch out for a classic panic mistake: overwriting the bad prompt or wiping the vector index BEFORE saving the evidence! Export an immutable Forensic Snapshot capturing the exact `trace_id`, pinned model version, prompt commit hash, retrieved document chunks, and tool-call parameters! That proves to Legal EXACTLY how many customers were affected. often three accounts instead of thirty thousand!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting how precise blast-radius counts save huge PR damage",
+          "trigger_word": "exact",
+          "pause_after_ms": 400,
+          "text": "Knowing the EXACT blast radius lets you email only the three impacted customers transparently with a real fix instead of triggering a scary company-wide apology blast!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Blameless Postmortem + Locking The Regression Eval + 30-Min Drills",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Recover & Harden",
+        "nodes": [
+          "1. Blameless Root Cause",
+          "2. Add Fail Case To CI",
+          "3. Re-Test Kill Switch",
+          "4. Quarterly 30m Drill"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "closing the loop with blameless learning and quarterly tabletop drills",
+          "trigger_word": "tabletop",
+          "pause_after_ms": 400,
+          "text": "Within forty-eight hours, publish a calm one-page blameless postmortem explaining which guardrail failed and lock that exact trigger input permanently inside your CI golden eval suite! Then run ONE thirty-minute tabletop fire drill every quarter where a junior engineer actually flips the staging kill switch live!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming why drilled teams handle real outages calmly",
+          "trigger_word": "calm",
+          "pause_after_ms": 750,
+          "text": "Untested runbooks fail under pressure! Drilled teams turn scary front-page headlines into calm fifteen-minute recoveries! Post the kill-switch link right inside your `#incidents` Slack bookmark bar so any on-call engineer finds it in two seconds flat!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: 30-Sec Kill Switch, Preserve Traces, Drill Quarterly",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 13 Rule",
+        "stamp": "FLIP · FREEZE · LEARN",
+        "sub": "Runtime Kill Flag · Exact Blast Radius · CI Lock",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 14 (30-Day AI Builder Guild)",
+          "trigger_word": "valve",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Thirteen! <short pause> Wire a thirty-second runtime shutoff valve on every AI agent, classify Sev-One leaks fast for Legal, preserve exact forensic traces before rolling back, and drill quarterly! Next up in Episode Fourteen: training non-technical corporate builders safely with a 30-Day AI Builder Guild!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Download our 1-Page AI Incident Response Runbook and Quarterly Tabletop Script inside the Episode Thirteen study guide!"
+        }
+      ]
+    }
+  ]
+}

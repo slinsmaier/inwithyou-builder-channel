@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "12",
+  "slug": "running_a_corporate_ai_red_team_day",
+  "title": "Running A Half-Day Corporate AI Red-Team Bash Before Launch",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 244.314,
+  "act_starts": [
+    0.35,
+    40.032,
+    78.67,
+    137.806,
+    173.324,
+    206.37
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Builders Are Terrible At Breaking Their Own Polite AI Demos",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Invite Non-Engineers! (Legal, Support & Ops Find The Nastiest Bugs)",
+      "start_sec": 40.032
+    },
+    {
+      "act_num": 3,
+      "label": "The 5 Structured Attack Lanes (Hand Every Tester Concrete Prompt Cards)",
+      "start_sec": 78.67
+    },
+    {
+      "act_num": 4,
+      "label": "The Golden Rule: Turn EVERY Red-Team Break Into A Permanent CI Eval",
+      "start_sec": 137.806
+    },
+    {
+      "act_num": 5,
+      "label": "Bonus Culture Payoff: Legal & Support Become Launch Champions",
+      "start_sec": 173.324
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: 2-Hour Mixed Bash, 5 Attack Lanes, Permanent CI Evals",
+      "start_sec": 206.37
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.894,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "crash",
+      "start": 27.644,
+      "end": 39.632,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "mixed",
+      "start": 40.032,
+      "end": 65.088,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "staging",
+      "start": 65.488,
+      "end": 77.92,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "cards",
+      "start": 78.67,
+      "end": 116.242,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "clock",
+      "start": 117.342,
+      "end": 137.406,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "regression",
+      "start": 137.806,
+      "end": 160.342,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "armor",
+      "start": 161.092,
+      "end": 172.924,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "champions",
+      "start": 173.324,
+      "end": 187.82,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "compliance",
+      "start": 188.22,
+      "end": 205.62,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "track",
+      "start": 206.37,
+      "end": 235.638,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 236.738,
+      "end": 243.314,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "series_id": "s11",
+  "ep_num": "08",
+  "slug": "the_n_plus_1_loop_that_crashed_quarter_close",
+  "title": "The Innocent for-Loop That Fired 40,000 SQL Queries and Crashed Quarter Close",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 253.676,
+  "act_starts": [
+    0.35,
+    49.458,
+    93.282,
+    128.68,
+    174.434,
+    205.728,
+    225.43
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box 03:45 PM Q4 Close: Twenty Clicks Melt the Database",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: 40,000 Solo Vault Trips for One Dollar Each",
+      "start_sec": 49.458
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Zero Pagination Plus Serverless Connection Flood",
+      "start_sec": 93.282
+    },
+    {
+      "act_num": 4,
+      "label": "The 4-Step Fix: Paginate, JOIN, Pool, and Assert Query Counts",
+      "start_sec": 128.68
+    },
+    {
+      "act_num": 5,
+      "label": "The 100x Pilot Seed Test That Exposes Slow Screens Early",
+      "start_sec": 174.434
+    },
+    {
+      "act_num": 6,
+      "label": "Hidden ORM Loops vs. Joined, Pooled, Bounded Queries",
+      "start_sec": 205.728
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Paginate, JOIN Once, Pool Connections, Cap Queries",
+      "start_sec": 225.43
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 12.494,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "analysts",
+      "start": 13.244,
+      "end": 38.396,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "forty",
+      "start": 38.796,
+      "end": 48.708,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "trips",
+      "start": 49.458,
+      "end": 73.806,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "hides",
+      "start": 74.906,
+      "end": 92.882,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "multipliers",
+      "start": 93.282,
+      "end": 116.61,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "twelve",
+      "start": 117.01,
+      "end": 127.93,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "paginate",
+      "start": 128.68,
+      "end": 154.372,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "pgbouncer",
+      "start": 155.122,
+      "end": 174.034,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "synthetic",
+      "start": 174.434,
+      "end": 190.394,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "nine",
+      "start": 190.794,
+      "end": 204.978,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "notice",
+      "start": 205.728,
+      "end": 219.12,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "cart",
+      "start": 219.52,
+      "end": 224.68,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "paginate",
+      "start": 225.43,
+      "end": 237.022,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 237.422,
+      "end": 252.326,
+      "pause_after_ms": 750
+    }
+  ]
+}

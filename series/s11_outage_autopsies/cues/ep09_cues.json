@@ -1,0 +1,179 @@
+{
+  "series_id": "s11",
+  "ep_num": "09",
+  "slug": "the_cache_stampede_that_melted_postgres",
+  "title": "The 9:00 AM Redis Cache Stampede That Melted Production Postgres in 40 Seconds",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 265.148,
+  "act_starts": [
+    0.35,
+    54.882,
+    99.258,
+    136.792,
+    183.194,
+    214.704,
+    234.358
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box 09:00:00 AM: One Key Expires and Takes Down All-Hands",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: 10,000 Shoppers Rushing One Cashier at Once",
+      "start_sec": 54.882
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Naive Read-Through Caching With Zero Lock",
+      "start_sec": 99.258
+    },
+    {
+      "act_num": 4,
+      "label": "The 3-Layer Stampede Shield: Jitter, Single-Flight & Stale Fallback",
+      "start_sec": 136.792
+    },
+    {
+      "act_num": 5,
+      "label": "Pre-Warming Known Corporate Traffic Cliffs",
+      "start_sec": 183.194
+    },
+    {
+      "act_num": 6,
+      "label": "Lockstep Cliff vs. Smooth Single-Flight Caching",
+      "start_sec": 214.704
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Jitter TTLs, Coalesce Cold Misses, Serve Stale",
+      "start_sec": 234.358
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 15.902,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "link",
+      "start": 16.652,
+      "end": 40.028,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "identical",
+      "start": 40.428,
+      "end": 54.132,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "cashier",
+      "start": 54.882,
+      "end": 83.814,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "lockstep",
+      "start": 84.914,
+      "end": 98.858,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "textbook",
+      "start": 99.258,
+      "end": 123.09,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "restart",
+      "start": 123.49,
+      "end": 136.042,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "jitter",
+      "start": 136.792,
+      "end": 157.924,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "flight",
+      "start": 158.674,
+      "end": 182.794,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "proactive",
+      "start": 183.194,
+      "end": 198.77,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "prove",
+      "start": 199.17,
+      "end": 213.954,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "crutch",
+      "start": 214.704,
+      "end": 226.32,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "one",
+      "start": 226.72,
+      "end": 233.608,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "jitter",
+      "start": 234.358,
+      "end": 245.398,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 245.798,
+      "end": 263.798,
+      "pause_after_ms": 750
+    }
+  ]
+}

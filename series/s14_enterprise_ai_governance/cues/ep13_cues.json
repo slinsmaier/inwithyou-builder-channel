@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "13",
+  "slug": "ai_incident_response_playbook",
+  "title": "The Corporate AI Incident Response Playbook (When An Agent Goes Rogue)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 248.01,
+  "act_starts": [
+    0.35,
+    45.648,
+    91.8,
+    141.886,
+    179.948,
+    215.634
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Tuesday 2:14 PM: The Viral Screenshot Nobody Practiced For",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Minute 0 To 2: Pull The 30-Second Kill Switch (Zero Code Deploy)",
+      "start_sec": 45.648
+    },
+    {
+      "act_num": 3,
+      "label": "Classify Severity In 3 Minutes: Sev-1 vs. Sev-2 vs. Sev-3",
+      "start_sec": 91.8
+    },
+    {
+      "act_num": 4,
+      "label": "Preserve Forensic Traces BEFORE Rolling Back Prompts Or Indexes",
+      "start_sec": 141.886
+    },
+    {
+      "act_num": 5,
+      "label": "Blameless Postmortem + Locking The Regression Eval + 30-Min Drills",
+      "start_sec": 179.948
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: 30-Sec Kill Switch, Preserve Traces, Drill Quarterly",
+      "start_sec": 215.634
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 28.79,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "cart",
+      "start": 29.54,
+      "end": 45.248,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "flag",
+      "start": 45.648,
+      "end": 75.18,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "revoking",
+      "start": 76.28,
+      "end": 91.4,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "severity",
+      "start": 91.8,
+      "end": 123.72,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "clock",
+      "start": 124.12,
+      "end": 141.136,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "forensic",
+      "start": 141.886,
+      "end": 169.102,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "exact",
+      "start": 169.852,
+      "end": 179.548,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "tabletop",
+      "start": 179.948,
+      "end": 197.252,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "calm",
+      "start": 197.652,
+      "end": 214.884,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "valve",
+      "start": 215.634,
+      "end": 238.494,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 239.594,
+      "end": 247.01,
+      "pause_after_ms": 400
+    }
+  ]
+}

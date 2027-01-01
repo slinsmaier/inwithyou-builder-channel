@@ -1,0 +1,179 @@
+{
+  "series_id": "s11",
+  "ep_num": "16",
+  "slug": "the_15_minute_forensic_premortem_capstone",
+  "title": "Outage Autopsies Capstone: The 15-Minute Pre-Mortem Ritual Before Launch",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 292.364,
+  "act_starts": [
+    0.35,
+    62.286,
+    115.902,
+    169.108,
+    213.41,
+    244.272,
+    266.974
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Fifteen Black Boxes Opened; One Shared Root Pattern",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Station 1 & 2 (Minutes 0\u20136): Data Vault & Traffic Pipes",
+      "start_sec": 62.286
+    },
+    {
+      "act_num": 3,
+      "label": "Station 3 & 4 (Minutes 6\u201312): Identity Walls & AI Policy Gates",
+      "start_sec": 115.902
+    },
+    {
+      "act_num": 4,
+      "label": "Station 5 (Minutes 12\u201315): Rollback Switch & Verified Recovery",
+      "start_sec": 169.108
+    },
+    {
+      "act_num": 5,
+      "label": "Automate the Walkaround With Our Series 11 AGENTS.md Pack",
+      "start_sec": 213.41
+    },
+    {
+      "act_num": 6,
+      "label": "Heroic 3 AM Firefighting vs. 15-Minute Pre-Flight Calm",
+      "start_sec": 244.272
+    },
+    {
+      "act_num": 7,
+      "label": "Series 11 Closed: Walk All Five Stations Before Every Takeoff",
+      "start_sec": 266.974
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 18.806,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "happy",
+      "start": 19.556,
+      "end": 39.572,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "walkaround",
+      "start": 39.972,
+      "end": 61.536,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "station",
+      "start": 62.286,
+      "end": 89.754,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "pipes",
+      "start": 90.854,
+      "end": 115.502,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "identity",
+      "start": 115.902,
+      "end": 140.526,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "agents",
+      "start": 141.276,
+      "end": 168.708,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "eject",
+      "start": 169.108,
+      "end": 191.548,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "notice",
+      "start": 192.298,
+      "end": 213.01,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "better",
+      "start": 213.41,
+      "end": 233.81,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "boring",
+      "start": 234.21,
+      "end": 243.522,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "sixteen",
+      "start": 244.272,
+      "end": 254.64,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "twelve",
+      "start": 255.04,
+      "end": 266.224,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "five",
+      "start": 266.974,
+      "end": 279.958,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "cleared",
+      "start": 280.358,
+      "end": 291.014,
+      "pause_after_ms": 750
+    }
+  ]
+}

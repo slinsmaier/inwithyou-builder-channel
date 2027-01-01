@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "04",
+  "slug": "data_classification_and_threat_model",
+  "title": "Capstone Ch 04: Data Classification & Threat Modeling Meridian Global",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 254.514,
+  "act_starts": [
+    0.35,
+    37.992,
+    87.526,
+    139.51,
+    187.244,
+    222.858
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why 20 Minutes Of Pre-Code Threat Modeling Saves 6 Weeks Of Rework",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Meridian Global's 4-Tier Data Classification Table",
+      "start_sec": 37.992
+    },
+    {
+      "act_num": 3,
+      "label": "Threats 1 & 2: Malicious Vendor PDF Prompt Injection + Spoofed Bank Swaps",
+      "start_sec": 87.526
+    },
+    {
+      "act_num": 4,
+      "label": "Threats 3, 4 & 5: Subsidiary Cross-Leak, Key Theft & EU Border Spill",
+      "start_sec": 139.51
+    },
+    {
+      "act_num": 5,
+      "label": "EU AI Act Risk Tier & Audit Classification On Paper",
+      "start_sec": 187.244
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 04 Locked: 4 Data Tiers + 5 Threats Mapped To Steel Controls",
+      "start_sec": 222.858
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.006,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "sensor",
+      "start": 23.756,
+      "end": 37.592,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "restricted",
+      "start": 37.992,
+      "end": 70.056,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "never",
+      "start": 70.456,
+      "end": 86.776,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "untrusted",
+      "start": 87.526,
+      "end": 120.946,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "master",
+      "start": 122.046,
+      "end": 139.11,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "subsidiary",
+      "start": 139.51,
+      "end": 168.886,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "frankfurt",
+      "start": 169.286,
+      "end": 186.494,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "limited",
+      "start": 187.244,
+      "end": 211.196,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "system",
+      "start": 211.946,
+      "end": 222.458,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "blueprint",
+      "start": 222.858,
+      "end": 244.59,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 245.69,
+      "end": 253.514,
+      "pause_after_ms": 400
+    }
+  ]
+}

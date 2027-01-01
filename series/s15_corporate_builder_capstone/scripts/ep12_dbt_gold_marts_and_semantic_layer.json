@@ -1,0 +1,224 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "12",
+  "slug": "dbt_gold_marts_and_semantic_layer",
+  "format": "capstone",
+  "phase": "Phase 2 · Core Data Vault, Security, Async Workers & dbt",
+  "title": "Capstone Ch 12: Meridian's dbt Bronze/Silver/Gold Marts & Certified Semantic Layer",
+  "youtube_title": "Corporate Builder Capstone Ch 12: Building dbt Gold Marts & One Certified Semantic Layer For CFOs + AI",
+  "mental_model": "Municipal Water Treatment Plant Delivering One Metered Tap To Both Executive Dashboards And AI",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "Phase Two wraps up! Never let CFO dashboards or BI queries hammer live production Postgres. Clara and Sam wire overnight ELT into Meridian's warehouse, build tested dbt Bronze/Silver/Gold models with SCD Type 2 pricing history, and publish one Certified Semantic Layer for both humans and AI.",
+  "tags": [
+    "dbt bronze silver gold marts",
+    "certified semantic layer bi and ai",
+    "scd type 2 pricing history sql",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 12",
+    "phase_tag": "PHASE 2 FINALE",
+    "headline": "dbt & Semantic Truth",
+    "graphic_kicker": "BRONZE -> SILVER -> GOLD MARTS",
+    "graphic_big": "1 TRUTH",
+    "graphic_sub": "CFO + AI SHARE ONE METRIC"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Pointing executive dashboards and Text-to-SQL AI bots directly at live production Postgres tables, locking up Procurement screens and letting dashboards invent conflicting 'Total Savings' formulas.",
+    "production_fix": "Sync Meridian Postgres tables nightly via CDC/ELT into an analytical warehouse, build Git-versioned `dbt` Bronze/Silver/Gold models with automated Write-Audit-Publish data tests and SCD Type 2 contract history, and expose ONE Certified Semantic Layer (`verified_spend_savings`) serving both CFO dashboards and AI Q&A.",
+    "prompt_to_probe_ai": "Scaffold Meridian Global's `dbt/` analytics pipeline: define Bronze raw mirrors from Postgres, Silver cleaned models with `scd_type_2` vendor rate history and strict `not_null`/`unique`/`relationships` data contract tests, Gold `fct_verified_savings` mart, and a Semantic Layer definition for `verified_savings_cents` consumed by both Thin BI dashboards and our AI agent.",
+    "arb_infosec_question": "Does our CFO executive dashboard query live production Postgres directly, and what stops Finance and Procurement from reporting two conflicting 'Verified Savings' numbers at the board meeting?",
+    "agent_rule": "Separate analytical reporting from production Postgres via ELT into tested `dbt` Bronze/Silver/Gold marts, preserve historical price changes with SCD Type 2, and serve both BI dashboards and AI copilots from one Certified Semantic Layer."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Never Point CFO Dashboards Or AI Bots At Live Production Postgres!",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Split OLTP & BI",
+        "left_tag": "PROD POSTGRES",
+        "left_text": "Live App Transactions",
+        "wall_text": "ELT SYNC",
+        "right_tag": "WAREHOUSE",
+        "right_text": "dbt Gold + BI + AI",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp opening connecting Series 13's Modern Data Platform straight to Meridian Global",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Twelve, closing out Phase Two of our Meridian Global Capstone! Remember our CFO's Pilot Gate from Chapter One: prove 250,000 dollars in verified spend savings! Watch the trap teams hit right here: they point Looker or a Text-to-SQL bot straight at live production Postgres! One giant five-year rollup query slows Procurement's upload screen to a crawl AND invents its own private savings formula!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring Series 13's municipal water plant mental model cleanly",
+          "trigger_word": "plant",
+          "pause_after_ms": 400,
+          "text": "Hold Series Thirteen's mental model: A Municipal Water Treatment Plant Filtering Raw River Data Into One Metered Tap Serving BOTH Executive Dashboards AND AI Agents! Live Postgres stays fast for transactions; our warehouse handles analytics cleanly!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Meridian's Clean dbt Bronze -> Silver -> Gold Pipeline",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "dbt 3-Layer Plant",
+        "nodes": [
+          "Bronze: Raw CDC Mirror",
+          "Silver: Clean + SCD2",
+          "WAP Data Contract Tests",
+          "Gold: Verified Savings"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "walking through Meridian's 3-stage dbt folder in plain English",
+          "trigger_word": "bronze",
+          "pause_after_ms": 400,
+          "text": "Inside Meridian's `dbt/` repo folder, data moves through three disciplined stages! Stage One, Bronze: raw nightly Change-Data-Capture mirrors from Postgres and NetSuite, untouched so you can always replay history. Stage Two, Silver: standardized currencies, stripped test records, and deduplicated vendor IDs!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding Write-Audit-Publish tests before anything reaches Gold",
+          "trigger_word": "publish",
+          "pause_after_ms": 1100,
+          "text": "Before a single row reaches Stage Three Gold marts, `dbt test` runs automated Write-Audit-Publish checks! <short pause> Zero null subsidiary IDs, zero duplicate invoice keys, zero broken vendor foreign keys, and exact cent-for-cent row-total reconciliation against Postgres! If one upstream NetSuite column shifts, the pipeline halts and alerts engineering BEFORE corrupting the CFO's morning chart!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "SCD Type 2 History: Why Last Quarter's Rate Card Never Rewrites Today",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "SCD Type 2",
+        "slip_title": "dim_rates.sql",
+        "lines": [
+          "SKU42 | $50 | Jan-Jun",
+          "SKU42 | $55 | Jul-Dec",
+          "-- Q1 stays exact!",
+          "valid_from..valid_to"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining Slowly Changing Dimension Type 2 cleanly with a concrete supplier renegotiation",
+          "trigger_word": "slowly",
+          "pause_after_ms": 750,
+          "text": "Watch how Slowly Changing Dimension Type Two saves our audit credibility! Suppose Acme Logistics renegotiates a pallet rate from fifty dollars up to fifty-five dollars in July. If you simply overwrite fifty with fifty-five, re-running Q1 reports suddenly makes March look wrong! Our Silver `dim_rate_cards` table stamps `valid_from` and `valid_to` dates on every version so historical Q1 numbers NEVER shift!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting how clean historical snapshots answer CFO questions instantly",
+          "trigger_word": "truthfully",
+          "pause_after_ms": 400,
+          "text": "Now when FP&A asks 'Did our July renegotiation actually save money versus last year's rate card?' one clean SQL query answers truthfully in two seconds!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "One Certified Semantic Layer + Dynamic PII Masking In The Warehouse",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "One Certified Metric",
+        "bad_tag": "BI LOGIC",
+        "bad_text": "3 Conflicting Formulas",
+        "bad_meta": "Boardroom Distrust",
+        "good_tag": "SEMANTIC",
+        "good_text": "1 Verified Definition",
+        "good_meta": "BI + AI Agree 100%",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "locking Meridian's single source of truth for Verified Spend Savings",
+          "trigger_word": "semantic",
+          "pause_after_ms": 400,
+          "text": "Next, we define Meridian's core business metrics ONCE inside our Git-reviewed Semantic Layer, NEVER duplicated inside three different BI dashboards! `verified_savings_cents` counts ONLY cancelled auto-renewals confirmed by Procurement plus overcharge credits formally confirmed by Finance AP, never speculative AI guesses!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "mirroring dynamic PII masking and subsidiary RBAC inside the warehouse too",
+          "trigger_word": "masking",
+          "pause_after_ms": 750,
+          "text": "And we apply dynamic PII masking plus warehouse RBAC matching our Postgres boundaries! Analysts can trend total European vendor spend cleanly while Restricted supplier bank IBANs stay masked (`****8821`) and raw German subsidiary names stay scoped strictly to authorized roles!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Thin BI Executive View & Zero Warehouse FinOps Surprises",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Thin BI + FinOps",
+        "rungs": [
+          "Zero SQL Hidden In Charts",
+          "Embedded Signed JWT View",
+          "Auto-Suspend After 60s",
+          "Hard Monthly Budget Cap"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "keeping BI thin and warehouse cloud bills tiny from day one",
+          "trigger_word": "thin",
+          "pause_after_ms": 750,
+          "text": "Our CFO executive view stays strictly Thin BI: charts render pre-computed Gold marts cleanly with zero secret business logic buried inside chart scripts! And on warehouse FinOps, we enable sixty-second auto-suspend, partition tables by invoice date, and cap monthly analytical compute well inside our pilot budget!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "celebrating the completion of Phase 2's rock-solid deterministic core",
+          "trigger_word": "platform",
+          "pause_after_ms": 400,
+          "text": "Look at what we just finished in Phase Two! Even BEFORE wiring a single AI agent, Meridian Global already has a rock-solid, secure, audited, multi-subsidiary Spend Platform delivering real value! Every single AI capability we add next sits cleanly on top of rock-solid security and exact financial truth!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Phase 2 Complete! Next Up: Phase 3, Guarded RAG, Verifiers, Blind Panels & Evals",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Phase 2 Complete!",
+        "stamp": "CORE PLATFORM LIVE",
+        "sub": "Postgres RLS · Okta SSO · Async S3 · dbt Gold",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "celebratory Phase 2 wrap bridging cleanly into Phase 3 (AI & Agentic Layer)",
+          "trigger_word": "foundation",
+          "pause_after_ms": 1100,
+          "text": "Phase Two of our Meridian Global Capstone is complete! <short pause> Normalized Postgres ledger, `FORCE RLS` walls, Okta SSO, async PDF mailroom, deterministic variance engine, and `dbt` Gold marts form an unbreakable foundation! Next up in Chapter Thirteen, kicking off Phase Three: wiring Meridian's Thin Regional ZDR AI Gateway, Permissioned RAG, Deterministic Claim Verifiers, Blind Legal Panels, and 5-Tier Eval CI!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Download Meridian's `dbt` Gold mart definitions and Semantic Layer YAML inside the Chapter Twelve study guide! See you in Phase Three!"
+        }
+      ]
+    }
+  ]
+}

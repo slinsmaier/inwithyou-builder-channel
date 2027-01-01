@@ -1,0 +1,179 @@
+{
+  "series_id": "s12",
+  "ep_num": "10",
+  "slug": "inline_browser_policy_and_writing_copilot",
+  "title": "Blueprint 26: Inline Browser-Extension Compliance & Writing Evaluator",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 286.702,
+  "act_starts": [
+    0.35,
+    60.486,
+    106.444,
+    145.684,
+    192.914,
+    224.112,
+    255.55
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Stopping Unapproved Claims Before Send",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Debounced Diff Triggering (Why Keystroke Calls Melt Budgets)",
+      "start_sec": 60.486
+    },
+    {
+      "act_num": 3,
+      "label": "Highlight First, Stream Suggestion, Click To Mutate",
+      "start_sec": 106.444
+    },
+    {
+      "act_num": 4,
+      "label": "Browser Extension InfoSec: Zero Keys & Narrow Domain Scope",
+      "start_sec": 145.684
+    },
+    {
+      "act_num": 5,
+      "label": "Policy Updates Without Re-Publishing Through the Chrome Web Store",
+      "start_sec": 192.914
+    },
+    {
+      "act_num": 6,
+      "label": "Metrics That Prove Value Without Spying On Employees",
+      "start_sec": 224.112
+    },
+    {
+      "act_num": 7,
+      "label": "Takeaway: Quiet, Scoped, Click-Only Assistance",
+      "start_sec": 255.55
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 18.278,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "promises",
+      "start": 19.028,
+      "end": 43.364,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "margin",
+      "start": 43.764,
+      "end": 59.736,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "pause",
+      "start": 60.486,
+      "end": 80.238,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "hybrid",
+      "start": 80.638,
+      "end": 105.694,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "underline",
+      "start": 106.444,
+      "end": 131.728,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "author",
+      "start": 132.828,
+      "end": 145.284,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "manifest",
+      "start": 145.684,
+      "end": 166.972,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "permissions",
+      "start": 167.372,
+      "end": 192.164,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "store",
+      "start": 192.914,
+      "end": 211.466,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "timeout",
+      "start": 211.866,
+      "end": 223.362,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "telemetry",
+      "start": 224.112,
+      "end": 244.992,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "enterprise",
+      "start": 245.742,
+      "end": 255.15,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "invade",
+      "start": 255.55,
+      "end": 276.898,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 277.998,
+      "end": 285.702,
+      "pause_after_ms": 400
+    }
+  ]
+}

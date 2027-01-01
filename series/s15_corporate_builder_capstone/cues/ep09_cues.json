@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "09",
+  "slug": "okta_sso_cookies_rbac_and_offboarding",
+  "title": "Capstone Ch 09: Okta OIDC SSO, HttpOnly Cookies, RBAC Matrix & 60s Offboarding",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 262.494,
+  "act_starts": [
+    0.35,
+    38.7,
+    90.996,
+    146.506,
+    187.736,
+    223.734
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Rule Zero Of Corporate Auth: Never Build A Custom Password Table",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Session Storage: HttpOnly Secure SameSite Cookies (Zero localStorage Tokens!)",
+      "start_sec": 38.7
+    },
+    {
+      "act_num": 3,
+      "label": "AuthN vs AuthZ: Locking Meridian's Crisp 4-Role RBAC Matrix On Every Route",
+      "start_sec": 90.996
+    },
+    {
+      "act_num": 4,
+      "label": "Every Sensitive Action Writes An Immutable Audit Log Row",
+      "start_sec": 146.506
+    },
+    {
+      "act_num": 5,
+      "label": "Automated AuthN, AuthZ & Instant-Offboarding CI Tests",
+      "start_sec": 187.736
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 09 Locked: Okta SSO, Locked Cookies, 4-Role RBAC & 60s Revoke",
+      "start_sec": 223.734
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.486,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "turnstile",
+      "start": 24.236,
+      "end": 38.3,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "cookie",
+      "start": 38.7,
+      "end": 64.812,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "deletes",
+      "start": 65.212,
+      "end": 89.896,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "matrix",
+      "start": 90.996,
+      "end": 125.7,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "duties",
+      "start": 126.45,
+      "end": 146.106,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "audit",
+      "start": 146.506,
+      "end": 167.65,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "grants",
+      "start": 168.05,
+      "end": 186.986,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "regressions",
+      "start": 187.736,
+      "end": 213.536,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "bundle",
+      "start": 214.286,
+      "end": 223.334,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "turnstiles",
+      "start": 223.734,
+      "end": 250.914,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 252.014,
+      "end": 261.494,
+      "pause_after_ms": 400
+    }
+  ]
+}

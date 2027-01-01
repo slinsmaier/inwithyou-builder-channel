@@ -1,0 +1,221 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "11",
+  "slug": "netsuite_sync_idempotency_and_variance_engine",
+  "format": "capstone",
+  "phase": "Phase 2 · Core Data Vault, Security, Async Workers & dbt",
+  "title": "Capstone Ch 11: NetSuite Invoice Sync, Idempotency Locks & Deterministic Variance Math",
+  "youtube_title": "Corporate Builder Capstone Ch 11: Zero-LLM Invoice Math, Webhook Signatures & Idempotency Locks",
+  "mental_model": "Automated Bank Clearinghouse Checking Exact Ink Ledger Stamps Before Releasing A Single Dollar",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "Every night, NetSuite sends hundreds of supplier invoice lines into Meridian's Spend Hub. Clara and Sam build a rock-solid, zero-LLM deterministic engine with webhook signature checks, database Idempotency-Keys, integer-cent variance math, and automatic hard holds on bank-account swaps.",
+  "tags": [
+    "netsuite invoice sync idempotency",
+    "deterministic python financial math vs llm",
+    "webhook hmac signature replay protection",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 11",
+    "phase_tag": "DETERMINISTIC ENGINE",
+    "headline": "Zero-LLM Invoice Math",
+    "graphic_kicker": "HMAC · IDEMPOTENCY · HARD HOLDS",
+    "graphic_big": "100% EXACT",
+    "graphic_sub": "PYTHON MATH CATCHES OVERCHARGES"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Feeding raw ERP invoices straight to an LLM asking 'Is this vendor overcharging us?' while skipping webhook HMAC verification and `Idempotency-Key` deduplication.",
+    "production_fix": "Verify inbound NetSuite webhooks via raw-body HMAC signatures plus timestamp replay windows, enforce database `UNIQUE` `external_invoice_id` and `Idempotency-Key` constraints, run 100% deterministic Python integer-cent arithmetic against confirmed `rate_card_items` inside ACID transactions, and trigger automatic dual-control hard holds on any vendor bank-routing mismatch.",
+    "prompt_to_probe_ai": "Build Meridian Global's deterministic NetSuite Invoice Reconciliation module (`invoices/reconcile.py`): verify HMAC webhook signatures and reject replays older than 5 minutes, deduplicate inbound events via a Postgres `UNIQUE` `event_id` table, compare invoice lines against confirmed `rate_card_items` in integer cents (zero LLM calls), flag >1% variances atomically, and hard-hold any bank IBAN mismatch.",
+    "arb_infosec_question": "If NetSuite retries the exact same webhook 5 times during a network hiccup, or an attacker spoofs an invoice with a changed bank IBAN, what guarantees zero duplicate alerts and an instant payout freeze?",
+    "agent_rule": "Keep invoice arithmetic, ERP deduplication, webhook HMAC verification, and bank-change fraud holds 100% deterministic in code and SQL with database `UNIQUE` idempotency keys and zero LLM involvement."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Invariant One In Action: Deterministic Code Owns Math, Cron & Fraud Holds",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Zero LLM Math",
+        "stat": "100% Deterministic",
+        "stat_label": "Exact Integer Cents In Python",
+        "sub": "FAST · CHEAP · AUDITABLE",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "reinforcing our #1 enterprise AI rule vividly",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Eleven! Watch where most corporate AI teams burn budget and destroy CFO trust! They dump nightly NetSuite invoices straight into an LLM prompt asking 'Hey AI, did this supplier overcharge us?' The model rounds decimals differently every Tuesday, hallucinates discounts, and costs thousands in tokens!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the automated bank clearinghouse mental model cleanly",
+          "trigger_word": "clearinghouse",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: An Automated Bank Clearinghouse Checking Exact Stamped Ledgers With Zero Guesswork! Remember our Universal Invariant One: LLMs help draft messy contract PDFs once; deterministic Python and SQL own EVERY SINGLE nightly invoice calculation!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Inbound Webhook & Sync Armor: HMAC Signatures + Replay Window + Event Dedup",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "3 Webhook Guards",
+        "nodes": [
+          "1. Raw HMAC Check",
+          "2. 5m Replay Cap",
+          "3. UNIQUE event_id",
+          "4. Async Queue"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "securing inbound ERP webhooks cleanly with three deterministic checks",
+          "trigger_word": "signature",
+          "pause_after_ms": 400,
+          "text": "First, armor our NetSuite invoice ingestion route! Never trust unsigned webhook JSON! Check One: verify the cryptographic HMAC signature over the raw request bytes using constant-time `compare_digest`. Check Two: reject any timestamp older than five minutes to kill replay attacks!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "wiring database-enforced UNIQUE event_id idempotency cleanly",
+          "trigger_word": "duplicate",
+          "pause_after_ms": 1100,
+          "text": "Check Three: handle shaky network retries! <short pause> Enterprise ERPs routinely deliver the exact same invoice webhook three times during outages. We insert every `external_event_id` into a Postgres table with a strict `UNIQUE` constraint! Duplicate deliveries hit a clean no-op `200 OK`, guaranteeing zero duplicate variance alerts and zero double-counted savings!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Exact Integer-Cent Variance Math Inside One ACID Transaction",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Exact Cent Math",
+        "slip_title": "reconcile.py",
+        "lines": [
+          "exp = qty * unit_cents",
+          "delta = billed - exp",
+          "if delta > exp // 100:",
+          "  flag_variance(tx)"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking through the 4-line deterministic Python math catching $1.4M in overcharges",
+          "trigger_word": "arithmetic",
+          "pause_after_ms": 750,
+          "text": "Now watch four lines of crystal-clear Python arithmetic catch Meridian's 1.4-million-dollar billing leak! For every incoming NetSuite line item, deterministic SQL joins the matching confirmed `rate_card_item` by vendor, SKU, and active date range. Python multiplies quantity times `unit_price_cents` in pure integers, compares against `billed_cents`, and flags any overcharge exceeding one percent!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "wrapping invoice ingestion + variance insert + audit row in one atomic transaction",
+          "trigger_word": "commits",
+          "pause_after_ms": 400,
+          "text": "Everything executes inside ONE Postgres `BEGIN/COMMIT` ACID transaction with zero Slack or email HTTP calls held inside open locks! Once Postgres commits, our async worker pings Finance AP with the exact dollar overcharge and highlighted contract PDF page number! Finance AP never wastes an afternoon hunting through folders just to verify one billed pallet fee!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Automatic Bank-Swap Fraud Hard Holds & Double-Tap Button Idempotency",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Fraud Hard Hold",
+        "left_tag": "NEW IBAN",
+        "left_text": "Differs From Master DB",
+        "wall_text": "HARD HOLD",
+        "right_tag": "DUAL CONTROL",
+        "right_text": "Human Phone Callback",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "activating Threat 2's deterministic anti-fraud hold from Chapter 04",
+          "trigger_word": "mismatch",
+          "pause_after_ms": 400,
+          "text": "Remember Threat Two from Chapter Four: business email compromise attackers slipping a fake bank IBAN onto a real vendor's invoice! Our deterministic engine compares the invoice's bank routing hash against Meridian's locked NetSuite master vendor table. ANY mismatch fires an immediate `BANK_MISMATCH_HOLD` blocking approval until Finance verifies by phone!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "protecting AP's 'Approve Dispute' button against shaky Wi-Fi double clicks",
+          "trigger_word": "key",
+          "pause_after_ms": 750,
+          "text": "And when Finance AP clicks 'Open Supplier Dispute,' the browser sends a unique `Idempotency-Key` header enforced by a Postgres `UNIQUE` index plus `SELECT FOR UPDATE` row locking! Double-tapping on airport Wi-Fi creates ONE dispute, NEVER two! Every retry receives the exact original dispute receipt cleanly!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "100% Offline Deterministic Unit Tests Catching Every Edge Case",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Offline Math Tests",
+        "rungs": [
+          "Exact +/-1% Edge",
+          "EUR vs USD Guard",
+          "5x Replay -> 1 Row",
+          "Bad IBAN -> Hold"
+        ],
+        "highlight_index": 3,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "proving zero-API-key testability in under 2 seconds",
+          "trigger_word": "edges",
+          "pause_after_ms": 750,
+          "text": "Because zero LLMs sit inside reconciliation, our pytest suite tests fifty tricky accounting edges offline in under two seconds! Multi-currency mismatches, expired contract dates, exact one-percent rounding boundaries, five-time duplicate webhook storms, and spoofed bank IBANs all pass with 100 percent mathematical repeatability!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting the CFO smile when seeing zero-token variance audits",
+          "trigger_word": "cost",
+          "pause_after_ms": 400,
+          "text": "Total AI token cost to reconcile ten thousand supplier invoice lines every month: ZERO dollars and ZERO cents! Deterministic math runs in milliseconds, scales linearly to millions of lines, and passes every external accounting audit without debate!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 11 Locked: Signed Webhooks, Idempotency & 100% Exact Cent Math",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 11 Complete",
+        "stamp": "VARIANCE ENGINE LIVE",
+        "sub": "HMAC Signed · Idempotent SQL · Bank-Swap Holds",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close transitioning into Chapter 12 (dbt Gold Marts & Semantic Layer)",
+          "trigger_word": "webhooks",
+          "pause_after_ms": 1100,
+          "text": "Chapter Eleven is locked! <short pause> Signed webhooks, database idempotency keys, exact integer-cent math, and bank-swap fraud holds now guard Meridian's money deterministically! Next up in Chapter Twelve, closing Phase Two: building Meridian's `dbt` Bronze/Silver/Gold pipeline and Certified Semantic Layer so the CFO and AI Copilots report one exact savings number!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab `reconcile. py` and our 50-case offline pytest suite inside the Chapter Eleven study guide! See you in Chapter Twelve!"
+        }
+      ]
+    }
+  ]
+}

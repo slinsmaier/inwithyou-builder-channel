@@ -59,12 +59,21 @@ def main() -> None:
         "episodes_youtube": len(uploaded_s01),
     }
 
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--by-series", action="store_true", help="Print per-series hours breakdown")
+    args = ap.parse_args()
+
+    series_rows = [("s01_system_arch_non_eng", 22, 22, s01_sec, s01_sec)]
+
     for sdir in sorted(SERIES_DIR.glob("s*_*")):
         if not sdir.is_dir():
             continue
         sname = sdir.name
         scripts = sorted((sdir / "scripts").glob("ep*.json"))
         yt_state = json.loads((sdir / "youtube_published.json").read_text()) if (sdir / "youtube_published.json").exists() else {"videos": {}}
+        s_scr = s_vid = 0.0
+        s_rcnt = 0
         for sp in scripts:
             d = json.loads(sp.read_text(encoding="utf-8"))
             ep = str(d["ep_num"]).zfill(2)
@@ -83,16 +92,25 @@ def main() -> None:
                 totals["audio_sec"] += dur_sec
 
             totals["scripted_sec"] += dur_sec
+            s_scr += dur_sec
             totals["episodes_scripted"] += 1
 
             if mp4_p.exists() and mp4_p.stat().st_size > 50000:
                 v_dur = ffprobe_dur(mp4_p) or dur_sec
                 totals["video_sec"] += v_dur
+                s_vid += v_dur
                 totals["episodes_rendered"] += 1
+                s_rcnt += 1
 
             if ep in yt_state.get("videos", {}):
                 totals["youtube_sec"] += dur_sec
                 totals["episodes_youtube"] += 1
+        series_rows.append((sname, len(scripts), s_rcnt, s_scr, s_vid))
+
+    if args.by_series:
+        print("=== PER-SERIES BREAKDOWN ===")
+        for sn, n_sc, n_rn, sec_sc, sec_rn in series_rows:
+            print(f"  {sn:<32} | eps={n_rn:>2}/{n_sc:<2} | scripted={sec_sc/3600:4.2f}h ({sec_sc/60:5.1f}m) | rendered={sec_rn/3600:4.2f}h")
 
     print(f"=== INWITHYOU 25-HOUR CHANNEL SCOREBOARD ===")
     for label, key in [

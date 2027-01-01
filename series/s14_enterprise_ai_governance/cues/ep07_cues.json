@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "07",
+  "slug": "build_vs_buy_vs_open_weights_tco",
+  "title": "True 3-Year TCO: Build vs. Buy AI SaaS vs. Self-Hosted Open Weights",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 242.706,
+  "act_starts": [
+    0.35,
+    39.888,
+    91.512,
+    125.206,
+    172.484,
+    213.93
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 'Free Open-Source Model' Proposal That Cost $300K A Year",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 3-Lane Decision Matrix: Commodity vs. Core Edge vs. Strict Egress",
+      "start_sec": 39.888
+    },
+    {
+      "act_num": 3,
+      "label": "The Hidden Maintenance Iceberg In Custom AI Apps",
+      "start_sec": 91.512
+    },
+    {
+      "act_num": 4,
+      "label": "The 4-Row TCO Napkin Table Every CFO Approves In 5 Minutes",
+      "start_sec": 125.206
+    },
+    {
+      "act_num": 5,
+      "label": "Avoid Fine-Tuning Too Early (Prompt + RAG Beats Custom Training 95% Of The Time)",
+      "start_sec": 172.484
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Buy Commodity, Build On Managed APIs, Price All 3 Years",
+      "start_sec": 213.93
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.294,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "factory",
+      "start": 27.044,
+      "end": 39.488,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "commodity",
+      "start": 39.888,
+      "end": 72.828,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "gapped",
+      "start": 73.928,
+      "end": 91.112,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "iceberg",
+      "start": 91.512,
+      "end": 107.472,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "markups",
+      "start": 107.872,
+      "end": 124.456,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "four",
+      "start": 125.206,
+      "end": 151.558,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "validate",
+      "start": 152.308,
+      "end": 172.084,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "tuning",
+      "start": 172.484,
+      "end": 194.468,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "distilling",
+      "start": 194.868,
+      "end": 213.18,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "honestly",
+      "start": 213.93,
+      "end": 234.822,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 235.922,
+      "end": 241.706,
+      "pause_after_ms": 400
+    }
+  ]
+}

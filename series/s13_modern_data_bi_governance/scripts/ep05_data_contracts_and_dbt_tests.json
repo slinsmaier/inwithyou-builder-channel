@@ -1,0 +1,219 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "05",
+  "slug": "data_contracts_and_dbt_tests",
+  "format": "core_course",
+  "phase": "Phase 2 · Transformation, Testing & Data Contracts",
+  "title": "Data Contracts & Automated dbt Tests (Catch Bad Numbers Before The CFO)",
+  "youtube_title": "Modern Data Platforms Ep 05: Data Contracts & Automated dbt Tests Explained",
+  "mental_model": "Water Quality Lab Running Chemical Tests Before Opening The Main City Valve",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "A fan-out join bug quietly doubles every enterprise customer's ARR on Tuesday night, and the CFO spots the impossible jump during a live investor call. Clara and Sam show how 4 basic dbt tests and a simple 1-page Data Contract stop corrupt numbers from ever publishing.",
+  "tags": [
+    "dbt tests not null unique explained",
+    "data contracts plain english",
+    "fan out join duplicate revenue bug",
+    "write audit publish data engineering",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 05",
+    "phase_tag": "DATA QUALITY GATES",
+    "headline": "Contracts & dbt Tests",
+    "graphic_kicker": "TEST BEFORE PUBLISH · 0 FAN-OUT",
+    "graphic_big": "4 TESTS",
+    "graphic_sub": "CATCH BUGS BEFORE THE CFO"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Overwriting live executive Gold tables directly every morning with zero automated uniqueness, null, referential, or row-count checks. letting silent fan-out joins double revenue overnight.",
+    "production_fix": "Enforce the 4 built-in dbt tests (`unique`, `not_null`, `accepted_values`, `relationships`) plus singular reconciliation tests (e.g., warehouse total revenue matches Stripe within $1) inside a Write-Audit-Publish gate backed by explicit producer-consumer Data Contracts.",
+    "prompt_to_probe_ai": "Add a complete data-quality safety net to our warehouse models: (1) dbt `schema.yml` enforcing `unique`, `not_null`, `accepted_values`, and `relationships` on every Silver/Gold key, (2) a singular reconciliation test verifying Gold ARR matches billing totals within 0.1 percent, and (3) a Write-Audit-Publish step that holds bad builds in staging instead of overwriting live BI tables.",
+    "arb_infosec_question": "If an upstream bug creates duplicate invoice rows or drops 40 percent of yesterday's orders, does our pipeline halt and page Data Ops automatically. or silently publish broken board numbers?",
+    "agent_rule": "Never publish a Gold analytical table without passing automated `unique`, `not_null`, `accepted_values`, referential, and financial reconciliation tests inside a Write-Audit-Publish gate."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Fan-Out Join That Quietly Doubled Revenue Overnight",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "The 2x Join Bug",
+        "stat": "1 Join -> 2x ARR",
+        "stat_label": "Silent Fan-Out Corrupts Board Deck",
+        "sub": "TEST DATA LIKE PRODUCTION CODE",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp high-stakes story opening",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Five! Here is the most embarrassing data outage in corporate life. An analyst joins `invoices` to `account_owners`. Last week each account had one owner; today Enterprise accounts have TWO co-owners! That harmless-looking SQL join silently duplicates every single enterprise invoice. and suddenly Q4 revenue jumps forty percent overnight!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the Water Quality Lab mental model cleanly",
+          "trigger_word": "valve",
+          "pause_after_ms": 400,
+          "text": "Think back to our Municipal Water Plant! Nobody opens the city water valve first and waits for citizens to notice cloudy tap water! A Water Quality Lab tests every batch BEFORE the valve opens! In analytics, those lab checks are automated dbt tests plus Data Contracts!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 4 Built-In dbt Tests That Catch 90% Of Data Disasters",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "4 dbt Tests",
+        "slip_title": "invoices.yml",
+        "lines": [
+          "id: [unique, not_null]",
+          "status: accepted_vals",
+          "acct: relationships",
+          "total: match Stripe"
+        ],
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "teaching the 4 built-in dbt tests in crystal-clear plain English",
+          "trigger_word": "unique",
+          "pause_after_ms": 750,
+          "text": "You do not need complex machine learning to catch ninety percent of analytics bugs! Four simple YAML tests in dbt do the heavy lifting! One: `unique` on `invoice_id`. catches that fan-out doubling bug in two seconds! Two: `not_null` on `amount_cents` and `customer_id`! Three: `accepted_values` catching surprise typos like `PAID_NEW`! Four: `relationships` verifying every invoice links to a real customer!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding the Finance-grade reconciliation test that CFOs adore",
+          "trigger_word": "reconciliation",
+          "pause_after_ms": 400,
+          "text": "Add one fifth killer check Finance adores: a cross-system reconciliation test! Compare the grand total inside your Gold `mart_revenue` table against raw Stripe settlement totals every morning! If they drift by more than one dollar, halt the build and page the owner!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Write-Audit-Publish (WAP): Keep Yesterday's Good Numbers If Today Fails",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Write-Audit-Publish",
+        "nodes": [
+          "1. Write Staging Table",
+          "2. Run All dbt Tests",
+          "3. PASS -> Atomic Swap",
+          "FAIL -> Hold & Page Ops"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the clean Write-Audit-Publish safety pattern",
+          "trigger_word": "atomic",
+          "pause_after_ms": 1100,
+          "text": "Never overwrite a live Gold table directly and test it afterward! <short pause> Use Write-Audit-Publish! Step One: write today's freshly computed rows into a temporary staging table! Step Two: run every dbt quality and reconciliation test against that staging table! Step Three: ONLY if 100 percent of tests pass green do you execute a one-millisecond atomic swap into production! If a test fails, executives still see clean yesterday data with a clear staleness banner while Data Ops fixes the bug!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting why calm staleness beats wrong published numbers",
+          "trigger_word": "verified",
+          "pause_after_ms": 400,
+          "text": "Every CFO in the world prefers a dashboard saying 'Updating. showing yesterday's verified close' over a live chart loudly screaming fake doubled revenue!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Data Contracts: Ending Silent Breaking Changes From App Teams",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Producer Data Contract",
+        "left_tag": "APP TEAM PR",
+        "left_text": "Drops amount_usd",
+        "wall_text": "CONTRACT CI",
+        "right_tag": "DATA PLATFORM",
+        "right_text": "Blocks Breaking Merge",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining Data Contracts in 25 seconds without enterprise fluff",
+          "trigger_word": "contract",
+          "pause_after_ms": 400,
+          "text": "Wait. dbt tests catch broken data AFTER an app engineer drops or renames a column! How do you stop silent breaking changes BEFORE they even merge? With a one-page Data Contract! Think of it as an API contract for critical database tables!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing the minimal practical shape of a real Data Contract",
+          "trigger_word": "owner",
+          "pause_after_ms": 750,
+          "text": "A practical Data Contract holds just four fields in Git: the table owner, the guaranteed column names and types, the freshness SLA, and a CI check inside the app repo! If an engineer tries renaming `subscription_status`, GitHub Actions flags the breaking contract right inside their Pull Request so both teams coordinate an expand-and-contract migration peacefully!"
+        }
+      ]
+    },
+    {
+      "label": "Alert Fatigue Killer: Severity Tiers For Data Tests",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Warn vs Halt Tests",
+        "left_tag": "SEVERITY: WARN",
+        "left_text": "Minor Marketing Null",
+        "wall_text": "TRIAGE",
+        "right_tag": "SEVERITY: ERROR",
+        "right_text": "Duplicate Revenue -> Halt",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "stopping teams from drowning in ignored Slack data alerts",
+          "trigger_word": "fatigue",
+          "pause_after_ms": 750,
+          "text": "Watch out for one operational killer: alert fatigue! If a missing UTM campaign tag on two blog leads halts the entire morning finance refresh, teams get angry and turn off EVERY test! Split dbt checks cleanly into two tiers: `severity: warn` for soft marketing anomalies, and `severity: error` ONLY for hard revenue, billing, and key-integrity breaks!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "routing alerts directly to the owning team",
+          "trigger_word": "routing",
+          "pause_after_ms": 400,
+          "text": "Tag every dbt model with an `owner_channel` like `#revops-alerts` or `#finance-data`! Routing each failure directly to the person who owns the upstream CRM or billing rule fixes root causes in hours instead of weeks!"
+        }
+      ],
+      "act_num": 5
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: 4 Tests + WAP + 1-Page Contract = Trusted Board Data",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 05 Rule",
+        "stamp": "AUDIT BEFORE PUBLISH",
+        "sub": "Unique · Not Null · Reconcile · Producer Contract",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 06 (Semantic Layer)",
+          "trigger_word": "gate",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Five! <short pause> Wire the four built-in dbt tests plus financial reconciliation behind a Write-Audit-Publish gate, and wrap critical source tables in lightweight Data Contracts! Next up in Episode Six: the Semantic Layer. defining Net Dollar Retention once so Tableau, Excel, and AI agents agree to the exact penny!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "clean wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our starter `schema. yml` test pack and 1-page Data Contract template inside the Episode Five study guide!"
+        }
+      ]
+    }
+  ]
+}

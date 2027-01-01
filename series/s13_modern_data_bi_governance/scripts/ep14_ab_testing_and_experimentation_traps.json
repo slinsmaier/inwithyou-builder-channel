@@ -1,0 +1,220 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "14",
+  "slug": "ab_testing_and_experimentation_traps",
+  "format": "core_course",
+  "phase": "Phase 5 · Streaming, Experiments, AI Data & FinOps",
+  "title": "A/B Testing & Experimentation Traps (Peeking, SRM & Vanity Wins)",
+  "youtube_title": "Modern Data Platforms Ep 14: A/B Testing Traps For Non-Engineers (Peeking, SRM & Guardrails)",
+  "mental_model": "Clinical Coin-Toss Trial With Sealed Envelopes Until The Final Whistle Blows",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "A product team celebrates a '+14% conversion win' on day two of an A/B test, rolls it out to 100% of customers, and watches real monthly revenue stay completely flat. Clara and Sam explain peeking bias, Sample Ratio Mismatch, novelty effects, and guardrail metrics in plain English.",
+  "tags": [
+    "ab testing mistakes for product managers",
+    "sample ratio mismatch srm plain english",
+    "peeking bias experimentation statistics",
+    "guardrail metrics product analytics",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 14",
+    "phase_tag": "EXPERIMENTATION",
+    "headline": "Avoid Fake A/B Wins",
+    "graphic_kicker": "NO PEEKING · CHECK SRM",
+    "graphic_big": "50 / 50?",
+    "graphic_sub": "RUN FULL CYCLES · GUARD REVENUE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Stopping an experiment the first morning p-value dips below 0.05, ignoring broken 54/46 traffic splits, and celebrating higher click-through while quietly tanking retention or latency.",
+    "production_fix": "Pre-register ONE primary metric, fixed sample size, and full weekly business cycles before launch; check automated Sample Ratio Mismatch (SRM) on every test; and attach mandatory guardrail metrics (latency, crash rate, churn/refunds) that veto fake wins.",
+    "prompt_to_probe_ai": "Review our A/B experiment design before launch: verify minimum sample size for our baseline conversion rate, lock 1 primary metric plus 3 guardrail metrics (p95 latency, errors, refunds), require at least 2 full weekly cycles to absorb weekday effects, and add an automated Sample Ratio Mismatch chi-square check.",
+    "arb_infosec_question": "Before we ship an AI feature that boosted click rate by 12 percent in a 3-day test, did we check Sample Ratio Mismatch, full weekly cycles, and support-ticket / refund guardrails?",
+    "agent_rule": "Never call an experiment winner early on noisy daily spikes; pre-register sample size, primary KPI, and guardrail vetoes, run full weekly cycles, and invalidate any test failing Sample Ratio Mismatch."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The '+14% Conversion Win' That Never Showed Up In Monthly Revenue",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Phantom A/B Wins",
+        "stat": "+14% -> 0% Real",
+        "stat_label": "Early Peeking Creates Noise Wins",
+        "sub": "PRE-REGISTER BEFORE LAUNCH",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp relatable opening calling out the phantom-win phenomenon",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Fourteen! Every leadership team has seen this mystery. Product ships twenty 'winning' A/B tests all year claiming five to fifteen percent lifts each. yet total annual revenue barely moved one percent! Where did all those 'statistically significant' wins disappear? Straight into four classic experimentation traps!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the sealed clinical trial mental model cleanly",
+          "trigger_word": "whistle",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Clinical Trial With Sealed Results Envelopes Until The Final Whistle Blows! <short pause> Calling a basketball game winners-only at minute four just because your team hit two lucky three-pointers guarantees false victories!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Trap 1 & 2: The Peeking Fallacy & Missing Weekly Business Cycles",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Stop Peeking",
+        "bad_tag": "PEEK",
+        "bad_text": "Stop Day 2 Spike",
+        "bad_meta": "30% False Wins",
+        "good_tag": "LOCKED",
+        "good_text": "Fixed Sample Size",
+        "good_meta": "2 Weekly Cycles",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining peeking bias in crystal-clear non-math terms",
+          "trigger_word": "peeking",
+          "pause_after_ms": 1100,
+          "text": "Trap One is Peeking! <short pause> Suppose you check your A/B chart every morning and stop the second it hits ninety-five percent confidence. Your REAL false-positive error rate jumps from five percent to over thirty percent! Always pre-register your target sample size BEFORE launch and wait until the timer hits zero!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding Trap 2 (weekday vs weekend behavior and novelty spikes)",
+          "trigger_word": "novelty",
+          "pause_after_ms": 400,
+          "text": "Trap Two is stopping mid-week! Enterprise B2B buyers act totally differently on Tuesday morning than Saturday afternoon! Plus brand-new buttons trigger a three-day novelty spike where curious users click just to see what changed! Run every serious experiment for at least two full seven-day cycles!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Trap 3: Sample Ratio Mismatch (The Silent Bug That Ruins 10% Of Tests)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Check SRM First",
+        "left_tag": "CONTROL A",
+        "left_text": "50,000 Users (50%)",
+        "wall_text": "SRM BUG!",
+        "right_tag": "VARIANT B",
+        "right_text": "46,200 Users (48%)",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "teaching Sample Ratio Mismatch as every builder's #1 BS detector",
+          "trigger_word": "mismatch",
+          "pause_after_ms": 400,
+          "text": "Trap Three is the single sharpest BS detector in experimentation: Sample Ratio Mismatch, or SRM! Suppose you configured a clean fifty-fifty split, yet Control got fifty thousand users while Variant B got forty-six thousand two hundred! Do NOT trust ANY metric on that page! Something broke!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "giving the real reason SRM happens in production apps",
+          "trigger_word": "crashing",
+          "pause_after_ms": 750,
+          "text": "Usually Variant B is crashing on older Safari browsers or loading slowly so impatient users bounce before the tracking pixel fires! The surviving Variant B users look artificially enthusiastic, creating a fake 'winner' from a broken feature! Always run an automated SRM check first and throw out any failing test immediately!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Trap 4: Celebrating Clicks While Wrecking Guardrail Metrics",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Primary + Guards",
+        "slip_title": "EXP.yaml",
+        "lines": [
+          "primary: paid_checkout",
+          "guard1: latency <400ms",
+          "guard2: refund flat",
+          "guard3: tickets flat"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining Guardrail Metrics as hard vetoes against local optimization",
+          "trigger_word": "guardrail",
+          "pause_after_ms": 750,
+          "text": "Trap Four is optimizing a flashy click metric while quietly hurting the company! An aggressive pop-up might lift free trial sign-ups twelve percent while tripling angry support tickets and forty-eight-hour cancellations! Lock ONE primary decision metric and three mandatory Guardrail Metrics. latency, error rate, and refunds! Any red guardrail vetoes the launch automatically!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting this directly to AI model and prompt A/B tests",
+          "trigger_word": "cost",
+          "pause_after_ms": 400,
+          "text": "When testing a new AI prompt or model upgrade, add Token Cost Per Session and Refusal Accuracy to your guardrails! A tiny UX lift should never double your monthly LLM bill! Always assign users to Control or Variant using a deterministic hash of user ID plus experiment ID so refreshing the page never flips someone mid-test!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "When NOT To A/B Test (Low-Traffic Corporate Apps)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Low-Traffic Plan",
+        "rungs": [
+          "<500 Users? Skip A/B",
+          "Watch 10 Live Users",
+          "Check Pre/Post Trend",
+          "Gate Behind Flag"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "giving honest real-world advice for internal B2B apps with small user bases",
+          "trigger_word": "traffic",
+          "pause_after_ms": 400,
+          "text": "Wait. be brutally honest about traffic volume! If your internal Finance tool has three hundred weekly employees, an A/B test needs two years to hit statistical significance! Never fake statistics on tiny internal audiences!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing what actually works on small corporate apps instead",
+          "trigger_word": "flag",
+          "pause_after_ms": 750,
+          "text": "For small enterprise apps, skip statistical A/B splits completely! Ship behind a feature flag, watch ten real employees complete the workflow live, measure task completion time before and after, and ship cleanly! Keep a shared experiment archive recording BOTH winning and losing tests so new PMs stop re-running failed ideas six months later! Institutional memory multiplies product learning speed!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Pre-Register, Check SRM, Honor Guardrails",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 14 Rule",
+        "stamp": "NO PEEK · CHECK SRM",
+        "sub": "Full Weekly Cycles · Guardrail Vetoes · Real Volume",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 15 (AI-Ready Data & Vector Sync)",
+          "trigger_word": "mismatch",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Fourteen! <short pause> Pre-register sample size and one primary metric, run full weekly cycles, throw out any test failing Sample Ratio Mismatch, and let guardrail metrics veto fake wins! Next up in Episode Fifteen: AI-Ready Data Platforms. keeping vector indexes and document permissions synced cleanly with your warehouse!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 1-Page Experiment Pre-Registration Template and SRM checker inside the Episode Fourteen study guide!"
+        }
+      ]
+    }
+  ]
+}

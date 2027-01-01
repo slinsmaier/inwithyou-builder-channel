@@ -32,6 +32,7 @@ SERIES_DRIVE_NAMES = {
     "s12_build_it_right_s2_agentic": "S12 - Build It Right S2 (Agentic & Vertical AI)",
     "s13_modern_data_bi_governance": "S13 - Modern Data Platforms, dbt & BI Governance",
     "s14_enterprise_ai_governance": "S14 - Enterprise AI Governance & Org Playbooks",
+    "s15_corporate_builder_capstone": "S15 - The Corporate Builder Capstone",
 }
 
 

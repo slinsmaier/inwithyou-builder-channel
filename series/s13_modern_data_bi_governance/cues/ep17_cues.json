@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "17",
+  "slug": "warehouse_finops_and_query_cost_control",
+  "title": "Warehouse FinOps: Stopping Runaway Query Bills & Attributing Spend",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 247.65,
+  "act_starts": [
+    0.35,
+    37.392,
+    80.928,
+    121.63,
+    167.564,
+    215.418
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Silent $4K -> $28K Monthly Warehouse Creep",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Lever 1 & 2: Date Partitioning, Clustering & Banning `SELECT *`",
+      "start_sec": 37.392
+    },
+    {
+      "act_num": 3,
+      "label": "Lever 3 & 4: Query Attribution Tags + Auto-Suspend & Scan Breakers",
+      "start_sec": 80.928
+    },
+    {
+      "act_num": 4,
+      "label": "Lever 5: The 15-Minute Friday Top-10 Expensive Queries Ritual",
+      "start_sec": 121.63
+    },
+    {
+      "act_num": 5,
+      "label": "Watching AI Copilot Query Costs Separately From Human BI",
+      "start_sec": 167.564
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Partition, Ban SELECT *, Tag Spend, Review Top 10",
+      "start_sec": 215.418
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 21.422,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "meters",
+      "start": 22.172,
+      "end": 36.992,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "partitioning",
+      "start": 37.392,
+      "end": 61.332,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "columns",
+      "start": 62.432,
+      "end": 80.528,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "tags",
+      "start": 80.928,
+      "end": 103.752,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "breakers",
+      "start": 104.152,
+      "end": 120.88,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "friday",
+      "start": 121.63,
+      "end": 145.222,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "showback",
+      "start": 145.972,
+      "end": 167.164,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "lane",
+      "start": 167.564,
+      "end": 183.956,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "revenue",
+      "start": 184.356,
+      "end": 214.668,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "levers",
+      "start": 215.418,
+      "end": 238.782,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 239.882,
+      "end": 246.65,
+      "pause_after_ms": 400
+    }
+  ]
+}

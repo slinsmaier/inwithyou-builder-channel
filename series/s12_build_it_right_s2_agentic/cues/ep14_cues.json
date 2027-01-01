@@ -1,0 +1,179 @@
+{
+  "series_id": "s12",
+  "ep_num": "14",
+  "slug": "realtime_treasury_and_fraud_anomaly_desk",
+  "title": "Blueprint 30: Real-Time Treasury Wire & Fraud Anomaly Command Desk",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 326.278,
+  "act_starts": [
+    0.35,
+    67.566,
+    122.55,
+    170.836,
+    219.17,
+    255.192,
+    290.086
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Stopping $400K Vendor Bank-Swap Scams",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Separate Physics From Policy (The Board Proxy Pattern)",
+      "start_sec": 67.566
+    },
+    {
+      "act_num": 3,
+      "label": "Dual-Surface Always-On Architecture: Zero-Token Cron + Interactive Chat",
+      "start_sec": 122.55
+    },
+    {
+      "act_num": 4,
+      "label": "Hardening The Scheduler Endpoint: X-Trigger-Key & Two-Gate Alerts",
+      "start_sec": 170.836
+    },
+    {
+      "act_num": 5,
+      "label": "Dual-Human Callback Verification & Release Audit Trail",
+      "start_sec": 219.17
+    },
+    {
+      "act_num": 6,
+      "label": "Offline Replay Tests Against Real Fraud Scenarios",
+      "start_sec": 255.192
+    },
+    {
+      "act_num": 7,
+      "label": "Takeaway: Mechanical Holds, Zero-Token Cron, Dual-Control Release",
+      "start_sec": 290.086
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 24.542,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "routing",
+      "start": 25.292,
+      "end": 47.276,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "interlock",
+      "start": 47.676,
+      "end": 66.816,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "physics",
+      "start": 67.566,
+      "end": 100.77,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "immune",
+      "start": 101.87,
+      "end": 122.15,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "surface",
+      "start": 122.55,
+      "end": 148.35,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "briefing",
+      "start": 148.75,
+      "end": 170.086,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "digest",
+      "start": 170.836,
+      "end": 206.116,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "negation",
+      "start": 206.866,
+      "end": 218.77,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "callback",
+      "start": 219.17,
+      "end": 242.546,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "delivery",
+      "start": 242.946,
+      "end": 254.442,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "offline",
+      "start": 255.192,
+      "end": 278.232,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "fraudulent",
+      "start": 278.982,
+      "end": 289.686,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "mechanical",
+      "start": 290.086,
+      "end": 310.858,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 311.958,
+      "end": 325.278,
+      "pause_after_ms": 400
+    }
+  ]
+}

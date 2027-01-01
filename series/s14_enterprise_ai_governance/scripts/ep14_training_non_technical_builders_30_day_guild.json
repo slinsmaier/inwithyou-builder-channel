@@ -1,0 +1,222 @@
+{
+  "series_id": "s14",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "ep_num": "14",
+  "slug": "training_non_technical_builders_30_day_guild",
+  "format": "core_course",
+  "phase": "Phase 4 · Org Design, Training & Red-Teaming",
+  "title": "Training Non-Technical Builders Safely (The 30-Day Corporate Guild)",
+  "youtube_title": "Enterprise AI Governance Ep 14: The 30-Day Corporate AI Builder Guild (Zero Boring Webinars)",
+  "mental_model": "Drivers-Ed Closed Course Earning A Real License Before Entering Interstate Traffic",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · GOVERNANCE & OPS LEAD",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "Companies buy 500 AI licenses and run one sleepy 60-minute prompt webinar; thirty days later only 12% of employees use AI beyond rewriting emails. Clara and Sam lay out a hands-on 30-Day Builder Guild that trains PMs, Ops, and Finance to ship safe, real workflows.",
+  "tags": [
+    "corporate ai training guild non engineers",
+    "ai enablement cohort 30 day program",
+    "upskilling pm ops finance ai builders",
+    "safe citizen developer certification",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S14 · EP 14",
+    "phase_tag": "TEAM ENABLEMENT",
+    "headline": "30-Day Builder Guild",
+    "graphic_kicker": "HANDS-ON COHORT · REAL WORKFLOW",
+    "graphic_big": "4 WEEKS",
+    "graphic_sub": "SHIP 1 REAL TOOL PER PERSON"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Buying expensive org-wide AI seats paired only with a passive 1-hour 'intro to prompting' webinar. yielding 12% adoption and zero real operational workflow improvement.",
+    "production_fix": "Run hands-on 30-day Builder Guild cohorts of 15 to 25 cross-functional learners: Week 1 Safety & Paved Tools, Week 2 Spec Writing + `AGENTS.md` Guardrails, Week 3 Build 1 Real Department Workflow on Synthetic Data, Week 4 ARB Pitch + Demo Day earning a 'Cleared Corporate Builder' badge.",
+    "prompt_to_probe_ai": "Design a 30-Day Corporate AI Builder Guild syllabus for 20 non-technical builders across Finance, Sales Ops, and Legal: outline 4 weekly 60-minute working labs, 1 real scoped deliverable per participant, clear synthetic-data safety rules, a graduation rubric checked by InfoSec, and a post-cohort mentor loop.",
+    "arb_infosec_question": "Before we hand non-engineers AI coding tools and staging cloud sandboxes, what practical hands-on safety certification proves they understand PII walls, `AGENTS.md` interrogation, and human approval gates?",
+    "agent_rule": "Replace passive AI prompt webinars with hands-on 30-day Builder Guild cohorts where non-technical staff earn a Cleared Builder license by shipping one scoped, `AGENTS.md`-checked workflow on synthetic data."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $200K Seat License Rollout That Stuck At 12% Usage",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Webinars Don't Stick",
+        "stat": "12% Real Usage",
+        "stat_label": "Passive Slides Create Zero Builders",
+        "sub": "LEARN BY SHIPPING 1 REAL WORKFLOW",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp honest opening every HR and Ops leader instantly recognizes",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Fourteen! Watch how ninety percent of corporate AI training flops! Leadership buys five hundred enterprise seats, hires a speaker for one sleepy sixty-minute webinar on 'ten cute prompt tricks,' and declares victory! Thirty days later, telemetry reveals only twelve percent of staff use AI beyond polishing short emails!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the drivers-ed closed-course mental model cleanly",
+          "trigger_word": "license",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Drivers-Ed On A Closed Practice Course Earning A Real License Before Entering Highway Traffic! <short pause> Nobody learns to drive by watching slides about steering wheels! Turn passive seat holders into confident builders with a hands-on Thirty-Day AI Builder Guild!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 4-Week Guild Syllabus: 60 Minutes A Week, 1 Real Deliverable",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4-Week Guild Track",
+        "rungs": [
+          "W1: Policy & Stack",
+          "W2: Spec + AGENTS.md",
+          "W3: Build (Fake Data)",
+          "W4: Demo + ARB Gate"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking smoothly through all 4 weekly working sessions",
+          "trigger_word": "weeks",
+          "pause_after_ms": 1100,
+          "text": "Run tight cohorts of fifteen to twenty-five cross-functional volunteers over four weeks! <short pause> Week One covers your one-page Green-Amber-Red AI policy, picking ONE painful weekly task from their real job! Week Two teaches writing a one-page spec and dropping `AGENTS. md` guardrails into the starter repo! Week Three is pure hands-on building inside a safe staging sandbox using synthetic fake data! Week Four is live three-minute Demo Day where Security and Ops review every prototype cleanly!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "pointing out why bringing a REAL painful job task changes engagement 10x",
+          "trigger_word": "hate",
+          "pause_after_ms": 400,
+          "text": "Never assign fake toy exercises like 'write a haiku about coffee'! When a Finance analyst spends Week Three automating the exact Friday spreadsheet reconciliation they genuinely hate, completion rates jump past ninety percent!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 'Cleared Corporate Builder' License (Unlocking Sandbox Access Safely)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Builder License Gate",
+        "slip_title": "BUILDER.badge",
+        "lines": [
+          "quiz: 100% policy",
+          "app: 1 AGENTS.md build",
+          "git: 0 secrets",
+          "grant: sandbox + $50"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "linking Guild graduation directly to technical staging permissions",
+          "trigger_word": "unlocks",
+          "pause_after_ms": 400,
+          "text": "Tie graduation to real technical privileges! Passing the policy quiz and shipping one clean, secret-free prototype earns an employee their 'Cleared Corporate Builder' badge inside Okta! That badge automatically unlocks a personal staging sandbox plus a fifty-dollar monthly ZDR API budget!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing why Security loves tiered builder certification",
+          "trigger_word": "proven",
+          "pause_after_ms": 750,
+          "text": "InfoSec sleeps soundly because every person holding staging cloud credentials has actually PROVEN they know PII walls, RLS isolation, and human approval gates in practice! Renew that license annually with a quick ten-minute policy refresher so company safety habits never drift!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Graduates Mentor Cohort 2 (Self-Scaling Viral Internal Flywheel)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Viral Mentor Flywheel",
+        "nodes": [
+          "Cohort 1 (20 Builders)",
+          "Top 5 Become Mentors",
+          "Cohort 2 (40 Builders)",
+          "Org-Wide Fluent Culture"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining how to scale across 500 employees without hiring a giant L&D team",
+          "trigger_word": "mentors",
+          "pause_after_ms": 750,
+          "text": "How do you train three hundred employees without burning out your central Hub engineers? Recruit your top five enthusiastic graduates from Cohort One as peer Mentors for Cohort Two! A Finance manager teaching another Finance analyst speaks their exact business language ten times better than an outside consultant!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting how to keep the 25-hour InWithYou library working asynchronously",
+          "trigger_word": "punchy",
+          "pause_after_ms": 400,
+          "text": "Pair those weekly working labs with punchy five-minute video episodes as pre-work. zero boring lectures during live sessions, leaving all sixty minutes for real building and Q&A!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Give Managers Air Cover: Protect 3 Hours A Week During The Cohort",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Protect Learning Time",
+        "bad_tag": "NIGHT",
+        "bad_text": "Weekend Only",
+        "bad_meta": "70% Drop Out",
+        "good_tag": "SPONSORED",
+        "good_text": "3 Hrs/Wk Paid",
+        "good_meta": "92% Ship Tools",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "removing the #1 hidden reason busy corporate employees drop out",
+          "trigger_word": "protected",
+          "pause_after_ms": 400,
+          "text": "One critical leadership detail: ask each participant's manager to sign off on THREE protected hours a week for four weeks! Asking busy Ops leads to build prototypes strictly at ten PM guarantees seventy percent dropout! Twelve protected hours routinely produce tools saving hundreds of hours all year!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "wrapping with visible Demo Day celebration for leadership",
+          "trigger_word": "cheering",
+          "pause_after_ms": 750,
+          "text": "Invite the CEO and CFO to watch the final fifteen minutes of Demo Day! Nothing accelerates safe company-wide fluency faster than executives cheering a real Ops builder's live prototype! Post every graduate's two-minute loom demo inside your internal builder channel so peers across other regions get inspired to join the next cohort immediately! Teams earn lasting confidence fast!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: 4-Week Cohorts, Real Work, Cleared Builder Licenses",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 14 Rule",
+        "stamp": "SHIP TO EARN BADGE",
+        "sub": "30-Day Guild · 3 Protected Hrs/Wk · Peer Mentors",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 15 (Executive AI Steering Committee)",
+          "trigger_word": "cleared",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Fourteen! <short pause> Ditch passive prompt webinars for thirty-day hands-on Builder Guild cohorts where non-engineers ship one real synthetic-data workflow to earn their Cleared Builder license! Next up in Episode Fifteen: running an Executive AI Steering Committee with zero slide theater and real weekly decisions!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Download our complete 4-Week Builder Guild Syllabus and Manager Sign-Off note inside the Episode Fourteen study guide!"
+        }
+      ]
+    }
+  ]
+}

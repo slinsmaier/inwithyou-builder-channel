@@ -1,0 +1,179 @@
+{
+  "series_id": "s12",
+  "ep_num": "09",
+  "slug": "x402_pay_per_call_research_agent",
+  "title": "Blueprint 25: Pay-Per-Call x402 Market & Patent Research Agent",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 322.27,
+  "act_starts": [
+    0.35,
+    67.518,
+    118.302,
+    165.988,
+    213.122,
+    247.584,
+    285.214
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Killing $180K in Idle Seat Subscriptions",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "How HTTP 402 Negotiation Actually Works Under the Hood",
+      "start_sec": 67.518
+    },
+    {
+      "act_num": 3,
+      "label": "The Deterministic Treasury Policy Gate (Zero LLM Trust)",
+      "start_sec": 118.302
+    },
+    {
+      "act_num": 4,
+      "label": "Zero-Cost Offline Testing: Local seller.py + Base Sepolia Testnet",
+      "start_sec": 165.988
+    },
+    {
+      "act_num": 5,
+      "label": "Handling Price Spikes & Graceful Fallback Without Crashing",
+      "start_sec": 213.122
+    },
+    {
+      "act_num": 6,
+      "label": "ARB & Finance Sign-Off: 5 Non-Negotiable x402 Controls",
+      "start_sec": 247.584
+    },
+    {
+      "act_num": 7,
+      "label": "Takeaway: Your 30-Second x402 Builder Prompt",
+      "start_sec": 285.214
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.606,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "subscriptions",
+      "start": 24.356,
+      "end": 47.06,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "transponder",
+      "start": 47.46,
+      "end": 66.768,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "handshake",
+      "start": 67.518,
+      "end": 96.054,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "naive",
+      "start": 96.454,
+      "end": 117.202,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "deterministic",
+      "start": 118.302,
+      "end": 148.59,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "cache",
+      "start": 149.34,
+      "end": 165.588,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "sepolia",
+      "start": 165.988,
+      "end": 190.804,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "ledger",
+      "start": 191.204,
+      "end": 212.372,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "blocked",
+      "start": 213.122,
+      "end": 233.546,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "fabricating",
+      "start": 233.946,
+      "end": 246.834,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "wallet",
+      "start": 247.584,
+      "end": 270.312,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "metered",
+      "start": 271.062,
+      "end": 284.814,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "propose",
+      "start": 285.214,
+      "end": 308.53,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 309.63,
+      "end": 321.27,
+      "pause_after_ms": 400
+    }
+  ]
+}

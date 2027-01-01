@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "09",
+  "slug": "token_unit_economics_and_margin_defense",
+  "title": "Token Unit Economics, Caching & Defending SaaS Gross Margins",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 243.906,
+  "act_starts": [
+    0.35,
+    43.776,
+    85.51,
+    131.878,
+    175.34,
+    213.402
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The '$29 Unlimited AI' Launch That Cut Gross Margin In Half",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Measure One North-Star Metric: Cost Per Completed Task (p50 & p99)",
+      "start_sec": 43.776
+    },
+    {
+      "act_num": 3,
+      "label": "The 4 Engineering Levers That Slash Token Costs 80% Overnight",
+      "start_sec": 85.51
+    },
+    {
+      "act_num": 4,
+      "label": "Pricing & Packaging AI So Customers Love It And Finance Wins",
+      "start_sec": 131.878
+    },
+    {
+      "act_num": 5,
+      "label": "Checking Margin Health Every Month Alongside Cloud Hosting",
+      "start_sec": 175.34
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Meter Cost Per Task, Cache Prefixes, Route Flash-First",
+      "start_sec": 213.402
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 29.63,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "plate",
+      "start": 30.38,
+      "end": 43.376,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "tail",
+      "start": 43.776,
+      "end": 70.8,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "output",
+      "start": 71.55,
+      "end": 85.11,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "caching",
+      "start": 85.51,
+      "end": 114.178,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "trim",
+      "start": 115.278,
+      "end": 131.478,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "credits",
+      "start": 131.878,
+      "end": 156.67,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "showback",
+      "start": 157.42,
+      "end": 174.94,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "margin",
+      "start": 175.34,
+      "end": 192.476,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "tailwind",
+      "start": 192.876,
+      "end": 212.652,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "profitable",
+      "start": 213.402,
+      "end": 234.894,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 235.994,
+      "end": 242.906,
+      "pause_after_ms": 400
+    }
+  ]
+}

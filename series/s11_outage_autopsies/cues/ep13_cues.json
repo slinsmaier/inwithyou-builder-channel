@@ -1,0 +1,179 @@
+{
+  "series_id": "s11",
+  "ep_num": "13",
+  "slug": "the_silently_dropped_dead_letter_queue",
+  "title": "The Unmonitored Dead-Letter Queue That Hid $340,000 in Uninvoiced Orders",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 257.252,
+  "act_starts": [
+    0.35,
+    57.378,
+    97.698,
+    125.104,
+    174.674,
+    209.544,
+    227.47
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box Day 19: Green Uptime Dashboards, $340K Missing",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: A Return-to-Sender Bin Inside a Locked Closet",
+      "start_sec": 57.378
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Zero DLQ Alarm and Zero Replay Button",
+      "start_sec": 97.698
+    },
+    {
+      "act_num": 4,
+      "label": "The 3-Part Zero-Drop Async Operations Kit",
+      "start_sec": 125.104
+    },
+    {
+      "act_num": 5,
+      "label": "Why Cross-System Reconciliation Is Finance's Superpower",
+      "start_sec": 174.674
+    },
+    {
+      "act_num": 6,
+      "label": "Silent Trash Can vs. Monitored Replay & Reconciliation",
+      "start_sec": 209.544
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Alert on DLQ Depth, Persist & Replay, Reconcile Nightly",
+      "start_sec": 227.47
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 15.998,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "canadian",
+      "start": 16.748,
+      "end": 40.364,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "nineteen",
+      "start": 40.764,
+      "end": 56.628,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "closet",
+      "start": 57.378,
+      "end": 79.998,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "retention",
+      "start": 81.098,
+      "end": 97.298,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "replay",
+      "start": 97.698,
+      "end": 113.658,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "uptime",
+      "start": 114.058,
+      "end": 124.354,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "depth",
+      "start": 125.104,
+      "end": 147.532,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "piece",
+      "start": 148.282,
+      "end": 174.274,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "bank",
+      "start": 174.674,
+      "end": 194.066,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "poison",
+      "start": 194.466,
+      "end": 208.794,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "question",
+      "start": 209.544,
+      "end": 219.456,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "dead",
+      "start": 219.856,
+      "end": 226.72,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "alarm",
+      "start": 227.47,
+      "end": 238.318,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 238.718,
+      "end": 255.902,
+      "pause_after_ms": 750
+    }
+  ]
+}

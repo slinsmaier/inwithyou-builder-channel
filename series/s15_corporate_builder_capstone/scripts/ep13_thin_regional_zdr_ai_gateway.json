@@ -1,0 +1,220 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "13",
+  "slug": "thin_regional_zdr_ai_gateway",
+  "format": "capstone",
+  "phase": "Phase 3 · Guarded AI Layer, Verified RAG, Blind Panels & Evals",
+  "title": "Capstone Ch 13: Meridian's Thin Regional ZDR AI Gateway & Smart Model Routing",
+  "youtube_title": "Corporate Builder Capstone Ch 13: Building A Regional ZDR AI Gateway With Zero Vendor Lock-In",
+  "mental_model": "Central Diplomatic Mail Switchboard Routing EU Envelopes Strictly Inside Frankfurt With Zero Copies Kept",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "Phase Three begins! Before calling a single LLM for Meridian Global, Clara and Sam build one thin internal AI Gateway enforcing Zero Data Retention contracts, Frankfurt EU-Central pinning, fast-vs-strong model routing, prompt caching, and hard daily spend breakers.",
+  "tags": [
+    "enterprise ai gateway zero data retention",
+    "eu data residency llm routing",
+    "prompt caching model portability finops",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 13",
+    "phase_tag": "PHASE 3 · AI LAYER",
+    "headline": "Regional ZDR Gateway",
+    "graphic_kicker": "EU PIN · ZDR · PROMPT CACHE",
+    "graphic_big": "1 PROXY",
+    "graphic_sub": "CONTROL COST, REGION & LOCK-IN"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Scattering direct OpenAI or Anthropic SDK calls with hardcoded model names across 15 files, accidentally sending German contracts to US servers and paying flagship prices for trivial extraction tasks.",
+    "production_fix": "Route every LLM call through one thin server-side `ai_gateway` module that pins EU subsidiaries strictly to Frankfurt ZDR endpoints, routes simple extraction to fast Flash-tier models and complex legal synthesis to Pro-tier models, enables prompt prefix caching, and enforces hard tenant spend caps.",
+    "prompt_to_probe_ai": "Implement Meridian Global's thin `agents/gateway.py` proxy: wrap all model calls behind a single typed interface, pin `EU` subsidiaries strictly to Frankfurt ZDR Vertex AI with global fallback disabled, route bulk PDF extraction to `flash` and blind legal synthesis to `pro`, enable system-prompt caching, and enforce per-subsidiary daily token caps with offline mock tests.",
+    "arb_infosec_question": "Can you prove in code that zero German subsidiary contract text ever routes to a US model server, even if Frankfurt experiences a temporary outage?",
+    "agent_rule": "Route all enterprise LLM traffic through one thin server-side AI Gateway enforcing ZDR endpoints, regional pinning with fail-closed fallback, Flash-vs-Pro tier routing, prompt caching, and hard daily spend caps."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Welcome To Phase 3: Never Scatter Raw LLM SDK Calls Across Your App",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Phase 3: AI Layer",
+        "stat": "1 Thin AI Gateway",
+        "stat_label": "Region, ZDR & Spend Enforced",
+        "sub": "ZERO SCATTERED SDK CALLS",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "energetic Phase 3 launch introducing Meridian's AI Gateway",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Phase Three of our Meridian Global Capstone! Phase Two gave us an ironclad Postgres vault, Okta SSO, async PDF mailroom, deterministic variance engine, and dbt Gold marts. Now we wire Meridian's supervised AI Analyst Wing! Rule One: NEVER scatter raw model SDK calls across fifteen random backend files!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the diplomatic mail switchboard mental model cleanly",
+          "trigger_word": "switchboard",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Central Diplomatic Mail Switchboard Inspecting Every Envelope Before It Leaves The Building! German letters stay strictly inside Frankfurt with zero copies kept! Every single AI call inside Meridian passes through ONE thin internal file: `agents/gateway. py`!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Gate 1: Strict Regional Pinning & Zero Data Retention (Fail Closed!)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Pin EU To Frankfurt",
+        "left_tag": "DE TENANT",
+        "left_text": "Frankfurt ZDR Endpoint",
+        "wall_text": "FAIL CLOSED",
+        "right_tag": "US FALLBACK",
+        "right_text": "Blocked By Code",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "stopping the classic silent cross-border cloud fallback bug",
+          "trigger_word": "fallback",
+          "pause_after_ms": 400,
+          "text": "Watch out for a sneaky cloud trap! Many AI libraries silently fail over from Europe to US servers if a European region slows down for ten seconds! For Meridian GmbH in Frankfurt, that silent fallback violates our EU data residency commitment immediately!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "enforcing fail-closed regional routing plus verified ZDR headers",
+          "trigger_word": "residency",
+          "pause_after_ms": 1100,
+          "text": "Our gateway reads the verified `subsidiary. region` straight from Postgres, never from browser headers! <short pause> US tenants route to US-East Zero Data Retention endpoints. EU tenants route strictly to Frankfurt `europe-west3` Zero Data Retention endpoints with global fallback explicitly disabled! If Frankfurt blips, the async PDF job simply retries cleanly in twenty-five seconds instead of breaking German residency!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Gate 2: Smart Flash-Vs-Pro Routing & Prompt Prefix Caching (Save 75% Cost!)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Route By Difficulty",
+        "bad_tag": "1 MODEL",
+        "bad_text": "Pro For Every Page",
+        "bad_meta": "Burns $4K/Mo",
+        "good_tag": "TIERED",
+        "good_text": "Flash Bulk + Pro Legal",
+        "good_meta": "Saves 75% Instantly",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "applying Series 14's Token Unit Economics directly to Meridian Global",
+          "trigger_word": "tiers",
+          "pause_after_ms": 750,
+          "text": "Remember our CFO's lean pilot budget! Instead of sending every routine PDF page to our priciest reasoning model, our gateway routes by task tiers! Fast, inexpensive `flash` models handle bulk contract metadata extraction and clause classification. Strong `pro` models run ONLY on complex indemnity comparisons inside our Legal review panel!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "layering prompt prefix caching cleanly on top",
+          "trigger_word": "caching",
+          "pause_after_ms": 400,
+          "text": "We also lock our static system instructions and schema definitions at the very top of every prompt so provider prefix caching kicks in automatically! That cuts repeated input token costs by another seventy-five percent while slashing latency in half! Every regional team sees fast interactive replies while our monthly invoice stays predictably flat!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Gate 3: Model Portability & Hard Daily Spend Circuit Breakers",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Gateway Guards",
+        "slip_title": "gateway.py",
+        "lines": [
+          "pin_region(zdr=True)",
+          "check_cap(max=$25/d)",
+          "route(tier='flash')",
+          "log_tokens(no_pii)"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining why one thin wrapper keeps Meridian 100% vendor portable",
+          "trigger_word": "swapping",
+          "pause_after_ms": 400,
+          "text": "Six months from now, a better or cheaper model will inevitably launch! Because every Meridian feature calls `gateway. extract_structured()` instead of raw vendor SDKs, swapping providers takes editing ONE configuration line and running our golden eval suite, never rewriting forty files!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding hard Redis spend breakers so a runaway loop can never shock the CFO",
+          "trigger_word": "breaker",
+          "pause_after_ms": 750,
+          "text": "Even better, every gateway call checks a fast Redis daily spend counter per subsidiary! If a bug spikes daily token spend past twenty-five dollars on one entity, the circuit breaker trips cleanly! Engineering gets an instant Slack alert, and runaway bills stop dead in their tracks!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Offline Deterministic Mock Mode & Zero-PII Token Telemetry",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Gateway CI Proof",
+        "rungs": [
+          "EU -> US Blocked",
+          "Cap Hit -> 429",
+          "Logs: Zero PII",
+          "Offline Mock Mode"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "proving all four gateway laws in offline pytest with zero API spend",
+          "trigger_word": "telemetry",
+          "pause_after_ms": 750,
+          "text": "Every gateway call writes clean JSON telemetry: `trace_id`, subsidiary ID, model tier, token counts, latency, and estimated cents, with ZERO contract prose or PII ever printed to logs! And our offline pytest suite verifies EU endpoint pinning, spend-cap lockouts, and schema timeouts in one second using zero live API keys!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting how clean gateway logs directly power CFO unit-economics reporting",
+          "trigger_word": "cents",
+          "pause_after_ms": 400,
+          "text": "Now we know to the exact fraction of a cent what every uploaded vendor contract costs Meridian to process: roughly four cents per forty-page MSA! Having clean per-contract cost telemetry turns CFO budget reviews from nervous guesses into calm, transparent unit-economics spreadsheets!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 13 Locked: Regional ZDR Gateway, Tier Routing & Spend Breakers",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 13 Complete",
+        "stamp": "ZDR GATEWAY LIVE",
+        "sub": "EU Pin · Flash/Pro Tiers · $25 Daily Breaker",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close transitioning into Chapter 14 (Permissioned Hybrid RAG)",
+          "trigger_word": "switchboard",
+          "pause_after_ms": 1100,
+          "text": "Chapter Thirteen is locked! <short pause> Meridian's central AI switchboard now enforces regional ZDR pinning, smart tier routing, prompt caching, and hard daily spend breakers on every single call! Next up in Chapter Fourteen: wiring Meridian's Permissioned Hybrid RAG with `pgvector`, `FORCE RLS`, mandatory verbatim citations, and clean fail-closed refusals!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab `agents/gateway. py` and our EU-pinning unit tests inside the Chapter Thirteen study guide! See you in Chapter Fourteen!"
+        }
+      ]
+    }
+  ]
+}

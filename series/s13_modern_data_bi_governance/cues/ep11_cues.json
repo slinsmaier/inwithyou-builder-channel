@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "11",
+  "slug": "warehouse_rbac_masking_and_pii_tags",
+  "title": "Warehouse RBAC, Dynamic PII Masking & Column-Level Security",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 264.978,
+  "act_starts": [
+    0.35,
+    49.248,
+    98.256,
+    143.686,
+    187.916,
+    232.29
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The One Shared `ANALYST_ROLE` That Exposed Every Executive Salary",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Dynamic Column Masking & Automated PII Policy Tags",
+      "start_sec": 49.248
+    },
+    {
+      "act_num": 3,
+      "label": "The 4 Clean Warehouse Roles Mapped Directly To Corporate SSO",
+      "start_sec": 98.256
+    },
+    {
+      "act_num": 4,
+      "label": "Row Access Policies + Blocking Shared Service Account Pass-Through",
+      "start_sec": 143.686
+    },
+    {
+      "act_num": 5,
+      "label": "Continuous PII Scanning & Audit Trail Verification",
+      "start_sec": 187.916
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: SSO Roles + PII Tags + Dynamic Masking = Calm Audits",
+      "start_sec": 232.29
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 27.926,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "binder",
+      "start": 28.676,
+      "end": 48.848,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "masking",
+      "start": 49.248,
+      "end": 84.852,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "hashing",
+      "start": 85.952,
+      "end": 97.856,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "okta",
+      "start": 98.256,
+      "end": 126.024,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "raw",
+      "start": 126.424,
+      "end": 142.936,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "passthrough",
+      "start": 143.686,
+      "end": 170.014,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "offboarded",
+      "start": 170.764,
+      "end": 187.516,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "scanner",
+      "start": 187.916,
+      "end": 202.772,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "auditors",
+      "start": 203.172,
+      "end": 231.54,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "badge",
+      "start": 232.29,
+      "end": 255.582,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 256.682,
+      "end": 263.978,
+      "pause_after_ms": 400
+    }
+  ]
+}

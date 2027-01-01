@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "13",
+  "slug": "thin_regional_zdr_ai_gateway",
+  "title": "Capstone Ch 13: Meridian's Thin Regional ZDR AI Gateway & Smart Model Routing",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 261.366,
+  "act_starts": [
+    0.35,
+    45.492,
+    94.428,
+    141.058,
+    179.888,
+    223.614
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Welcome To Phase 3: Never Scatter Raw LLM SDK Calls Across Your App",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Gate 1: Strict Regional Pinning & Zero Data Retention (Fail Closed!)",
+      "start_sec": 45.492
+    },
+    {
+      "act_num": 3,
+      "label": "Gate 2: Smart Flash-Vs-Pro Routing & Prompt Prefix Caching (Save 75% Cost!)",
+      "start_sec": 94.428
+    },
+    {
+      "act_num": 4,
+      "label": "Gate 3: Model Portability & Hard Daily Spend Circuit Breakers",
+      "start_sec": 141.058
+    },
+    {
+      "act_num": 5,
+      "label": "Offline Deterministic Mock Mode & Zero-PII Token Telemetry",
+      "start_sec": 179.888
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 13 Locked: Regional ZDR Gateway, Tier Routing & Spend Breakers",
+      "start_sec": 223.614
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 25.382,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "switchboard",
+      "start": 26.132,
+      "end": 45.092,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "fallback",
+      "start": 45.492,
+      "end": 62.94,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "residency",
+      "start": 63.34,
+      "end": 93.328,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "tiers",
+      "start": 94.428,
+      "end": 118.716,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "caching",
+      "start": 119.466,
+      "end": 140.658,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "swapping",
+      "start": 141.058,
+      "end": 159.562,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "breaker",
+      "start": 159.962,
+      "end": 179.138,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "telemetry",
+      "start": 179.888,
+      "end": 205.136,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "cents",
+      "start": 205.886,
+      "end": 223.214,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "switchboard",
+      "start": 223.614,
+      "end": 249.258,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 250.358,
+      "end": 260.366,
+      "pause_after_ms": 400
+    }
+  ]
+}

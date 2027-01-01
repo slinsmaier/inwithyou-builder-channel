@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "14",
+  "slug": "ab_testing_and_experimentation_traps",
+  "title": "A/B Testing & Experimentation Traps (Peeking, SRM & Vanity Wins)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 249.234,
+  "act_starts": [
+    0.35,
+    39.168,
+    80.304,
+    123.286,
+    171.236,
+    215.274
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The '+14% Conversion Win' That Never Showed Up In Monthly Revenue",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Trap 1 & 2: The Peeking Fallacy & Missing Weekly Business Cycles",
+      "start_sec": 39.168
+    },
+    {
+      "act_num": 3,
+      "label": "Trap 3: Sample Ratio Mismatch (The Silent Bug That Ruins 10% Of Tests)",
+      "start_sec": 80.304
+    },
+    {
+      "act_num": 4,
+      "label": "Trap 4: Celebrating Clicks While Wrecking Guardrail Metrics",
+      "start_sec": 123.286
+    },
+    {
+      "act_num": 5,
+      "label": "When NOT To A/B Test (Low-Traffic Corporate Apps)",
+      "start_sec": 171.236
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Pre-Register, Check SRM, Honor Guardrails",
+      "start_sec": 215.274
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 24.206,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "whistle",
+      "start": 24.956,
+      "end": 38.768,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "peeking",
+      "start": 39.168,
+      "end": 59.964,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "novelty",
+      "start": 61.064,
+      "end": 79.904,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "mismatch",
+      "start": 80.304,
+      "end": 100.32,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "crashing",
+      "start": 100.72,
+      "end": 122.536,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "guardrail",
+      "start": 123.286,
+      "end": 149.134,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "cost",
+      "start": 149.884,
+      "end": 170.836,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "traffic",
+      "start": 171.236,
+      "end": 187.196,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "flag",
+      "start": 187.596,
+      "end": 214.524,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "mismatch",
+      "start": 215.274,
+      "end": 240.15,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 241.25,
+      "end": 248.234,
+      "pause_after_ms": 400
+    }
+  ]
+}

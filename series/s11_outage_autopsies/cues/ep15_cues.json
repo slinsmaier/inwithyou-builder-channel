@@ -1,0 +1,179 @@
+{
+  "series_id": "s11",
+  "ep_num": "15",
+  "slug": "the_untested_backup_that_failed_on_ransomware",
+  "title": "The Nightly Backup That Failed Silently for 9 Months Until Ransomware Hit",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 263.204,
+  "act_starts": [
+    0.35,
+    56.946,
+    96.546,
+    132.136,
+    188.234,
+    216.6,
+    235.006
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box 06:30 AM: Production Is Gone and Backups Are 0 Bytes",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: Uninspected Fire Extinguishers in a Kitchen Fire",
+      "start_sec": 56.946
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Broken Cron Pipe + Shared Admin Keys",
+      "start_sec": 96.546
+    },
+    {
+      "act_num": 4,
+      "label": "The 4-Pillar Immutable Recovery Architecture",
+      "start_sec": 132.136
+    },
+    {
+      "act_num": 5,
+      "label": "What Gets Measured Every Quarter by Auditors and Boards",
+      "start_sec": 188.234
+    },
+    {
+      "act_num": 6,
+      "label": "Checkbox Cron Script vs. Immutable Verified Restores",
+      "start_sec": 216.6
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Enable PITR, Lock Off-Account WORM, Test Weekly",
+      "start_sec": 235.006
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 12.638,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "april",
+      "start": 13.388,
+      "end": 37.364,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "nine",
+      "start": 37.764,
+      "end": 56.196,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "picture",
+      "start": 56.946,
+      "end": 80.79,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "notice",
+      "start": 81.89,
+      "end": 96.146,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "rto",
+      "start": 96.546,
+      "end": 119.562,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "ransomware",
+      "start": 119.962,
+      "end": 131.386,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "worm",
+      "start": 132.136,
+      "end": 167.26,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "sunday",
+      "start": 168.01,
+      "end": 187.834,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "insurance",
+      "start": 188.234,
+      "end": 198.986,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "remember",
+      "start": 199.386,
+      "end": 215.85,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "exact",
+      "start": 216.6,
+      "end": 227.208,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "check",
+      "start": 227.608,
+      "end": 234.256,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "immutable",
+      "start": 235.006,
+      "end": 245.47,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "capstone",
+      "start": 245.87,
+      "end": 261.854,
+      "pause_after_ms": 750
+    }
+  ]
+}

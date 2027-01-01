@@ -1,0 +1,224 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "08",
+  "slug": "multitenant_postgres_rls_and_isolation_tests",
+  "format": "capstone",
+  "phase": "Phase 2 · Core Data Vault, Security, Async Workers & dbt",
+  "title": "Capstone Ch 08: Multi-Subsidiary Postgres RLS & Automated Cross-Tenant 403 Tests",
+  "youtube_title": "Corporate Builder Capstone Ch 08: Database-Enforced Tenant Isolation With Postgres FORCE RLS",
+  "mental_model": "Steel Bank Vault Partitions Where Your Badge Physically Unlocks Only Your Subsidiary's Drawer",
+  "accent": "crimson",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "Meridian Global operates twelve separate legal entities across the US and Europe, including strict German subsidiary boundaries. Clara and Sam wire Postgres FORCE ROW LEVEL SECURITY, a NOBYPASSRLS application role, tenant-prefixed Redis/S3 keys, and automated CI cross-entity tests.",
+  "tags": [
+    "postgres row level security rls",
+    "nobypassrls multi tenant isolation",
+    "cross tenant idor testing ci",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 08",
+    "phase_tag": "TENANT ISOLATION",
+    "headline": "FORCE RLS Vault Walls",
+    "graphic_kicker": "12 ENTITIES · ZERO CROSS-LEAK",
+    "graphic_big": "0 LEAKS",
+    "graphic_sub": "DB-ENFORCED SUBSIDIARY WALLS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Filtering queries manually with `WHERE subsidiary_id = ...` across 40 endpoints while connecting as the Postgres superuser, guaranteeing one forgotten clause leaks German contracts to US users.",
+    "production_fix": "Enable and `FORCE ROW LEVEL SECURITY` on every subsidiary-scoped table, connect the app exclusively as a `NOBYPASSRLS` role, set `SET LOCAL app.subsidiary_id` inside each request transaction strictly from verified Okta SSO claims, prefix S3 and Redis keys by subsidiary, and fail CI if cross-entity tests ever leak a byte.",
+    "prompt_to_probe_ai": "Write Meridian Global's `002_rls_isolation.sql` migration and FastAPI transaction middleware: create a `NOBYPASSRLS` app role, apply `ENABLE` + `FORCE ROW LEVEL SECURITY` across all subsidiary tables including `contract_chunks` (`pgvector`), bind `SET LOCAL app.subsidiary_id` strictly from server-verified SSO sessions, and write a pytest suite proving US users receive zero German rows and HTTP 403 on direct ID guesses.",
+    "arb_infosec_question": "If a future engineer forgets a `WHERE subsidiary_id` filter on a brand-new search endpoint, does PostgreSQL itself refuse to return rows from another Meridian legal entity?",
+    "agent_rule": "Enforce multi-entity isolation inside PostgreSQL using `ENABLE` + `FORCE ROW LEVEL SECURITY` with a `NOBYPASSRLS` runtime role, `SET LOCAL` session context from verified SSO claims, tenant-prefixed S3/Redis keys, and automated CI cross-tenant zero-leak tests."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Manual WHERE Clauses Fail Inside Real 12-Country Enterprises",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "DB Walls Win",
+        "bad_tag": "APP FILTER",
+        "bad_text": "80 Manual WHEREs",
+        "bad_meta": "1 Typo Leaks",
+        "good_tag": "FORCE RLS",
+        "good_text": "Postgres Blocks",
+        "good_meta": "Zero Leak Net",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "opening with a vivid realistic corporate multi-entity failure",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Eight! Meridian Global runs twelve legal subsidiaries across the United States and Europe. A regional procurement buyer in Chicago must NEVER see confidential union pricing or supplier contracts belonging to Meridian GmbH in Frankfurt! If you rely on developers remembering `WHERE subsidiary_id = current_user` across eighty API routes, one tired Friday commit leaks confidential German contracts!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the steel vault drawer mental model cleanly",
+          "trigger_word": "drawer",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Steel Vault Partitions Inside The Bank Where Your Employee Badge Physically Unlocks ONLY Your Subsidiary's Drawer! Even if a teller asks for every folder in the room, the locked drawers never budge!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Step 1: Create A Dedicated NOBYPASSRLS Runtime Role (Never Connect As Superuser!)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Drop Superuser Role",
+        "left_tag": "MIGRATIONS",
+        "left_text": "Admin Owner Role",
+        "wall_text": "ROLE SPLIT",
+        "right_tag": "LIVE APP",
+        "right_text": "NOBYPASSRLS User",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "exposing the #1 silent RLS footgun almost every AI tutorial falls into",
+          "trigger_word": "superuser",
+          "pause_after_ms": 400,
+          "text": "Watch out for the number-one Postgres RLS trap AI coding tools miss every single time! By default, your app connects as the database owner or `postgres` superuser. Superusers silently BYPASS every Row-Level Security policy without throwing a single warning!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "splitting migration owner vs runtime NOBYPASSRLS app user cleanly",
+          "trigger_word": "split",
+          "pause_after_ms": 1100,
+          "text": "Fix that cleanly with a strict Role Split! <short pause> CI migrations run under a privileged `meridian_migrator` role. Our live FastAPI backend connects ONLY as `meridian_app`, created explicitly with `NOSUPERUSER` and `NOBYPASSRLS`! Then we run BOTH `ENABLE ROW LEVEL SECURITY` and `FORCE ROW LEVEL SECURITY` on every single Meridian table!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Step 2: Bind SET LOCAL Inside Every Request Transaction (Safe With PgBouncer!)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "SET LOCAL SQL",
+        "slip_title": "rls.py",
+        "lines": [
+          "BEGIN;",
+          "SET LOCAL app.sub=;",
+          "-- Verified Okta SSO",
+          "SELECT * FROM contracts;"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "showing the exact PgBouncer-safe SET LOCAL pattern in plain English",
+          "trigger_word": "local",
+          "pause_after_ms": 750,
+          "text": "Now wire our middleware carefully for connection pooling! Never use global session `SET`, or one user's subsidiary context can accidentally linger on a pooled database connection for the next request! Inside every request's database transaction, FastAPI runs `SET LOCAL app. sub_id` using ONLY the verified Okta SSO session claim, NEVER a header or URL parameter sent by the browser! The instant the transaction commits, `SET LOCAL` vanishes cleanly!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing how global executives with multi-entity clearance work cleanly too",
+          "trigger_word": "claims",
+          "pause_after_ms": 400,
+          "text": "What about Meridian's Global CFO who legitimately audits all twelve entities? Our RLS policy reads an allowed list from verified Okta SSO group claims: regional buyers get one entity ID, while Global Finance gets the audited list cleanly without disabling RLS!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Step 3: Don't Forget Adjacent Stores! (pgvector, S3 Keys & Redis Prefixes)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Seal All 4 Stores",
+        "nodes": [
+          "Postgres Tables (RLS)",
+          "pgvector Chunks (RLS)",
+          "S3: sub_de/pdf_123",
+          "Redis: sub_de:cache"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "reminding builders that tenant walls must span Postgres, vectors, S3, and Redis",
+          "trigger_word": "adjacent",
+          "pause_after_ms": 400,
+          "text": "Database rows are only half the battle! What about our adjacent storage layers? Because our `pgvector` AI chunks live inside the EXACT same Postgres database with `subsidiary_id` attached, the exact same `FORCE RLS` policy shields every single AI vector search automatically!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "locking S3 key prefixes and Redis cache namespaces cleanly",
+          "trigger_word": "prefix",
+          "pause_after_ms": 750,
+          "text": "And in Object Storage and Redis, we enforce a strict mandatory tenant prefix on every single key: `sub_de/contracts/doc_44. pdf` in S3 and `sub_de:renewals:q3` in Redis! Zero shared global cache keys can ever hand a German summary to a Chicago browser!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Step 4: Automated CI Cross-Tenant Zero-Leak Proof On Every Pull Request",
+      "visual": {
+        "layout": "ladder",
+        "headline": "CI Zero-Leak",
+        "rungs": [
+          "Seed US + DE Rows",
+          "Login Chicago Buyer",
+          "Hit Raw SQL + IDs",
+          "Assert 0 DE + 403!"
+        ],
+        "highlight_index": 3,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "making security verification continuous and impossible to regress",
+          "trigger_word": "faith",
+          "pause_after_ms": 750,
+          "text": "Never trust security policies on faith! Add `test_rls_isolation. py` directly into Gate Four of our GitHub Actions CI pipeline! On every Pull Request, pytest seeds one US contract and one Frankfurt contract, then logs in as our Chicago buyer. The test lists all rows and guesses the German UUID directly, asserting ZERO German rows and clean HTTP 403! If anyone accidentally drops an RLS policy or connects as superuser, CI turns bright red immediately!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting the instant InfoSec reaction when you show live CI RLS proofs",
+          "trigger_word": "proof",
+          "pause_after_ms": 400,
+          "text": "Hand that green CI test proof to InfoSec during Chapter Twenty-One's live review, and watch every cross-tenant anxiety vanish in ten seconds flat!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 08 Locked: Steel Subsidiary Vault Walls Verified On Every PR",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 08 Complete",
+        "stamp": "FORCE RLS VERIFIED",
+        "sub": "NOBYPASSRLS · SET LOCAL · Automated CI 403 Proof",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp wrap transitioning straight into Chapter 09 (Okta SSO & RBAC)",
+          "trigger_word": "walls",
+          "pause_after_ms": 1100,
+          "text": "Chapter Eight is locked! <short pause> Every Meridian table, vector chunk, S3 bucket prefix, and Redis key now sits behind verified steel subsidiary walls tested automatically on every PR! Next up in Chapter Nine: wiring Meridian's Okta OIDC SSO login, `HttpOnly` cookies, RBAC authorization matrix, and sixty-second employee offboarding!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab `002_rls_isolation. sql` and our CI isolation test inside the Chapter Eight study guide! See you in Chapter Nine!"
+        }
+      ]
+    }
+  ]
+}

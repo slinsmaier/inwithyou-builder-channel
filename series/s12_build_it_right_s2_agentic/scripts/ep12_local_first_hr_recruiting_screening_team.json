@@ -1,0 +1,277 @@
+{
+  "series_id": "s12",
+  "series_title": "Build It Right S2: Agentic & Vertical AI Apps",
+  "ep_num": "12",
+  "slug": "local_first_hr_recruiting_screening_team",
+  "format": "blueprint",
+  "phase": "Season 2 · Local-First PII & High-Risk Compliance",
+  "title": "Blueprint 28: Local-First Private HR Recruiting & Resume Screening Team",
+  "youtube_title": "Build It Right S2 Ep 12: Local-First HR Recruiting & Resume Screening AI Team (Zero PII Egress)",
+  "mental_model": "Sealed HR Reading Room Where Resumes Never Leave The Building And Only Humans Sign Offers",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · AI PLATFORM BUILDER",
+  "estimated_duration_sec": 445,
+  "corporate_hook": "Recruiters drown in 800 resumes per open role, yet uploading candidate PII to public LLM APIs triggers GDPR, NYC Local Law 144, and EU AI Act high-risk employment traps. Inspired by Shubham Saboo's awesome-llm-apps (`ai_recruitment_agent_team` and `local_hybrid_search_rag`), Clara and Sam build a local-first HR screening assistant with blind rubric scoring, zero external PII egress, and strict human-only hiring decisions.",
+  "tags": [
+    "local first hr recruiting ai architecture",
+    "ollama private resume screening rag",
+    "eu ai act employment compliance ai",
+    "ai recruitment agent team awesome llm apps",
+    "awesome llm apps shubham saboo",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "ai_recruitment_agent_team",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_recruitment_agent_team",
+        "note": "Role-bound recruiting team where agents extract, compare, and draft while humans strictly retain final approve, invite, and decline decisions plus local Ollama privacy option"
+      },
+      {
+        "name": "local_hybrid_search_rag",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag",
+        "note": "100% private local/VPC hybrid BM25 + dense vector retrieval with reranking so sensitive HR resumes never egress to third-party SaaS APIs"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "BUILD S2 · 12",
+    "phase_tag": "HIGH-RISK AI / HR",
+    "headline": "Local-First HR Team",
+    "graphic_kicker": "ZERO PII EGRESS · HUMAN GATE",
+    "graphic_big": "100% LOCAL",
+    "graphic_sub": "BLIND RUBRIC · AUDIT LOGGED"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Sending candidate PDFs straight to a consumer cloud LLM with a vague prompt like 'pick the top 10 and auto-email rejections,' violating employment-bias laws, GDPR, and EU AI Act rules.",
+    "production_fix": "Run local/private-VPC inference (Ollama/vLLM) + `local_hybrid_search_rag` with zero external egress, deterministically strip names/photos/dates/zip codes before LLM rubric extraction, show structured evidence matches against job requirements without auto-rejecting anyone, keep invite/decline buttons strictly human-triggered, and auto-purge raw resumes on retention schedules.",
+    "prompt_to_probe_ai": "Design our Private HR Screening Team based on `ai_recruitment_agent_team` and `local_hybrid_search_rag` from Shubhamsaboo/awesome-llm-apps: (1) local/VPC model runtime + hybrid BM25/vector search with outbound internet blocked at firewall level, (2) deterministic PII-redaction pre-processor stripping name, address, graduation year, and gender proxies before structured rubric matching, (3) zero auto-rejection or auto-email capability (human-only ATS decision), and (4) immutable EU AI Act bias-audit log + 90-day auto-purge.",
+    "arb_infosec_question": "Can our HR screening tool ever auto-reject a candidate or send an interview email without a human recruiter review, and how do we prove to Legal that zero candidate PII left our private VPC?",
+    "agent_rule": "For regulated HR and employment workflows, run inference inside private VPC/local runtimes with outbound egress blocked, strip demographic proxies deterministically before rubric extraction, forbid automated rejections, and retain immutable human-decision audit logs."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: 800 Resumes Meets EU AI Act High-Risk Law",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 28: Private HR",
+        "stat": "0 Auto-Rejects",
+        "stat_label": "Local VPC · Human Decisions Only",
+        "sub": "HIGH-RISK REGULATED WORKFLOW",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "serious crisp opening with Shubham Saboo attribution",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Twelve of Build It Right Season Two! Today we build Blueprint Twenty-Eight: a Local-First Private HR Recruiting and Resume Screening Team! This design builds on `ai_recruitment_agent_team` and `local_hybrid_search_rag` from Shubham Saboo's `awesome-llm-apps` repository."
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining why HR is the single highest-legal-risk AI use case in a company",
+          "trigger_word": "resumes",
+          "pause_after_ms": 400,
+          "text": "Our Talent team receives eight hundred resumes in forty-eight hours for every product manager opening! They desperately want help spotting qualified builders quickly! Yet Recruiting sits squarely inside EU AI Act High-Risk rules, GDPR privacy law, and New York bias-audit regulations! One sloppy auto-reject bot triggers a million-dollar lawsuit!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "framing the sealed HR reading room mental model crisply",
+          "trigger_word": "sealed",
+          "pause_after_ms": 750,
+          "text": "Hold this mental model: A Sealed HR Reading Room Where Resumes Never Leave The Building And Only Humans Sign Offers! <short pause> Notice two hard locks: ZERO candidate data exits your corporate network, and ZERO candidate gets auto-rejected by an algorithm!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Zero-Egress Local / VPC Runtime + Hybrid Search",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Zero External Egress",
+        "left_tag": "PRIVATE VPC",
+        "left_text": "Local LLM + Hybrid RAG",
+        "wall_text": "DENY NET",
+        "right_tag": "PUBLIC CLOUD",
+        "right_text": "Zero Bytes Sent",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "walking through the local_hybrid_search_rag + Ollama private deployment",
+          "trigger_word": "ollama",
+          "pause_after_ms": 400,
+          "text": "Borrow the local-first stack from `local_hybrid_search_rag` and the Ollama mode in `ai_recruitment_agent_team`! Run an open-weights model inside your company's private VPC or dedicated GPU box with outbound public internet blocked at the firewall! Pair keyword BM25 search with local dense embeddings so exact skills like `SQL`, `SOC2`, and `NetSuite` match alongside semantic role history!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why Legal signs off 10x faster on private VPC runtimes",
+          "trigger_word": "subprocessors",
+          "pause_after_ms": 750,
+          "text": "When your Data Protection Officer verifies zero third-party AI subprocessors receive candidate resumes, a six-month privacy review shrinks to two weeks!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Deterministic Blind-Redaction Pre-Processor Before Scoring",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Blind Rubric Pipeline",
+        "nodes": [
+          "Raw PDF Resume",
+          "Strip Name / Age / Zip",
+          "Extract Job Evidence",
+          "Recruiter Side-By-Side"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining why deterministic scrubbing comes BEFORE the LLM reads a word",
+          "trigger_word": "proxies",
+          "pause_after_ms": 1100,
+          "text": "Before the local LLM reads a single resume, run a deterministic Python redaction pass! <short pause> Strip candidate full name, email, phone, street address, zip code, photos, graduation years, and pronouns, replacing them with an opaque token like `CANDIDATE_4092`! That cuts bias proxies BEFORE scoring even begins!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing why structured evidence beats mystery black-box scores",
+          "trigger_word": "quotes",
+          "pause_after_ms": 400,
+          "text": "And forbid mystery '87 out of 100' black-box scores! Instead, the Extractor Agent maps each job requirement to exact verbatim resume quotes! For example: 'Managed SOC2 Type II audit' -> matched verbatim to line fourteen of `CANDIDATE_4092`! If a requirement is missing, it marks 'Not Mentioned' cleanly!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Human-Only Decision Gate (Invite, Hold, Decline)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Humans Own Hiring",
+        "bad_tag": "ILLEGAL RISK",
+        "bad_text": "Auto-Reject Below 70%",
+        "bad_meta": "Automated Adverse Action",
+        "good_tag": "COMPLIANT",
+        "good_text": "Evidence Matrix + Human",
+        "good_meta": "Recruiter Clicks Every Step",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "reinforcing the exact human boundary from ai_recruitment_agent_team",
+          "trigger_word": "credentials",
+          "pause_after_ms": 400,
+          "text": "Look at the strict permission split in `ai_recruitment_agent_team`! Our AI team holds read-only access to the ATS! It can extract skills, compare evidence side by side, and draft personalized interview questions! It holds ZERO credentials to change candidate status, send rejection emails, or book calendars!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why recruiters stay in complete command",
+          "trigger_word": "recruiter",
+          "pause_after_ms": 750,
+          "text": "Every single candidate stays visible in the recruiter's queue! A human recruiter reviews the evidence matrix, inspects the original resume on click, and triggers every Invite or Decline inside Greenhouse or Workday directly!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Bias Audit Logs & Automated GDPR Retention Purge",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Audit & Purge Rules",
+        "slip_title": "HR_POLICY.yaml",
+        "lines": [
+          "egress: DENY_PUBLIC",
+          "auto_reject: FORBIDDEN",
+          "audit: quarterly_csv",
+          "purge_days: 90_hard"
+        ],
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "laying out the two operational artifacts Legal demands before launch",
+          "trigger_word": "purge",
+          "pause_after_ms": 750,
+          "text": "Wire two final governance jobs before going live! First: log the exact prompt version, model hash, rubric criteria, and human decision code for every requisition so Legal can run quarterly disparate-impact audits effortlessly! Second: enforce an automated ninety-day hard purge across Postgres, vector indexes, and Object Storage so deleted GDPR applicants truly vanish!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting the candidate transparency disclosure",
+          "trigger_word": "notice",
+          "pause_after_ms": 400,
+          "text": "Add a clear two-sentence AI disclosure notice on the careers page. State plainly that human recruiters make every hiring decision, and let candidates opt out of AI summarization anytime!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Testing For Bias Drift & Redaction Leaks Offline",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Offline HR Eval Suite",
+        "rungs": [
+          "1. PII Leak Unit Tests",
+          "2. Paired Resume Swap",
+          "3. Zero-Egress Check",
+          "4. ATS Write-Denied Test"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sharing the sharpest offline bias test any corporate builder can run",
+          "trigger_word": "paired",
+          "pause_after_ms": 400,
+          "text": "Run a Paired Resume Swap test inside CI! Feed two identical resumes carrying different names, universities, and graduation dates into your pre-processor! Your test asserts both produce the EXACT same stripped text and identical evidence matrix! If outputs differ by one line, the build fails!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "validating the zero-network invariant in CI",
+          "trigger_word": "outbound",
+          "pause_after_ms": 750,
+          "text": "Pair that with a unit test confirming zero outbound HTTP calls outside `localhost` or your private VPC model endpoint! That single test suite gives Employment Counsel concrete proof instead of hand-waving!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Takeaway: Local Runtime + Blind Rubric + Human Gate",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Blueprint 28 Rule",
+        "stamp": "PRIVATE & HUMAN-LED",
+        "sub": "Local VPC · Stripped PII · Zero Auto-Reject",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp summary and teaser for Episode 13",
+          "trigger_word": "proxies",
+          "pause_after_ms": 1100,
+          "text": "Lock in Blueprint Twenty-Eight! <short pause> Keep candidate data inside private local runtimes, strip bias proxies deterministically, show verbatim evidence instead of black-box scores, and reserve every hiring decision strictly for humans! Next up: Blueprint Twenty-Nine, building a HIPAA Clinical Triage Desk where safety rules override AI instantly!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "clean wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab the `ai_recruitment_agent_team` and `local_hybrid_search_rag` attribution links plus our blind-rubric checklist in the Episode Twelve study guide!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "series_id": "s12",
+  "series_title": "Build It Right S2: Agentic & Vertical AI Apps",
+  "ep_num": "11",
+  "slug": "deep_research_account_dossier_canvas",
+  "format": "blueprint",
+  "phase": "Season 2 · Deep Research & Shared-State Canvases",
+  "title": "Blueprint 27: Autonomous Enterprise Account Dossier & Deep Research Canvas",
+  "youtube_title": "Build It Right S2 Ep 11: Enterprise Account Dossier & Deep Research Canvas Blueprint",
+  "mental_model": "War-Room Research Desk Pinning Verified Evidence Cards Onto One Shared Glass Wall",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · AI PLATFORM BUILDER",
+  "estimated_duration_sec": 445,
+  "corporate_hook": "Account executives spend six hours before every major enterprise pitch piecing together 10-K filings, executive interviews, tech-stack signals, and past CRM notes into a messy slide deck. Inspired by Shubham Saboo's awesome-llm-apps (`ai-deep-research-agent` and `ai_vc_due_diligence_agent_team`), Clara and Sam build a shared-state Deep Research Canvas with tiered specialist models, live step streaming, and strict citation pinning.",
+  "tags": [
+    "deep research agent architecture",
+    "ai deep research canvas copilotkit ag-ui",
+    "enterprise sales account dossier ai",
+    "vc due diligence multi agent team",
+    "awesome llm apps shubham saboo",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "ai-deep-research-agent",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-deep-research-agent",
+        "note": "Shared-state AG-UI / CopilotKit deep-research canvas streaming live plan steps, verified source cards, and co-editable report sections"
+      },
+      {
+        "name": "ai_vc_due_diligence_agent_team",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_vc_due_diligence_agent_team",
+        "note": "Role-specialized sequential/parallel pipeline pairing fast extraction models with stronger synthesis models and typed handoff contracts"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "BUILD S2 · 11",
+    "phase_tag": "DEEP RESEARCH CANVAS",
+    "headline": "Account Research Canvas",
+    "graphic_kicker": "LIVE STEPS · PINNED SOURCES",
+    "graphic_big": "4 AGENTS",
+    "graphic_sub": "FLASH EXTRACT · PRO SYNTHESIS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Blocking an HTTP endpoint for 90 seconds while one giant prompt browses the web, dumping an uncited wall of markdown into a chat bubble with broken links and empty placeholder sections.",
+    "production_fix": "Stream typed research state deltas onto a shared AG-UI / CopilotKit canvas so sellers watch and steer live steps, run parallel role-specialized workers (fast Flash models for extraction, stronger Pro model for executive synthesis) with hard URL-bound citations, hide unresolved panels cleanly, and require human review before exporting to CRM or Google Slides.",
+    "prompt_to_probe_ai": "Architect our Enterprise Account Dossier Canvas based on `ai-deep-research-agent` and `ai_vc_due_diligence_agent_team` from Shubhamsaboo/awesome-llm-apps: (1) Next.js + AG-UI shared state holding plan steps, source cards, and editable sections, (2) parallel fan-out workers using fast extraction models for SEC/news/CRM reads and a strong synthesis model for final insights, (3) strict URL + quote provenance rejecting uncited claims, and (4) hide empty sections cleanly instead of fabricating filler.",
+    "arb_infosec_question": "When our research agent combines public 10-K filings with private Salesforce opportunity notes, how do we verify the rep's CRM territory permissions and guarantee private deal notes never leak into external web search queries?",
+    "agent_rule": "Structure deep-research apps around a live co-edited shared-state canvas, separate internal CRM reads from external web search queries to prevent data leakage, tier fast extraction vs. strong synthesis models, and hide unresolved panels rather than inventing filler."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Killing 6-Hour Pre-Call Research Fire Drills",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 27: Dossier",
+        "stat": "6 Hrs -> 4 Min",
+        "stat_label": "Co-Edited Research Canvas",
+        "sub": "LIVE STEPS · PINNED CITATIONS",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "energetic opening with Shubham Saboo attribution",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Eleven of Build It Right Season Two! Today we build Blueprint Twenty-Seven: an Autonomous Enterprise Account Dossier and Deep Research Canvas! This blueprint combines `ai-deep-research-agent` and `ai_vc_due_diligence_agent_team` from Shubham Saboo's `awesome-llm-apps` repository."
+        },
+        {
+          "speaker": "Sam",
+          "style": "painting the exact enterprise sales and strategy workflow",
+          "trigger_word": "filings",
+          "pause_after_ms": 400,
+          "text": "Before a million-dollar renewal or new logo pitch, account teams burn six hours digging through SEC 10-K filings, earnings transcripts, hiring trends, and internal Salesforce notes! When they paste the company name into a plain chatbot, they wait ninety seconds staring at a spinning wheel and get a wall of unverified fluff with hallucinated revenue numbers!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing the war-room research wall mental model",
+          "trigger_word": "glass",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: A War-Room Research Desk Pinning Verified Evidence Cards Onto One Shared Glass Wall! <short pause> The executive watches each evidence card snap onto the board in real time, deletes irrelevant angles mid-run, and sees the exact source URL stapled to every single claim!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Shared-State Research Canvas Over AG-UI / CopilotKit",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Live Shared Canvas",
+        "nodes": [
+          "Editable Plan Cards",
+          "Streaming Source Chips",
+          "Co-Edited Brief Panels",
+          "1-Click Slides Draft"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining how ai-deep-research-agent kills dead waiting screens",
+          "trigger_word": "deltas",
+          "pause_after_ms": 750,
+          "text": "Borrow the shared-state architecture from `ai-deep-research-agent`! Instead of a blocking HTTP call, our Python backend streams typed AG-UI state deltas to a Next.js canvas! Within two seconds, the seller sees four proposed research tracks: Financials, Strategic Priorities, Leadership Changes, and Past Internal History! The seller can uncheck a track or add a custom question BEFORE the heavy run finishes!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting human-and-agent co-editing on the same object",
+          "trigger_word": "edit",
+          "pause_after_ms": 400,
+          "text": "Both the rep and the agent co-edit the exact same structured dossier object! If the rep edits a bullet in the Executive Summary, the backend receives that delta silently and preserves the human wording when refreshing financial charts!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Role-Specialized Fan-Out + Smart Model Tiering",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4-Role Research Pipeline",
+        "rungs": [
+          "1. Public Filings (Flash)",
+          "2. Internal CRM (Scoped)",
+          "3. Claim Auditor (Code)",
+          "4. Exec Brief (Pro)"
+        ],
+        "highlight_index": 3,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "walking through the ai_vc_due_diligence_agent_team specialist split",
+          "trigger_word": "tiering",
+          "pause_after_ms": 400,
+          "text": "Now apply the multi-agent model tiering from `ai_vc_due_diligence_agent_team`! Never burn an expensive Pro reasoning model just scraping raw SEC tables and news articles! Fan out cheap, fast Flash extraction workers in parallel with strict JSON schemas! Then pass ONLY the compact verified facts to a single strong Pro Synthesizer to connect the strategic dots!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing out the cost and speed win",
+          "trigger_word": "budget",
+          "pause_after_ms": 750,
+          "text": "Cap each worker with a strict five-page and fifteen-second tool budget! Total wall-clock time drops from four minutes to twenty-five seconds, and cost per account dossier drops under twelve cents!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Data-Leak Wall: Never Put Private CRM Notes In Web Queries",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Zero Query Leakage",
+        "left_tag": "PUBLIC WORKER",
+        "left_text": "Company Name Only",
+        "wall_text": "AIR GAP",
+        "right_tag": "CRM WORKER",
+        "right_text": "User Territory SSO",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calling out a subtle enterprise leak that breaks ARB reviews fast",
+          "trigger_word": "leak",
+          "pause_after_ms": 1100,
+          "text": "Stop and catch a sneaky security leak that fails InfoSec reviews instantly! <short pause> Suppose one mega-agent reads confidential Salesforce notes saying 'CFO exploring divestiture' and runs a public Google search on that phrase. You just leaked private deal intelligence to an external search engine!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing the clean physical worker separation fix",
+          "trigger_word": "separate",
+          "pause_after_ms": 400,
+          "text": "Fix it structurally! Keep the Public Web Worker physically separate from the Internal CRM Worker! The Public Worker receives ONLY the public company name and ticker! The CRM Worker runs with the logged-in rep's exact Salesforce territory permissions! The two streams merge strictly INSIDE your private backend at synthesis time!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Quote-Pinned Citations & Hiding Unresolved Panels",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Zero Speculative Filler",
+        "bad_tag": "HALLUCINATION",
+        "bad_text": "Guess Private Revenue",
+        "bad_meta": "Destroys Exec Credibility",
+        "good_tag": "PRODUCTION",
+        "good_text": "Hide Unresolved Panel",
+        "good_meta": "Every Claim URL-Pinned",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "applying Invariant 12 cleanly for private non-public companies",
+          "trigger_word": "private",
+          "pause_after_ms": 400,
+          "text": "What happens when the target account is a private family-owned manufacturer with zero SEC filings? Bad research apps render an empty 'Financial Highlights' card filled with made-up estimates! Follow our golden invariant: if a worker returns `insufficient_evidence`, HIDE that panel cleanly instead of displaying empty chrome or speculative filler!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "locking deterministic URL verification before rendering",
+          "trigger_word": "provenance",
+          "pause_after_ms": 750,
+          "text": "Every surviving insight card must carry a verified `source_url` and exact quoted passage checked against the fetched source dictionary! Any bullet missing verified provenance gets stripped automatically before hitting the screen!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Human Draft Gate Before Exporting To CRM Or Slides",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Verified Export Gate",
+        "slip_title": "EXPORT.json",
+        "lines": [
+          "sources: 14 / 14 verified",
+          "crm_scope: west_territory",
+          "export: local_draft_only",
+          "auto_email: FORBIDDEN"
+        ],
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "making sure the agent drafts decks without auto-sending to prospects",
+          "trigger_word": "draft",
+          "pause_after_ms": 750,
+          "text": "When the rep loves the board on screen, one click exports a clean Google Doc or Slides draft into their own folder! The agent NEVER emails a prospect, NEVER overwrites CRM forecast fields, and keeps every source footnote intact inside speaker notes!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming deterministic offline replay for testing",
+          "trigger_word": "fixtures",
+          "pause_after_ms": 400,
+          "text": "In CI, we test the whole pipeline against saved JSON filing fixtures with zero live web calls. Every test proves missing metrics hide cleanly and zero CRM fields reach web search!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Takeaway: Live Co-Edited Evidence Beats Wall-Of-Text Chat",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Blueprint 27 Rule",
+        "stamp": "SEPARATE · PIN · HIDE",
+        "sub": "Split Public & CRM · Tier Models · Zero Filler",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp summary and teaser for Episode 12",
+          "trigger_word": "canvas",
+          "pause_after_ms": 1100,
+          "text": "Lock in Blueprint Twenty-Seven! <short pause> Stream live steps to a co-edited canvas, split public web searches from internal CRM reads, pair Flash extractors with a Pro synthesizer, and hide unresolved panels cleanly! Next up: Blueprint Twenty-Eight, building a Local-First Private HR Recruiting Team with zero external PII egress!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "punchy wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "All `ai-deep-research-agent` and `ai_vc_due_diligence_agent_team` links plus the prompt blueprint are waiting in the Episode Eleven study guide!"
+        }
+      ]
+    }
+  ]
+}

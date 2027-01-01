@@ -1,0 +1,157 @@
+{
+  "series_id": "s14",
+  "ep_num": "01",
+  "slug": "building_an_ai_acceptable_use_policy",
+  "title": "Writing A 1-Page AI Acceptable Use Policy People Actually Read",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 254.952,
+  "act_starts": [
+    0.35,
+    67.326,
+    119.046,
+    160.804,
+    194.042,
+    223.824
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why 24-Page Legal AI PDFs Guarantee Invisible Shadow AI",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 1-Page Green, Amber, Red AI Lane Matrix",
+      "start_sec": 67.326
+    },
+    {
+      "act_num": 3,
+      "label": "Concrete Department Examples Beat Abstract Legal Principles",
+      "start_sec": 119.046
+    },
+    {
+      "act_num": 4,
+      "label": "The 48-Hour Fast-Track Exception Lane (Stop Bottleneck Frustration)",
+      "start_sec": 160.804
+    },
+    {
+      "act_num": 5,
+      "label": "Rolling It Out With A 10-Minute Team Quiz Instead Of A Threatening Memo",
+      "start_sec": 194.042
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: One Page, Three Color Lanes, Approved Tools First",
+      "start_sec": 223.824
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 27.926,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "legalese",
+      "start": 28.676,
+      "end": 48.068,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "highway",
+      "start": 48.468,
+      "end": 66.576,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "lanes",
+      "start": 67.326,
+      "end": 102.642,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "personal",
+      "start": 103.742,
+      "end": 118.646,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "role",
+      "start": 119.046,
+      "end": 143.142,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "personally",
+      "start": 143.542,
+      "end": 160.054,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "intake",
+      "start": 160.804,
+      "end": 182.044,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "quarterly",
+      "start": 182.794,
+      "end": 193.642,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "quiz",
+      "start": 194.042,
+      "end": 211.466,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "evidence",
+      "start": 211.866,
+      "end": 223.074,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "highway",
+      "start": 223.824,
+      "end": 245.748,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 246.848,
+      "end": 253.952,
+      "pause_after_ms": 400
+    }
+  ]
+}

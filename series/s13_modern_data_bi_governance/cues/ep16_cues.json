@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "16",
+  "slug": "bi_tool_selection_and_embedded_analytics",
+  "title": "Picking BI Tools & Embedded Analytics Without Vendor Lock-In",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 261.666,
+  "act_starts": [
+    0.35,
+    43.368,
+    95.28,
+    127.246,
+    182.348,
+    231.642
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $250K BI Migration Trap: Logic Trapped Inside Proprietary Charts",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Honest 4-Tool Landscape (No Vendor Hype)",
+      "start_sec": 43.368
+    },
+    {
+      "act_num": 3,
+      "label": "The Thin-BI Rule: Zero Complex Math Inside Chart Layers",
+      "start_sec": 95.28
+    },
+    {
+      "act_num": 4,
+      "label": "Customer-Facing Embedded Analytics: Security & Tenant Isolation",
+      "start_sec": 127.246
+    },
+    {
+      "act_num": 5,
+      "label": "Negotiating BI Seat Tiers Without Overpaying For Viewers",
+      "start_sec": 182.348
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Thick dbt Plumbing, Thin Swappable BI Faucet",
+      "start_sec": 231.642
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.294,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "faucet",
+      "start": 27.044,
+      "end": 42.968,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "brochures",
+      "start": 43.368,
+      "end": 81.228,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "disease",
+      "start": 82.328,
+      "end": 94.88,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "plumbing",
+      "start": 95.28,
+      "end": 112.152,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "reused",
+      "start": 112.552,
+      "end": 126.496,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "iframe",
+      "start": 127.246,
+      "end": 157.918,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "react",
+      "start": 158.668,
+      "end": 181.948,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "viewers",
+      "start": 182.348,
+      "end": 201.884,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "portable",
+      "start": 202.284,
+      "end": 230.892,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "plumbing",
+      "start": 231.642,
+      "end": 252.63,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 253.73,
+      "end": 260.666,
+      "pause_after_ms": 400
+    }
+  ]
+}

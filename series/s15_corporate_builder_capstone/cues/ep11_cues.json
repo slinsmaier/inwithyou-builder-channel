@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "11",
+  "slug": "netsuite_sync_idempotency_and_variance_engine",
+  "title": "Capstone Ch 11: NetSuite Invoice Sync, Idempotency Locks & Deterministic Variance Math",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 264.318,
+  "act_starts": [
+    0.35,
+    41.076,
+    89.172,
+    142.906,
+    187.016,
+    226.47
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Invariant One In Action: Deterministic Code Owns Math, Cron & Fraud Holds",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Inbound Webhook & Sync Armor: HMAC Signatures + Replay Window + Event Dedup",
+      "start_sec": 41.076
+    },
+    {
+      "act_num": 3,
+      "label": "Exact Integer-Cent Variance Math Inside One ACID Transaction",
+      "start_sec": 89.172
+    },
+    {
+      "act_num": 4,
+      "label": "Automatic Bank-Swap Fraud Hard Holds & Double-Tap Button Idempotency",
+      "start_sec": 142.906
+    },
+    {
+      "act_num": 5,
+      "label": "100% Offline Deterministic Unit Tests Catching Every Edge Case",
+      "start_sec": 187.016
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 11 Locked: Signed Webhooks, Idempotency & 100% Exact Cent Math",
+      "start_sec": 226.47
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.27,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "clearinghouse",
+      "start": 24.02,
+      "end": 40.676,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "signature",
+      "start": 41.076,
+      "end": 60.78,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "duplicate",
+      "start": 61.18,
+      "end": 88.072,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "arithmetic",
+      "start": 89.172,
+      "end": 118.812,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "commits",
+      "start": 119.562,
+      "end": 142.506,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "mismatch",
+      "start": 142.906,
+      "end": 165.058,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "key",
+      "start": 165.458,
+      "end": 186.266,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "edges",
+      "start": 187.016,
+      "end": 210.176,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "cost",
+      "start": 210.926,
+      "end": 226.07,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "webhooks",
+      "start": 226.47,
+      "end": 252.522,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 253.622,
+      "end": 263.318,
+      "pause_after_ms": 400
+    }
+  ]
+}

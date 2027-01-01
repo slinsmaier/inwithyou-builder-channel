@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "18",
+  "slug": "five_tier_eval_suite_and_golden_ci",
+  "title": "Capstone Ch 18: Meridian's 5-Tier AI Eval Suite & Golden Regression Suite In CI",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 250.518,
+  "act_starts": [
+    0.35,
+    41.124,
+    86.266,
+    127.93,
+    170.384,
+    215.982
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Kill 'Vibe Checking' Forever: Why 2 Happy Tests Hide 20 Silent Regressions",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Meridian's 5-Tier Eval Pyramid (Crediting awesome-llm-apps!)",
+      "start_sec": 41.124
+    },
+    {
+      "act_num": 3,
+      "label": "Tier 3: Our 60-Case Golden Contract Regression Suite (Built From Real Pain!)",
+      "start_sec": 86.266
+    },
+    {
+      "act_num": 4,
+      "label": "Hard CI Pass Thresholds That Block Merging Silently Degraded Models",
+      "start_sec": 127.93
+    },
+    {
+      "act_num": 5,
+      "label": "Phase 3 Complete: Meridian's Full AI Analyst Wing Is Guarded & Proven!",
+      "start_sec": 170.384
+    },
+    {
+      "act_num": 6,
+      "label": "Phase 3 Complete! Next Up: Phase 4, Live InfoSec, ARB, Chaos & FinOps",
+      "start_sec": 215.982
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 28.31,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "highway",
+      "start": 29.06,
+      "end": 40.724,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "pyramid",
+      "start": 41.124,
+      "end": 62.652,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "offline",
+      "start": 63.052,
+      "end": 85.516,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "curated",
+      "start": 86.266,
+      "end": 112.198,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "habit",
+      "start": 113.298,
+      "end": 127.53,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "thresholds",
+      "start": 127.93,
+      "end": 150.394,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "swaps",
+      "start": 150.794,
+      "end": 169.634,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "halfway",
+      "start": 170.384,
+      "end": 198.968,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "skips",
+      "start": 199.718,
+      "end": 215.582,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "proving",
+      "start": 215.982,
+      "end": 239.418,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 240.518,
+      "end": 249.518,
+      "pause_after_ms": 400
+    }
+  ]
+}

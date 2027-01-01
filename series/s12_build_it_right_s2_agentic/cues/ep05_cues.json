@@ -1,0 +1,201 @@
+{
+  "series_id": "s12",
+  "ep_num": "05",
+  "slug": "guarded_support_triage_and_refund_agent",
+  "title": "Blueprint 21: Guarded Customer Support Triage & Auto-Refund Agent",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 402.57,
+  "act_starts": [
+    0.35,
+    67.446,
+    142.302,
+    194.62,
+    242.378,
+    290.256,
+    335.974,
+    368.348
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Automating 70% of Support Tickets Without Getting Robbed",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Policy vs. Physics: The Deterministic Proxy Pattern",
+      "start_sec": 67.446
+    },
+    {
+      "act_num": 3,
+      "label": "Declarative YAML Governance Rules (Readable by Finance, Legal & InfoSec!)",
+      "start_sec": 142.302
+    },
+    {
+      "act_num": 4,
+      "label": "Zero Hallucinated Policy Promises: Typed Citation RAG & Refusal Floor",
+      "start_sec": 194.62
+    },
+    {
+      "act_num": 5,
+      "label": "Idempotency & Concurrency: Stopping Double-Tap & Retry Double Refunds",
+      "start_sec": 242.378
+    },
+    {
+      "act_num": 6,
+      "label": "Global Circuit Breaker & 1-Tap Human Escalation Desk",
+      "start_sec": 290.256
+    },
+    {
+      "act_num": 7,
+      "label": "Prompt-Only Support Bot vs. Bulletproof YAML Policy Desk",
+      "start_sec": 335.974
+    },
+    {
+      "act_num": 8,
+      "label": "Blueprint 21 Approved: LLM Proposes, YAML Enforces, Postgres Locks",
+      "start_sec": 368.348
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 25.766,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "seventy",
+      "start": 26.516,
+      "end": 47.828,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "teller",
+      "start": 48.228,
+      "end": 66.696,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "physics",
+      "start": 67.446,
+      "end": 104.682,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "five",
+      "start": 105.782,
+      "end": 141.902,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "yaml",
+      "start": 142.302,
+      "end": 168.87,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "verdicts",
+      "start": 169.27,
+      "end": 193.87,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "citations",
+      "start": 194.62,
+      "end": 231.772,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "drawer",
+      "start": 232.522,
+      "end": 241.978,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "tabs",
+      "start": 242.378,
+      "end": 254.594,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "idempotency",
+      "start": 254.994,
+      "end": 289.506,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "viral",
+      "start": 290.256,
+      "end": 317.424,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "ticket",
+      "start": 318.174,
+      "end": 335.574,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "ship",
+      "start": 335.974,
+      "end": 356.878,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "maximum",
+      "start": 357.278,
+      "end": 367.598,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "proposer",
+      "start": 368.348,
+      "end": 383.324,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 383.724,
+      "end": 401.22,
+      "pause_after_ms": 750
+    }
+  ]
+}

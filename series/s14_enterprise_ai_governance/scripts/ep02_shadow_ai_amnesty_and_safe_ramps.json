@@ -1,0 +1,220 @@
+{
+  "series_id": "s14",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "ep_num": "02",
+  "slug": "shadow_ai_amnesty_and_safe_ramps",
+  "format": "core_course",
+  "phase": "Phase 1 · Corporate AI Policy & Risk Foundations",
+  "title": "The Shadow AI Amnesty Program (Why Bans Backfire & Safe Ramps Win)",
+  "youtube_title": "Enterprise AI Governance Ep 02: Shadow AI Amnesty Program & Turning Rogue Tools Into Approved Wins",
+  "mental_model": "Municipal Desire-Path Sidewalk Paving Where Employees Already Walk Safely",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · GOVERNANCE & OPS LEAD",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "IT discovers 38 different unapproved AI SaaS tools expensed on corporate credit cards across Marketing, Sales, and Ops. Instead of firing off a punitive crackdown that drives usage onto personal laptops, Clara and Sam run a 30-day Shadow AI Amnesty Program that consolidates spend and eliminates data leaks.",
+  "tags": [
+    "shadow ai amnesty program enterprise",
+    "discover shadow ai corporate spend",
+    "safe ai paved roads enterprise it",
+    "ai governance change management",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S14 · EP 02",
+    "phase_tag": "SHADOW AI PLAYBOOK",
+    "headline": "Shadow AI Amnesty",
+    "graphic_kicker": "NO BLAME · PAVE SAFE ROADS",
+    "graphic_big": "38 -> 4 TOOLS",
+    "graphic_sub": "CUT LEAKS & DUPLICATE SPEND"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Threatening disciplinary action and DNS-blocking AI domains without offering fast approved equivalents, driving ambitious employees onto personal LTE phones where IT has zero visibility.",
+    "production_fix": "Run a 30-day no-blame Shadow AI Amnesty: discover tools via SSO/expense/browser telemetry, invite employees to submit what they already use, migrate winning workflows onto 3 to 4 enterprise ZDR platforms, and block unsanctioned free tools ONLY after paved roads are live.",
+    "prompt_to_probe_ai": "Build a 30-day Shadow AI Amnesty & Consolidation Plan for our 400-person company: list non-invasive discovery sources (expense reports, SSO OAuth grants, Chrome extension inventory), draft a supportive executive amnesty announcement, score discovered tools into Adopt / Migrate / Retire buckets, and estimate duplicate SaaS savings.",
+    "arb_infosec_question": "How many unapproved AI browser extensions and SaaS meeting bots currently hold OAuth access to our Google Workspace or Microsoft 365 calendars without Security review?",
+    "agent_rule": "Solve Shadow AI by pairing a 30-day no-blame amnesty and OAuth audit with paved enterprise ZDR alternatives before enforcing domain blocks."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 38 Unapproved AI Tools Hiding On Corporate Credit Cards",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "38 Rogue AI Tools",
+        "stat": "$140K Duplicate",
+        "stat_label": "Card Spend + Unvetted OAuth Bots",
+        "sub": "BANS DRIVE USAGE TO PHONES",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp realistic opening unpacking real Shadow AI numbers",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Two! Pull sixty days of corporate expense reports and Google or Microsoft OAuth grants at almost any mid-sized company right now. You will find thirty to fifty unapproved AI tools: meeting transcribers joining confidential board calls, PDF chat sites storing NDAs, and Chrome extensions scraping CRM tabs! That is Shadow AI in action!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining why angry IT crackdowns always backfire fast",
+          "trigger_word": "phones",
+          "pause_after_ms": 400,
+          "text": "Here is what happens when IT reacts with an angry memo and firewall blocklist: top performers do not stop using AI to hit aggressive targets! They simply snap photos of slides on personal phones over cellular data. giving Security zero audit trail and ten times worse leakage!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Paving The Desire Path: The 30-Day No-Blame Amnesty",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "30-Day Amnesty Loop",
+        "nodes": [
+          "1. No-Blame Note",
+          "2. Audit OAuth",
+          "3. 4 ZDR Tools",
+          "4. Migrate -> Nudge"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "introducing the desire-path sidewalk mental model crisply",
+          "trigger_word": "concrete",
+          "pause_after_ms": 1100,
+          "text": "Hold this mental model: Paving The Campus Desire Path! <short pause> Smart universities watch where students wear grass paths between buildings, then pour clean concrete sidewalks right there! Launch a thirty-day No-Blame Shadow AI Amnesty! Tell staff plainly: 'We love your initiative! Tell us every AI tool helping you win this month with zero penalty, so IT can buy secure enterprise versions and pay for them centrally!'"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting the goldmine of real workflow intelligence amnesty reveals",
+          "trigger_word": "goldmine",
+          "pause_after_ms": 400,
+          "text": "That amnesty form becomes an instant R&D goldmine! Instead of guessing what departments want, Operations sees the exact ten high-value workflows employees already proved with their own budgets!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Silent Danger: Unvetted OAuth Meeting Bots & Browser Extensions",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Audit OAuth First",
+        "left_tag": "1-CLICK SIGN IN",
+        "left_text": "Grants Full Drive / Mail",
+        "wall_text": "REVOKE",
+        "right_tag": "IT ALLOWLIST",
+        "right_text": "Approved Apps Only",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "highlighting the #1 most urgent technical discovery step",
+          "trigger_word": "oauth",
+          "pause_after_ms": 400,
+          "text": "While the amnesty runs, inspect your Google Workspace or Microsoft Entra ID OAuth grant list! Employees click 'Sign in with Google' on a random free AI meeting recorder, unknowingly granting it permanent read access to EVERY calendar invite and Drive folder! Revoke broad third-party OAuth scopes and turn on Admin Approval for new apps!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "applying the same allowlist hygiene to Chrome Enterprise extensions",
+          "trigger_word": "allowlist",
+          "pause_after_ms": 750,
+          "text": "Pair that with a clean Chrome Enterprise extension allowlist so unvetted AI sidebars cannot silently read payroll portals or Salesforce records! Send a friendly Slack guide showing staff how to uninstall flagged personal extensions in two clicks while switching smoothly to your approved enterprise suite!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Consolidate 38 Tools Into 4 Approved Paved Roads (And Save Cash!)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "4 Paved Lanes",
+        "slip_title": "AI_STACK.yaml",
+        "lines": [
+          "Chat: ZDR Hub",
+          "IDE: Org SSO",
+          "Meet: 1 Bot",
+          "Ops: Governed"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "showing how consolidation actually saves CFO money immediately",
+          "trigger_word": "buckets",
+          "pause_after_ms": 750,
+          "text": "Sort all thirty-eight discovered tools into three buckets: Adopt, Migrate, or Retire! Almost every company covers ninety percent of staff needs with FOUR approved enterprise lanes! Pick one ZDR chat workspace, one governed coding IDE, one Legal-cleared meeting recorder, and one workflow platform! Canceling thirty duplicate twenty-dollar subscriptions immediately funds your enterprise ZDR contracts!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming the right timing for network controls",
+          "trigger_word": "sequence",
+          "pause_after_ms": 400,
+          "text": "Follow the golden sequence! Migrate teams onto the four enterprise lanes FIRST and host two weeks of office hours. ONLY THEN enable soft browser nudges redirecting free AI sites to your company SSO workspace! Celebrate early adopters publicly during all-hands meetings so employees see IT rewarding smart safe automation instead of policing it!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Browser Nudges Beat Harsh Firewalls (Coach At The Moment Of Need)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Nudge vs Brick Wall",
+        "bad_tag": "BLOCK",
+        "bad_text": "HTTP 403 Wall",
+        "bad_meta": "Moves To Phone",
+        "good_tag": "NUDGE",
+        "good_text": "Company ZDR Link",
+        "good_meta": "95% Shift",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining modern browser-nudge coaching cleanly",
+          "trigger_word": "banner",
+          "pause_after_ms": 400,
+          "text": "When someone visits a personal free AI site, show a calm one-click browser banner! Say 'Use our secure company workspace instead: higher limits, paid by IT, and safe for work docs!' Friendly nudges achieve ninety-five percent adoption with zero employee resentment!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "tracking two crisp executive metrics after the 30-day sprint",
+          "trigger_word": "adoption",
+          "pause_after_ms": 750,
+          "text": "Report two concrete wins to leadership at day thirty: approved enterprise AI weekly adoption rate, and total shadow OAuth tokens plus duplicate credit-card spend eliminated! Share that executive win monthly so momentum stays visibly positive!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Amnesty First, Pave 4 Safe Roads, Nudge To Compliance",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 02 Rule",
+        "stamp": "AMNESTY -> PAVE -> NUDGE",
+        "sub": "Audit OAuth · Consolidate To 4 ZDR Lanes · Zero Blame",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 03 (EU AI Act & NIST RMF)",
+          "trigger_word": "amnesty",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Two! <short pause> Run a no-blame thirty-day Shadow AI Amnesty, lock down risky OAuth scopes, consolidate thirty-eight random subscriptions into four fast ZDR paved roads, and nudge users politely! Next up in Episode Three: decoding the EU AI Act and NIST AI RMF in plain English!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "clean wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our Executive Amnesty Email template and OAuth Audit checklist inside the Episode Two study guide!"
+        }
+      ]
+    }
+  ]
+}

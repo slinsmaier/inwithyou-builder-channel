@@ -1,0 +1,282 @@
+{
+  "series_id": "s12",
+  "series_title": "Build It Right S2: Agentic & Vertical AI Apps",
+  "ep_num": "15",
+  "slug": "knowledge_graph_enterprise_search_explorer",
+  "format": "blueprint",
+  "phase": "Season 2 · Multi-Hop Knowledge Graphs & Corrective RAG",
+  "title": "Blueprint 31: Multi-Hop Knowledge Graph Enterprise Search & Explorer",
+  "youtube_title": "Build It Right S2 Ep 15: Multi-Hop Knowledge Graph Search & Corrective RAG Explorer Blueprint",
+  "mental_model": "Museum Investigation Wall Connecting Red Strings Strictly Through Numbered Evidence Folders",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · AI PLATFORM BUILDER",
+  "estimated_duration_sec": 450,
+  "corporate_hook": "Plain vector search nails single-document questions, yet collapses completely on multi-hop executive questions like 'Which EMEA customers buy a product that depends on Supplier X whose contract expires before Q3?' Inspired by Shubham Saboo's awesome-llm-apps (`knowledge_graph_rag_citations`, `ai-knowledge-explorer`, and `corrective_rag`), Clara and Sam build a permission-filtered Knowledge Graph Explorer with passage provenance on every hop.",
+  "tags": [
+    "knowledge graph rag architecture",
+    "multi hop enterprise search citations",
+    "corrective rag crag query rewrite",
+    "ai knowledge explorer copilotkit",
+    "awesome llm apps shubham saboo",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "knowledge_graph_rag_citations",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/knowledge_graph_rag_citations",
+        "note": "Entity and relation extraction carrying mandatory passage provenance so multi-hop graph answers cite the exact source excerpt behind every edge"
+      },
+      {
+        "name": "ai-knowledge-explorer",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-knowledge-explorer",
+        "note": "Interactive shared-state knowledge graph UI where users inspect, prune, and click nodes alongside streaming agent synthesis"
+      },
+      {
+        "name": "corrective_rag",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/corrective_rag",
+        "note": "Corrective RAG (CRAG) relevance grading, automatic query rewrite on weak retrieval, and explicit fallback when evidence stays thin"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "BUILD S2 · 15",
+    "phase_tag": "MULTI-HOP GRAPH RAG",
+    "headline": "Knowledge Graph Search",
+    "graphic_kicker": "ACL EDGES · PASSAGE PROOF",
+    "graphic_big": "3-HOP PROOF",
+    "graphic_sub": "CRAG REWRITE · ZERO LEAK"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Building a flashy global entity graph with zero ACL tags on edges (allowing unauthorized users to infer confidential M&A deals through 2-hop neighbors) and zero source passage links on graph relationships.",
+    "production_fix": "Store every extracted entity edge with mandatory `source_doc_id`, verbatim `passage_excerpt`, and `acl_group_ids` (`knowledge_graph_rag_citations`), filter EVERY hop by the caller's SSO groups BEFORE graph expansion, pair with Corrective RAG grading/rewrite (`corrective_rag`), and surface clickable provenance cards inside an interactive shared-state graph canvas (`ai-knowledge-explorer`).",
+    "prompt_to_probe_ai": "Design our Enterprise Knowledge Graph Explorer combining `knowledge_graph_rag_citations`, `ai-knowledge-explorer`, and `corrective_rag` from Shubhamsaboo/awesome-llm-apps: (1) Postgres/graph edge schema requiring `source_doc_id`, `passage_excerpt`, and `acl_group_ids` on every relation, (2) pre-traversal SSO ACL filtering at EVERY hop so restricted nodes never leak indirectly, (3) CRAG relevance grader with single-step query rewrite and strict refusal when low-score, and (4) interactive shared-state node explorer displaying exact passage citations on click.",
+    "arb_infosec_question": "If an intern lacks permission to view a secret acquisition memo, could a 2-hop graph query reveal that hidden link indirectly via shared executive names or summary counts?",
+    "agent_rule": "In Knowledge Graph RAG, bind document ACLs and verbatim passage provenance to every edge, filter graph hops by the caller's SSO permissions BEFORE traversal, grade retrieved subgraphs with Corrective RAG, and fail closed when evidence is weak."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Answering 3-Hop Executive Questions Vector Search Fails",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 31: Graph RAG",
+        "stat": "3-Hop Proof",
+        "stat_label": "Provenance On Every Edge",
+        "sub": "CONNECT DOTS WITHOUT LEAKS",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp energetic opening crediting awesome-llm-apps",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Fifteen of Build It Right Season Two! Today we build Blueprint Thirty-One: a Multi-Hop Knowledge Graph Enterprise Search Explorer! This architecture blends `knowledge_graph_rag_citations`, `ai-knowledge-explorer`, and `corrective_rag` from Shubham Saboo's `awesome-llm-apps` repository."
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining the exact question where standard top-k vector search falls flat",
+          "trigger_word": "european",
+          "pause_after_ms": 400,
+          "text": "Standard vector search crushes simple single-doc lookups like 'What is our parental leave policy?' Now ask a real multi-hop executive question! 'Which European enterprise customers run a product module depending on Supplier Vega whose MSA expires before July?' No single document holds all three links. that answer spans Salesforce, Jira, and Legal contracts!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "anchoring the museum investigation wall mental model",
+          "trigger_word": "strings",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: A Museum Investigation Wall Connecting Red Strings Strictly Through Numbered Evidence Folders! <short pause> Every single red string on that board has a verified document ID and verbatim quote stapled directly to the pin!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Climb The RAG Ladder Only When Multi-Hop Truly Demands Graphs",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Earn The Graph Tier",
+        "rungs": [
+          "1-2. Hybrid BM25 + Vector",
+          "3. Domain DB Routing",
+          "4. Corrective RAG",
+          "5. Provenance Graph"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "reminding builders not to over-engineer graphs for simple FAQs",
+          "trigger_word": "ladder",
+          "pause_after_ms": 400,
+          "text": "First, respect the RAG Ladder from `awesome-llm-apps`! Never spin up a knowledge graph on day one just for an HR FAQ bot! Climb only as high as accuracy demands: hybrid search first, domain routing second, Corrective RAG third. Reach for Knowledge Graph RAG ONLY when multi-hop joins drive real value!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing you can even start in Postgres before adopting a separate graph DB",
+          "trigger_word": "postgres",
+          "pause_after_ms": 750,
+          "text": "Here is a huge cost saver too! For millions of corporate edges, indexed Postgres `entities` and `edges` tables using recursive SQL queries beat paying for a standalone graph cluster!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Mandatory Passage Provenance On Every Single Graph Edge",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Provenance Edge Schema",
+        "slip_title": "EDGE.json",
+        "lines": [
+          "Module_Pay -> Supplier_Vega",
+          "rel: DEPENDS_ON",
+          "doc: spec_402#c19",
+          "acl: [eng, legal]"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the vital innovation in knowledge_graph_rag_citations",
+          "trigger_word": "excerpt",
+          "pause_after_ms": 1100,
+          "text": "Look at why naive knowledge graphs fail corporate trust audits: they store bare triples like `Product A -> uses -> Vendor B` with zero memory of WHERE that claim came from! <short pause> Following `knowledge_graph_rag_citations`, every extracted edge MUST carry its `source_doc_id`, `chunk_id`, exact verbatim `passage_excerpt`, and ingestion timestamp! When a contract gets amended next month, we cleanly retire stale edges from the superseded PDF!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining how citations render cleanly without cluttering prose",
+          "trigger_word": "chips",
+          "pause_after_ms": 400,
+          "text": "Keep executive prose clean on screen and render clickable source chips right underneath each hop. One click on 'Hop 2: MSA Clause 14' opens the exact highlighted sentence!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Hidden Graph Security Trap: 2-Hop Permission Leakage",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Filter Every Hop",
+        "left_tag": "USER SSO ACL",
+        "left_text": "Groups: [Sales_EMEA]",
+        "wall_text": "HOP FILTER",
+        "right_tag": "SECRET EDGE",
+        "right_text": "M&A Memo -> Hidden",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "warning about the #1 InfoSec bug in corporate knowledge graphs",
+          "trigger_word": "leakage",
+          "pause_after_ms": 400,
+          "text": "Now watch the nastiest InfoSec bug in graph search: two-hop permission leakage! Suppose an intern cannot open a confidential M&A deck, yet the ingestion job extracted an edge `CEO -> acquiring -> TargetCorp` into the global graph! If your traversal only checks permissions on the final summary document, the graph path still leaks the secret acquisition!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "locking down edge-level ACL filtering in SQL/RLS",
+          "trigger_word": "traversal",
+          "pause_after_ms": 750,
+          "text": "Prevent that completely by tagging EVERY edge with its source document's `acl_group_ids` and enforcing Postgres Row-Level Security at EVERY hop of traversal! If a user lacks access to an edge's source doc, that edge simply does not exist in their query universe. zero leakage, zero indirect counts!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Corrective RAG Grading + Interactive Knowledge Explorer Canvas",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "CRAG + Live Explorer",
+        "nodes": [
+          "ACL Graph Subgraph",
+          "CRAG Relevance Grade",
+          "Rewrite If Weak (1x)",
+          "Interactive Node Canvas"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "wiring corrective_rag and ai-knowledge-explorer together cleanly",
+          "trigger_word": "grader",
+          "pause_after_ms": 750,
+          "text": "Layer `corrective_rag` right on top of subgraph retrieval! A fast Grader scores whether the retrieved hops actually answer the executive's question! If scores are weak because the user used an internal nickname like 'Project Helios,' CRAG rewrites the query once using canonical aliases! If evidence stays thin, it fails closed instead of guessing!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "describing the visual explorer payoff from ai-knowledge-explorer",
+          "trigger_word": "prune",
+          "pause_after_ms": 400,
+          "text": "And borrow `ai-knowledge-explorer` for the frontend! Executives see the live clickable relationship map beside the written answer, prune out an outdated subsidiary node with one click, and re-run synthesis in three seconds!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Offline Graph Tests: ACL Zero-Leak & Stale-Edge Retirement",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Prove Zero Graph Leaks",
+        "bad_tag": "BROKEN",
+        "bad_text": "Global Edges",
+        "bad_meta": "Deals Exposed",
+        "good_tag": "VERIFIED",
+        "good_text": "Per-Hop RLS",
+        "good_meta": "0 Secret Hops",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "giving the exact CI regression test for InfoSec sign-off",
+          "trigger_word": "intern",
+          "pause_after_ms": 400,
+          "text": "Ship two mandatory offline CI tests! Test One seeds a secret M&A edge restricted to `[exec_board]` and runs a three-hop search as `[intern_sales]`. The test asserts zero nodes, edges, or counts expose that deal! Test Two deletes a superseded contract and asserts every derived graph edge disappears atomically inside the same Postgres transaction!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting operational hygiene on stale knowledge",
+          "trigger_word": "zombie",
+          "pause_after_ms": 750,
+          "text": "Keeping `source_doc_id` foreign-keyed directly to your document catalog guarantees expired contracts never linger as zombie facts inside your company graph!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Takeaway: Provenance + Per-Hop ACLs + Corrective Grading",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Blueprint 31 Rule",
+        "stamp": "CITE EVERY HOP",
+        "sub": "ACL Every Edge · CRAG Grade · Interactive Map",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp summary and teaser for our Season 2 Finale Capstone!",
+          "trigger_word": "finale",
+          "pause_after_ms": 1100,
+          "text": "Lock in Blueprint Thirty-One! <short pause> Use Knowledge Graphs only when multi-hop questions demand them, and staple verbatim provenance plus SSO ACLs to EVERY edge. Grade subgraphs with CRAG so executives inspect every link live! Next up: our Season-Two Blueprint Finale. locking all Twelve Universal Production Agent Invariants into one 15-minute audit checklist!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab the `knowledge_graph_rag_citations`, `ai-knowledge-explorer`, and `corrective_rag` links plus our Postgres edge schema inside the Episode Fifteen study guide!"
+        }
+      ]
+    }
+  ]
+}

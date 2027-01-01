@@ -1,0 +1,220 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "11",
+  "slug": "warehouse_rbac_masking_and_pii_tags",
+  "format": "core_course",
+  "phase": "Phase 4 · BI Governance, Security & Observability",
+  "title": "Warehouse RBAC, Dynamic PII Masking & Column-Level Security",
+  "youtube_title": "Modern Data Platforms Ep 11: Warehouse RBAC, Column-Level PII Masking & Row Security Explained",
+  "mental_model": "Redacted Legal Binder Where Clearance Badges Reveal Or Black Out Sensitive Lines Live",
+  "accent": "crimson",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "Every employee shares one giant `ANALYST_ROLE` in Snowflake, meaning a marketing intern running `SELECT *` can read executive salaries, customer emails, and SSNs. Clara and Sam break down role-based warehouse access, automated PII tagging, and dynamic column masking.",
+  "tags": [
+    "snowflake bigquery dynamic data masking",
+    "warehouse rbac column level security",
+    "pii tagging governance data warehouse",
+    "row level access policy bi",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 11",
+    "phase_tag": "DATA SECURITY",
+    "headline": "Mask Warehouse PII",
+    "graphic_kicker": "RBAC · COLUMN MASKING · TAGS",
+    "graphic_big": "****-4821",
+    "graphic_sub": "CLEARANCE DECIDES EVERY CELL"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Granting one broad `ANALYST` or `BI_SERVICE_USER` role read access to raw schemas containing unmasked emails, salaries, and customer tax IDs, or manually maintaining duplicate 'safe' copies of every table.",
+    "production_fix": "Classify sensitive columns using automated Warehouse Policy Tags (`PII_EMAIL`, `CONFIDENTIAL_COMP`, `RESTRICTED_SSN`), attach Dynamic Data Masking policies so unauthorized roles see hashed or masked values automatically (`***@domain.com`), enforce SSO-synced RBAC roles per domain, and audit every raw-PII query.",
+    "prompt_to_probe_ai": "Harden our cloud data warehouse security model: (1) design least-privilege SSO-mapped roles (`ROLE_BI_READ`, `ROLE_FINANCE_RESTRICTED`, `ROLE_HR_COMP`, `ROLE_DBT_TRANSFORM`), (2) tag all PII and compensation columns in dbt YAML to trigger Snowflake/BigQuery Dynamic Masking policies automatically, and (3) block all human interactive access to `raw_*` landing schemas.",
+    "arb_infosec_question": "If a Marketing analyst or BI service account runs `SELECT * FROM dim_employees`, does the warehouse automatically mask salary and personal email columns. or return raw plaintext?",
+    "agent_rule": "Never share one broad warehouse role across departments; bind SSO-synced least-privilege roles to automated PII policy tags and Dynamic Column Masking so unauthorized queries see masked tokens only."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The One Shared `ANALYST_ROLE` That Exposed Every Executive Salary",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "The Overprivileged Role",
+        "stat": "1 Role = All PII",
+        "stat_label": "Raw Tables Expose Salaries & SSNs",
+        "sub": "LOCK AT THE COLUMN LEVEL",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharp opening surfacing the #1 SOC2 warehouse audit finding",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Eleven! Here is the number-one SOC2 audit failure inside fast-growing companies. Early on, someone creates ONE shared `ANALYST_ROLE` with read access to the entire Snowflake or BigQuery warehouse! Two years later, Workday payroll and customer support tickets land in that exact same warehouse. and every marketing contractor can suddenly query executive salaries!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "introducing the redacted legal binder mental model cleanly",
+          "trigger_word": "binder",
+          "pause_after_ms": 400,
+          "text": "Picture our mental model: A Smart Redacted Legal Binder Where Your Security Badge Automatically Blacks Out Or Reveals Sensitive Lines Live! <short pause> Everyone opens the SAME clean `dim_employees` table, yet Marketing sees `department` and `start_date` while `salary_usd` appears strictly as masked stars unless your HR badge clears!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Dynamic Column Masking & Automated PII Policy Tags",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Dynamic Column Masking",
+        "bad_tag": "MARKETING",
+        "bad_text": "email: ***@acme",
+        "bad_meta": "salary: NULL",
+        "good_tag": "HR COMP",
+        "good_text": "Full + $185K",
+        "good_meta": "SOC2 Logged",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining Dynamic Data Masking simply without needing duplicate tables",
+          "trigger_word": "masking",
+          "pause_after_ms": 1100,
+          "text": "In the old days, data teams maintained two painful copies of every table: `customers_raw` and `customers_safe`! <short pause> Modern warehouses like Snowflake, BigQuery, and Databricks solve this with Tag-Based Dynamic Masking! Tag a column `policy: PII_EMAIL` or `CONFIDENTIAL_COMP` right inside dbt YAML! The warehouse evaluates the caller's role at query time: HR Comp sees real numbers, Finance gets hashed tokens for counting unique people, and Marketing sees `***`!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting deterministic hashing for join safety without leaking emails",
+          "trigger_word": "hashing",
+          "pause_after_ms": 400,
+          "text": "Notice how cool deterministic hashing is: analysts can still count unique customers or join activity across tables using `sha256_email` without EVER reading a single real person's email address!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 4 Clean Warehouse Roles Mapped Directly To Corporate SSO",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 RBAC Lanes",
+        "rungs": [
+          "1. ELT (Raw)",
+          "2. dbt (Core)",
+          "3. BI (Masked)",
+          "4. HR (Audited)"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "laying out the exact clean role hierarchy synced with Okta or Entra ID",
+          "trigger_word": "okta",
+          "pause_after_ms": 400,
+          "text": "Sync warehouse roles strictly from Okta or Entra ID via SCIM. zero manual password accounts! Split access into four clean lanes! `SVC_ELT_LOADER` writes raw tables, and `SVC_DBT_RUNNER` transforms Silver and Gold. `ROLE_BI_GENERAL` reads masked Gold marts only, while narrow roles like `ROLE_HR_COMP` unlock specific columns with full logging!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "closing the backdoor on human reads of raw schemas",
+          "trigger_word": "raw",
+          "pause_after_ms": 750,
+          "text": "Lock down `raw_*` landing schemas completely from interactive human queries! Only automated dbt transformation service accounts touch raw tables; humans and AI agents stay strictly in tested, policy-tagged Gold marts!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Row Access Policies + Blocking Shared Service Account Pass-Through",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Pass Real User Identity",
+        "left_tag": "BI TOOL / AI",
+        "left_text": "Impersonates Rep SSO",
+        "wall_text": "ROW POLICY",
+        "right_tag": "WAREHOUSE",
+        "right_text": "Filters Region Live",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calling out the classic BI shared-service-account security hole",
+          "trigger_word": "passthrough",
+          "pause_after_ms": 750,
+          "text": "Watch out for one classic trap! If Looker or your AI analytics agent connects to Snowflake using ONE super-powered shared service user, every employee inherits that superuser's access! Wire OAuth identity passthrough. or pass verified SSO session attributes into Warehouse Row Access Policies. so regional managers only ever scan their own territory rows!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming offboarding works in seconds via SCIM",
+          "trigger_word": "offboarded",
+          "pause_after_ms": 400,
+          "text": "And the minute an employee is offboarded in Workday and Okta, SCIM revokes their warehouse role in under sixty seconds. zero orphaned accounts lingering in Snowflake! Pair SCIM deprovisioning with ninety-day key rotation on every service account so auditors sign off effortlessly!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Continuous PII Scanning & Audit Trail Verification",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "SOC2 Warehouse Audit",
+        "slip_title": "AUDIT.sql",
+        "lines": [
+          "scan: nightly_pii_check",
+          "alert: raw_human_read",
+          "log: 365d_immutable",
+          "export: quarterly_review"
+        ],
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "catching sneaky untagged PII columns introduced by new SaaS tables",
+          "trigger_word": "scanner",
+          "pause_after_ms": 400,
+          "text": "Run an automated nightly PII scanner over newly synced tables! Whenever Salesforce or Stripe adds a brand-new column matching email, phone, or SSN patterns, alert Data Ops immediately so it gets tagged and masked BEFORE any analyst queries it!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting the effortless SOC2 quarterly access review payoff",
+          "trigger_word": "auditors",
+          "pause_after_ms": 750,
+          "text": "When SOC2 auditors ask who viewed payroll tables over the last twelve months, you export one clean immutable query log in thirty seconds and pass with zero findings! Test your masking policies automatically in CI by connecting as `ROLE_BI_GENERAL` and asserting `salary_usd` returns null while `ROLE_HR_COMP` sees verified test values! Automated proofs beat manual screenshots every time!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: SSO Roles + PII Tags + Dynamic Masking = Calm Audits",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 11 Rule",
+        "stamp": "TAG & MASK LIVE",
+        "sub": "SCIM Roles · Zero Human Raw Reads · Audited PII",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 12",
+          "trigger_word": "badge",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Eleven! <short pause> Sync narrow warehouse roles from SSO and block human reads on raw schemas! Drive Dynamic Column Masking straight from dbt PII tags so every user's badge governs every cell live! Next up in Episode Twelve: Data Observability, Column Lineage, and Executive Freshness SLAs!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "warm sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 4-Role Warehouse RBAC Matrix and dbt PII Tag starter YAML inside the Episode Eleven study guide!"
+        }
+      ]
+    }
+  ]
+}

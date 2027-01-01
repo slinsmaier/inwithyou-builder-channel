@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "15",
+  "slug": "contract_extraction_and_deterministic_verifier",
+  "title": "Capstone Ch 15: Structured PDF Rate Extraction & Post-Generation Claim Verifier",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 248.334,
+  "act_starts": [
+    0.35,
+    40.908,
+    83.074,
+    136.018,
+    175.256,
+    212.742
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Scariest Enterprise AI Bug: Right Page Retrieved, Wrong Column Extracted!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Stage 1: Typed Draft Extraction With Mandatory Page Coordinates",
+      "start_sec": 40.908
+    },
+    {
+      "act_num": 3,
+      "label": "Stage 2: Meridian's 4-Rule Deterministic Post-Generation Verifier",
+      "start_sec": 83.074
+    },
+    {
+      "act_num": 4,
+      "label": "Stage 3: Side-By-Side Human Confirmation UI (Zero Blind Auto-Activate!)",
+      "start_sec": 136.018
+    },
+    {
+      "act_num": 5,
+      "label": "Cutting Error Rates From 8% Down To <0.2% While Keeping 95% Time Savings",
+      "start_sec": 175.256
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 15 Locked: Draft Proposers, Deterministic Verifier & Side-By-Side Ink",
+      "start_sec": 212.742
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 24.71,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "cpa",
+      "start": 25.46,
+      "end": 40.508,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "worker",
+      "start": 40.908,
+      "end": 66.204,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "tags",
+      "start": 66.604,
+      "end": 82.324,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "verifier",
+      "start": 83.074,
+      "end": 121.726,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "amber",
+      "start": 122.826,
+      "end": 135.618,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "highlighted",
+      "start": 136.018,
+      "end": 158.05,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "activates",
+      "start": 158.45,
+      "end": 174.506,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "gate",
+      "start": 175.256,
+      "end": 201.728,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "offline",
+      "start": 202.478,
+      "end": 212.342,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "rate",
+      "start": 212.742,
+      "end": 236.802,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 237.902,
+      "end": 247.334,
+      "pause_after_ms": 400
+    }
+  ]
+}

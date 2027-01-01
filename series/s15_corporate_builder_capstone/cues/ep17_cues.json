@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "17",
+  "slug": "declarative_policy_gate_and_injection_armor",
+  "title": "Capstone Ch 17: Declarative YAML Policy Gate, Injection Armor & Tool-Call Caps",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 263.502,
+  "act_starts": [
+    0.35,
+    40.644,
+    93.9,
+    143.362,
+    179.84,
+    224.046
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why System Prompts Are Polite Suggestions, NEVER Security Boundaries",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Meridian's Declarative YAML Policy Engine (Crediting awesome-llm-apps!)",
+      "start_sec": 40.644
+    },
+    {
+      "act_num": 3,
+      "label": "Least-Privilege Tool Scoping & Separating Observation From Delivery",
+      "start_sec": 93.9
+    },
+    {
+      "act_num": 4,
+      "label": "Hard Loop Budgets, Payload Caps & Indirect Prompt Injection Defenses",
+      "start_sec": 143.362
+    },
+    {
+      "act_num": 5,
+      "label": "Testing Live Adversarial Injection Payloads Offline In CI",
+      "start_sec": 179.84
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 17 Locked: YAML Policy Gate, Zero Chat Creds & Loop Budgets",
+      "start_sec": 224.046
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 22.55,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "checkpoint",
+      "start": 23.3,
+      "end": 40.244,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "wrapper",
+      "start": 40.644,
+      "end": 61.812,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "deny",
+      "start": 62.212,
+      "end": 92.8,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "specialist",
+      "start": 93.9,
+      "end": 120.948,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "cron",
+      "start": 121.698,
+      "end": 142.962,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "budget",
+      "start": 143.362,
+      "end": 162.058,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "events",
+      "start": 162.458,
+      "end": 179.09,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "payloads",
+      "start": 179.84,
+      "end": 203.72,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "blast",
+      "start": 204.47,
+      "end": 223.646,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "checkpoint",
+      "start": 224.046,
+      "end": 250.458,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 251.558,
+      "end": 262.502,
+      "pause_after_ms": 400
+    }
+  ]
+}

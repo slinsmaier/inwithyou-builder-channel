@@ -1,0 +1,272 @@
+{
+  "series_id": "s12",
+  "series_title": "Build It Right S2: Agentic & Vertical AI Apps",
+  "ep_num": "09",
+  "slug": "x402_pay_per_call_research_agent",
+  "format": "blueprint",
+  "phase": "Season 2 · Agent Economics & Metered APIs",
+  "title": "Blueprint 25: Pay-Per-Call x402 Market & Patent Research Agent",
+  "youtube_title": "Build It Right S2 Ep 09: Pay-Per-Call x402 Research Agent & Treasury Cap Blueprint",
+  "mental_model": "Prepaid Corporate Toll Transponder With a Hard Daily Spending Ceiling",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · AI PLATFORM BUILDER",
+  "estimated_duration_sec": 430,
+  "corporate_hook": "Strategy and IP teams pay $180,000 a year for six rigid market-data subscriptions they barely open twice a month. Inspired by Shubham Saboo's awesome-llm-apps (`ai_x402_paying_agent`), Clara and Sam build a pay-per-call HTTP 402 research agent backed by strict testnet mocks, deterministic spend caps, and Finance-ready ledger receipts.",
+  "tags": [
+    "x402 agent payments architecture",
+    "http 402 payment required ai agent",
+    "ai agent spend cap treasury",
+    "awesome llm apps shubham saboo",
+    "build it right corporate ai",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "ai_x402_paying_agent",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/starter_ai_agents/ai_x402_paying_agent",
+        "note": "HTTP 402 Payment Required negotiation via x402 USDC facilitator, Base Sepolia testnet workflow, local mock seller.py, and hard per-session spend caps"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "BUILD S2 · 09",
+    "phase_tag": "AGENT ECONOMICS",
+    "headline": "Pay-Per-Call x402 Agent",
+    "graphic_kicker": "HTTP 402 · HARD CAPS",
+    "graphic_big": "HTTP 402",
+    "graphic_sub": "METERED DATA · ZERO SUBS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Handing an autonomous research agent a funded production wallet or corporate credit card with no per-call price check, no vendor allowlist, and no offline mock seller for CI testing.",
+    "production_fix": "Wrap HTTP 402 payment negotiation inside a deterministic Treasury Policy Gate enforcing a vendor domain allowlist, max cents per request, rolling daily wallet cap, Base Sepolia testnet + local `seller.py` CI test suite, and immutable Postgres receipt logging.",
+    "prompt_to_probe_ai": "Design our pay-per-call Market Research Agent modeled on `ai_x402_paying_agent` in Shubhamsaboo/awesome-llm-apps: (1) handle HTTP 402 quotes inside a deterministic Treasury Gate checking domain allowlist, max $0.25/call, and $25/day cap before signing, (2) ship a local mock `seller.py` and Base Sepolia testnet config for zero-cost offline tests, and (3) record every receipt hash and cost-center tag in Postgres.",
+    "arb_infosec_question": "If a malicious external data endpoint suddenly quotes $500 for one patent lookup or loops retries fifty times, what deterministic code outside the LLM blocks the payment signature before a single cent leaves our wallet?",
+    "agent_rule": "Treat autonomous x402 agent payments like corporate procurement cards: keep private keys strictly server-side, enforce vendor allowlists plus per-call and daily caps in deterministic code, develop against local mocks and testnets, and log every signed receipt."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Killing $180K in Idle Seat Subscriptions",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 25: x402",
+        "stat": "$0.05 / Call",
+        "stat_label": "HTTP 402 · Metered Research",
+        "sub": "PAY ONLY WHAT YOU FETCH",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp energetic opening crediting awesome-llm-apps",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Nine of Build It Right Season Two! Today we build Blueprint Twenty-Five: a Pay-Per-Call Market and Patent Research Agent using the HTTP 402 protocol! This architecture draws directly from `ai_x402_paying_agent` in Shubham Saboo's open-source `awesome-llm-apps` repository."
+        },
+        {
+          "speaker": "Sam",
+          "style": "laying out the real corporate SaaS seat bloat problem",
+          "trigger_word": "subscriptions",
+          "pause_after_ms": 400,
+          "text": "Our Corporate Strategy and Patent teams spend 180,000 dollars a year on six niche data subscriptions! Most seats get opened twice a quarter before a board meeting! Now data providers are exposing metered HTTP 402 endpoints at five cents per patent filing! Strategy wants an AI research agent that buys only the exact filings it needs."
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing the physical mental model crisply",
+          "trigger_word": "transponder",
+          "pause_after_ms": 750,
+          "text": "Picture our mental model: A Prepaid Corporate Highway Toll Transponder With a Hard Daily Spending Ceiling! <short pause> You never hand a junior driver your company master bank routing number! You give them a prepaid transponder that only opens approved toll gates and locks shut at twenty-five dollars a day!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "How HTTP 402 Negotiation Actually Works Under the Hood",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "The 402 Handshake",
+        "nodes": [
+          "GET /patent/991",
+          "402 Quote: $0.05",
+          "Treasury Gate Check",
+          "Signed Retry -> Data"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining the clean 4-step x402 protocol without jargon",
+          "trigger_word": "handshake",
+          "pause_after_ms": 400,
+          "text": "How does the HTTP 402 handshake actually work? Step one: our agent calls a patent endpoint with zero API key! Step two: the server replies with status 402 Payment Required plus a machine-readable quote saying five cents in USDC! Step three: our backend signs that bounded payment through an x402 facilitator! Step four: our server retries the request with the signed receipt header and receives the JSON filing!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "identifying the exact place where naive AI demos go dangerously wrong",
+          "trigger_word": "naive",
+          "pause_after_ms": 1100,
+          "text": "Notice where naive tutorials fail corporate Finance reviews! <short pause> They wire the wallet signing key straight into the LLM tool wrapper! If a compromised endpoint quotes five hundred dollars instead of five cents, or the model retries in a confused loop, an unguarded agent drains the treasury in four seconds flat!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Deterministic Treasury Policy Gate (Zero LLM Trust)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Treasury Policy Gate",
+        "left_tag": "LLM AGENT",
+        "left_text": "Requests URL",
+        "wall_text": "CAP GATE",
+        "right_tag": "WALLET SIGNER",
+        "right_text": "Max 25c / $25d",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "laying out the hard deterministic server-side spending guardrails",
+          "trigger_word": "deterministic",
+          "pause_after_ms": 750,
+          "text": "So our signing wallet lives behind a deterministic Python Treasury Policy Gate that the LLM can NEVER edit! Before signing any 402 quote, plain code verifies four rules! First: is the host on our Legal-approved vendor allowlist? Second: is the quote at or below twenty-five cents? Third: is the user's daily cost-center budget under twenty-five dollars? Fourth: have we already paid for this exact URL hash today?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining the cache-before-pay rule to stop duplicate charges",
+          "trigger_word": "cache",
+          "pause_after_ms": 400,
+          "text": "That fourth rule is pure gold! Every paid response gets saved in our Postgres document cache keyed by vendor URL and filing version! If three analysts ask about the same competitor patent this week, we pay five cents ONCE and serve cached copies for free!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Zero-Cost Offline Testing: Local seller.py + Base Sepolia Testnet",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Test Before Mainnet",
+        "bad_tag": "BAD DEMO",
+        "bad_text": "Live Mainnet Dev",
+        "bad_meta": "Real Money Burned",
+        "good_tag": "PRODUCTION",
+        "good_text": "seller.py + Testnet",
+        "good_meta": "$0 CI Verification",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sharing the crucial engineering discipline from ai_x402_paying_agent",
+          "trigger_word": "sepolia",
+          "pause_after_ms": 400,
+          "text": "Look at the testing pattern in `ai_x402_paying_agent`! Never develop or run CI tests against live mainnet funds! Run every unit test against a local mock `seller.py` server that simulates normal five-cent quotes, malicious five-hundred-dollar quotes, and timeout retries! Then run staging exclusively on the Base Sepolia testnet using free test tokens!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding the Finance and Accounting ledger requirement",
+          "trigger_word": "ledger",
+          "pause_after_ms": 750,
+          "text": "And before Accounting approves even a tiny fifty-dollar prepaid hot wallet, wire an immutable Postgres spend ledger! Every signed 402 call writes the SSO user ID, department cost center, vendor host, exact amount in cents, and facilitator settlement hash so month-end close reconciles automatically!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Handling Price Spikes & Graceful Fallback Without Crashing",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "402 Policy Rejection",
+        "slip_title": "TREASURY_GATE.json",
+        "lines": [
+          "vendor: api.patents.example",
+          "quote_cents: 4500 (> 25 cap)",
+          "decision: BLOCKED_OVER_CAP",
+          "action: ask_human_approval"
+        ],
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining what happens cleanly when a real filing costs $45 instead of 5 cents",
+          "trigger_word": "blocked",
+          "pause_after_ms": 400,
+          "text": "What if a genuine deep legal report legitimately costs forty-five dollars? Our Treasury Gate rejects the auto-pay with `BLOCKED_OVER_CAP`, returns zero signature to the vendor, and shows the analyst a clean confirmation card with the exact quote! One human click approves that single purchase, or the analyst skips it!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming the agent degrades cleanly when blocked",
+          "trigger_word": "fabricating",
+          "pause_after_ms": 750,
+          "text": "And if the user clicks Skip, the research brief explicitly marks that section as 'Unpurchased Source' instead of fabricating guesses from memory! Honest gaps beat invented numbers every single time!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "ARB & Finance Sign-Off: 5 Non-Negotiable x402 Controls",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Finance Approval Gates",
+        "rungs": [
+          "Server-Only Prepaid Hot Wallet",
+          "Vendor Domain Allowlist",
+          "Per-Call & Daily Hard Caps",
+          "Immutable Cost-Center Ledger"
+        ],
+        "highlight_index": 0,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "running down the exact checklist that gets CFO and CISO sign-off",
+          "trigger_word": "wallet",
+          "pause_after_ms": 750,
+          "text": "Walk into Treasury and InfoSec review with four locked controls! One: a strictly funded prepaid hot wallet holding no more than one week of budget! Two: a code-enforced vendor allowlist! Three: hard per-call and daily caps plus URL response caching! Four: an automated monthly CSV export for Accounting!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "giving the crisp takeaway on metered agent economics",
+          "trigger_word": "metered",
+          "pause_after_ms": 400,
+          "text": "With those four walls in place, a 180,000-dollar annual subscription burden drops to a few hundred dollars of verified metered usage! Every cent ties directly to an employee, a project, and a cached document!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Takeaway: Your 30-Second x402 Builder Prompt",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Blueprint 25 Rule",
+        "stamp": "CAPPED & LOGGED",
+        "sub": "Code Owns The Wallet · Never The LLM",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "delivering the punchy closing invariant",
+          "trigger_word": "propose",
+          "pause_after_ms": 1100,
+          "text": "Lock in Blueprint Twenty-Five! <short pause> Let the AI agent propose which research URL to fetch, while deterministic Treasury code owns the allowlist, the price cap, the cache, and the wallet signature! Next up: Blueprint Twenty-Six, building an inline browser-extension policy evaluator that highlights risk without ever touching the user's cursor!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "warm crisp sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab the full `ai_x402_paying_agent` attribution links, schema, and prompt pack inside the Episode Nine study guide! See you in Episode Ten!"
+        }
+      ]
+    }
+  ]
+}

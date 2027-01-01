@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "12",
+  "slug": "dbt_gold_marts_and_semantic_layer",
+  "title": "Capstone Ch 12: Meridian's dbt Bronze/Silver/Gold Marts & Certified Semantic Layer",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 261.318,
+  "act_starts": [
+    0.35,
+    45.396,
+    94.188,
+    133.738,
+    176.336,
+    218.622
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Never Point CFO Dashboards Or AI Bots At Live Production Postgres!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Meridian's Clean dbt Bronze -> Silver -> Gold Pipeline",
+      "start_sec": 45.396
+    },
+    {
+      "act_num": 3,
+      "label": "SCD Type 2 History: Why Last Quarter's Rate Card Never Rewrites Today",
+      "start_sec": 94.188
+    },
+    {
+      "act_num": 4,
+      "label": "One Certified Semantic Layer + Dynamic PII Masking In The Warehouse",
+      "start_sec": 133.738
+    },
+    {
+      "act_num": 5,
+      "label": "Thin BI Executive View & Zero Warehouse FinOps Surprises",
+      "start_sec": 176.336
+    },
+    {
+      "act_num": 6,
+      "label": "Phase 2 Complete! Next Up: Phase 3, Guarded RAG, Verifiers, Blind Panels & Evals",
+      "start_sec": 218.622
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 29.126,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "plant",
+      "start": 29.876,
+      "end": 44.996,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "bronze",
+      "start": 45.396,
+      "end": 65.58,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "publish",
+      "start": 65.98,
+      "end": 93.088,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "slowly",
+      "start": 94.188,
+      "end": 123.276,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "truthfully",
+      "start": 124.026,
+      "end": 133.338,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "semantic",
+      "start": 133.738,
+      "end": 153.706,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "masking",
+      "start": 154.106,
+      "end": 175.586,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "thin",
+      "start": 176.336,
+      "end": 197.648,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "platform",
+      "start": 198.398,
+      "end": 218.222,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "foundation",
+      "start": 218.622,
+      "end": 250.002,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 251.102,
+      "end": 260.318,
+      "pause_after_ms": 400
+    }
+  ]
+}

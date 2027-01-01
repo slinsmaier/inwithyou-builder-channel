@@ -1,0 +1,223 @@
+{
+  "series_id": "s14",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "ep_num": "22",
+  "slug": "enterprise_ai_governance_charter_capstone",
+  "format": "core_course",
+  "phase": "Phase 5 · Series 14 Finale & Executive Governance Charter",
+  "title": "Series 14 Finale: The 1-Page Enterprise AI Governance Operating Charter",
+  "youtube_title": "Enterprise AI Governance Ep 22 (Finale): The 1-Page Corporate AI Operating Charter",
+  "mental_model": "Master Boardroom Charter Turning Compliance, Legal & Ops Into One High-Speed Runway",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · GOVERNANCE & OPS LEAD",
+  "estimated_duration_sec": 420,
+  "corporate_hook": "In the Series 14 Finale, Clara and Sam distill all 21 legal, procurement, economic, and organizational playbooks into ONE executable Enterprise AI Governance Charter. clearing the runway straight into our flagship Series 15 Corporate Builder Capstone.",
+  "tags": [
+    "enterprise ai governance operating charter",
+    "1 page corporate ai strategy playbook",
+    "cfo ciso gc ai alignment roadmap",
+    "series 14 finale corporate ai",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S14 · EP 22",
+    "phase_tag": "SERIES 14 FINALE",
+    "headline": "1-Page AI Charter",
+    "graphic_kicker": "22 PLAYBOOKS · 1 OPERATING OS",
+    "graphic_big": "1 CHARTER",
+    "graphic_sub": "READY FOR SERIES 15 CAPSTONE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Treating AI policy, vendor procurement, cloud FinOps, HR training, and incident response as five disconnected departmental silos that endlessly block each other.",
+    "production_fix": "Unify Legal, InfoSec, Finance, HR, and Engineering behind ONE 1-Page Enterprise AI Governance Operating Charter: Green/Amber/Red Policy + 4 ZDR Paved Lanes, 5-Clause AI Addendum + 30-Min DDQ, 3-Yr TCO + 60-Day CFO Kill Gates, Hub-and-Spoke Guild + 6-Seat Steering Tower, and Automated ISO 42001 Evidence + 30-Sec Kill Switches.",
+    "prompt_to_probe_ai": "Generate a customized 1-Page Enterprise AI Governance Operating Charter for our company synthesizing all 5 pillars from Series 14 (Policy & Risk Tiers, Procurement & IP, Economics & Margin Caps, Hub-and-Spoke Org & Guild, and Incident/Audit Readiness) with named executive owners and a 90-day launch checklist.",
+    "arb_infosec_question": "Do our CEO, CFO, CISO, General Counsel, and VP Engineering share ONE single-page AI Operating Charter defining risk lanes, spending gates, and incident authority?",
+    "agent_rule": "Unify executive AI governance on one shared operating charter aligning risk lanes, ZDR contracts, hard P&L pilot gates, Hub-and-Spoke enablement, and automated audit evidence."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "22 Playbooks Unified: Governance As An Accelerator, Never A Brake",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Series 14 Complete",
+        "stat": "14 Series Done!",
+        "stat_label": "Policy · Legal · Finance · Org Aligned",
+        "sub": "GOVERNANCE THAT SPEEDS SHIPPING",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "celebratory razor-crisp Series 14 Finale opening",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Twenty-Two, our Series Fourteen Finale! Bad governance slows companies down with twenty-four-page PDFs and twenty-two-person committees! Great governance builds clear guardrails, fast paved lanes, and trusted risk ceilings! Builders ship TEN TIMES FASTER without ever waking General Counsel at two AM!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "unifying all 21 episodes onto one crystal-clear Boardroom Charter",
+          "trigger_word": "charter",
+          "pause_after_ms": 400,
+          "text": "Today we snap all twenty-one legal, procurement, economic, and org playbooks onto ONE single-page Executive AI Governance Operating Charter ready for your next leadership offsite!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Pillars 1 & 2: Policy, Risk Lanes, Contracts & Clean IP",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Pillars 1-2",
+        "rungs": [
+          "1-Page Color Policy",
+          "4 ZDR Paved Tools",
+          "EU Registry + ZDR",
+          "30m DDQ + SBOM"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "recapping Pillars 1 and 2 crisply",
+          "trigger_word": "amnesty",
+          "pause_after_ms": 750,
+          "text": "Lock Pillars One and Two on the left half of your Charter! Ship a one-page Green, Amber, Red policy backed by a no-blame thirty-day Shadow AI Amnesty and four approved ZDR enterprise tools! Classify every app inside your central EU/NIST AI System Registry! Lock five written clauses: No-Training, ZDR, Subprocessor Flow-Down, IP Indemnity, and Verified Purge! Inspect vendors with ten surgical questions in thirty minutes, and block copyleft liens automatically in CI!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming global residency and insurance alignment cleanly",
+          "trigger_word": "hops",
+          "pause_after_ms": 400,
+          "text": "Pin all four data hops inside contracted EU regions! Verify Cyber and Tech E&O carry zero silent AI exclusions, and publish an honest AI Trust Center page!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Pillars 3 & 4: CFO Economics, Hub-And-Spoke Org & Human Trust",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Pillars 3-4: Scale",
+        "rungs": [
+          "3-Yr TCO + 60d Gates",
+          "Caching + AI Gateway",
+          "Hub Rails + Guild",
+          "6-Seat SteerCo"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "recapping Pillars 3 and 4 with punchy clarity",
+          "trigger_word": "tco",
+          "pause_after_ms": 400,
+          "text": "Now lock Pillars Three and Four on the right half of your Charter! Price three-year TCO honestly and swap fantasy hours-saved slides for hard P&L buckets with Day-Sixty kill gates! Protect gross margin via prompt caching, Flash routing, and one thin AI Gateway!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "locking the human, org, and culture pillars cleanly",
+          "trigger_word": "hub",
+          "pause_after_ms": 1100,
+          "text": "Scale your people cleanly with a lean Hub-and-Spoke org! <short pause> Run thirty-day Builder Guild cohorts awarding Cleared Builder licenses, and steer high-stakes bets through a six-seat decision tower! Measure real cycle time instead of prompt vanity counts! Co-design openly with Works Councils, and hire hybrid systems thinkers via broken-spec work samples!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Pillar 5: Red-Team Armor, 30-Sec Kill Switches & Continuous Audits",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Pillar 5: Resilience",
+        "nodes": [
+          "2-Hr Red-Team Bash",
+          "Lock Bugs In CI Evals",
+          "30-Sec Runtime Kill Flag",
+          "Auto ISO 42001 Evidence"
+        ],
+        "highlight_index": 2,
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "anchoring operational resilience as the backbone of board confidence",
+          "trigger_word": "resilience",
+          "pause_after_ms": 750,
+          "text": "Seal the bottom of your Charter with Pillar Five. Resilience! Smash every Tier-One app in a two-hour mixed Red-Team Bash before launch and lock every break into golden CI evals! Wire a thirty-second kill switch drilled quarterly, and let Git plus CI generate ISO 42001 proof automatically!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "pointing out how unified executive alignment kills departmental friction",
+          "trigger_word": "charter",
+          "pause_after_ms": 400,
+          "text": "When CEO, CFO, CISO, General Counsel, HR, and VP Engineering all sign ONE single-page Charter, corporate AI transforms from chaotic hype into a calm, compounding competitive moat! Review your one-page Charter every six months at the executive offsite so policies, spend limits, and paved tools stay sharp as capabilities evolve!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Preview: Our Flagship Series 15 Corporate Builder Capstone Track!",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "S15 Capstone!",
+        "slip_title": "S15_CAPSTONE.md",
+        "lines": [
+          "Day 0 -> Board Pitch",
+          "RLS + dbt + Agents",
+          "Live ARB & Chaos",
+          "25h AGENTS.md OS"
+        ],
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "building huge anticipation for our grand finale Series 15 Capstone Track!",
+          "trigger_word": "meridian",
+          "pause_after_ms": 400,
+          "text": "And now we arrive at the grand finale of our entire twenty-five-hour channel: Series Fifteen, The Corporate Builder Capstone! Across twenty-eight punchy episodes, Clara and I build ONE real enterprise system: Meridian Global's Contract and Spend Intelligence Hub! We take it from a CEO napkin brief all the way to live launch, engineering handoff, and CFO board pitch!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "promising every single discipline from S01 through S14 comes alive together",
+          "trigger_word": "together",
+          "pause_after_ms": 750,
+          "text": "Every discipline from Series One through Fourteen snaps together live! Watch Postgres RLS, dbt Semantic Layers, Guarded Agents, Blind Panels, ARB Clearance, FinOps Metering, and Governance Charters combine into one end-to-end build!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Series 14 Complete: Bring Your Charter Into Series 15!",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Series 14 Complete!",
+        "stamp": "GOVERNED FOR SPEED",
+        "sub": "22 Playbooks · 1-Page Charter · Onward To S15 Capstone",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm celebratory wrap launching straight into S15 Capstone",
+          "trigger_word": "congratulations",
+          "pause_after_ms": 1100,
+          "text": "Congratulations on completing all twenty-two episodes of Series Fourteen! <short pause> Drop our complete Series Fourteen `AGENTS. md` governance pack into your org wiki today and print the One-Page AI Charter! Meet us in Series Fifteen Episode One to build Meridian Global's flagship system from scratch!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "enthusiastic sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Download the 1-Page Enterprise AI Governance Charter inside the Episode Twenty-Two study guide! See you in the Series Fifteen Capstone!"
+        }
+      ]
+    }
+  ]
+}

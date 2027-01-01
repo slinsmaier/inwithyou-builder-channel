@@ -1,0 +1,229 @@
+{
+  "series_id": "s14",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "ep_num": "01",
+  "slug": "building_an_ai_acceptable_use_policy",
+  "format": "core_course",
+  "phase": "Phase 1 · Corporate AI Policy & Risk Foundations",
+  "title": "Writing A 1-Page AI Acceptable Use Policy People Actually Read",
+  "youtube_title": "Enterprise AI Governance Ep 01: The 1-Page AI Acceptable Use Policy (Green, Amber, Red Lanes)",
+  "mental_model": "Three-Lane Highway Traffic System Separating Fast Lanes From Cleared Hazmat Routes",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · GOVERNANCE & OPS LEAD",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "Legal publishes a dense 24-page AI policy written in legalese, nobody reads past page one, and employees quietly paste customer contracts into personal free chatbots anyway. Clara and Sam launch Series 14 with a 1-page Green-Amber-Red AI policy employees follow effortlessly.",
+  "tags": [
+    "corporate ai acceptable use policy template",
+    "enterprise ai governance plain english",
+    "green amber red ai risk tiers",
+    "shadow ai prevention policy",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S14 · EP 01",
+    "phase_tag": "AI GOVERNANCE",
+    "headline": "1-Page AI Policy",
+    "graphic_kicker": "GREEN · AMBER · RED LANES",
+    "graphic_big": "3 LANES",
+    "graphic_sub": "RULES HUMANS ACTUALLY READ"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Shipping either a blanket 'AI is banned' memo (driving 70% of staff into invisible Shadow AI on personal phones) or a 24-page legal PDF nobody reads before prompting.",
+    "production_fix": "Publish a 1-page Green-Amber-Red AI Acceptable Use Policy tied directly to your 4 Data Classification tiers, listing concrete approved enterprise tools, prohibited free consumer tools, mandatory human verification duties, and a 48-hour fast-track review lane.",
+    "prompt_to_probe_ai": "Draft a crisp 1-page Enterprise AI Acceptable Use Policy mapped to Green (public/internal drafts on approved enterprise tools), Amber (confidential data requiring ZDR enterprise endpoints + human review), and Red (regulated PII/PHI/source credentials strictly blocked from external tools), with concrete examples for Sales, Finance, HR, and Engineering.",
+    "arb_infosec_question": "If you stop five employees in the hallway today, can every one of them name which AI tools are approved for confidential customer data and which data classes are strictly Red-lane forbidden?",
+    "agent_rule": "Anchor corporate AI governance in a 1-page Green-Amber-Red Acceptable Use Policy tied to data classification and approved Zero-Data-Retention tools rather than unreadable legal PDFs."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why 24-Page Legal AI PDFs Guarantee Invisible Shadow AI",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Nobody Reads 24 Pages",
+        "stat": "70% Ignore PDFs",
+        "stat_label": "Vague Bans Fuel Shadow AI",
+        "sub": "PUBLISH 1 CLEAR PAGE",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm crisp launch of Series 14 setting an executive, zero-fluff tone",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Series Fourteen: Enterprise AI Governance, Legal, Procurement, and Org Playbooks! Over thirteen series, we mastered architecture, security, agents, and modern data platforms. Now we solve the organizational bottleneck that stalls eighty percent of real corporate AI rollouts: turning Legal, InfoSec, Procurement, and Leadership from slow traffic cones into a fast, governed highway!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "calling out the classic 24-page policy failure mode plainly",
+          "trigger_word": "legalese",
+          "pause_after_ms": 400,
+          "text": "It always starts with the Acceptable Use Policy! Legal emails a twenty-four-page PDF packed with dense legalese forbidding 'unauthorized generative tools.' Nobody reads past paragraph three! Employees simply open personal free accounts on their phones and paste customer contracts straight in!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "introducing the Three-Lane Highway mental model crisply",
+          "trigger_word": "highway",
+          "pause_after_ms": 750,
+          "text": "Hold this mental model: A Three-Lane Highway With Clear Color Signs! <short pause> Green Lane lets everyday drivers cruise at full speed! Amber Lane requires enterprise seatbelts and a quick human check! Red Lane is hazmat cargo requiring specialist clearance!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 1-Page Green, Amber, Red AI Lane Matrix",
+      "visual": {
+        "layout": "ladder",
+        "headline": "3 AI Risk Lanes",
+        "rungs": [
+          "Green: Public / Drafts",
+          "Amber: Internal (ZDR)",
+          "Red: HR / Legal Gate",
+          "Ban: Free Personal AI"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "mapping all three lanes cleanly to real daily tasks",
+          "trigger_word": "lanes",
+          "pause_after_ms": 1100,
+          "text": "Put all three lanes on ONE scannable page! <short pause> Green Lane covers public text, brainstorming, and summarizing non-confidential docs on approved enterprise tools with zero approval ticket needed! Amber Lane covers confidential company data, customer notes, and source code, allowed ONLY inside company SSO enterprise tools carrying signed Zero Data Retention contracts! Red Lane covers employee HR decisions, medical PHI, legal advice, and automated payouts, requiring written AI Committee clearance!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "locking down the one universal Bright-Line prohibition",
+          "trigger_word": "personal",
+          "pause_after_ms": 400,
+          "text": "And draw ONE unmistakable red line right at the top of the page: ZERO company, customer, or source-code data may ever enter personal free consumer AI accounts! Give employees a great approved enterprise workspace so following that rule feels effortless!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Concrete Department Examples Beat Abstract Legal Principles",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Concrete vs Vague",
+        "bad_tag": "VAGUE PDF",
+        "bad_text": "Avoid Sensitive Data",
+        "bad_meta": "Staff Guess Wrong",
+        "good_tag": "1-PAGE GUIDE",
+        "good_text": "Role Examples Listed",
+        "good_meta": "Sales · Finance · HR",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing why role-specific examples stop 90% of Slack legal questions",
+          "trigger_word": "role",
+          "pause_after_ms": 400,
+          "text": "Abstract lines like 'protect confidential corporate assets' confuse everyone! Put four tiny role boxes right on page one! Sales sees: summarizing call transcripts in our approved ZDR tool is Green; pasting an unredacted customer MSA into a free web tool is Red! Finance sees: drafting memo wording is Green; letting AI invent board numbers without ledger checks is Red!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding the personal accountability rule for human verification",
+          "trigger_word": "personally",
+          "pause_after_ms": 750,
+          "text": "Include one crystal-clear human accountability sentence: 'AI may draft, but YOUR name sits on the email, code commit, or contract!' You are personally responsible for verifying every fact, citation, and dollar figure before clicking send!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 48-Hour Fast-Track Exception Lane (Stop Bottleneck Frustration)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Fast-Track Intake",
+        "slip_title": "AI_EXCEPTION.form",
+        "lines": [
+          "tool_name: Vendor X",
+          "data_tier: Amber (Internal)",
+          "zdr_link: trust.vendor.com",
+          "sla: 48-Hour Triage Reply"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining why fast intake keeps employees honest",
+          "trigger_word": "intake",
+          "pause_after_ms": 750,
+          "text": "A policy without a fast intake door gets bypassed in one week! Attach a four-field request form promising a forty-eight-hour triage reply from Security and Legal! When builders know they get a real 'Yes, Yes-with-guardrails, or No-and-here-is-an-approved-alternative' in two business days, they actually ask permission first!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "scheduling 90-day refreshes so policies never go stale",
+          "trigger_word": "quarterly",
+          "pause_after_ms": 400,
+          "text": "AI tools shift every ninety days! Review your approved-tools list quarterly in thirty minutes, retire old tools cleanly, and post a crisp three-bullet changelog in Slack!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Rolling It Out With A 10-Minute Team Quiz Instead Of A Threatening Memo",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Zero-Friction Rollout",
+        "nodes": [
+          "1. Ship ZDR Tools",
+          "2. 1-Page Guide",
+          "3. 5-Q Quiz",
+          "4. Pin In Slack"
+        ],
+        "highlight_index": 2,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sharing the rollout sequence that earns high compliance quickly",
+          "trigger_word": "quiz",
+          "pause_after_ms": 400,
+          "text": "Sequence rollout smartly! Provision your approved enterprise AI tools FIRST, then launch your one-page policy paired with a fun five-question scenario quiz! Asking 'Can you paste a customer CSV into Tool Y?' teaches more in three minutes than a sixty-minute compliance slide deck!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming SOC2 and auditor evidence comes free from quiz logs",
+          "trigger_word": "evidence",
+          "pause_after_ms": 750,
+          "text": "That tiny quiz completion log doubles as instant SOC2 and ISO 42001 training evidence when enterprise customers audit your AI governance posture!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: One Page, Three Color Lanes, Approved Tools First",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 01 Rule",
+        "stamp": "GREEN · AMBER · RED",
+        "sub": "1-Page Policy · ZDR Tools First · 48h Fast-Track",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 02 (Shadow AI Amnesty)",
+          "trigger_word": "highway",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode One! <short pause> Replace unreadable twenty-four-page legal PDFs with a clear one-page Green, Amber, Red highway guide backed by approved ZDR tools and a forty-eight-hour fast-track lane! Next up in Episode Two: running a Shadow AI Amnesty Program that turns hidden workarounds into governed wins!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Download our ready-to-customize 1-Page AI Acceptable Use Policy template inside the Episode One study guide!"
+        }
+      ]
+    }
+  ]
+}

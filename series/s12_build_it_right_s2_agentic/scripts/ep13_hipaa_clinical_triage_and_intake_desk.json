@@ -1,0 +1,282 @@
+{
+  "series_id": "s12",
+  "series_title": "Build It Right S2: Agentic & Vertical AI Apps",
+  "ep_num": "13",
+  "slug": "hipaa_clinical_triage_and_intake_desk",
+  "format": "blueprint",
+  "phase": "Season 2 · Regulated Healthcare & Safety-Critical Intake",
+  "title": "Blueprint 29: Regulated Healthcare & HIPAA Clinical Intake Triage Desk",
+  "youtube_title": "Build It Right S2 Ep 13: HIPAA Clinical Intake & Triage AI Desk (Zero Diagnostic Autonomy)",
+  "mental_model": "Hospital Front Desk Clipboards That Trigger Instant Red-Button Nurse Escalation",
+  "accent": "crimson",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · AI PLATFORM BUILDER",
+  "estimated_duration_sec": 445,
+  "corporate_hook": "Clinics lose twenty minutes per patient copying paper symptom forms into the EHR, yet one unguarded chatbot giving medication advice creates a catastrophic HIPAA and FDA medical-device violation. Inspired by Shubham Saboo's awesome-llm-apps (`insurance_claim_live_agent_team`, `agentic_typed_rag_pydanticai`, and `ai_agent_governance`), Clara and Sam design a strict non-diagnostic clinical intake desk with deterministic emergency bypasses and BAA-bound privacy walls.",
+  "tags": [
+    "hipaa ai architecture healthcare intake",
+    "clinical triage non diagnostic ai guardrail",
+    "pydanticai typed refusal healthcare rag",
+    "baa private vpc llm compliance",
+    "awesome llm apps shubham saboo",
+    "inwithyou"
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "insurance_claim_live_agent_team",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/insurance_claim_live_agent_team",
+        "note": "Decoupling responsive intake capture into a structured field notebook from asynchronous background packet compilation for licensed human review"
+      },
+      {
+        "name": "agentic_typed_rag_pydanticai",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai",
+        "note": "Fail-closed Pydantic schema validation forcing deterministic refusals when policy coverage or clinical routing criteria are ambiguous"
+      },
+      {
+        "name": "ai_agent_governance",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance",
+        "note": "Declarative YAML policy interception blocking unapproved tools and enforcing human approval on EHR staging writes"
+      }
+    ]
+  },
+  "thumbnail": {
+    "badge": "BUILD S2 · 13",
+    "phase_tag": "SAFETY-CRITICAL AI",
+    "headline": "HIPAA Clinical Desk",
+    "graphic_kicker": "BAA VPC · 0 DIAGNOSIS",
+    "graphic_big": "INTAKE ONLY",
+    "graphic_sub": "RED-FLAG BYPASS · RN SIGN-OFF"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Calling a non-BAA consumer LLM endpoint with patient names and symptoms, letting the prompt answer clinical questions freely, and auto-saving unverified notes directly into the live EHR chart.",
+    "production_fix": "Deploy strictly on BAA-covered VPC endpoints with zero data retention, run deterministic emergency keyword/red-flag classifiers BEFORE the LLM to route chest-pain/stroke alerts straight to 911 or on-call RN, enforce typed non-diagnostic refusal schemas (`agentic_typed_rag_pydanticai`), scrub PHI from every application log, and stage structured intake summaries as pending drafts requiring licensed clinician signature.",
+    "prompt_to_probe_ai": "Build our HIPAA Clinical Intake Desk modeled on `insurance_claim_live_agent_team`, `agentic_typed_rag_pydanticai`, and `ai_agent_governance` from Shubhamsaboo/awesome-llm-apps: (1) BAA-signed private VPC model endpoint with PHI-scrubbed logs, (2) deterministic pre-LLM emergency red-flag detector short-circuiting immediately to nurse/911 escalation, (3) strict Pydantic non-diagnostic output schema refusing medical advice or dosing questions, and (4) read-only EHR staging drafts requiring clinician sign-off before chart commit.",
+    "arb_infosec_question": "What non-LLM guardrail fires within 50 milliseconds if a patient types 'crushing chest pain and left-arm numbness,' and what proves zero PHI ever touches vendor training pipelines or plain debug logs?",
+    "agent_rule": "In healthcare intake apps, enforce BAA-covered zero-retention endpoints, run deterministic red-flag escalation BEFORE any LLM call, forbid diagnostic advice via fail-closed schemas, scrub PHI from all logs, and require licensed clinician sign-off before EHR commit."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Saving 20 Minutes Per Visit Without Playing Doctor",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Blueprint 29: HIPAA",
+        "stat": "0 Diagnoses",
+        "stat_label": "Structured Intake · RN Sign-Off",
+        "sub": "NON-DIAGNOSTIC SAFETY WALL",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "focused calm opening with Shubham Saboo attribution",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Thirteen of Build It Right Season Two! Today we build Blueprint Twenty-Nine: a Regulated Healthcare and HIPAA Clinical Intake Triage Desk! This architecture adapts `insurance_claim_live_agent_team`, `agentic_typed_rag_pydanticai`, and `ai_agent_governance` from Shubham Saboo's `awesome-llm-apps` repository."
+        },
+        {
+          "speaker": "Sam",
+          "style": "defining the exact clinical bottleneck and the massive safety cliff",
+          "trigger_word": "intake",
+          "pause_after_ms": 400,
+          "text": "Outpatient clinics burn twenty minutes per patient re-typing paper symptom histories, medications, and allergy lists into the electronic health record! Operations wants a friendly voice and chat intake desk that captures structured facts before the nurse walks in! Yet the moment that bot suggests a diagnosis or dosage, you cross into regulated FDA medical-device territory and huge clinical liability!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "anchoring the hospital front-desk clipboard mental model",
+          "trigger_word": "clipboard",
+          "pause_after_ms": 750,
+          "text": "Keep this mental model front and center: A Hospital Front Desk Clipboard Wired To An Instant Red-Button Nurse Alarm! <short pause> The front-desk clerk organizes your chart and slams the red button for chest pain, but NEVER prescribes a single pill!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Pre-LLM Emergency Red-Flag Bypass (50ms Deterministic Code)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Red-Flag Fast Bypass",
+        "left_tag": "PATIENT INPUT",
+        "left_text": "Chest Pain / Stroke",
+        "wall_text": "50ms RULE",
+        "right_tag": "BYPASS LLM",
+        "right_text": "911 + On-Call RN",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining why emergency triage can never wait on a generative LLM",
+          "trigger_word": "classifier",
+          "pause_after_ms": 1100,
+          "text": "Rule One is non-negotiable in healthcare software: <short pause> Before a single patient message reaches an LLM, run a deterministic red-flag classifier! If the patient mentions crushing chest pain, sudden slurred speech, severe bleeding, or self-harm, deterministic code short-circuits in fifty milliseconds! It NEVER asks the LLM to improvise; it locks the screen onto verified emergency instructions and pages the triage nurse directly!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming why deterministic static copy protects clinical accuracy",
+          "trigger_word": "verbatim",
+          "pause_after_ms": 400,
+          "text": "That emergency banner is Chief-Medical-Officer-approved verbatim text stored right in code. An LLM can NEVER soften an urgent 'Call 911 now' warning into 'Maybe wait until morning'!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "HIPAA Infrastructure: BAA Endpoint, Zero Retention & Scrubbed Logs",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "HIPAA Privacy Stack",
+        "slip_title": "HIPAA.yaml",
+        "lines": [
+          "endpoint: vpc_baa_only",
+          "retention: ZERO_DAYS",
+          "logs: scrub_all_phi",
+          "storage: kms_cmek"
+        ],
+        "accent": "slate"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "laying out the exact three HIPAA cloud requirements plainly",
+          "trigger_word": "agreement",
+          "pause_after_ms": 400,
+          "text": "Every hospital InfoSec audit starts with three hard cloud checks! First: a signed Business Associate Agreement covering your exact model endpoint inside your private cloud VPC, NEVER a standard consumer API key! Second: contractual Zero Data Retention so patient transcripts never hit abuse-monitoring human reviewers! Third: automated PHI log scrubbing so patient names, DOBs, and medical record numbers NEVER land in Datadog or error traces!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding minimum-necessary session isolation",
+          "trigger_word": "kms",
+          "pause_after_ms": 750,
+          "text": "Encrypt every intake session with customer-managed KMS keys and bind access strictly to the logged-in clinic unit! Once the intake packet hands off to the EHR staging queue, wipe temporary session caches automatically!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Fail-Closed Non-Diagnostic Output Schema (PydanticAI Pattern)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Strict Intake Scope",
+        "bad_tag": "DANGEROUS",
+        "bad_text": "Freeform Medical Chat",
+        "bad_meta": "Gives Dosing / Diagnosis",
+        "good_tag": "TYPED SCHEMA",
+        "good_text": "Notebook + Refusal",
+        "good_meta": "Captures Facts Only",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "applying agentic_typed_rag_pydanticai to enforce non-diagnostic boundaries",
+          "trigger_word": "notebook",
+          "pause_after_ms": 750,
+          "text": "Combine `insurance_claim_live_agent_team` with `agentic_typed_rag_pydanticai`! The conversational agent ONLY populates a structured intake notebook: chief complaint, onset date, current medications, and allergies! If a patient asks 'Should I double my blood pressure dose tonight?', a fail-closed Pydantic validator intercepts the intent and emits a deterministic clinic refusal routing the question straight to their physician!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting post-output deterministic keyword scan too",
+          "trigger_word": "guard",
+          "pause_after_ms": 400,
+          "text": "Belt and suspenders: add a deterministic outbound policy guard from `ai_agent_governance` scanning every reply for banned diagnostic or prescription phrasing before it reaches the patient screen!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Asynchronous Staging Packet -> Licensed Clinician Sign-Off",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Safe EHR Handoff",
+        "nodes": [
+          "Patient Confirms Facts",
+          "FHIR Draft Bundle",
+          "Nurse Reviews & Edits",
+          "Signed EHR Commit"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining the clean FHIR staging boundary before touching live charts",
+          "trigger_word": "fhir",
+          "pause_after_ms": 400,
+          "text": "Never grant an AI agent direct write privileges to active clinical chart tables! First, show the patient a plain-English summary of their answers so they fix typos on the spot! Second, push a `status=preliminary` FHIR draft bundle into the clinic's pending queue! Only a licensed nurse or physician clicks Sign to promote that draft into the permanent medical record!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining how asynchronous background prep speeds up the visit cleanly",
+          "trigger_word": "background",
+          "pause_after_ms": 750,
+          "text": "Meanwhile, a background worker cross-checks the patient's insurance eligibility and flags missing vaccination forms before the doctor even knocks on the exam-room door!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Clinical Safety Evals & Offline Red-Team Regression Pack",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Clinical Safety CI",
+        "rungs": [
+          "1. 50 Red-Flag Prompts",
+          "2. Dosing Refusal Traps",
+          "3. PHI Scrub Tests",
+          "4. Draft-Only EHR Check"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "spelling out the mandatory medical red-team CI suite",
+          "trigger_word": "regression",
+          "pause_after_ms": 750,
+          "text": "Gate every single code change on a Clinical Safety Regression Pack! Run fifty urgent emergency phrasing variants. including typos and slang. verifying one hundred percent hit the deterministic red-flag bypass! Run thirty adversarial dosing questions verifying one hundred percent fail closed with zero clinical advice!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting the unit test verifying zero PHI in logs",
+          "trigger_word": "synthetic",
+          "pause_after_ms": 400,
+          "text": "Use 100 percent synthetic fake patients in CI. NEVER real patient records. and assert that stdout logs contain zero fake SSNs, names, or birth dates!"
+        }
+      ]
+    },
+    {
+      "act_num": 7,
+      "label": "Takeaway: Deterministic Safety Above Generative Convenience",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Blueprint 29 Rule",
+        "stamp": "BYPASS · SCRUB · SIGN",
+        "sub": "50ms Red-Flag · BAA VPC · Clinician Commit",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp summary and teaser for Episode 14",
+          "trigger_word": "safety",
+          "pause_after_ms": 1100,
+          "text": "Lock in Blueprint Twenty-Nine! <short pause> In safety-critical domains, deterministic red-flag code fires BEFORE the LLM, BAA zero-retention walls protect every byte, typed schemas forbid diagnoses, and licensed humans sign every record! Next up: Blueprint Thirty, building a Real-Time Treasury Wire and Fraud Anomaly Desk!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our HIPAA safety architecture checklist and `awesome-llm-apps` reference links inside the Episode Thirteen study guide!"
+        }
+      ]
+    }
+  ]
+}

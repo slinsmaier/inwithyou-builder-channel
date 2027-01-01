@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "05",
+  "slug": "running_a_30_minute_ai_vendor_ddq",
+  "title": "Running A 30-Minute AI Vendor Security & Privacy Diligence Review",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 242.13,
+  "act_starts": [
+    0.35,
+    36.528,
+    83.854,
+    129.862,
+    175.388,
+    212.562
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why A 300-Row Security Spreadsheet Still Misses Fatal AI Bugs",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Questions 1 To 3: Real SOC2 Type II Scope, Pen Tests & Subprocessors",
+      "start_sec": 36.528
+    },
+    {
+      "act_num": 3,
+      "label": "Questions 4 To 6: Tenant Isolation Across SQL, Vectors & Caches",
+      "start_sec": 83.854
+    },
+    {
+      "act_num": 4,
+      "label": "Questions 7 To 10: Identity, Guardrails, Evals & Exit Speed",
+      "start_sec": 129.862
+    },
+    {
+      "act_num": 5,
+      "label": "Scoring Green / Yellow / Red Without Blocking Lean Innovation",
+      "start_sec": 175.388
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: 10 Sharp Questions Beat 300-Row Bureaucracy",
+      "start_sec": 212.562
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 18.95,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "mechanic",
+      "start": 19.7,
+      "end": 36.128,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "scope",
+      "start": 36.528,
+      "end": 70.536,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "months",
+      "start": 71.286,
+      "end": 83.454,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "vector",
+      "start": 83.854,
+      "end": 109.63,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "hesitates",
+      "start": 110.03,
+      "end": 128.762,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "scim",
+      "start": 129.862,
+      "end": 162.982,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "diagrams",
+      "start": 163.732,
+      "end": 174.988,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "proportionally",
+      "start": 175.388,
+      "end": 193.268,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "tracker",
+      "start": 193.668,
+      "end": 211.812,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "hood",
+      "start": 212.562,
+      "end": 232.71,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 233.81,
+      "end": 241.13,
+      "pause_after_ms": 400
+    }
+  ]
+}

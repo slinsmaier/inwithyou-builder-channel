@@ -1,0 +1,179 @@
+{
+  "series_id": "s12",
+  "ep_num": "13",
+  "slug": "hipaa_clinical_triage_and_intake_desk",
+  "title": "Blueprint 29: Regulated Healthcare & HIPAA Clinical Intake Triage Desk",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 303.118,
+  "act_starts": [
+    0.35,
+    67.734,
+    110.694,
+    155.74,
+    198.794,
+    233.64,
+    270.43
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Saving 20 Minutes Per Visit Without Playing Doctor",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Pre-LLM Emergency Red-Flag Bypass (50ms Deterministic Code)",
+      "start_sec": 67.734
+    },
+    {
+      "act_num": 3,
+      "label": "HIPAA Infrastructure: BAA Endpoint, Zero Retention & Scrubbed Logs",
+      "start_sec": 110.694
+    },
+    {
+      "act_num": 4,
+      "label": "Fail-Closed Non-Diagnostic Output Schema (PydanticAI Pattern)",
+      "start_sec": 155.74
+    },
+    {
+      "act_num": 5,
+      "label": "Asynchronous Staging Packet -> Licensed Clinician Sign-Off",
+      "start_sec": 198.794
+    },
+    {
+      "act_num": 6,
+      "label": "Clinical Safety Evals & Offline Red-Team Regression Pack",
+      "start_sec": 233.64
+    },
+    {
+      "act_num": 7,
+      "label": "Takeaway: Deterministic Safety Above Generative Convenience",
+      "start_sec": 270.43
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.534,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "intake",
+      "start": 27.284,
+      "end": 51.332,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "clipboard",
+      "start": 51.732,
+      "end": 66.984,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "classifier",
+      "start": 67.734,
+      "end": 97.53,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "verbatim",
+      "start": 98.63,
+      "end": 110.294,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "agreement",
+      "start": 110.694,
+      "end": 139.494,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "kms",
+      "start": 139.894,
+      "end": 154.99,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "notebook",
+      "start": 155.74,
+      "end": 186.172,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "guard",
+      "start": 186.922,
+      "end": 198.394,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "fhir",
+      "start": 198.794,
+      "end": 222.17,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "background",
+      "start": 222.57,
+      "end": 232.89,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "regression",
+      "start": 233.64,
+      "end": 257.232,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "synthetic",
+      "start": 257.982,
+      "end": 270.03,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "safety",
+      "start": 270.43,
+      "end": 293.842,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 294.942,
+      "end": 302.118,
+      "pause_after_ms": 400
+    }
+  ]
+}

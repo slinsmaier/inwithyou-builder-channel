@@ -1,0 +1,229 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "01",
+  "slug": "why_two_exec_dashboards_never_match",
+  "format": "core_course",
+  "phase": "Phase 1 · Metric Drift & Modern Data Foundations",
+  "title": "Why Finance's Dashboard & Sales's Dashboard Never Match",
+  "youtube_title": "Modern Data Platforms Ep 01: Why Two Executive Dashboards Never Show The Same Revenue",
+  "mental_model": "Municipal Water Plant Supplying Every Tap From One Filtered Main Line",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "Every Monday QBR starts with twenty wasted minutes arguing over why Finance shows $14.2M ARR in Tableau while Sales shows $15.1M in Salesforce. Clara and Sam launch Series 13 by tracing metric drift to shadow SQL formulas and introducing our Municipal Water Plant mental model.",
+  "tags": [
+    "modern data stack for non engineers",
+    "why executive dashboards disagree",
+    "semantic layer metric drift plain english",
+    "bi governance corporate builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 01",
+    "phase_tag": "MODERN DATA STACK",
+    "headline": "Two Dashboards, Two Numbers",
+    "graphic_kicker": "FINANCE $14.2M · SALES $15.1M",
+    "graphic_big": "FIX DRIFT",
+    "graphic_sub": "ONE CERTIFIED METRIC LAYER"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Letting every BI tool, spreadsheet, and AI text-to-SQL bot write its own ad-hoc SQL definition of ARR, Churn, and Active Users directly against raw operational tables.",
+    "production_fix": "Separate raw ingestion from certified metrics: transform raw tables once inside version-controlled dbt models, codify core KPIs inside a single Semantic Layer, and force every dashboard and AI analyst to query certified marts only.",
+    "prompt_to_probe_ai": "Audit our BI and reporting queries for metric drift: list every place ARR, Gross Margin, or Active Users is calculated differently across SQL views, BI charts, or AI prompts, and propose a single certified warehouse model plus metric definition file so every surface returns the exact same dollar figure.",
+    "arb_infosec_question": "When an executive asks our AI copilot and our board Looker dashboard for Q4 ARR, what guarantees both pull from the exact same versioned SQL definition rather than diverging by 6 percent?",
+    "agent_rule": "Never embed business-critical KPI formulas inside individual dashboard tiles or LLM system prompts; define every official metric once in version-controlled warehouse models and a Semantic Layer."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Monday QBR Meltdown: $14.2M vs. $15.1M On The Same Screen",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "The $900K Ghost Gap",
+        "stat": "$14.2M vs $15.1M",
+        "stat_label": "Same Quarter · Two Definitions",
+        "sub": "METRIC DRIFT KILLS TRUST",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm crisp launch of Series 13 with immediate real-world recognition",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Series Thirteen: Modern Data Platforms, dbt, Warehouses, and BI Governance! Every corporate builder eventually hits the exact same Monday morning wall. Finance opens a board slide showing 14.2 million dollars in ARR. Two minutes later, the VP of Sales shares a Salesforce chart showing 15.1 million!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "capturing the exact awkward conference-room freeze everyone knows",
+          "trigger_word": "freeze",
+          "pause_after_ms": 400,
+          "text": "The whole room goes into deep freeze! Instead of debating strategy, twelve executives burn forty minutes arguing over who pulled the 'real' numbers! Nobody trusts the data, and by Wednesday everyone goes back to exporting CSV files into personal spreadsheets!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "unveiling the Series 13 physical mental model clearly",
+          "trigger_word": "water",
+          "pause_after_ms": 750,
+          "text": "For all eighteen episodes of Series Thirteen, hold one physical mental model: A Municipal Water Treatment Plant and Metered Distribution Network! <short pause> Raw rivers flow into one central filtration plant, pass strict chemical tests, and reach every kitchen tap clean and identical! Nobody asks each apartment tenant to boil raw river water on their own stove!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Anatomy Of Metric Drift: Why Smart Teams Still Get Different Answers",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Hidden SQL Divergence",
+        "bad_tag": "SALES CHART",
+        "bad_text": "Signed Contract Date",
+        "bad_meta": "Includes Pilot Credits",
+        "good_tag": "FINANCE LEDGER",
+        "good_text": "Live Billing Date",
+        "good_meta": "Excludes Free Trials",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "breaking down why neither team actually made a math typo",
+          "trigger_word": "typo",
+          "pause_after_ms": 400,
+          "text": "Here is the shock: usually neither team made a math typo! Sales counted contracts on the signature date and included one-time onboarding fees. Finance counted revenue on the live billing start date and stripped out free trial credits! Both formulas lived hidden inside separate BI dashboards that nobody reviewed together!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining how AI text-to-SQL bots make metric drift 10x worse",
+          "trigger_word": "multiplier",
+          "pause_after_ms": 1100,
+          "text": "Now add an AI text-to-SQL chatbot pointing directly at raw database tables! <short pause> Every time a VP asks 'What was last month's ARR?', the LLM invents a brand-new third SQL formula on the fly! AI acts as a chaos multiplier whenever your underlying data layer lacks certified definitions!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Five Stations Of The Modern Data Water Plant",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "5 Data Plant Stations",
+        "nodes": [
+          "1. Raw Sources (CRM/ERP)",
+          "2. ELT Warehouse Intake",
+          "3. dbt Filtration Layers",
+          "4. Certified Metric Taps"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "mapping the entire modern data stack cleanly in 30 seconds",
+          "trigger_word": "stations",
+          "pause_after_ms": 750,
+          "text": "Every clean corporate data platform moves data through four simple stations! Station One: source apps like Salesforce, Stripe, and Postgres! Station Two: automated ELT pipes copy raw tables untouched into a cloud Warehouse! Station Three: version-controlled dbt SQL models clean, join, and test the data! Station Four: one Semantic Layer serves identical certified metrics to Looker, Tableau, Excel, and AI agents!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting this directly to non-technical builder leverage",
+          "trigger_word": "filtered",
+          "pause_after_ms": 400,
+          "text": "Notice what happens when you fix logic ONCE at Station Three and Four! Finance, Sales, Operations, and your AI copilot all drink from the exact same filtered pipe! Zero duplicate formulas, zero 900,000-dollar mystery gaps!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Three Questions That Diagnose Any Broken BI Stack In 5 Minutes",
+      "visual": {
+        "layout": "ladder",
+        "headline": "5-Min BI Audit",
+        "rungs": [
+          "Where Does ARR Live?",
+          "Who Approves Edits?",
+          "Do Tests Run Early?",
+          "Can AI Read Raw?"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "handing builders concrete questions to ask on Monday morning",
+          "trigger_word": "audit",
+          "pause_after_ms": 400,
+          "text": "Run a five-minute audit on your own company's analytics this week! Ask four plain questions! One: where does our official ARR formula live in Git? Two: who reviews a Pull Request before someone edits that formula? Three: do automated tests check for nulls and duplicates before executives wake up? Four: are BI tools and AI agents blocked from querying raw messy tables?"
+        },
+        {
+          "speaker": "Clara",
+          "style": "setting the clear expectation when answers are no",
+          "trigger_word": "tableau",
+          "pause_after_ms": 750,
+          "text": "Does any answer sound like 'it lives in a Tableau workbook on Dave's laptop'? You just found the exact root cause of every conflicting board slide!"
+        }
+      ]
+    },
+    {
+      "label": "How Non-Technical Builders Trigger A Metric Alignment Sprint",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Metric Spec Card",
+        "slip_title": "KPI_CHARTER.yaml",
+        "lines": [
+          "metric: annual_recurring_rev",
+          "owner: vp_finance",
+          "includes: active_paid_subs",
+          "excludes: trials + services"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "giving PMs and Ops builders a concrete 30-minute playbook",
+          "trigger_word": "charter",
+          "pause_after_ms": 750,
+          "text": "You do not need a VP of Data to stop metric drift this quarter! Write a one-page KPI Charter for your top three numbers: ARR, Churn, and Active Accounts. List exactly what goes in, what stays out, and ONE human approver! Put Finance and Sales in one room for thirty minutes to sign that sheet BEFORE anyone opens a BI tool!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing the immediate payoff once signed",
+          "trigger_word": "signed",
+          "pause_after_ms": 400,
+          "text": "Once Finance and Sales sign that single page, hand it to your analytics team or AI coding agent to lock into Git! Every future debate ends in five seconds by pointing straight to the signed charter!"
+        }
+      ],
+      "act_num": 5
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Filter Once At The Plant, Serve Every Tap Equally",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 01 Rule",
+        "stamp": "DEFINE METRICS ONCE",
+        "sub": "Central dbt + Semantic Layer -> Every Chart & AI",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and clean handoff to Episode 02",
+          "trigger_word": "plant",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode One! <short pause> Never let dashboards or AI prompts invent private revenue math on raw tables! Filter once at the central plant so every executive tap pours the exact same certified number! Next up in Episode Two: Postgres versus Cloud Warehouses versus Iceberg Lakehouses. knowing exactly when one database stops being enough!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "punchy wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab the Metric Drift Audit Worksheet inside the Episode One study guide, and see you in Episode Two!"
+        }
+      ]
+    }
+  ]
+}

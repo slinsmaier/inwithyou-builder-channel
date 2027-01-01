@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "21",
+  "slug": "hiring_and_career_paths_for_ai_builders",
+  "title": "Hiring, Interviewing & Building Career Paths For Hybrid AI Builders",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 253.002,
+  "act_starts": [
+    0.35,
+    41.424,
+    89.856,
+    138.31,
+    178.94,
+    222.042
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Stop Hiring 'Prompt Gurus'. Hire High-Agency Systems Thinkers",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 4 Signals Of A Great Corporate AI Builder",
+      "start_sec": 41.424
+    },
+    {
+      "act_num": 3,
+      "label": "The 45-Minute 'Fix This Broken AI Pitch' Work-Sample Interview",
+      "start_sec": 89.856
+    },
+    {
+      "act_num": 4,
+      "label": "Build A Real Career Ladder (Or Your Best Internal Builders Leave)",
+      "start_sec": 138.31
+    },
+    {
+      "act_num": 5,
+      "label": "How Non-Engineers Can Position Their Own Corporate Builder Portfolio",
+      "start_sec": 178.94
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Test With Broken-Spec Work Samples & Reward Durable Impact",
+      "start_sec": 222.042
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 25.142,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "inspect",
+      "start": 25.892,
+      "end": 41.024,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "signals",
+      "start": 41.424,
+      "end": 78.06,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "skepticism",
+      "start": 79.16,
+      "end": 89.456,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "sample",
+      "start": 89.856,
+      "end": 115.152,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "planted",
+      "start": 115.552,
+      "end": 137.56,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "retention",
+      "start": 138.31,
+      "end": 163.702,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "durability",
+      "start": 164.452,
+      "end": 178.54,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "portfolio",
+      "start": 178.94,
+      "end": 200.732,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "bridge",
+      "start": 201.132,
+      "end": 221.292,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "finale",
+      "start": 222.042,
+      "end": 243.102,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 244.202,
+      "end": 252.002,
+      "pause_after_ms": 400
+    }
+  ]
+}

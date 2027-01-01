@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "18",
+  "slug": "modern_data_platform_blueprint_capstone",
+  "title": "Series 13 Finale: The 1-Page Modern Data & BI Governance Blueprint",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 258.99,
+  "act_starts": [
+    0.35,
+    40.596,
+    86.338,
+    145.066,
+    190.4,
+    222.678
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "18 Episodes On One Page: The Complete Municipal Water Utility Map",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Zones 1 & 2: Right-Sized Storage, Raw ELT & Tested dbt Gold Marts",
+      "start_sec": 40.596
+    },
+    {
+      "act_num": 3,
+      "label": "Zones 3 & 4: Certified Semantic Layer, PII Masking & Thin Taps",
+      "start_sec": 86.338
+    },
+    {
+      "act_num": 4,
+      "label": "Your Practical 90-Day Corporate Data Upgrade Plan",
+      "start_sec": 145.066
+    },
+    {
+      "act_num": 5,
+      "label": "What Changes Inside Your Company Once This Blueprint Is Live",
+      "start_sec": 190.4
+    },
+    {
+      "act_num": 6,
+      "label": "Series 13 Complete: Next Up. Enterprise AI Governance & Legal Playbooks",
+      "start_sec": 222.678
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 24.326,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "zones",
+      "start": 25.076,
+      "end": 40.196,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "foundation",
+      "start": 40.596,
+      "end": 75.204,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "milestones",
+      "start": 75.954,
+      "end": 85.938,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "certify",
+      "start": 86.338,
+      "end": 114.562,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "meters",
+      "start": 114.962,
+      "end": 143.966,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "waves",
+      "start": 145.066,
+      "end": 180.346,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "waste",
+      "start": 181.096,
+      "end": 190.0,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "monday",
+      "start": 190.4,
+      "end": 210.368,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "fluent",
+      "start": 210.768,
+      "end": 221.928,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "congratulations",
+      "start": 222.678,
+      "end": 247.698,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 248.798,
+      "end": 257.99,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "series_id": "s13",
+  "ep_num": "01",
+  "slug": "why_two_exec_dashboards_never_match",
+  "title": "Why Finance's Dashboard & Sales's Dashboard Never Match",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 264.384,
+  "act_starts": [
+    0.35,
+    66.654,
+    109.422,
+    158.14,
+    194.642,
+    230.592
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Monday QBR Meltdown: $14.2M vs. $15.1M On The Same Screen",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Anatomy Of Metric Drift: Why Smart Teams Still Get Different Answers",
+      "start_sec": 66.654
+    },
+    {
+      "act_num": 3,
+      "label": "The Five Stations Of The Modern Data Water Plant",
+      "start_sec": 109.422
+    },
+    {
+      "act_num": 4,
+      "label": "The Three Questions That Diagnose Any Broken BI Stack In 5 Minutes",
+      "start_sec": 158.14
+    },
+    {
+      "act_num": 5,
+      "label": "How Non-Technical Builders Trigger A Metric Alignment Sprint",
+      "start_sec": 194.642
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Filter Once At The Plant, Serve Every Tap Equally",
+      "start_sec": 230.592
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 24.662,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "freeze",
+      "start": 25.412,
+      "end": 41.732,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "water",
+      "start": 42.132,
+      "end": 65.904,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "typo",
+      "start": 66.654,
+      "end": 86.958,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "multiplier",
+      "start": 87.358,
+      "end": 108.322,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "stations",
+      "start": 109.422,
+      "end": 141.078,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "filtered",
+      "start": 141.828,
+      "end": 157.74,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "audit",
+      "start": 158.14,
+      "end": 183.868,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "tableau",
+      "start": 184.268,
+      "end": 193.892,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "charter",
+      "start": 194.642,
+      "end": 217.49,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "signed",
+      "start": 218.24,
+      "end": 230.192,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "plant",
+      "start": 230.592,
+      "end": 256.02,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 257.12,
+      "end": 263.384,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "08",
+  "slug": "ai_business_case_cfos_actually_trust",
+  "title": "Building An AI Business Case Your CFO Actually Trusts",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 241.962,
+  "act_starts": [
+    0.35,
+    37.872,
+    90.144,
+    124.582,
+    167.372,
+    212.37
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why 'Saves 30 Minutes A Week = $1.2M ROI' Makes Every CFO Laugh",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 4 Hard P&L Buckets Finance Actually Credits",
+      "start_sec": 37.872
+    },
+    {
+      "act_num": 3,
+      "label": "Measure A 30-Day Baseline FIRST (Or Nobody Believes Your After-Numbers)",
+      "start_sec": 90.144
+    },
+    {
+      "act_num": 4,
+      "label": "Earn Instant Trust With Explicit Day-60 Stop-Or-Scale Gates",
+      "start_sec": 124.582
+    },
+    {
+      "act_num": 5,
+      "label": "The 1-Page Executive AI Pitch Structure (5 Clean Boxes)",
+      "start_sec": 167.372
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Hard P&L Buckets, FP&A Baselines & Clear Kill Gates",
+      "start_sec": 212.37
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 24.014,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "factory",
+      "start": 24.764,
+      "end": 37.472,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "buckets",
+      "start": 37.872,
+      "end": 79.02,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "bonus",
+      "start": 80.12,
+      "end": 89.744,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "baseline",
+      "start": 90.144,
+      "end": 111.48,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "finance",
+      "start": 111.88,
+      "end": 123.832,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "kill",
+      "start": 124.582,
+      "end": 154.606,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "massive",
+      "start": 155.356,
+      "end": 166.972,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "boxes",
+      "start": 167.372,
+      "end": 187.772,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "hype",
+      "start": 188.172,
+      "end": 211.62,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "ruler",
+      "start": 212.37,
+      "end": 234.078,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 235.178,
+      "end": 240.962,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "08",
+  "slug": "event_tracking_and_product_analytics",
+  "format": "core_course",
+  "phase": "Phase 3 · Time Travel, Events & Operational Analytics",
+  "title": "Clean Product Event Tracking & Schemas (Stop Breaking Funnels)",
+  "youtube_title": "Modern Data Platforms Ep 08: Product Event Tracking Plans, Naming Conventions & Funnel Integrity",
+  "mental_model": "Airport Baggage Barcode Standard Every Airline Reads Identically",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "iOS logs `Checkout_Done`, web logs `clicked_buy_btn_2`, and Android logs `purchase`, turning a simple conversion funnel into a two-week archaeology dig. Clara and Sam teach the Object-Action naming grammar, server-side key events, and automated tracking plans.",
+  "tags": [
+    "product analytics tracking plan plain english",
+    "object action event naming convention",
+    "server side vs client side event tracking",
+    "amplitude mixpanel posthog data governance",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 08",
+    "phase_tag": "EVENT TELEMETRY",
+    "headline": "Clean Event Tracking",
+    "graphic_kicker": "OBJECT + ACTION · SERVER TRUTH",
+    "graphic_big": "1 GRAMMAR",
+    "graphic_sub": "END BROKEN FUNNELS FOREVER"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Letting engineers and AI coding assistants invent ad-hoc frontend event strings per feature (`btnClickNew`, `submit_form_3`) and relying solely on browser pixels (blocked by 30% of ad blockers) for revenue events.",
+    "production_fix": "Maintain a single versioned Tracking Plan using strict `object_action` past-tense naming (`invoice_approved`, `report_exported`), emit critical revenue/milestone events from the backend server (immune to ad blockers), include `user_id` + `org_id` + `event_id` for deduplication, and validate event payloads in CI.",
+    "prompt_to_probe_ai": "Create a clean product Tracking Plan for our new app: define 10 core events in strict lowercase `object_action` past tense with typed JSON property schemas, fire business-critical events from our backend API rather than browser JS, include `event_id` for dedupe, and scrub all raw PII from event properties.",
+    "arb_infosec_question": "Are raw customer emails, SSNs, or free-text support messages accidentally leaking into third-party analytics tools like Amplitude or PostHog via auto-capture clicks?",
+    "agent_rule": "Standardize telemetry on a versioned `object_action` Tracking Plan, emit revenue and lifecycle milestones strictly from backend servers with deduplication IDs, and strip raw PII from all analytics payloads."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Funnel Archaeology Tax: 3 Platforms, 3 Event Names, 0 Answers",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Event Naming Chaos",
+        "stat": "3 Apps, 3 Names",
+        "stat_label": "Web, iOS & Android Diverge",
+        "sub": "GARBAGE EVENTS -> GARBAGE FUNNELS",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp opening showcasing a universal PM pain point",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Eight! Ask any Product Manager why funnel conversion took two weeks to measure. On web, an engineer logged `buy_btn_clicked`. On iOS, another logged `CheckoutComplete`. On Android, an AI coding tool invented `purchase_v2_final`! Three apps, three totally incompatible strings for the exact same customer action!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the airport baggage barcode mental model cleanly",
+          "trigger_word": "barcode",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: An Airport Baggage Barcode Standard Every Airline Scanner Reads Identically! <short pause> You do not let every gate agent scribble custom abbreviations on luggage tags! Clean product telemetry runs on one shared grammar and a one-page Tracking Plan!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "One Universal Grammar: Lowercase `object_action` Past Tense",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Object-Action Grammar",
+        "bad_tag": "MESSY EVENTS",
+        "bad_text": "clickBlueButton2",
+        "bad_meta": "Breaks On UI Redesign",
+        "good_tag": "STANDARD",
+        "good_text": "invoice_approved",
+        "good_meta": "Stable Business Fact",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "teaching the exact naming rule top product teams lock in",
+          "trigger_word": "grammar",
+          "pause_after_ms": 1100,
+          "text": "Lock one simple grammar across every repo and `AGENTS. md` file: lowercase snake-case `object_action` in past tense! <short pause> Never name events after UI buttons like `clicked_green_save` because the button turns blue next sprint! Name the durable business fact: `invoice_approved`, `report_exported`, `seat_invited`! Put details like `channel`, `plan_tier`, and `amount_cents` cleanly inside structured event properties!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining why 15 great events beat 400 noisy ones",
+          "trigger_word": "fifteen",
+          "pause_after_ms": 400,
+          "text": "Resist tracking every mouse hover! Start every corporate app with ten to fifteen core lifecycle events covering sign-in, activation, core value action, errors, and exports! Focused tracking plans stay clean for years! Pair every event with one plain-English sentence explaining what user action fires it so PMs, analysts, and engineers share one mental dictionary!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Client-Side Pixels vs. Server-Side Truth (Beat Ad Blockers By 30%)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Server Owns Revenue",
+        "left_tag": "BROWSER JS",
+        "left_text": "Page Views & Taps",
+        "wall_text": "AD BLOCK",
+        "right_tag": "BACKEND API",
+        "right_text": "100% Paid & Approved",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "calling out the silent 30% missing-event blind spot in browser tracking",
+          "trigger_word": "block",
+          "pause_after_ms": 400,
+          "text": "Watch out for a sneaky gap! Corporate browsers and privacy extensions block up to thirty percent of client-side analytics pixels! If you fire `order_completed` from browser JavaScript, thirty percent of your real enterprise conversions simply vanish from Amplitude or PostHog!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "setting the clean client-vs-server split",
+          "trigger_word": "milestone",
+          "pause_after_ms": 750,
+          "text": "Split cleanly! Use browser events strictly for UI navigation and onboarding drop-offs! Fire every critical business milestone straight from your backend server right after Postgres commits! Include sign-up, approval, payment, and cancellation, each carrying a unique `event_id` so retries never double-count!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Auto-Capture Privacy Trap: Stopping PII Leaks Into Analytics SaaS",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Clean Event Payload",
+        "slip_title": "EVENT.json",
+        "lines": [
+          "event: invoice_approved",
+          "id: uuid_dedupe",
+          "user: usr_881 (NO PII)",
+          "amount_cents: 42000"
+        ],
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warning corporate builders about dangerous auto-capture defaults",
+          "trigger_word": "autocapture",
+          "pause_after_ms": 750,
+          "text": "One massive InfoSec warning! Many analytics SDKs ship with DOM autocapture turned on by default, grabbing text labels and form values off every clicked element! Suddenly patient names, salary figures, or confidential deal titles stream straight into a marketing tool! Disable raw text capture, strip emails from properties, and send opaque `user_id` and `org_id` tokens only!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming GDPR deletion becomes effortless with opaque IDs",
+          "trigger_word": "opaque",
+          "pause_after_ms": 400,
+          "text": "Using opaque IDs makes GDPR Right-To-Delete requests ten times simpler too, because zero raw customer PII ever left your primary database! Keep a short allowlist of approved properties inside your analytics SDK wrapper so stray sensitive fields get dropped automatically!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Enforcing Your Tracking Plan In CI Before Broken Events Ship",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Typed Event CI",
+        "nodes": [
+          "1. tracking_plan.json",
+          "2. Auto-Gen Typed SDK",
+          "3. Block Unknown Events",
+          "4. Land Clean In Warehouse"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing how generated typed functions eliminate typos completely",
+          "trigger_word": "typed",
+          "pause_after_ms": 400,
+          "text": "Never let engineers type raw string event names scattered across fifty files! Define your Tracking Plan in one JSON or YAML spec and generate typed helper functions like `trackInvoiceApproved({ amountCents, orgId })`! Now typos fail at compile time before a single Pull Request merges!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "connecting clean events directly into the warehouse dbt pipeline",
+          "trigger_word": "warehouse",
+          "pause_after_ms": 750,
+          "text": "And sync that exact clean event stream straight into your cloud warehouse so Product activation joins effortlessly with Stripe revenue and Salesforce renewals inside dbt! Run a weekly automated check flagging any event payload with unexpected free-text strings or email patterns! Catching one leaky form field early protects customer privacy and keeps your legal team calm!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Object-Action Grammar, Server Truth, Zero PII",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 08 Rule",
+        "stamp": "TYPED · SERVER · CLEAN",
+        "sub": "object_action · Server Milestones · Opaque IDs",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 09 (Reverse ETL)",
+          "trigger_word": "barcode",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Eight! <short pause> Enforce one `object_action` barcode standard in Git, fire revenue milestones from backend servers with dedupe IDs, and strip raw PII before anything leaves your app! Next up in Episode Nine: Reverse ETL. pushing certified warehouse insights safely back into Salesforce, HubSpot, and Slack!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our starter 15-Event Corporate Tracking Plan template inside the Episode Eight study guide!"
+        }
+      ]
+    }
+  ]
+}

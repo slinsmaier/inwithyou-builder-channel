@@ -1,0 +1,220 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "02",
+  "slug": "warehouse_vs_lakehouse_vs_postgres",
+  "format": "core_course",
+  "phase": "Phase 1 · Metric Drift & Modern Data Foundations",
+  "title": "Postgres vs. Cloud Warehouse vs. Lakehouse (When Do You Upgrade?)",
+  "youtube_title": "Modern Data Platforms Ep 02: Postgres vs. Snowflake/BigQuery vs. Iceberg Lakehouse Explained",
+  "mental_model": "Cash Register Drawer vs. Regional Distribution Warehouse vs. Intermodal Cargo Port",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 400,
+  "corporate_hook": "Vendors pitch $120,000 cloud data warehouses and Databricks lakehouses to 40-person companies whose entire dataset fits on a smartphone, while 500-person firms crash production Postgres by running heavy BI joins on checkout tables. Clara and Sam map exact sizing thresholds across Postgres, Cloud Warehouses, and Open Lakehouses.",
+  "tags": [
+    "postgres vs snowflake vs databricks",
+    "oltp vs olap plain english",
+    "when do you need a data warehouse",
+    "apache iceberg lakehouse explained",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 02",
+    "phase_tag": "STORAGE CHOICES",
+    "headline": "Postgres vs Warehouse",
+    "graphic_kicker": "ROW STORE · COLUMNAR · ICEBERG",
+    "graphic_big": "3 TIERS",
+    "graphic_sub": "SIZE TO REAL DATA VOLUME"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Either running massive 3-year BI aggregation queries straight on the live production OLTP Postgres database (locking customer writes), or buying a pricey multi-cluster lakehouse for 2 gigabytes of CSVs.",
+    "production_fix": "Climb the 3-tier ladder deliberately: start on a Postgres read replica under ~50 GB with single-app analytics; move to a Cloud Columnar Warehouse (BigQuery, Snowflake, DuckDB/MotherDuck) when joining 4+ SaaS sources or scanning tens of millions of rows; adopt an Open Iceberg Lakehouse only for multi-terabyte unstructured, ML, or multi-engine workloads.",
+    "prompt_to_probe_ai": "Evaluate our analytics storage tier before adding infrastructure: inspect our total row volume, number of SaaS sources (CRM, ERP, billing), and concurrent BI queries, then recommend the cheapest tier (Postgres read replica vs. serverless columnar warehouse vs. Iceberg lakehouse) with explicit dollar and latency triggers for upgrading later.",
+    "arb_infosec_question": "Are executive BI dashboards querying our live transactional Postgres primary directly, and if we adopt a cloud warehouse, how do we cap monthly compute credits so one bad SQL join never triggers a $10,000 bill?",
+    "agent_rule": "Never point BI tools at a live transactional primary database; match analytical storage to actual volume and source count (Postgres read replica -> columnar warehouse -> Iceberg lakehouse) with hard compute spend caps."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Vendor Pitch Trap vs. The Crashed Checkout Database",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Right-Size Analytics",
+        "stat": "Row vs Column",
+        "stat_label": "OLTP Speed vs OLAP Scale",
+        "sub": "NEVER RUN BI ON PROD PRIMARY",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp energetic opening framing the two classic corporate extremes",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Two of Modern Data Platforms! Companies make two expensive mistakes with analytics storage. Mistake One: pointing Tableau straight at the live customer Postgres database until a Monday morning revenue query locks checkout! Mistake Two: signing a 100,000-dollar lakehouse contract when all company data weighs under five gigabytes!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "setting up the crisp three-tier physical mental model",
+          "trigger_word": "register",
+          "pause_after_ms": 400,
+          "text": "Hold this physical mental model: a Cash Register Drawer versus a Regional Distribution Warehouse versus an Intermodal Cargo Port! Each handles a totally different job!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Why Row Stores (Postgres) & Columnar Warehouses Work Differently",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Row vs Column",
+        "bad_tag": "ROW (OLTP)",
+        "bad_text": "Full Record Read",
+        "bad_meta": "1 User Checkout",
+        "good_tag": "COLUMN (OLAP)",
+        "good_text": "2 Columns Only",
+        "good_meta": "100x On 50M Rows",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining row vs columnar storage with crystal clarity in 25 seconds",
+          "trigger_word": "columns",
+          "pause_after_ms": 1100,
+          "text": "Why do analytics engineers obsess over columnar storage? <short pause> A transactional database like Postgres stores data by ROW. awesome when looking up Customer 4092's entire order in two milliseconds! A columnar warehouse like BigQuery, Snowflake, or DuckDB stores each COLUMN together! When Finance sums ONLY the `amount` and `region` columns across fifty million invoices, it skips ninety-five percent of the table on disk and finishes in one second!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "making the practical trade-off crystal clear",
+          "trigger_word": "terrible",
+          "pause_after_ms": 400,
+          "text": "The flip side: columnar warehouses are terrible at updating one single user row ten thousand times a second! Never run a live web app's shopping cart on Snowflake or BigQuery!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 3-Tier Upgrade Ladder (Exact Triggers In Plain English)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "3-Tier Ladder",
+        "rungs": [
+          "1. Postgres Replica (<50GB)",
+          "2. Columnar (4+ SaaS)",
+          "3. Iceberg (Multi-TB)",
+          "Local: DuckDB Ops"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "laying out exact plain-English sizing triggers for corporate builders",
+          "trigger_word": "rungs",
+          "pause_after_ms": 400,
+          "text": "Climb the three rungs strictly on proof! Tier One: if you only analyze one internal app under fifty gigabytes, point BI at a Postgres Read Replica. cheap, familiar, zero sync scripts! Tier Two kicks in once you join four or more systems like Salesforce, NetSuite, Stripe, and product logs. Adopt a serverless Cloud Warehouse like BigQuery, Snowflake, or MotherDuck!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "demystifying Open Iceberg Lakehouses without vendor buzzwords",
+          "trigger_word": "iceberg",
+          "pause_after_ms": 750,
+          "text": "Tier Three: what is an Open Lakehouse built on Apache Iceberg? Imagine storing cheap Parquet files in YOUR OWN S3 or Cloud Storage bucket with an open table catalog on top! Any compute engine. Spark, DuckDB, Snowflake, or Python ML. reads the exact same tables with zero vendor lock-in! Worth it at multi-terabyte scale or heavy ML workloads; overkill for a five-gigabyte finance mart!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "FinOps Warehouse Guardrails: Stopping One Bad Query From Costing $4,000",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Warehouse Caps",
+        "slip_title": "FINOPS.sql",
+        "lines": [
+          "auto_suspend: 60s",
+          "max_bytes: 10GB",
+          "partition: REQUIRED",
+          "alert: 80% / 100%"
+        ],
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "protecting non-technical teams from serverless scan bill shock",
+          "trigger_word": "suspend",
+          "pause_after_ms": 750,
+          "text": "Before Finance signs any cloud warehouse contract, enforce four FinOps locks on day one! Set auto-suspend to sixty seconds so idle clusters stop billing! Cap `max_bytes_billed` per query so a runaway `SELECT *` without a date filter fails fast instead of burning 4,000 dollars! Require date partitioning on giant event tables, and wire hard eighty-percent budget alerts!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding separate compute lanes so BI never waits on batch loads",
+          "trigger_word": "lanes",
+          "pause_after_ms": 400,
+          "text": "Separate compute lanes too! Run overnight ELT loads on a small batch cluster and dashboards on a dedicated BI lane. Heavy backfills will never stall the CEO's morning deck!"
+        }
+      ]
+    },
+    {
+      "label": "Cloud Warehouse Buying Traps Non-Technical Leaders Must Spot",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Spot Vendor Traps",
+        "left_tag": "STORAGE",
+        "left_text": "Cheap ($23 / TB)",
+        "wall_text": "WATCH",
+        "right_tag": "COMPUTE",
+        "right_text": "90% Of Your Bill!",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "revealing where 90% of real cloud warehouse spend actually hides",
+          "trigger_word": "compute",
+          "pause_after_ms": 750,
+          "text": "Here is the procurement secret every vendor skips in sales demos! Cloud storage is practically free at roughly twenty-three dollars per terabyte! Ninety percent of your monthly bill is COMPUTE: running sloppy unpartitioned queries, leaving BI clusters awake overnight, and refreshing hourly dashboards nobody opens!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "giving a quick procurement negotiation tip",
+          "trigger_word": "negotiation",
+          "pause_after_ms": 400,
+          "text": "During vendor negotiation, start on pay-as-you-go for sixty days to measure real usage BEFORE committing to an annual credit block! Never prepay for fifty thousand dollars of idle capacity on guesswork! Track weekly query costs per dashboard owner so finance sees exactly which reports earn their keep!"
+        }
+      ],
+      "act_num": 5
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Match Storage To Scale & Cap Every Scan",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 02 Rule",
+        "stamp": "SEPARATE & RIGHT-SIZE",
+        "sub": "Replica First -> Columnar For Multi-SaaS -> Iceberg At TB",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp summary and transition to Episode 03",
+          "trigger_word": "replica",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Two! <short pause> Never point dashboards at a live transactional primary! Start with a read replica, upgrade to a columnar warehouse once you join multiple SaaS tools, save Iceberg lakehouses for true multi-terabyte scale, and cap every query scan! Next up in Episode Three: ELT pipelines, Change Data Capture, and why one renamed column breaks Monday morning reporting!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly close",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 3-Tier Storage Decision Matrix and FinOps guardrail checklist inside the Episode Two study guide!"
+        }
+      ]
+    }
+  ]
+}

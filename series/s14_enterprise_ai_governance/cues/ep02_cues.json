@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "02",
+  "slug": "shadow_ai_amnesty_and_safe_ramps",
+  "title": "The Shadow AI Amnesty Program (Why Bans Backfire & Safe Ramps Win)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 243.966,
+  "act_starts": [
+    0.35,
+    45.084,
+    87.324,
+    127.45,
+    178.4,
+    213.054
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 38 Unapproved AI Tools Hiding On Corporate Credit Cards",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Paving The Desire Path: The 30-Day No-Blame Amnesty",
+      "start_sec": 45.084
+    },
+    {
+      "act_num": 3,
+      "label": "The Silent Danger: Unvetted OAuth Meeting Bots & Browser Extensions",
+      "start_sec": 87.324
+    },
+    {
+      "act_num": 4,
+      "label": "Consolidate 38 Tools Into 4 Approved Paved Roads (And Save Cash!)",
+      "start_sec": 127.45
+    },
+    {
+      "act_num": 5,
+      "label": "Browser Nudges Beat Harsh Firewalls (Coach At The Moment Of Need)",
+      "start_sec": 178.4
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Amnesty First, Pave 4 Safe Roads, Nudge To Compliance",
+      "start_sec": 213.054
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.366,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "phones",
+      "start": 27.116,
+      "end": 44.684,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "concrete",
+      "start": 45.084,
+      "end": 73.776,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "goldmine",
+      "start": 74.876,
+      "end": 86.924,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "oauth",
+      "start": 87.324,
+      "end": 107.508,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "allowlist",
+      "start": 107.908,
+      "end": 126.7,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "buckets",
+      "start": 127.45,
+      "end": 155.362,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "sequence",
+      "start": 156.112,
+      "end": 178.0,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "banner",
+      "start": 178.4,
+      "end": 195.272,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "adoption",
+      "start": 195.672,
+      "end": 212.304,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "amnesty",
+      "start": 213.054,
+      "end": 235.458,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 236.558,
+      "end": 242.966,
+      "pause_after_ms": 400
+    }
+  ]
+}

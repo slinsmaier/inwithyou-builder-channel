@@ -1,0 +1,179 @@
+{
+  "series_id": "s11",
+  "ep_num": "07",
+  "slug": "the_expired_cert_and_oauth_secret_blackout",
+  "title": "The Expired TLS Cert & OAuth Secret That Blacked Out Every Integration at Midnight",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 267.548,
+  "act_starts": [
+    0.35,
+    49.722,
+    97.05,
+    126.664,
+    178.658,
+    215.352,
+    239.854
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box 00:00:01 UTC: Every Partner Sync Dies Together",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: Master Keycards Expiring on New Year's Eve",
+      "start_sec": 49.722
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Hard-Coded Single Secret Plus Hard Cutover",
+      "start_sec": 97.05
+    },
+    {
+      "act_num": 4,
+      "label": "The 3-Part Zero-Blackout Rotation Architecture",
+      "start_sec": 126.664
+    },
+    {
+      "act_num": 5,
+      "label": "Synthetic Expiry Probes That Catch Manual Vendor Certs Early",
+      "start_sec": 178.658
+    },
+    {
+      "act_num": 6,
+      "label": "Ghost Inboxes vs. Managed Rotation Discipline",
+      "start_sec": 215.352
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Auto-Renew, Track Centrally, Rotate With Overlap",
+      "start_sec": 239.854
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 11.942,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "midnight",
+      "start": 12.692,
+      "end": 32.636,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "inbox",
+      "start": 33.036,
+      "end": 48.972,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "keycard",
+      "start": 49.722,
+      "end": 73.95,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "clocks",
+      "start": 75.05,
+      "end": 96.65,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "hardcoded",
+      "start": 97.05,
+      "end": 113.634,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "personal",
+      "start": 114.034,
+      "end": 125.914,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "managed",
+      "start": 126.664,
+      "end": 159.388,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "overlap",
+      "start": 160.138,
+      "end": 178.258,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "ladder",
+      "start": 178.658,
+      "end": 196.97,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "workload",
+      "start": 197.37,
+      "end": 214.602,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "five",
+      "start": 215.352,
+      "end": 230.496,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "clock",
+      "start": 230.896,
+      "end": 239.104,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "shared",
+      "start": 239.854,
+      "end": 250.87,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 251.27,
+      "end": 266.198,
+      "pause_after_ms": 750
+    }
+  ]
+}

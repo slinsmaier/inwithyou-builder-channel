@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "08",
+  "slug": "multitenant_postgres_rls_and_isolation_tests",
+  "title": "Capstone Ch 08: Multi-Subsidiary Postgres RLS & Automated Cross-Tenant 403 Tests",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 264.606,
+  "act_starts": [
+    0.35,
+    44.292,
+    87.228,
+    137.098,
+    178.088,
+    224.79
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Manual WHERE Clauses Fail Inside Real 12-Country Enterprises",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Step 1: Create A Dedicated NOBYPASSRLS Runtime Role (Never Connect As Superuser!)",
+      "start_sec": 44.292
+    },
+    {
+      "act_num": 3,
+      "label": "Step 2: Bind SET LOCAL Inside Every Request Transaction (Safe With PgBouncer!)",
+      "start_sec": 87.228
+    },
+    {
+      "act_num": 4,
+      "label": "Step 3: Don't Forget Adjacent Stores! (pgvector, S3 Keys & Redis Prefixes)",
+      "start_sec": 137.098
+    },
+    {
+      "act_num": 5,
+      "label": "Step 4: Automated CI Cross-Tenant Zero-Leak Proof On Every Pull Request",
+      "start_sec": 178.088
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 08 Locked: Steel Subsidiary Vault Walls Verified On Every PR",
+      "start_sec": 224.79
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 30.278,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "drawer",
+      "start": 31.028,
+      "end": 43.892,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "superuser",
+      "start": 44.292,
+      "end": 61.164,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "split",
+      "start": 61.564,
+      "end": 86.128,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "local",
+      "start": 87.228,
+      "end": 119.484,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "claims",
+      "start": 120.234,
+      "end": 136.698,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "adjacent",
+      "start": 137.098,
+      "end": 154.954,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "prefix",
+      "start": 155.354,
+      "end": 177.338,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "faith",
+      "start": 178.088,
+      "end": 215.144,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "proof",
+      "start": 215.894,
+      "end": 224.39,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "walls",
+      "start": 224.79,
+      "end": 250.938,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 252.038,
+      "end": 263.606,
+      "pause_after_ms": 400
+    }
+  ]
+}

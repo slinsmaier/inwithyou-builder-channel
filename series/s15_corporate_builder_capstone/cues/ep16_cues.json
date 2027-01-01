@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "16",
+  "slug": "blind_legal_clause_review_panel",
+  "title": "Capstone Ch 16: Meridian's Blind 3-Model Legal Clause Review Panel",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 257.406,
+  "act_starts": [
+    0.35,
+    42.516,
+    94.906,
+    140.602,
+    182.408,
+    222.318
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Single-Model Reviews Miss High-Stakes $1M Contract Traps",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Round 1: Parallel Blind Fan-Out Across 3 Distinct ZDR Model Families",
+      "start_sec": 42.516
+    },
+    {
+      "act_num": 3,
+      "label": "Round 2: Anonymized Cross-Examination (UPHOLD / REJECT / CONCEDE / MISSED)",
+      "start_sec": 94.906
+    },
+    {
+      "act_num": 4,
+      "label": "Smart Cost Scoping: Why Panel Runs Only On The Top 5% High-Value Deals",
+      "start_sec": 140.602
+    },
+    {
+      "act_num": 5,
+      "label": "Human Legal Counsel Retains 100% Of Negotiation Authority",
+      "start_sec": 182.408
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 16 Locked: Blind 3-Model Legal Panel + Anonymized Cross-Examination",
+      "start_sec": 222.318
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 27.062,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "rooms",
+      "start": 27.812,
+      "end": 42.116,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "parallel",
+      "start": 42.516,
+      "end": 70.428,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "isolated",
+      "start": 70.828,
+      "end": 94.156,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "anonymized",
+      "start": 94.906,
+      "end": 119.398,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "concede",
+      "start": 120.498,
+      "end": 140.202,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "cents",
+      "start": 140.602,
+      "end": 162.61,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "frankfurt",
+      "start": 163.01,
+      "end": 181.658,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "authority",
+      "start": 182.408,
+      "end": 205.304,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "minutes",
+      "start": 206.054,
+      "end": 221.918,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "debate",
+      "start": 222.318,
+      "end": 244.53,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 245.63,
+      "end": 256.406,
+      "pause_after_ms": 400
+    }
+  ]
+}

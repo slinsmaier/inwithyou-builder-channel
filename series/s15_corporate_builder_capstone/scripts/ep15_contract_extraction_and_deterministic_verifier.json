@@ -1,0 +1,220 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "15",
+  "slug": "contract_extraction_and_deterministic_verifier",
+  "format": "capstone",
+  "phase": "Phase 3 · Guarded AI Layer, Verified RAG, Blind Panels & Evals",
+  "title": "Capstone Ch 15: Structured PDF Rate Extraction & Post-Generation Claim Verifier",
+  "youtube_title": "Corporate Builder Capstone Ch 15: Never Trust Raw LLM Numbers (Post-Generation Verifier Pattern)",
+  "mental_model": "Junior Analyst Typing Draft Numbers Followed By A Senior CPA Checking Every Column Against Original Ink",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "Even when retrieval finds the exact right rate-card page, LLMs regularly pick the wrong fiscal year column, swap EUR for USD, or miscalculate volume tiers. Clara and Sam wire Meridian's structured extraction proposer behind a deterministic Post-Generation Verifier and side-by-side human confirmation UI.",
+  "tags": [
+    "post generation claim verifier llm",
+    "structured pdf table extraction ai",
+    "financial claim verifier awesome llm apps",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 15",
+    "phase_tag": "CLAIM VERIFIER",
+    "headline": "Verify Every AI Number",
+    "graphic_kicker": "PROPOSER -> CODE VERIFIER -> HUMAN",
+    "graphic_big": "0 MATH LIES",
+    "graphic_sub": "CATCH WRONG COLUMNS & UNITS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Extracting renewal dates and unit prices from a 40-page supplier PDF with one LLM call and writing the JSON directly into Meridian's active `rate_card_items` database table.",
+    "production_fix": "Run structured extraction strictly into a `draft` status, pass every extracted date, currency, and price through a deterministic Post-Generation Verifier (`financial_claim_verifier` pattern from `Shubhamsaboo/awesome-llm-apps`) checking raw page text, currency symbols, and date order, then require one-click Procurement review side-by-side with highlighted PDF ink before activating.",
+    "prompt_to_probe_ai": "Build Meridian Global's Contract Extraction & Post-Generation Verifier pipeline (`agents/rate_extractor.py`) modeled on `financial_claim_verifier` in `Shubhamsaboo/awesome-llm-apps`: extract renewal dates, notice windows, and unit rates into a typed Pydantic `ContractDraft` strictly in `draft` state, run deterministic checks verifying every extracted number and currency exists verbatim on its cited page plus valid date order, and flag low-confidence fields for human review.",
+    "arb_infosec_question": "If an LLM reads the right PDF page but accidentally grabs Year-1 pricing instead of Year-2 pricing or converts EUR into USD, how does our architecture stop that bad number from reaching live invoice checks?",
+    "agent_rule": "Treat LLM PDF extraction strictly as an unverified draft proposer; run a deterministic Post-Generation Claim Verifier checking raw numbers, currencies, units, and date logic before requiring human side-by-side activation."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Scariest Enterprise AI Bug: Right Page Retrieved, Wrong Column Extracted!",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Verify After LLM",
+        "stat": "Right Page != Right Math",
+        "stat_label": "LLMs Swap Columns & Units",
+        "sub": "POST-CHECK EVERY NUMBER",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "highlighting Universal Invariant 3 from awesome-llm-apps vividly",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Fifteen! Here is a painful lesson proved inside Shubham Saboo's `financial_claim_verifier` project in `awesome-llm-apps`! Your RAG pipeline can retrieve the EXACT right page of a supplier rate table. Yet frontier LLMs STILL grab the Year-One column instead of Year-Two, drop a decimal, or turn Euros into Dollars!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the junior analyst + senior CPA mental model cleanly",
+          "trigger_word": "cpa",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Junior Analyst Typing Up Draft Numbers Followed By A Senior CPA Checking Every Single Digit Against The Signed PDF Before Approving! The LLM proposes fast; deterministic code and human eyes verify every cent!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Stage 1: Typed Draft Extraction With Mandatory Page Coordinates",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Draft-Only AI",
+        "slip_title": "extractor.py",
+        "lines": [
+          "status = 'draft'",
+          "price_cents: int",
+          "currency: USD|EUR",
+          "page + raw_snippet"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "locking structured output with strict draft-only DB isolation",
+          "trigger_word": "worker",
+          "pause_after_ms": 400,
+          "text": "When our async PDF worker finishes OCR on a new vendor MSA, it calls our `flash` tier via `gateway. py` requesting a strict Pydantic `ContractDraft` JSON object! Every extracted renewal date, notice window, and unit price MUST include its exact `source_page` number and raw table snippet! And the worker is physically restricted to saving rows with `status = 'draft'`, NEVER `'confirmed'`!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reminding builders how untrusted PDF text stays isolated in data tags",
+          "trigger_word": "tags",
+          "pause_after_ms": 750,
+          "text": "Before extraction even starts, deterministic code strips Restricted bank IBANs completely. It wraps raw PDF pages inside isolated XML data tags so vendor prose stays inert input data, NEVER system instructions!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Stage 2: Meridian's 4-Rule Deterministic Post-Generation Verifier",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "4 Post-Check Rules",
+        "nodes": [
+          "1. Digit Match On Page",
+          "2. Currency Symbol Lock",
+          "3. Date Sanity Checks",
+          "4. Margin & Tier Math"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking through the 4 exact deterministic checks catching silent LLM math slips",
+          "trigger_word": "verifier",
+          "pause_after_ms": 1100,
+          "text": "Now our deterministic Python Post-Generation Verifier inspects the AI draft in ten milliseconds! <short pause> Check One: does the exact extracted numeric value (`48. 50`) physically appear on the cited PDF page? Check Two: does the currency (`EUR` vs `USD`) match the currency symbol printed on that page AND the subsidiary's contract currency? Check Three: is `renewal_date` strictly after `effective_date`, with `notice_days` between fifteen and one hundred eighty? Check Four: does Python recompute every multi-tier subtotal cleanly?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing what happens when any check flags a mismatch",
+          "trigger_word": "amber",
+          "pause_after_ms": 400,
+          "text": "Any field failing one of those four checks receives a bright amber `VERIFY_REQUIRED` warning chip! Instead of hiding uncertainty, our verifier points Procurement's eyes straight at the exact ambiguous line!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Stage 3: Side-By-Side Human Confirmation UI (Zero Blind Auto-Activate!)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Human Activates Rate",
+        "left_tag": "PDF INK",
+        "left_text": "Highlighted Page 12",
+        "wall_text": "1-CLICK CHECK",
+        "right_tag": "ACTIVE DB",
+        "right_text": "Confirmed Rate Card",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "designing a joyful 30-second Procurement review screen that humans actually love",
+          "trigger_word": "highlighted",
+          "pause_after_ms": 400,
+          "text": "Look at how fast and delightful our Procurement confirmation screen feels! On the left sits the scanned contract opened straight to page twelve with the rate table highlighted. On the right sits the verified draft showing green checkmarks on matched figures and amber flags on tricky tiers! One buyer reviews and confirms an entire forty-page MSA in thirty seconds flat!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "connecting human confirmation straight to our audit log and deterministic variance engine",
+          "trigger_word": "activates",
+          "pause_after_ms": 750,
+          "text": "The moment Procurement clicks 'Confirm Rate Card,' FastAPI flips status from `draft` to `confirmed`! It stamps the buyer's Okta ID into `audit_events` and activates that rate card for tonight's deterministic NetSuite invoice checks!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Cutting Error Rates From 8% Down To <0.2% While Keeping 95% Time Savings",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Speed Plus Accuracy",
+        "bad_tag": "AUTO-WRITE",
+        "bad_text": "8% Silent Math Bugs",
+        "bad_meta": "Fails CFO Kill Gate",
+        "good_tag": "VERIFIED",
+        "good_text": "30s Human Confirm",
+        "good_meta": "<0.2% Errors · Trusted",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "tying back directly to Chapter 01's CFO Kill Gate (<2% math error rate)",
+          "trigger_word": "gate",
+          "pause_after_ms": 750,
+          "text": "Remember our CFO's Kill Gate from Chapter One: abort the pilot if math error rates exceed two percent! Auto-writing raw LLM JSON hits roughly eight percent silent column or currency bugs, killing the project instantly! Pairing our deterministic verifier with thirty-second human sign-off slashes error rates below zero point two percent while STILL saving Procurement ninety-five percent of manual typing!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding golden adversarial PDF fixtures straight into pytest",
+          "trigger_word": "offline",
+          "pause_after_ms": 400,
+          "text": "Our offline CI tests feed tricky multi-column EUR/USD tables and swapped dates straight into our verifier to guarantee every single trap gets flagged automatically!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 15 Locked: Draft Proposers, Deterministic Verifier & Side-By-Side Ink",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 15 Complete",
+        "stamp": "CLAIMS VERIFIED",
+        "sub": "Draft-Only AI · 4 Python Checks · 30s Human Confirm",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp wrap transitioning into Chapter 16 (Blind 3-Model Legal Panel)",
+          "trigger_word": "rate",
+          "pause_after_ms": 1100,
+          "text": "Chapter Fifteen is locked! <short pause> Every extracted rate card digit and renewal date now passes deterministic Python verification plus thirty-second side-by-side human sign-off before touching active invoice math! Next up in Chapter Sixteen: building Meridian's Blind 3-Model Legal Review Panel to catch sneaky contract traps with zero single-model blind spots!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Download our 4-rule Post-Generation Verifier code and golden test fixtures inside the Chapter Fifteen study guide! See you in Chapter Sixteen!"
+        }
+      ]
+    }
+  ]
+}

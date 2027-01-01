@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "22",
+  "slug": "enterprise_ai_governance_charter_capstone",
+  "title": "Series 14 Finale: The 1-Page Enterprise AI Governance Operating Charter",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 239.67,
+  "act_starts": [
+    0.35,
+    34.548,
+    81.922,
+    123.562,
+    167.72,
+    207.678
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "22 Playbooks Unified: Governance As An Accelerator, Never A Brake",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Pillars 1 & 2: Policy, Risk Lanes, Contracts & Clean IP",
+      "start_sec": 34.548
+    },
+    {
+      "act_num": 3,
+      "label": "Pillars 3 & 4: CFO Economics, Hub-And-Spoke Org & Human Trust",
+      "start_sec": 81.922
+    },
+    {
+      "act_num": 4,
+      "label": "Pillar 5: Red-Team Armor, 30-Sec Kill Switches & Continuous Audits",
+      "start_sec": 123.562
+    },
+    {
+      "act_num": 5,
+      "label": "Preview: Our Flagship Series 15 Corporate Builder Capstone Track!",
+      "start_sec": 167.72
+    },
+    {
+      "act_num": 6,
+      "label": "Series 14 Complete: Bring Your Charter Into Series 15!",
+      "start_sec": 207.678
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.078,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "charter",
+      "start": 23.828,
+      "end": 34.148,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "amnesty",
+      "start": 34.548,
+      "end": 69.612,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "hops",
+      "start": 70.362,
+      "end": 81.522,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "tco",
+      "start": 81.922,
+      "end": 98.194,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "hub",
+      "start": 98.594,
+      "end": 122.462,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "resilience",
+      "start": 123.562,
+      "end": 146.002,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "charter",
+      "start": 146.752,
+      "end": 167.32,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "meridian",
+      "start": 167.72,
+      "end": 189.704,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "together",
+      "start": 190.104,
+      "end": 206.928,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "congratulations",
+      "start": 207.678,
+      "end": 228.426,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 229.526,
+      "end": 238.67,
+      "pause_after_ms": 400
+    }
+  ]
+}

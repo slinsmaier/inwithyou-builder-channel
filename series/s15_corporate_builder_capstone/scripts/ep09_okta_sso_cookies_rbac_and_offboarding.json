@@ -1,0 +1,224 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "09",
+  "slug": "okta_sso_cookies_rbac_and_offboarding",
+  "format": "capstone",
+  "phase": "Phase 2 · Core Data Vault, Security, Async Workers & dbt",
+  "title": "Capstone Ch 09: Okta OIDC SSO, HttpOnly Cookies, RBAC Matrix & 60s Offboarding",
+  "youtube_title": "Corporate Builder Capstone Ch 09: Wiring Corporate SSO, Role Permissions & Instant Offboarding",
+  "mental_model": "Corporate Building Turnstile Synced Live With HR Badge Revocation",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "No custom password tables allowed! Clara and Sam connect Meridian's Spend Hub to corporate Okta OIDC SSO, lock sessions inside HttpOnly Secure SameSite cookies, enforce a crisp 4-role RBAC matrix on every backend route, and verify instant 60-second offboarding when an employee leaves.",
+  "tags": [
+    "okta oidc sso enterprise app",
+    "httponly secure samesite cookies vs localstorage",
+    "rbac authorization matrix backend",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 09",
+    "phase_tag": "IDENTITY & ACCESS",
+    "headline": "SSO, RBAC & 60s Kill",
+    "graphic_kicker": "ZERO PASSWORDS · ZERO LOCALSTORAGE",
+    "graphic_big": "60 SEC",
+    "graphic_sub": "INSTANT OFFBOARDING LOCKOUT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Generating a custom email/password `users` table and storing 30-day JWTs in browser `localStorage`, letting fired employees keep downloading supplier contracts for a month.",
+    "production_fix": "Delegate login exclusively to corporate Okta OIDC SSO, issue short-lived server-checked sessions stored strictly in `HttpOnly; Secure; SameSite=Lax` cookies, map Okta groups to Meridian's 4-role RBAC matrix enforced on every backend endpoint, and support instant session revocation via Redis/SCIM.",
+    "prompt_to_probe_ai": "Wire Meridian Global's corporate authentication and RBAC layer: integrate Okta OIDC SSO (zero local password table), store opaque session IDs in `HttpOnly Secure SameSite=Lax` cookies backed by Redis with 15-minute sliding checks, enforce a 4-role RBAC matrix (`procurement_buyer`, `finance_ap`, `legal_counsel`, `cfo_auditor`) via FastAPI dependencies on every route, and add automated tests verifying `401` unauthenticated, `403` wrong role, and instant lockout on session revoke.",
+    "arb_infosec_question": "When HR terminates a Procurement buyer in Workday/Okta at 2:00 PM, how many seconds until their open browser tab in Meridian Spend Hub is forcefully logged out?",
+    "agent_rule": "Use corporate OIDC SSO with zero local password tables, store session tokens strictly in `HttpOnly Secure SameSite` cookies (never `localStorage`), enforce server-side RBAC on every route, and verify instant offboarding revocation."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Rule Zero Of Corporate Auth: Never Build A Custom Password Table",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Use Corporate SSO",
+        "bad_tag": "DIY LOGIN",
+        "bad_text": "Local Passwords",
+        "bad_meta": "Orphan Accounts",
+        "good_tag": "OKTA OIDC",
+        "good_text": "Corp SSO + MFA",
+        "good_meta": "Instant Offboard",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "killing the #1 corporate InfoSec blocker right at the start",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Nine! Ask an AI coding tool to 'add login,' and it happily creates a local `users` table with hashed passwords and a forgot-password email loop! In a real enterprise, that triggers an instant InfoSec rejection! Meridian Global ALREADY enforces hardware MFA and conditional device access inside Okta!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the HR-synced corporate turnstile mental model cleanly",
+          "trigger_word": "turnstile",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Corporate Building Turnstile Synced Live With HR Badge Revocation! We never print separate paper passes! We plug Meridian Spend Hub straight into Okta OIDC SSO on day one!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Session Storage: HttpOnly Secure SameSite Cookies (Zero localStorage Tokens!)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Lock Session Cookies",
+        "left_tag": "BROWSER JS",
+        "left_text": "Cannot Read Cookie",
+        "wall_text": "HTTPONLY",
+        "right_tag": "SERVER REDIS",
+        "right_text": "Revocable Session ID",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining why localStorage JWTs fail XSS and offboarding audits cleanly",
+          "trigger_word": "cookie",
+          "pause_after_ms": 400,
+          "text": "Once Okta verifies the employee, where does Meridian store their active session? NEVER inside browser `localStorage`, where any stray JavaScript script can steal it! Instead, our backend writes an opaque random session ID into a strict `HttpOnly`, `Secure`, `SameSite=Lax` cookie! Because JavaScript cannot touch an `HttpOnly` cookie, cross-site scripting attacks cannot hijack active employee sessions!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "connecting server-side Redis sessions straight to 60-second offboarding",
+          "trigger_word": "deletes",
+          "pause_after_ms": 1100,
+          "text": "Watch why server-backed Redis sessions beat thirty-day stateless JWTs for corporate apps! <short pause> When HR deactivates a departing buyer in Okta, Okta's SCIM webhook hits Meridian's server and deletes their Redis session keys in under two seconds! Their very next button click hits `401 Unauthorized` immediately, instead of coasting for days on an unrevoked token!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "AuthN vs AuthZ: Locking Meridian's Crisp 4-Role RBAC Matrix On Every Route",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "4-Role RBAC",
+        "slip_title": "rbac.yaml",
+        "lines": [
+          "buyer: upload + confirm",
+          "ap: resolve variances",
+          "legal: clause search",
+          "cfo: gold marts + logs"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "separating 'Who are you?' (AuthN) from 'What may you do?' (AuthZ)",
+          "trigger_word": "matrix",
+          "pause_after_ms": 750,
+          "text": "Logging in via Okta proves ONLY Authentication: who you are (`401` if missing). Every backend endpoint must ALSO verify Authorization (`403` if forbidden)! We map four clean Okta groups to Meridian's exact RBAC Matrix! Procurement Buyers upload PDFs and confirm rate cards. Finance AP audits and resolves invoice variances. Legal Counsel searches clauses read-only. And CFO Auditors read certified Gold marts plus immutable audit logs!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "enforcing separation of duties so one person cannot create AND approve money changes",
+          "trigger_word": "duties",
+          "pause_after_ms": 400,
+          "text": "Look at the classic SOX Separation of Duties win built right in! A Procurement Buyer can upload a contract draft, yet ONLY Finance AP can approve a disputed invoice credit! Even if someone edits HTML in Chrome DevTools to unhide a button, FastAPI rejects the POST with HTTP `403 Forbidden`!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Every Sensitive Action Writes An Immutable Audit Log Row",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Immutable Audit Trail",
+        "nodes": [
+          "Verified Okta Actor",
+          "Action + Record ID",
+          "Before / After Diff",
+          "Append-Only SQL Row"
+        ],
+        "highlight_index": 3,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "wiring clean SOC2 audit logging inside the same ACID database transaction",
+          "trigger_word": "audit",
+          "pause_after_ms": 400,
+          "text": "Every time a user confirms a rate card, flags a variance, or views a Restricted vendor bank record, our backend logs it! We insert an append-only row into `audit_events` inside the exact same Postgres transaction. Each row stamps the verified Okta user ID, subsidiary, exact action, record UUID, and timestamp!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "making sure audit tables reject UPDATE and DELETE at the DB level",
+          "trigger_word": "grants",
+          "pause_after_ms": 750,
+          "text": "And our `meridian_app` database role gets `INSERT` and `SELECT` privileges ONLY on `audit_events`, with zero `UPDATE` or `DELETE` grants! Nobody can quietly rewrite history! Auditors love verifying immutability straight from Postgres permission grants in ten seconds!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Automated AuthN, AuthZ & Instant-Offboarding CI Tests",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Auth CI Proof",
+        "rungs": [
+          "No Cookie -> 401",
+          "Legal Confirm -> 403",
+          "Revoke -> Instant 401",
+          "0 Client Secrets"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "baking three mandatory identity regressions directly into pytest",
+          "trigger_word": "regressions",
+          "pause_after_ms": 750,
+          "text": "We lock identity safety inside CI with three crisp automated regressions! Test One: hitting any route without a valid cookie returns `401`. Test Two: a Legal user attempting to confirm a rate card or resolve an invoice gets `403`. Test Three: firing our SCIM revoke endpoint turns an active user's very next request into `401` immediately!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking that zero OIDC client secrets leak to Next.js frontend bundles",
+          "trigger_word": "bundle",
+          "pause_after_ms": 400,
+          "text": "Gate One also checks our Next.js build bundle confirming zero Okta client secrets or `NEXT_PUBLIC_` tokens ever ship to the browser!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 09 Locked: Okta SSO, Locked Cookies, 4-Role RBAC & 60s Revoke",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 09 Complete",
+        "stamp": "SSO & RBAC LOCKED",
+        "sub": "Okta OIDC · HttpOnly Cookies · 60s Offboarding",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close transitioning straight to Chapter 10 (Async PDF Pipeline)",
+          "trigger_word": "turnstiles",
+          "pause_after_ms": 1100,
+          "text": "Chapter Nine is locked! <short pause> Corporate Okta turnstiles, `HttpOnly` cookies, four-role Separation of Duties, immutable audit trails, and instant offboarding are all verified in CI! Next up in Chapter Ten: building Meridian's fast, non-blocking Async PDF Upload Pipeline with S3 Object Storage, virus scanning, `202 Accepted` receipts, and Dead-Letter Queues!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Download Meridian's full 4-Role RBAC Matrix and Okta OIDC config checklist inside the Chapter Nine study guide! See you in Chapter Ten!"
+        }
+      ]
+    }
+  ]
+}

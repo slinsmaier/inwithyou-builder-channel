@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "14",
+  "slug": "training_non_technical_builders_30_day_guild",
+  "title": "Training Non-Technical Builders Safely (The 30-Day Corporate Guild)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 238.17,
+  "act_starts": [
+    0.35,
+    42.504,
+    91.656,
+    129.622,
+    162.116,
+    207.426
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $200K Seat License Rollout That Stuck At 12% Usage",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 4-Week Guild Syllabus: 60 Minutes A Week, 1 Real Deliverable",
+      "start_sec": 42.504
+    },
+    {
+      "act_num": 3,
+      "label": "The 'Cleared Corporate Builder' License (Unlocking Sandbox Access Safely)",
+      "start_sec": 91.656
+    },
+    {
+      "act_num": 4,
+      "label": "Graduates Mentor Cohort 2 (Self-Scaling Viral Internal Flywheel)",
+      "start_sec": 129.622
+    },
+    {
+      "act_num": 5,
+      "label": "Give Managers Air Cover: Protect 3 Hours A Week During The Cohort",
+      "start_sec": 162.116
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: 4-Week Cohorts, Real Work, Cleared Builder Licenses",
+      "start_sec": 207.426
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 24.35,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "license",
+      "start": 25.1,
+      "end": 42.104,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "weeks",
+      "start": 42.504,
+      "end": 76.668,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "hate",
+      "start": 77.768,
+      "end": 91.256,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "unlocks",
+      "start": 91.656,
+      "end": 109.704,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "proven",
+      "start": 110.104,
+      "end": 128.872,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "mentors",
+      "start": 129.622,
+      "end": 149.662,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "punchy",
+      "start": 150.412,
+      "end": 161.716,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "protected",
+      "start": 162.116,
+      "end": 180.788,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "cheering",
+      "start": 181.188,
+      "end": 206.676,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "cleared",
+      "start": 207.426,
+      "end": 229.014,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 230.114,
+      "end": 237.17,
+      "pause_after_ms": 400
+    }
+  ]
+}

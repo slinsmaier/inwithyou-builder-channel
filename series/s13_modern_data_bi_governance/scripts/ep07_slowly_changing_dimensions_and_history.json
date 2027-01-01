@@ -1,0 +1,220 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "07",
+  "slug": "slowly_changing_dimensions_and_history",
+  "format": "core_course",
+  "phase": "Phase 3 · Time Travel, Events & Operational Analytics",
+  "title": "Slowly Changing Dimensions (Why One CRM Edit Rewrites Last Year's Numbers)",
+  "youtube_title": "Modern Data Platforms Ep 07: Slowly Changing Dimensions (SCD Type 2) & dbt Snapshots",
+  "mental_model": "Dated Historical Ledger Pages Preserving Yesterday's Map Instead Of Erasing It",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "In January Sales reassigns Acme Corp from EMEA to North America, and suddenly last year's closed Q3 regional revenue shifts by $2M overnight. Clara and Sam explain Slowly Changing Dimensions (SCD Type 1 vs. Type 2) and dbt Snapshots in plain English.",
+  "tags": [
+    "slowly changing dimensions scd type 2 plain english",
+    "dbt snapshots historical reporting",
+    "why historical dashboard numbers change",
+    "data modeling corporate builders",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 07",
+    "phase_tag": "HISTORICAL TRUTH",
+    "headline": "Stop Rewriting History",
+    "graphic_kicker": "SCD TYPE 2 · DBT SNAPSHOTS",
+    "graphic_big": "VALID DATES",
+    "graphic_sub": "FREEZE PAST QUARTERS CLEANLY"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Joining historical invoice tables directly against mutable current-state CRM tables (Type 1 overwrite), causing every territory, plan tier, or rep reassignment to retroactively distort closed financial quarters.",
+    "production_fix": "Track mutable business attributes (territory, customer tier, account owner, pricing plan) with SCD Type 2 tables (`valid_from`, `valid_to`, `is_current`) built via automated dbt Snapshots, and join historical facts on transaction timestamp inside `[valid_from, valid_to)`.",
+    "prompt_to_probe_ai": "Audit our historical revenue and cohort queries for Type 1 overwrite bugs: identify mutable dimension columns (territory, plan tier, rep owner), configure dbt Snapshots producing SCD Type 2 `valid_from` / `valid_to` ranges, and update our Gold joins to support both 'As-Was Historical' and 'As-Is Current' reporting explicitly.",
+    "arb_infosec_question": "When Finance closes Q4 and Sales reorganizes territories on January 2, does our warehouse freeze historical Q4 territory totals cleanly, or do audited numbers shift silently?",
+    "agent_rule": "Never join historical financial facts solely to mutable Type 1 tables; capture territory, plan, and owner changes via SCD Type 2 snapshots and label As-Was vs. As-Is views explicitly."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The January Reorg That Quietly Changed Last Year's Q3 Revenue",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Rewriting The Past",
+        "stat": "1 Edit -> Q3 Shifts",
+        "stat_label": "Mutable CRM Breaks Closed Books",
+        "sub": "WHY SNAPSHOTS MATTER",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp relatable story opening",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Seven! Picture January second at almost every SaaS company. Sales reorganizes territories and moves Acme Corp from EMEA to North America inside Salesforce! Ten minutes later, Finance refreshes last year's Q3 dashboard and gasps. Closed Q3 EMEA revenue just dropped by two million dollars!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining why that happened without a single bug in the billing table",
+          "trigger_word": "overwrite",
+          "pause_after_ms": 400,
+          "text": "Nobody touched a single Q3 invoice! Your dashboard simply joined historical invoices to the live `accounts` table where Salesforce overwrote `region = EMEA` with `North America`! In data engineering, that silent overwrite is called a Type One dimension!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Type 1 Overwrite vs. Type 2 History (`valid_from` & `valid_to`)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "SCD Type 2",
+        "bad_tag": "TYPE 1",
+        "bad_text": "Overwrite Region",
+        "bad_meta": "History Shifts",
+        "good_tag": "TYPE 2",
+        "good_text": "Dated Rows",
+        "good_meta": "Valid From -> To",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "anchoring SCD Type 2 cleanly in plain English",
+          "trigger_word": "ledger",
+          "pause_after_ms": 1100,
+          "text": "Hold this mental model: Dated Historical Ledger Pages! <short pause> Type One erases yesterday's entry in pencil and writes over it. Great for fixing a typo in a street address, terrible for territories and plan tiers! Type Two NEVER erases history! When Acme Corp moves on January second, the warehouse closes row one with `valid_to = Jan 1` and inserts row two with `valid_from = Jan 2` and `is_current = true`!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining the clean timestamp join rule",
+          "trigger_word": "between",
+          "pause_after_ms": 400,
+          "text": "Now when Finance calculates historical Q3 EMEA revenue, SQL joins each invoice date BETWEEN `valid_from` and `valid_to`! Acme's Q3 invoices stay glued to EMEA forever, while Q1 invoices count cleanly in North America! Even if a customer upgrades from Starter to Enterprise mid-year, every historical Q1 invoice stays tied cleanly to Starter while Q3 invoices count under Enterprise!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "As-Was vs. As-Is: Why Executives Legitimately Need BOTH Views",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Label Both Views",
+        "left_tag": "AS-WAS",
+        "left_text": "Historical Commission",
+        "wall_text": "EXPLICIT",
+        "right_tag": "AS-IS",
+        "right_text": "New VP Planning",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "pointing out the subtle business nuance executives argue about",
+          "trigger_word": "both",
+          "pause_after_ms": 400,
+          "text": "Wait: sometimes the new VP of North America genuinely wants to compare this quarter against last year USING the new territory map! That is why top analytics teams expose BOTH labeled dimensions: `region_at_invoice_time` (As-Was) for Finance and commissions, and `region_current` (As-Is) for forward planning!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing how dbt Snapshots automate Type 2 in ten lines",
+          "trigger_word": "snapshot",
+          "pause_after_ms": 750,
+          "text": "Best part: you do not hand-code complex history triggers! Inside dbt, a ten-line `snapshot` file automatically checks your raw accounts table every night, detects changed columns, and maintains `valid_from` and `valid_to` timestamps cleanly! Add one automated test verifying zero overlapping date windows for the same account ID!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Which Columns Actually Deserve Type 2 History?",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Track Key Columns",
+        "slip_title": "snap_accts.sql",
+        "lines": [
+          "strategy: check",
+          "cols: [region, tier]",
+          "ignore: [phone, logo]",
+          "grain: id + valid_from"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "preventing table bloat by tracking only business-critical attributes",
+          "trigger_word": "bloat",
+          "pause_after_ms": 750,
+          "text": "Avoid snapshot bloat by tracking ONLY columns that affect board reporting and payouts! Track customer tier, sales territory, account owner, employee department, and product price plan! Ignore noisy fields like phone number typos or last-login timestamps so your history table stays razor-lean!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting this to AI time-travel questions too",
+          "trigger_word": "copilot",
+          "pause_after_ms": 400,
+          "text": "Tell your AI copilot which view is default too! Finance queries default to As-Was history, while Sales capacity models default to As-Is current territory!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Warehouse Time Travel Is Not A Substitute For SCD Type 2",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Snapshot vs Backup",
+        "rungs": [
+          "Time Travel: 7-90d",
+          "Built For Drops",
+          "SCD 2: Permanent",
+          "Queryable In BI"
+        ],
+        "highlight_index": 2,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "clearing up a classic vendor buzzword misconception",
+          "trigger_word": "undo",
+          "pause_after_ms": 400,
+          "text": "One quick myth-buster! Snowflake and BigQuery brag about 'Time Travel' letting you query a table as it looked three days ago! That is an undo button for accidental table drops, expiring in seven to ninety days! It NEVER replaces permanent, BI-queryable SCD Type Two history tables!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding the golden audit test for closed quarters",
+          "trigger_word": "drift",
+          "pause_after_ms": 750,
+          "text": "Pair Type Two snapshots with a simple quarter-close lock test asserting that prior closed quarters NEVER drift by even one cent after a January reorg! Document that default directly inside your Semantic Layer so Finance never pulls As-Is territory totals by accident during an audit! That single guard saves hours of painful manual reconciliation every January!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Snapshot Mutable Dimensions Before Reorgs Erase History",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 07 Rule",
+        "stamp": "FREEZE PAST HISTORY",
+        "sub": "dbt Snapshots · As-Was vs As-Is · Zero Drift",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 08",
+          "trigger_word": "reorg",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Seven! <short pause> Snapshot territories, tiers, and owners with SCD Type Two so a January reorg never rewrites last year's closed books, and label As-Was versus As-Is clearly! Next up in Episode Eight: clean product event tracking and why `button_click_v2_final` ruins conversion funnels!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our starter `dbt snapshot` config and As-Was join pattern inside the Episode Seven study guide!"
+        }
+      ]
+    }
+  ]
+}

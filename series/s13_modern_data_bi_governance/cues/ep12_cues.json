@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "12",
+  "slug": "data_observability_lineage_and_slas",
+  "title": "Data Observability, Column Lineage & Executive Freshness SLAs",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 263.382,
+  "act_starts": [
+    0.35,
+    43.98,
+    104.388,
+    143.842,
+    192.728,
+    227.766
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Never Let The CEO Be Your Data Monitoring System",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 5 Pillars Of Data Observability In Plain English",
+      "start_sec": 43.98
+    },
+    {
+      "act_num": 3,
+      "label": "Column-Level Lineage: Cutting Root-Cause Time From 4 Hours To 4 Minutes",
+      "start_sec": 104.388
+    },
+    {
+      "act_num": 4,
+      "label": "Tiered Executive Freshness SLAs (Not Everything Needs Real-Time!)",
+      "start_sec": 143.842
+    },
+    {
+      "act_num": 5,
+      "label": "Lightweight Start: Zero-Budget Observability In One Afternoon",
+      "start_sec": 192.728
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Watch 5 Pillars, Trace Column Lineage, Publish Tiered SLAs",
+      "start_sec": 227.766
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 22.094,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "sensors",
+      "start": 22.844,
+      "end": 43.58,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "pillars",
+      "start": 43.98,
+      "end": 86.064,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "silently",
+      "start": 87.164,
+      "end": 103.988,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "column",
+      "start": 104.388,
+      "end": 126.804,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "impact",
+      "start": 127.204,
+      "end": 143.092,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "tiers",
+      "start": 143.842,
+      "end": 176.41,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "banner",
+      "start": 177.16,
+      "end": 192.328,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "afternoon",
+      "start": 192.728,
+      "end": 213.08,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "scorecard",
+      "start": 213.48,
+      "end": 227.016,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "credible",
+      "start": 227.766,
+      "end": 254.13,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 255.23,
+      "end": 262.382,
+      "pause_after_ms": 400
+    }
+  ]
+}

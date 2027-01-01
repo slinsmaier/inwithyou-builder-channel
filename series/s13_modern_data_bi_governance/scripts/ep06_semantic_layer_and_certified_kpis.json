@@ -1,0 +1,220 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "06",
+  "slug": "semantic_layer_and_certified_kpis",
+  "format": "core_course",
+  "phase": "Phase 2 · Transformation, Testing & Data Contracts",
+  "title": "The Semantic Layer & Certified KPIs (Serve BI, Excel & AI Identically)",
+  "youtube_title": "Modern Data Platforms Ep 06: The Semantic Layer & Certified Metrics For BI And AI Agents",
+  "mental_model": "Master Metric Metering Station Supplying Identical Pressure To Every Building Tap",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 405,
+  "corporate_hook": "Even with clean Gold tables, non-additive ratios like Gross Margin, Net Dollar Retention, and Churn still break when users slice them by region inside Excel, Looker, or AI chat tools. Clara and Sam explain how a Semantic Layer locks KPI math once for every human and AI consumer.",
+  "tags": [
+    "semantic layer explained plain english",
+    "dbt metricflow cube lookml explained",
+    "text to sql ai semantic layer grounding",
+    "certified corporate kpis bi governance",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 06",
+    "phase_tag": "CERTIFIED METRICS",
+    "headline": "The Semantic Layer",
+    "graphic_kicker": "1 FORMULA -> BI + EXCEL + AI",
+    "graphic_big": "1 TRUTH",
+    "graphic_sub": "KILL TEXT-TO-SQL DRIFT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Giving an AI analytics copilot raw SQL access over 200 warehouse tables and hoping prompt engineering alone prevents average-of-averages errors and wrong Churn denominators.",
+    "production_fix": "Define official company metrics (numerator, denominator, allowed dimensions, filters, and owner) once inside a Semantic Layer (dbt MetricFlow, Cube, LookML, or governed SQL API), and restrict AI analysts to invoking typed Semantic Layer query tools rather than writing arbitrary raw SQL.",
+    "prompt_to_probe_ai": "Design our Certified Metric Layer for Finance and AI analytics: define our top 10 company KPIs (ARR, Net Dollar Retention, Gross Margin, CAC Payback) as versioned semantic definitions with explicit numerator/denominator math and allowed slice dimensions, then expose a typed `query_certified_metric` MCP tool so our AI analyst never invents raw SQL.",
+    "arb_infosec_question": "When an executive asks our AI assistant for 'Q4 EMEA Net Dollar Retention,' does the agent generate freehand SQL over raw tables. or call a certified Semantic Layer API with row-level permissions enforced?",
+    "agent_rule": "Ground both BI tools and AI data analysts on a central Semantic Layer for official KPIs; forbid freehand LLM SQL generation over raw operational schemas for executive reporting."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Average-Of-Averages Bug That Breaks Even Clean Gold Tables",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Why Gold Isn't Enough",
+        "stat": "Avg(Margin) != True Margin",
+        "stat_label": "Ratios Break When Re-Sliced",
+        "sub": "LOCK RATIO MATH ONCE",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp eye-opening setup showing why ratios need a Semantic Layer",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Six! Suppose you built clean Bronze, Silver, and Gold tables in dbt. You celebrate. until a regional VP pulls `gross_margin_pct` into a pivot table and clicks Average! Taking the average of ten country percentages gives a wildly wrong global margin because Luxembourg counts the same as the United States!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "introducing the Semantic Layer mental model cleanly",
+          "trigger_word": "metering",
+          "pause_after_ms": 400,
+          "text": "That exact trap is why modern data stacks add a Semantic Layer! Picture our Municipal Water Plant's Master Metering Station! Nobody hands each tenant a bucket to measure flow rate! The metering station computes certified metrics centrally and pipes identical answers to Looker, Tableau, Excel, and your AI chatbot!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "What A Semantic Layer Actually Contains (Just 4 Plain Things)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Metric Spec",
+        "slip_title": "ndr.yml",
+        "lines": [
+          "num: sum(end_arr)",
+          "den: sum(start_arr)",
+          "slices: [region, qtr]",
+          "owner: vp_finance"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "demystifying MetricFlow, Cube, and LookML in plain English",
+          "trigger_word": "numerator",
+          "pause_after_ms": 750,
+          "text": "Whether your company uses dbt MetricFlow, Cube, LookML, or Power BI semantic models, every Semantic Layer holds the exact same four ingredients! One: exact numerator and denominator formulas so ratios ALWAYS aggregate sums first before dividing! Two: approved slice dimensions like region or segment! Three: official exclusions like stripping internal test accounts! Four: a named Finance or Ops owner!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing the instant cross-tool win",
+          "trigger_word": "identical",
+          "pause_after_ms": 400,
+          "text": "Now when Finance refreshes Excel, Sales opens Tableau, and the CEO pings Slack, all three hit the exact same Semantic Layer API and display identical Net Dollar Retention of 114.2 percent down to the tenth of a percent!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Secret Weapon For Enterprise AI Analysts (Kill Text-To-SQL Hallucinations)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "AI Semantic Tool",
+        "bad_tag": "RAW SQL",
+        "bad_text": "LLM Guesses Joins",
+        "bad_meta": "35% Error Rate",
+        "good_tag": "SEMANTIC",
+        "good_text": "query_metric(ndr)",
+        "good_meta": "100% Certified",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining why Semantic Layers just became the #1 AI analytics unlock",
+          "trigger_word": "thirty",
+          "pause_after_ms": 400,
+          "text": "Here is the biggest AI analytics lesson of the last two years: raw text-to-SQL over two hundred messy tables fails thirty-five percent of real executive questions! The LLM picks the wrong date column, forgets to filter canceled trials, or averages percentages!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing the rock-solid MCP tool boundary over the Semantic Layer",
+          "trigger_word": "typed",
+          "pause_after_ms": 1100,
+          "text": "Swap freehand SQL generation for a typed Semantic Layer tool! <short pause> The LLM simply translates the executive's plain-English question into a structured call: `query_certified_metric(metric='net_dollar_retention', region='EMEA', quarter='2026-Q4')`! Deterministic Semantic Layer code compiles the exact certified SQL, enforces the user's Row-Level Security, and returns a 100-percent board-safe number!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Start Small: Certify Your Top 12 Board KPIs First (Not 400 Metrics)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "90-Day Rollout",
+        "rungs": [
+          "1. Top 12 Board KPIs",
+          "2. Finance Sign-Off",
+          "3. Certified BI Badge",
+          "4. AI Calls API Only"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "giving pragmatic corporate rollout advice that actually ships",
+          "trigger_word": "twelve",
+          "pause_after_ms": 750,
+          "text": "Do NOT try modeling four hundred obscure department metrics in month one. that stalls for a year! Start with the twelve KPIs printed in your monthly board pack: ARR, Net Dollar Retention, Gross Margin, Pipeline Coverage, CAC Payback, and Active Customers! Put a green 'Certified' shield beside those twelve metrics inside BI and point your AI assistant exclusively at them!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining the clear lane between Certified metrics and exploratory ad-hoc work",
+          "trigger_word": "exploratory",
+          "pause_after_ms": 400,
+          "text": "Analysts can still run exploratory ad-hoc queries in a labeled Sandbox lane! Once an exploratory metric earns a recurring spot in leadership reviews, graduate it via a Pull Request into the Certified Semantic Layer!"
+        }
+      ]
+    },
+    {
+      "label": "Row-Level Security Inside The Semantic Layer (One Metric, Scoped Access)",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Scoped Metric Access",
+        "left_tag": "EMEA VP SSO",
+        "left_text": "Calls query_metric(ARR)",
+        "wall_text": "RLS SCOPE",
+        "right_tag": "SEMANTIC API",
+        "right_text": "Returns EMEA Only",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "connecting Semantic Layers back to corporate InfoSec and RLS",
+          "trigger_word": "security",
+          "pause_after_ms": 400,
+          "text": "Notice the huge security bonus when BI tools and AI agents share one Semantic Layer! Attach Row-Level Security directly to the user's corporate SSO group inside that metric API! When the EMEA VP asks for ARR, they see strictly European territories! When a Regional Manager asks the AI copilot the exact same question, they see only their own accounts!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming zero duplicated access rules across dashboards",
+          "trigger_word": "fifty",
+          "pause_after_ms": 750,
+          "text": "You stop maintaining fifty brittle permission filters across fifty separate dashboards and enforce one centralized, auditable security boundary across every human and AI consumer! Pair that access wall with automated query logs so InfoSec verifies which roles requested sensitive margin metrics every month!"
+        }
+      ],
+      "act_num": 5
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: One Certified Layer Powers Humans & AI Alike",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 06 Rule",
+        "stamp": "ONE METRIC API",
+        "sub": "Certify Top 12 KPIs -> Feed BI, Excel & AI",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and clean teaser for the next S13 batch",
+          "trigger_word": "penny",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Six! <short pause> Define your top twelve board KPIs once inside a versioned Semantic Layer so Looker, Excel, and AI copilots agree to the exact penny! Next up in Series Thirteen: Slowly Changing Dimensions, Time-Travel Snapshots, Row-Level BI Security, and killing Dashboard Sprawl!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly close",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our Top-12 Certified Metric Spec template and AI Semantic Tool prompt inside the Episode Six study guide!"
+        }
+      ]
+    }
+  ]
+}

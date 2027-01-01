@@ -1,0 +1,222 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "12",
+  "slug": "data_observability_lineage_and_slas",
+  "format": "core_course",
+  "phase": "Phase 4 · BI Governance, Security & Observability",
+  "title": "Data Observability, Column Lineage & Executive Freshness SLAs",
+  "youtube_title": "Modern Data Platforms Ep 12: Data Observability (5 Pillars), Column Lineage & Freshness SLAs",
+  "mental_model": "Municipal Water Pressure Sensors Detecting Leaks Miles Before Any Tap Runs Dry",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "Your CEO discovers at 8:30 AM that yesterday's European orders never loaded, and the data team spends four frantic hours tracing twelve upstream tables to find out why. Clara and Sam cover the 5 Pillars of Data Observability, column-level lineage, and clear executive SLAs.",
+  "tags": [
+    "data observability 5 pillars explained",
+    "column level lineage bi analytics",
+    "data freshness sla tier 1 dashboards",
+    "monte carlo elementary dbt observability",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 12",
+    "phase_tag": "OBSERVABILITY & SLAS",
+    "headline": "Spot Leaks Early",
+    "graphic_kicker": "5 PILLARS · COLUMN LINEAGE",
+    "graphic_big": "5 SENSORS",
+    "graphic_sub": "KNOW BEFORE THE CEO DOES"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Finding out about missing rows, silent zero-value columns, or stalled overnight runs only when an executive screenshots a broken chart in `#general` Slack.",
+    "production_fix": "Monitor the 5 Pillars of Data Observability (Freshness, Volume, Distribution, Schema, Lineage) on Tier-1 tables, wire automated column-level lineage from raw source to BI tile, and publish explicit Tier-1/2/3 Freshness SLAs (e.g., Finance Close ready by 7:00 AM PT, 99.5% on-time) with incident status banners inside BI.",
+    "prompt_to_probe_ai": "Set up lightweight Data Observability for our Tier-1 executive tables: monitor the 5 pillars (freshness SLA, daily row-volume anomaly band, null-rate distribution shift, upstream schema change, and dbt/BI column lineage), route alerts to Slack with blast-radius impact lists, and publish an explicit Tier-1/2/3 SLA table.",
+    "arb_infosec_question": "When an overnight ingestion pipeline drops 60 percent of EMEA orders, does Data Ops know within 15 minutes. or do executives make pricing decisions on half-loaded numbers until noon?",
+    "agent_rule": "Instrument Tier-1 analytical tables across all 5 Data Observability pillars (Freshness, Volume, Distribution, Schema, Lineage) with explicit delivery SLAs and automated BI staleness banners."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Never Let The CEO Be Your Data Monitoring System",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "CEO != Monitor",
+        "stat": "4 Hrs -> 4 Min",
+        "stat_label": "Automated Anomaly + Lineage",
+        "sub": "DETECT LEAKS BEFORE 8 AM",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp punchy opening hitting home for every data and ops leader",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Twelve! There is one golden rule of executive credibility in analytics: NEVER let your CEO be your monitoring system! If the CFO screenshots a chart at eight-thirty AM asking 'Why did European revenue drop sixty percent yesterday?', you already lost the room. even if you fix it by lunch!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting back to our Municipal Water Plant sensor mental model",
+          "trigger_word": "sensors",
+          "pause_after_ms": 400,
+          "text": "Think back to our Municipal Water Plant! Engineers do not wait for citizens to call complaining the shower stopped! Automated pressure and clarity sensors along every main pipe fire alarms miles upstream BEFORE a single kitchen tap runs dry! In modern data stacks, those sensors are the Five Pillars of Data Observability!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 5 Pillars Of Data Observability In Plain English",
+      "visual": {
+        "layout": "ladder",
+        "headline": "5 Observability Pillars",
+        "rungs": [
+          "1-2. Freshness & Row Volume",
+          "3. Distribution (Nulls / Spikes)",
+          "4. Upstream Schema Changes",
+          "5. End-To-End Column Lineage"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking through all 5 pillars cleanly in 35 seconds",
+          "trigger_word": "pillars",
+          "pause_after_ms": 1100,
+          "text": "Every great observability tool. whether open-source Elementary on dbt or enterprise Monte Carlo. watches the exact same Five Pillars! <short pause> One: Freshness. did the table update on schedule? Two: Volume. did fifty thousand expected daily orders suddenly drop to twelve thousand? Three: Distribution. did `discount_pct` suddenly jump to ninety percent nulls? Four: Schema. did a column disappear or change type? Five: Lineage. WHICH exact executive charts just broke downstream?"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining why Volume + Distribution catch silent bugs normal unit tests miss",
+          "trigger_word": "silently",
+          "pause_after_ms": 400,
+          "text": "Look why Volume and Distribution matter so much! A Stripe sync job can exit with status `200 OK` and zero errors while silently skipping Europe due to a pagination glitch! Volume anomaly detection catches that sixty-percent drop in fifteen minutes automatically!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Column-Level Lineage: Cutting Root-Cause Time From 4 Hours To 4 Minutes",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Column Lineage Map",
+        "nodes": [
+          "stripe.charges.amt",
+          "stg_charges.cents",
+          "mart_arr.net_arr",
+          "Board Looker Tile #3"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining the practical magic of column-level lineage",
+          "trigger_word": "column",
+          "pause_after_ms": 400,
+          "text": "Table-level lineage shows which tables connect, yet Column-Level Lineage is the true time machine! Click `net_arr` on Board Looker Tile Three and trace backward column by column straight to `stripe. charges. amount_captured`! When something breaks at six AM, on-call traces root cause in four minutes instead of reading twenty SQL files!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "showing proactive blast-radius notifications before merging changes",
+          "trigger_word": "impact",
+          "pause_after_ms": 750,
+          "text": "Better yet, run column lineage INSIDE Pull Requests! Before an analyst edits `stg_charges`, GitHub posts an automated Impact Summary listing the exact four BI charts and two Reverse ETL syncs downstream!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Tiered Executive Freshness SLAs (Not Everything Needs Real-Time!)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "3 Data SLAs",
+        "slip_title": "SLAS.yaml",
+        "lines": [
+          "T1: 7 AM · Page",
+          "T2: 2-Hr · Slack",
+          "T3: Best Effort",
+          "BI: Auto Banner"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "stopping costly 'everything must be real-time' executive creep",
+          "trigger_word": "tiers",
+          "pause_after_ms": 750,
+          "text": "Without explicit tiers, every stakeholder demands 'real-time streaming' and triples your cloud bill! Publish a crisp three-tier Data SLA! Tier One covers your fifteen Certified board and finance tables: refreshed by seven AM daily, 99.5 percent on-time, paging on-call on failure! Tier Two covers operational CRM syncs every two hours with Slack alerts! Tier Three is exploratory ad-hoc. best effort, zero pages!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing how auto-posted BI banners eliminate frantic executive DMs",
+          "trigger_word": "banner",
+          "pause_after_ms": 400,
+          "text": "And wire Tier-One incident alerts directly to an automatic amber banner at the top of affected Looker or Tableau views: 'EMEA Stripe sync delayed. ETA 8:15 AM'! One honest banner prevents forty frantic Slack DMs!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Lightweight Start: Zero-Budget Observability In One Afternoon",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Start Lean Today",
+        "bad_tag": "WAIT",
+        "bad_text": "$80K Vendor First",
+        "bad_meta": "0 Alerts Today",
+        "good_tag": "DAY 1",
+        "good_text": "dbt Freshness",
+        "good_meta": "Live In 1 Day",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "empowering lean teams not to wait for an $80K enterprise vendor contract",
+          "trigger_word": "afternoon",
+          "pause_after_ms": 400,
+          "text": "Do not wait six months for an 80,000-dollar observability contract! In one afternoon, turn on native `dbt source freshness`, add open-source Elementary anomaly tests on your top ten Gold tables, and route failures to `#data-alerts`! Upgrade to full commercial observability once your warehouse crosses two hundred active models!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting the monthly SLA scorecard leadership loves",
+          "trigger_word": "scorecard",
+          "pause_after_ms": 750,
+          "text": "Share a tiny monthly Data Reliability Scorecard with leadership showing 99.7 percent on-time delivery! Visible reliability turns data from a complaint magnet into trusted infrastructure!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Watch 5 Pillars, Trace Column Lineage, Publish Tiered SLAs",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 12 Rule",
+        "stamp": "MONITOR BEFORE 8 AM",
+        "sub": "5 Pillars · Column Lineage · Tier 1-3 SLAs",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and clean teaser for the final stretch of Series 13",
+          "trigger_word": "credible",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Twelve! <short pause> Monitor all five pillars on Tier-One tables and trace column lineage inside every Pull Request! Publish tiered SLAs with automated BI status banners so your team stays credible every morning! Coming up next in Series Thirteen: Streaming vs. Batch, Experimentation & A/B Tests, AI-Ready Data Lakes, and our Data Platform Capstone!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 5-Pillar Observability Checklist and 3-Tier Data SLA template inside the Episode Twelve study guide!"
+        }
+      ]
+    }
+  ]
+}

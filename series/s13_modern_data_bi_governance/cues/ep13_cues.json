@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "13",
+  "slug": "batch_vs_streaming_and_real_time_myths",
+  "title": "Batch vs. Streaming & The Real-Time Cost Myth",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 247.074,
+  "act_starts": [
+    0.35,
+    47.448,
+    93.432,
+    130.054,
+    173.516,
+    216.546
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Casual 'Make It Real-Time' Request That Tripled The Data Budget",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 3 Latency Tiers: Match Refresh Speed To Decision Cadence",
+      "start_sec": 47.448
+    },
+    {
+      "act_num": 3,
+      "label": "Why True Streaming Costs 10x More In Operations (Not Just Cloud Bills)",
+      "start_sec": 93.432
+    },
+    {
+      "act_num": 4,
+      "label": "The One Discovery Question That Cuts Through Latency Hype",
+      "start_sec": 130.054
+    },
+    {
+      "act_num": 5,
+      "label": "Event-Driven Triggers: Smart Freshness Without Polling Waste",
+      "start_sec": 173.516
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Default To Batch, Earn Streaming With Real Dollars",
+      "start_sec": 216.546
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 27.974,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "helicopter",
+      "start": 28.724,
+      "end": 47.048,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "cadence",
+      "start": 47.448,
+      "end": 77.364,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "micro",
+      "start": 78.464,
+      "end": 93.032,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "order",
+      "start": 93.432,
+      "end": 115.56,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "lookback",
+      "start": 115.96,
+      "end": 129.304,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "fifteen",
+      "start": 130.054,
+      "end": 150.862,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "operational",
+      "start": 151.612,
+      "end": 173.116,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "timers",
+      "start": 173.516,
+      "end": 192.812,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "freshness",
+      "start": 193.212,
+      "end": 215.796,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "earn",
+      "start": 216.546,
+      "end": 239.598,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 240.698,
+      "end": 246.074,
+      "pause_after_ms": 400
+    }
+  ]
+}

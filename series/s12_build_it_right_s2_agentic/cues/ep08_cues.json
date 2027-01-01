@@ -1,0 +1,201 @@
+{
+  "series_id": "s12",
+  "ep_num": "08",
+  "slug": "corporate_agent_skill_factory_and_eval_ci",
+  "title": "Blueprint 24: Internal Agent Skill Factory, Plugin Hub & 5-Tier Eval CI",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 396.906,
+  "act_starts": [
+    0.35,
+    81.366,
+    157.086,
+    215.572,
+    261.098,
+    301.296,
+    335.182,
+    360.596
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Taming 80 Ad-Hoc Company Prompts Across 4 AI IDEs",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Packaging Standard: Lean `SKILL.md` + Deterministic `scripts/` + Cross-IDE `plugin.json`",
+      "start_sec": 81.366
+    },
+    {
+      "act_num": 3,
+      "label": "The 5-Tier Skill Eval Pyramid Running on Every CI Pull Request",
+      "start_sec": 157.086
+    },
+    {
+      "act_num": 4,
+      "label": "Model Tiering Inside Skills: Advisor-Orchestrator-Worker",
+      "start_sec": 215.572
+    },
+    {
+      "act_num": 5,
+      "label": "Controlled Self-Improving Skills (Offline Optimization Loop + Human Merge)",
+      "start_sec": 261.098
+    },
+    {
+      "act_num": 6,
+      "label": "Governance, Version Pinning & Instant Skill Kill Switch",
+      "start_sec": 301.296
+    },
+    {
+      "act_num": 7,
+      "label": "Slack Prompt Chaos vs. Governed Cross-IDE Skill Factory",
+      "start_sec": 335.182
+    },
+    {
+      "act_num": 8,
+      "label": "Blueprint 24 Approved: Lean Skills, Bundled Scripts, 5-Tier CI",
+      "start_sec": 360.596
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 29.606,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "slack",
+      "start": 30.356,
+      "end": 58.772,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "simulator",
+      "start": 59.172,
+      "end": 80.616,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "scripts",
+      "start": 81.366,
+      "end": 132.426,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "redaction",
+      "start": 133.526,
+      "end": 156.686,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "pyramid",
+      "start": 157.086,
+      "end": 191.43,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "tier",
+      "start": 192.18,
+      "end": 215.172,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "advisor",
+      "start": 215.572,
+      "end": 234.916,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "hot",
+      "start": 235.316,
+      "end": 260.348,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "diagnoser",
+      "start": 261.098,
+      "end": 284.666,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "sandboxed",
+      "start": 285.416,
+      "end": 300.896,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "semver",
+      "start": 301.296,
+      "end": 322.176,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "owners",
+      "start": 322.576,
+      "end": 334.432,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "time",
+      "start": 335.182,
+      "end": 348.31,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "software",
+      "start": 348.71,
+      "end": 359.846,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "package",
+      "start": 360.596,
+      "end": 375.716,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 376.116,
+      "end": 395.556,
+      "pause_after_ms": 750
+    }
+  ]
+}

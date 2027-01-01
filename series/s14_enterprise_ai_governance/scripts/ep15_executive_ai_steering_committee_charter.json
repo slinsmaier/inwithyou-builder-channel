@@ -1,0 +1,220 @@
+{
+  "series_id": "s14",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "ep_num": "15",
+  "slug": "executive_ai_steering_committee_charter",
+  "format": "core_course",
+  "phase": "Phase 4 · Org Design, Training & Red-Teaming",
+  "title": "Running A High-Velocity Executive AI Steering Committee (Zero Theater)",
+  "youtube_title": "Enterprise AI Governance Ep 15: Executive AI Steering Committee Charter (Fast Decisions, Zero Bloat)",
+  "mental_model": "Air Traffic Control Tower Clearing Priority Flights Every 15 Minutes Instead Of Debating Weather",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · GOVERNANCE & OPS LEAD",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "Most corporate AI Steering Committees turn into bloated monthly 20-person status parades reading generic AI news headlines while real teams wait 8 weeks for budget and risk clearance. Clara and Sam design a lean 6-seat Steering Committee that unblocks builds in 45 minutes.",
+  "tags": [
+    "executive ai steering committee charter",
+    "enterprise ai governance board agenda",
+    "fast ai budget and risk decisions",
+    "corporate ai leadership operating rhythm",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S14 · EP 15",
+    "phase_tag": "LEADERSHIP RHYTHM",
+    "headline": "AI Steering Done Right",
+    "graphic_kicker": "6 SEATS · 45 MIN · REAL VOTES",
+    "graphic_big": "0 THEATER",
+    "graphic_sub": "UNBLOCK BUILDS EVERY 2 WEEKS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Forming a 22-person monthly AI committee that spends 60 minutes listening to vendor hype decks and status updates while zero decisions get voted and builders stall waiting for clearance.",
+    "production_fix": "Cap the AI Steering Committee at 6 accountable decision-makers (Exec Sponsor, Engineering/Platform, CISO, General Counsel, FP&A/Finance, Operations Lead), ban live status readouts via 24-hour written pre-reads, and devote a bi-weekly 45-minute session strictly to 4 concrete decisions (Fund Pilots, Clear High-Risk Apps, Scale/Kill Day-60 Reviews, Resolve Blockers).",
+    "prompt_to_probe_ai": "Draft a crisp 1-page Executive AI Steering Committee Charter: lock 6 accountable seats with explicit voting scopes, define a bi-weekly 45-minute decision-only agenda using written 1-page pre-reads, establish fast delegated authority so Minimal/Limited apps NEVER wait on the committee, and include a live Portfolio Scorecard.",
+    "arb_infosec_question": "Which AI decisions actually require Executive Steering Committee sign-off versus being delegated straight to department owners so the committee never becomes an 8-week launch bottleneck?",
+    "agent_rule": "Keep Executive AI Steering Committees small (6 accountable seats), bi-weekly, and decision-only using written pre-reads, delegating low-risk approvals downward so leadership unblocks high-stakes bets fast."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 22-Person Monthly AI Status Parade That Shipped Zero Decisions",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Kill Status Theater",
+        "stat": "6 Seats · 45 Min",
+        "stat_label": "Decision-Only Bi-Weekly Cadence",
+        "sub": "UNBLOCK TEAMS · NEVER LECTURE",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp relatable opening calling out classic corporate committee bloat",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Fifteen! Watch how corporate AI committees slowly die! A CEO asks for an AI Steering Committee. Suddenly twenty-two VPs get invited! Every month, they sit through forty minutes of generic industry news slides and ten polite department updates! Zero votes happen, zero blockers move, and real builders quietly stop asking for help!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the air traffic control tower mental model cleanly",
+          "trigger_word": "tower",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: An Airport Control Tower Clearing Priority Flights Every Fifteen Minutes Instead Of Debating Aviation News! <short pause> Build a razor-sharp six-seat Steering Committee that unblocks company bets in forty-five minutes flat!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Exact 6 Accountable Seats (No Spectators Allowed!)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "6 Accountable Seats",
+        "rungs": [
+          "Exec + Platform Hub",
+          "CISO + General Counsel",
+          "FP&A + Ops Lead",
+          "Rule: 0 Spectators"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "naming the exact 6 seats that hold real authority to say Yes",
+          "trigger_word": "six",
+          "pause_after_ms": 1100,
+          "text": "Lock the standing table to SIX accountable decision-makers. zero passive spectators! <short pause> Seat One: Executive Sponsor (COO or CTO) breaking ties! Seat Two: Platform Hub Lead owning paved roads! Seat Three: CISO clearing security walls! Seat Four: General Counsel clearing contracts and EU tiers! Seat Five: FP&A Finance Partner approving pilot budgets! Seat Six: Rotating Business Ops Lead grounding every vote in customer reality!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing how builders join strictly for their own 10-minute decision slot",
+          "trigger_word": "slot",
+          "pause_after_ms": 400,
+          "text": "Project leads do NOT sit through the whole meeting! They step in strictly for their ten-minute decision slot, get an immediate Approved, Approved-With-Conditions, or Redirect verdict, and get straight back to shipping!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Delegate Downward! Only 4 Things Ever Reach The Steering Table",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Delegate Low Risk",
+        "left_tag": "DELEGATED (90%)",
+        "left_text": "Green/Amber <$25K",
+        "wall_text": "FAST LANE",
+        "right_tag": "STEERING (10%)",
+        "right_text": "High-Risk / >$25K / Kill",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "preventing the committee from choking everyday builder velocity",
+          "trigger_word": "delegate",
+          "pause_after_ms": 400,
+          "text": "Protect committee bandwidth fiercely! Delegate ninety percent of routine Minimal and Limited-Risk apps under 25,000 dollars straight to department heads on Hub paved roads! ONLY four high-impact items ever reach the Steering Committee! Handle High-Risk legal clearances, budgets over 25,000 dollars, Day-Sixty Scale-or-Kill votes, and cross-department roadblocks!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming why written pre-reads kill slide theater immediately",
+          "trigger_word": "preread",
+          "pause_after_ms": 750,
+          "text": "Enforce an iron twenty-four-hour one-page preread rule! Zero live slide reading! Everyone walks in having read the exact one-page Business Case and Risk Card, so every single minute goes to tough questions and crisp votes!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 45-Minute Bi-Weekly Decision Agenda",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "45-Min Agenda",
+        "slip_title": "AGENDA.md",
+        "lines": [
+          "00-05m: Portfolio Health",
+          "05-20m: Day-60 Votes",
+          "20-35m: High-Risk / >$25K",
+          "35-45m: Top 2 Blockers"
+        ],
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "laying out the exact minute-by-minute bi-weekly rhythm",
+          "trigger_word": "minutes",
+          "pause_after_ms": 750,
+          "text": "Run a bi-weekly forty-five-minute clock! Minutes zero to five: scan ONE Portfolio Scorecard showing active pilots, live monthly token spend, and zero Sev-One incidents! Minutes five to twenty: vote strictly Scale or Kill on pilots hitting Day Sixty! Minutes twenty to thirty-five: clear High-Risk launches or over-25K budgets! Final ten minutes: assign named owners to clear the top two cross-company blockers!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting the public Decision Log that kills company rumor mills",
+          "trigger_word": "log",
+          "pause_after_ms": 400,
+          "text": "Publish a crisp five-bullet Decision Log into `#ai-updates` within two hours! When builders see real budgets approved, blockers removed, and weak pilots killed transparently, credibility skyrockets!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "The Healthy Portfolio Rule: Celebrate Killing 30% Of Pilots Cleanly",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Healthy Kill Rate",
+        "bad_tag": "ZOMBIE PORTFOLIO",
+        "bad_text": "100% Pilots Survive",
+        "bad_meta": "Polite Waste Forever",
+        "good_tag": "DISCIPLINED",
+        "good_text": "Kill 30% · Double Down 70%",
+        "good_meta": "Concentrates Real ROI",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "introducing a counterintuitive executive superpower: celebrating clean kills",
+          "trigger_word": "kill",
+          "pause_after_ms": 400,
+          "text": "Watch one telltale health signal: if 100 percent of your AI pilots 'succeed' and graduate, your committee is running polite theater! Healthy innovation portfolios cleanly kill twenty-five to thirty-five percent of pilots at Day Sixty and immediately pour that saved budget and engineering focus into the proven winners!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "rewarding builders who call their own kill gates honestly",
+          "trigger_word": "honest",
+          "pause_after_ms": 750,
+          "text": "Praise builders publicly when they walk in and say 'Our Day-Sixty baseline showed only eight percent lift, so we recommend retiring this tool cleanly!' Rewarding honest data builds fearless, high-trust teams! Keep your Steering Committee charter to one living page reviewed every six months so governance evolves cleanly as your AI maturity grows!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: 6 Seats, Written Pre-Reads, Delegate Low Risk, Vote Fast",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 15 Rule",
+        "stamp": "DECIDE IN 45 MIN",
+        "sub": "6 Seats · 90% Delegated · Public Decision Log",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 16 (Measuring Real Org Productivity)",
+          "trigger_word": "theater",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Fifteen! <short pause> Kill monthly slide theater with a six-seat, bi-weekly decision tower using written prereads, delegating ninety percent of safe builds downward, and celebrating disciplined Scale-or-Kill votes! Next up in Episode Sixteen: measuring real org-wide AI productivity without vanity metrics!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 1-Page AI Steering Committee Charter and Portfolio Scorecard inside the Episode Fifteen study guide!"
+        }
+      ]
+    }
+  ]
+}

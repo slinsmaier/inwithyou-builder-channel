@@ -1,0 +1,224 @@
+{
+  "series_id": "s14",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "ep_num": "11",
+  "slug": "ai_center_of_excellence_vs_federated_builders",
+  "format": "core_course",
+  "phase": "Phase 4 · Org Design, Training & Red-Teaming",
+  "title": "AI Center Of Excellence vs. Federated Builders (Hub-And-Spoke Playbook)",
+  "youtube_title": "Enterprise AI Governance Ep 11: AI Center of Excellence vs. Federated Builders (Hub-and-Spoke)",
+  "mental_model": "City Transit Authority Maintaining Safe Subway Tracks While Every Neighborhood Runs Local Shops",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · GOVERNANCE & OPS LEAD",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "Centralized AI Centers of Excellence turn into 6-month ticket queues disconnected from real customer pain, while pure decentralized 'let every team build alone' spawns 40 insecure shadow apps. Clara and Sam lay out the winning Hub-and-Spoke operating model.",
+  "tags": [
+    "ai center of excellence hub and spoke",
+    "federated corporate ai builders",
+    "scaling enterprise ai operating model",
+    "ai enablement paved roads",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S14 · EP 11",
+    "phase_tag": "ORG PLAYBOOK",
+    "headline": "Hub & Spoke AI Org",
+    "graphic_kicker": "PAVED RAILS + EMBEDDED BUILDERS",
+    "graphic_big": "HUB + SPOKE",
+    "graphic_sub": "SCALE WITHOUT BOTTLENECKS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Creating either an ivory-tower centralized AI Center of Excellence (slow 6-month intake queue building demos nobody uses) OR pure chaotic decentralization with zero shared auth, gateway, or security guardrails.",
+    "production_fix": "Run a lean Hub-and-Spoke model: a tiny central Platform Hub owns paved roads (AI Gateway, SSO/RLS starter templates, `AGENTS.md` packs, eval CI, fast ARB intake), while federated embedded Builders inside Sales, Finance, Ops, and Legal build and own domain workflows directly on those rails.",
+    "prompt_to_probe_ai": "Design a Hub-and-Spoke AI Operating Model for our 500-person enterprise: define the exact 5 paved-road deliverables owned by a lean 3-person central Enablement Hub, define ownership and guardrails for embedded domain builders across Finance/Ops/Sales, and write a clean Graduation Path for handing successful apps to Core Engineering.",
+    "arb_infosec_question": "When Finance or Operations builds a high-value AI app using our Hub starter templates, who owns day-two uptime, model upgrades, and security patches once usage crosses 50 daily employees?",
+    "agent_rule": "Scale corporate AI via a lean Hub-and-Spoke model where a small central Hub builds secure paved roads (`AGENTS.md`, AI Gateway, SSO templates) and federated domain builders ship real business workflows on top."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Both Pure Central CoEs And Wild-West Decentralization Fail",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "2 Broken Extremes",
+        "bad_tag": "IVORY TOWER COE",
+        "bad_text": "6-Month Ticket Queue",
+        "bad_meta": "Builds Unused Demos",
+        "good_tag": "WILD WEST",
+        "good_text": "40 Unvetted Silos",
+        "good_meta": "Security & Bill Chaos",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp opening diagnosing the classic corporate org pendulum swing",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Eleven! Companies swing wildly between two broken AI org structures! First they create a centralized AI Center of Excellence. five smart researchers locked in a separate room with a six-month ticket queue building flashy prototypes that Finance never adopts! Frustrated, leadership swings to the Wild West. letting every department buy random tools alone until InfoSec discovers forty leaky shadow apps!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the city transit authority mental model cleanly",
+          "trigger_word": "tracks",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A City Transit Authority Maintaining Safe Subway Tracks While Local Neighborhoods Run Thriving Shops Above! <short pause> That winning middle ground is the Hub-and-Spoke AI Operating Model!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "What The Lean Central Hub Owns (Paved Roads, NOT Department Apps)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Central Hub Charter",
+        "rungs": [
+          "ZDR Gateway & Caps",
+          "SSO + RLS Starter",
+          "AGENTS.md + Eval CI",
+          "48h Fast ARB Intake"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "defining the razor-crisp charter of a small 2-to-4 person Enablement Hub",
+          "trigger_word": "paved",
+          "pause_after_ms": 1100,
+          "text": "Keep your central Hub tiny. two to four platform and security engineers. and ban them from becoming an agency taking random app requests! <short pause> Their sole job is building PAVED ROADS: one governed AI Gateway, a one-click starter repo wired with corporate Okta SSO and Postgres RLS, your shared company `AGENTS. md` rules and 5-Tier Eval CI, plus twice-weekly live builder office hours!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing why paved roads make the safe path the fastest path",
+          "trigger_word": "template",
+          "pause_after_ms": 400,
+          "text": "Using the Hub's pre-cleared starter template gets a Finance builder live in two days instead of fighting SSO for months! Every department gladly chooses the safe road!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "What Federated Domain Builders Own (Real Pain & Business Outcomes)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Spoke Builder Loop",
+        "nodes": [
+          "Spot Real Pain",
+          "Clone Starter Repo",
+          "10-User Pilot",
+          "Prove Hard P&L"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "defining the federated Spokes clearly",
+          "trigger_word": "champions",
+          "pause_after_ms": 400,
+          "text": "Meanwhile, federated Builder Champions sit right INSIDE Sales Ops, Finance, Legal, Support, and Supply Chain! They know the messy exceptions, customer edge cases, and P&L levers intimately! Using AI coding tools on the Hub's paved starter kit, they ship real pilots in two weeks and measure hard ROI directly!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining the monthly cross-company Guild Demo Day that spreads wins fast",
+          "trigger_word": "demo",
+          "pause_after_ms": 750,
+          "text": "Host a lively thirty-minute monthly AI Builder Demo Day where Spokes show working five-minute demos and share reusable skills! One killer workflow built in Sales Ops gets cloned cleanly by Customer Success by Friday! Keep a searchable internal gallery of cleared Spoke apps so Finance and Ops spot proven patterns before starting new builds from zero!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Graduation Contract: When A Spoke Prototype Hands Off To Core Eng",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Clean Eng Graduation",
+        "left_tag": "SPOKE APP",
+        "left_text": "<50 Staff Internal",
+        "wall_text": "GRADUATE",
+        "right_tag": "CORE ENG",
+        "right_text": "External / Money",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "solving the #1 friction point between citizen builders and engineering VPs",
+          "trigger_word": "graduation",
+          "pause_after_ms": 750,
+          "text": "Prevent the biggest corporate handoff fight upfront with a written Graduation Rule! Small internal tools under fifty users stay cleanly with the Spoke Builder on Hub rails! Watch the clear handoff trigger! The instant a proven app crosses fifty daily users, touches external customers, or moves money, Core Engineering adopts it with full on-call SLAs!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "pointing out why Core Engineering loves inheriting paved-road apps",
+          "trigger_word": "inherit",
+          "pause_after_ms": 400,
+          "text": "Because the Spoke built on the Hub's standard Postgres, SSO, `AGENTS. md`, and offline test suite from day one, Core Engineering can inherit that repo cleanly in one week instead of rewriting spaghetti from scratch! Both sides celebrate Graduation together rather than treating handoff as a political turf battle!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "How To Launch Hub-And-Spoke In 30 Days Without New Headcount",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "30-Day Org Launch",
+        "slip_title": "LAUNCH.md",
+        "lines": [
+          "W1: Hub + 5 Spokes",
+          "W2: Paved Starter",
+          "W3: Office Hours",
+          "W4: 30m Demo Day"
+        ],
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "making org rollout super concrete for mid-sized companies",
+          "trigger_word": "hires",
+          "pause_after_ms": 400,
+          "text": "You do NOT need twenty new hires to launch this! Start lean with ONE Staff Engineer and ONE Security partner at twenty percent time! Nominate five department builders as founding Spokes, ship your starter repo in week two, and run Demo Day in week four!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "measuring Hub success strictly on Spoke velocity and safety",
+          "trigger_word": "grade",
+          "pause_after_ms": 750,
+          "text": "Grade your central Hub on two clear metrics: how fast a Spoke goes from idea to cleared pilot, and zero critical security incidents across paved-road apps! Pair Hub office hours with a shared internal Slack channel where Spokes share working templates, saving other teams weeks of repeated setup work!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Tiny Central Hub Owns Rails; Embedded Spokes Ship Value",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 11 Rule",
+        "stamp": "HUB RAILS · SPOKE SPEED",
+        "sub": "Paved Starters · Office Hours · Clear Graduation Rule",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 12 (Corporate AI Red-Team Day)",
+          "trigger_word": "rails",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Eleven! <short pause> Keep a tiny central Hub building secure paved rails while embedded domain Spokes ship measurable value fast. backed by a clear Engineering Graduation rule! Next up in Episode Twelve: running a fun, high-impact half-day Corporate AI Red-Team Bash before launch!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our Hub-and-Spoke Charter and App Graduation Rubric inside the Episode Eleven study guide!"
+        }
+      ]
+    }
+  ]
+}

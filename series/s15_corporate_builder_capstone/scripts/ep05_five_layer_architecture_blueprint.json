@@ -1,0 +1,220 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "05",
+  "slug": "five_layer_architecture_blueprint",
+  "format": "capstone",
+  "phase": "Phase 1 · Discovery, Sizing & Architecture Blueprint",
+  "title": "Capstone Ch 05: Meridian Global's Complete 5-Layer Architecture Blueprint",
+  "youtube_title": "Corporate Builder Capstone Ch 05: The 5-Layer Enterprise Architecture Diagram (Zero Blurred Walls)",
+  "mental_model": "Five-Floor Central Bank Cutaway Showing Exact Doors, Dumbwaiters & Forbidden Crossings",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 420,
+  "corporate_hook": "Before a single file is created, Clara and Sam draw Meridian Global's complete 5-Layer Architecture Diagram: locking exact responsibilities and strict 'Forbidden Lists' across Frontend Lobby, API Window, Stateless Backend, Postgres + Storage Vault, and Async/AI Mailroom.",
+  "tags": [
+    "5 layer system architecture blueprint",
+    "enterprise web app architecture diagram",
+    "separation of concerns corporate ai",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 05",
+    "phase_tag": "MASTER DIAGRAM",
+    "headline": "5-Layer Master Map",
+    "graphic_kicker": "5 LAYERS · EXPLICIT FORBIDDEN LIST",
+    "graphic_big": "5 LAYERS",
+    "graphic_sub": "EVERY BOUNDARY CRYSTAL CLEAR"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Dumping UI components, SQL queries, LLM API keys, PDF parsing loops, and authorization checks into one tangled Next.js folder where every boundary blurs together.",
+    "production_fix": "Draw and commit Meridian's explicit 5-Layer Architecture Map (`docs/ARCHITECTURE.md`) stating BOTH what each layer owns AND what it is strictly forbidden from doing: Browser Lobby (UI only), API Window (typed contracts + rate limits + SSO cookies), Stateless Backend (deterministic auth, variance math, transactions), Vault (Postgres RLS + `pgvector` + S3 PDFs), and Async/AI Wing (Redis workers + ZDR AI Gateway behind policy gates).",
+    "prompt_to_probe_ai": "Generate Meridian Global's `docs/ARCHITECTURE.md` mapping all 5 layers (Frontend Lobby, API Window, Stateless Backend, Durable Vault, Async/AI Analyst Wing): for every single layer list (1) owned responsibilities, (2) exact technology, (3) strict FORBIDDEN actions, and (4) the exact request trace for uploading a PDF and auditing an invoice.",
+    "arb_infosec_question": "Can a new engineer or external auditor look at one diagram and verify instantly that browser code holds zero secrets, HTTP handlers never block on slow PDF parsing, and LLMs never touch Postgres directly?",
+    "agent_rule": "Commit a crisp 5-Layer Architecture Map (`docs/ARCHITECTURE.md`) with explicit 'Forbidden' rules per layer before creating application code, enforcing strict separation across Browser, API, Backend, Vault, and Async/AI."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Bringing Series 01's 5-Room Central Bank To Life On Meridian Global",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "5 Clean Rooms",
+        "stat": "Zero Blurred Walls",
+        "stat_label": "Each Layer Has A Forbidden List",
+        "sub": "DRAW ONCE -> CODE CLEANLY",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm callback linking Series 01 Module 00 straight into our live Capstone build",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Five! Remember Module Zero of Series One: our Five-Room Private Central Bank? Today we draw that exact Five-Layer Architecture Diagram for Meridian Global's Spend Hub! The secret trick of senior architects: for every layer, write BOTH what it owns AND what it is strictly FORBIDDEN from doing!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining why a Forbidden List prevents AI coding agents from taking bad shortcuts",
+          "trigger_word": "diagram",
+          "pause_after_ms": 400,
+          "text": "When we commit this diagram into `docs/ARCHITECTURE. md` and point our AI coding agent at it, the agent stops sneaking database calls into React files or parsing giant PDFs inside live web requests!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Layers 1 & 2: The Browser Lobby & The Typed API Teller Window",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Layers 1-2: Edge",
+        "left_tag": "L1: BROWSER",
+        "left_text": "React UI · Zero Secrets",
+        "wall_text": "HTTPS + SSO",
+        "right_tag": "L2: API GATE",
+        "right_text": "Zod · Rate Cap · Private",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "locking Layer 1 (Browser) and Layer 2 (API) cleanly",
+          "trigger_word": "lobby",
+          "pause_after_ms": 750,
+          "text": "Layer One is the Browser Lobby: Next.js static assets served fast via CDN! Owns clean dashboards, PDF page viewers, and disabled-button UX! Strictly FORBIDDEN: zero API keys, zero `localStorage` auth tokens, zero trusted dollar calculations or role enforcement! Layer Two is our Typed API Window! Owns HTTPS termination, `HttpOnly Secure SameSite` SSO cookies, strict `Cache-Control: private, no-store`, typed request validation, per-user rate limits, and a fast `/health` endpoint!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting allowlisted JSON responses at the API edge",
+          "trigger_word": "allowlisted",
+          "pause_after_ms": 400,
+          "text": "Every Layer-Two route returns real HTTP `4xx`/`5xx` status codes and explicitly allowlisted JSON fields, never raw database rows leaking hidden internal metadata!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Layers 3 & 4: Stateless Back Office & Durable Postgres + S3 Vault",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Layers 3-4: Core",
+        "nodes": [
+          "L3: Stateless FastAPI",
+          "RBAC + Idempotency + Math",
+          "L4: Postgres + RLS + pgvector",
+          "S3/GCS Encrypted PDFs"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "locking Layer 3 (Stateless Backend) and Layer 4 (Durable Vault)",
+          "trigger_word": "stateless",
+          "pause_after_ms": 400,
+          "text": "Layer Three is our Stateless Back Office! Zero sessions or temp PDFs saved on local container disk! Owns verified RBAC ownership checks, deterministic invoice variance math in integer cents, atomic ACID database transactions, and `Idempotency-Key` enforcement! Kill any running container mid-shift and zero users notice!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "sealing Layer 4 (Postgres + S3 + dbt Warehouse) cleanly",
+          "trigger_word": "vault",
+          "pause_after_ms": 1100,
+          "text": "Layer Four is the Durable Vault! <short pause> Managed PostgreSQL enforces `FORCE ROW LEVEL SECURITY` via a `NOBYPASSRLS` app role, strict foreign keys, `ON DELETE RESTRICT` soft deletes, and `pgvector` embeddings! Binary contract PDFs live strictly in KMS-encrypted Object Storage with only object keys stored in SQL, while overnight ELT feeds our dbt Gold Spend Marts!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Layer 5: The Async Mailroom & Supervised AI Analyst Wing",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Layer 5: AI",
+        "slip_title": "L5.yaml",
+        "lines": [
+          "queue: Redis + DLQ",
+          "proxy: Regional ZDR",
+          "ai: Proposer Only",
+          "gate: Code + Human"
+        ],
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "locking Layer 5 (Async Queue + Supervised AI) with zero direct write access",
+          "trigger_word": "proposers",
+          "pause_after_ms": 750,
+          "text": "Layer Five is our Async Mailroom and Supervised AI Analyst Wing! Anything slower than five hundred milliseconds: PDF OCR, contract clause extraction, NetSuite syncs, renewal emails: runs asynchronously via Redis workers with exponential backoff and a Dead-Letter Queue! Inside the AI Wing, models act strictly as untrusted PROPOSERS routed through our regional ZDR AI Gateway! Strictly FORBIDDEN: zero direct SQL writes, zero unverified payout actions!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "tracing one real PDF upload cleanly across all 5 layers in 15 seconds",
+          "trigger_word": "trace",
+          "pause_after_ms": 400,
+          "text": "Trace one click cleanly across all five layers! Procurement drops a PDF in Layer One, and Layer Two validates file size and SSO cookies. Layer Three streams bytes straight to S3, writes a `pending` Postgres row, and returns `202 Accepted` in 180 milliseconds! Then a Layer Five worker extracts clauses via ZDR AI and saves a `draft` awaiting human confirmation!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Why This Single Diagram Cuts ARB Review Time By 80%",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Map Wins ARB",
+        "bad_tag": "NO MAP",
+        "bad_text": "2 Wks Slack",
+        "bad_meta": "Low Trust",
+        "good_tag": "5-LAYER",
+        "good_text": "1 Diagram",
+        "good_meta": "30m Approval",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing the real organizational payoff of committing docs/ARCHITECTURE.md early",
+          "trigger_word": "diagram",
+          "pause_after_ms": 400,
+          "text": "Watch what happens when you hand InfoSec, Data Engineering, and Core Engineering this single crisp five-layer diagram BEFORE writing code! Every reviewer sees immediately where data lives, where auth checks fire, and where AI stops! Feedback arrives on day five instead of blocking launch on week six!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "making docs/ARCHITECTURE.md a living checked artifact in Git",
+          "trigger_word": "living",
+          "pause_after_ms": 750,
+          "text": "Keep `docs/ARCHITECTURE. md` living right inside Git: whenever a Pull Request adds a new external vendor or queue, updating the diagram is part of the same PR!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 05 Locked: All 5 Layers Drawn, Traced & Hard-Walled",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 05 Complete",
+        "stamp": "5 LAYERS LOCKED",
+        "sub": "Owned Duties · Forbidden Lists · 180ms Upload Trace",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Chapter 06 (Day-1 Repo, Master AGENTS.md & CI)",
+          "trigger_word": "layers",
+          "pause_after_ms": 1100,
+          "text": "Chapter Five is locked! <short pause> All five layers of Meridian Global's architecture are cleanly bounded, traced end-to-end, and armed with explicit Forbidden lists! Next up in Chapter Six: completing Phase One: initializing our Git repo, dropping our Master `AGENTS. md` rules, and wiring automated CI gates before writing a single feature!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Download Meridian Global's complete `docs/ARCHITECTURE. md` Mermaid diagram inside the Chapter Five study guide! See you in Chapter Six!"
+        }
+      ]
+    }
+  ]
+}

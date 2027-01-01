@@ -1,0 +1,220 @@
+{
+  "series_id": "s14",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "ep_num": "10",
+  "slug": "multi_vendor_routing_and_model_portability",
+  "format": "core_course",
+  "phase": "Phase 3 · AI Economics, TCO & Vendor Strategy",
+  "title": "Multi-Vendor Model Routing & Avoiding Foundation-Model Lock-In",
+  "youtube_title": "Enterprise AI Governance Ep 10: AI Gateway, Multi-Model Routing & Zero Vendor Lock-In",
+  "mental_model": "Universal Power Grid Transfer Switch Shifting Smoothly Between Generators Without Flickering",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · GOVERNANCE & OPS LEAD",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "Your primary LLM provider suffers a 4-hour outage during quarter close. OR deprecates the exact model version powering your support bot with 60 days notice. Clara and Sam show how one thin AI Gateway, vendor-neutral prompts, and golden evals let you switch models cleanly in one afternoon.",
+  "tags": [
+    "ai gateway multi model routing architecture",
+    "avoid llm vendor lock in enterprise",
+    "llm fallback failover reliability",
+    "model deprecation migration evals",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S14 · EP 10",
+    "phase_tag": "MODEL PORTABILITY",
+    "headline": "Zero Model Lock-In",
+    "graphic_kicker": "1 GATEWAY · FAILOVER · EVALS",
+    "graphic_big": "SWAP FAST",
+    "graphic_sub": "SURVIVE OUTAGES & PRICE HIKES"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Scattering hardcoded single-vendor SDK calls and proprietary assistant-thread APIs across 40 microservices. making an outage fatal and a model migration a 3-month rewrite.",
+    "production_fix": "Route every LLM call through ONE thin internal AI Gateway handling keys, rate limits, PII scrubbing, token logging, and task-based model routing; store conversation state and RAG strictly in your own Postgres database (never vendor-hosted black-box threads); and keep golden evals ready to benchmark a replacement model in one afternoon.",
+    "prompt_to_probe_ai": "Design a thin corporate AI Gateway protecting us from single-LLM outages and lock-in: (1) central proxy mapping logical task names (`fast_extract`, `deep_reason`, `vision_parse`) to concrete models with automatic failover, (2) keep all chat memory, RAG indexes, and evals inside our own Postgres instead of proprietary vendor threads, and (3) run our golden eval suite against backup models quarterly.",
+    "arb_infosec_question": "If our primary foundation model suffers a 6-hour outage or deprecates our pinned snapshot next quarter, can we fail over to a secondary ZDR model cleanly without losing chat history or accuracy?",
+    "agent_rule": "Route all LLM calls through one thin AI Gateway keyed by logical task tier, own conversation state and RAG in your own database, and test backup models quarterly against your golden eval suite."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 4-Hour Model Outage & The 60-Day Deprecation Email",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Models Expire Fast",
+        "stat": "12-Month Lifespan",
+        "stat_label": "Pinned Snapshots Retire Constantly",
+        "sub": "DESIGN TO SWAP IN 1 DAY",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp realistic opening warning builders about fast model turnover",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Ten! Here is a reality check nobody mentions during shiny hackathons: individual LLM snapshots retire roughly every twelve months, and every major provider experiences multi-hour outages! Suppose forty apps hardcode one proprietary SDK and store history in that vendor's closed Threads API! One outage freezes operations, and one deprecation triggers a three-month panic rewrite!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the universal power-grid transfer switch mental model cleanly",
+          "trigger_word": "transfer",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Hospital Power Transfer Switch Shifting Smoothly To A Backup Generator Without Flickering The Lights! <short pause> Portability takes three simple architectural habits on day one!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Habit 1: Route Every App Through One Thin Corporate AI Gateway",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Thin AI Gateway",
+        "nodes": [
+          "App Calls 'fast_extract'",
+          "Internal AI Gateway",
+          "Auth + Logs + Budget Cap",
+          "Primary -> Fallback Model"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining logical task routing through one gateway clearly",
+          "trigger_word": "logical",
+          "pause_after_ms": 1100,
+          "text": "Habit One: stop apps from calling raw vendor model IDs directly! <short pause> Route every internal app through ONE thin corporate AI Gateway (like LiteLLM, Portkey, Cloudflare AI Gateway, or a tiny FastAPI proxy)! Apps request a LOGICAL tier. `fast_extract`, `deep_reason`, or `multimodal_vision`! The Gateway owns API keys, token budgets, PII scrubbing, structured cost logs, and mapping each tier to today's best ZDR model!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing the instant one-line upgrade payoff across 30 company apps",
+          "trigger_word": "upgrade",
+          "pause_after_ms": 400,
+          "text": "When a faster, cheaper model launches next month, update ONE Gateway config line after evals pass! Thirty internal apps upgrade simultaneously with zero code edits! Plus every team automatically inherits consistent PII redaction, token caps, and SOC2 audit logs without duplicating boilerplate code across thirty separate repositories!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Habit 2: Own Your State, Memory & RAG In YOUR Database",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Own Your Brain",
+        "bad_tag": "LOCKED IN",
+        "bad_text": "Vendor Threads & Files",
+        "bad_meta": "Cannot Migrate History",
+        "good_tag": "PORTABLE",
+        "good_text": "Postgres State + RAG",
+        "good_meta": "Models Stay Stateless",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "identifying where true vendor lock-in actually hides",
+          "trigger_word": "stateless",
+          "pause_after_ms": 400,
+          "text": "Habit Two exposes where real AI lock-in actually hides! Real lock-in hides in storing user conversation memory, uploaded files, and vector embeddings inside a single vendor's proprietary hosted Threads vault! Plain chat calls swap in minutes! Keep models strictly stateless! Store conversation history, document manifests, and RAG chunks inside YOUR OWN Postgres database!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming stateless model calls make vendor failover effortless",
+          "trigger_word": "backend",
+          "pause_after_ms": 750,
+          "text": "When your backend owns all state and sends clean JSON messages per turn, swapping from Vendor A to Vendor B during a four-hour outage loses zero user context!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Habit 3: Quarterly Backup-Model Drills Using Your Golden Eval Suite",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Failover Eval Config",
+        "slip_title": "ROUTES.yaml",
+        "lines": [
+          "tier: deep_reason",
+          "primary: Model A (94%)",
+          "backup: Model B (92%)",
+          "failover: 429 / 5xx"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warning against untested fallback models that break JSON schemas live",
+          "trigger_word": "untested",
+          "pause_after_ms": 750,
+          "text": "Warning: an untested fallback model is just a hidden outage! Different models format JSON or follow refusal instructions slightly differently! Habit Three: run your golden eval suite against your backup ZDR model once a quarter! Confirm structured schemas parse cleanly and refusal accuracy stays above ninety percent BEFORE you ever need live failover!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting that Procurement loves verified multi-vendor portability too",
+          "trigger_word": "discount",
+          "pause_after_ms": 400,
+          "text": "Procurement adores Habit Three too! Walking into an enterprise AI renewal able to show live passing eval scores on a competing model earns serious volume discount immediately! Document your exact five-minute failover runbook right beside your gateway config so on-call switches smoothly under pressure!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Don't Over-Abstract Too Early: Keep The Gateway Boring And Thin",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Keep Gateway Thin",
+        "left_tag": "DO CENTRALIZE",
+        "left_text": "Keys · Logs · Fallback",
+        "wall_text": "THIN",
+        "right_tag": "KEEP IN APPS",
+        "right_text": "Domain Prompts & Rules",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "preventing Platform teams from turning the Gateway into a bloated bottleneck",
+          "trigger_word": "thin",
+          "pause_after_ms": 400,
+          "text": "One practical caution: keep your AI Gateway razor-thin! Centralize auth, ZDR enforcement, token telemetry, rate limits, and failover! NEVER shove department business logic or custom prompt templates inside the shared gateway. let product teams own their own prompts and evals independently!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting pin-your-snapshots discipline for stable production behavior",
+          "trigger_word": "pin",
+          "pause_after_ms": 750,
+          "text": "And always pin explicit dated model snapshots in production rather than floating `-latest` aliases, so a silent Friday provider update never shifts customer outputs without passing your eval gate first! Log gateway latency and failover events into your observability dashboard so SREs spot degraded upstream providers in under sixty seconds and switch lanes smoothly! Automated failover turns vendor outages from board emergencies into silent background blips!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: 1 Thin Gateway + Owned State + Tested Fallbacks",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 10 Rule",
+        "stamp": "OWN STATE · ROUTE CLEAN",
+        "sub": "Thin Gateway · Postgres Memory · Quarterly Failover Evals",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 11 (AI CoE vs Federated Builders)",
+          "trigger_word": "flicker",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Ten! <short pause> Route logical task tiers through one thin AI Gateway and keep all memory and RAG in Postgres! Pin snapshots and drill backup models quarterly so outages never make you flicker! Next up in Episode Eleven: AI Centers of Excellence versus Federated Builders. scaling innovation without bureaucracy!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our AI Gateway Routing YAML and Quarterly Failover Checklist inside the Episode Ten study guide!"
+        }
+      ]
+    }
+  ]
+}

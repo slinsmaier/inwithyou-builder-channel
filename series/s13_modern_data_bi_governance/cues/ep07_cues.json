@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "07",
+  "slug": "slowly_changing_dimensions_and_history",
+  "title": "Slowly Changing Dimensions (Why One CRM Edit Rewrites Last Year's Numbers)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 253.974,
+  "act_starts": [
+    0.35,
+    42.06,
+    101.58,
+    146.266,
+    177.536,
+    221.646
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The January Reorg That Quietly Changed Last Year's Q3 Revenue",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Type 1 Overwrite vs. Type 2 History (`valid_from` & `valid_to`)",
+      "start_sec": 42.06
+    },
+    {
+      "act_num": 3,
+      "label": "As-Was vs. As-Is: Why Executives Legitimately Need BOTH Views",
+      "start_sec": 101.58
+    },
+    {
+      "act_num": 4,
+      "label": "Which Columns Actually Deserve Type 2 History?",
+      "start_sec": 146.266
+    },
+    {
+      "act_num": 5,
+      "label": "Warehouse Time Travel Is Not A Substitute For SCD Type 2",
+      "start_sec": 177.536
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Snapshot Mutable Dimensions Before Reorgs Erase History",
+      "start_sec": 221.646
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 24.566,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "overwrite",
+      "start": 25.316,
+      "end": 41.66,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "ledger",
+      "start": 42.06,
+      "end": 74.04,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "between",
+      "start": 75.14,
+      "end": 101.18,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "both",
+      "start": 101.58,
+      "end": 121.644,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "snapshot",
+      "start": 122.044,
+      "end": 145.516,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "bloat",
+      "start": 146.266,
+      "end": 166.234,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "copilot",
+      "start": 166.984,
+      "end": 177.136,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "undo",
+      "start": 177.536,
+      "end": 196.784,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "drift",
+      "start": 197.184,
+      "end": 220.896,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "reorg",
+      "start": 221.646,
+      "end": 245.466,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 246.566,
+      "end": 252.974,
+      "pause_after_ms": 400
+    }
+  ]
+}

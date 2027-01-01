@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "03",
+  "slug": "elt_ingestion_cdc_and_schema_drift",
+  "title": "ELT Pipes, Change Data Capture & Surviving Schema Drift",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 260.358,
+  "act_starts": [
+    0.35,
+    43.356,
+    95.1,
+    141.97,
+    184.544,
+    229.998
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Friday Picklist Rename That Blanked Out Monday's Forecast",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "ETL vs. ELT: Why You Land Raw Water Untouched First",
+      "start_sec": 43.356
+    },
+    {
+      "act_num": 3,
+      "label": "Full Reload vs. Incremental Watermarks vs. Change Data Capture (CDC)",
+      "start_sec": 95.1
+    },
+    {
+      "act_num": 4,
+      "label": "Surviving Schema Drift & Stale Pipes Before Executives Notice",
+      "start_sec": 141.97
+    },
+    {
+      "act_num": 5,
+      "label": "The Re-Ingestion Acid Test: Backfilling 2 Years Safely",
+      "start_sec": 184.544
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Land Raw, Sync Incrementally, Alert On Drift",
+      "start_sec": 229.998
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.03,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "flipped",
+      "start": 23.78,
+      "end": 42.956,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "untouched",
+      "start": 43.356,
+      "end": 73.8,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "connectors",
+      "start": 74.9,
+      "end": 94.7,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "incremental",
+      "start": 95.1,
+      "end": 126.18,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "freshness",
+      "start": 126.58,
+      "end": 141.22,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "shields",
+      "start": 141.97,
+      "end": 169.306,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "block",
+      "start": 170.056,
+      "end": 184.144,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "backfill",
+      "start": 184.544,
+      "end": 201.92,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "quotas",
+      "start": 202.32,
+      "end": 229.248,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "valve",
+      "start": 229.998,
+      "end": 252.498,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 253.598,
+      "end": 259.358,
+      "pause_after_ms": 400
+    }
+  ]
+}

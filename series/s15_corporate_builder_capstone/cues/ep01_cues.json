@@ -1,0 +1,179 @@
+{
+  "series_id": "s15",
+  "ep_num": "01",
+  "slug": "the_ceo_mandate_and_napkin_brief",
+  "title": "Capstone Ch 01: The CEO Mandate & Napkin Brief (Meridian Global's $4M Spend Leak)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 341.758,
+  "act_starts": [
+    0.35,
+    69.774,
+    121.974,
+    168.748,
+    213.818,
+    260.592,
+    309.91
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Welcome To The Series 15 Flagship Capstone: One Real System, Day 0 To Board Pitch",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Resisting The Day-1 Vibe-Coding Trap (Interview Frontline Staff First)",
+      "start_sec": 69.774
+    },
+    {
+      "act_num": 3,
+      "label": "Picking The Narrowest High-ROI V1 Wedge (Say No To Boiling The Ocean)",
+      "start_sec": 121.974
+    },
+    {
+      "act_num": 4,
+      "label": "Identifying Our 4 Stakeholder Personas & Exact Daily Actions",
+      "start_sec": 168.748
+    },
+    {
+      "act_num": 5,
+      "label": "Co-Signing The Day-60 Pilot Gate With The CFO Before Writing Code",
+      "start_sec": 213.818
+    },
+    {
+      "act_num": 6,
+      "label": "The 6-Phase Build Map Ahead Across All 36 Capstone Chapters",
+      "start_sec": 260.592
+    },
+    {
+      "act_num": 7,
+      "label": "Chapter 01 Locked: Bedrock Surveyed, Scope Walled, CFO Co-Signed",
+      "start_sec": 309.91
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 24.038,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "meridian",
+      "start": 24.788,
+      "end": 50.06,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "bedrock",
+      "start": 50.46,
+      "end": 69.024,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "interviews",
+      "start": 69.774,
+      "end": 94.302,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "baseline",
+      "start": 94.702,
+      "end": 120.874,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "wedge",
+      "start": 121.974,
+      "end": 149.118,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "goals",
+      "start": 149.868,
+      "end": 168.348,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "people",
+      "start": 168.748,
+      "end": 193.348,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "signals",
+      "start": 193.748,
+      "end": 213.068,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "charter",
+      "start": 213.818,
+      "end": 246.41,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "approves",
+      "start": 247.16,
+      "end": 260.192,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "roadmap",
+      "start": 260.592,
+      "end": 284.16,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "board",
+      "start": 284.56,
+      "end": 309.16,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "bedrock",
+      "start": 309.91,
+      "end": 331.498,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 332.598,
+      "end": 340.758,
+      "pause_after_ms": 400
+    }
+  ]
+}

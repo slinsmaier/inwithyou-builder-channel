@@ -1,0 +1,222 @@
+{
+  "series_id": "s14",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "ep_num": "03",
+  "slug": "eu_ai_act_and_nist_rmf_plain_english",
+  "format": "core_course",
+  "phase": "Phase 1 · Corporate AI Policy & Risk Foundations",
+  "title": "The EU AI Act & NIST AI RMF In Plain English (4 Risk Tiers)",
+  "youtube_title": "Enterprise AI Governance Ep 03: EU AI Act 4 Risk Tiers & NIST AI RMF Explained Simply",
+  "mental_model": "FDA Drug & Medical Device Classification Scaling Paperwork Strictly To Real-World Harm",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · GOVERNANCE & OPS LEAD",
+  "estimated_duration_sec": 400,
+  "corporate_hook": "Global customers suddenly ask on RFP questionnaires whether your product complies with the EU AI Act and NIST AI RMF, freezing non-technical teams in terror. Clara and Sam translate both frameworks into 4 plain risk tiers and a practical 1-page AI System Inventory.",
+  "tags": [
+    "eu ai act 4 risk tiers plain english",
+    "nist ai rmf govern map measure manage",
+    "high risk ai hr credit healthcare compliance",
+    "enterprise ai compliance checklist",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S14 · EP 03",
+    "phase_tag": "AI REGULATION",
+    "headline": "EU AI Act & NIST",
+    "graphic_kicker": "4 RISK TIERS · 4 NIST FUNCTIONS",
+    "graphic_big": "4 TIERS",
+    "graphic_sub": "MATCH RIGOR TO REAL HARM"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Either ignoring global AI regulations completely until a European enterprise deal stalls in Legal, or burying low-risk internal summarizers under heavy high-risk bureaucracy.",
+    "production_fix": "Maintain a living AI System Inventory classifying every internal and customer-facing AI tool into the EU AI Act's 4 risk tiers (Unacceptable / High-Risk / Limited / Minimal) and operationalize NIST AI RMF's 4 functions (Govern, Map, Measure, Manage) proportionally to each tier.",
+    "prompt_to_probe_ai": "Classify our planned AI application under the EU AI Act 4 risk tiers and NIST AI RMF: determine whether it touches High-Risk domains (employment/HR, credit/insurance, healthcare, education, biometrics), list the exact transparency, human-oversight, logging, and documentation obligations required, and draft its 1-page AI System Card.",
+    "arb_infosec_question": "Does our new AI workflow touch any EU AI Act High-Risk domain like recruiting, credit scoring, or benefits eligibility. and is it logged inside our company AI System Registry?",
+    "agent_rule": "Register every production AI app in a central AI System Inventory, classify its EU AI Act risk tier before launch, reserve heavy compliance audits for High-Risk domains, and apply NIST Govern-Map-Measure-Manage proportionally."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The RFP Questionnaire That Froze A $500K European Deal",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Regulation Meets RFPs",
+        "stat": "4 Risk Tiers",
+        "stat_label": "90% Of Tools Are Minimal/Limited",
+        "sub": "KNOW WHAT TRIGGERS HEAVY LAW",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "calm demystifying opening taking the fear out of AI law",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Three! Nothing freezes a product or sales team faster than a European enterprise RFP asking: 'Provide your EU AI Act risk classification and NIST AI RMF conformity documentation.' Strip away the panic! Both frameworks are surprisingly logical once you see their core shape!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "introducing the FDA medical classification mental model cleanly",
+          "trigger_word": "harm",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: FDA Product Classification Scaling Paperwork Strictly To Real-World Harm! <short pause> Band-Aids need minimal labeling; pacemakers need clinical trials! The EU AI Act does the exact same thing across four clear tiers!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The EU AI Act's 4 Risk Tiers In 45 Seconds",
+      "visual": {
+        "layout": "ladder",
+        "headline": "EU AI Tiers",
+        "rungs": [
+          "Banned: Emotion",
+          "High: HR / Credit",
+          "Limited: Notice",
+          "Minimal: Drafts"
+        ],
+        "highlight_index": 1,
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "walking through all 4 EU AI Act tiers cleanly and memorably",
+          "trigger_word": "banned",
+          "pause_after_ms": 1100,
+          "text": "Memorize all four EU AI Act tiers in forty seconds! <short pause> Tier One is Unacceptable and Banned outright: workplace emotion surveillance, manipulative subliminal scoring, or untargeted facial scraping! Tier Two is High-Risk: AI affecting people's livelihoods or safety. specifically recruiting, promotions, creditworthiness, insurance pricing, education grading, and medical triage! Tier Three is Limited Risk: customer chatbots and AI media simply require clear 'You are chatting with AI' disclosure! Tier Four is Minimal Risk: internal summarizers, code search, and spam filters face almost zero new obligations!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting the massive relief for 90% of corporate builder apps",
+          "trigger_word": "ninety",
+          "pause_after_ms": 400,
+          "text": "Read that again! Roughly ninety percent of everyday internal corporate apps sit in Minimal or Limited Risk! You ONLY trigger heavy conformity assessments, technical dossiers, and bias audits when crossing into High-Risk domains like HR or credit!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "NIST AI RMF: The 4 Practical Verbs Every US Enterprise Buyer Loves",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "NIST AI RMF Loop",
+        "nodes": [
+          "GOVERN: Policy & Owners",
+          "MAP: Context & Risks",
+          "MEASURE: Evals & Red-Team",
+          "MANAGE: Monitor & Rollback"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "translating NIST AI RMF into four dead-simple action verbs",
+          "trigger_word": "verbs",
+          "pause_after_ms": 400,
+          "text": "Now decode the US standard you see on Fortune 500 questionnaires: the NIST AI Risk Management Framework! It boils down to four simple verbs! GOVERN: assign human owners and policies! MAP: write down what the app touches and how it could fail! MEASURE: run golden evals, bias checks, and red-team tests! MANAGE: monitor live drift and keep a kill switch ready!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "pointing out that builders following S01-S13 already built 80% of NIST",
+          "trigger_word": "already",
+          "pause_after_ms": 750,
+          "text": "Notice something awesome: if you follow our `AGENTS. md` guardrails, 5-Tier evals, and human approval gates, you ALREADY practice eighty percent of NIST AI RMF! You just need to write it down in a clean one-page artifact!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 1-Page Corporate AI System Registry (Your Secret Audit Weapon)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "AI System Card",
+        "slip_title": "REGISTRY.yaml",
+        "lines": [
+          "app: support_v2",
+          "owner: @vp_support",
+          "tier: Limited",
+          "zdr: true · eval: PASS"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the single artifact every regulator and enterprise buyer asks for first",
+          "trigger_word": "registry",
+          "pause_after_ms": 750,
+          "text": "Build ONE central AI System Registry table. even a clean Notion or Postgres database works! Every AI feature gets a crisp six-field System Card! Track app name, business owner, EU AI Act risk tier, model ZDR status, human approval gate, and last eval pass date! When a Fortune 100 buyer sends a compliance questionnaire, Legal answers in fifteen minutes instead of three weeks!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "calling out the High-Risk extra checklist cleanly",
+          "trigger_word": "override",
+          "pause_after_ms": 400,
+          "text": "Whenever an app gets tagged High-Risk like HR screening or lending, enforce four extras! Require documented data lineage, human override controls, immutable decision logs, and an annual external bias audit!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Proportional Governance: Fast Lane For Low Risk, Rigor For High Risk",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Right-Sized Rigor",
+        "bad_tag": "ONE SIZE",
+        "bad_text": "6-Month Audit For All",
+        "bad_meta": "Kills Safe Innovation",
+        "good_tag": "TIERED",
+        "good_text": "Fast Minimal · Strict High",
+        "good_meta": "Speed + Legal Safety",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "warning against treating an internal wiki search like a medical device",
+          "trigger_word": "proportionally",
+          "pause_after_ms": 400,
+          "text": "Smart Legal teams govern proportionally! Putting an internal meeting summarizer through a six-month committee kills company momentum! Give Minimal and Limited Risk apps a crisp self-serve System Card registration, and focus Legal's heavy firepower strictly on High-Risk systems touching human rights, health, or money!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "highlighting ISO 42001 as the emerging enterprise trust seal",
+          "trigger_word": "iso",
+          "pause_after_ms": 750,
+          "text": "Bonus executive insight! Once your AI System Registry and NIST loop run smoothly, you are already halfway to ISO 42001. That global AI seal is fast becoming the SOC2 of enterprise AI sales!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Register Every AI App, Classify Risk Tier, Govern Proportionally",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 03 Rule",
+        "stamp": "REGISTER & CLASSIFY",
+        "sub": "4 EU Tiers · 4 NIST Verbs · 1-Page System Card",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 04 (Negotiating AI Vendor Contracts)",
+          "trigger_word": "register",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Three! <short pause> Register every AI app in one central System Inventory, classify its EU AI Act risk tier honestly, and scale NIST Govern-Map-Measure-Manage rigor to real-world harm! Next up in Episode Four: negotiating AI vendor contracts. Zero Data Retention, training opt-outs, and IP indemnity clauses!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 1-Page AI System Card and EU/NIST Tier Classifier inside the Episode Three study guide!"
+        }
+      ]
+    }
+  ]
+}

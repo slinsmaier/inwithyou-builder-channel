@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "09",
+  "slug": "reverse_etl_and_operational_sync",
+  "title": "Reverse ETL: Pushing Certified Warehouse Insights Back Into CRM & Ops",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 255.342,
+  "act_starts": [
+    0.35,
+    41.964,
+    89.196,
+    142.906,
+    181.016,
+    226.398
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Brilliant Churn Dashboard Nobody Ever Opened",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 3 Disasters Of Naive Warehouse-To-CRM Scripts",
+      "start_sec": 41.964
+    },
+    {
+      "act_num": 3,
+      "label": "Diff-Only Syncing + Dedicated One-Way Custom Fields",
+      "start_sec": 89.196
+    },
+    {
+      "act_num": 4,
+      "label": "The Blast-Radius Circuit Breaker & Sandbox Dry-Run",
+      "start_sec": 142.906
+    },
+    {
+      "act_num": 5,
+      "label": "High-ROI Corporate Reverse ETL Use Cases That Ship In One Week",
+      "start_sec": 181.016
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Tested Gold -> Diff Sync -> Dedicated Fields -> Circuit Breaker",
+      "start_sec": 226.398
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.918,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "reverse",
+      "start": 24.668,
+      "end": 41.564,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "loop",
+      "start": 41.964,
+      "end": 75.384,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "valves",
+      "start": 76.484,
+      "end": 88.796,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "diff",
+      "start": 89.196,
+      "end": 116.028,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "ownership",
+      "start": 116.428,
+      "end": 142.156,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "breaker",
+      "start": 142.906,
+      "end": 169.786,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "sandbox",
+      "start": 170.536,
+      "end": 180.616,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "overage",
+      "start": 181.016,
+      "end": 202.64,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "revenue",
+      "start": 203.04,
+      "end": 225.648,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "shutoff",
+      "start": 226.398,
+      "end": 246.69,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 247.79,
+      "end": 254.342,
+      "pause_after_ms": 400
+    }
+  ]
+}

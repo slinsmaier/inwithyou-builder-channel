@@ -1,0 +1,220 @@
+{
+  "series_id": "s14",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "ep_num": "19",
+  "slug": "cyber_insurance_ai_liability_and_disclosures",
+  "format": "core_course",
+  "phase": "Phase 5 · Global Sovereignty, Audits & Governance Finale",
+  "title": "Cyber Insurance, AI Liability Exclusions & Customer Disclosures",
+  "youtube_title": "Enterprise AI Governance Ep 19: Cyber Insurance AI Exclusions, Liability Caps & Trust Pages",
+  "mental_model": "Checking Your Commercial Flood Policy Rider Before Building Near A River",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · GOVERNANCE & OPS LEAD",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "After a customer-facing AI chatbot gives wrong pricing or leaks tenant data, the CFO files a cyber-insurance claim only to discover an 'Autonomous Software / AI Error Exclusion' buried on page 42 of the policy. Clara and Sam cover cyber + E&O insurance checks, liability caps, and crisp AI trust disclosures.",
+  "tags": [
+    "cyber insurance ai exclusions enterprise",
+    "tech eo insurance ai hallucination liability",
+    "customer ai transparency trust center",
+    "enterprise ai risk transfer legal",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S14 · EP 19",
+    "phase_tag": "RISK & INSURANCE",
+    "headline": "Check AI Insurance",
+    "graphic_kicker": "CYBER · TECH E&O · DISCLOSURES",
+    "graphic_big": "READ RIDER",
+    "graphic_sub": "CLOSE HIDDEN AI COVERAGE GAPS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Assuming existing general liability or cyber insurance covers AI hallucinations, unauthorized agent payouts, copyright claims, or prompt-injection leaks. without verifying explicit AI endorsements or customer disclosures.",
+    "production_fix": "Audit Cyber + Tech Errors & Omissions (E&O) policies annually with your broker for silent AI exclusions; keep contractual liability caps aligned to your MSA; disclose customer-facing AI usage cleanly on your Trust Center; and supply concrete control evidence (MFA, ZDR, evals, kill switches) to earn lower premiums.",
+    "prompt_to_probe_ai": "Prepare an AI Insurance & Liability Readiness Pack for our CFO and General Counsel: list 6 sharp questions for our Cyber + Tech E&O broker (covering prompt injection leaks, unauthorized agent actions, IP/copyright claims, and vendor outages), plus a plain-English Customer AI Transparency page for our Trust Center.",
+    "arb_infosec_question": "Does our Tech E&O and Cyber Insurance explicitly cover AI-driven errors or prompt-injection data exposure. and do our customer terms clearly disclaim autonomous legal, tax, or medical advice?",
+    "agent_rule": "Verify explicit AI coverage across Cyber and Tech E&O policies before shipping autonomous customer workflows, publish honest AI Trust Center disclosures, and keep contractual liability caps aligned."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Page 42 Of The Cyber Policy: The Hidden AI Exclusion Shock",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Check Page 42 Now",
+        "stat": "Silent AI Gaps",
+        "stat_label": "Old Policies Exclude Agent Errors",
+        "sub": "VERIFY CYBER + TECH E&O",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp high-impact opening flagging a huge board-level blind spot",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Nineteen! Most executives assume their existing Cyber Insurance and Tech E&O policies automatically cover new AI apps! Then a customer sues over a hallucinated contract summary or prompt-injection leak! Insurers point straight to an 'Unverified Automated Output' exclusion buried on page forty-two!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the flood policy rider mental model cleanly",
+          "trigger_word": "flood",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Checking Your Commercial Flood Rider BEFORE Building A Warehouse Beside A River! <short pause> One thirty-minute broker review before launch prevents a catastrophic uninsured surprise!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Cyber vs. Tech E&O: Which Policy Actually Covers Which AI Failure?",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Cyber vs E&O",
+        "bad_tag": "CYBER",
+        "bad_text": "Breaches & Leaks",
+        "bad_meta": "Injection Theft",
+        "good_tag": "TECH E&O",
+        "good_text": "Bad Output / Math",
+        "good_meta": "Client Claims",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the clean two-policy split in plain business English",
+          "trigger_word": "split",
+          "pause_after_ms": 1100,
+          "text": "Understand the simple split between two corporate policies! <short pause> Cyber Insurance generally covers security incidents: an attacker exploits prompt injection or broken RLS to exfiltrate customer data, triggering forensics and breach notification costs! Tech Errors and Omissions. Tech E&O. covers product performance claims: your AI app makes a math mistake, misroutes an order, or outputs faulty advice costing a client money!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "listing the exact 4 questions to send your insurance broker tomorrow",
+          "trigger_word": "broker",
+          "pause_after_ms": 400,
+          "text": "Email your broker four sharp written questions before shipping customer-facing agents! One: do our policies contain ANY blanket AI exclusion? Two: are prompt-injection leaks covered under Cyber? Three: are AI output errors covered under Tech E&O? Four: are third-party copyright claims covered alongside our LLM vendor's IP indemnity?"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "How Your S01-S14 Architecture Directly Lowers Insurance Premiums",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Underwriter Pack",
+        "rungs": [
+          "Signed ZDR Clauses",
+          "30s Kill Switch",
+          "CI Red-Team Evals",
+          "MFA + Tested Backups"
+        ],
+        "highlight_index": 1,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing how architectural rigor translates directly into better underwriting",
+          "trigger_word": "underwriters",
+          "pause_after_ms": 400,
+          "text": "Here is awesome news for CFOs: modern cyber underwriters now ask explicit AI security questionnaires at renewal! Hand underwriters our concrete evidence pack: signed ZDR addendums, deterministic refund caps, 30-second kill switches, Red-Team suites, and tested backups! Mature risk controls earn cleaner terms and lower premiums!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "reminding builders never to exaggerate controls on insurance forms",
+          "trigger_word": "accurate",
+          "pause_after_ms": 750,
+          "text": "Golden warning: NEVER overstate a control on an insurance renewal form! If you check 'Yes' to MFA or AI kill switches when they are only half-built, an insurer can legally void coverage right when you need it most! Keep every claim 100 percent accurate!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Customer-Facing AI Disclosures & Clean Trust Center Pages",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "AI Trust Disclosure",
+        "slip_title": "TRUST_AI.md",
+        "lines": [
+          "models: VPC ZDR Only",
+          "training: NEVER",
+          "scope: Assistive Only",
+          "opt_out: 1-Click Toggle"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "showing how honest proactive Trust Center disclosures speed up sales",
+          "trigger_word": "trust",
+          "pause_after_ms": 750,
+          "text": "Stop hiding AI behind vague buzzwords in customer terms! Publish a clear AI Trust Center page answering four key buyer questions! List ZDR model providers, pledge zero customer training, disclaim autonomous legal or medical advice, and offer a workspace opt-out toggle!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "pointing out the public SEC/FTC 'No AI Washing' rule cleanly",
+          "trigger_word": "fines",
+          "pause_after_ms": 400,
+          "text": "One final legal rule for Marketing and Investor Relations: avoid 'AI Washing'! Regulators levy hefty fines on companies for claiming 'fully autonomous proprietary AI' when a feature is actually a manual queue or basic rule script! Honest marketing protects your brand and board! Keep Marketing copy aligned with real engineering capabilities every single quarter!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Aligning Customer MSA Liability Caps With Downstream Vendor Caps",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Align Liability Caps",
+        "left_tag": "CLIENT MSA",
+        "left_text": "Demands Unlimited AI Cap",
+        "wall_text": "MISMATCH",
+        "right_tag": "YOUR LLM VENDOR",
+        "right_text": "Caps At 12-Mo Fees",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "highlighting a classic enterprise deal legal trap plainly",
+          "trigger_word": "mismatch",
+          "pause_after_ms": 400,
+          "text": "Watch for a sneaky contract mismatch in big deals! Your upstream LLM vendor caps their liability to you at twelve months of API fees! If a Fortune 500 buyer pushes an unlimited AI liability clause into your customer MSA, YOUR balance sheet absorbs the entire gap! Keep customer AI caps aligned tightly with your insurance and vendor ceilings!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "wrapping with annual CFO + GC renewal coordination",
+          "trigger_word": "annual",
+          "pause_after_ms": 750,
+          "text": "Put a thirty-minute annual AI Coverage Review on the CFO, CISO, and General Counsel calendar sixty days before insurance renewal so coverage always keeps pace with new launches! Keep a copy of your active AI policy endorsements right inside your Trust Center folder so enterprise Procurement clears insurance checks in one business day!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Audit Exclusions, Align Caps, Publish Honest AI Trust Pages",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 19 Rule",
+        "stamp": "VERIFY AI COVERAGE",
+        "sub": "Cyber + Tech E&O · Aligned Caps · Honest Trust Page",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 20 (ISO 42001 & Enterprise Audits)",
+          "trigger_word": "riders",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Nineteen! <short pause> Check Cyber and Tech E&O riders for silent AI exclusions, keep customer liability caps aligned, and publish an honest AI Trust Center page with zero AI washing! Next up in Episode Twenty: preparing cleanly for ISO 42001 and enterprise AI audits without drowning in spreadsheets!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 4-Question Broker Email and AI Trust Center page template inside the Episode Nineteen study guide!"
+        }
+      ]
+    }
+  ]
+}

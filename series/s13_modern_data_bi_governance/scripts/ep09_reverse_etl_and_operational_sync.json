@@ -1,0 +1,221 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "09",
+  "slug": "reverse_etl_and_operational_sync",
+  "format": "core_course",
+  "phase": "Phase 3 · Time Travel, Events & Operational Analytics",
+  "title": "Reverse ETL: Pushing Certified Warehouse Insights Back Into CRM & Ops",
+  "youtube_title": "Modern Data Platforms Ep 09: Reverse ETL Explained (Syncing Warehouse Scores Into Salesforce)",
+  "mental_model": "Filtered Water Flowing Back Into Sprinklers With Pressure Regulators And Shutoff Valves",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "Your data team builds a brilliant churn-risk score inside Snowflake, yet account managers never log into Looker so renewals still slip away. Clara and Sam explain Reverse ETL, diff-based syncing, API rate-limit safety, and preventing infinite sync loops.",
+  "tags": [
+    "reverse etl explained plain english",
+    "census hightouch salesforce sync",
+    "operational analytics warehouse to crm",
+    "prevent infinite crm sync loop",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 09",
+    "phase_tag": "OPERATIONAL DATA",
+    "headline": "Reverse ETL Safely",
+    "graphic_kicker": "WAREHOUSE -> CRM · DIFF SYNC",
+    "graphic_big": "CLOSE LOOP",
+    "graphic_sub": "PUT INSIGHTS WHERE TEAMS WORK"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Building dashboards nobody checks, OR writing naive cron scripts that overwrite all 50,000 Salesforce records every hour (blowing daily API quotas, triggering 50,000 CRM automation emails, or creating circular sync loops).",
+    "production_fix": "Use Reverse ETL strictly from tested Gold Marts with diff-only syncing (push ONLY changed rows), write exclusively to dedicated `data_*` read-only CRM fields to prevent circular overwrite loops, cap batch blast radius (halt if >10% of rows change unexpectedly), and dry-run in a CRM sandbox first.",
+    "prompt_to_probe_ai": "Design a safe Reverse ETL sync pushing our Gold `mart_account_health` churn score into Salesforce: (1) source strictly from a tested Gold dbt table, (2) sync diffs only to dedicated custom fields (`data_health_score__c`) that humans never manually edit, (3) add a circuit breaker halting if >10% of accounts shift in one run, and (4) respect Salesforce bulk API limits.",
+    "arb_infosec_question": "If a dbt bug suddenly sets every customer's health score to 'Critical,' what circuit breaker stops Reverse ETL from triggering 20,000 panic emails or overwriting rep-edited CRM fields?",
+    "agent_rule": "Run Reverse ETL strictly from tested Gold tables using diff-only updates into dedicated non-human-edited fields, guarded by a row-change circuit breaker and sandbox dry-runs."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Brilliant Churn Dashboard Nobody Ever Opened",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Dashboards Collect Dust",
+        "stat": "80% Live In CRM",
+        "stat_label": "Meet Teams Where They Work",
+        "sub": "WAREHOUSE -> SALESFORCE / SLACK",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp practical opening diagnosing the last-mile analytics gap",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Nine! Data teams spend months combining product usage, support tickets, and Stripe billing into a razor-accurate Churn Risk score inside the warehouse. Then they put it in a pretty BI chart. and account managers NEVER open it! Reps live inside Salesforce, HubSpot, Zendesk, and Slack eight hours a day!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "defining Reverse ETL cleanly in one plain-English sentence",
+          "trigger_word": "reverse",
+          "pause_after_ms": 400,
+          "text": "Fixing that last mile is what Reverse ETL does! Regular ELT pulls raw data FROM apps INTO your warehouse. Reverse ETL pushes clean, certified Gold signals BACK OUT from your warehouse into Salesforce, Zendesk, Braze, or Slack right where teams make decisions!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 3 Disasters Of Naive Warehouse-To-CRM Scripts",
+      "visual": {
+        "layout": "ladder",
+        "headline": "3 Reverse ETL Traps",
+        "rungs": [
+          "Blow CRM API Quotas",
+          "Trigger 20K Alerts",
+          "Infinite Sync Loops",
+          "Overwrite Rep Notes"
+        ],
+        "highlight_index": 2,
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "laying out the exact three ways homegrown reverse syncs wreck CRM",
+          "trigger_word": "loop",
+          "pause_after_ms": 1100,
+          "text": "Watch out: writing back into production Salesforce carries real blast radius! <short pause> Naive scripts hit three disasters fast. Disaster One: pushing all fifty thousand accounts every hour blows Salesforce's daily API quota! Disaster Two: syncing into a field that reps also edit creates an infinite ping-pong loop between ELT and Reverse ETL! Disaster Three: one buggy SQL join flips every VIP account to 'At Risk' and triggers twenty thousand panic Slack pings!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "introducing the pressure-regulator mental model",
+          "trigger_word": "valves",
+          "pause_after_ms": 400,
+          "text": "Picture our Municipal Water Plant pushing filtered water back out to garden sprinklers! You NEVER open full pressure without pressure regulators, one-way check valves, and an automatic shutoff valve!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Diff-Only Syncing + Dedicated One-Way Custom Fields",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "One-Way Field Wall",
+        "left_tag": "GOLD MART",
+        "left_text": "Changed Rows Only",
+        "wall_text": "1-WAY FIELD",
+        "right_tag": "SALESFORCE",
+        "right_text": "data_health__c (RO)",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining the two cleanest design rules for Reverse ETL",
+          "trigger_word": "diff",
+          "pause_after_ms": 400,
+          "text": "Apply two golden engineering locks! Lock One: diff-only syncing! Tools like Census, Hightouch, or a clean stateful job remember the last hash sent for each account. They push ONLY the two hundred accounts whose score actually changed today, saving ninety-nine percent of API calls! Lock Two: write ONLY into dedicated read-only fields prefixed `data_` like `data_health_score__c`!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming why dedicated fields kill infinite loops forever",
+          "trigger_word": "ownership",
+          "pause_after_ms": 750,
+          "text": "Clear field ownership ends ping-pong loops forever! Reps own `rep_forecast_notes__c`; the warehouse owns `data_health_score__c`! Neither side ever overwrites the other! Add a `data_synced_at` timestamp right beside that custom field so any rep can tell at a glance whether the health score refreshed this morning!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Blast-Radius Circuit Breaker & Sandbox Dry-Run",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Sync Circuit Breaker",
+        "slip_title": "SYNC.yaml",
+        "lines": [
+          "source: gold.acct_health",
+          "dbt_tests: PASSED",
+          "max_shift: 10% (HALT)",
+          "first: sandbox_dry_run"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "putting a hard safety shutoff right before CRM writes",
+          "trigger_word": "breaker",
+          "pause_after_ms": 750,
+          "text": "Wire a mandatory Blast-Radius Circuit Breaker right in front of every outbound sync! First: refuse to run unless upstream dbt tests passed 100 percent green! Second: if more than ten percent of customer records changed since yesterday, PAUSE the sync automatically and ping Data Ops! Real customer health rarely shifts fifty percent overnight. a bug almost always does!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "reminding teams to coordinate with CRM workflow triggers",
+          "trigger_word": "sandbox",
+          "pause_after_ms": 400,
+          "text": "And always test your first sync inside a Salesforce Sandbox while asking RevOps one crucial question: 'Which automated customer emails or Slack alerts fire when this field changes?'"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "High-ROI Corporate Reverse ETL Use Cases That Ship In One Week",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Top 4 Reverse Syncs",
+        "nodes": [
+          "Usage -> CRM",
+          "Churn -> Slack",
+          "Tier -> Support",
+          "Overage -> Rep"
+        ],
+        "highlight_index": 0,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sharing four instant-win use cases corporate teams love",
+          "trigger_word": "overage",
+          "pause_after_ms": 400,
+          "text": "Four high-ROI syncs pay for your entire data stack in month one! Push weekly active product seats into Salesforce so reps spot expansion early! Push enterprise billing tier into Zendesk so VIP tickets jump the queue automatically! Push seat overage alerts cleanly to account owners, and push verified churn flags straight to Customer Success!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming measurable ROI tracking",
+          "trigger_word": "revenue",
+          "pause_after_ms": 750,
+          "text": "Suddenly your warehouse stops looking like an IT cost center and directly drives measurable expansion revenue and renewal retention! Track weekly CRM sync error rates and dead-letter rejections inside Slack so RevOps spots broken Salesforce validation rules immediately! Reliable two-minute syncs build lasting trust between Sales and Data!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Tested Gold -> Diff Sync -> Dedicated Fields -> Circuit Breaker",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 09 Rule",
+        "stamp": "DIFF · 1-WAY · HALT >10%",
+        "sub": "Put Certified Insights Inside CRM Safely",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp wrap and transition to Episode 10 (Killing Dashboard Sprawl)",
+          "trigger_word": "shutoff",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Nine! <short pause> Push tested Gold insights where teams actually work using diff-only syncs, dedicated read-only fields, and a ten-percent shutoff breaker! Next up in Episode Ten: killing Dashboard Sprawl. how to clean up four hundred zombie charts and keep BI crisp!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "clean sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our Reverse ETL Safety Checklist and RevOps pre-flight questions inside the Episode Nine study guide!"
+        }
+      ]
+    }
+  ]
+}

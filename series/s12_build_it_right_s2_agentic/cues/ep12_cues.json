@@ -1,0 +1,179 @@
+{
+  "series_id": "s12",
+  "ep_num": "12",
+  "slug": "local_first_hr_recruiting_screening_team",
+  "title": "Blueprint 28: Local-First Private HR Recruiting & Resume Screening Team",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 298.798,
+  "act_starts": [
+    0.35,
+    63.126,
+    100.78,
+    148.204,
+    186.386,
+    225.912,
+    261.382
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: 800 Resumes Meets EU AI Act High-Risk Law",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Zero-Egress Local / VPC Runtime + Hybrid Search",
+      "start_sec": 63.126
+    },
+    {
+      "act_num": 3,
+      "label": "Deterministic Blind-Redaction Pre-Processor Before Scoring",
+      "start_sec": 100.78
+    },
+    {
+      "act_num": 4,
+      "label": "The Human-Only Decision Gate (Invite, Hold, Decline)",
+      "start_sec": 148.204
+    },
+    {
+      "act_num": 5,
+      "label": "Bias Audit Logs & Automated GDPR Retention Purge",
+      "start_sec": 186.386
+    },
+    {
+      "act_num": 6,
+      "label": "Testing For Bias Drift & Redaction Leaks Offline",
+      "start_sec": 225.912
+    },
+    {
+      "act_num": 7,
+      "label": "Takeaway: Local Runtime + Blind Rubric + Human Gate",
+      "start_sec": 261.382
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 22.262,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "resumes",
+      "start": 23.012,
+      "end": 45.308,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "sealed",
+      "start": 45.708,
+      "end": 62.376,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "ollama",
+      "start": 63.126,
+      "end": 89.406,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "subprocessors",
+      "start": 89.806,
+      "end": 100.03,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "proxies",
+      "start": 100.78,
+      "end": 124.648,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "quotes",
+      "start": 125.748,
+      "end": 147.804,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "credentials",
+      "start": 148.204,
+      "end": 170.332,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "recruiter",
+      "start": 170.732,
+      "end": 185.636,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "purge",
+      "start": 186.386,
+      "end": 212.906,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "notice",
+      "start": 213.656,
+      "end": 225.512,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "paired",
+      "start": 225.912,
+      "end": 246.144,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "outbound",
+      "start": 246.544,
+      "end": 260.632,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "proxies",
+      "start": 261.382,
+      "end": 285.298,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 286.398,
+      "end": 297.798,
+      "pause_after_ms": 400
+    }
+  ]
+}

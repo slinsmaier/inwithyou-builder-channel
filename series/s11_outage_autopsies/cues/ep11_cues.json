@@ -1,0 +1,179 @@
+{
+  "series_id": "s11",
+  "ep_num": "11",
+  "slug": "the_missing_where_clause_tenant_bleed",
+  "title": "The Single Missing WHERE Clause That Showed Rival A's Pipeline to Rival B",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 255.236,
+  "act_starts": [
+    0.35,
+    55.482,
+    97.482,
+    131.056,
+    173.402,
+    202.32,
+    227.062
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box: Route 80 of 80 Leaks a Rival's Entire Pipeline",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: Unlocked Vaults Trusting Sticky Notes",
+      "start_sec": 55.482
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Raw Export Route + Unprefixed S3 & Redis",
+      "start_sec": 97.482
+    },
+    {
+      "act_num": 4,
+      "label": "The 4-Bolt Postgres FORCE RLS Vault Architecture",
+      "start_sec": 131.056
+    },
+    {
+      "act_num": 5,
+      "label": "The Deliberately Broken Query Test in CI",
+      "start_sec": 173.402
+    },
+    {
+      "act_num": 6,
+      "label": "80 Manual Filters vs. Database-Enforced Steel Walls",
+      "start_sec": 202.32
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Enforce FORCE RLS, NOBYPASSRLS & Negative CI Tests",
+      "start_sec": 227.062
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 14.198,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "seventy",
+      "start": 14.948,
+      "end": 37.652,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "monday",
+      "start": 38.052,
+      "end": 54.732,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "picture",
+      "start": 55.482,
+      "end": 81.558,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "superuser",
+      "start": 82.658,
+      "end": 97.082,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "side",
+      "start": 97.482,
+      "end": 115.722,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "browser",
+      "start": 116.122,
+      "end": 130.306,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "bolts",
+      "start": 131.056,
+      "end": 151.924,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "local",
+      "start": 152.674,
+      "end": 173.002,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "bare",
+      "start": 173.402,
+      "end": 192.482,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "proof",
+      "start": 192.882,
+      "end": 201.57,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "divisions",
+      "start": 202.32,
+      "end": 216.216,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "vault",
+      "start": 216.616,
+      "end": 226.312,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "prefix",
+      "start": 227.062,
+      "end": 239.926,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 240.326,
+      "end": 253.886,
+      "pause_after_ms": 750
+    }
+  ]
+}

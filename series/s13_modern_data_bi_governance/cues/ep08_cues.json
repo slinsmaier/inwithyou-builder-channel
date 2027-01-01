@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "08",
+  "slug": "event_tracking_and_product_analytics",
+  "title": "Clean Product Event Tracking & Schemas (Stop Breaking Funnels)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 265.554,
+  "act_starts": [
+    0.35,
+    45.864,
+    102.696,
+    143.974,
+    190.172,
+    233.034
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Funnel Archaeology Tax: 3 Platforms, 3 Event Names, 0 Answers",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "One Universal Grammar: Lowercase `object_action` Past Tense",
+      "start_sec": 45.864
+    },
+    {
+      "act_num": 3,
+      "label": "Client-Side Pixels vs. Server-Side Truth (Beat Ad Blockers By 30%)",
+      "start_sec": 102.696
+    },
+    {
+      "act_num": 4,
+      "label": "The Auto-Capture Privacy Trap: Stopping PII Leaks Into Analytics SaaS",
+      "start_sec": 143.974
+    },
+    {
+      "act_num": 5,
+      "label": "Enforcing Your Tracking Plan In CI Before Broken Events Ship",
+      "start_sec": 190.172
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Object-Action Grammar, Server Truth, Zero PII",
+      "start_sec": 233.034
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 28.07,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "barcode",
+      "start": 28.82,
+      "end": 45.464,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "grammar",
+      "start": 45.864,
+      "end": 78.252,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "fifteen",
+      "start": 79.352,
+      "end": 102.296,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "block",
+      "start": 102.696,
+      "end": 120.384,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "milestone",
+      "start": 120.784,
+      "end": 143.224,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "autocapture",
+      "start": 143.974,
+      "end": 172.294,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "opaque",
+      "start": 173.044,
+      "end": 189.772,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "typed",
+      "start": 190.172,
+      "end": 207.788,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "warehouse",
+      "start": 208.188,
+      "end": 232.284,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "barcode",
+      "start": 233.034,
+      "end": 257.478,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 258.578,
+      "end": 264.554,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "series_id": "s14",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "ep_num": "21",
+  "slug": "hiring_and_career_paths_for_ai_builders",
+  "format": "core_course",
+  "phase": "Phase 5 · Global Sovereignty, Audits & Governance Finale",
+  "title": "Hiring, Interviewing & Building Career Paths For Hybrid AI Builders",
+  "youtube_title": "Enterprise AI Governance Ep 21: Hiring & Career Paths For Non-Engineer Corporate AI Builders",
+  "mental_model": "Hiring Architect-Contractors Who Read Blueprints, Inspect Foundations & Ship Safely",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · GOVERNANCE & OPS LEAD",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "Companies post bizarre job descriptions asking for '10 years of prompt engineering' while overlooking high-agency Finance, Ops, and PM stars who already know the business deeply. Clara and Sam share a practical work-sample interview loop and real career ladder for hybrid AI Builders.",
+  "tags": [
+    "hiring ai product ops builders interview",
+    "career ladder hybrid ai builder enterprise",
+    "work sample interview ai fluency",
+    "upskilling internal talent ai roles",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S14 · EP 21",
+    "phase_tag": "TALENT & CAREERS",
+    "headline": "Hire Real AI Builders",
+    "graphic_kicker": "WORK SAMPLE · SYSTEMS THINKING",
+    "graphic_big": "4 SIGNALS",
+    "graphic_sub": "SPOT BUILDERS · SKIP HYPE"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Hiring buzzword 'Prompt Engineers' who lack domain judgment and security instincts. OR asking non-technical builder candidates irrelevant leetcode puzzles while ignoring real systems thinking.",
+    "production_fix": "Evaluate hybrid Corporate AI Builders on a realistic 45-minute Work Sample (scoping a messy business request into a 1-page spec, catching 3 AI architecture traps, designing an eval/human gate, and pitching CFO ROI) and build a clear internal promotion track rewarding safe shipped business impact.",
+    "prompt_to_probe_ai": "Design a 45-minute Work-Sample Interview Rubric and Internal Career Ladder for Hybrid Corporate AI Builders (PM / Ops / Finance Systems): include one realistic broken AI app scenario testing whether candidates spot missing RLS, prompt injection, unverified math, and vanity ROI, plus clear L1-L4 career progression criteria.",
+    "arb_infosec_question": "Does our hiring and promotion rubric reward shipping fast flashy demos with zero tests. or shipping safe, measurable, ARB-cleared systems that hold up six months later?",
+    "agent_rule": "Hire and promote hybrid AI builders using realistic architecture-and-scoping work samples rather than buzzword resumes, rewarding safe, verified business impact over flashy fragile demos."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Stop Hiring 'Prompt Gurus'. Hire High-Agency Systems Thinkers",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Skip Buzzword Hiring",
+        "stat": "Domain + Systems",
+        "stat_label": "Beats 'Prompt Guru' Resumes 10x",
+        "sub": "TEST WITH REAL WORK SAMPLES",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp honest opening busting bad AI job descriptions",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Twenty-One! Read AI job postings right now and you see two silly extremes! Extreme One asks for 'ten years of prompt engineering'. a skill that literally did not exist four years ago! Extreme Two hires hype influencers who demo flashy chatbots on social media while failing basic SQL, permissions, and P&L math!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the architect-contractor mental model cleanly",
+          "trigger_word": "inspect",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Hiring Sharp Architect-Contractors Who Read Blueprints, Inspect Foundations, And Deliver On Budget! <short pause> Your best future AI Builders are often ALREADY working inside your Finance, RevOps, Product, and Support teams today!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 4 Signals Of A Great Corporate AI Builder",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 Builder Signals",
+        "rungs": [
+          "Messy Pain -> 1p Spec",
+          "Spots Auth / Math Traps",
+          "Tests Edge Cases First",
+          "Speaks CFO & Eng"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "naming the exact 4 durable signals that outlast any model version",
+          "trigger_word": "signals",
+          "pause_after_ms": 1100,
+          "text": "Model names change every six months, so screen strictly for FOUR durable signals! <short pause> Signal One: sharp problem framing. turning a vague VP request into a crisp one-page spec with clear exclusions! Signal Two: healthy skepticism. spotting missing server auth, unverified financial math, and PII leaks instantly! Signal Three: testing discipline. building edge-case checks before demoing! Signal Four: bilingual fluency bridging Finance ROI and Engineering reality!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "explaining why curiosity plus skepticism beats raw syntax memorization",
+          "trigger_word": "skepticism",
+          "pause_after_ms": 400,
+          "text": "AI coding tools already write fast syntax! The scarce human superpower in 2027 is domain judgment paired with crisp architectural skepticism!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 45-Minute 'Fix This Broken AI Pitch' Work-Sample Interview",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "45-Min Work Sample",
+        "slip_title": "CASE.md",
+        "lines": [
+          "Spec: Flawed Refund Bot",
+          "00-15m: Spot 4 Traps",
+          "15-30m: Fix Guardrails",
+          "30-45m: Pitch 60d Pilot"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sharing an interview exercise that predicts job performance brilliantly",
+          "trigger_word": "sample",
+          "pause_after_ms": 400,
+          "text": "Swap trivia questions for one killer forty-five-minute Work Sample! Hand the candidate a one-page spec for a flawed AI Refund Bot carrying four planted bugs! Include browser-only auth, raw SQL over unmasked tables, zero refund cap, and fantasy hours-saved ROI! Spend fifteen minutes seeing which traps they catch, fifteen minutes redesigning clean guardrails, and fifteen minutes pitching a sixty-day pilot!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming how fast strong builders separate themselves in that exercise",
+          "trigger_word": "planted",
+          "pause_after_ms": 750,
+          "text": "Real builders light up immediately, asking sharp questions about ownership, idempotency, and offline tests. while buzzword talkers miss all four planted traps! Give every interviewer a one-page scoring rubric before the room starts so evaluations stay fair, repeatable, and grounded strictly in demonstrated engineering judgment!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Build A Real Career Ladder (Or Your Best Internal Builders Leave)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Hybrid Builder Ladder",
+        "nodes": [
+          "L1: Guild Cleared",
+          "L2: Spoke Builder",
+          "L3: Dept AI Lead",
+          "L4: Head AI Ops"
+        ],
+        "highlight_index": 2,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warning HR leaders not to under-reward high-impact internal builders",
+          "trigger_word": "retention",
+          "pause_after_ms": 750,
+          "text": "Watch a painful retention leak happening right now! A sharp Ops analyst saves 300,000 dollars building governed internal workflows! Yet HR lacks a job family or promotion path for hybrid builders, so a competitor poaches them with a forty-percent raise! Define a real four-step progression from Cleared Guild User up to Department AI Systems Lead and Head of AI Enablement!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "making promotion criteria reward durability over flashy demos",
+          "trigger_word": "durability",
+          "pause_after_ms": 400,
+          "text": "Tie promotions strictly to durable production impact: did your workflow pass ARB cleanly, stay reliable six months later, and move a Finance-verified P&L line? Reward durability, NEVER flashy one-day hackathon hype!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "How Non-Engineers Can Position Their Own Corporate Builder Portfolio",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Your Builder Portfolio",
+        "bad_tag": "WEAK",
+        "bad_text": "'Uses ChatGPT'",
+        "bad_meta": "Zero Proof",
+        "good_tag": "TOP 1%",
+        "good_text": "3 Cleared Apps",
+        "good_meta": "Specs + Hard ROI",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "giving listeners direct personal career leverage for their own resumes",
+          "trigger_word": "portfolio",
+          "pause_after_ms": 400,
+          "text": "And for YOU listening as a corporate builder: delete 'proficient in AI tools' from your resume! Build a crisp three-case portfolio! For each build, show the real bottleneck, the architecture and security guardrails enforced, the offline tests passed, and the verified dollar or cycle-time lift! That portfolio opens executive doors everywhere!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming this exact skill set defines modern corporate leadership",
+          "trigger_word": "bridge",
+          "pause_after_ms": 750,
+          "text": "Leaders who cleanly bridge business P&L, InfoSec discipline, modern data, and AI execution are the single highest-demand talent across every industry! Give top internal builders small quarterly innovation stipends and executive mentorship so your strongest hybrid talent grows inside your company for years!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Test With Broken-Spec Work Samples & Reward Durable Impact",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 21 Rule",
+        "stamp": "HIRE SYSTEMS THINKERS",
+        "sub": "45m Broken-Spec Test · Clear L1-L4 Ladder · Prove ROI",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to our Series 14 Finale!",
+          "trigger_word": "finale",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Twenty-One! <short pause> Hire and promote high-agency domain thinkers using realistic broken-spec work samples, and reward safe durable production systems over flashy demos! Next up: our Series Fourteen Finale locking the entire Enterprise AI Governance Charter onto ONE executive page!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 45-Minute Broken-Spec Interview Kit and L1-L4 Builder Career Ladder inside the Episode Twenty-One study guide!"
+        }
+      ]
+    }
+  ]
+}

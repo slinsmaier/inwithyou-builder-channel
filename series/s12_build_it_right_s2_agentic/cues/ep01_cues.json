@@ -1,0 +1,209 @@
+{
+  "series_id": "s12",
+  "ep_num": "01",
+  "slug": "live_voice_and_camera_claims_desk",
+  "title": "Blueprint 17: Live Voice & Camera Insurance / Warranty Intake Desk",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 434.722,
+  "act_starts": [
+    0.35,
+    80.502,
+    158.158,
+    215.156,
+    273.762,
+    318.784,
+    368.942,
+    400.764
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Replacing 45-Minute Hold Queues & Blurry Photos",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Core Architecture Split: Real-Time WebRTC vs. Async Background Team",
+      "start_sec": 80.502
+    },
+    {
+      "act_num": 3,
+      "label": "Security Gate 1: Never Ship LLM API Keys to the Browser",
+      "start_sec": 158.158
+    },
+    {
+      "act_num": 4,
+      "label": "Voice Tool Physics: 5 Coarse Tools + 6-Second Per-Turn Deduplication",
+      "start_sec": 215.156
+    },
+    {
+      "act_num": 5,
+      "label": "Data Vault: Postgres Field Notebook + Encrypted Object Storage Photos",
+      "start_sec": 273.762
+    },
+    {
+      "act_num": 6,
+      "label": "The Async ADK Back Office & Human Adjuster Authority Gate",
+      "start_sec": 318.784
+    },
+    {
+      "act_num": 7,
+      "label": "Blocking Demo Voice Bot vs. Two-Speed Enterprise Claims Desk",
+      "start_sec": 368.942
+    },
+    {
+      "act_num": 8,
+      "label": "Blueprint 17 Approved: Live Triage Front Desk, Async Compliance Vault",
+      "start_sec": 400.764
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.99,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "warranty",
+      "start": 24.74,
+      "end": 53.276,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "triage",
+      "start": 53.676,
+      "end": 79.752,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "silence",
+      "start": 80.502,
+      "end": 98.118,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "decouple",
+      "start": 98.518,
+      "end": 137.842,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "notebook",
+      "start": 138.942,
+      "end": 157.758,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "ephemeral",
+      "start": 158.158,
+      "end": 199.75,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "voice",
+      "start": 200.5,
+      "end": 214.756,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "duplicate",
+      "start": 215.156,
+      "end": 232.532,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "coarse",
+      "start": 232.932,
+      "end": 273.012,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "look",
+      "start": 273.762,
+      "end": 299.25,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "consent",
+      "start": 299.65,
+      "end": 318.034,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "adjuster",
+      "start": 318.784,
+      "end": 351.352,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "licensed",
+      "start": 352.102,
+      "end": 368.542,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "offline",
+      "start": 368.942,
+      "end": 387.518,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "customers",
+      "start": 387.918,
+      "end": 400.014,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "mint",
+      "start": 400.764,
+      "end": 414.06,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 414.46,
+      "end": 433.372,
+      "pause_after_ms": 750
+    }
+  ]
+}

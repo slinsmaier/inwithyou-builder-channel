@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "15",
+  "slug": "ai_ready_data_and_vector_sync_pipelines",
+  "title": "AI-Ready Data Platforms: Syncing Vector Indexes, Chunks & ACLs",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 252.546,
+  "act_starts": [
+    0.35,
+    47.76,
+    92.088,
+    133.054,
+    178.676,
+    219.33
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The One-Off Pilot Script That Turned Into A Stale Zombie RAG Index",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Document Manifest Table: Content Hashing Beats Blind Re-Embedding",
+      "start_sec": 47.76
+    },
+    {
+      "act_num": 3,
+      "label": "Atomic Delete Propagation & Zero-Orphan Chunk Replacement",
+      "start_sec": 92.088
+    },
+    {
+      "act_num": 4,
+      "label": "Fast-Lane Permission (ACL) Sync Separate From Heavy Re-Embedding",
+      "start_sec": 133.054
+    },
+    {
+      "act_num": 5,
+      "label": "Monitoring AI Data Freshness Like A Tier-1 Financial Table",
+      "start_sec": 178.676
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Manifest + Hash Diff + Atomic Deletes + Fast ACLs",
+      "start_sec": 219.33
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 30.59,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "catalog",
+      "start": 31.34,
+      "end": 47.36,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "manifest",
+      "start": 47.76,
+      "end": 80.34,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "pennies",
+      "start": 81.44,
+      "end": 91.688,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "orphan",
+      "start": 92.088,
+      "end": 116.208,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "vanish",
+      "start": 116.608,
+      "end": 132.304,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "metadata",
+      "start": 133.054,
+      "end": 157.246,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "pgvector",
+      "start": 157.996,
+      "end": 178.276,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "corrupted",
+      "start": 178.676,
+      "end": 194.468,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "reservoir",
+      "start": 194.868,
+      "end": 218.58,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "manifest",
+      "start": 219.33,
+      "end": 243.102,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 244.202,
+      "end": 251.546,
+      "pause_after_ms": 400
+    }
+  ]
+}

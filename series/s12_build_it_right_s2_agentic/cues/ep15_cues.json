@@ -1,0 +1,179 @@
+{
+  "series_id": "s12",
+  "ep_num": "15",
+  "slug": "knowledge_graph_enterprise_search_explorer",
+  "title": "Blueprint 31: Multi-Hop Knowledge Graph Enterprise Search & Explorer",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 300.862,
+  "act_starts": [
+    0.35,
+    64.062,
+    97.876,
+    143.14,
+    187.106,
+    225.384,
+    261.286
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Answering 3-Hop Executive Questions Vector Search Fails",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Climb The RAG Ladder Only When Multi-Hop Truly Demands Graphs",
+      "start_sec": 64.062
+    },
+    {
+      "act_num": 3,
+      "label": "Mandatory Passage Provenance On Every Single Graph Edge",
+      "start_sec": 97.876
+    },
+    {
+      "act_num": 4,
+      "label": "The Hidden Graph Security Trap: 2-Hop Permission Leakage",
+      "start_sec": 143.14
+    },
+    {
+      "act_num": 5,
+      "label": "Corrective RAG Grading + Interactive Knowledge Explorer Canvas",
+      "start_sec": 187.106
+    },
+    {
+      "act_num": 6,
+      "label": "Offline Graph Tests: ACL Zero-Leak & Stale-Edge Retirement",
+      "start_sec": 225.384
+    },
+    {
+      "act_num": 7,
+      "label": "Takeaway: Provenance + Per-Hop ACLs + Corrective Grading",
+      "start_sec": 261.286
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 22.502,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "european",
+      "start": 23.252,
+      "end": 47.66,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "strings",
+      "start": 48.06,
+      "end": 63.312,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "ladder",
+      "start": 64.062,
+      "end": 84.27,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "postgres",
+      "start": 84.67,
+      "end": 97.126,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "excerpt",
+      "start": 97.876,
+      "end": 130.504,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "chips",
+      "start": 131.604,
+      "end": 142.74,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "leakage",
+      "start": 143.14,
+      "end": 164.908,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "traversal",
+      "start": 165.308,
+      "end": 186.356,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "grader",
+      "start": 187.106,
+      "end": 210.77,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "prune",
+      "start": 211.52,
+      "end": 224.984,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "intern",
+      "start": 225.384,
+      "end": 249.12,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "zombie",
+      "start": 249.52,
+      "end": 260.536,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "finale",
+      "start": 261.286,
+      "end": 287.866,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 288.966,
+      "end": 299.862,
+      "pause_after_ms": 400
+    }
+  ]
+}

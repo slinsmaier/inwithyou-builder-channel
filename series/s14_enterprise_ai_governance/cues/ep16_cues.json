@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "16",
+  "slug": "measuring_real_ai_productivity_without_vanity",
+  "title": "Measuring Real Org-Wide AI Productivity Without Vanity Metrics",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 249.042,
+  "act_starts": [
+    0.35,
+    42.024,
+    79.102,
+    133.174,
+    175.316,
+    218.082
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "40,000 Prompts Sent, 2x Lines Of Code. And Zero Faster Delivery",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Why 'Lines Of Code' And 'Prompt Counts' Actively Backfire",
+      "start_sec": 42.024
+    },
+    {
+      "act_num": 3,
+      "label": "The 4-Quadrant AI Outcomes Scorecard Every Leader Should Track",
+      "start_sec": 79.102
+    },
+    {
+      "act_num": 4,
+      "label": "Department-Specific Real Metrics (Sales, Finance, Support & Eng)",
+      "start_sec": 133.174
+    },
+    {
+      "act_num": 5,
+      "label": "Using Seat Telemetry Smartly: Reclaim Unused Licenses At Day 60",
+      "start_sec": 175.316
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Measure End-To-End Cycle Time, Quality & Repeat Retention",
+      "start_sec": 218.082
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 25.094,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "recovery",
+      "start": 25.844,
+      "end": 41.624,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "reviewers",
+      "start": 42.024,
+      "end": 61.752,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "retention",
+      "start": 62.152,
+      "end": 78.352,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "quadrant",
+      "start": 79.102,
+      "end": 107.122,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "retention",
+      "start": 108.222,
+      "end": 132.774,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "ruler",
+      "start": 133.174,
+      "end": 154.486,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "pair",
+      "start": 154.886,
+      "end": 174.566,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "micromanage",
+      "start": 175.316,
+      "end": 196.58,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "shelfware",
+      "start": 197.33,
+      "end": 217.682,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "flow",
+      "start": 218.082,
+      "end": 240.894,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 241.994,
+      "end": 248.042,
+      "pause_after_ms": 400
+    }
+  ]
+}

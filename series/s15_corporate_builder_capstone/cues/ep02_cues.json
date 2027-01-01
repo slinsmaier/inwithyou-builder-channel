@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "02",
+  "slug": "sizing_tradeoffs_and_monolith_charter",
+  "title": "Capstone Ch 02: Sizing Trade-Offs & Our Monolith-First Architecture Charter",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 274.638,
+  "act_starts": [
+    0.35,
+    54.06,
+    115.98,
+    150.946,
+    197.576,
+    239.166
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Contractor's 7-Microservice Proposal For 450 Employees",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Our Locked Meridian Stack: 4 Boring Pieces That Scale To 100x",
+      "start_sec": 54.06
+    },
+    {
+      "act_num": 3,
+      "label": "What 'Modular Monolith' Actually Means (Clean Folders, Zero Network Hop Tax)",
+      "start_sec": 115.98
+    },
+    {
+      "act_num": 4,
+      "label": "The 4-Axis Trade-Off Matrix We Hand To The ARB & CFO",
+      "start_sec": 150.946
+    },
+    {
+      "act_num": 5,
+      "label": "Documenting Explicit Numeric Revisit Triggers (Answering 'Will It Scale?')",
+      "start_sec": 197.576
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 02 Locked: Boring Monolith, Single Postgres, Clear Revisit Math",
+      "start_sec": 239.166
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 29.918,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "concurrent",
+      "start": 30.668,
+      "end": 53.66,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "monolith",
+      "start": 54.06,
+      "end": 96.696,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "atomic",
+      "start": 97.796,
+      "end": 115.58,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "modular",
+      "start": 115.98,
+      "end": 135.972,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "deploy",
+      "start": 136.372,
+      "end": 150.196,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "axes",
+      "start": 150.946,
+      "end": 180.586,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "security",
+      "start": 181.336,
+      "end": 197.176,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "triggers",
+      "start": 197.576,
+      "end": 224.96,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "regional",
+      "start": 225.36,
+      "end": 238.416,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "rig",
+      "start": 239.166,
+      "end": 264.33,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 265.43,
+      "end": 273.638,
+      "pause_after_ms": 400
+    }
+  ]
+}

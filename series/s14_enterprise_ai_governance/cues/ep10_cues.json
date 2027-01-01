@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "10",
+  "slug": "multi_vendor_routing_and_model_portability",
+  "title": "Multi-Vendor Model Routing & Avoiding Foundation-Model Lock-In",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 262.314,
+  "act_starts": [
+    0.35,
+    42.336,
+    99.096,
+    135.694,
+    178.964,
+    229.866
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 4-Hour Model Outage & The 60-Day Deprecation Email",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Habit 1: Route Every App Through One Thin Corporate AI Gateway",
+      "start_sec": 42.336
+    },
+    {
+      "act_num": 3,
+      "label": "Habit 2: Own Your State, Memory & RAG In YOUR Database",
+      "start_sec": 99.096
+    },
+    {
+      "act_num": 4,
+      "label": "Habit 3: Quarterly Backup-Model Drills Using Your Golden Eval Suite",
+      "start_sec": 135.694
+    },
+    {
+      "act_num": 5,
+      "label": "Don't Over-Abstract Too Early: Keep The Gateway Boring And Thin",
+      "start_sec": 178.964
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: 1 Thin Gateway + Owned State + Tested Fallbacks",
+      "start_sec": 229.866
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 28.79,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "transfer",
+      "start": 29.54,
+      "end": 41.936,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "logical",
+      "start": 42.336,
+      "end": 76.38,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "upgrade",
+      "start": 77.48,
+      "end": 98.696,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "stateless",
+      "start": 99.096,
+      "end": 123.936,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "backend",
+      "start": 124.336,
+      "end": 134.944,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "untested",
+      "start": 135.694,
+      "end": 159.766,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "discount",
+      "start": 160.516,
+      "end": 178.564,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "thin",
+      "start": 178.964,
+      "end": 198.788,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "pin",
+      "start": 199.188,
+      "end": 229.116,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "flicker",
+      "start": 229.866,
+      "end": 253.758,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 254.858,
+      "end": 261.314,
+      "pause_after_ms": 400
+    }
+  ]
+}

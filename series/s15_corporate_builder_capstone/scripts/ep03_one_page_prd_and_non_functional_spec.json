@@ -1,0 +1,222 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "03",
+  "slug": "one_page_prd_and_non_functional_spec",
+  "format": "capstone",
+  "phase": "Phase 1 · Discovery, Sizing & Architecture Blueprint",
+  "title": "Capstone Ch 03: The 1-Page PRD & Non-Functional Requirements Spec",
+  "youtube_title": "Corporate Builder Capstone Ch 03: Writing A 1-Page PRD & Non-Functional Spec AI Agents Actually Obey",
+  "mental_model": "Signed Building Permit Listing Exact Load Limits, Fire Exits & Inspection Tests",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 420,
+  "corporate_hook": "Vague feature wishlists cause AI coding agents and engineers alike to guess silently on error handling, file-size limits, backups, and timeouts. Clara and Sam draft Meridian Global's exact 1-Page PRD + Non-Functional Requirements (NFR) table locking latency, RPO/RTO, retention, and testable acceptance criteria.",
+  "tags": [
+    "one page prd template ai coding",
+    "non functional requirements nfr plain english",
+    "acceptance criteria software architecture",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 03",
+    "phase_tag": "SPEC ENGINEERING",
+    "headline": "1-Page PRD + NFRs",
+    "graphic_kicker": "LOCK LATENCY · RPO · ACCEPTANCE",
+    "graphic_big": "1 PAGE",
+    "graphic_sub": "KILL SILENT AI GUESSING"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Writing only happy-path user stories ('User uploads PDF and sees renewal date') with zero Non-Functional Requirements (file size caps, response budgets, backup RPO/RTO, audit retention, failure UX) so the AI guesses weak defaults everywhere.",
+    "production_fix": "Pair every 1-page PRD with an explicit 6-row Non-Functional Requirements (NFR) table (Latency budgets, File/Input limits, Availability/RPO/RTO, Audit Retention, Regional Residency, and Accessibility) plus Given-When-Then acceptance criteria covering failure states.",
+    "prompt_to_probe_ai": "Before scaffolding Meridian Global's Spend Hub, complete our 1-Page PRD + NFR Spec: write 5 crisp Given-When-Then user journeys (including broken PDF upload, duplicate invoice retry, and unauthorized regional access), plus a 6-row NFR table locking p95 latency, 50MB PDF limit, RPO <= 5m / RTO <= 30m, 7-year financial audit retention, and explicit timeout banners.",
+    "arb_infosec_question": "What happens when a user uploads a corrupted 80MB scanned contract or double-clicks 'Flag Invoice Dispute' on shaky airport Wi-Fi: is that exact failure behavior written in our spec before coding?",
+    "agent_rule": "Never hand an AI coding agent a happy-path wishlist alone; include explicit Non-Functional Requirements (latency, limits, RPO/RTO, 7-year retention) and failure-path Given-When-Then tests on page one."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Happy-Path Wishlists Make Coding Agents Invent Dangerous Defaults",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Ambiguity = Bugs",
+        "stat": "Unwritten = Guessed",
+        "stat_label": "AI Fills Every Gap With Shortcuts",
+        "sub": "LOCK FAILURE PATHS ON PAGE 1",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp opening explaining why spec craft decides AI build quality",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Three! Here is the golden rule of building software with AI coding agents. Anything left unwritten in your spec gets silently guessed by the model, and models usually pick lazy demo shortcuts! Write 'User uploads contract PDF,' and your agent accepts two-gigabyte files straight into container RAM with zero timeout handling!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the signed building permit mental model cleanly",
+          "trigger_word": "permit",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Signed Building Permit Specifying Exact Floor Load Limits, Fire Exits, And Passing Inspection Tests! <short pause> Today we lock Meridian Global's One-Page PRD plus our Non-Functional Requirements table!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 4 Core V1 User Journeys (Crisp Given-When-Then Format)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "4 V1 Journeys",
+        "rungs": [
+          "1. PDF Upload -> Draft",
+          "2. 90/60/30d Alerts",
+          "3. Invoice Variance Flag",
+          "4. Quoted Clause Search"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "writing all 4 Meridian V1 journeys crisply without bloated prose",
+          "trigger_word": "journeys",
+          "pause_after_ms": 400,
+          "text": "We keep Meridian's V1 features to FOUR razor-sharp journeys! Journey One: Procurement uploads a signed vendor PDF and gets an instant `202 Accepted` receipt. Our worker extracts renewal dates and rate cards into a draft awaiting one-click human confirmation! Journey Two: automated ninety, sixty, and thirty-day renewal alerts fire cleanly to the named contract owner!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "adding Journeys 3 and 4 plus mandatory failure-state journeys",
+          "trigger_word": "failure",
+          "pause_after_ms": 1100,
+          "text": "Journey Three: nightly NetSuite invoice lines run through deterministic Python math comparing billed prices against confirmed rate cards. Any variance above one percent routes straight to Finance AP with the exact PDF page highlighted! Journey Four: Legal searches clauses with mandatory verbatim quotes and clean refusal when absent! <short pause> We also specify failure journeys: broken PDFs enter manual review, double clicks deduplicate via `Idempotency-Key`, and cross-entity URLs return HTTP 403!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The 6-Row Non-Functional Requirements (NFR) Table That Wins ARB Reviews",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Meridian NFRs",
+        "slip_title": "NFRS.yaml",
+        "lines": [
+          "p95: <300ms | job: <45s",
+          "upload: 50MB PDF",
+          "rpo: <=5m | rto: <=30m",
+          "audit: 7y soft_del"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "translating Non-Functional Requirements into six plain numbers",
+          "trigger_word": "numbers",
+          "pause_after_ms": 750,
+          "text": "Engineers call operational rules Non-Functional Requirements, or NFRs! Put six hard numbers right on page one of Meridian's spec! One: interactive dashboard loads under three hundred milliseconds p95, while PDF extraction runs asynchronously under forty-five seconds! Two: max upload fifty megabytes, PDF-only, virus-scanned! Three: Point-In-Time backup recovery RPO under five minutes and RTO under thirty minutes!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "completing NFRs 4 through 6 (retention, residency, and uptime)",
+          "trigger_word": "seven",
+          "pause_after_ms": 400,
+          "text": "Four: seven-year immutable retention on all contracts, approvals, and invoice flags, zero hard deletes! Five: strict EU residency for German entities and US residency for North America! Six: business-hours ninety-nine-point-five percent availability with clear maintenance windows!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Explicit UI States For Every Critical Button (No Optimistic Green Lies)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "4 UI States",
+        "nodes": [
+          "1. Idle Button",
+          "2. Locked In Flight",
+          "3. 2xx Receipt ID",
+          "4. 4xx / Retry Banner"
+        ],
+        "highlight_index": 2,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "applying Series 01 Mod 04 click-trace rigor directly into the PRD",
+          "trigger_word": "states",
+          "pause_after_ms": 400,
+          "text": "Write the exact four screen states directly into our PRD for every money or approval button like 'Confirm Rate Card' or 'Flag Overcharge'! State One: clear idle button! State Two: disabled spinner in flight blocking double taps! State Three: verified green receipt badge showing the real database ID ONLY after HTTP `2xx` returns! State Four: calm amber retry banner on timeout or exact plain-English reason on `4xx`!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting how explicitly writing UI states stops empty catch blocks",
+          "trigger_word": "swallowing",
+          "pause_after_ms": 750,
+          "text": "Specifying all four screen states up front prevents AI coding agents from faking optimistic green checkmarks or silently swallowing errors in empty `catch` blocks!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Converting Every Spec Line Into Automated Acceptance Tests",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Testable Acceptance",
+        "bad_tag": "FUZZY",
+        "bad_text": "Fast & Safe",
+        "bad_meta": "Untestable",
+        "good_tag": "TESTABLE",
+        "good_text": "EU User -> 403 US",
+        "good_meta": "Automated CI Test",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "showing the direct 1-to-1 bridge from PRD acceptance criteria to pytest",
+          "trigger_word": "automated",
+          "pause_after_ms": 750,
+          "text": "Every single line in our PRD converts directly into an automated test! 'Given a Frankfurt Finance user, When they request US Contract 4092, Then the API returns HTTP 403 with zero body leakage!' 'Given a 105-dollar invoice against a 100-dollar contracted rate, When nightly reconciliation runs, Then deterministic Python flags a five-dollar variance with zero LLM involvement!'"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting how one signed page aligns Procurement, Finance, Legal & Eng",
+          "trigger_word": "sign",
+          "pause_after_ms": 400,
+          "text": "Procurement, Finance AP, Legal, and Security all read that exact single page in five minutes, sign off cleanly, and zero surprise scope debates derail our build!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 03 Locked: 1-Page PRD, 6 Hard NFRs & Testable Failure States",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 03 Complete",
+        "stamp": "SPEC SIGNED & TESTABLE",
+        "sub": "4 V1 Journeys · 6 Hard NFRs · Failure States Locked",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Chapter 04 (Data Classification & Threat Model)",
+          "trigger_word": "building",
+          "pause_after_ms": 1100,
+          "text": "Chapter Three is locked! <short pause> Our signed building permit covers every core journey, failure state, UI lock, and hard NFR so zero agents guess lazily! Next up in Chapter Four: Meridian Global's Data Classification Map and Threat Model: identifying our top five attack paths BEFORE we draw schemas!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Download Meridian Global's complete 1-Page PRD and NFR Spec inside the Chapter Three study guide! See you in Chapter Four!"
+        }
+      ]
+    }
+  ]
+}

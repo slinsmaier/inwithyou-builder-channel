@@ -1,0 +1,220 @@
+{
+  "series_id": "s14",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "ep_num": "17",
+  "slug": "global_data_residency_and_cross_border_ai",
+  "format": "core_course",
+  "phase": "Phase 5 · Global Sovereignty, Audits & Governance Finale",
+  "title": "Global Data Residency, Cross-Border AI Transfers & Sovereign Cloud",
+  "youtube_title": "Enterprise AI Governance Ep 17: EU/US Data Residency, Cross-Border LLM Inference & Sovereign AI",
+  "mental_model": "Regional Customs Vaults Processing Local Passports Strictly Inside Their Own Country Borders",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · GOVERNANCE & OPS LEAD",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "Your database sits neatly inside Frankfurt for GDPR compliance, yet one unpinned LLM API call silently routes German customer prompts to US-East GPU servers. violating your biggest European bank contract. Clara and Sam decode regional inference endpoints, SCCs, and data residency walls.",
+  "tags": [
+    "ai data residency gdpr frankfurt eu inference",
+    "cross border data transfer scc llm",
+    "sovereign cloud ai architecture enterprise",
+    "regional model endpoints vertex bedrock azure",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S14 · EP 17",
+    "phase_tag": "GLOBAL SOVEREIGNTY",
+    "headline": "Pin AI Data Regions",
+    "graphic_kicker": "EU DB + US LLM = BREACH!",
+    "graphic_big": "EU -> EU",
+    "graphic_sub": "PIN STORAGE, VECTORS & MODEL"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Hosting Postgres in `eu-central-1` to pass EU data residency checks while calling a global US-hosted LLM endpoint, US-hosted SaaS vector store, or US-based error tracker that silently ships European personal data across borders.",
+    "production_fix": "Pin ALL four data hops strictly inside the customer's contracted region (Postgres + Object Storage + Vector Index + Regional Cloud LLM Inference Endpoint + Regional Telemetry), disable cross-region fallback flags on regulated tenants, and back legitimate global support transfers with signed Standard Contractual Clauses (SCCs) + TIAs.",
+    "prompt_to_probe_ai": "Audit our multi-region AI architecture for hidden cross-border data leaks: trace every hop for an EU tenant across primary Postgres, S3/GCS bucket, vector search, LLM inference endpoint, prompt cache, and error logs, verify every endpoint is pinned strictly to EU regions with cross-region failover disabled for EU tenants, and output a compliance map for our DPO.",
+    "arb_infosec_question": "When a German enterprise customer submits a prompt, can you prove storage, embeddings, LLM inference processing, AND observability logs all stay strictly inside the European Union?",
+    "agent_rule": "For data-residency tenants, pin storage, embeddings, regional LLM inference endpoints, and logs strictly inside the required geography, and disable global cross-region fallback routing."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Frankfurt Database That Quietly Leaked Prompts To Virginia",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Hidden Border Crossing",
+        "stat": "EU DB -> US GPU!",
+        "stat_label": "1 Global API Breaks Residency",
+        "sub": "PIN ALL 4 DATA HOPS",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharp eye-opening opening exposing a super common global SaaS bug",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Seventeen! Watch how companies accidentally breach a million-dollar European contract! Engineering proudly hosts Postgres and S3 inside Frankfurt for strict EU data residency! Then an AI feature calls a global default LLM API endpoint. which silently ships German customer medical and payroll prompts straight across the Atlantic to Virginia GPUs!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the regional customs vault mental model cleanly",
+          "trigger_word": "borders",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Regional Customs Vaults Processing Local Passports Strictly Inside Their Own Country Borders! <short pause> Under privacy law, 'in-transit inference processing' STILL counts as a cross-border data transfer even if zero bytes save to disk!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Pin All 4 Hops (Storage, Vectors, Inference & Logs)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "4-Hop EU Residency",
+        "nodes": [
+          "1. EU Postgres & Storage",
+          "2. EU Vector Embeddings",
+          "3. EU-Pinned LLM Endpoint",
+          "4. EU Logs & Traces Only"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "mapping all 4 hops cleanly so builders never miss hidden telemetry leaks",
+          "trigger_word": "hops",
+          "pause_after_ms": 1100,
+          "text": "True regional data residency requires pinning ALL FOUR hops inside your customer's contracted region! <short pause> Hop One: primary Postgres and Object Storage in `europe-west`! Hop Two: vector indexes and Redis caches in the exact same EU zone! Hop Three: regional LLM inference endpoints on Vertex AI EU, Bedrock Frankfurt, or Azure EU! Hop Four. the one everyone forgets: error trackers, Datadog logs, and prompt telemetry pinned strictly to EU data centers!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "calling out the sneaky 'global cross-region failover' default trap",
+          "trigger_word": "fallback",
+          "pause_after_ms": 400,
+          "text": "Catch one sneaky cloud switch too! Many cloud AI consoles turn ON 'Global Cross-Region Routing' by default to smooth traffic spikes! If Frankfurt GPUs get busy at noon, that toggle silently spills EU prompts to Iowa! Turn cross-region fallback strictly OFF on regulated EU tenants!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Data Residency vs. Legal Transfers (SCCs, Adequacy & Sovereign Clouds)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Legal Transfer Options",
+        "bad_tag": "UNMAPPED",
+        "bad_text": "Global Default Endpoint",
+        "bad_meta": "Violates Enterprise DPA",
+        "good_tag": "CLEARED",
+        "good_text": "EU Pin OR Signed SCCs",
+        "good_meta": "DPO Approves Cleanly",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "clarifying the practical legal reality without scaring small companies",
+          "trigger_word": "framework",
+          "pause_after_ms": 400,
+          "text": "Wait: does EVERY single European startup legally ban US cloud servers? No! Commercial GDPR allows transfers backed by the EU-US Data Privacy Framework or signed Standard Contractual Clauses plus Transfer Impact Assessments! Hard regional pinning becomes mandatory when selling to European banks, healthcare networks, defense, or strict public-sector buyers who write 'EU-only processing' directly into your contract!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "translating Sovereign Cloud in one crisp plain-English sentence",
+          "trigger_word": "subpoenas",
+          "pause_after_ms": 750,
+          "text": "When a government RFP demands 'Sovereign Cloud AI,' they mean cloud regions run strictly by local entities with local staff and customer-held keys! Data stays shielded from foreign subpoenas!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Routing Residency Automatically Inside Your Thin AI Gateway",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Gateway Region Lock",
+        "slip_title": "REGION_POLICY.yaml",
+        "lines": [
+          "tenant.region == 'EU':",
+          "  llm_base: europe-west4.vertex",
+          "  global_fallback: FORBIDDEN",
+          "  fail_mode: retry_eu_or_503"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "showing how our Episode 10 AI Gateway makes regional routing trivial",
+          "trigger_word": "gateway",
+          "pause_after_ms": 750,
+          "text": "Watch how cleanly our Episode Ten AI Gateway solves this in ten lines! Bind `residency_zone` directly to each tenant record! For an `EU` tenant, the Gateway ONLY routes to `europe-west` inference endpoints with `global_fallback = FORBIDDEN`! If Frankfurt hits a brief hiccup, it retries another EU zone like Belgium or returns a clean 503. NEVER silently leaking to Virginia!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding an automated network egress unit test proving zero border leaks",
+          "trigger_word": "asserting",
+          "pause_after_ms": 400,
+          "text": "Add one automated CI test mocking an EU tenant request and asserting every single outbound HTTP hostname matches your approved EU region allowlist! Auditors love concrete automated proof!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Watch Out For Global Model Parity Lag When Planning Launches",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Check Regional Models",
+        "left_tag": "US-CENTRAL",
+        "left_text": "Brand-New Model Day 1",
+        "wall_text": "LAG",
+        "right_tag": "EU-WEST",
+        "right_text": "Arrives Weeks Later",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sharing a super practical launch gotcha global product teams hit",
+          "trigger_word": "tokyo",
+          "pause_after_ms": 400,
+          "text": "Practical launch tip: brand-new foundation models often launch in US regions weeks before reaching Frankfurt or Tokyo! Before promising a global launch date to European customers, verify your chosen model version is actually live inside your required EU or APAC regional cloud zone!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming clean documentation wins global enterprise RFPs faster",
+          "trigger_word": "diagram",
+          "pause_after_ms": 750,
+          "text": "Ship a crisp one-page Regional Data Flow Diagram in your Trust Center showing all four pinned hops! Global banks clear your vendor review weeks faster! Re-verify regional endpoint pinning automatically after any cloud SDK upgrade so new library defaults never re-enable cross-border routing quietly!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Pin All 4 Hops, Kill Silent Global Fallback, Test In CI",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 17 Rule",
+        "stamp": "PIN ALL 4 HOPS",
+        "sub": "DB + Vectors + Regional LLM + Logs · Zero Silent Spill",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and clean teaser for the final 5 episodes of Series 14",
+          "trigger_word": "atlantic",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Seventeen! <short pause> Never let one global API call silently ship European customer prompts across the Atlantic! Pin storage, vectors, inference, and logs strictly inside the tenant's contracted region, disable global fallback, and prove it in CI! Coming up next: the final stretch of Series Fourteen. Works Councils, Cyber Insurance, ISO 42001 Audits, and our Enterprise AI Governance Charter!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 4-Hop Regional Data Flow Checklist inside the Episode Seventeen study guide!"
+        }
+      ]
+    }
+  ]
+}

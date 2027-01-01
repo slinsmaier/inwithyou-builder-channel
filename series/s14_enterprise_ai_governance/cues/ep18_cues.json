@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "18",
+  "slug": "works_councils_unions_and_employee_transparency",
+  "title": "Works Councils, Employee AI Transparency & Change Communication",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 249.066,
+  "act_starts": [
+    0.35,
+    40.416,
+    91.44,
+    129.694,
+    174.908,
+    218.754
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Silent Call-Scoring Rollout That Froze European Operations",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Draw One Bright Line: Zero Covert Individual Surveillance ('No Bossware')",
+      "start_sec": 40.416
+    },
+    {
+      "act_num": 3,
+      "label": "How To Win European Works Councils In 30 Days (Not 9 Months)",
+      "start_sec": 91.44
+    },
+    {
+      "act_num": 4,
+      "label": "Honest Change Communication: Answer The Unspoken Job-Fear Question",
+      "start_sec": 129.694
+    },
+    {
+      "act_num": 5,
+      "label": "Documenting Worker Protections Inside Your Enterprise AI Agreement",
+      "start_sec": 174.908
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Co-Design Early, Ban Bossware, Keep Telemetry Aggregate",
+      "start_sec": 218.754
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 25.502,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "floor",
+      "start": 26.252,
+      "end": 40.016,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "bossware",
+      "start": 40.416,
+      "end": 64.284,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "toggle",
+      "start": 65.384,
+      "end": 91.04,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "germany",
+      "start": 91.44,
+      "end": 115.176,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "consent",
+      "start": 115.576,
+      "end": 128.944,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "elephant",
+      "start": 129.694,
+      "end": 154.294,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "chores",
+      "start": 155.044,
+      "end": 174.508,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "pledge",
+      "start": 174.908,
+      "end": 193.748,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "people",
+      "start": 194.148,
+      "end": 218.004,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "openly",
+      "start": 218.754,
+      "end": 240.15,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 241.25,
+      "end": 248.066,
+      "pause_after_ms": 400
+    }
+  ]
+}

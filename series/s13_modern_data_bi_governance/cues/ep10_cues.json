@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "10",
+  "slug": "bi_governance_and_killing_dashboard_sprawl",
+  "title": "Killing Dashboard Sprawl: Certify, Deprecate & Archive 400 Zombie Charts",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 244.698,
+  "act_starts": [
+    0.35,
+    45.576,
+    90.07,
+    127.628,
+    172.844,
+    213.786
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 47-Revenue-Dashboard Search Result",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 3-Shelf BI System: Certified, Team Ops & Auto-Expiring Sandbox",
+      "start_sec": 45.576
+    },
+    {
+      "act_num": 3,
+      "label": "The 4-Field Certified Dashboard Passport",
+      "start_sec": 90.07
+    },
+    {
+      "act_num": 4,
+      "label": "Turning Off Zombie Scheduled Refreshes (Instant 40% Warehouse Savings)",
+      "start_sec": 127.628
+    },
+    {
+      "act_num": 5,
+      "label": "Design For Decisions, Not Vanity Cockpit Walls",
+      "start_sec": 172.844
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: 3 Shelves, Named Owners, Auto-Archive At 90 Days",
+      "start_sec": 213.786
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 29.222,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "library",
+      "start": 29.972,
+      "end": 45.176,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "shelves",
+      "start": 45.576,
+      "end": 76.8,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "search",
+      "start": 77.55,
+      "end": 89.67,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "passport",
+      "start": 90.07,
+      "end": 107.806,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "anonymous",
+      "start": 108.206,
+      "end": 126.878,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "zombie",
+      "start": 127.628,
+      "end": 151.664,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "archive",
+      "start": 152.764,
+      "end": 172.444,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "cockpit",
+      "start": 172.844,
+      "end": 189.5,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "signal",
+      "start": 189.9,
+      "end": 213.036,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "shelf",
+      "start": 213.786,
+      "end": 235.662,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 236.762,
+      "end": 243.698,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "17",
+  "slug": "warehouse_finops_and_query_cost_control",
+  "format": "core_course",
+  "phase": "Phase 5 · Streaming, Experiments, AI Data & FinOps",
+  "title": "Warehouse FinOps: Stopping Runaway Query Bills & Attributing Spend",
+  "youtube_title": "Modern Data Platforms Ep 17: Snowflake & BigQuery FinOps (Partitioning, Clustering & Chargebacks)",
+  "mental_model": "Utility Electric Meters On Every Floor With Automatic Circuit Breakers",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "Your cloud warehouse bill silently climbs from $4,000 to $28,000 a month because one unpartitioned `SELECT *` runs every 15 minutes inside a forgotten BI tile. Clara and Sam break down the 5 highest-impact FinOps levers that cut analytics cloud bills by 50 to 70 percent without slowing anyone down.",
+  "tags": [
+    "snowflake bigquery finops cost optimization",
+    "sql partitioning clustering plain english",
+    "data warehouse cost attribution chargeback",
+    "stop runaway cloud analytics bills",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 17",
+    "phase_tag": "DATA FINOPS",
+    "headline": "Cut Warehouse Bills 60%",
+    "graphic_kicker": "PARTITION · TAG · AUTO-SLEEP",
+    "graphic_big": "-60% BILL",
+    "graphic_sub": "5 LEVERS · ZERO SLOWNESS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Running full-table scans (`SELECT *`) across multi-year unpartitioned event logs with zero query tagging, oversized always-on clusters, and no visibility into which dashboard or AI agent burned 80% of monthly credits.",
+    "production_fix": "Apply the 5 Warehouse FinOps levers: (1) Partition by date + Cluster by `tenant_id`/key, (2) Convert heavy dbt models to Incremental + ban `SELECT *`, (3) Tag every query with `team`, `dashboard_id`, or `agent_id` for showback, (4) Enforce 60s auto-suspend + query byte/timeout caps, and (5) Run a weekly Top-10 Expensive Queries audit.",
+    "prompt_to_probe_ai": "Audit our cloud warehouse spend and cut compute cost by 50 percent: (1) rank our top 10 most expensive recurring queries by monthly credit burn, (2) add date partitioning and clustering keys on our largest tables, (3) convert full-refresh dbt models over 10M rows to incremental, and (4) attach query tags attributing spend per team and BI dashboard.",
+    "arb_infosec_question": "Can we pinpoint within two minutes which exact BI dashboard, dbt model, or AI analytics agent drove a 3x spike in warehouse compute spend yesterday?",
+    "agent_rule": "Partition and cluster large analytical tables, ban `SELECT *` in production models, tag every query with team and surface attribution, and enforce auto-suspend plus hard per-query scan caps."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Silent $4K -> $28K Monthly Warehouse Creep",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "The 7x Bill Creep",
+        "stat": "$4K -> $28K/Mo",
+        "stat_label": "Usually Caused By Just 5 Queries",
+        "sub": "80% OF SPEND = 5 BAD MODELS",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp eye-opening opening with concrete FinOps reality",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Seventeen! Cloud data bills rarely explode overnight from a cyberattack. They creep quietly from four thousand dollars a month to twenty-eight thousand while nobody notices! And in almost every single audit, eighty percent of that entire bill traces back to just five sloppy recurring queries!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the utility meter + circuit breaker mental model cleanly",
+          "trigger_word": "meters",
+          "pause_after_ms": 400,
+          "text": "Picture our mental model: Utility Electric Meters Mounted On Every Office Floor With Automatic Circuit Breakers! <short pause> You cannot trim a huge power bill when one master meter hides who left the air conditioner blasting in an empty warehouse all weekend!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Lever 1 & 2: Date Partitioning, Clustering & Banning `SELECT *`",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Scan 1 Day Only",
+        "bad_tag": "FULL SCAN",
+        "bad_text": "SELECT * (500GB)",
+        "bad_meta": "$3 Per Refresh",
+        "good_tag": "PARTITION",
+        "good_text": "3 Cols · 7 Days",
+        "good_meta": "$0.01 (99% Off)",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining partitioning and clustering in crisp plain English",
+          "trigger_word": "partitioning",
+          "pause_after_ms": 1100,
+          "text": "Lever One is Date Partitioning plus Clustering! <short pause> Partitioning slices a giant five-year event table into neat daily folders! When a dashboard asks for the last seven days, the warehouse skips one thousand eight hundred older folders completely! Add Clustering on `org_id` or `region`, and queries skip irrelevant rows inside each day too!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "calling out why SELECT * is a tax on columnar warehouses",
+          "trigger_word": "columns",
+          "pause_after_ms": 400,
+          "text": "Lever Two: ban `SELECT *` inside production models and BI views! Remember Episode Two. columnar warehouses charge you strictly by the COLUMNS you scan! Reading three needed columns instead of eighty unused ones cuts scan bytes by ninety-five percent instantly!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Lever 3 & 4: Query Attribution Tags + Auto-Suspend & Scan Breakers",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Query Tags",
+        "slip_title": "TAG.json",
+        "lines": [
+          "team: revops",
+          "ui: exec_board",
+          "model: mart_pipe",
+          "max_gb: 10 STOP"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining query tags as the key to instant cost accountability",
+          "trigger_word": "tags",
+          "pause_after_ms": 400,
+          "text": "Lever Three: stamp structured Query Tags onto every dbt model, BI chart, and AI analytics agent! Now Finance pulls one simple monthly Showback view: 'Sales Looker charts cost 2,100 dollars; dbt nightly runs cost 900 dollars; Dave's forgotten hourly query cost 4,800 dollars!' Visibility fixes bad habits overnight!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "locking down auto-suspend and hard per-query ceilings",
+          "trigger_word": "breakers",
+          "pause_after_ms": 750,
+          "text": "Lever Four: wire physical circuit breakers! Set cluster auto-suspend to sixty seconds and enforce a three-minute BI query timeout! Cap maximum bytes scanned per AI copilot call so one bad prompt never burns a thousand dollars!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Lever 5: The 15-Minute Friday Top-10 Expensive Queries Ritual",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Friday FinOps Ritual",
+        "nodes": [
+          "Rank Top 10 Spend Queries",
+          "Fix #1 Worst Offender",
+          "Pause Zero-View Schedules",
+          "Share Savings With CFO"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "giving a dead-simple weekly habit that keeps bills flat as data grows",
+          "trigger_word": "friday",
+          "pause_after_ms": 750,
+          "text": "Lever Five takes fifteen minutes every other Friday! Query your warehouse metadata table to rank the Top Ten most expensive recurring SQL jobs of the past fourteen days! Fix JUST the number-one offender. usually adding one incremental filter or pausing a zombie dashboard. and watch monthly spend drop fifty percent within one quarter!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting the positive cultural framing of Showback vs angry Chargebacks",
+          "trigger_word": "showback",
+          "pause_after_ms": 400,
+          "text": "Start with friendly monthly Showback reports before rigid cross-department chargebacks! Teams almost always clean up wasteful jobs eagerly the second they see real dollar numbers beside their dashboards! Schedule a ten-minute quarterly warehouse sizing check to verify cluster sizes still match real weekday concurrency instead of peak holiday spikes from last December!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Watching AI Copilot Query Costs Separately From Human BI",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Isolate AI Compute",
+        "left_tag": "HUMAN BI LANE",
+        "left_text": "Predictable Steady Load",
+        "wall_text": "SEPARATE",
+        "right_tag": "AI AGENT LANE",
+        "right_text": "Capped Budget & Cache",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "giving a sharp modern tip for teams connecting AI agents to warehouses",
+          "trigger_word": "lane",
+          "pause_after_ms": 400,
+          "text": "Modern warning for 2027: give AI analytics agents their OWN dedicated warehouse compute lane with a strict daily dollar cap and result caching! One curious employee looping an autonomous research agent over five hundred accounts must NEVER crowd out Finance's month-end close!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "tying FinOps cleanly back to unit economics",
+          "trigger_word": "revenue",
+          "pause_after_ms": 750,
+          "text": "Measure data platform cost per active user or as a tiny fraction of company revenue. keeping your analytics engine lean, fast, and permanently CFO-approved! Put automated anomaly alerts on daily warehouse credit spend so a Friday afternoon loop never burns through your monthly budget over the weekend! Simple guardrails buy Finance complete peace of mind! Automated FinOps dashboards pay for themselves every single month in reclaimed warehouse credits!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Partition, Ban SELECT *, Tag Spend, Review Top 10",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 17 Rule",
+        "stamp": "METER EVERY QUERY",
+        "sub": "Partition · Incremental · Query Tags · 60s Sleep",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to our Series 13 Finale!",
+          "trigger_word": "levers",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Seventeen! <short pause> Apply those five FinOps levers: date partitioning, no `SELECT *`, query tags, scan caps, and bi-weekly Top-Ten audits! You will cut warehouse bills in half with zero slowdown! Next up: our Series Thirteen Finale putting the entire Modern Data Platform onto one pocket blueprint!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our Top-10 Expensive Query audit SQL and FinOps checklist inside the Episode Seventeen study guide!"
+        }
+      ]
+    }
+  ]
+}

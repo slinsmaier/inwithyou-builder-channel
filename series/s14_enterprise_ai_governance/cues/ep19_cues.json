@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "19",
+  "slug": "cyber_insurance_ai_liability_and_disclosures",
+  "title": "Cyber Insurance, AI Liability Exclusions & Customer Disclosures",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 254.106,
+  "act_starts": [
+    0.35,
+    36.648,
+    91.68,
+    131.758,
+    175.652,
+    220.602
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Page 42 Of The Cyber Policy: The Hidden AI Exclusion Shock",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Cyber vs. Tech E&O: Which Policy Actually Covers Which AI Failure?",
+      "start_sec": 36.648
+    },
+    {
+      "act_num": 3,
+      "label": "How Your S01-S14 Architecture Directly Lowers Insurance Premiums",
+      "start_sec": 91.68
+    },
+    {
+      "act_num": 4,
+      "label": "Customer-Facing AI Disclosures & Clean Trust Center Pages",
+      "start_sec": 131.758
+    },
+    {
+      "act_num": 5,
+      "label": "Aligning Customer MSA Liability Caps With Downstream Vendor Caps",
+      "start_sec": 175.652
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Audit Exclusions, Align Caps, Publish Honest AI Trust Pages",
+      "start_sec": 220.602
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.198,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "flood",
+      "start": 23.948,
+      "end": 36.248,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "split",
+      "start": 36.648,
+      "end": 67.044,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "broker",
+      "start": 68.144,
+      "end": 91.28,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "underwriters",
+      "start": 91.68,
+      "end": 113.088,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "accurate",
+      "start": 113.488,
+      "end": 131.008,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "trust",
+      "start": 131.758,
+      "end": 151.366,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "fines",
+      "start": 152.116,
+      "end": 175.252,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "mismatch",
+      "start": 175.652,
+      "end": 198.044,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "annual",
+      "start": 198.444,
+      "end": 219.852,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "riders",
+      "start": 220.602,
+      "end": 245.31,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 246.41,
+      "end": 253.106,
+      "pause_after_ms": 400
+    }
+  ]
+}

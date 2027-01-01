@@ -1,0 +1,221 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "04",
+  "slug": "dbt_bronze_silver_gold_medallion",
+  "format": "core_course",
+  "phase": "Phase 2 · Transformation, Testing & Data Contracts",
+  "title": "dbt & Medallion Layers In Plain English (Bronze -> Silver -> Gold)",
+  "youtube_title": "Modern Data Platforms Ep 04: dbt & Bronze Silver Gold Medallion Architecture Explained",
+  "mental_model": "Three-Stage Water Filtration Plant (Coarse Screen -> Sand Filter -> Certified Bottling)",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 400,
+  "corporate_hook": "Every modern job posting mentions dbt and Bronze-Silver-Gold medallion layers, yet non-engineers rarely hear what dbt actually does without jargon. Clara and Sam explain how dbt brings Git version control, dependency graphs, and clean 3-stage filtration to corporate SQL.",
+  "tags": [
+    "dbt explained for non engineers",
+    "bronze silver gold medallion architecture",
+    "analytics engineering data warehouse layers",
+    "dbt models staging intermediate marts",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 04",
+    "phase_tag": "DBT & MEDALLION",
+    "headline": "dbt & Medallion Layers",
+    "graphic_kicker": "STAGING · CORE · MARTS",
+    "graphic_big": "3 STAGES",
+    "graphic_sub": "RAW SQL -> CERTIFIED GOLD"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Piling 400-line nested SQL spaghetti directly inside BI tool custom queries with zero version control, zero lineage, and no separation between raw cleanup and executive reporting.",
+    "production_fix": "Structure all warehouse SQL inside dbt across three explicit layers. Staging (`stg_` / Bronze cleanup), Core (`int_` / Silver joined business entities), and Marts (`mart_` / Gold executive tables). versioned in Git with automatic DAG dependency execution.",
+    "prompt_to_probe_ai": "Refactor our messy 300-line reporting SQL query into clean dbt medallion layers: (1) `stg_` staging models renaming columns, casting UTC timestamps, and stripping test accounts, (2) `int_` / core entity tables joining CRM + billing cleanly at explicit grain, and (3) `mart_` Gold tables ready for BI and AI agents with documented YAML descriptions.",
+    "arb_infosec_question": "When someone changes how we classify refunded subscriptions, can we trace every downstream dashboard impacted via a lineage graph and review that SQL diff in a Git Pull Request before it hits production?",
+    "agent_rule": "Organize all analytical SQL into version-controlled dbt Staging, Core, and Mart layers so every cleanup, join, and executive metric has explicit grain, Git code review, and end-to-end lineage."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "What On Earth Is dbt? (Software Engineering Discipline For SQL)",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "dbt In 1 Sentence",
+        "stat": "SQL + Git + DAG",
+        "stat_label": "Versioned, Tested Warehouse Models",
+        "sub": "NO MORE SPAGHETTI VIEWS",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "demystifying dbt effortlessly in two sentences",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Four! If you sit near any data team, you hear three letters nonstop: d-b-t, short for data build tool! Strip away the hype. dbt does NOT move data between clouds and does NOT replace your warehouse! dbt simply lets teams write modular SQL transformations inside Git, test them automatically, and run them in the exact right order inside your warehouse!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "connecting dbt straight to our Municipal Water Plant mental model",
+          "trigger_word": "filtration",
+          "pause_after_ms": 400,
+          "text": "Think back to our Municipal Water Plant! Raw ingestion fills the intake reservoir. dbt IS the three-stage filtration plant turning cloudy raw SaaS exports into crystal-clear certified tables! You will hear data teams call those three stages Bronze, Silver, and Gold. or in dbt vocabulary, Staging, Core, and Marts!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Stage 1. Bronze / Staging (`stg_`): Coarse Screening & Naming Hygiene",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "3 Filtration Layers",
+        "nodes": [
+          "Raw Tank (Untouched)",
+          "Bronze: stg_ Clean Names",
+          "Silver: Core Entity Joins",
+          "Gold: Executive Marts"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining Stage 1 (Staging / Bronze) with concrete corporate examples",
+          "trigger_word": "staging",
+          "pause_after_ms": 750,
+          "text": "Stage One is Staging. your coarse intake screen! Each raw table gets ONE clean `stg_` model! No heavy joins happen here! Staging renames ugly vendor fields like `sf_acct_amt_c` into clean `amount_cents` and converts every timestamp to UTC. It casts text prices to numbers and strips demo test accounts!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "showing why Staging saves everyone hours when Salesforce renames a field",
+          "trigger_word": "shield",
+          "pause_after_ms": 400,
+          "text": "Watch the shield effect! Remember Episode Three's Friday Salesforce rename? Fix the new column name in ONE `stg_salesforce_deals. sql` file, and every single downstream Silver and Gold table keeps running without touching twenty dashboards!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Stage 2 & 3. Silver (Core Entities) & Gold (Executive Marts)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Silver vs Gold Layers",
+        "bad_tag": "SILVER (CORE)",
+        "bad_text": "Clean Shared Nouns",
+        "bad_meta": "Customers · Invoices · Seats",
+        "good_tag": "GOLD (MARTS)",
+        "good_text": "Board-Ready Tables",
+        "good_meta": "Daily ARR · Churn · Cohort",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining Silver Core tables vs Gold Executive Marts cleanly",
+          "trigger_word": "entities",
+          "pause_after_ms": 400,
+          "text": "Stage Two is Silver. your Core Business Entities! Here you cleanly join Salesforce accounts with Stripe subscriptions and product usage into canonical company nouns: `dim_customers`, `fct_invoices`, and `fct_support_tickets`! Every table declares ONE crystal-clear grain, like 'exactly one row per invoice line item'!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining Gold Marts as the ONLY layer dashboards and AI agents should query",
+          "trigger_word": "gold",
+          "pause_after_ms": 1100,
+          "text": "Stage Three is Gold. your Certified Executive Marts! <short pause> Pre-aggregated, lightning-fast tables like `mart_monthly_arr` and `mart_sales_funnel` designed specifically for BI dashboards and AI copilots! Lock warehouse permissions so Looker, Tableau, and AI agents can ONLY read Gold Marts. never raw or half-filtered tables!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The Secret Superpower: Automatic Lineage DAG & Git Code Reviews",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Lineage Via ref()",
+        "slip_title": "mart_arr.sql",
+        "lines": [
+          "SELECT SUM(mrr)*12",
+          "FROM ref('invoices')",
+          "WHERE status='paid'",
+          "-- Auto DAG Lineage"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining dbt's ref() macro and why executives love lineage graphs",
+          "trigger_word": "lineage",
+          "pause_after_ms": 750,
+          "text": "Because dbt models link together using `ref('fct_invoices')` instead of hardcoded table names, dbt builds a live visual Lineage Graph automatically! Before an analyst edits how refunds get counted, one click shows all fourteen downstream dashboards affected! And because every edit goes through a Git Pull Request, Finance signs off on the exact SQL diff BEFORE production changes!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "calling out the instant onboarding benefit for new hires",
+          "trigger_word": "dictionary",
+          "pause_after_ms": 400,
+          "text": "Better yet, dbt auto-generates a searchable data dictionary website straight from your YAML descriptions. so new PMs and analysts stop DMing ten people asking what `col_4b` means!"
+        }
+      ]
+    },
+    {
+      "label": "Views vs. Tables vs. Incremental Models (Keeping Warehouse Bills Tiny)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Materialize Smartly",
+        "bad_tag": "REBUILD ALL",
+        "bad_text": "Scan 500M Rows Hourly",
+        "bad_meta": "Burns $3K/Mo Compute",
+        "good_tag": "INCREMENTAL",
+        "good_text": "Process Today Only",
+        "good_meta": "95% Lower Cost",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining dbt materializations in plain business English",
+          "trigger_word": "materialization",
+          "pause_after_ms": 400,
+          "text": "Inside dbt, one tiny config line controls your warehouse bill: materialization! Keep light Staging models as SQL Views. zero storage, instant run! Materialize Gold executive marts as physical Tables so Looker loads in one second! And for massive event tables over ten million rows, flip to Incremental mode so dbt only processes yesterday's new rows!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "linking materialization right back to CFO FinOps review",
+          "trigger_word": "flip",
+          "pause_after_ms": 750,
+          "text": "That single incremental flip routinely slashes corporate Snowflake and BigQuery bills by seventy percent overnight while cutting morning refresh times from forty minutes to ninety seconds! Document each model grain right at the top of its YAML file so every analyst knows instantly whether one row equals an order, an invoice, or a customer!"
+        }
+      ],
+      "act_num": 5
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Clean Once In Staging, Join In Silver, Serve From Gold",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 04 Rule",
+        "stamp": "BRONZE -> SILVER -> GOLD",
+        "sub": "Modular dbt SQL · Git PRs · BI Reads Gold Only",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 05 (Data Contracts & Tests)",
+          "trigger_word": "marts",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Four! <short pause> Clean messy vendor quirks once in Staging, build shared business nouns in Silver, and restrict every dashboard and AI copilot strictly to certified Gold Marts! Next up in Episode Five: Data Contracts and automated dbt tests that catch bad data BEFORE the CFO opens Looker!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "clean wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our Staging-Silver-Gold folder blueprint and AI refactoring prompt inside the Episode Four study guide!"
+        }
+      ]
+    }
+  ]
+}

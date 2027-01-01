@@ -1,0 +1,222 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "18",
+  "slug": "modern_data_platform_blueprint_capstone",
+  "format": "core_course",
+  "phase": "Phase 5 · Series 13 Finale & Executive Data Blueprint",
+  "title": "Series 13 Finale: The 1-Page Modern Data & BI Governance Blueprint",
+  "youtube_title": "Modern Data Platforms Ep 18 (Finale): The 1-Page Enterprise Data, dbt & BI Blueprint",
+  "mental_model": "Master Municipal Water Utility Blueprint Connecting Intake, Filtration, Meters & Safe Taps",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 420,
+  "corporate_hook": "In the Series 13 Finale, Clara and Sam snap all 17 lessons into one clean 1-page Modern Data & BI Governance Blueprint. giving non-technical corporate leaders a 90-day roadmap to eliminate conflicting dashboards, lock down PII, ground AI agents, and cut warehouse waste.",
+  "tags": [
+    "modern data platform architecture blueprint",
+    "90 day bi governance roadmap",
+    "enterprise data stack summary for executives",
+    "dbt semantic layer finops checklist",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 18",
+    "phase_tag": "SERIES 13 FINALE",
+    "headline": "1-Page Data Blueprint",
+    "graphic_kicker": "18 LESSONS · 90-DAY PLAN",
+    "graphic_big": "1 BLUEPRINT",
+    "graphic_sub": "TRUSTED BI + AI DATA STACK"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Buying six disconnected data and BI tools reactively with zero end-to-end architecture map, resulting in conflicting KPIs, unmasked PII, zombie dashboards, and untrusted AI analytics.",
+    "production_fix": "Execute the 1-Page Modern Data Blueprint across 4 sequenced 30-day waves: (1) Right-sized warehouse + managed ELT + raw lock-down, (2) dbt Bronze/Silver/Gold + 4 core tests + Write-Audit-Publish, (3) Top-12 Certified Semantic Layer + PII Dynamic Masking + 3-Shelf BI cleanup, and (4) 5-Pillar Observability + AI Vector Manifest Sync + FinOps showback.",
+    "prompt_to_probe_ai": "Audit our company's entire data and BI stack against the Series 13 1-Page Modern Data Blueprint: score us green/yellow/red across Ingestion/CDC, dbt Medallion Layers, Data Contracts/Tests, Certified Semantic Layer, Warehouse RBAC/Masking, BI Sprawl, AI Vector Sync, and FinOps, and output a concrete 90-day remediation roadmap.",
+    "arb_infosec_question": "Can we draw our complete data lifecycle on one page showing where raw data lands, where dbt tests run, how PII gets dynamically masked, and how both executives and AI agents query certified metrics?",
+    "agent_rule": "Govern every analytics and AI data pipeline from one end-to-end blueprint: immutable ELT intake, tested dbt Gold marts, a Certified Semantic Layer, SSO-driven PII masking, manifest-driven vector sync, and automated FinOps guardrails."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "18 Episodes On One Page: The Complete Municipal Water Utility Map",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Series 13 Complete",
+        "stat": "1 Page · 90 Days",
+        "stat_label": "End-To-End Trusted Data Stack",
+        "sub": "BI + AI ON ONE TRUTH",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "celebratory crisp finale opening recapping our journey",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Eighteen. our Series Thirteen Finale! Over seventeen episodes, we walked through every single valve of a modern corporate data platform! Today we snap the entire Municipal Water Utility onto ONE single page! Any non-technical leader can audit their data stack in twenty minutes and launch a practical ninety-day upgrade!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "framing the 4 clean zones of the master blueprint",
+          "trigger_word": "zones",
+          "pause_after_ms": 400,
+          "text": "Picture four crisp zones running left to right! Zone One covers Intake and Storage, and Zone Two covers Filtration and Testing. Zone Three owns Certified Metrics and Security, while Zone Four runs Taps, AI Pipes, and FinOps Meters!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Zones 1 & 2: Right-Sized Storage, Raw ELT & Tested dbt Gold Marts",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Zones 1-2: Foundation",
+        "nodes": [
+          "Managed ELT / CDC",
+          "Sealed Raw Tank",
+          "dbt Bronze -> Gold",
+          "4 Tests + WAP Swap"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "locking Zones 1 and 2 cleanly in 25 seconds",
+          "trigger_word": "foundation",
+          "pause_after_ms": 750,
+          "text": "Review Zones One and Two. your rock-solid foundation! Never run BI on a live transactional primary! Start on a Postgres read replica, step up to a columnar warehouse once joining four-plus SaaS apps, and land raw tables untouched via managed ELT or CDC! Inside dbt, clean once in Bronze Staging and join canonical nouns with Type-Two Snapshots in Silver! Publish Gold Marts ONLY after four core tests plus Stripe reconciliation pass inside Write-Audit-Publish!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "adding Data Contracts and clean event tracking cleanly",
+          "trigger_word": "milestones",
+          "pause_after_ms": 400,
+          "text": "Lock critical source tables with one-page Data Contracts in Git, and standardize product analytics on lowercase `object_action` server milestones with zero raw PII!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Zones 3 & 4: Certified Semantic Layer, PII Masking & Thin Taps",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Zones 3-4: Trust",
+        "rungs": [
+          "Top 12 Semantic KPIs",
+          "SSO Dynamic Masking",
+          "3-Shelf Thin BI",
+          "5 Pillars + FinOps"
+        ],
+        "highlight_index": 0,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "summarizing Zones 3 and 4 crisply",
+          "trigger_word": "certify",
+          "pause_after_ms": 400,
+          "text": "Now lock Zones Three and Four. where executive trust and AI reliability actually happen! Certify your top twelve board KPIs ONCE inside a Semantic Layer so Looker, Excel, and AI copilots agree to the penny! Enforce SCIM SSO roles with tag-driven Dynamic Column Masking! Keep BI razor-thin across three shelves, auto-archive zombie charts at ninety days, and push tested Gold insights back to CRM via circuit-broken Reverse ETL!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "tying observability, AI vector sync, experimentation, and FinOps together",
+          "trigger_word": "meters",
+          "pause_after_ms": 1100,
+          "text": "Finish with sensors and meters! <short pause> Watch the Five Pillars of Data Observability on Tier-One tables before eight AM! Drive RAG vector indexes from a manifest with hash diffs, atomic deletes, and fast ACL sync! Run disciplined full-cycle experiments with SRM checks, match batch latency to real decisions, and cut warehouse bills sixty percent with partitioning, query tags, and sixty-second auto-sleep!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Your Practical 90-Day Corporate Data Upgrade Plan",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "90-Day Plan",
+        "slip_title": "PLAN.md",
+        "lines": [
+          "D1-30: FinOps + Tests",
+          "D31-60: 12 KPIs + BI",
+          "D61-90: Mask + AI Sync",
+          "Goal: 1 Truth"
+        ],
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "giving leaders a realistic, non-overwhelming 90-day rollout order",
+          "trigger_word": "waves",
+          "pause_after_ms": 750,
+          "text": "Do NOT boil the ocean! Execute in three calm thirty-day waves! Days one to thirty: turn on FinOps caps, pause zombie BI schedules (paying for the whole initiative immediately!), lock raw schemas, and add dbt tests on your top five revenue tables! Days thirty-one to sixty: align Finance and Sales on your Top Twelve Certified KPIs and clean BI into three shelves! Days sixty-one to ninety: roll out Dynamic PII Masking, Tier-One SLAs, and manifest-driven AI vector sync!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting the self-funding FinOps sequencing trick",
+          "trigger_word": "waste",
+          "pause_after_ms": 400,
+          "text": "Notice how smart that order is: cutting forty percent of zombie warehouse waste in month one practically self-funds the entire governance and AI-readiness upgrade!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "What Changes Inside Your Company Once This Blueprint Is Live",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Before vs After",
+        "bad_tag": "BEFORE",
+        "bad_text": "40m Argue Numbers",
+        "bad_meta": "Shadow CSVs",
+        "good_tag": "AFTER",
+        "good_text": "5m Align · Act",
+        "good_meta": "Trusted BI + AI",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "painting the tangible cultural transformation for executives",
+          "trigger_word": "monday",
+          "pause_after_ms": 400,
+          "text": "Look at what changes in your Monday QBR! Zero minutes wasted fighting over why Finance and Sales disagree! Zero surprises from silent Friday column renames! SOC2 auditors sign off calmly, and your AI agents finally answer revenue questions using certified truth instead of wild SQL guesses!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "congratulating builders and bridging cleanly to Series 14",
+          "trigger_word": "fluent",
+          "pause_after_ms": 750,
+          "text": "You now speak fluent Modern Data Platform. from Postgres replicas and dbt Gold marts all the way to Semantic Layers, Dynamic Masking, and FinOps!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Series 13 Complete: Next Up. Enterprise AI Governance & Legal Playbooks",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Series 13 Complete!",
+        "stamp": "TRUSTED DATA READY",
+        "sub": "18 Lessons · 1-Page Blueprint · Drop-In AGENTS.md",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warm celebratory close and teaser for Series 14 & Series 15 Capstone",
+          "trigger_word": "congratulations",
+          "pause_after_ms": 1100,
+          "text": "Congratulations on completing all eighteen episodes of Series Thirteen! <short pause> Drop our complete Series Thirteen `AGENTS. md` data-governance pack into your warehouse repo today! Next up in Series Fourteen: Enterprise AI Governance, Legal, Procurement, and Org Playbooks. preparing you for our flagship Series Fifteen Corporate Builder Capstone!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "energetic sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Download the 1-Page Modern Data Blueprint and 90-Day Audit Scorecard inside the Episode Eighteen study guide! See you in Series Fourteen!"
+        }
+      ]
+    }
+  ]
+}

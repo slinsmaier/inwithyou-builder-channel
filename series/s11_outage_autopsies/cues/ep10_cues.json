@@ -1,0 +1,179 @@
+{
+  "series_id": "s11",
+  "ep_num": "10",
+  "slug": "the_prompt_injection_inside_a_vendor_pdf",
+  "title": "The Hidden White-Text Prompt Injection Inside a Vendor PDF That Leaked Pricing",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 283.556,
+  "act_starts": [
+    0.35,
+    56.274,
+    106.002,
+    147.112,
+    197.186,
+    227.784,
+    250.99
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box: Page 9 White Text Hijacks a Procurement AI Agent",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: The Lethal Trifecta Inside the Mailroom",
+      "start_sec": 56.274
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Mega-Agent Holding Every MCP Tool at Once",
+      "start_sec": 106.002
+    },
+    {
+      "act_num": 4,
+      "label": "Breaking the Trifecta: Zero-Tool Parsing + Declarative YAML Firewall",
+      "start_sec": 147.112
+    },
+    {
+      "act_num": 5,
+      "label": "Red-Teaming Every Agent With Poisoned Fixture Files",
+      "start_sec": 197.186
+    },
+    {
+      "act_num": 6,
+      "label": "All-in-One Mega-Agent vs. Quarantined Policy Firewall",
+      "start_sec": 227.784
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Quarantine Untrusted Text, Wrap Tools in YAML",
+      "start_sec": 250.99
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 13.934,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "white",
+      "start": 14.684,
+      "end": 41.492,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "tell",
+      "start": 41.892,
+      "end": 55.524,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "trifecta",
+      "start": 56.274,
+      "end": 91.734,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "polite",
+      "start": 92.834,
+      "end": 105.602,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "saboo",
+      "start": 106.002,
+      "end": 130.674,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "images",
+      "start": 131.074,
+      "end": 146.362,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "quarantine",
+      "start": 147.112,
+      "end": 176.428,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "yaml",
+      "start": 177.178,
+      "end": 196.786,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "five",
+      "start": 197.186,
+      "end": 216.41,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "pair",
+      "start": 216.81,
+      "end": 227.034,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "three",
+      "start": 227.784,
+      "end": 241.008,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "hands",
+      "start": 241.408,
+      "end": 250.24,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "quarantine",
+      "start": 250.99,
+      "end": 264.886,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 265.286,
+      "end": 282.206,
+      "pause_after_ms": 750
+    }
+  ]
+}

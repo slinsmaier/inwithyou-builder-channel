@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "04",
+  "slug": "dbt_bronze_silver_gold_medallion",
+  "title": "dbt & Medallion Layers In Plain English (Bronze -> Silver -> Gold)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 267.51,
+  "act_starts": [
+    0.35,
+    51.78,
+    97.45,
+    148.882,
+    189.512,
+    236.526
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "What On Earth Is dbt? (Software Engineering Discipline For SQL)",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Stage 1. Bronze / Staging (`stg_`): Coarse Screening & Naming Hygiene",
+      "start_sec": 51.78
+    },
+    {
+      "act_num": 3,
+      "label": "Stage 2 & 3. Silver (Core Entities) & Gold (Executive Marts)",
+      "start_sec": 97.45
+    },
+    {
+      "act_num": 4,
+      "label": "The Secret Superpower: Automatic Lineage DAG & Git Code Reviews",
+      "start_sec": 148.882
+    },
+    {
+      "act_num": 5,
+      "label": "Views vs. Tables vs. Incremental Models (Keeping Warehouse Bills Tiny)",
+      "start_sec": 189.512
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Clean Once In Staging, Join In Silver, Serve From Gold",
+      "start_sec": 236.526
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 27.83,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "filtration",
+      "start": 28.58,
+      "end": 51.38,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "staging",
+      "start": 51.78,
+      "end": 78.876,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "shield",
+      "start": 79.626,
+      "end": 97.05,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "entities",
+      "start": 97.45,
+      "end": 120.442,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "gold",
+      "start": 120.842,
+      "end": 147.782,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "lineage",
+      "start": 148.882,
+      "end": 175.978,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "dictionary",
+      "start": 176.728,
+      "end": 189.112,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "materialization",
+      "start": 189.512,
+      "end": 214.568,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "flip",
+      "start": 214.968,
+      "end": 235.776,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "marts",
+      "start": 236.526,
+      "end": 258.69,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 259.79,
+      "end": 266.51,
+      "pause_after_ms": 400
+    }
+  ]
+}

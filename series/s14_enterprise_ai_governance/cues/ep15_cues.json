@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "15",
+  "slug": "executive_ai_steering_committee_charter",
+  "title": "Running A High-Velocity Executive AI Steering Committee (Zero Theater)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 248.874,
+  "act_starts": [
+    0.35,
+    42.264,
+    92.4,
+    132.622,
+    176.636,
+    217.842
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 22-Person Monthly AI Status Parade That Shipped Zero Decisions",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Exact 6 Accountable Seats (No Spectators Allowed!)",
+      "start_sec": 42.264
+    },
+    {
+      "act_num": 3,
+      "label": "Delegate Downward! Only 4 Things Ever Reach The Steering Table",
+      "start_sec": 92.4
+    },
+    {
+      "act_num": 4,
+      "label": "The 45-Minute Bi-Weekly Decision Agenda",
+      "start_sec": 132.622
+    },
+    {
+      "act_num": 5,
+      "label": "The Healthy Portfolio Rule: Celebrate Killing 30% Of Pilots Cleanly",
+      "start_sec": 176.636
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: 6 Seats, Written Pre-Reads, Delegate Low Risk, Vote Fast",
+      "start_sec": 217.842
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 27.014,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "tower",
+      "start": 27.764,
+      "end": 41.864,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "six",
+      "start": 42.264,
+      "end": 78.612,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "slot",
+      "start": 79.712,
+      "end": 92.0,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "delegate",
+      "start": 92.4,
+      "end": 115.896,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "preread",
+      "start": 116.296,
+      "end": 131.872,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "minutes",
+      "start": 132.622,
+      "end": 162.79,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "log",
+      "start": 163.54,
+      "end": 176.236,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "kill",
+      "start": 176.636,
+      "end": 194.684,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "honest",
+      "start": 195.084,
+      "end": 217.092,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "theater",
+      "start": 217.842,
+      "end": 239.958,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 241.058,
+      "end": 247.874,
+      "pause_after_ms": 400
+    }
+  ]
+}

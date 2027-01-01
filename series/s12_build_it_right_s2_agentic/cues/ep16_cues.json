@@ -1,0 +1,171 @@
+{
+  "series_id": "s12",
+  "ep_num": "16",
+  "slug": "twelve_universal_agent_invariants_capstone",
+  "title": "Blueprint 32 (Finale): The 12 Universal Production Agent Invariants & 5-Layer Test Gate",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 318.436,
+  "act_starts": [
+    0.35,
+    51.444,
+    102.514,
+    147.296,
+    194.96,
+    230.862,
+    277.3
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "32 Blueprints Down: Why Every AI Failure Breaks The Same 12 Laws",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Invariants 1 To 4: Truth, Math & Side-Effect Walls",
+      "start_sec": 51.444
+    },
+    {
+      "act_num": 3,
+      "label": "Invariants 5 To 8: Blast Radius, Bounds & Browser Trust",
+      "start_sec": 102.514
+    },
+    {
+      "act_num": 4,
+      "label": "Invariants 9 To 12: Collaboration, Objectivity & Honest Degradation",
+      "start_sec": 147.296
+    },
+    {
+      "act_num": 5,
+      "label": "Picking The Narrowest Framework Without Hype",
+      "start_sec": 194.96
+    },
+    {
+      "act_num": 6,
+      "label": "The 5-Layer Verification & Testing Gate Before Merge",
+      "start_sec": 230.862
+    },
+    {
+      "act_num": 7,
+      "label": "Series 12 Complete: What Comes Next On Our Road To 25 Hours",
+      "start_sec": 277.3
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.27,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "walkaround",
+      "start": 27.02,
+      "end": 51.044,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "invariants",
+      "start": 51.444,
+      "end": 89.484,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "embarrassments",
+      "start": 90.234,
+      "end": 102.114,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "containment",
+      "start": 102.514,
+      "end": 134.338,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "partner",
+      "start": 134.738,
+      "end": 146.546,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "craft",
+      "start": 147.296,
+      "end": 181.364,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "airplane",
+      "start": 182.464,
+      "end": 194.56,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "narrowest",
+      "start": 194.96,
+      "end": 220.76,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "substitutes",
+      "start": 221.16,
+      "end": 230.112,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "layers",
+      "start": 230.862,
+      "end": 260.478,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "smoke",
+      "start": 261.228,
+      "end": 276.9,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "congratulations",
+      "start": 277.3,
+      "end": 307.288,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 308.388,
+      "end": 317.436,
+      "pause_after_ms": 400
+    }
+  ]
+}

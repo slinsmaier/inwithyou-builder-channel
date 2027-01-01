@@ -1,0 +1,201 @@
+{
+  "series_id": "s12",
+  "ep_num": "06",
+  "slug": "multi_mcp_devops_and_oncall_copilot",
+  "title": "Blueprint 22: Least-Privilege Multi-MCP DevOps & On-Call Copilot",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 387.378,
+  "act_starts": [
+    0.35,
+    82.422,
+    140.358,
+    200.38,
+    257.666,
+    300.48,
+    333.742,
+    353.564
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Cutting 2 AM On-Call Triage From 40 Minutes to 4",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Why Mega-Agents Fail on MCP (Schema Bloat + Blast Radius)",
+      "start_sec": 82.422
+    },
+    {
+      "act_num": 3,
+      "label": "The Framework-Free Bounded MCP Bridge (Allowlists, Truncation & Budgets)",
+      "start_sec": 140.358
+    },
+    {
+      "act_num": 4,
+      "label": "The Read-Only Autonomous QA & PR Review Team + Shared Verdict Store",
+      "start_sec": 200.38
+    },
+    {
+      "act_num": 5,
+      "label": "Observability, PII Log Scrubbing & Incident Action Drafts",
+      "start_sec": 257.666
+    },
+    {
+      "act_num": 6,
+      "label": "Offline Testing & Keyless CI Tool-Allowlist Audits",
+      "start_sec": 300.48
+    },
+    {
+      "act_num": 7,
+      "label": "All-Keys Mega-Agent vs. Least-Privilege Scoped Specialists",
+      "start_sec": 333.742
+    },
+    {
+      "act_num": 8,
+      "label": "Blueprint 22 Approved: Route Narrowly, Allowlist Read-Only, Bound Everything",
+      "start_sec": 353.564
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 29.678,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "tabs",
+      "start": 30.428,
+      "end": 58.268,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "specialist",
+      "start": 58.668,
+      "end": 81.672,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "bloat",
+      "start": 82.422,
+      "end": 112.074,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "following",
+      "start": 113.174,
+      "end": 139.958,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "bridge",
+      "start": 140.358,
+      "end": 184.182,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "topology",
+      "start": 184.932,
+      "end": 199.98,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "verdict",
+      "start": 200.38,
+      "end": 234.532,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "approve",
+      "start": 234.932,
+      "end": 256.916,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "catch",
+      "start": 257.666,
+      "end": 278.882,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "rollback",
+      "start": 279.632,
+      "end": 300.08,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "list",
+      "start": 300.48,
+      "end": 317.568,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "apply",
+      "start": 317.968,
+      "end": 332.992,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "sres",
+      "start": 333.742,
+      "end": 345.046,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "great",
+      "start": 345.446,
+      "end": 352.814,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "route",
+      "start": 353.564,
+      "end": 366.956,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 367.356,
+      "end": 386.028,
+      "pause_after_ms": 750
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "series_id": "s12",
+  "ep_num": "04",
+  "slug": "blind_panel_ma_legal_data_room",
+  "title": "Blueprint 20: Blind-Panel M&A & Legal Due Diligence Data Room",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 412.41,
+  "act_starts": [
+    0.35,
+    79.686,
+    150.198,
+    205.204,
+    256.922,
+    301.608,
+    354.19,
+    378.692
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Screening 1,800 M&A Contracts Inside 14 Days",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Round 1 & Round 2: Eliminating Both Single-Model Blind Spots & Groupthink",
+      "start_sec": 79.686
+    },
+    {
+      "act_num": 3,
+      "label": "Zero-Data-Retention, Local Ollama Tier & Deal-Walled Vaults",
+      "start_sec": 150.198
+    },
+    {
+      "act_num": 4,
+      "label": "Compute Economics: Elastic Snapshot Fleets (Don't Pay for Idle Waiters!)",
+      "start_sec": 205.204
+    },
+    {
+      "act_num": 5,
+      "label": "Deterministic Routing & Cost Tiering Across 1,800 Documents",
+      "start_sec": 256.922
+    },
+    {
+      "act_num": 6,
+      "label": "The Human Counsel Liability Boundary & Clean Deal Destruction",
+      "start_sec": 301.608
+    },
+    {
+      "act_num": 7,
+      "label": "Single-Model Skim vs. Blind-Panel Elastic Data Room",
+      "start_sec": 354.19
+    },
+    {
+      "act_num": 8,
+      "label": "Blueprint 20 Approved: Blind Fan-Out, Anonymized Debate, Deal Vaults",
+      "start_sec": 378.692
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.894,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "acquisition",
+      "start": 27.644,
+      "end": 56.684,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "binders",
+      "start": 57.084,
+      "end": 78.936,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "anchoring",
+      "start": 79.686,
+      "end": 122.562,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "majority",
+      "start": 123.662,
+      "end": 149.798,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "nda",
+      "start": 150.198,
+      "end": 164.574,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "enforce",
+      "start": 164.974,
+      "end": 204.454,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "idle",
+      "start": 205.204,
+      "end": 222.148,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "snapshot",
+      "start": 222.548,
+      "end": 256.172,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "funnel",
+      "start": 256.922,
+      "end": 287.186,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "deterministic",
+      "start": 287.586,
+      "end": 300.858,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "final",
+      "start": 301.608,
+      "end": 337.152,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "poison",
+      "start": 337.902,
+      "end": 353.79,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "corp",
+      "start": 354.19,
+      "end": 366.142,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "whenever",
+      "start": 366.542,
+      "end": 377.942,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 8,
+      "speaker": "Sam",
+      "trigger_word": "isolate",
+      "start": 378.692,
+      "end": 395.492,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 8,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 395.892,
+      "end": 411.06,
+      "pause_after_ms": 750
+    }
+  ]
+}

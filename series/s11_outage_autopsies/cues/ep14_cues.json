@@ -1,0 +1,179 @@
+{
+  "series_id": "s11",
+  "ep_num": "14",
+  "slug": "the_overprivileged_rag_bot_hr_leak",
+  "title": "The Company Wiki AI Bot That Summarized Confidential Layoff & Executive Pay Docs",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 281.9,
+  "act_starts": [
+    0.35,
+    52.194,
+    98.13,
+    136.648,
+    187.058,
+    224.088,
+    250.462
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box Hour 36: A Normal Question Pulls a Confidential Board Memo",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: Giving the Lobby Kiosk the Master Safe Key",
+      "start_sec": 52.194
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Blanket Ingestion + Unfiltered Vector Search",
+      "start_sec": 98.13
+    },
+    {
+      "act_num": 4,
+      "label": "The 4-Wall Permission-Aware RAG Architecture",
+      "start_sec": 136.648
+    },
+    {
+      "act_num": 5,
+      "label": "The Cross-Role Canary Test That Proves Zero Leakage",
+      "start_sec": 187.058
+    },
+    {
+      "act_num": 6,
+      "label": "God-Mode Flat Crawler vs. Pre-LLM ACL-Filtered RAG",
+      "start_sec": 224.088
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: Allowlist Sources, Enforce Pre-LLM ACLs, Run Canaries",
+      "start_sec": 250.462
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 13.094,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "admin",
+      "start": 13.844,
+      "end": 39.692,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "within",
+      "start": 40.092,
+      "end": 51.444,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "kiosk",
+      "start": 52.194,
+      "end": 80.502,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "prompt",
+      "start": 81.602,
+      "end": 97.73,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "saboo",
+      "start": 98.13,
+      "end": 123.042,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "remember",
+      "start": 123.442,
+      "end": 135.898,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "allowlist",
+      "start": 136.648,
+      "end": 157.972,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "before",
+      "start": 158.722,
+      "end": 186.658,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "canary",
+      "start": 187.058,
+      "end": 210.314,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "ultra",
+      "start": 210.714,
+      "end": 223.338,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "boundary",
+      "start": 224.088,
+      "end": 240.048,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "never",
+      "start": 240.448,
+      "end": 249.712,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "allowlist",
+      "start": 250.462,
+      "end": 265.366,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 265.766,
+      "end": 280.55,
+      "pause_after_ms": 750
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "02",
+  "slug": "sizing_tradeoffs_and_monolith_charter",
+  "format": "capstone",
+  "phase": "Phase 1 · Discovery, Sizing & Architecture Blueprint",
+  "title": "Capstone Ch 02: Sizing Trade-Offs & Our Monolith-First Architecture Charter",
+  "youtube_title": "Corporate Builder Capstone Ch 02: Monolith vs Microservices & Real Sizing Trade-Offs For 450 Staff",
+  "mental_model": "Choosing A Solid 2-Story Steel Frame Over A 90-Story Skyscraper Rig For A 450-Person HQ",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 430,
+  "corporate_hook": "A well-meaning contractor proposes Kubernetes, Kafka, Pinecone, MongoDB, and six microservices for Meridian's 450-person internal Spend Hub. Clara and Sam apply Series 01's 4-Axis Trade-Off Lens to lock a fast, boring Modular Monolith + Single Managed Postgres + Object Storage stack.",
+  "tags": [
+    "modular monolith vs microservices corporate app",
+    "system architecture sizing trade offs",
+    "postgres pgvector single database architecture",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 02",
+    "phase_tag": "ARCHITECTURE SIZING",
+    "headline": "Size Meridian Smartly",
+    "graphic_kicker": "450 USERS · 1 MONOLITH · 1 DB",
+    "graphic_big": "1 STACK",
+    "graphic_sub": "KILL RESUME-DRIVEN BLOAT"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Scaffolding Kubernetes, Kafka, a separate vector database, NoSQL, and 6 microservices for a 450-user corporate app. Or cutting SSO, Postgres backups, and audit logs to ship a fragile weekend demo.",
+    "production_fix": "Size strictly to real load (450 staff, ~40 peak concurrent users, ~15,000 contracts/invoices): 1 stateless Modular Monolith container service (Cloud Run/ECS), 1 managed PostgreSQL database (+ `JSONB`, `pgvector`, RLS, PgBouncer), 1 Redis queue/cache, and encrypted S3/GCS Object Storage: with explicit numeric revisit triggers.",
+    "prompt_to_probe_ai": "Produce a 1-page Architecture Sizing & Trade-Off Charter for Meridian Global (450 employees, 40 peak concurrent users, 15,000 PDFs, US+EU residency): reject resume-driven microservices, evaluate our Modular Monolith + single managed Postgres + Object Storage stack across Speed, Safety, Cost, and Simplicity, and define exact numeric revisit thresholds.",
+    "arb_infosec_question": "Why are we running one modular service and one Postgres database instead of separate vector and microservice clusters: and what exact load metric would trigger splitting later?",
+    "agent_rule": "Size corporate stacks to verified user count and peak concurrency: default to a stateless Modular Monolith plus single managed Postgres (`pgvector` + `JSONB`) and encrypted Object Storage, documenting explicit numeric revisit triggers."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Contractor's 7-Microservice Proposal For 450 Employees",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Kill Resume Bloat",
+        "stat": "40 Peak Users!",
+        "stat_label": "Does Not Need Kubernetes + Kafka",
+        "sub": "BORING TECH SHIPS 5X FASTER",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp opening tackling classic enterprise over-engineering head-on",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Two of our Meridian Global Capstone! Yesterday we locked our Discovery Brief and CFO Pilot Charter. Today an external agency pitches their architecture diagram for our 450-person Spend Hub: six microservices on Kubernetes, Apache Kafka, MongoDB, Pinecone, and Elasticsearch! Annual infrastructure plus ops staffing: 320,000 dollars BEFORE processing a single contract!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "checking real traffic math cleanly like a disciplined builder",
+          "trigger_word": "concurrent",
+          "pause_after_ms": 400,
+          "text": "Let us do thirty seconds of real arithmetic! Meridian has 450 total employees across twelve countries. Even during quarter-end close, peak concurrent users will sit around FORTY people clicking buttons at once! Total stored documents over five years: fifteen thousand PDFs! That traffic barely tickles ONE modern server!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Our Locked Meridian Stack: 4 Boring Pieces That Scale To 100x",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Meridian Core Stack",
+        "nodes": [
+          "1. Modular Monolith",
+          "2. Postgres + pgvector",
+          "3. S3 / GCS PDFs",
+          "4. Redis + AI Proxy"
+        ],
+        "highlight_index": 1,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "laying out the razor-clean 4-component corporate production stack",
+          "trigger_word": "monolith",
+          "pause_after_ms": 1100,
+          "text": "Watch how we slash that 320,000-dollar monster down to roughly 600 dollars a month with BETTER security and ten-times faster shipping! <short pause> Component One: a clean stateless Modular Monolith deployed on managed containers (Cloud Run or ECS) with auto-scaling from two to ten boxes! Component Two: ONE managed PostgreSQL database handling relational ledgers, `JSONB` metadata, `pgvector` embeddings, and Row-Level Security atomically! Component Three: encrypted S3 or Cloud Storage for raw PDF binaries! Component Four: managed Redis powering background PDF queues and rate limits!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "pointing out why single Postgres beats stitching three separate databases",
+          "trigger_word": "atomic",
+          "pause_after_ms": 400,
+          "text": "Look at the massive hidden bonus of keeping relational contracts, permissions, AND `pgvector` embeddings inside ONE Postgres database! When Procurement archives an expired vendor contract, both the contract row and every AI vector chunk update inside ONE atomic transaction with zero cross-database drift!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "What 'Modular Monolith' Actually Means (Clean Folders, Zero Network Hop Tax)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Modular Folder Map",
+        "slip_title": "meridian/modules/",
+        "lines": [
+          "contracts/ (PDFs + Alerts)",
+          "invoices/ (Rate Math)",
+          "agents/ (RAG + Panel)",
+          "governance/ (SSO + RLS)"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining Modular Monolith cleanly so non-engineers never confuse it with spaghetti",
+          "trigger_word": "modular",
+          "pause_after_ms": 400,
+          "text": "Why do we say MODULAR Monolith instead of giant spaghetti ball? Inside one clean Git repository and one deployable container, code splits cleanly into four isolated domain folders: `contracts`, `invoices`, `agents`, and `governance`! Each module exposes crisp typed Python interfaces with zero messy cross-table hacks!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining the massive operational win for a lean team",
+          "trigger_word": "deploy",
+          "pause_after_ms": 750,
+          "text": "You get one CI pipeline, one atomic deploy, and one clean database transaction boundary! Local tests run on a laptop in four seconds, yet any folder can split out cleanly three years from now!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The 4-Axis Trade-Off Matrix We Hand To The ARB & CFO",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "4-Axis Trade-Offs",
+        "bad_tag": "7 SERVICES",
+        "bad_text": "6-Month Setup",
+        "bad_meta": "Fragile At 40 Users",
+        "good_tag": "MONOLITH",
+        "good_text": "6-Week Ship",
+        "good_meta": "Safe · $600/Mo",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "scoring our choice explicitly across Speed, Safety, Cost, and Simplicity",
+          "trigger_word": "axes",
+          "pause_after_ms": 750,
+          "text": "Document our four trade-off axes right in the Architecture Charter! Speed: pilot live in six weeks! Safety: ZERO shortcuts: full Okta SSO, Postgres RLS, PITR backups, ZDR cloud AI, and immutable audit logs on day one! Cost: under 600 dollars a month in base cloud spend! Simplicity: ONE engineer can debug the entire stack cleanly at two PM or two AM!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "calling out the crucial non-negotiable safety floor",
+          "trigger_word": "security",
+          "pause_after_ms": 400,
+          "text": "Notice what we refused to trade away for speed! Never drop SSO, encrypted backups, parameterized SQL, or human payout gates just because it is a sixty-day pilot! Boring simplicity cuts infrastructure theater, NEVER security!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Documenting Explicit Numeric Revisit Triggers (Answering 'Will It Scale?')",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Scale Triggers",
+        "rungs": [
+          ">2M Vectors -> Split",
+          ">60% CPU -> Replica",
+          ">500/m -> Workers",
+          "Today: 100x Room"
+        ],
+        "highlight_index": 3,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing how numeric revisit triggers shut down hypothetical scaling debates",
+          "trigger_word": "triggers",
+          "pause_after_ms": 400,
+          "text": "Every Architecture Review Board asks 'Wait: what happens if Meridian acquires three companies and grows ten times bigger?' Answer with three crisp numeric Revisit Triggers! We add a Postgres read replica ONLY if sustained DB CPU passes sixty percent! We split PDF workers onto a dedicated pool ONLY if queues exceed five hundred jobs per minute! We revisit dedicated vector databases ONLY past two million chunks!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "confirming we already plan two regional deployments (US + EU) cleanly",
+          "trigger_word": "regional",
+          "pause_after_ms": 750,
+          "text": "Meridian serves Germany right alongside the United States. Our lean Terraform template deploys the exact same four-piece stack in US-East and Frankfurt EU-Central for strict regional residency!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 02 Locked: Boring Monolith, Single Postgres, Clear Revisit Math",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 02 Complete",
+        "stamp": "MONOLITH LOCKED",
+        "sub": "4 Boring Pieces · 100x Headroom · Full Day-1 Security",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Chapter 03 (1-Page PRD & Non-Functional Spec)",
+          "trigger_word": "rig",
+          "pause_after_ms": 1100,
+          "text": "Chapter Two is locked! <short pause> We rejected a 320,000-dollar microservice rig for a crisp Modular Monolith, single Postgres with `pgvector`, encrypted Object Storage, and numeric revisit triggers! Next up in Chapter Three: writing our razor-sharp 1-Page PRD and Non-Functional Spec locking SLAs, latency, and exact acceptance tests!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Download Meridian Global's full 4-Axis Sizing Charter inside the Chapter Two study guide! See you in Chapter Three!"
+        }
+      ]
+    }
+  ]
+}

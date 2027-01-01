@@ -1,0 +1,179 @@
+{
+  "series_id": "s12",
+  "ep_num": "11",
+  "slug": "deep_research_account_dossier_canvas",
+  "title": "Blueprint 27: Autonomous Enterprise Account Dossier & Deep Research Canvas",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 293.326,
+  "act_starts": [
+    0.35,
+    63.558,
+    107.404,
+    147.146,
+    190.274,
+    227.04,
+    257.062
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Napkin Request: Killing 6-Hour Pre-Call Research Fire Drills",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Shared-State Research Canvas Over AG-UI / CopilotKit",
+      "start_sec": 63.558
+    },
+    {
+      "act_num": 3,
+      "label": "Role-Specialized Fan-Out + Smart Model Tiering",
+      "start_sec": 107.404
+    },
+    {
+      "act_num": 4,
+      "label": "The Data-Leak Wall: Never Put Private CRM Notes In Web Queries",
+      "start_sec": 147.146
+    },
+    {
+      "act_num": 5,
+      "label": "Quote-Pinned Citations & Hiding Unresolved Panels",
+      "start_sec": 190.274
+    },
+    {
+      "act_num": 6,
+      "label": "Human Draft Gate Before Exporting To CRM Or Slides",
+      "start_sec": 227.04
+    },
+    {
+      "act_num": 7,
+      "label": "Takeaway: Live Co-Edited Evidence Beats Wall-Of-Text Chat",
+      "start_sec": 257.062
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 22.886,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "filings",
+      "start": 23.636,
+      "end": 43.268,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "glass",
+      "start": 43.668,
+      "end": 62.808,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "deltas",
+      "start": 63.558,
+      "end": 92.478,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "edit",
+      "start": 93.228,
+      "end": 107.004,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "tiering",
+      "start": 107.404,
+      "end": 133.228,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "budget",
+      "start": 133.628,
+      "end": 146.396,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "leak",
+      "start": 147.146,
+      "end": 166.862,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "separate",
+      "start": 167.962,
+      "end": 189.874,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "private",
+      "start": 190.274,
+      "end": 210.89,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "provenance",
+      "start": 211.29,
+      "end": 226.29,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "draft",
+      "start": 227.04,
+      "end": 244.344,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "fixtures",
+      "start": 245.094,
+      "end": 256.662,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "canvas",
+      "start": 257.062,
+      "end": 280.57,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 281.67,
+      "end": 292.326,
+      "pause_after_ms": 400
+    }
+  ]
+}

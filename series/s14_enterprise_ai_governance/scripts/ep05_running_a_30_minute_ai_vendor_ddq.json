@@ -1,0 +1,220 @@
+{
+  "series_id": "s14",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "ep_num": "05",
+  "slug": "running_a_30_minute_ai_vendor_ddq",
+  "format": "core_course",
+  "phase": "Phase 2 · AI Procurement, Legal Contracts & IP Safety",
+  "title": "Running A 30-Minute AI Vendor Security & Privacy Diligence Review",
+  "youtube_title": "Enterprise AI Governance Ep 05: The 30-Minute AI Vendor Security Review (10 Killer Questions)",
+  "mental_model": "Used-Car Mechanic Pre-Purchase Inspection Checking The Engine Under The Paint",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · GOVERNANCE & OPS LEAD",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "Traditional 300-question security spreadsheets take eight weeks and still miss AI-specific flaws like cross-tenant vector bleed and unguarded prompt logs. Clara and Sam show non-engineers how 10 surgical questions expose weak AI vendors in one 30-minute diligence call.",
+  "tags": [
+    "ai vendor security questionnaire diligence",
+    "soc2 type 2 trust center review",
+    "ai saas tenant isolation diligence",
+    "third party risk management ai",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S14 · EP 05",
+    "phase_tag": "VENDOR DILIGENCE",
+    "headline": "30-Min AI Vendor Check",
+    "graphic_kicker": "10 SURGICAL QUESTIONS · NO FLUFF",
+    "graphic_big": "10 Q'S",
+    "graphic_sub": "SPOT WEAK AI VENDORS FAST"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Assuming a shiny 'SOC2 Compliant' homepage badge guarantees safe AI architecture, or emailing a bloated 300-row legacy IT questionnaire that never asks about vector isolation, evals, or prompt retention.",
+    "production_fix": "Run a focused 30-minute AI Vendor Diligence Check: inspect real SOC2 Type II report scope & bridge letters, verify tenant isolation across SQL + vector stores + caches, check SSO/SCIM + RBAC granularity, confirm prompt-injection & refusal tests, and verify regional data residency plus incident SLAs.",
+    "prompt_to_probe_ai": "Prepare a 30-minute AI Vendor Diligence Scorecard for evaluating Vendor X: list 10 sharp AI-specific technical & security questions covering SOC2 Type II scope, vector/RAG tenant isolation, ZDR subprocessor chain, SSO/SCIM, prompt-injection defense, and data deletion, with explicit Red-Flag vs. Green-Flag answer rubrics.",
+    "arb_infosec_question": "Does the vendor's SOC2 Type II report actually cover their new AI agent and vector database cluster. or only their legacy core web app from two years ago?",
+    "agent_rule": "Never rely solely on homepage compliance badges or legacy IT spreadsheets; run a 10-question AI-specific vendor check verifying SOC2 Type II scope, vector tenant isolation, SSO/SCIM, ZDR chain, and deletion proofs."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why A 300-Row Security Spreadsheet Still Misses Fatal AI Bugs",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Legacy Sheets Miss AI",
+        "stat": "10 Qs > 300 Rows",
+        "stat_label": "Probe Vectors, Prompts & Tenants",
+        "sub": "LOOK UNDER THE SOC2 BADGE",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "sharp opening contrasting bureaucratic checklists with real diligence",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Five! Here is a painful procurement truth! A vendor can ace a 300-question legacy spreadsheet covering firewalls and office badges. Meanwhile they still dump every customer's confidential PDFs into ONE unfiltered shared vector index!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the used-car mechanic pre-purchase inspection mental model",
+          "trigger_word": "mechanic",
+          "pause_after_ms": 400,
+          "text": "Picture our mental model: A Veteran Mechanic Running A Thirty-Minute Pre-Purchase Inspection Under The Hood! <short pause> Ignore the shiny fresh paint on the trust page! Ten surgical questions tell you in thirty minutes whether an AI vendor built a vault or a cardboard demo!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Questions 1 To 3: Real SOC2 Type II Scope, Pen Tests & Subprocessors",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Check 1-3: Baseline",
+        "rungs": [
+          "Q1: SOC2 Type II Scope?",
+          "Q2: AI Pen-Test Summary?",
+          "Q3: All Subprocessors?",
+          "Flag: Type I Or Stale"
+        ],
+        "highlight_index": 0,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining the exact baseline traps inside SOC2 badges",
+          "trigger_word": "scope",
+          "pause_after_ms": 750,
+          "text": "Start with Questions One through Three! Question One: 'Share your actual SOC2 Type II report. NOT Type One. and confirm the audit scope explicitly includes your new AI pipeline!' Many vendors flaunt a SOC2 badge covering ONLY their old billing app! Question Two: 'Share the executive summary of your latest third-party penetration test, including prompt-injection checks!' Question Three: 'Name every LLM provider, vector DB, and logging tool that sees our prompts!'"
+        },
+        {
+          "speaker": "Sam",
+          "style": "calling out the subtle Type I vs Type II distinction clearly",
+          "trigger_word": "months",
+          "pause_after_ms": 400,
+          "text": "Quick reminder for non-engineers: SOC2 Type One only checks that policies EXIST on one single day! Type Two verifies those controls actually operated cleanly over six to twelve straight months!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Questions 4 To 6: Tenant Isolation Across SQL, Vectors & Caches",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Check 4-6: Isolation",
+        "left_tag": "CUSTOMER A",
+        "left_text": "SQL + Vector + Redis",
+        "wall_text": "PROVE WALL",
+        "right_tag": "CUSTOMER B",
+        "right_text": "Zero Cross-Retrieval",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "asking the single sharpest technical question that separates pros from wrappers",
+          "trigger_word": "vector",
+          "pause_after_ms": 400,
+          "text": "Now pop the hood with Questions Four through Six! Question Four: 'How do you isolate Customer A from Customer B inside your database, your vector search index, AND your semantic cache?' Question Five: 'Do you enforce document-level ACL permissions inside RAG retrieval, or does every employee see every uploaded company doc?' Question Six: 'Are encryption keys managed per tenant, and which cloud region hosts our data?'"
+        },
+        {
+          "speaker": "Clara",
+          "style": "revealing the instant red-flag answer to listen for on Zoom",
+          "trigger_word": "hesitates",
+          "pause_after_ms": 1100,
+          "text": "Listen closely to HOW they answer Question Four! <short pause> Pros answer in ten seconds: 'Postgres RLS plus per-tenant vector namespaces tested in CI!' If the vendor hesitates and says 'We filter by org ID in our prompt template,' close the laptop politely and move on!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Questions 7 To 10: Identity, Guardrails, Evals & Exit Speed",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Q7-10: Ops",
+        "slip_title": "DDQ_7_10.txt",
+        "lines": [
+          "Q7: SSO + SCIM?",
+          "Q8: Human Gate?",
+          "Q9: Accuracy Evals?",
+          "Q10: 30d Purge?"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "running cleanly through the final four operational questions",
+          "trigger_word": "scim",
+          "pause_after_ms": 750,
+          "text": "Close the thirty-minute call with Questions Seven through Ten! Question Seven: 'Do you support SAML SSO, SCIM instant offboarding, and exportable audit logs without a crazy 'enterprise tax'?' Question Eight: 'Can we cap spend and require human approval before your agent executes writes or sends emails?' Question Nine: 'How do you evaluate hallucinations before shipping prompt updates?' Question Ten: 'What is your breach-notification window, and how fast do our embeddings purge on exit?'"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting how fast good vendors appreciate crisp informed buyers",
+          "trigger_word": "diagrams",
+          "pause_after_ms": 400,
+          "text": "Great engineering-led vendors actually LOVE those ten questions. they hand over clean architecture diagrams in five minutes! Only hand-waving hype wrappers squirm!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Scoring Green / Yellow / Red Without Blocking Lean Innovation",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Score Proportionally",
+        "bad_tag": "RED STOP",
+        "bad_text": "No Isolation + PII",
+        "bad_meta": "Block Launch",
+        "good_tag": "YELLOW",
+        "good_text": "Public Pilot Only",
+        "good_meta": "Re-Audit Later",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing how to score startups fairly by data sensitivity",
+          "trigger_word": "proportionally",
+          "pause_after_ms": 400,
+          "text": "Score proportionally to data tier! A tiny three-person AI design tool used ONLY on public marketing blog posts does not need a Fortune 500 bank audit! A vendor ingesting customer contracts, HR records, or ERP invoices MUST score green across all ten questions!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "recording conditional approvals with concrete follow-up dates",
+          "trigger_word": "tracker",
+          "pause_after_ms": 750,
+          "text": "Log any yellow findings inside a simple ninety-day follow-up tracker so startups that promise 'SCIM ships next quarter' actually deliver before renewal! Re-run your quick ten-question check once a year before major renewals whenever a SaaS vendor launches brand-new autonomous agent features!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: 10 Sharp Questions Beat 300-Row Bureaucracy",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 05 Rule",
+        "stamp": "INSPECT UNDER HOOD",
+        "sub": "SOC2 Scope · Vector Isolation · ZDR · 30m Call",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 06 (Copyright, IP & Open-Source)",
+          "trigger_word": "hood",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Five! <short pause> Skip bloated legacy questionnaires and inspect under the hood in thirty minutes using our ten surgical AI vendor questions! Next up in Episode Six: Copyright, IP ownership, and Open-Source License traps in AI-generated code and marketing assets!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly wrap-up",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Download our printable 10-Question AI Vendor Scorecard with Green/Red rubrics inside the Episode Five study guide!"
+        }
+      ]
+    }
+  ]
+}

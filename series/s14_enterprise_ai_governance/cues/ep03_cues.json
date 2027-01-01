@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "03",
+  "slug": "eu_ai_act_and_nist_rmf_plain_english",
+  "title": "The EU AI Act & NIST AI RMF In Plain English (4 Risk Tiers)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 257.97,
+  "act_starts": [
+    0.35,
+    39.624,
+    101.256,
+    144.574,
+    187.748,
+    224.298
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The RFP Questionnaire That Froze A $500K European Deal",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The EU AI Act's 4 Risk Tiers In 45 Seconds",
+      "start_sec": 39.624
+    },
+    {
+      "act_num": 3,
+      "label": "NIST AI RMF: The 4 Practical Verbs Every US Enterprise Buyer Loves",
+      "start_sec": 101.256
+    },
+    {
+      "act_num": 4,
+      "label": "The 1-Page Corporate AI System Registry (Your Secret Audit Weapon)",
+      "start_sec": 144.574
+    },
+    {
+      "act_num": 5,
+      "label": "Proportional Governance: Fast Lane For Low Risk, Rigor For High Risk",
+      "start_sec": 187.748
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Register Every AI App, Classify Risk Tier, Govern Proportionally",
+      "start_sec": 224.298
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 22.214,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "harm",
+      "start": 22.964,
+      "end": 39.224,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "banned",
+      "start": 39.624,
+      "end": 83.796,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "ninety",
+      "start": 84.896,
+      "end": 100.856,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "verbs",
+      "start": 101.256,
+      "end": 126.984,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "already",
+      "start": 127.384,
+      "end": 143.824,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "registry",
+      "start": 144.574,
+      "end": 173.254,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "override",
+      "start": 174.004,
+      "end": 187.348,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "proportionally",
+      "start": 187.748,
+      "end": 206.732,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "iso",
+      "start": 207.132,
+      "end": 223.548,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "register",
+      "start": 224.298,
+      "end": 249.15,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 250.25,
+      "end": 256.97,
+      "pause_after_ms": 400
+    }
+  ]
+}

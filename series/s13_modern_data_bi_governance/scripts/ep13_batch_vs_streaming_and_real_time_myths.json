@@ -1,0 +1,222 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "13",
+  "slug": "batch_vs_streaming_and_real_time_myths",
+  "format": "core_course",
+  "phase": "Phase 5 · Streaming, Experiments, AI Data & FinOps",
+  "title": "Batch vs. Streaming & The Real-Time Cost Myth",
+  "youtube_title": "Modern Data Platforms Ep 13: Batch vs. Micro-Batch vs. Real-Time Streaming (Save 10x Cost)",
+  "mental_model": "Scheduled Freight Trains vs. Dedicated Helicopter Couriers For Fresh Milk",
+  "accent": "ochre",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "A stakeholder asks for 'real-time dashboards' during kickoff, and engineering spends four months building a Kafka streaming cluster that triples cloud bills for a metric humans only check every Monday morning. Clara and Sam show how to pick cleanly between nightly batch, 15-minute micro-batch, and true sub-second streaming.",
+  "tags": [
+    "batch vs streaming data engineering plain english",
+    "kafka vs micro batch cost comparison",
+    "when do you need real time analytics",
+    "modern data stack finops",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 13",
+    "phase_tag": "LATENCY VS COST",
+    "headline": "The Real-Time Myth",
+    "graphic_kicker": "NIGHTLY · 15-MIN · STREAMING",
+    "graphic_big": "10X CHEAPER",
+    "graphic_sub": "MATCH LATENCY TO DECISIONS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Defaulting to Kafka, Flink, or real-time streaming pipelines simply because a stakeholder casually asked for 'live numbers,' multiplying infrastructure cost and operational pager load by 10x.",
+    "production_fix": "Match pipeline latency strictly to human or automated decision cadence: Nightly Batch for Finance and executive KPIs, 15-Minute Micro-Batch for Sales CRM and support queues, and true Sub-Second Streaming strictly for fraud blocks, live pricing, or real-time ops alerts.",
+    "prompt_to_probe_ai": "Challenge our latency requirement before designing ingestion: ask what exact human or automated action happens within 60 seconds of a new row arriving, compare 12-month cost and on-call burden across Nightly Batch, 15-Minute Micro-Batch, and Streaming, and default to the slowest tier that still satisfies the business action.",
+    "arb_infosec_question": "Does a single automated workflow or human decision genuinely fail if this dashboard updates every 15 minutes instead of every 500 milliseconds?",
+    "agent_rule": "Never build sub-second streaming infrastructure without a proven sub-minute business action; default to Nightly Batch or 15-Minute Micro-Batch and document the latency-cost trade-off."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Casual 'Make It Real-Time' Request That Tripled The Data Budget",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Real-Time Tax",
+        "stat": "10x Cost Jump",
+        "stat_label": "Streaming For A Monday Meeting",
+        "sub": "ASK: WHO ACTS IN 60 SECONDS?",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp opening calling out the most expensive casual phrase in corporate meetings",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Thirteen! Two casual words blow up corporate data budgets faster than anything else: 'Make it real-time!' A VP asks for a live sales dashboard in kickoff. Engineering dutifully stands up Kafka brokers, streaming workers, and twenty-four-seven on-call rotations. Three months later, usage logs show executives only open that chart once a week on Monday at nine AM!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "introducing the freight train vs helicopter courier mental model",
+          "trigger_word": "helicopter",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Scheduled Freight Trains versus Dedicated Helicopter Couriers! <short pause> Helicopters save lives for trauma hospitals and credit-card fraud blocks! Hiring a helicopter to deliver printer paper every thirty seconds when the mailroom opens once a day is pure budget bonfire!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The 3 Latency Tiers: Match Refresh Speed To Decision Cadence",
+      "visual": {
+        "layout": "ladder",
+        "headline": "3 Latency Tiers",
+        "rungs": [
+          "Nightly: Board & Finance",
+          "15-Min: Sales & Support",
+          "Sub-Sec: Fraud & Inventory",
+          "Rule: Pick Slowest Fit"
+        ],
+        "highlight_index": 1,
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "laying out exact plain-English decision thresholds for all 3 tiers",
+          "trigger_word": "cadence",
+          "pause_after_ms": 1100,
+          "text": "Map every dataset cleanly to its true human or machine decision cadence! <short pause> Tier One is Nightly Batch: perfect for ARR, margins, board decks, and cohort retention! Tier Two is Fifteen-Minute Micro-Batch: ideal for inbound lead routing, support SLA queues, and daily launch monitors! Tier Three is Sub-Second Streaming: reserved strictly for credit-card fraud blocks, live inventory holds, and automated dispatch!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting why 15-minute micro-batch feels live to humans at 10% the cost",
+          "trigger_word": "micro",
+          "pause_after_ms": 400,
+          "text": "Here is the industry secret: ninety percent of executives who say 'real-time' actually mean 'fresh since my last coffee break!' Running an incremental dbt micro-batch every fifteen minutes feels instant to humans while costing a tenth of a Kafka cluster!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Why True Streaming Costs 10x More In Operations (Not Just Cloud Bills)",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Batch vs Stream",
+        "bad_tag": "STREAM",
+        "bad_text": "3 AM Pages & Lag",
+        "bad_meta": "Hard Joins",
+        "good_tag": "MICRO-BATCH",
+        "good_text": "Simple SQL Replay",
+        "good_meta": "Calm Sleep",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "explaining the hidden engineering complexity of streaming simply",
+          "trigger_word": "order",
+          "pause_after_ms": 400,
+          "text": "Why does true streaming cost so much more than cloud servers alone? Mobile phones lose Wi-Fi and deliver events out of order forty minutes late! Joining two live event streams in flight requires tricky state windows, deduplication buffers, and specialized engineers on pager duty at three AM! Batch SQL waits calmly and processes clean slices predictably!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "making late-arriving data crystal clear for Finance teams",
+          "trigger_word": "lookback",
+          "pause_after_ms": 750,
+          "text": "Even better: micro-batch dbt models simply re-scan a rolling three-day lookback window on every run! Late Stripe refunds and delayed mobile check-ins reconcile cleanly with zero streaming headache!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "The One Discovery Question That Cuts Through Latency Hype",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Latency Gate",
+        "slip_title": "DECISION.txt",
+        "lines": [
+          "Weekly -> Nightly",
+          "Queue -> 15-Min",
+          "Fraud -> Stream",
+          "Pick Slowest Fit"
+        ],
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "handing builders the single crisp scoping question for kickoff meetings",
+          "trigger_word": "fifteen",
+          "pause_after_ms": 750,
+          "text": "Ask one calm question in every kickoff meeting: 'What exact dollar loss or operational failure happens if this number arrives fifteen minutes later instead of one second later?' Put that concrete answer right in your RFC! If nobody can name a real sub-minute action, lock the project to nightly or micro-batch immediately!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "confirming you can still keep live app UI separate from analytics",
+          "trigger_word": "operational",
+          "pause_after_ms": 400,
+          "text": "Remember: your live operational Postgres app already shows instant status for ONE single customer order! Your analytical warehouse only needs to refresh as fast as aggregate cross-company decisions actually happen! Write that latency decision directly into your data catalog so new engineers never accidentally spin up a streaming topic for a nightly report!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Event-Driven Triggers: Smart Freshness Without Polling Waste",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Smart Event Triggers",
+        "nodes": [
+          "ELT Sync Completes",
+          "Fire Orchestrator Hook",
+          "Run Incremental dbt",
+          "Zero Idle Polling"
+        ],
+        "highlight_index": 1,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "teaching event-driven batch orchestration for crisp modern pipelines",
+          "trigger_word": "timers",
+          "pause_after_ms": 400,
+          "text": "One clever optimization inside batch pipelines: stop running dumb blind timers every ten minutes when zero new files arrived! Wire your orchestrator like Dagster, Airflow, or Prefect to trigger dbt ONLY after the upstream ELT sync finishes landing fresh rows! Zero wasted compute on quiet nights!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "connecting smart triggering to visible executive trust",
+          "trigger_word": "freshness",
+          "pause_after_ms": 750,
+          "text": "Combined with our visible dashboard freshness timestamp from Episode Three, executives see fresh data fast while Finance enjoys a tiny, predictable cloud bill! Review refresh frequencies every quarter and downgrade noisy hourly pipelines that nobody inspects before noon! Calm batch schedules keep engineering focused on real product features!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Default To Batch, Earn Streaming With Real Dollars",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 13 Rule",
+        "stamp": "MATCH LATENCY TO ACTION",
+        "sub": "Nightly -> 15-Min Micro-Batch -> Stream Only On Proof",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 14 (A/B Testing Traps)",
+          "trigger_word": "earn",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Thirteen! <short pause> Match pipeline latency strictly to decision speed, use fifteen-minute micro-batch for most 'live' requests, and make true streaming earn its ten-times cost with concrete dollars! Next up in Episode Fourteen: A/B Testing and Experimentation Traps. why peeking early ruins product launches!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our 3-Tier Latency Sizing Matrix inside the Episode Thirteen study guide!"
+        }
+      ]
+    }
+  ]
+}

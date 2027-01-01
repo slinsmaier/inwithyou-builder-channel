@@ -1,0 +1,221 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "15",
+  "slug": "ai_ready_data_and_vector_sync_pipelines",
+  "format": "core_course",
+  "phase": "Phase 5 · Streaming, Experiments, AI Data & FinOps",
+  "title": "AI-Ready Data Platforms: Syncing Vector Indexes, Chunks & ACLs",
+  "youtube_title": "Modern Data Platforms Ep 15: AI-Ready Data Pipelines (Incremental Vector Sync, Deletes & ACLs)",
+  "mental_model": "Library Card Catalog Automatically Pulling Every Index Card The Second A Book Is Retired",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "A team embeds 10,000 SharePoint PDFs once during a pilot, then forgets to sync updates. six months later the AI assistant confidently quotes expired pricing and leaks revoked docs. Clara and Sam build incremental AI ingestion pipelines with content hashing, hard delete propagation, and live ACL sync.",
+  "tags": [
+    "ai ready data pipeline vector sync",
+    "rag document deletion propagation acl sync",
+    "incremental embedding pipeline content hash",
+    "pgvector data platform architecture",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 15",
+    "phase_tag": "AI DATA PIPELINES",
+    "headline": "AI-Ready Data Sync",
+    "graphic_kicker": "HASH DIFF · DELETE SYNC · ACL",
+    "graphic_big": "0 ZOMBIES",
+    "graphic_sub": "KEEP VECTOR INDEXES FRESH"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Running a one-off Python script to chunk and embed corporate documents for launch day, with zero incremental refresh, zero delete propagation, and stale static permissions frozen from launch week.",
+    "production_fix": "Treat unstructured AI indexing like a real ELT pipeline: track `doc_id`, `content_sha256`, `updated_at`, and `acl_group_ids` in a manifest table; re-embed ONLY changed files via content hashing; propagate source deletions atomically to vector chunks; and sync document ACL changes on a fast cadence.",
+    "prompt_to_probe_ai": "Design our production RAG document ingestion pipeline: (1) maintain a Postgres `doc_manifest` table tracking `doc_id`, `content_sha256`, `source_updated_at`, and `acl_groups`, (2) embed ONLY new or hash-changed documents incrementally, (3) delete orphaned vector chunks atomically when a source file is removed or archived, and (4) alert on sync lag over 60 minutes.",
+    "arb_infosec_question": "When HR deletes a confidential memo or restricts a SharePoint folder to executives only, how many minutes until our AI vector index removes those chunks and blocks unauthorized searchers?",
+    "agent_rule": "Never run one-off embedding scripts for production RAG; maintain a manifest-driven incremental sync pipeline propagating content updates, deletions, and ACL revocations on an enforced SLA."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The One-Off Pilot Script That Turned Into A Stale Zombie RAG Index",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "Stale Vector Zombies",
+        "stat": "6-Month Old PDFs",
+        "stat_label": "Deleted Docs Still Answered Live",
+        "sub": "UNSTRUCTURED DATA NEEDS ELT TOO",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp opening pinning down the #1 silent RAG failure in production",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Fifteen! Look at the quietest reason enterprise RAG bots lose trust after month three. During the pilot, a builder runs a quick script that chunks and embeds five thousand SharePoint and Notion docs. Launch day looks awesome! Six months later, pricing changed twice, HR deleted an old severance draft, and nobody re-ran the script. so the AI confidently quotes deleted 2025 policies!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the library card catalog mental model cleanly",
+          "trigger_word": "catalog",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Smart Library Card Catalog That Automatically Pulls Every Index Card The Second A Book Gets Revised Or Pulled From The Shelf! <short pause> Unstructured AI data needs the EXACT same disciplined incremental ELT lifecycle as your financial warehouse!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Document Manifest Table: Content Hashing Beats Blind Re-Embedding",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "AI Sync Manifest",
+        "slip_title": "DOC_MANIFEST.sql",
+        "lines": [
+          "doc_id: sp_9914 (PK)",
+          "content_sha256: 8f3a..c1",
+          "acl_groups: [fin, exec]",
+          "status: active | deleted"
+        ],
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "teaching the manifest + SHA-256 content hash pattern clearly",
+          "trigger_word": "manifest",
+          "pause_after_ms": 1100,
+          "text": "Put one clean Postgres `doc_manifest` table in front of your vector index! <short pause> For every file in Drive, SharePoint, or Confluence, store its `doc_id`, `content_sha256` hash, `acl_group_ids`, and `last_synced_at`! On every hourly run, skip ninety-eight percent of unchanged files for zero cents! Re-chunk and re-embed ONLY files whose SHA-256 content hash actually changed!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "highlighting the massive cost and speed savings",
+          "trigger_word": "pennies",
+          "pause_after_ms": 400,
+          "text": "Instead of burning five hundred dollars re-embedding fifty thousand PDFs every night, incremental content-hash syncing updates the thirty files edited today in forty seconds for pennies!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Atomic Delete Propagation & Zero-Orphan Chunk Replacement",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Atomic Chunk Swap",
+        "nodes": [
+          "Doc Edited Or Deleted",
+          "BEGIN Transaction",
+          "Delete Old doc_id Chunks",
+          "Insert New -> COMMIT"
+        ],
+        "highlight_index": 2,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "fixing the classic duplicate-old-and-new-version RAG bug",
+          "trigger_word": "orphan",
+          "pause_after_ms": 400,
+          "text": "Watch out for the orphan-chunk bug! If your sync job appends newly updated chunks of `Pricing_2027. pdf` without deleting the old `2026` chunks first, your RAG search retrieves BOTH versions at once and hallucinates a blended price! Always wrap `DELETE WHERE doc_id = $1` plus inserting fresh chunks inside one atomic Postgres transaction!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "making source deletion propagation mandatory for compliance",
+          "trigger_word": "vanish",
+          "pause_after_ms": 750,
+          "text": "And reconcile deleted source IDs on every sync sweep! The moment HR deletes a confidential memo from SharePoint, its chunks must vanish from your vector table on the very next cycle. zero zombie citations left behind!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Fast-Lane Permission (ACL) Sync Separate From Heavy Re-Embedding",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Decouple ACL Sync",
+        "left_tag": "CONTENT CHANGE",
+        "left_text": "Re-Chunk & Embed",
+        "wall_text": "2 LANES",
+        "right_tag": "ACL CHANGE ONLY",
+        "right_text": "Fast SQL Metadata Update",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "showing the slick architectural trick that updates permissions in seconds",
+          "trigger_word": "metadata",
+          "pause_after_ms": 750,
+          "text": "Here is an awesome speed optimization! Suppose Finance locks a folder down from `all_staff` to `exec_only` without editing a single word inside the PDFs! Never re-embed those documents just to update access! Run a fast five-minute ACL metadata sync that updates `acl_group_ids` straight in Postgres in milliseconds!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "reminding builders about the unified Postgres + pgvector advantage",
+          "trigger_word": "pgvector",
+          "pause_after_ms": 400,
+          "text": "Notice why `pgvector` right alongside `doc_manifest` and RLS tables shines here! Content, embeddings, deletes, and permissions update atomically in ONE database with zero sync lag! Keep a lightweight canary document updated every morning so an automated health test proves fresh text reaches your vector search within sixty minutes!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Monitoring AI Data Freshness Like A Tier-1 Financial Table",
+      "visual": {
+        "layout": "ladder",
+        "headline": "AI Sync Health",
+        "rungs": [
+          "Last Sync Timestamp",
+          "Alert Parse Failures",
+          "Audit Deleted Docs",
+          "Show Date On Chips"
+        ],
+        "highlight_index": 3,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "adding practical observability for PDF parse failures and stale citations",
+          "trigger_word": "corrupted",
+          "pause_after_ms": 400,
+          "text": "Log every broken password-protected PDF or corrupted scan into a dead-letter review queue instead of silently skipping it! And display each cited document's `source_updated_at` date right on the AI answer chip so employees spot stale policies immediately!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "linking AI data quality directly back to Series 13's water-plant model",
+          "trigger_word": "reservoir",
+          "pause_after_ms": 750,
+          "text": "Structured warehouse marts and unstructured RAG corpora are two pipes leaving the EXACT same governed corporate data reservoir! Treat both with the same rigor! Run a weekly automated drift test comparing total active SharePoint documents against indexed manifest rows! Catching a silent OAuth connector expiry early keeps your AI assistant sharp and accurate!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Manifest + Hash Diff + Atomic Deletes + Fast ACLs",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 15 Rule",
+        "stamp": "SYNC · DELETE · SCOPE",
+        "sub": "Incremental Hash · Atomic Chunk Swap · Fast ACLs",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 16 (Picking BI Tools)",
+          "trigger_word": "manifest",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Fifteen! <short pause> Drive every RAG index from a manifest table using SHA-256 hash diffs, atomic delete-and-replace transactions, and fast-lane ACL syncing so zombie docs never haunt your AI! Next up in Episode Sixteen: Picking BI Tools and Embedded Analytics without getting trapped in vendor lock-in!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our `doc_manifest` SQL schema and incremental RAG sync checklist inside the Episode Fifteen study guide!"
+        }
+      ]
+    }
+  ]
+}

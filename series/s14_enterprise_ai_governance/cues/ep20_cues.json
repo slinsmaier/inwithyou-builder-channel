@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "20",
+  "slug": "preparing_for_iso_42001_and_enterprise_audits",
+  "title": "Preparing For ISO 42001 & Enterprise AI Audits (Zero Spreadsheet Panic)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 268.266,
+  "act_starts": [
+    0.35,
+    47.04,
+    100.656,
+    148.534,
+    190.436,
+    236.034
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Meet ISO 42001: The Fast-Rising 'SOC2 Of Enterprise AI'",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 5 Core Artifacts Every AI Auditor Actually Inspects",
+      "start_sec": 47.04
+    },
+    {
+      "act_num": 3,
+      "label": "Automate Evidence As Engineering Exhaust (Zero Manual Screenshots!)",
+      "start_sec": 100.656
+    },
+    {
+      "act_num": 4,
+      "label": "When Should You Actually Pay For Formal ISO 42001 Certification?",
+      "start_sec": 148.534
+    },
+    {
+      "act_num": 5,
+      "label": "The 15-Minute Quarterly Self-Audit That Keeps You Permanently Ready",
+      "start_sec": 190.436
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Automate Proof From Git & CI, Certify When Revenue Pulls",
+      "start_sec": 236.034
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 32.222,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "recorder",
+      "start": 32.972,
+      "end": 46.64,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "inspects",
+      "start": 47.04,
+      "end": 86.748,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "folders",
+      "start": 87.848,
+      "end": 100.256,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "exhaust",
+      "start": 100.656,
+      "end": 128.016,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "timestamped",
+      "start": 128.416,
+      "end": 147.784,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "timing",
+      "start": 148.534,
+      "end": 176.11,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "ninety",
+      "start": 176.86,
+      "end": 190.036,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "quarter",
+      "start": 190.436,
+      "end": 213.356,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "confident",
+      "start": 213.756,
+      "end": 235.284,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "cramming",
+      "start": 236.034,
+      "end": 257.91,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 259.01,
+      "end": 267.266,
+      "pause_after_ms": 400
+    }
+  ]
+}

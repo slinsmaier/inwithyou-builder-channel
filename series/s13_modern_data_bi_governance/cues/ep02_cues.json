@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "02",
+  "slug": "warehouse_vs_lakehouse_vs_postgres",
+  "title": "Postgres vs. Cloud Warehouse vs. Lakehouse (When Do You Upgrade?)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 253.47,
+  "act_starts": [
+    0.35,
+    36.324,
+    80.724,
+    135.826,
+    176.888,
+    217.47
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Vendor Pitch Trap vs. The Crashed Checkout Database",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Why Row Stores (Postgres) & Columnar Warehouses Work Differently",
+      "start_sec": 36.324
+    },
+    {
+      "act_num": 3,
+      "label": "The 3-Tier Upgrade Ladder (Exact Triggers In Plain English)",
+      "start_sec": 80.724
+    },
+    {
+      "act_num": 4,
+      "label": "FinOps Warehouse Guardrails: Stopping One Bad Query From Costing $4,000",
+      "start_sec": 135.826
+    },
+    {
+      "act_num": 5,
+      "label": "Cloud Warehouse Buying Traps Non-Technical Leaders Must Spot",
+      "start_sec": 176.888
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Match Storage To Scale & Cap Every Scan",
+      "start_sec": 217.47
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 24.542,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "register",
+      "start": 25.292,
+      "end": 35.924,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "columns",
+      "start": 36.324,
+      "end": 67.992,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "terrible",
+      "start": 69.092,
+      "end": 80.324,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "rungs",
+      "start": 80.724,
+      "end": 105.924,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "iceberg",
+      "start": 106.324,
+      "end": 135.076,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "suspend",
+      "start": 135.826,
+      "end": 163.426,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "lanes",
+      "start": 164.176,
+      "end": 176.488,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "compute",
+      "start": 176.888,
+      "end": 197.84,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "negotiation",
+      "start": 198.59,
+      "end": 217.07,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "replica",
+      "start": 217.47,
+      "end": 244.794,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 245.894,
+      "end": 252.47,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "series_id": "s13",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "ep_num": "16",
+  "slug": "bi_tool_selection_and_embedded_analytics",
+  "format": "core_course",
+  "phase": "Phase 5 · Streaming, Experiments, AI Data & FinOps",
+  "title": "Picking BI Tools & Embedded Analytics Without Vendor Lock-In",
+  "youtube_title": "Modern Data Platforms Ep 16: Looker vs. Tableau vs. Power BI vs. Metabase (Avoid Lock-In)",
+  "mental_model": "Swappable Kitchen Faucets Connected To Standard Plumbing Pipes Behind The Wall",
+  "accent": "moss",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · DATA PLATFORM BUILDER",
+  "estimated_duration_sec": 395,
+  "corporate_hook": "Companies spend $250,000 migrating off a legacy BI tool only because five years of business logic were trapped inside proprietary chart formulas instead of dbt. Clara and Sam decode Looker, Tableau, Power BI, Metabase, and customer-facing Embedded BI.",
+  "tags": [
+    "looker vs tableau vs power bi vs metabase",
+    "avoid bi vendor lock in dbt",
+    "embedded analytics customer facing bi",
+    "bi tool selection enterprise",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "S13 · EP 16",
+    "phase_tag": "BI TOOL STRATEGY",
+    "headline": "Zero BI Lock-In",
+    "graphic_kicker": "LOGIC IN DBT · THIN BI LAYER",
+    "graphic_big": "THIN BI",
+    "graphic_sub": "SWAP TOOLS WITHOUT PAIN"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Writing complex revenue transformations, joins, and currency conversions inside proprietary Tableau calculated fields or Power BI DAX scripts. trapping the company in an expensive 12-month migration if BI pricing jumps.",
+    "production_fix": "Keep every BI tool razor-thin: push 95% of transforms and business logic upstream into open SQL/dbt models and your Semantic Layer, pick BI strictly on org ecosystem fit (Power BI for M365, Looker for Git-governed teams, Metabase/Evidence for lean builders), and enforce tenant RLS strictly on any customer-facing Embedded BI.",
+    "prompt_to_probe_ai": "Evaluate our BI tool choice and lock-in risk: audit how much business SQL or calculated-field logic currently lives inside our BI tool versus upstream dbt models, recommend a thin-BI fit for our company stack, and design tenant-isolated token signing if we embed charts inside our customer app.",
+    "arb_infosec_question": "If we embed analytics dashboards inside our customer portal, how do we enforce server-signed tenant filters so Customer A can never tamper with URL query strings to view Customer B's charts?",
+    "agent_rule": "Keep BI tools strictly as thin presentation faucets over open dbt Gold marts; never bury core business logic in proprietary chart formulas, and enforce server-signed tenant RLS on every embedded chart."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The $250K BI Migration Trap: Logic Trapped Inside Proprietary Charts",
+      "visual": {
+        "layout": "hero_stat",
+        "headline": "The BI Lock-In Trap",
+        "stat": "$250K To Switch",
+        "stat_label": "Business Logic Buried In Charts",
+        "sub": "KEEP BI RAZOR-THIN",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp opening diagnosing why BI renewals feel like hostage negotiations",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Episode Sixteen! Ever wonder why BI vendors double renewal prices and customers still grudgingly pay? Because over five years, analysts buried hundreds of complex revenue joins, currency conversions, and custom formulas INSIDE proprietary Tableau workbooks or Power BI DAX scripts! Switching tools means rebuilding the entire company brain from scratch!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the swappable kitchen faucet mental model cleanly",
+          "trigger_word": "faucet",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Swappable Kitchen Faucets Connected To Standard Plumbing Pipes Behind The Wall! <short pause> When ninety-five percent of your transformations live in open SQL inside dbt and your Semantic Layer, your BI tool becomes a thin, swappable chrome faucet!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "The Honest 4-Tool Landscape (No Vendor Hype)",
+      "visual": {
+        "layout": "ladder",
+        "headline": "BI Fit Map",
+        "rungs": [
+          "Power BI: M365 Shops",
+          "Looker: Git Metrics",
+          "Tableau: Visual Craft",
+          "Metabase: Lean Teams"
+        ],
+        "highlight_index": 3,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "giving an honest vendor-neutral breakdown corporate buyers can trust",
+          "trigger_word": "brochures",
+          "pause_after_ms": 1100,
+          "text": "Let us cut through sales brochures across the four main BI lanes! <short pause> Running Microsoft 365, Teams, and heavy Excel Finance workflows? Power BI wins easily on seat pricing and native Office fit! Want strict Git version control and centralized metric governance? Looker or Omni shine! Need bespoke visual storytelling for external analysts? Tableau excels! Lean builder team wanting fast SQL dashboards live in one afternoon? Metabase or code-first Evidence beats everything on speed and cost!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "pointing out the fatal mistake of buying THREE BI tools at once",
+          "trigger_word": "disease",
+          "pause_after_ms": 400,
+          "text": "Avoid the worst enterprise disease: paying for Looker AND Tableau AND Power BI simultaneously! Pick ONE primary company faucet so training, SSO permissions, and certified links stay unified!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "The Thin-BI Rule: Zero Complex Math Inside Chart Layers",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Thin BI Rule",
+        "bad_tag": "THICK BI",
+        "bad_text": "Joins In Charts",
+        "bad_meta": "Locked In",
+        "good_tag": "THIN BI",
+        "good_text": "Logic In dbt SQL",
+        "good_meta": "Swappable UI",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "locking down the clean division of labor between dbt and BI",
+          "trigger_word": "plumbing",
+          "pause_after_ms": 400,
+          "text": "Enforce one crisp rule in code reviews: your BI tool handles filtering, sorting, chart colors, and drill-downs. NEVER multi-table joins or core revenue business logic! Keep all plumbing inside open dbt models so you keep negotiating power at every renewal!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "noting the bonus win for spreadsheet and AI consumers too",
+          "trigger_word": "reused",
+          "pause_after_ms": 750,
+          "text": "Bonus payoff: logic trapped inside Tableau CANNOT be reused by Reverse ETL, Python notebooks, or AI agents! Logic living in dbt Gold marts powers every single consumer equally!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Customer-Facing Embedded Analytics: Security & Tenant Isolation",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Safe Embedded BI",
+        "left_tag": "YOUR BACKEND",
+        "left_text": "Signs JWT (tenant_id)",
+        "wall_text": "SIGNED RLS",
+        "right_tag": "EMBEDDED CHART",
+        "right_text": "Tamper-Proof Tenant",
+        "accent": "crimson"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "warning builders about the #1 IDOR hole in customer-facing embedded charts",
+          "trigger_word": "iframe",
+          "pause_after_ms": 750,
+          "text": "Planning to embed analytics charts INSIDE your customer-facing SaaS portal? Watch out for one deadly mistake: NEVER pass `?customer_id=402` in a plain iframe URL! Any customer will change `402` to `403` and view a competitor's live metrics! Always mint a short-lived server-signed JWT locking `tenant_id` cryptographically from your verified session. and back it with warehouse Row-Level Security!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "mentioning when lightweight React chart libraries beat embedded BI iframes",
+          "trigger_word": "react",
+          "pause_after_ms": 400,
+          "text": "Need just three pre-computed summary cards inside your customer portal? Query a fast Postgres table and render native React charts! It feels ten times snappier and costs ninety percent less than embedded BI seats! Document your top ten executive dashboard queries right inside your dbt repo so any analyst can reproduce key charts in plain SQL during vendor reviews!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Negotiating BI Seat Tiers Without Overpaying For Viewers",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "BI Seat Plan",
+        "slip_title": "SEATS.yaml",
+        "lines": [
+          "creators: 10% builders",
+          "viewers: 90% read-only",
+          "reclaim: 60d idle",
+          "export: SQL portable"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "sharing a practical procurement tip that cuts BI renewals in half",
+          "trigger_word": "viewers",
+          "pause_after_ms": 400,
+          "text": "Before signing any annual BI contract, audit Creator versus Viewer seats! Ninety percent of employees ONLY view charts or filter dates. never pay expensive Creator licenses for passive viewers! Automate a sixty-day seat-reclamation script that downgrades inactive Creators automatically!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "wrapping the vendor-leverage mindset cleanly",
+          "trigger_word": "portable",
+          "pause_after_ms": 750,
+          "text": "When your plumbing is portable open SQL in dbt, vendors know you can walk cleanly. and suddenly renewal discounts appear like magic! Before signing any multi-year analytics renewal, run a quick portability drill exporting two core charts straight from your dbt Gold marts! Knowing you can move cleanly protects your budget every year! Pair that drill with an annual seat audit so pricing surprises never catch Finance off guard!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Thick dbt Plumbing, Thin Swappable BI Faucet",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Episode 16 Rule",
+        "stamp": "KEEP BI THIN",
+        "sub": "Logic In dbt · 1 Primary Tool · Signed Embed JWTs",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close and transition to Episode 17 (Warehouse FinOps)",
+          "trigger_word": "plumbing",
+          "pause_after_ms": 1100,
+          "text": "Lock in Episode Sixteen! <short pause> Keep ninety-five percent of business logic in open dbt plumbing, treat BI as a thin swappable faucet, and sign every customer-embedded chart cryptographically on the server! Next up in Episode Seventeen: Warehouse FinOps and stopping runaway cloud data bills cold!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab our BI Vendor Evaluation Rubric and Embedded Security Checklist inside the Episode Sixteen study guide!"
+        }
+      ]
+    }
+  ]
+}

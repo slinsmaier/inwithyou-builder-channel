@@ -1,0 +1,224 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "16",
+  "slug": "blind_legal_clause_review_panel",
+  "format": "capstone",
+  "phase": "Phase 3 · Guarded AI Layer, Verified RAG, Blind Panels & Evals",
+  "title": "Capstone Ch 16: Meridian's Blind 3-Model Legal Clause Review Panel",
+  "youtube_title": "Corporate Builder Capstone Ch 16: Eliminating AI Blind Spots With An Anonymized Multi-Model Panel",
+  "mental_model": "Three Independent External Attorneys Grading A Contract In Separate Rooms Before Cross-Examination",
+  "accent": "plum",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "When Meridian signs a $1M+ strategic supplier MSA, one single LLM misses subtle nested auto-renewal traps or uncapped consequential damages. Clara and Sam apply the Blind Panel + Anonymized Round-2 Debate architecture from Shubham Saboo's awesome-llm-apps to catch high-stakes clauses reliably.",
+  "tags": [
+    "blind multi model llm panel debate",
+    "enterprise contract review ai architecture",
+    "llm panel agent team awesome llm apps",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 16",
+    "phase_tag": "BLIND PANEL",
+    "headline": "Blind Legal AI Panel",
+    "graphic_kicker": "3 MODELS · ANONYMIZED DEBATE",
+    "graphic_big": "2 ROUNDS",
+    "graphic_sub": "KILL SINGLE-MODEL BLIND SPOTS"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Asking one LLM to review a high-value $1M supplier MSA, OR chaining models sequentially where Model B blindly agrees with Model A's anchoring mistakes.",
+    "production_fix": "Trigger Meridian's Blind 3-Model Legal Panel (modeled on `llm_panel_agent_team` in `Shubhamsaboo/awesome-llm-apps`) strictly on high-value contracts (`>= $100K/yr`): Round 1 fans out identical prompts blindly in parallel to 3 model families; Round 2 strips model names and forces each reviewer to `UPHOLD / REJECT / CONCEDE / MISSED` every conflicting clause finding before presenting a single consensus brief to General Counsel.",
+    "prompt_to_probe_ai": "Implement Meridian Global's high-value Legal Clause Panel (`agents/legal_panel.py`) adapted from `llm_panel_agent_team` in `Shubhamsaboo/awesome-llm-apps`: trigger only for MSAs >= $100K/yr, execute Round 1 blindly in parallel across 3 distinct ZDR model families via `gateway.py`, strip vendor names for Round 2 cross-examination (`UPHOLD / REJECT / CONCEDE / MISSED`), and require verbatim clause quotes before surfacing findings to Legal.",
+    "arb_infosec_question": "Why run a 3-model blind panel ONLY on contracts over $100K instead of every small SaaS receipt, and how does anonymized cross-examination prevent false alarms?",
+    "agent_rule": "For high-stakes reviews (high-value contracts, security PRs), run independent models blindly in parallel first, then run an anonymized cross-critique round (`UPHOLD/REJECT/CONCEDE/MISSED`) scoped strictly to high-value thresholds."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Single-Model Reviews Miss High-Stakes $1M Contract Traps",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Blind Panel Wins",
+        "bad_tag": "1 MODEL",
+        "bad_text": "Misses Nested Trap",
+        "bad_meta": "Single Blind Spot",
+        "good_tag": "3 BLIND",
+        "good_text": "Cross-Examined Findings",
+        "good_meta": "High Signal, Low Noise",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "introducing high-stakes multi-model review cleanly for Meridian's top contracts",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Sixteen! Most Meridian vendor contracts are small five-thousand-dollar tools where our single fast `flash` extractor works wonderfully. Yet Meridian ALSO signs forty strategic logistics MSAs worth over one hundred thousand dollars each! Miss ONE buried evergreen auto-renewal clause or uncapped consequential liability sentence, and Meridian bleeds half a million dollars!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the three separate-room attorneys mental model cleanly",
+          "trigger_word": "rooms",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: Three Independent External Attorneys Reviewing A Contract In Separate Locked Rooms Before Meeting For Cross-Examination! Nobody sees another attorney's notes first, completely eliminating groupthink and anchoring bias!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Round 1: Parallel Blind Fan-Out Across 3 Distinct ZDR Model Families",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "Round 1: Parallel Blind",
+        "nodes": [
+          "MSA >= $100K Trigger",
+          "Reviewer A + B + C",
+          "Zero Cross-Visibility",
+          "Structured Risk Cards"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "crediting Shubham Saboo's llm_panel_agent_team blueprint clearly",
+          "trigger_word": "parallel",
+          "pause_after_ms": 400,
+          "text": "We build `agents/legal_panel. py` directly from the `llm_panel_agent_team` architecture in Shubham Saboo's open-source `awesome-llm-apps` repository! Whenever Procurement uploads an MSA above one hundred thousand dollars annually, our worker triggers the panel. It fans out Meridian's exact Legal Playbook prompt in parallel to three distinct ZDR model families via `gateway. py`!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why strict Round 1 isolation matters mathematically",
+          "trigger_word": "isolated",
+          "pause_after_ms": 750,
+          "text": "During Round One, Reviewer A, Reviewer B, and Reviewer C run completely isolated with zero cross-visibility! Each reviewer returns typed risk cards referencing exact verbatim contract quotes across five Meridian red lines: auto-renewal traps, uncapped liability, unilateral price hikes, IP ownership, and EU data transfers!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Round 2: Anonymized Cross-Examination (UPHOLD / REJECT / CONCEDE / MISSED)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Round 2 Debate",
+        "slip_title": "panel_verdict.py",
+        "lines": [
+          "strip_vendor_names(findings)",
+          "verdict: UPHOLD | REJECT |",
+          "         CONCEDE | MISSED",
+          "surface_only_survived_risks()"
+        ],
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "explaining why anonymized Round 2 debate destroys naive majority voting",
+          "trigger_word": "anonymized",
+          "pause_after_ms": 1100,
+          "text": "Watch why Round Two beats naive majority voting hands down! <short pause> Suppose Reviewer B spotted a real hidden ninety-day evergreen renewal buried inside Exhibit C that Reviewers A and C missed! Naive two-against-one voting would THROW AWAY that real catch! Instead, we strip every model brand name and show all anonymized findings back to all three reviewers!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "walking through the four forced verdict labels crisply",
+          "trigger_word": "concede",
+          "pause_after_ms": 400,
+          "text": "Each reviewer must classify every conflicting item strictly as `UPHOLD`, `REJECT`, `CONCEDE`, or `MISSED`! When Reviewers A and C see Reviewer B's verbatim Exhibit C quote, both instantly switch to `MISSED` and upgrade it to a confirmed red flag! Meanwhile, hallucinated false alarms get cleanly marked `REJECT` and dropped!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Smart Cost Scoping: Why Panel Runs Only On The Top 5% High-Value Deals",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Scope Panel Spend",
+        "left_tag": "< $100K",
+        "left_text": "1 Fast Flash Call ($0.04)",
+        "wall_text": "$100K GATE",
+        "right_tag": ">= $100K",
+        "right_text": "3-Model Panel ($0.45)",
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing disciplined FinOps math behind the $100K trigger gate",
+          "trigger_word": "cents",
+          "pause_after_ms": 400,
+          "text": "Notice our disciplined FinOps gate! Running two rounds across three models costs roughly forty-five cents per contract and takes twenty seconds asynchronously. Spending forty-five cents to protect a five-hundred-thousand-dollar MSA is a huge win! Meanwhile, skipping panels on tiny five-hundred-dollar renewals keeps our monthly token bill razor thin!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "enforcing regional ZDR compliance across all three panel models too",
+          "trigger_word": "frankfurt",
+          "pause_after_ms": 750,
+          "text": "And for German subsidiaries, `gateway. py` ensures all three panel models run strictly inside Frankfurt ZDR regions, with zero cross-border exceptions! Zero German contract data ever crosses the Atlantic, even during multi-model cross-examination!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "Human Legal Counsel Retains 100% Of Negotiation Authority",
+      "visual": {
+        "layout": "ladder",
+        "headline": "Lawyer Decides",
+        "rungs": [
+          "3 Verified Traps",
+          "Linked To PDF Page",
+          "Splits Shown Openly",
+          "Counsel Owns Redline"
+        ],
+        "highlight_index": 3,
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "keeping liability boundaries crystal clear for General Counsel",
+          "trigger_word": "authority",
+          "pause_after_ms": 750,
+          "text": "Remember Non-Goal Three from Chapter One: ZERO autonomous legal advice emailed directly to suppliers! Meridian's Legal Panel hands General Counsel a clean one-page triage brief showing surviving red flags, exact PDF page links, and any unresolved split opinions! Human lawyers keep 100 percent of redlining authority!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "reporting the immediate pilot win for Meridian Legal",
+          "trigger_word": "minutes",
+          "pause_after_ms": 400,
+          "text": "Reviewing a sixty-page supplier MSA drops from four exhausting hours down to twenty focused minutes with HIGHER trap detection than any solo model! Every strategic supplier renewal now gets three independent passes plus exact page proof before Legal even opens Word!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 16 Locked: Blind 3-Model Legal Panel + Anonymized Cross-Examination",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 16 Complete",
+        "stamp": "BLIND PANEL LIVE",
+        "sub": "3 Parallel ZDR Models · Anonymized Debate · >=$100K Gate",
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close transitioning into Chapter 17 (Declarative Policy Gate & Prompt Injection Armor)",
+          "trigger_word": "debate",
+          "pause_after_ms": 1100,
+          "text": "Chapter Sixteen is locked! <short pause> Meridian's high-value contracts now run through parallel blind review plus anonymized cross-examination debate, catching buried clauses with zero anchoring bias! Next up in Chapter Seventeen: wrapping EVERY AI tool call behind a Declarative YAML Policy Gate and steel prompt-injection armor!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab `agents/legal_panel. py` and our Round-Two debate schema inside the Chapter Sixteen study guide! See you in Chapter Seventeen!"
+        }
+      ]
+    }
+  ]
+}

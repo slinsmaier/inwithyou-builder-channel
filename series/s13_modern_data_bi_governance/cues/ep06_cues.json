@@ -1,0 +1,149 @@
+{
+  "series_id": "s13",
+  "ep_num": "06",
+  "slug": "semantic_layer_and_certified_kpis",
+  "title": "The Semantic Layer & Certified KPIs (Serve BI, Excel & AI Identically)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 256.998,
+  "act_starts": [
+    0.35,
+    46.572,
+    90.682,
+    140.242,
+    181.232,
+    225.942
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Average-Of-Averages Bug That Breaks Even Clean Gold Tables",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "What A Semantic Layer Actually Contains (Just 4 Plain Things)",
+      "start_sec": 46.572
+    },
+    {
+      "act_num": 3,
+      "label": "The Secret Weapon For Enterprise AI Analysts (Kill Text-To-SQL Hallucinations)",
+      "start_sec": 90.682
+    },
+    {
+      "act_num": 4,
+      "label": "Start Small: Certify Your Top 12 Board KPIs First (Not 400 Metrics)",
+      "start_sec": 140.242
+    },
+    {
+      "act_num": 5,
+      "label": "Row-Level Security Inside The Semantic Layer (One Metric, Scoped Access)",
+      "start_sec": 181.232
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: One Certified Layer Powers Humans & AI Alike",
+      "start_sec": 225.942
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 25.238,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "metering",
+      "start": 25.988,
+      "end": 46.172,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "numerator",
+      "start": 46.572,
+      "end": 76.356,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "identical",
+      "start": 77.106,
+      "end": 90.282,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "thirty",
+      "start": 90.682,
+      "end": 106.33,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "typed",
+      "start": 106.73,
+      "end": 139.142,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "twelve",
+      "start": 140.242,
+      "end": 166.426,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "exploratory",
+      "start": 167.176,
+      "end": 180.832,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "security",
+      "start": 181.232,
+      "end": 204.8,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "fifty",
+      "start": 205.2,
+      "end": 225.192,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "penny",
+      "start": 225.942,
+      "end": 248.01,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 249.11,
+      "end": 255.998,
+      "pause_after_ms": 400
+    }
+  ]
+}

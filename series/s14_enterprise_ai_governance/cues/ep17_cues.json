@@ -1,0 +1,149 @@
+{
+  "series_id": "s14",
+  "ep_num": "17",
+  "slug": "global_data_residency_and_cross_border_ai",
+  "title": "Global Data Residency, Cross-Border AI Transfers & Sovereign Cloud",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 259.242,
+  "act_starts": [
+    0.35,
+    43.8,
+    99.84,
+    140.734,
+    181.94,
+    220.098
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Frankfurt Database That Quietly Leaked Prompts To Virginia",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Pin All 4 Hops (Storage, Vectors, Inference & Logs)",
+      "start_sec": 43.8
+    },
+    {
+      "act_num": 3,
+      "label": "Data Residency vs. Legal Transfers (SCCs, Adequacy & Sovereign Clouds)",
+      "start_sec": 99.84
+    },
+    {
+      "act_num": 4,
+      "label": "Routing Residency Automatically Inside Your Thin AI Gateway",
+      "start_sec": 140.734
+    },
+    {
+      "act_num": 5,
+      "label": "Watch Out For Global Model Parity Lag When Planning Launches",
+      "start_sec": 181.94
+    },
+    {
+      "act_num": 6,
+      "label": "Takeaway: Pin All 4 Hops, Kill Silent Global Fallback, Test In CI",
+      "start_sec": 220.098
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 27.374,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "borders",
+      "start": 28.124,
+      "end": 43.4,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "hops",
+      "start": 43.8,
+      "end": 79.068,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "fallback",
+      "start": 80.168,
+      "end": 99.44,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "framework",
+      "start": 99.84,
+      "end": 126.456,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "subpoenas",
+      "start": 126.856,
+      "end": 139.984,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "gateway",
+      "start": 140.734,
+      "end": 168.31,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "asserting",
+      "start": 169.06,
+      "end": 181.54,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "tokyo",
+      "start": 181.94,
+      "end": 198.692,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "diagram",
+      "start": 199.092,
+      "end": 219.348,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "atlantic",
+      "start": 220.098,
+      "end": 251.478,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 252.578,
+      "end": 258.242,
+      "pause_after_ms": 400
+    }
+  ]
+}

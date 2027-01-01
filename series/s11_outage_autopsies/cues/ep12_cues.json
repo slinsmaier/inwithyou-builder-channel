@@ -1,0 +1,179 @@
+{
+  "series_id": "s11",
+  "ep_num": "12",
+  "slug": "the_timezone_and_dst_billing_drift",
+  "title": "The Daylight Saving Time Bug That Double-Billed Europe and Skipped APAC",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 297.884,
+  "act_starts": [
+    0.35,
+    51.138,
+    107.178,
+    157.0,
+    211.682,
+    248.616,
+    269.014
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Black Box 02:15 AM: Clocks Fall Back and Invoices Fire Twice",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Mental Model: Aviation Runs on Zulu Time, Never Local Watches",
+      "start_sec": 51.138
+    },
+    {
+      "act_num": 3,
+      "label": "Forensic Evidence: Naive `TIMESTAMP` + `0.1 + 0.2 = 0.30000000000000004`",
+      "start_sec": 107.178
+    },
+    {
+      "act_num": 4,
+      "label": "The 4-Rule Global Clock & Money Standard",
+      "start_sec": 157.0
+    },
+    {
+      "act_num": 5,
+      "label": "The 4 Calendar Torture Tests Every Finance App Must Pass",
+      "start_sec": 211.682
+    },
+    {
+      "act_num": 6,
+      "label": "Local Clocks & Floats vs. Zulu Time & Integer Cents",
+      "start_sec": 248.616
+    },
+    {
+      "act_num": 7,
+      "label": "Autopsy Closed: UTC Backends, Integer Cents, Calendar Tests",
+      "start_sec": 269.014
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 13.55,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "autumn",
+      "start": 14.3,
+      "end": 35.924,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "spring",
+      "start": 36.324,
+      "end": 50.388,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "zulu",
+      "start": 51.138,
+      "end": 80.862,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "calendar",
+      "start": 81.962,
+      "end": 106.778,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "while",
+      "start": 107.178,
+      "end": 136.914,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "cents",
+      "start": 137.314,
+      "end": 156.25,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "standards",
+      "start": 157.0,
+      "end": 187.828,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "key",
+      "start": 188.578,
+      "end": 211.282,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "torture",
+      "start": 211.682,
+      "end": 240.386,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "milliseconds",
+      "start": 240.786,
+      "end": 247.866,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "choosing",
+      "start": 248.616,
+      "end": 260.16,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "planes",
+      "start": 260.56,
+      "end": 268.264,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 7,
+      "speaker": "Sam",
+      "trigger_word": "period",
+      "start": 269.014,
+      "end": 279.502,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 7,
+      "speaker": "Clara",
+      "trigger_word": "next",
+      "start": 279.902,
+      "end": 296.534,
+      "pause_after_ms": 750
+    }
+  ]
+}

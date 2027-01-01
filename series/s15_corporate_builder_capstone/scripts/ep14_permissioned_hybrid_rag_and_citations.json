@@ -1,0 +1,224 @@
+{
+  "series_id": "s15",
+  "series_title": "The Corporate Builder Capstone: Meridian Global End-to-End Build",
+  "ep_num": "14",
+  "slug": "permissioned_hybrid_rag_and_citations",
+  "format": "capstone",
+  "phase": "Phase 3 · Guarded AI Layer, Verified RAG, Blind Panels & Evals",
+  "title": "Capstone Ch 14: Permissioned Hybrid RAG, Verbatim Page Citations & Clean Refusals",
+  "youtube_title": "Corporate Builder Capstone Ch 14: Building Permissioned Enterprise RAG That Refuses When Unsure",
+  "mental_model": "Cleared Law Librarian Passing Only Your Entity's Folders With Sticky-Noted Exact Page Quotes",
+  "accent": "teal",
+  "clara_label": "CLARA · PRINCIPAL ARCHITECT",
+  "sam_label": "SAM · LEAD CORPORATE BUILDER",
+  "estimated_duration_sec": 340,
+  "corporate_hook": "Legal Counsel wants to ask 'Which German logistics contracts include uncapped indemnity?' across 1,200 MSAs. Clara and Sam build Meridian's permissioned Hybrid RAG combining pgvector + keyword BM25 under Postgres FORCE RLS, Pydantic citation validators, and deterministic insufficient-evidence refusals.",
+  "tags": [
+    "permissioned enterprise rag pgvector rls",
+    "hybrid search bm25 vector rerank",
+    "pydantic citation validator refusal rag",
+    "corporate builder capstone",
+    "inwithyou"
+  ],
+  "thumbnail": {
+    "badge": "CAPSTONE · 14",
+    "phase_tag": "VERIFIED RAG",
+    "headline": "Permissioned Cited RAG",
+    "graphic_kicker": "BM25 + PGVECTOR + FORCE RLS",
+    "graphic_big": "100% CITED",
+    "graphic_sub": "EXACT QUOTES OR CLEAN REFUSAL"
+  },
+  "ai_builder_lens": {
+    "ai_default_trap": "Dumping every subsidiary's PDFs into an un-permissioned vector store, relying purely on semantic embeddings that miss exact SKU/clause numbers, and letting the LLM guess answers without verbatim citations.",
+    "production_fix": "Run Hybrid Search (Postgres `pgvector` semantic similarity + full-text BM25 keyword search + reranking) strictly inside the user's `FORCE RLS` transaction, enforce a typed Pydantic citation schema (`agentic_typed_rag_pydanticai` pattern from `Shubhamsaboo/awesome-llm-apps`), verify quoted spans exist verbatim in retrieved chunks, and emit deterministic refusals below relevance threshold.",
+    "prompt_to_probe_ai": "Build Meridian Global's Legal Clause Search RAG pipeline (`agents/clause_rag.py`) inspired by `agentic_typed_rag_pydanticai` in `Shubhamsaboo/awesome-llm-apps`: combine Postgres `pgvector` + `tsvector` BM25 inside the user's `FORCE RLS` session, enforce Pydantic `CitedAnswer(answered, citations=[{doc_id, page, verbatim_quote}])`, programmatically verify every quote appears in retrieved text, and return `insufficient_evidence` when relevance drops below threshold.",
+    "arb_infosec_question": "Can a Chicago user's RAG query ever retrieve a chunk from a Frankfurt contract, and what stops the model from inventing a fake contract page number?",
+    "agent_rule": "Run enterprise RAG inside database RLS permissions using Hybrid Search (BM25 + vector), enforce typed verbatim citations verified against retrieved chunks, and fail closed with a deterministic refusal when evidence is absent."
+  },
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Basic Vector Search Breaks Legal & Procurement Questions",
+      "visual": {
+        "layout": "vs_compare",
+        "headline": "Hybrid Beats Vector",
+        "bad_tag": "VECTOR",
+        "bad_text": "Misses MSA-409",
+        "bad_meta": "Sloppy Hits",
+        "good_tag": "HYBRID+RLS",
+        "good_text": "BM25 + Semantic",
+        "good_meta": "Scoped & Exact",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "solving Legal Counsel's Journey 4 with crystal-clear retrieval craft",
+          "trigger_word": "welcome",
+          "pause_after_ms": 750,
+          "text": "Welcome to Chapter Fourteen! Now we wire Journey Four for Meridian's General Counsel: searching twelve hundred supplier contracts for indemnity, auto-renewal, or termination clauses in three seconds! Watch why basic vector-only tutorials fail here! Pure semantic embeddings struggle with exact contract IDs like `MSA-4092` or exact clause numbers like `Section 14. 2`!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "anchoring the cleared law librarian mental model cleanly",
+          "trigger_word": "librarian",
+          "pause_after_ms": 400,
+          "text": "Hold this mental model: A Cleared Law Librarian Searching ONLY Your Subsidiary's Vault By Both Exact Index Number And Concept, Handing Back Sticky-Noted Exact Page Quotes! And if no contract mentions it, the librarian truthfully says 'Not found' instead of guessing!"
+        }
+      ]
+    },
+    {
+      "act_num": 2,
+      "label": "Step 1: Hybrid Search Inside Postgres FORCE RLS (Zero Permission Drift!)",
+      "visual": {
+        "layout": "flow_chain",
+        "headline": "RLS Hybrid Search",
+        "nodes": [
+          "1. SET LOCAL Sub",
+          "2. BM25 + Vector",
+          "3. Rerank Top 6",
+          "4. 0 Foreign Rows"
+        ],
+        "highlight_index": 0,
+        "accent": "moss"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "showing the massive payoff of keeping pgvector inside the same RLS Postgres DB",
+          "trigger_word": "hybrid",
+          "pause_after_ms": 400,
+          "text": "Remember Chapter Two when we chose single Postgres with `pgvector`? Watch it pay off hugely right now! Every search executes inside the user's `FORCE RLS` transaction! We run Hybrid Search combining Postgres full-text BM25 keyword matching for exact IDs PLUS `pgvector` cosine search for legal concepts, then merge and rerank the top six chunks!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "explaining why pre-filtering via RLS beats post-filtering every time",
+          "trigger_word": "prefilter",
+          "pause_after_ms": 750,
+          "text": "Because Postgres applies our `FORCE RLS` subsidiary prefilter BEFORE ranking chunks, a Chicago lawyer's search NEVER even loads a German contract vector into memory! And archived contracts drop out cleanly inside the exact same SQL transaction!"
+        }
+      ]
+    },
+    {
+      "act_num": 3,
+      "label": "Step 2: Typed Verbatim Citation Enforcement (Crediting awesome-llm-apps!)",
+      "visual": {
+        "layout": "code_slip",
+        "headline": "Typed Citation Gate",
+        "slip_title": "clause_rag.py",
+        "lines": [
+          "class CitedAnswer(BaseModel):",
+          "  answered: bool",
+          "  citations: list[QuoteSpan]",
+          "  # Validator checks verbatim text!"
+        ],
+        "accent": "plum"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crediting Shubham Saboo's awesome-llm-apps typed RAG pattern cleanly",
+          "trigger_word": "verbatim",
+          "pause_after_ms": 1100,
+          "text": "Now we apply the typed citation pattern documented in Shubham Saboo's open-source `awesome-llm-apps` repository (`agentic_typed_rag_pydanticai`)! <short pause> Our gateway requires a strict Pydantic `CitedAnswer` response! Whenever `answered` is true, the model MUST return at least one `Citation` object containing `contract_id`, `page_number`, and a verbatim `quoted_span`!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "running deterministic substring verification over every single returned quote",
+          "trigger_word": "substring",
+          "pause_after_ms": 400,
+          "text": "Then deterministic Python checks EVERY citation BEFORE showing a word to Legal! Does `contract_id` actually belong to the retrieved top-six chunks? Does that exact verbatim quote substring exist on that exact PDF page? If the model fabricated or misquoted even one citation, our validator rejects the output automatically!"
+        }
+      ]
+    },
+    {
+      "act_num": 4,
+      "label": "Step 3: Fail-Closed Deterministic Refusals When Evidence Is Weak",
+      "visual": {
+        "layout": "split_barrier",
+        "headline": "Fail-Closed Refusal",
+        "left_tag": "LOW SCORE",
+        "left_text": "No Matching Clause Found",
+        "wall_text": "THRESHOLD",
+        "right_tag": "CLEAN UX",
+        "right_text": "'Not Found In 1,200 MSAs'",
+        "accent": "ochre"
+      },
+      "turns": [
+        {
+          "speaker": "Sam",
+          "style": "building General Counsel's #1 trust feature: honest deterministic refusal",
+          "trigger_word": "refusal",
+          "pause_after_ms": 400,
+          "text": "What if Legal asks 'Do any suppliers carry a force-majeure cyber exclusion?' and zero uploaded contracts contain that phrase? Standard chatbots cheerfully improvise plausible legal advice! Meridian checks retrieval relevance FIRST! If top rerank scores sit below our threshold, deterministic code short-circuits and returns a clean `insufficient_evidence` refusal!"
+        },
+        {
+          "speaker": "Clara",
+          "style": "keeping UI citation chips crisp and clickable to the exact PDF page",
+          "trigger_word": "chips",
+          "pause_after_ms": 750,
+          "text": "And when evidence IS verified, our UI renders clean prose alongside clickable page chips (`Acme MSA · p.14`) opening the exact highlighted PDF paragraph side-by-side! Notice we keep raw chunk IDs completely out of prose so Legal reads cleanly! Lawyers verify every quote straight against signed PDF ink in one click!"
+        }
+      ]
+    },
+    {
+      "act_num": 5,
+      "label": "3 Mandatory RAG Regressions Wired Straight Into CI Gate Six",
+      "visual": {
+        "layout": "ladder",
+        "headline": "RAG CI Tests",
+        "rungs": [
+          "US -> 0 DE Chunks",
+          "Absent -> Refusal",
+          "Fake Quote -> Fail",
+          "MSA ID -> Top 1"
+        ],
+        "highlight_index": 2,
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "locking four automated tests guarding RAG quality on every PR",
+          "trigger_word": "locked",
+          "pause_after_ms": 750,
+          "text": "Four crisp automated tests stay permanently locked in CI! Cross-subsidiary query returns zero foreign chunks. Unanswerable question triggers clean refusal. Fabricated citation fails Pydantic validation. And exact contract IDs always rank Top One via BM25!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "noting Legal Counsel's immediate confidence when testing clickable PDF highlights",
+          "trigger_word": "seconds",
+          "pause_after_ms": 400,
+          "text": "Legal now answers cross-country indemnity audits in ten seconds instead of five days, clicking straight to signed PDF ink every single time! That turns Legal from a nervous skeptic into Meridian Spend Hub's loudest champion during executive steering reviews! Every single clause check stays auditable, private, and grounded straight in original signed pages!"
+        }
+      ]
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 14 Locked: RLS Hybrid RAG, Verbatim Quotes & Honest Refusals",
+      "visual": {
+        "layout": "stamp_verdict",
+        "headline": "Chapter 14 Complete",
+        "stamp": "VERIFIED RAG LIVE",
+        "sub": "BM25 + pgvector · FORCE RLS · Verbatim Quotes",
+        "accent": "teal"
+      },
+      "turns": [
+        {
+          "speaker": "Clara",
+          "style": "crisp close transitioning into Chapter 15 (Structured Extraction & Claim Verifier)",
+          "trigger_word": "quotes",
+          "pause_after_ms": 1100,
+          "text": "Chapter Fourteen is locked! <short pause> Meridian's Legal search runs Hybrid BM25 plus `pgvector` inside Postgres `FORCE RLS`, verifies verbatim quotes deterministically, and refuses cleanly when evidence is missing! Next up in Chapter Fifteen: extracting messy supplier rate cards from PDFs using LLM Proposers plus a Deterministic Post-Generation Claim Verifier!"
+        },
+        {
+          "speaker": "Sam",
+          "style": "friendly sign-off",
+          "trigger_word": "guide",
+          "pause_after_ms": 400,
+          "text": "Grab `clause_rag. py` and our Pydantic citation validator inside the Chapter Fourteen study guide! See you in Chapter Fifteen!"
+        }
+      ]
+    }
+  ]
+}
