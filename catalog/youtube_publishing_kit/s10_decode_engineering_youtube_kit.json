@@ -1,0 +1,466 @@
+{
+  "series_id": "s10",
+  "dir_name": "s10_decode_engineering",
+  "series_title": "Decode Engineering: Executive Tech Fluency",
+  "playlist_title": "Decode Engineering: Executive Tech Fluency (Free Corporate Builder Course)",
+  "playlist_description": "18 commute-ready executive briefings translating engineering estimates, RFCs, tech debt, SLAs, and prototype handoffs into plain English. Free guides & drop-in AGENTS.md rules at https://github.com/slinsmaier/inwithyou-builder-channel",
+  "compilation": {
+    "title": "S10 FULL COURSE: Decode Engineering: Executive Tech Fluency (98 Min · 18 Eps)",
+    "description": "18 commute-ready executive briefings translating engineering estimates, RFCs, tech debt, SLAs, and prototype handoffs into plain English.\n\nWatch all 18 episodes of Decode Engineering: Executive Tech Fluency back-to-back in one zero-fluff 98-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).\n\nFREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s10_decode_engineering\n- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & ATTRIBUTION\nAgentic architectures and production invariants in this series draw from Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Primary Repo: https://github.com/Shubhamsaboo/awesome-llm-apps\n- awesome-llm-apps (155+ Production Reference Builds): https://github.com/Shubhamsaboo/awesome-llm-apps\n- ai_agent_framework_crash_course: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/ai_agent_framework_crash_course\n- openai_remote_mcp_bridge: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/openai_remote_mcp_bridge\n- Full 59-Episode Credit Index: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/series/s07_production_ai_agents/AWESOME_LLM_APPS_ATTRIBUTION.md\n\nFULL COURSE CHAPTERS\n0:00 Ep 01: Why 'Simple Two-Day Changes' Take Engineering Three Weeks\n6:45 Ep 02: Buy vs. Build vs. AI Prototype: The Executive Decision Matrix\n15:09 Ep 03: How to Read an Engineering RFC & PR Without Coding\n23:53 Ep 04: SLAs, SLOs, 99.9% Uptime & Error Budgets in Plain English\n30:58 Ep 05: Handing Off an AI Prototype to Engineering Without Friction\n37:16 Ep 06: Picking AI Agent Frameworks Without Hype (ADK, OpenAI SDK, LangGraph, PydanticAI or Zero)\n43:06 Ep 07: Technical Debt & Refactoring in Plain English (Without the Eye-Rolls)\n47:59 Ep 08: Running Vendor & SaaS Tech Diligence Without Being an Engineer\n52:53 Ep 09: Why Legacy Migrations Drag On (And The Strangler Fig Escape Hatch)\n57:52 Ep 10: How AI Coding Tools Redraw the Line Between Product, Ops & Engineering\n1:03:19 Ep 11: Why Engineering Estimates Slip (Cone of Uncertainty & Spike Tickets)\n1:07:48 Ep 12: How to Show Up in a Sev-1 War Room (Without Slowing Engineers Down)\n1:12:09 Ep 13: Why 'Just Rename That Field' Breaks 14 Partner Apps (API Versioning)\n1:16:43 Ep 14: The SaaS Customization Trap: When Low-Code Workflows Turn Into Spaghetti\n1:20:54 Ep 15: Cloud & AI Unit Economics: Reading a FinOps Forecast Like a CFO\n1:25:18 Ep 16: Platform Engineering & Golden Paths: Why Engineers Want 'Paved Roads'\n1:29:22 Ep 17: Reading a Pen-Test or SOC2 Audit Report Without Panicking\n1:33:28 Ep 18: Decode Engineering Capstone: The 1-Page Executive Tech Fluency Operating System\n\nPart of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).",
+    "tags": [
+      "inwithyou",
+      "corporate builders",
+      "non technical builders",
+      "system architecture",
+      "AI coding",
+      "enterprise AI",
+      "full course",
+      "s10",
+      "Decode Engineering"
+    ],
+    "category_id": "27",
+    "video_path": "build/s10_decode_engineering/video/s10_decode_engineering_full_compilation_1080p.mp4",
+    "thumbnail_path": "build/s10_decode_engineering/thumbnails/s10_decode_engineering_full_compilation.png",
+    "duration_sec": 5861.35,
+    "chapter_count": 18,
+    "chapters": [
+      {
+        "timestamp": "0:00",
+        "start_sec": 0,
+        "ep_num": "01",
+        "title": "Why 'Simple Two-Day Changes' Take Engineering Three Weeks"
+      },
+      {
+        "timestamp": "6:45",
+        "start_sec": 404.78,
+        "ep_num": "02",
+        "title": "Buy vs. Build vs. AI Prototype: The Executive Decision Matrix"
+      },
+      {
+        "timestamp": "15:09",
+        "start_sec": 909.25,
+        "ep_num": "03",
+        "title": "How to Read an Engineering RFC & PR Without Coding"
+      },
+      {
+        "timestamp": "23:53",
+        "start_sec": 1433.33,
+        "ep_num": "04",
+        "title": "SLAs, SLOs, 99.9% Uptime & Error Budgets in Plain English"
+      },
+      {
+        "timestamp": "30:58",
+        "start_sec": 1858.47,
+        "ep_num": "05",
+        "title": "Handing Off an AI Prototype to Engineering Without Friction"
+      },
+      {
+        "timestamp": "37:16",
+        "start_sec": 2235.69,
+        "ep_num": "06",
+        "title": "Picking AI Agent Frameworks Without Hype (ADK, OpenAI SDK, LangGraph, PydanticAI or Zero)"
+      },
+      {
+        "timestamp": "43:06",
+        "start_sec": 2585.83,
+        "ep_num": "07",
+        "title": "Technical Debt & Refactoring in Plain English (Without the Eye-Rolls)"
+      },
+      {
+        "timestamp": "47:59",
+        "start_sec": 2878.68,
+        "ep_num": "08",
+        "title": "Running Vendor & SaaS Tech Diligence Without Being an Engineer"
+      },
+      {
+        "timestamp": "52:53",
+        "start_sec": 3173.09,
+        "ep_num": "09",
+        "title": "Why Legacy Migrations Drag On (And The Strangler Fig Escape Hatch)"
+      },
+      {
+        "timestamp": "57:52",
+        "start_sec": 3471.72,
+        "ep_num": "10",
+        "title": "How AI Coding Tools Redraw the Line Between Product, Ops & Engineering"
+      },
+      {
+        "timestamp": "1:03:19",
+        "start_sec": 3798.59,
+        "ep_num": "11",
+        "title": "Why Engineering Estimates Slip (Cone of Uncertainty & Spike Tickets)"
+      },
+      {
+        "timestamp": "1:07:48",
+        "start_sec": 4067.81,
+        "ep_num": "12",
+        "title": "How to Show Up in a Sev-1 War Room (Without Slowing Engineers Down)"
+      },
+      {
+        "timestamp": "1:12:09",
+        "start_sec": 4329.28,
+        "ep_num": "13",
+        "title": "Why 'Just Rename That Field' Breaks 14 Partner Apps (API Versioning)"
+      },
+      {
+        "timestamp": "1:16:43",
+        "start_sec": 4602.77,
+        "ep_num": "14",
+        "title": "The SaaS Customization Trap: When Low-Code Workflows Turn Into Spaghetti"
+      },
+      {
+        "timestamp": "1:20:54",
+        "start_sec": 4854.0,
+        "ep_num": "15",
+        "title": "Cloud & AI Unit Economics: Reading a FinOps Forecast Like a CFO"
+      },
+      {
+        "timestamp": "1:25:18",
+        "start_sec": 5117.62,
+        "ep_num": "16",
+        "title": "Platform Engineering & Golden Paths: Why Engineers Want 'Paved Roads'"
+      },
+      {
+        "timestamp": "1:29:22",
+        "start_sec": 5362.43,
+        "ep_num": "17",
+        "title": "Reading a Pen-Test or SOC2 Audit Report Without Panicking"
+      },
+      {
+        "timestamp": "1:33:28",
+        "start_sec": 5608.18,
+        "ep_num": "18",
+        "title": "Decode Engineering Capstone: The 1-Page Executive Tech Fluency Operating System"
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "ep_num": "01",
+      "slug": "why_simple_changes_take_three_weeks",
+      "title": "Decode Engineering Ep 01: Why 'Simple 2-Day Changes' Take Engineering 3 Weeks",
+      "description": "A VP of Operations asks Engineering to add one simple 'Cost Center' dropdown to an existing checkout screen and gets quoted three full weeks. Frustrated, she mocks up the dropdown in an AI tool in ten minutes and asks why engineers are moving so slowly. Clara maps the six invisible underground layers below that single dropdown.\n\nIn Episode 01 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through Why 'Simple Two-Day Changes' Take Engineering Three Weeks using the physical mental model: The City Planner's Underground Utility Grid.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Ten-Minute AI Dropdown vs. The Three-Week Estimate\n1:11 The Underground Utility Grid Beneath One 'Simple' Field\n2:23 Layers 3 & 4: Downstream Consumers & Legacy API Contracts\n3:12 Layers 5 & 6: Permissions, Audit Logs & Safe Rollback\n4:00 Why Engineers Often Sound Defensive (And How to Disarm It)\n4:33 Four Executive Questions That Cut Three Weeks Down to Four Days\n5:28 Where Your 10-Minute AI Prototype Actually Shines\n6:05 Your Pre-Meeting Scoping Brief Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nWhen scoping changes to live corporate systems, explicitly estimate all six layers (UI, API compatibility, zero-downtime DB migration + backfill, downstream integrations, auth/audit, and rollout/tests) before quoting a delivery date.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "why engineering takes so long",
+        "executive tech fluency",
+        "working with software engineers",
+        "AI prototype vs production code",
+        "technical debt and migrations",
+        "product manager engineering alignment",
+        "non technical leaders tech literacy",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep01_why_simple_changes_take_three_weeks_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep01_why_simple_changes_take_three_weeks.png"
+    },
+    {
+      "ep_num": "02",
+      "slug": "buy_vs_build_vs_ai_prototype",
+      "title": "Decode Engineering Ep 02: Buy vs. Build vs. AI Prototype (Real 3-Year TCO Math)",
+      "description": "A SaaS vendor quotes $65,000 a year for a compliance and vendor-tracking tool, and an ambitious manager demos an AI-built clone after one weekend asking why the company still pays SaaS bills. Clara breaks down the real 3-year Total Cost of Ownership iceberg, separates commodity plumbing from core business differentiators, and introduces the executive Buy vs. Build vs. Disposable AI Prototype matrix.\n\nIn Episode 02 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through Buy vs. Build vs. AI Prototype: The Executive Decision Matrix using the physical mental model: Renting A Truck vs. Building A Factory vs. A Foam Mockup.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Weekend AI Clone vs. The $65,000 SaaS Renewal Quote\n1:09 The 3-Year Total Cost Of Ownership Iceberg\n2:45 Commodity Plumbing vs. Competitive Edge\n3:45 The Hidden Third Path: Disposable AI Prototypes\n4:53 The Three-Path Executive Decision Matrix\n6:01 Real Negotiation Power: Using AI To Cut SaaS Renewals By 40%\n6:47 The Five-Question Executive Rubric Before Any Build Or Buy Vote\n7:42 The Bottom Line For Your Next Staff Meeting\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever recommend replacing commercial SaaS with custom AI-built software without comparing 3-year operational ownership cost, compliance burden, bus-factor owner, and whether a disposable AI prototype followed by SaaS purchase is higher ROI.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "buy vs build AI software",
+        "SaaS replacement AI hidden cost",
+        "executive tech decision matrix",
+        "AI prototype throwaway strategy",
+        "software maintenance TCO math",
+        "non technical leaders tech literacy",
+        "working with engineering teams",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep02_buy_vs_build_vs_ai_prototype_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep02_buy_vs_build_vs_ai_prototype.png"
+    },
+    {
+      "ep_num": "03",
+      "slug": "how_to_read_an_engineering_rfc",
+      "title": "Decode Engineering Ep 03: How to Read an Engineering RFC & GitHub PR Without Coding",
+      "description": "A Product Manager or Ops Director gets tagged on a 12-page Engineering RFC or a GitHub Pull Request packed with code diffs and unfamiliar jargon. Most non-engineers either click Approve blindly or stay quiet until a bad business assumption ships three months later. Clara shows how to inspect any RFC or PR in ten minutes without knowing syntax, and gives six plain-English questions senior engineers genuinely respect.\n\nIn Episode 03 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through How to Read an Engineering RFC & PR Without Coding using the physical mental model: The Building Permit & Site Inspection Walkthrough.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The 12-Page RFC Tag That Makes Business Leaders Freeze\n1:21 The Four Sections Of An RFC That Belong To You\n3:02 The Five-Minute Non-Coder GitHub Pull Request Inspection\n4:43 Six Questions That Make Senior Engineers Respect Your Review\n5:57 Three Review Anti-Patterns That Destroy Trust\n6:42 Using AI As Your Private RFC & PR Translator\n7:34 Applying The Exact Same Lens To Your Own AI-Built PRs\n8:11 The 10-Minute Review Habit That Pays Off All Year\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nWhen reviewing or generating Engineering RFCs and PRs for non-technical stakeholders, always surface four plain-English sections up top: Scope & Non-Goals, Data Entities & State Changes, Failure/Rollback Behavior, and Plain-English Edge-Case Test Coverage.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "how to read engineering RFC",
+        "non engineer code review PR",
+        "product manager engineering alignment",
+        "reading github pull requests non technical",
+        "executive tech fluency",
+        "working with software engineers",
+        "software design doc review",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep03_how_to_read_an_engineering_rfc_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep03_how_to_read_an_engineering_rfc.png"
+    },
+    {
+      "ep_num": "04",
+      "slug": "slas_slos_and_error_budgets",
+      "title": "Decode Engineering Ep 04: SLAs, SLOs, 99.9% Uptime & Error Budgets Explained for Leaders",
+      "description": "A business VP demands '100% uptime' for an internal reporting app, unknowingly triggering a $240,000 multi-region active-active architecture quote when 99.5% uptime costs $800/month and covers business needs completely. Clara decodes SLIs, SLOs, SLAs, the real exponential cost of every extra nine, and how Error Budgets resolve feature-speed vs. stability tension.\n\nIn Episode 04 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through SLAs, SLOs, 99.9% Uptime & Error Budgets in Plain English using the physical mental model: The Airline On-Time Promise, Target & Weather Buffer.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Innocent Sentence That Turned An $800 App Into A $240,000 Quote\n1:09 SLI vs. SLO vs. SLA In 45 Seconds Flat\n2:13 The Exact Downtime Math Behind 'The Nines' (And Why Each Nine Costs 10x)\n3:21 Error Budgets: Turning Speed vs. Stability Fights Into Clean Math\n4:32 Beware Of 'Silent Green' Metrics (Uptime Without Latency Or Freshness)\n5:09 How To Negotiate Real Vendor SLAs (Beyond Useless 10% Credit Coupons)\n5:59 Choosing The Right Tier For Your Own Internal Apps\n6:36 Spend Your Reliability Budget On What Truly Hurts\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever demand '100% uptime' or multi-region active-active redundancy by default; define explicit SLIs, right-sized SLOs matched to real business hours and revenue impact, and an Error Budget policy.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "SLA vs SLO vs SLI explained",
+        "99.9 vs 99.99 uptime downtime minutes",
+        "error budgets plain english",
+        "why 100 percent uptime is impossible",
+        "executive tech fluency reliability",
+        "working with SRE teams",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep04_slas_slos_and_error_budgets_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep04_slas_slos_and_error_budgets.png"
+    },
+    {
+      "ep_num": "05",
+      "slug": "handing_off_an_ai_prototype_cleanly",
+      "title": "Decode Engineering Ep 05: How to Hand Off an AI Prototype to Engineering (The 5-File Handoff Kit)",
+      "description": "A PM builds an exciting AI prototype in Cursor over a weekend, pastes a zip file in Slack saying '90% done, can Engineering just deploy this to prod by Friday?', and immediately triggers a frosty three-week turf war. Clara reveals why raw prototype dumps backfire and gives the 5-artifact Handoff Kit that makes senior engineers genuinely celebrate business-built prototypes.\n\nIn Episode 05 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through Handing Off an AI Prototype to Engineering Without Friction using the physical mental model: Handing Over An Architect's Scale Model vs. A Half-Built Shack.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Four Words That Trigger An Instant Engineering Turf War\n1:19 Why '90% Done' Prototype Code Usually Costs MORE To Patch Than Rebuild\n2:09 The 5-File Handoff Kit That Makes Engineers Celebrate Your Prototype\n3:16 The Opening Sentence That Transforms The Kickoff Meeting\n4:01 When Prototype Code CAN Be Kept (The Three Strict Conditions)\n4:41 The 20-Minute Joint Handoff Walkthrough Agenda\n5:17 Stay Engaged As Product Owner Through Slice One Testing\n5:44 Hand Over Scale Models, Ship Real Skyscrapers Faster\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever hand off an AI prototype to Engineering as '90% production-ready'; deliver a 5-file Handoff Kit (SPEC.md, walkthrough clip, Throwaway vs. Harden intent, business edge-case matrix, and synthetic-only repo) so Engineering owns production architecture cleanly.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "handing off AI prototype to engineering",
+        "working with software engineers AI tools",
+        "PM AI prototype handoff checklist",
+        "disposable prototype vs production code",
+        "executive tech fluency collaboration",
+        "non technical builders handoff",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep05_handing_off_an_ai_prototype_cleanly_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep05_handing_off_an_ai_prototype_cleanly.png"
+    },
+    {
+      "ep_num": "06",
+      "slug": "picking_ai_agent_frameworks_without_hype",
+      "title": "Decode Engineering Ep 06: Picking AI Agent Frameworks Without Hype (Data From 155 Real Apps)",
+      "description": "Every quarter an AI architecture meeting stalls for three weeks debating Google ADK vs. OpenAI Agents SDK vs. LangGraph vs. PydanticAI vs. zero framework. Clara decodes all seven options using real empirical evidence from 155+ working apps in Shubham Saboo's awesome-llm-apps repo and gives executives a 5-question rubric to cut through framework hype in ten minutes.\n\nIn Episode 06 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through Picking AI Agent Frameworks Without Hype (ADK, OpenAI SDK, LangGraph, PydanticAI or Zero) using the physical mental model: Renting A Tower Crane vs. Picking Up A Torque Wrench.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- awesome-llm-apps (155+ Production Reference Builds): https://github.com/Shubhamsaboo/awesome-llm-apps\n- ai_agent_framework_crash_course: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/ai_agent_framework_crash_course\n- openai_remote_mcp_bridge: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/openai_remote_mcp_bridge\n\nCHAPTERS\n0:00 The Three-Week Framework Debate That Shipped Zero User Value\n1:13 The Core Enterprise Frameworks: ADK, OpenAI SDK & LangGraph\n2:21 The Precision Specialists: PydanticAI, CopilotKit & Zero-Framework\n3:27 The Real Secret: Isolate Business Logic From Every Framework\n4:02 AI Default Trap vs. Calm Executive Stack Selection\n4:53 Why The 12 Invariants Matter 10x More Than Any SDK Name\n5:23 Pick Narrow, Keep Core Plain, And Audit Invariants\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever pick an AI agent framework from social-media hype: choose the narrowest workload fit (including Zero-Framework stdlib for thin cron/MCP/WebRTC services), keep business logic in plain framework-free modules, and evaluate every stack against offline testability and the 12 production invariants.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "AI agent framework comparison executive",
+        "Google ADK vs OpenAI Agents SDK vs LangGraph",
+        "PydanticAI vs zero framework agents",
+        "CopilotKit AG UI Agno comparison",
+        "awesome llm apps Shubham Saboo",
+        "executive tech fluency AI agents",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep06_picking_ai_agent_frameworks_without_hype_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep06_picking_ai_agent_frameworks_without_hype.png"
+    },
+    {
+      "ep_num": "07",
+      "slug": "technical_debt_and_refactoring_plain_english",
+      "title": "Decode Engineering Ep 07: Technical Debt & Refactoring Explained for Executives & PMs",
+      "description": "Every quarter Engineering asks for a 'two-month tech-debt refactor sprint' with zero new customer features, and Product leaders secretly wonder whether they are funding science projects or preventing a real kitchen fire. Clara translates technical debt into concrete financial interest, separates smart strategic debt from reckless slop, and gives PMs four sharp questions to fund the right cleanup continuously.\n\nIn Episode 07 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through Technical Debt & Refactoring in Plain English (Without the Eye-Rolls) using the physical mental model: Deferred Maintenance Inside A Busy Restaurant Kitchen.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Quarterly Standoff: 'We Need Six Weeks To Refactor'\n1:00 Good Debt vs. Bad Slop (And The Interest Rate Test)\n2:16 Why 'Stop-The-World Cleanup Sprints' Fail (Use The 15% Rule)\n3:03 Four Sharp Questions Before Funding Any Major Refactor\n3:58 AI Coding Speed Multiplies Debt If Nobody Guards The Kitchen\n4:26 Wash Pans Nightly, Measure Interest, Fund Smart Cleanups\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever approve an open-ended 'clean-up sprint' without measurable interest and outcomes: fund ~15% continuous incremental refactoring tied directly to hot roadmap paths, and demand before/after cycle-time or outage metrics before green-lighting major rewrites.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "technical debt explained for executives",
+        "refactoring plain english product managers",
+        "strategic vs reckless tech debt",
+        "how to budget engineering refactoring",
+        "when to rewrite vs refactor",
+        "executive tech fluency",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep07_technical_debt_and_refactoring_plain_english_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep07_technical_debt_and_refactoring_plain_english.png"
+    },
+    {
+      "ep_num": "08",
+      "slug": "vendor_tech_diligence_for_non_engineers",
+      "title": "Decode Engineering Ep 08: 7 Technical Diligence Questions Before Signing Any SaaS or AI Vendor",
+      "description": "A shiny AI SaaS vendor dazzles executives with a slick slide deck and a $120K three-year contract; two weeks after signing, Operations discovers SSO costs 40% extra, there is no real bulk export, API limits throttle nightly syncs, and AI prompts are retained for 30 days. Clara gives non-technical leaders a 7-question Home Inspection checklist that exposes vendor vaporware in twenty minutes.\n\nIn Episode 08 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through Running Vendor & SaaS Tech Diligence Without Being an Engineer using the physical mental model: The Licensed Home Inspection Before Signing A 3-Year Lease.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The $120K Demo That Hid Four Expensive Technical Traps\n1:02 Checks 1, 2 & 3: Security Trust, The SSO Tax & AI ZDR\n2:05 Checks 4 & 5: Real API / Webhook Plumbing & Tenant Isolation\n2:53 Checks 6 & 7: Honest Status History & Exit Door Rights\n4:03 AI Default Trap vs. 20-Minute Technical Home Inspection\n4:28 Inspect The Plumbing Before Signing Any 3-Year Lease\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever sign a SaaS or AI vendor contract on sales slides alone: inspect all 7 technical gates (SOC2 Type II + pen-test, SSO/SCIM quote, AI ZDR, real API/webhook docs, tenant isolation, status-page uptime, and bulk export exit rights) before procurement sign-off.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "SaaS vendor technical diligence checklist",
+        "AI vendor evaluation questions non engineers",
+        "SSO tax SCIM API rate limits SaaS",
+        "SOC2 Type II ZDR vendor review",
+        "data export exit rights SaaS contract",
+        "executive tech fluency",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep08_vendor_tech_diligence_for_non_engineers_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep08_vendor_tech_diligence_for_non_engineers.png"
+    },
+    {
+      "ep_num": "09",
+      "slug": "legacy_migrations_and_strangler_fig",
+      "title": "Decode Engineering Ep 09: Why Legacy Migrations Stall & How the Strangler Fig Pattern Wins",
+      "description": "A company announces a '6-month Big Bang migration' off an aging 12-year-old billing system; 18 months later, the cutover weekend has been postponed four times while teams still run both systems in exhaustion. Clara explains why Big Bang cutovers fail and teaches business leaders the Strangler Fig pattern, dual-run reconciliation ledgers, and feature-freeze discipline.\n\nIn Episode 09 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through Why Legacy Migrations Drag On (And The Strangler Fig Escape Hatch) using the physical mental model: Replacing Subway Tracks While Trains Keep Carrying Commuters.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Month 18 Of The '6-Month Big Bang Migration'\n1:11 Why 'Big Bang Cutover Weekends' Almost Always Fail\n2:07 The Escape Hatch: The Strangler Fig Pattern In 4 Steps\n3:08 The Executive Secret: Freeze Scope & Celebrate Turning Off Old Iron\n4:06 AI Default Trap vs. Sliced Zero-Downtime Modernization\n4:34 Slice Thin, Shadow Reconcile, Freeze Old Iron, Shut It Down\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever plan a Big Bang cutover weekend for a multi-year legacy system: slice migrations via the Strangler Fig pattern behind a routing facade, verify parity with dual-run reconciliation ledgers, freeze legacy feature sprawl, and retire old slices explicitly.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "legacy system migration strangler fig",
+        "why software migrations fail big bang",
+        "dual run shadow traffic reconciliation",
+        "executive tech fluency migrations",
+        "managing legacy ERP modernization",
+        "decode engineering",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep09_legacy_migrations_and_strangler_fig_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep09_legacy_migrations_and_strangler_fig.png"
+    },
+    {
+      "ep_num": "10",
+      "slug": "how_ai_changes_pm_ops_and_engineering_teams",
+      "title": "Decode Engineering Ep 10: How AI Coding Tools Redraw Product, Ops & Engineering Operating Models",
+      "description": "Now that PMs and Ops leads can spin up working prototypes in two hours using Cursor, Claude Code, or Antigravity, half the company wonders 'do we still need as many engineers?' while engineers worry about drowning in unmaintainable shadow IT. Clara draws the clear 3-Lane Corporate AI Operating Model showing what business builders now own safely, what Engineering owns harder than ever, and how both sides ship 3x faster together.\n\nIn Episode 10 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through How AI Coding Tools Redraw the Line Between Product, Ops & Engineering using the physical mental model: Architects With Instant 3D Printing Partnering With Structural Engineers.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Elephant In Every Executive Staff Meeting Today\n1:09 The 3-Lane Corporate Builder Operating Model\n2:27 What Changes Inside Daily PM, Ops & Engineering Workflows\n3:29 Four Rules To Roll Out The 3-Lane Model Without Friction\n4:34 AI Default Trap vs. High-Trust Shared Craft\n5:02 Give Builders 3D Printers; Let Engineers Build The Steel Core\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nGovern AI-assisted building with the 3-Lane Operating Model: celebrate PM/Ops owning Lane 1 synthetic prototypes and Lane 2 blessed-template internal tools, while keeping Lane 3 Tier-2/3 data, multi-tenant isolation, and 24/7 production systems firmly under Engineering ownership.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "AI coding tools PM engineering operating model",
+        "shadow IT vs governed citizen builders",
+        "how AI changes product management engineering",
+        "3 lane enterprise AI building framework",
+        "non technical builders governance",
+        "executive tech fluency",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep10_how_ai_changes_pm_ops_and_engineering_teams_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep10_how_ai_changes_pm_ops_and_engineering_teams.png"
+    },
+    {
+      "ep_num": "11",
+      "slug": "how_engineering_estimates_actually_work",
+      "title": "Decode Engineering Ep 11: Why Software Estimates Slip & How to Ask for Ranges That Hold",
+      "description": "A business leader asks how long a new billing integration will take, hears 'probably three weeks' in a hallway chat, and puts that date on the board slide. Six weeks later the team is still wrestling with undocumented NetSuite tax rules and trust evaporates. Clara decodes why software estimation behaves like opening drywall in a 1920s house, and gives leaders the exact three-step habit (Spikes, P50/P90 ranges, and Scope Dial) that turns fuzzy guesses into credible commitments.\n\nIn Episode 11 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through Why Engineering Estimates Slip (Cone of Uncertainty & Spike Tickets) using the physical mental model: Remodeling a 1920s House Before Opening the Drywall.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Hallway Estimate That Landed on a Board Slide\n0:56 Why Software Looks Like Plumbing Behind Walls\n1:57 The 2-Day Discovery Spike That Saves Six Weeks\n2:38 P50 vs. P90 Dates and the Pre-Agreed Scope Dial\n3:34 Hallway Guessing vs. Spike-Backed Commitments\n4:03 Fund the Spike, Publish Ranges, Protect Trust\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever convert an unverified estimate or fast AI prototype into a firm external launch date. Run a timeboxed Discovery Spike first, communicate P50 and P90 ranges explicitly, and define a pre-approved Scope Dial for schedule safety.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "software engineering estimation explained",
+        "cone of uncertainty product management",
+        "spike tickets non technical leaders",
+        "why engineering deadlines slip",
+        "p50 vs p90 software estimates",
+        "executive tech fluency",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep11_how_engineering_estimates_actually_work_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep11_how_engineering_estimates_actually_work.png"
+    },
+    {
+      "ep_num": "12",
+      "slug": "incident_war_rooms_and_blameless_postmortems",
+      "title": "Decode Engineering Ep 12: Executive Etiquette for Sev-1 Outages & Blameless Postmortems",
+      "description": "Checkout goes down for forty minutes on a Tuesday afternoon. Three VPs jump straight into the live engineering incident call asking 'who pushed this?' and 'can you give me an exact ETA for the CEO?' every four minutes, burning the lead SRE's focus while customers sit frozen. Clara explains Incident Command roles, why mitigation always beats root-cause hunting during an outage, and how blameless postmortems actually prevent repeat failures.\n\nIn Episode 12 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through How to Show Up in a Sev-1 War Room (Without Slowing Engineers Down) using the physical mental model: Hospital Trauma Bay vs. Family Waiting Room Updates.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 When Executive Panic Doubles an Outage's Duration\n0:58 The Three Roles That Bring Instant Order to Chaos\n1:59 Stop the Bleeding First; Investigate Root Cause Tomorrow\n2:41 Blameless Postmortems (Not Soft, Actually Brutally Rigorous)\n3:32 Panic and Blame vs. Calm Command and Compounding Safety\n3:55 Protect the Responders, Own the Comms, Fix the System\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nRun Sev-1 outages like a hospital trauma bay: protect responders behind an Incident Commander and Comms Lead, stop the bleeding via rollback before debugging root cause, and run blameless postmortems focused on systemic guardrails.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "sev 1 incident war room etiquette",
+        "incident commander role explained",
+        "mitigate first root cause later",
+        "blameless postmortem corporate culture",
+        "how executives handle outages",
+        "executive tech fluency",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep12_incident_war_rooms_and_blameless_postmortems_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep12_incident_war_rooms_and_blameless_postmortems.png"
+    },
+    {
+      "ep_num": "13",
+      "slug": "api_versioning_breaking_changes_and_deprecations",
+      "title": "Decode Engineering Ep 13: API Versioning, Backward Compatibility & Safe Deprecation Calendars",
+      "description": "Marketing rebrands 'Customer Tier' to 'Account Plan' and asks Engineering to rename `customer_tier` in the JSON API before Friday's launch. Two hours after deploy, fourteen enterprise customers' billing exports and your own mobile app crash simultaneously. Clara explains backward compatibility, additive changes vs. breaking changes, and the 90-day sunset playbook that keeps partner ecosystems unbroken.\n\nIn Episode 13 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through Why 'Just Rename That Field' Breaks 14 Partner Apps (API Versioning) using the physical mental model: Changing Highway Exit Numbers While Semi-Trucks Are En Route.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Five-Minute Marketing Rename That Broke 14 Customers\n1:02 What Counts as a Safe Change vs. a Breaking Change\n2:01 Dual-Publishing and Explicit /v1 to /v2 Versioning\n3:04 Internal Apps Break Too (Webhooks, BI & Mobile)\n3:40 Rename in Place vs. Additive Sunset Discipline\n4:07 Keep Old Exits Open Until Every Truck Moves Over\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever rename, delete, or change the type of a live API or webhook field in place. Ship additive fields first, isolate structural breaks behind explicit `/v2/` versions, and sunset old contracts only after telemetry confirms zero active callers.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "api versioning explained non engineers",
+        "breaking changes vs additive changes",
+        "backward compatibility product management",
+        "api deprecation sunset header calendar",
+        "why renaming fields breaks integrations",
+        "executive tech fluency",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep13_api_versioning_breaking_changes_and_deprecations_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep13_api_versioning_breaking_changes_and_deprecations.png"
+    },
+    {
+      "ep_num": "14",
+      "slug": "build_vs_configure_saas_workflow_trap",
+      "title": "Decode Engineering Ep 14: Salesforce Flows, Zapier Chains & Escaping the Low-Code Spaghetti Trap",
+      "description": "To avoid waiting for Engineering, RevOps stitches together 47 Zapier zaps, 22 Salesforce Flows, and 9 Airtable automations to run commission payouts and renewal billing. One day an admin renames a picklist value, three silent loops fire 12,000 duplicate invoices, and nobody owns a version-controlled rollback. Clara maps the exact Complexity Line showing where low-code shines and when clean governed code is cheaper and safer.\n\nIn Episode 14 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through The SaaS Customization Trap: When Low-Code Workflows Turn Into Spaghetti using the physical mental model: Daisy-Chaining Twelve Extension Cords Behind a Conference Room Wall.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 How 47 Helpful Zaps Became an Unstoppable Billing Fire\n1:01 Why Point-and-Click Tools Hide Engineering Debt\n1:49 The 4-Signal Graduation Line (Low-Code vs. Governed Code)\n2:49 How to Govern the Low-Code Automations You Keep\n3:26 Extension-Cord Chaos vs. Right Tool for the Complexity\n3:45 Keep Glue Simple; Put Core Logic in Versioned Code\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nKeep low-code SaaS workflows linear, simple, and non-financial. Graduate multi-hop, money-moving, or complex branching automations into Git-versioned, tested backend code before extension-cord spaghetti locks up the business.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "low code spaghetti trap enterprise",
+        "salesforce flow zapier governance",
+        "when to move from zapier to code",
+        "revops architecture best practices",
+        "saas customization technical debt",
+        "executive tech fluency",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep14_build_vs_configure_saas_workflow_trap_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep14_build_vs_configure_saas_workflow_trap.png"
+    },
+    {
+      "ep_num": "15",
+      "slug": "cloud_and_ai_unit_economics_for_finance",
+      "title": "Decode Engineering Ep 15: Cloud & AI Unit Economics, Gross Margin & Token FinOps for Executives",
+      "description": "A B2B SaaS company launches a beloved 'unlimited AI assistant' inside its $49/seat plan. Adoption explodes, gross margin plunges from 81% to 54% in one quarter, and Finance demands an immediate feature freeze. Clara breaks down Cloud and AI Unit Economics (fixed vs. variable costs, cost per active workflow, model tiering, and prompt caching) so Finance, Product, and Engineering price AI features profitably before launch.\n\nIn Episode 15 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through Cloud & AI Unit Economics: Reading a FinOps Forecast Like a CFO using the physical mental model: Metered Electric Grid vs. All-You-Can-Eat Buffet.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Viral AI Feature That Wrecked Gross Margin\n1:00 The Four Numbers Every Leader Must Read on a FinOps Sheet\n1:54 Three Engineering Levers That Cut AI Spend by 70 Percent\n2:48 Aligning Pricing Models With Metered Reality\n3:30 Blind Flat Pricing vs. Metered FinOps Discipline\n3:57 Price the Meter Before You Flip the Switch\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nTreat every LLM call and cloud query as metered electricity, never free software marginal cost. Require a Cost-Per-Workflow sheet, tenant cost tags, fast-tier routing, caching, and hard spend caps before launching any AI feature.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "ai unit economics saas gross margin",
+        "finops for non technical executives",
+        "llm token cost forecasting",
+        "cloud cost per customer explained",
+        "pricing ai features profitably",
+        "executive tech fluency",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep15_cloud_and_ai_unit_economics_for_finance_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep15_cloud_and_ai_unit_economics_for_finance.png"
+    },
+    {
+      "ep_num": "16",
+      "slug": "platform_teams_golden_paths_and_paved_roads",
+      "title": "Decode Engineering Ep 16: Platform Engineering, Paved Roads & Why They Multiply Builder Speed",
+      "description": "Every budget cycle, the VP of Engineering asks for four engineers to build an 'Internal Platform Team' while Sales and Product plead for more customer-facing feature teams. Without understanding Paved Roads, executives starve platform work and watch every single app team spend six weeks re-inventing Okta login, logging, CI/CD, and InfoSec compliance from scratch. Clara explains Golden Paths in plain business terms and shows how to measure platform ROI cleanly.\n\nIn Episode 16 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through Platform Engineering & Golden Paths: Why Engineers Want 'Paved Roads' using the physical mental model: Municipal Utilities Already Hooked Up to Every Building Lot.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Annual Budget Clash Over Platform Headcount\n0:59 What a Golden Path Actually Hands Every Builder on Day One\n1:48 Voluntary Adoption Beats Bureaucratic Mandates\n2:28 Three Metrics That Prove Platform Team ROI to Any CFO\n3:09 Eight Private Generators vs. Shared Municipal Power\n3:36 Solve Plumbing Once; Ship Business Value Every Week\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nDefault every new internal tool and product service onto the company's blessed Golden Path template. Solve corporate plumbing (SSO, Postgres, CI/CD, observability, AGENTS.md) once on a Paved Road instead of paying that tax on every project.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "platform engineering explained executives",
+        "golden paths paved roads netflix spotify",
+        "why invest in internal developer platform",
+        "measuring platform team roi",
+        "blessed starter templates ai builders",
+        "executive tech fluency",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep16_platform_teams_golden_paths_and_paved_roads_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep16_platform_teams_golden_paths_and_paved_roads.png"
+    },
+    {
+      "ep_num": "17",
+      "slug": "security_compliance_debt_and_pen_test_findings",
+      "title": "Decode Engineering Ep 17: Decoding Pen-Test Findings, CVSS Scores, Blast Radius & Remediation SLAs",
+      "description": "A third-party penetration test drops a 42-page PDF right before an enterprise renewal, listing 1 Critical, 3 High, 7 Medium, and 14 Informational findings. A panicked executive freezes the entire product roadmap for two months to fix all 25 items, while the single real tenant-leak Critical waits behind harmless informational headers. Clara decodes CVSS severity, Exploitability vs. Blast Radius, Compensating Controls, and clean remediation SLAs.\n\nIn Episode 17 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through Reading a Pen-Test or SOC2 Audit Report Without Panicking using the physical mental model: Building Fire Marshal Inspection Scores.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The 42-Page Pen-Test PDF That Froze an Entire Quarter\n0:59 How to Read CVSS, Exploitability, and Real Blast Radius\n1:52 Compensating Controls: Buying Safe Time Without Breaking Customers\n2:32 Handling SOC2 Exceptions and Enterprise Customer Security Reviews\n3:14 Roadmap Freeze Panic vs. Calm SLA Remediation\n3:38 Cut the Chained Fire Exit First; Schedule the Paint Touch-Ups\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nTriage security findings by real Exploitability and Data Blast Radius, never raw finding count. Patch Criticals within 72 hours (with immediate compensating controls), track Highs on 14-to-30-day SLAs, and never freeze roadmaps over Informational scanner noise.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "how to read a penetration test report",
+        "cvss severity score explained executives",
+        "soc2 audit exceptions compensating controls",
+        "security remediation sla critical high medium",
+        "handling enterprise customer pen test requests",
+        "executive tech fluency",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep17_security_compliance_debt_and_pen_test_findings_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep17_security_compliance_debt_and_pen_test_findings.png"
+    },
+    {
+      "ep_num": "18",
+      "slug": "the_corporate_builder_exec_handbook_capstone",
+      "title": "Decode Engineering Ep 18 (Season 1 Finale): The 1-Page Executive Tech Fluency Operating System",
+      "description": "After ten complete Season-1 series spanning architecture, AI building, InfoSec, data, integrations, cloud ops, production agents, real app blueprints, mock ARB reviews, and executive tech fluency, how do you actually use all of this on Monday morning without memorizing 186 episodes? Clara and Sam distill the entire Season-1 canon into a 1-Page Executive Tech Fluency Operating System: five recurring rituals and five questions every corporate leader can run in any meeting.\n\nIn Episode 18 of Decode Engineering: Executive Tech Fluency, Clara (Principal Architect) and Sam (Corporate Builder) walk through Decode Engineering Capstone: The 1-Page Executive Tech Fluency Operating System using the physical mental model: The City Planner's Completed Master Atlas.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Ten Series, 186 Episodes, Distilled Into One Monday Page\n0:57 Rituals 1 & 2: Classify the Lane & Open the Drywall First\n1:42 Rituals 3 & 4: Guard the Build & Pass the Calm ARB Check\n2:25 Ritual 5: Own Day-2 Operations Like a Veteran Leader\n3:14 What Comes Next: Season 2 of the InWithYou Builder Channel\n3:47 Print the 1-Page Atlas and Ship With Confidence\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nAnchor every corporate build to the 1-Page Executive Tech Fluency Operating System: classify Lane & Data Tier first, fund Spikes before dates, build on Paved Roads with AGENTS.md, verify security & AI evals deterministically, and own Day-2 operations cleanly.\n\nPart of the free InWithYou Corporate Builder Channel (Decode Engineering: Executive Tech Fluency).",
+      "tags": [
+        "executive tech fluency handbook",
+        "non technical leaders software playbook",
+        "corporate ai builder operating system",
+        "managing engineering teams non technical",
+        "season 1 finale inwithyou builder channel",
+        "system architecture for non engineers",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s10_decode_engineering/video/ep18_the_corporate_builder_exec_handbook_capstone_v3_1080p.mp4",
+      "thumbnail_path": "build/s10_decode_engineering/thumbnails/ep18_the_corporate_builder_exec_handbook_capstone.png"
+    }
+  ]
+}

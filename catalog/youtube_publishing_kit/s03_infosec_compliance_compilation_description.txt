@@ -1,0 +1,32 @@
+Pass corporate InfoSec, SOC2, GDPR/CCPA, Okta SSO/SCIM, and vendor security reviews on the first try.
+
+Watch all 20 episodes of Corporate InfoSec, Privacy & Compliance back-to-back in one zero-fluff 82-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).
+
+FREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)
+- InWithYou Studio Hub: https://inwithyou.com/
+- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s03_infosec_compliance
+- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md
+
+FULL COURSE CHAPTERS
+0:00 Ep 01: Why InfoSec Says No First (And How to Flip It)
+4:03 Ep 02: Public, Internal, Confidential, Restricted: Data Passports
+8:05 Ep 03: PII, PHI & PCI Without Legal Jargon
+12:20 Ep 04: Shadow AI: Where Company Data Quietly Leaks
+16:35 Ep 05: The Cheapest Data to Protect Is Data You Never Store
+20:34 Ep 06: Least Privilege & Designing Clean Role Matrices
+24:40 Ep 07: SSO, SCIM & Why HR Offboarding Must Kill Access in Seconds
+28:48 Ep 08: Secrets Vaults, Environment Variables & Key Rotation
+32:53 Ep 09: Encryption in Transit vs. At Rest (What Actually Protects You)
+37:08 Ep 10: VPNs, Firewalls & Zero Trust Explained Simply
+41:10 Ep 11: SOC2 Type I vs. Type II: What Auditors Actually Check
+45:19 Ep 12: GDPR, CCPA & The Right-to-Delete Audit Log Paradox
+49:28 Ep 13: Designing Tamper-Evident Audit Logs Finance Loves
+53:32 Ep 14: Passing Third-Party Vendor Risk & DPA Questionnaires
+57:30 Ep 15: Enterprise AI Contracts: Zero Data Retention & Training Opt-Outs
+1:01:30 Ep 16: The 10-Minute Threat Model Any Builder Can Run
+1:05:42 Ep 17: Open-Source Dependencies & Supply-Chain Attacks
+1:09:47 Ep 18: What to Do in the First 30 Minutes of a Security Incident
+1:13:49 Ep 19: Answering the 15 Classic InfoSec Intake Questions Cleanly
+1:17:57 Ep 20: The 2-Page InfoSec Launch Packet That Gets Fast Sign-Off
+
+Part of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).

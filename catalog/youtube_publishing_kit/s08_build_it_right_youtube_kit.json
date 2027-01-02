@@ -1,0 +1,421 @@
+{
+  "series_id": "s08",
+  "dir_name": "s08_build_it_right",
+  "series_title": "Build It Right: Corporate App Blueprints",
+  "playlist_title": "Build It Right: Corporate App Blueprints (Free Corporate Builder Course)",
+  "playlist_description": "16 end-to-end corporate app blueprints: Expense Approver, Policy RAG Bot, Vendor Portal, Contract Redliner, RFP Comparer, and more. Free guides & drop-in AGENTS.md rules at https://github.com/slinsmaier/inwithyou-builder-channel",
+  "compilation": {
+    "title": "S08 FULL COURSE: Build It Right: Corporate App Blueprints (128 Min · 16 Eps)",
+    "description": "16 end-to-end corporate app blueprints: Expense Approver, Policy RAG Bot, Vendor Portal, Contract Redliner, RFP Comparer, and more.\n\nWatch all 16 episodes of Build It Right: Corporate App Blueprints back-to-back in one zero-fluff 128-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).\n\nFREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s08_build_it_right\n- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & ATTRIBUTION\nAgentic architectures and production invariants in this series draw from Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Primary Repo: https://github.com/Shubhamsaboo/awesome-llm-apps\n- release_radar_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/release_radar_agent\n- always_on_hn_briefing_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/always_on_hn_briefing_agent\n- financial_claim_verifier: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier\n- multimodal_agentic_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/multimodal_agentic_rag\n- llm_panel_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team\n- earnings_call_analyst_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/earnings_call_analyst_agent\n- agentic_typed_rag_pydanticai: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai\n- local_hybrid_search_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag\n- Full 59-Episode Credit Index: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/series/s07_production_ai_agents/AWESOME_LLM_APPS_ATTRIBUTION.md\n\nFULL COURSE CHAPTERS\n0:00 Ep 01: Blueprint 01: Multi-Tier Expense & Travel Approval Portal\n10:29 Ep 02: Blueprint 02: Internal HR & Finance Policy RAG Copilot\n25:45 Ep 03: Blueprint 03: External Supplier & Vendor Onboarding Portal\n39:13 Ep 04: Blueprint 04: Enterprise Sales Pricing & Deal-Desk Calculator\n49:31 Ep 05: Blueprint 05: Legal Contract & MSA Redline Triage Reviewer\n59:06 Ep 06: Blueprint 06: Always-On Corporate Release Radar & Briefing Agent\n1:07:24 Ep 07: Blueprint 07: Executive QBR Metrics Hub & Single Source of Truth\n1:14:58 Ep 08: Blueprint 08: Headcount & Compensation Band Planning Portal\n1:22:28 Ep 09: Blueprint 09: IT Access Request & Just-In-Time (JIT) Privilege Bot\n1:29:16 Ep 10: Blueprint 10: Customer Escalation & SLA Triage Command Center\n1:35:46 Ep 11: Blueprint 11: Automated SOC2 & ISO 27001 Compliance Evidence Collector\n1:41:08 Ep 12: Blueprint 12: Meeting Transcript-to-Salesforce CRM Sync Copilot\n1:46:15 Ep 13: Blueprint 13: Offline-First Field Ops Inspection & Photo Capture App\n1:52:06 Ep 14: Blueprint 14: Procurement RFP Bid Comparer & Multi-Vendor Scorecard\n1:57:34 Ep 15: Blueprint 15: Customer Renewal Risk Radar & Account Health Engine\n2:02:48 Ep 16: Blueprint 16: Enterprise Knowledge Wiki & Permission-Aware Verified RAG Hub (Capstone)\n\nPart of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).",
+    "tags": [
+      "inwithyou",
+      "corporate builders",
+      "non technical builders",
+      "system architecture",
+      "AI coding",
+      "enterprise AI",
+      "full course",
+      "s08",
+      "Build It Right"
+    ],
+    "category_id": "27",
+    "video_path": "build/s08_build_it_right/video/s08_build_it_right_full_compilation_1080p.mp4",
+    "thumbnail_path": "build/s08_build_it_right/thumbnails/s08_build_it_right_full_compilation.png",
+    "duration_sec": 7700.58,
+    "chapter_count": 16,
+    "chapters": [
+      {
+        "timestamp": "0:00",
+        "start_sec": 0,
+        "ep_num": "01",
+        "title": "Blueprint 01: Multi-Tier Expense & Travel Approval Portal"
+      },
+      {
+        "timestamp": "10:29",
+        "start_sec": 629.03,
+        "ep_num": "02",
+        "title": "Blueprint 02: Internal HR & Finance Policy RAG Copilot"
+      },
+      {
+        "timestamp": "25:45",
+        "start_sec": 1545.1,
+        "ep_num": "03",
+        "title": "Blueprint 03: External Supplier & Vendor Onboarding Portal"
+      },
+      {
+        "timestamp": "39:13",
+        "start_sec": 2352.61,
+        "ep_num": "04",
+        "title": "Blueprint 04: Enterprise Sales Pricing & Deal-Desk Calculator"
+      },
+      {
+        "timestamp": "49:31",
+        "start_sec": 2971.15,
+        "ep_num": "05",
+        "title": "Blueprint 05: Legal Contract & MSA Redline Triage Reviewer"
+      },
+      {
+        "timestamp": "59:06",
+        "start_sec": 3546.19,
+        "ep_num": "06",
+        "title": "Blueprint 06: Always-On Corporate Release Radar & Briefing Agent"
+      },
+      {
+        "timestamp": "1:07:24",
+        "start_sec": 4044.07,
+        "ep_num": "07",
+        "title": "Blueprint 07: Executive QBR Metrics Hub & Single Source of Truth"
+      },
+      {
+        "timestamp": "1:14:58",
+        "start_sec": 4498.4,
+        "ep_num": "08",
+        "title": "Blueprint 08: Headcount & Compensation Band Planning Portal"
+      },
+      {
+        "timestamp": "1:22:28",
+        "start_sec": 4947.9,
+        "ep_num": "09",
+        "title": "Blueprint 09: IT Access Request & Just-In-Time (JIT) Privilege Bot"
+      },
+      {
+        "timestamp": "1:29:16",
+        "start_sec": 5356.4,
+        "ep_num": "10",
+        "title": "Blueprint 10: Customer Escalation & SLA Triage Command Center"
+      },
+      {
+        "timestamp": "1:35:46",
+        "start_sec": 5746.35,
+        "ep_num": "11",
+        "title": "Blueprint 11: Automated SOC2 & ISO 27001 Compliance Evidence Collector"
+      },
+      {
+        "timestamp": "1:41:08",
+        "start_sec": 6067.73,
+        "ep_num": "12",
+        "title": "Blueprint 12: Meeting Transcript-to-Salesforce CRM Sync Copilot"
+      },
+      {
+        "timestamp": "1:46:15",
+        "start_sec": 6374.62,
+        "ep_num": "13",
+        "title": "Blueprint 13: Offline-First Field Ops Inspection & Photo Capture App"
+      },
+      {
+        "timestamp": "1:52:06",
+        "start_sec": 6726.46,
+        "ep_num": "14",
+        "title": "Blueprint 14: Procurement RFP Bid Comparer & Multi-Vendor Scorecard"
+      },
+      {
+        "timestamp": "1:57:34",
+        "start_sec": 7053.8,
+        "ep_num": "15",
+        "title": "Blueprint 15: Customer Renewal Risk Radar & Account Health Engine"
+      },
+      {
+        "timestamp": "2:02:48",
+        "start_sec": 7367.56,
+        "ep_num": "16",
+        "title": "Blueprint 16: Enterprise Knowledge Wiki & Permission-Aware Verified RAG Hub (Capstone)"
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "ep_num": "01",
+      "slug": "expense_approval_portal",
+      "title": "Build It Right Ep 01: Multi-Tier Corporate Expense Portal Blueprint (Full Architecture)",
+      "description": "Finance wants to replace a $48,000-a-year legacy travel and expense portal with an internal AI-built tool for 1,200 staff. Instead of vibe-coding screens first, Clara and Sam walk end-to-end through the complete corporate architecture: 1-page spec, 5 normalized Postgres tables, RBAC and IDOR locks, idempotent payouts, private S3 receipts, supervised AI receipt OCR, and the exact Day-0 build prompt.\n\nIn Episode 01 of Build It Right: Corporate App Blueprints, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 01: Multi-Tier Expense & Travel Approval Portal using the physical mental model: From Napkin Request to InfoSec-Cleared Blueprint.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Napkin Request: Replacing a $48K Legacy Expense Tool\n1:09 Layer 1: The One-Page SPEC.md & Hard Out-of-Scope Fence\n2:08 Layer 2: The Stack Decision (Boring Modular Monolith + Postgres)\n2:57 Layer 3: Five Normalized Postgres Tables (Zero FLOAT, Zero Cascade)\n4:17 Layer 4: Identity, Four RBAC Roles & Server-Side Approval Caps\n5:17 Layer 5: Idempotent Approvals & Atomic Double-Click Protection\n6:20 Layer 6: Private S3 Receipt Vault & Supervised AI OCR Proposer\n7:41 Layer 7: Async ERP Batch Export, Structured Logs & Golden Tests\n8:40 Thin Vertical Build Plan: Ship Safely in Four Clean Slices\n9:34 Your Day-0 Expense Portal Starter Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nArchitect financial approval portals data-first: BIGINT cents, normalized tables with ON DELETE RESTRICT, server-enforced spending caps, transactional SELECT FOR UPDATE plus UNIQUE Idempotency-Key, private S3 UUID uploads, and append-only audit logs.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right: Corporate App Blueprints).",
+      "tags": [
+        "corporate expense app architecture",
+        "build internal tools with AI",
+        "PostgreSQL expense schema design",
+        "idempotent payout SQL lock",
+        "S3 receipt storage security",
+        "AI OCR receipt policy gate",
+        "non technical builders blueprint",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s08_build_it_right/video/ep01_expense_approval_portal_v3_1080p.mp4",
+      "thumbnail_path": "build/s08_build_it_right/thumbnails/ep01_expense_approval_portal.png"
+    },
+    {
+      "ep_num": "02",
+      "slug": "internal_policy_rag_copilot",
+      "title": "Build It Right Ep 02: Internal HR & Finance Policy RAG Copilot Blueprint (Full Architecture)",
+      "description": "People Ops and Finance answer 450 repetitive Slack questions every week across 3,000 US and German employees about parental leave, travel limits, and procurement caps. Clara and Sam architect a GDPR-safe, permission-aware internal RAG copilot from scratch: curated allowlist, PII quarantine, Postgres hybrid search, pre-search ACL filters, EU zero-data-retention inference, mandatory citations, and a 40-question CI eval gate.\n\nIn Episode 02 of Build It Right: Corporate App Blueprints, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 02: Internal HR & Finance Policy RAG Copilot using the physical mental model: The Cleared Reference Desk With Locked Filing Cabinets.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Napkin Request: 450 Weekly Policy Questions Across Two Countries\n1:28 Layer 1: The One-Page SPEC.md & V1 Scope Fence\n2:56 Layer 2: Curated Document Allowlist & Ingestion PII Quarantine\n4:45 Layer 3: Single Postgres Schema With Hybrid Search Columns\n6:39 Layer 4: SQL Pre-Search ACL & Country Filtering\n8:16 Layer 5: Hybrid Search (Keyword + Vector) With Rank Fusion\n9:46 Layer 6: Prompt Injection Isolation & EU Enterprise ZDR Gateway\n11:19 Layer 7: Mandatory Citations, Honest Abstention & Ephemeral Logs\n12:58 Layer 8: The 40-Question Golden Eval Suite & CI Gate\n14:09 The 4-Slice Build Plan & Exact Day-0 Build Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever build corporate RAG on flat wildcard vector indexes; enforce curated document allowlists, ingestion PII scanning, Postgres hybrid search with SQL pre-search ACL and country filters, EU ZDR inference, mandatory citations with abstention, zero-PII query logs, and CI golden evals.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right: Corporate App Blueprints).",
+      "tags": [
+        "internal RAG copilot architecture",
+        "permission aware RAG postgres",
+        "hybrid search tsvector pgvector",
+        "HR policy chatbot GDPR",
+        "enterprise AI zero data retention",
+        "RAG golden evaluation suite",
+        "corporate app blueprint",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s08_build_it_right/video/ep02_internal_policy_rag_copilot_v3_1080p.mp4",
+      "thumbnail_path": "build/s08_build_it_right/thumbnails/ep02_internal_policy_rag_copilot.png"
+    },
+    {
+      "ep_num": "03",
+      "slug": "vendor_onboarding_portal",
+      "title": "Build It Right Ep 03: External Supplier & Vendor Onboarding Portal Blueprint (RLS + Anti-Fraud)",
+      "description": "Procurement and Accounts Payable onboard 600 external suppliers a year over scattered email threads carrying W-9 tax forms, insurance certificates, and bank wire instructions, inviting business email compromise fraud and audit failures. Clara and Sam design a zero-leak, multi-tenant external supplier portal with Postgres FORCE RLS, dual auth boundaries, private S3 malware scanning, signed sanctions webhooks, maker-checker bank verification, and automated cross-vendor security CI tests.\n\nIn Episode 03 of Build It Right: Corporate App Blueprints, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 03: External Supplier & Vendor Onboarding Portal using the physical mental model: The Sealed Embassy Vault With Dual-Key Bank Counters.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Napkin Request: Replacing 600 Risky Supplier Email Threads\n1:30 Layer 1: The One-Page SPEC.md & Hard Out-of-Scope Fence\n2:32 Layer 2: Six Normalized Postgres Tables With Audit Retention\n4:00 Layer 3: Postgres FORCE RLS & PgBouncer Transaction Isolation\n5:47 Layer 4: Dual Auth Boundaries (External Invite MFA vs. Corporate SSO)\n7:04 Layer 5: Private S3 Document Vault, Malware Scanning & Presigned URLs\n8:28 Layer 6: Async OFAC Sanctions & Tax ID Verification Webhooks\n9:45 Layer 7: Dual-Control Bank Verification & Anti-BEC Guard\n11:07 Layer 8: Automated Two-Vendor Zero-Leak CI Security Suite\n12:19 The 4-Slice Build Plan & Exact Day-0 Build Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nTreat every external supplier portal as Tier 3 multi-tenant: enforce Postgres FORCE RLS with NOBYPASSRLS and SET LOCAL, separate external invite-only auth from internal SSO, quarantine uploads in private S3 with malware scanning, verify webhook HMAC signatures, enforce maker-checker bank approvals, and gate CI on cross-tenant zero-leak tests.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right: Corporate App Blueprints).",
+      "tags": [
+        "vendor onboarding portal architecture",
+        "multi tenant postgres RLS tutorial",
+        "supplier portal security design",
+        "anti BEC wire fraud controls",
+        "private S3 presigned URL upload",
+        "signed webhook idempotency",
+        "corporate app blueprint",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s08_build_it_right/video/ep03_vendor_onboarding_portal_v3_1080p.mp4",
+      "thumbnail_path": "build/s08_build_it_right/thumbnails/ep03_vendor_onboarding_portal.png"
+    },
+    {
+      "ep_num": "04",
+      "slug": "sales_pricing_deal_desk_calculator",
+      "title": "Build It Right Ep 04: Enterprise Sales Pricing & Deal-Desk Calculator Blueprint (Full Architecture",
+      "description": "250 enterprise sales reps build multi-year quotes in broken Excel spreadsheets, leaking $380,000 a year in unauthorized discounts and stale promos while stalling quarter-end close. Clara and Sam architect a quarter-end-proof Deal-Desk Quote Calculator from scratch: versioned Postgres price books, server-enforced discount approval gates, live DB price locks, PgBouncer + composite indexes, async 202 PDF proposal workers, and Transactional Outbox Salesforce sync.\n\nIn Episode 04 of Build It Right: Corporate App Blueprints, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 04: Enterprise Sales Pricing & Deal-Desk Calculator using the physical mental model: The Locked Pricing Ledger With A Fast Proposal Press.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Napkin Request: Stopping $380K/Year In Excel Pricing Leakage\n1:23 Layer 1: The One-Page SPEC.md & Hard Out-of-Scope Fence\n2:21 Layer 2: Five Normalized Postgres Tables With Point-In-Time Price Snapshots\n3:38 Layer 3: Server-Enforced Margin Math & Multi-Tier Approval Matrix\n4:42 Layer 4: Smart Catalog Caching With Live DB Verification At Lock\n5:27 Layer 5: Quarter-End Scale Rails (PgBouncer, Composite Indexes & Zero N+1)\n6:26 Layer 6: Async 202 PDF Proposal Print Room & Private S3 Links\n7:28 Layer 7: Transactional Outbox Write-Back To Salesforce CRM\n8:27 Layer 8: Automated Margin, Security & 250-Rep Load Proof\n9:12 The 4-Slice Build Plan & Exact Day-0 Build Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever compute binding sales discounts or totals solely in browser code or stale caches; enforce versioned Postgres price books, server-side approval matrices, live DB locks, async 202 PDF queues, and Outbox CRM syncs.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right: Corporate App Blueprints).",
+      "tags": [
+        "sales pricing calculator architecture",
+        "CPQ internal tool blueprint",
+        "deal desk discount approval engine",
+        "postgres effective dated pricing",
+        "async PDF worker queue 202",
+        "Salesforce outbox integration",
+        "corporate app blueprint",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s08_build_it_right/video/ep04_sales_pricing_deal_desk_calculator_v3_1080p.mp4",
+      "thumbnail_path": "build/s08_build_it_right/thumbnails/ep04_sales_pricing_deal_desk_calculator.png"
+    },
+    {
+      "ep_num": "05",
+      "slug": "legal_contract_redline_reviewer",
+      "title": "Build It Right Ep 05: Legal Contract & MSA Redline Reviewer Blueprint (Zero-Hallucination AI)",
+      "description": "A six-attorney Legal team reviews 400 incoming customer MSAs and vendor NDAs a year, stalling enterprise sales deals for 10 days per contract. Clara and Sam architect a zero-hallucination, privilege-safe Contract Redline Triage Reviewer: Tier 3 legal confidentiality, Enterprise ZDR inference, paragraph-anchored clause extraction, verbatim quote verification against Legal's Playbook, attorney-in-the-loop sign-off, and a 50-contract Golden Legal Eval Suite.\n\nIn Episode 05 of Build It Right: Corporate App Blueprints, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 05: Legal Contract & MSA Redline Triage Reviewer using the physical mental model: The Junior Paralegal Highlighting Clauses Against The Playbook.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Napkin Request: Clearing A 10-Day Legal Bottleneck Safely\n1:19 Layer 1: The One-Page SPEC.md & Hard Out-of-Scope Fence\n2:26 Layer 2: Tier 3 Privilege Vault, KMS Storage & Enterprise ZDR\n3:29 Layer 3: Five Normalized Postgres Tables For Playbooks & Audit Trails\n4:23 Layer 4: Deterministic Document Parsing With Exact Paragraph Coordinates\n5:08 Layer 5: Playbook-Grounded Analysis & Prompt Injection Sandboxing\n5:51 Layer 6: Deterministic Verbatim-Quote & Missing-Clause Verification\n6:57 Layer 7: The Attorney-In-The-Loop Workbench & Safe DOCX Export\n7:41 Layer 8: The 50-Contract Golden Legal Eval Suite & Recall Floor\n8:24 The 4-Slice Build Plan & Exact Day-0 Build Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nTreat legal contract AI strictly as Tier 3 confidential triage: enforce Enterprise ZDR with zero training, verify every extracted clause quote verbatim against source document text in deterministic code, restrict redline suggestions to Legal's approved Playbook, and require human attorney approval before export.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right: Corporate App Blueprints).",
+      "tags": [
+        "legal AI contract review architecture",
+        "MSA redline triage app blueprint",
+        "attorney client privilege AI ZDR",
+        "verbatim quote verification RAG",
+        "legal playbook clause extraction",
+        "human in the loop legal AI",
+        "corporate app blueprint",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s08_build_it_right/video/ep05_legal_contract_redline_reviewer_v3_1080p.mp4",
+      "thumbnail_path": "build/s08_build_it_right/thumbnails/ep05_legal_contract_redline_reviewer.png"
+    },
+    {
+      "ep_num": "06",
+      "slug": "always_on_release_radar_agent",
+      "title": "Build It Right Ep 06: Always-On Corporate Release Radar & Briefing Agent Blueprint ($0 Cron)",
+      "description": "A Platform Ops team tracks 45 critical vendor APIs, cloud SDKs, and compliance bulletins manually every week. Clara and Sam architect a zero-token-cron Always-On Corporate Release Radar inspired by Shubham Saboo's awesome-llm-apps: deterministic stdlib cron pipeline, read-only interactive ADK chat preview, negation-aware breaking-change ranker, two-gate email delivery, constant-time X-Trigger-Key auth, deterministic claim verification, and offline no_false_delivery tests.\n\nIn Episode 06 of Build It Right: Corporate App Blueprints, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 06: Always-On Corporate Release Radar & Briefing Agent using the physical mental model: The Morning News Desk With Two Locked Keys.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- release_radar_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/release_radar_agent\n- always_on_hn_briefing_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/always_on_hn_briefing_agent\n- financial_claim_verifier: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier\n\nCHAPTERS\n0:00 The Napkin Request: Tracking 45 Critical Vendor Releases Without Panic\n1:11 Layer 1: V1 Scope Fence & Dual-Surface Topology\n2:45 Layer 2: Server-Owned Manifests & Deterministic Negation Ranking\n4:01 Layer 3: The Two-Gate Delivery Lock & Constant-Time Trigger Auth\n5:08 Layer 4: Post-Verification & Graceful Partial Degradation\n5:58 Layer 5: Cost Math & Deployment Footprint ($12/Month Total)\n6:37 Layer 6: The 5-Layer Offline Verification & Eval Suite\n7:43 Final Architecture Sign-Off: Boring, Deterministic, Audited\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nBuild always-on monitoring and briefing agents on the Dual-Surface pattern: keep cron 100% deterministic with zero LLM spend, isolate read-only chat from delivery credentials, gate live sends behind dry_run=false plus server credentials and constant-time X-Trigger-Key, and prove no_false_delivery offline.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right: Corporate App Blueprints).",
+      "tags": [
+        "always on AI agent blueprint",
+        "release radar agent architecture",
+        "dual surface cron AI agent",
+        "awesome llm apps Shubham Saboo",
+        "zero token cron briefing agent",
+        "two gate email safety AI",
+        "corporate app blueprint",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s08_build_it_right/video/ep06_always_on_release_radar_agent_v3_1080p.mp4",
+      "thumbnail_path": "build/s08_build_it_right/thumbnails/ep06_always_on_release_radar_agent.png"
+    },
+    {
+      "ep_num": "07",
+      "slug": "qbr_executive_metrics_hub",
+      "title": "Build It Right Ep 07: Executive QBR Metrics Hub Blueprint (End Disagreeing Dashboards Forever)",
+      "description": "Every Quarterly Business Review stalls for 25 minutes because Sales reports $14.2M ARR from Salesforce, Finance reports $13.6M from NetSuite, and Customer Success shows $13.9M in a slide deck. Clara and Sam architect a rock-solid Executive QBR Metrics Hub: read-only warehouse queries, one Git-versioned semantic metric contract, grain-safe fanout protection, daily freshness banners, BU-scoped row access, and automated reconciliation tests.\n\nIn Episode 07 of Build It Right: Corporate App Blueprints, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 07: Executive QBR Metrics Hub & Single Source of Truth using the physical mental model: The Airport Master Departure Board Fed By One Official Tower.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Napkin Request: Stopping The 25-Minute QBR Number Fight\n1:02 Layer 1: V1 Scope Fence & Read-Only Warehouse Isolation\n2:00 Layer 2: The Canonical Metric Layer & Grain-Safe SQL\n3:16 Layer 3: Freshness Stamps, Pre-Computed Snapshots & Speed\n4:25 Layer 4: Business Unit Row Scoping & Zero PII Exposure\n5:24 Layer 5: Automated Reconciliation & Data Quality Contracts\n6:28 AI Default Trap vs. Single-Source QBR Architecture\n7:04 Final Architecture Sign-Off: One Tower, Zero Number Fights\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever point executive reporting dashboards at production OLTP or scatter duplicate KPI SQL across UI charts: query a read-only warehouse via one Git-versioned metric layer with explicit grain checks, freshness stamps, SSO BU scoping, and nightly Finance reconciliation.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right: Corporate App Blueprints).",
+      "tags": [
+        "executive QBR dashboard architecture",
+        "single source of truth metrics hub",
+        "why dashboards disagree ARR SQL",
+        "read only analytics warehouse blueprint",
+        "SQL grain fanout reconciliation tests",
+        "corporate app blueprint",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s08_build_it_right/video/ep07_qbr_executive_metrics_hub_v3_1080p.mp4",
+      "thumbnail_path": "build/s08_build_it_right/thumbnails/ep07_qbr_executive_metrics_hub.png"
+    },
+    {
+      "ep_num": "08",
+      "slug": "headcount_and_comp_planning_portal",
+      "title": "Build It Right Ep 08: Headcount & Comp Planning Portal Blueprint (Tier 3 HR Security + RLS)",
+      "description": "Every annual planning cycle, 40 department heads email giant Excel spreadsheets full of employee salaries and proposed hires back and forth until one wrong reply-all leaks executive pay and two VPs double-book the exact same headcount slot. Clara and Sam architect a Tier 3 secure Headcount & Comp Planning Portal: Postgres FORCE RLS by reporting tree, ACID headcount-slot locking, zero salary fields in logs or Redis, soft-delete audit history, and Outbox sync to Workday.\n\nIn Episode 08 of Build It Right: Corporate App Blueprints, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 08: Headcount & Compensation Band Planning Portal using the physical mental model: Locked Department Safes Inside The Corporate Treasury.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Napkin Request: Killing The Terrifying Salary Spreadsheet\n0:56 Layer 1: Tier 3 Classification & Five Normalized Ledger Tables\n2:11 Layer 2: Org-Tree Authorization & Postgres FORCE RLS\n3:23 Layer 3: ACID Budget-Slot Locking (Zero Double-Booked Hires)\n4:32 Layer 4: Zero Salary Leaks In Logs, Caches, Or AI Prompts\n5:24 Layer 5: Transactional Outbox Sync To Workday & Greenhouse\n6:20 AI Default Trap vs. Treasury-Grade Headcount Architecture\n7:03 Final Sign-Off: Locked Safes, Atomic Slots, Clean HRIS Sync\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nTreat compensation and headcount planning strictly as Tier 3 Restricted: enforce Postgres FORCE RLS by verified org hierarchy, lock budget slots inside ACID transactions, keep pay fields out of logs and shared caches, use ON DELETE RESTRICT for pay-equity audits, and sync HRIS systems via transactional Outbox queues.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right: Corporate App Blueprints).",
+      "tags": [
+        "headcount planning portal architecture",
+        "Postgres RLS HR salary security",
+        "ACID budget lock double booking hires",
+        "Tier 3 confidential HR app blueprint",
+        "Outbox pattern Workday Greenhouse sync",
+        "corporate app blueprint",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s08_build_it_right/video/ep08_headcount_and_comp_planning_portal_v3_1080p.mp4",
+      "thumbnail_path": "build/s08_build_it_right/thumbnails/ep08_headcount_and_comp_planning_portal.png"
+    },
+    {
+      "ep_num": "09",
+      "slug": "it_access_request_and_jit_bot",
+      "title": "Build It Right Ep 09: IT Access Request & Just-In-Time Privilege Bot Blueprint (SOC2 Auto-Expire)",
+      "description": "IT handles 300 manual Slack access requests a month, leaving 60 former-project contractors and engineers holding permanent production admin rights that fail SOC2 quarterly access reviews. Clara and Sam architect an IT Access & Just-In-Time (JIT) Privilege Bot: Slack + web intake, Postgres CHECK blocking self-approval, dual-control sign-off for Tier 3 prod groups, durable auto-revocation timers, Okta SCIM lifecycle sync, and one-click SOC2 auditor packets.\n\nIn Episode 09 of Build It Right: Corporate App Blueprints, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 09: IT Access Request & Just-In-Time (JIT) Privilege Bot using the physical mental model: The Visitor Badge That Automatically Deactivates At 5 PM.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Napkin Request: 300 Slack Pings & 60 Forgotten Admin Accounts\n1:00 Layer 1: Risk-Tiered Access Catalog & Non-Self-Approval Law\n1:55 Layer 2: Slack Intake Security & Signed Webhook Buttons\n2:52 Layer 3: Durable Auto-Revocation (Never Use setTimeout In RAM!)\n4:15 Layer 4: Emergency Break-Glass & Instant Offboarding\n5:09 Layer 5: One-Click SOC2 & ISO 27001 Auditor Evidence Packet\n5:55 AI Default Trap vs. Crash-Proof JIT Access Vault\n6:19 Final Sign-Off: Time-Boxed, Dual-Approved, Auto-Revoked\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever grant permanent standing production privileges or rely on in-memory setTimeout timers for access revocation: enforce DB-level non-self-approval CHECK constraints, persist expires_at in Postgres with a durable idempotent revocation sweeper + failure alerts, and log every grant/revoke for SOC2.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right: Corporate App Blueprints).",
+      "tags": [
+        "IT access request bot architecture",
+        "just in time JIT privilege escalation",
+        "SOC2 access review automation",
+        "Okta SCIM auto revoke permissions",
+        "prevent self approval SQL constraint",
+        "corporate app blueprint",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s08_build_it_right/video/ep09_it_access_request_and_jit_bot_v3_1080p.mp4",
+      "thumbnail_path": "build/s08_build_it_right/thumbnails/ep09_it_access_request_and_jit_bot.png"
+    },
+    {
+      "ep_num": "10",
+      "slug": "customer_escalation_triage_hub",
+      "title": "Build It Right Ep 10: Customer Escalation & SLA Triage Hub Blueprint (Deterministic + Safe AI)",
+      "description": "Enterprise support escalations fall through the cracks across Zendesk, Salesforce, Slack, and Jira until a $400K renewal client breaches a 2-hour P1 SLA unnoticed. Clara and Sam architect a calm Customer Escalation & SLA Triage Command Center: HMAC-verified idempotent webhook ingestion, deterministic ARR + P1 routing first, fast Flash-tier AI briefing drafts with verbatim ticket quotes, zero unapproved customer auto-replies, durable SLA timers, and post-incident analytics.\n\nIn Episode 10 of Build It Right: Corporate App Blueprints, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 10: Customer Escalation & SLA Triage Command Center using the physical mental model: The Hospital Emergency Room Triage Desk.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Napkin Request: Stopping Silent $400K SLA Breaches\n1:04 Layer 1: Hardened Multi-System Webhook Ingestion\n2:03 Layer 2: Deterministic Vital Signs Own Severity & SLA Clocks\n2:52 Layer 3: Supervised Flash-Tier AI Briefs (Read-Only, Verbatim Quotes)\n3:59 Layer 4: War-Room Handoff, Deduplicated Slack Cards & Privacy\n4:47 Layer 5: Post-Escalation Root-Cause Taxonomy & CFO ROI\n5:35 AI Default Trap vs. ER-Grade Escalation Command Center\n6:05 Final Sign-Off: Vital Signs In Code, Scribe In AI, Send By Human\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nIn customer escalation systems, deterministic code always owns webhook auth, deduplication, ARR/severity SLA routing, and countdown timers; keep LLMs strictly as internal read-only draft proposers citing verbatim ticket text with mandatory human approval before any customer reply.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right: Corporate App Blueprints).",
+      "tags": [
+        "customer escalation triage architecture",
+        "SLA tracking support operations app",
+        "Zendesk Salesforce Jira webhook sync",
+        "human in the loop support AI",
+        "deterministic routing plus LLM draft",
+        "corporate app blueprint",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s08_build_it_right/video/ep10_customer_escalation_triage_hub_v3_1080p.mp4",
+      "thumbnail_path": "build/s08_build_it_right/thumbnails/ep10_customer_escalation_triage_hub.png"
+    },
+    {
+      "ep_num": "11",
+      "slug": "soc2_compliance_evidence_collector",
+      "title": "Build It Right Ep 11: Automated SOC2 & ISO 27001 Evidence Collector Blueprint (WORM + Hash Chain)",
+      "description": "Every October, Engineering and IT burn three miserable weeks hunting down 180 manual screenshots of GitHub branch protection, Okta MFA logs, and AWS backup settings for SOC2 auditors. Clara and Sam architect an automated Compliance Evidence Collector: deterministic zero-token nightly API collectors, SHA-256 tamper-evident hash manifests, WORM Object Lock S3 vaults, least-privilege read-only tokens, real-time control drift alerts, and a scoped read-only Auditor Portal.\n\nIn Episode 11 of Build It Right: Corporate App Blueprints, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 11: Automated SOC2 & ISO 27001 Compliance Evidence Collector using the physical mental model: The Notary Camera Stamping Sealed Vault Envelopes Every Night.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Napkin Request: Killing The Three-Week October Screenshot Panic\n1:04 Layer 1: Zero-Token Deterministic Collectors & Read-Only Keys\n2:00 Layer 2: WORM Object Lock Vaults & SHA-256 Tamper-Evident Manifests\n2:43 Layer 3: Continuous 24-Hour Control Drift Detection\n3:33 Layer 4: Time-Boxed Read-Only Auditor Portal & Zero PII Bloat\n4:24 AI Default Trap vs. Continuous WORM Evidence Vault\n4:53 Final Sign-Off: Read-Only, Tamper-Proof, Continuous Compliance\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nBuild compliance evidence collectors strictly on read-only least-privilege API tokens and deterministic nightly schedules: seal every artifact with a SHA-256 hash inside WORM Object Lock storage, alert on control drift within 24 hours, and scope external auditor access strictly to the audit window.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right: Corporate App Blueprints).",
+      "tags": [
+        "SOC2 compliance evidence collector architecture",
+        "automated GRC audit evidence Python",
+        "WORM S3 Object Lock tamper evident",
+        "SHA 256 hash chain audit compliance",
+        "read only auditor portal RBAC",
+        "corporate app blueprint",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s08_build_it_right/video/ep11_soc2_compliance_evidence_collector_v3_1080p.mp4",
+      "thumbnail_path": "build/s08_build_it_right/thumbnails/ep11_soc2_compliance_evidence_collector.png"
+    },
+    {
+      "ep_num": "12",
+      "slug": "meeting_to_crm_sync_copilot",
+      "title": "Build It Right Ep 12: Meeting-to-CRM Sync Copilot Blueprint (Zero Hallucinated Salesforce Edits)",
+      "description": "Account Executives skip updating Salesforce MEDDPICC fields after Zoom calls, blinding the forecast; yet letting an AI bot auto-overwrite CRM fields silently corrupts stage dates and deal amounts from casual banter. Clara and Sam architect a Meeting-to-CRM Sync Copilot: signed Gong/Zoom webhooks with dedup, Flash-tier structured extraction citing verbatim timestamps, 1-click Slack Human-in-the-Loop approval cards, Transactional Outbox upserts, and zero unverified numeric overwrites.\n\nIn Episode 12 of Build It Right: Corporate App Blueprints, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 12: Meeting Transcript-to-Salesforce CRM Sync Copilot using the physical mental model: The Sales Chief of Staff Handing Pre-Filled Sticky Notes For One-Tap Sign-Off.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Napkin Request: Clean CRM Forecasts Without Rogue AI Edits\n0:59 Layer 1: Consent Verification & Signed Deduplicated Call Ingestion\n1:56 Layer 2: Verbatim-Quoted Flash Extraction & Blank-On-Uncertainty\n2:47 Layer 3: The 2-Second Signed Slack Approval Card & Outbox Sync\n3:47 Layer 4: Measuring Real Forecast Lift & Edit Distance\n4:18 AI Default Trap vs. Human-Verified CRM Sync Copilot\n4:41 Final Sign-Off: Quote Every Claim, Tap To Approve, Outbox To CRM\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever auto-write AI-extracted meeting fields directly into Salesforce forecast columns: enforce typed verbatim-quote proposals with blank-on-uncertainty, require explicit Opportunity Owner sign-off via signed Slack/UI cards, verify consent flags before ingestion, and dispatch approved updates through an idempotent Outbox.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right: Corporate App Blueprints).",
+      "tags": [
+        "meeting transcript to Salesforce AI blueprint",
+        "human in the loop CRM sync Slack",
+        "MEDDPICC extraction LLM verbatim quote",
+        "Gong Zoom webhook Salesforce Outbox",
+        "prevent AI corrupting CRM forecast",
+        "corporate app blueprint",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s08_build_it_right/video/ep12_meeting_to_crm_sync_copilot_v3_1080p.mp4",
+      "thumbnail_path": "build/s08_build_it_right/thumbnails/ep12_meeting_to_crm_sync_copilot.png"
+    },
+    {
+      "ep_num": "13",
+      "slug": "field_ops_offline_inspection_app",
+      "title": "Build It Right Ep 13: Offline-First Field Inspection & Photo App Blueprint (Zero Lost Data)",
+      "description": "Field technicians inspect wind turbines and underground utility vaults with zero cell reception; a standard web form throws a blank network error on Submit, erasing 45 minutes of safety readings and 12 damage photos. Clara and Sam architect an Offline-First Field Inspection App: local IndexedDB queue with client-generated UUIDs and Idempotency-Keys, resumable presigned S3 photo sync on reconnect, deterministic safety-fail escalation, conflict visibility, and optional ephemeral-token voice capture.\n\nIn Episode 13 of Build It Right: Corporate App Blueprints, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 13: Offline-First Field Ops Inspection & Photo Capture App using the physical mental model: The Waterproof Field Clipboard That Syncs Automatically Back At Truck Wi-Fi.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Napkin Request: 45 Minutes Of Vault Readings Lost To Zero Bars\n1:05 Layer 1: Local IndexedDB Outbox & Client-Generated Idempotency UUIDs\n2:13 Layer 2: Resumable Presigned S3 Photo Sync (Zero Base64 Bloat)\n3:08 Layer 3: Idempotent Reconnects, Conflict Safety & Deterministic Alerts\n4:16 Layer 4: Lost-Tablet MDM Security & Optional Live Voice Notes\n4:59 AI Default Trap vs. Offline-First Field Architecture\n5:25 Final Sign-Off: Zero Signal, Zero Lost Readings, Zero Duplicates\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nFor field or flaky-network apps, design offline-first from commit one: persist drafts and photos locally in IndexedDB with client UUIDs and Idempotency-Keys, upload binaries via presigned S3 on reconnect, show honest 'Saved Locally' vs 'Server Confirmed' badges, and enforce safety rules deterministically on the backend.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right: Corporate App Blueprints).",
+      "tags": [
+        "offline first field inspection app architecture",
+        "IndexedDB sync queue idempotency key",
+        "presigned S3 mobile photo upload reconnect",
+        "PWA offline field service blueprint",
+        "conflict resolution offline sync Postgres",
+        "corporate app blueprint",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s08_build_it_right/video/ep13_field_ops_offline_inspection_app_v3_1080p.mp4",
+      "thumbnail_path": "build/s08_build_it_right/thumbnails/ep13_field_ops_offline_inspection_app.png"
+    },
+    {
+      "ep_num": "14",
+      "slug": "procurement_rfp_bid_comparer",
+      "title": "Build It Right Ep 14: Procurement RFP Bid Comparer Blueprint (Python Math Audit + Blind Scoring)",
+      "description": "Five competing vendors submit 60-page RFP proposals with mismatched billing units, hidden Year-2 price escalators, and buried SSO fees; an AI chatbot misreads one vendor's per-seat monthly price as annual and ranks the priciest bid #1. Clara and Sam architect an audit-proof Procurement RFP Bid Comparer: RFP-isolated KMS vaults, structured line-item extraction with verbatim quotes, deterministic Python 3-year TCO auditing, SQL weighted scoring, and blind compliance risk checks.\n\nIn Episode 14 of Build It Right: Corporate App Blueprints, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 14: Procurement RFP Bid Comparer & Multi-Vendor Scorecard using the physical mental model: The Sealed Bid Table With An Official Scale And Independent Judge.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- financial_claim_verifier: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier\n- multimodal_agentic_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/multimodal_agentic_rag\n- llm_panel_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team\n\nCHAPTERS\n0:00 The Napkin Request: Five 60-Page Vendor Bids & One Sneaky Unit Trap\n1:10 Layer 1: Sealed Per-Vendor Isolation & Zero Cross-Bid Leaks\n2:05 Layer 2: Structured Extraction + Deterministic 3-Year TCO Audit\n3:09 Layer 3: SQL Weighted Scorecards & Blind Red-Flag Risk Checks\n4:06 Layer 4: Committee Audit Trail & Human Final Award Gate\n4:34 AI Default Trap vs. Verified Procurement TCO Engine\n5:01 Final Sign-Off: Sealed Vaults, Verified TCO, Human Award\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever let an LLM rank procurement bids or calculate multi-year TCO in prose: isolate vendor bids with FORCE RLS, extract structured line items with verbatim page quotes, normalize units and compute 3-year TCO plus weighted scores deterministically in Python and SQL, and keep final vendor selection strictly human.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right: Corporate App Blueprints).",
+      "tags": [
+        "procurement RFP bid comparison AI blueprint",
+        "deterministic TCO verification Python",
+        "financial claim verifier procurement",
+        "multi vendor weighted scorecard SQL",
+        "awesome llm apps Shubham Saboo",
+        "corporate app blueprint",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s08_build_it_right/video/ep14_procurement_rfp_bid_comparer_v3_1080p.mp4",
+      "thumbnail_path": "build/s08_build_it_right/thumbnails/ep14_procurement_rfp_bid_comparer.png"
+    },
+    {
+      "ep_num": "15",
+      "slug": "renewal_risk_radar_and_health_engine",
+      "title": "Build It Right Ep 15: Customer Renewal Risk Radar Blueprint (Warehouse Signals + Quote-Anchored AI",
+      "description": "A $600K enterprise customer marked 'Green' in Salesforce cancels 14 days before renewal because product usage plunged 65%, two P1 tickets stayed open, and their champion left two months ago. Clara and Sam architect a Customer Renewal Risk Radar: deterministic warehouse health vital signs first, Flash-tier call-note risk synthesis anchored to verbatim timestamps, zero speculative panels on missing data, Dual-Surface $0 weekly cron alerts, and 90/60/30-day renewal playbooks.\n\nIn Episode 15 of Build It Right: Corporate App Blueprints, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 15: Customer Renewal Risk Radar & Account Health Engine using the physical mental model: The Maritime Weather Buoy Tracking Storms 90 Days Before Landfall.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- release_radar_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/release_radar_agent\n- earnings_call_analyst_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/earnings_call_analyst_agent\n\nCHAPTERS\n0:00 The Napkin Request: The 'Green' $600K Account That Quietly Cancelled\n1:04 Layer 1: Explainable Deterministic Telemetry Comes First (Zero Black Boxes)\n2:02 Layer 2: Quote-Anchored Call Synthesis & Hiding Unresolved Panels\n2:53 Layer 3: Dual-Surface $0 Weekly Executive Radar & 90/60/30 Playbooks\n3:56 Layer 4: Scoped Portfolio Visibility & Real NRR ROI Tracking\n4:25 AI Default Trap vs. Explainable Renewal Risk Radar\n4:49 Final Sign-Off: Hard Vitals, Verbatim Quotes, $0 Weekly Radar\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nGround customer health radars in explainable deterministic warehouse telemetry first, anchor qualitative AI risk signals strictly to verbatim timestamps while hiding empty panels, run scheduled executive risk digests via $0 deterministic Dual-Surface cron, and keep every customer outreach human-owned.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right: Corporate App Blueprints).",
+      "tags": [
+        "customer renewal risk radar architecture",
+        "account health score SQL warehouse",
+        "churn prediction deterministic plus AI",
+        "quote anchored customer call analysis",
+        "awesome llm apps Shubham Saboo",
+        "corporate app blueprint",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s08_build_it_right/video/ep15_renewal_risk_radar_and_health_engine_v3_1080p.mp4",
+      "thumbnail_path": "build/s08_build_it_right/thumbnails/ep15_renewal_risk_radar_and_health_engine.png"
+    },
+    {
+      "ep_num": "16",
+      "slug": "internal_knowledge_wiki_and_verified_rag_hub",
+      "title": "Build It Right Ep 16: Enterprise Knowledge Wiki & Verified RAG Hub Blueprint (Season 1 Capstone)",
+      "description": "In our Season 1 Finale, Clara and Sam unite every database, security, integration, cloud-ops, and agentic AI pattern across all 16 blueprints to architect a company-wide Enterprise Knowledge Wiki & Verified RAG Hub: Okta ACL-synchronized Postgres + pgvector hybrid search, native cross-modal PDF/diagram indexing, Pydantic verbatim chunk_id citations & honest refusal, document freshness/owner badges, 50-case Golden Eval CI, and a 1-page Production Runbook.\n\nIn Episode 16 of Build It Right: Corporate App Blueprints, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 16: Enterprise Knowledge Wiki & Permission-Aware Verified RAG Hub (Capstone) using the physical mental model: The National Library With Badge-Locked Wings & Verified Footnote Clerks.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- agentic_typed_rag_pydanticai: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai\n- local_hybrid_search_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag\n- multimodal_agentic_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/multimodal_agentic_rag\n\nCHAPTERS\n0:00 The Season 1 Finale: One Company Brain That Never Leaks Or Lies\n1:14 Layer 1: Single Postgres + pgvector & Pre-Retrieval FORCE RLS ACLs\n2:24 Layer 2: Hybrid BM25 + Cross-Modal Search & Typed Verbatim Refusal\n3:14 Layer 3: Killing The Wiki Graveyard (Doc Owners & 90-Day Freshness)\n4:16 Layer 4: Enterprise ZDR, FinOps Routing, Scrubbed Traces & Golden CI\n5:01 Season 1 Complete: All 16 Corporate App Blueprints Built Right\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nBuild enterprise knowledge RAG strictly on permission-first retrieval (Postgres FORCE RLS filtering Okta ACLs before vector ranking), hybrid + cross-modal search, typed verbatim citation refusal, mandatory doc owner & freshness governance, Enterprise ZDR, and 50-case Golden Eval CI.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right: Corporate App Blueprints).",
+      "tags": [
+        "enterprise knowledge wiki RAG blueprint",
+        "permission aware RAG ACL Okta pgvector",
+        "hybrid BM25 vector search rerank",
+        "typed citation refusal PydanticAI",
+        "awesome llm apps Shubham Saboo",
+        "corporate app blueprint finale",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s08_build_it_right/video/ep16_internal_knowledge_wiki_and_verified_rag_hub_v3_1080p.mp4",
+      "thumbnail_path": "build/s08_build_it_right/thumbnails/ep16_internal_knowledge_wiki_and_verified_rag_hub.png"
+    }
+  ]
+}

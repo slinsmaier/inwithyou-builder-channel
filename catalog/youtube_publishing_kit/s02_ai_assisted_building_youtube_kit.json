@@ -1,0 +1,531 @@
+{
+  "series_id": "s02",
+  "dir_name": "s02_ai_assisted_building",
+  "series_title": "AI-Assisted Building & Context Engineering",
+  "playlist_title": "AI-Assisted Building & Context Engineering (Free Corporate Builder Course)",
+  "playlist_description": "Master context engineering, AGENTS.md standing orders, thin slices, and AI PR audits without writing fragile vibe-code. Free guides & drop-in AGENTS.md rules at https://github.com/slinsmaier/inwithyou-builder-channel",
+  "compilation": {
+    "title": "S02 FULL COURSE: AI-Assisted Building & Context Engineering (81 Min · 20 Eps)",
+    "description": "Master context engineering, AGENTS.md standing orders, thin slices, and AI PR audits without writing fragile vibe-code.\n\nWatch all 20 episodes of AI-Assisted Building & Context Engineering back-to-back in one zero-fluff 81-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).\n\nFREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s02_ai_assisted_building\n- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nFULL COURSE CHAPTERS\n0:00 Ep 01: Why Vibe-Coding Breaks Inside Real Companies\n5:23 Ep 02: The One-Page Spec Before Prompt One\n10:03 Ep 03: Context Windows, Compaction & Agent Amnesia\n14:21 Ep 04: Writing AGENTS.md Standing Orders That Stick\n18:31 Ep 05: Thin Vertical Slices vs. Big-Bang Scaffolding\n22:32 Ep 06: Plan Mode: Make the AI Interview You First\n26:22 Ep 07: Data Model First, Pretty Screens Second\n30:13 Ep 08: How to Read an AI Code Diff Without Knowing Syntax\n34:05 Ep 09: Stopping Silent Scope Creep & Hallucinated Libraries\n38:10 Ep 10: Connecting MCP Tools Without Handing Over Master Keys\n42:02 Ep 11: Writing Acceptance Tests in Plain English\n45:59 Ep 12: Seed Data & Edge Cases That Expose AI Lies\n50:02 Ep 13: Escaping Infinite AI Bug-Fix Loops\n53:52 Ep 14: Making Your AI Red-Team Its Own Code\n57:50 Ep 15: Git Commits as Safe Jobsite Checkpoints\n1:01:47 Ep 16: When to Throw a Prototype Away vs. Harden It\n1:05:42 Ep 17: Parallel Agents Without Merge Chaos\n1:09:39 Ep 18: Controlling Token Burn & Model Tier Selection\n1:13:41 Ep 19: Handing an AI Prototype to Engineering Cleanly\n1:17:29 Ep 20: The 30-Minute Pre-Launch Builder Audit\n\nPart of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).",
+    "tags": [
+      "inwithyou",
+      "corporate builders",
+      "non technical builders",
+      "system architecture",
+      "AI coding",
+      "enterprise AI",
+      "full course",
+      "s02",
+      "AI-Assisted Building & Context"
+    ],
+    "category_id": "27",
+    "video_path": "build/s02_ai_assisted_building/video/s02_ai_assisted_building_full_compilation_1080p.mp4",
+    "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/s02_ai_assisted_building_full_compilation.png",
+    "duration_sec": 4885.73,
+    "chapter_count": 20,
+    "chapters": [
+      {
+        "timestamp": "0:00",
+        "start_sec": 0,
+        "ep_num": "01",
+        "title": "Why Vibe-Coding Breaks Inside Real Companies"
+      },
+      {
+        "timestamp": "5:23",
+        "start_sec": 323.06,
+        "ep_num": "02",
+        "title": "The One-Page Spec Before Prompt One"
+      },
+      {
+        "timestamp": "10:03",
+        "start_sec": 602.97,
+        "ep_num": "03",
+        "title": "Context Windows, Compaction & Agent Amnesia"
+      },
+      {
+        "timestamp": "14:21",
+        "start_sec": 861.3,
+        "ep_num": "04",
+        "title": "Writing AGENTS.md Standing Orders That Stick"
+      },
+      {
+        "timestamp": "18:31",
+        "start_sec": 1111.06,
+        "ep_num": "05",
+        "title": "Thin Vertical Slices vs. Big-Bang Scaffolding"
+      },
+      {
+        "timestamp": "22:32",
+        "start_sec": 1352.18,
+        "ep_num": "06",
+        "title": "Plan Mode: Make the AI Interview You First"
+      },
+      {
+        "timestamp": "26:22",
+        "start_sec": 1581.62,
+        "ep_num": "07",
+        "title": "Data Model First, Pretty Screens Second"
+      },
+      {
+        "timestamp": "30:13",
+        "start_sec": 1812.91,
+        "ep_num": "08",
+        "title": "How to Read an AI Code Diff Without Knowing Syntax"
+      },
+      {
+        "timestamp": "34:05",
+        "start_sec": 2044.59,
+        "ep_num": "09",
+        "title": "Stopping Silent Scope Creep & Hallucinated Libraries"
+      },
+      {
+        "timestamp": "38:10",
+        "start_sec": 2290.11,
+        "ep_num": "10",
+        "title": "Connecting MCP Tools Without Handing Over Master Keys"
+      },
+      {
+        "timestamp": "42:02",
+        "start_sec": 2522.27,
+        "ep_num": "11",
+        "title": "Writing Acceptance Tests in Plain English"
+      },
+      {
+        "timestamp": "45:59",
+        "start_sec": 2758.81,
+        "ep_num": "12",
+        "title": "Seed Data & Edge Cases That Expose AI Lies"
+      },
+      {
+        "timestamp": "50:02",
+        "start_sec": 3002.07,
+        "ep_num": "13",
+        "title": "Escaping Infinite AI Bug-Fix Loops"
+      },
+      {
+        "timestamp": "53:52",
+        "start_sec": 3231.77,
+        "ep_num": "14",
+        "title": "Making Your AI Red-Team Its Own Code"
+      },
+      {
+        "timestamp": "57:50",
+        "start_sec": 3470.21,
+        "ep_num": "15",
+        "title": "Git Commits as Safe Jobsite Checkpoints"
+      },
+      {
+        "timestamp": "1:01:47",
+        "start_sec": 3707.44,
+        "ep_num": "16",
+        "title": "When to Throw a Prototype Away vs. Harden It"
+      },
+      {
+        "timestamp": "1:05:42",
+        "start_sec": 3941.87,
+        "ep_num": "17",
+        "title": "Parallel Agents Without Merge Chaos"
+      },
+      {
+        "timestamp": "1:09:39",
+        "start_sec": 4179.44,
+        "ep_num": "18",
+        "title": "Controlling Token Burn & Model Tier Selection"
+      },
+      {
+        "timestamp": "1:13:41",
+        "start_sec": 4421.04,
+        "ep_num": "19",
+        "title": "Handing an AI Prototype to Engineering Cleanly"
+      },
+      {
+        "timestamp": "1:17:29",
+        "start_sec": 4648.51,
+        "ep_num": "20",
+        "title": "The 30-Minute Pre-Launch Builder Audit"
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "ep_num": "01",
+      "slug": "why_vibe_coding_breaks_at_work",
+      "title": "S02 Ep 01: Why Vibe-Coding Breaks Inside Real Companies | AI Building",
+      "description": "A Regional Operations manager spends a weekend vibe-coding a slick vendor onboarding tool with an AI coding agent. The demo wins applause on Monday morning, and by Wednesday afternoon IT shuts it down because the agent improvised flat-file storage, fake login checks, and hardcoded vendor credentials.\n\nIn Episode 01 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through Why Vibe-Coding Breaks Inside Real Companies using the physical mental model: The Architect's Drafting Table & General Contractor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Monday Demo That Died on Wednesday\n0:56 The Architect's Table & General Contractor\n2:08 The Three Silent Traps of Vibe-Coding\n3:07 Vibe-Coding vs. Spec-Driven Building\n3:56 The Four-Step Builder Loop\n4:46 Your Day-Zero Interrogation Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever scaffold application code from a vague feature prompt; list all unspecified auth, data, and error-handling assumptions and require builder sign-off first.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "vibe coding enterprise",
+        "AI coding for non engineers",
+        "context engineering",
+        "AI software development",
+        "corporate internal tools",
+        "Cursor Claude Code workflow",
+        "software architecture for non engineers",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep01_why_vibe_coding_breaks_at_work_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep01_why_vibe_coding_breaks_at_work.png"
+    },
+    {
+      "ep_num": "02",
+      "slug": "one_page_spec_before_first_prompt",
+      "title": "S02 Ep 02: The One-Page Spec Before Prompt One | AI Building",
+      "description": "A Finance Ops lead writes a three-sentence prompt asking an AI agent to build a quarterly travel pre-approval app. The agent builds a working form in ninety seconds, yet misses multi-currency rules, manager escalation caps, and receipt retention, forcing three full rewrites before pilot launch.\n\nIn Episode 02 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through The One-Page Spec Before Prompt One using the physical mental model: The Four-Box Blueprint Sheet.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Three-Sentence Prompt That Cost Three Rewrites\n0:53 The Four-Box Blueprint Sheet\n2:00 Box Four: Plain-English Done Checks\n2:48 Make the AI Stress-Test Your Spec First\n3:34 Chat Memory vs. Living File in the Repo\n4:10 The Spec Lock-In Rule\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nRead SPEC.md before every build task and refuse to invent undocumented roles, tables, or out-of-scope features without updating SPEC.md first.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "PRD for AI coding",
+        "spec driven development",
+        "one page product spec",
+        "AI prompt engineering enterprise",
+        "non technical builders",
+        "Cursor Claude Code spec",
+        "internal tool design",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep02_one_page_spec_before_first_prompt_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep02_one_page_spec_before_first_prompt.png"
+    },
+    {
+      "ep_num": "03",
+      "slug": "context_windows_and_amnesia",
+      "title": "S02 Ep 03: Context Windows & Why Coding Agents Forget | AI Building",
+      "description": "On hour three of building an internal pricing tool inside one giant chat thread, a Strategy analyst asks the agent to add a discount column. The agent happily adds the column and silently deletes the SSO check it wrote on turn five because the old conversation was compacted out of its working desk.\n\nIn Episode 03 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through Context Windows, Compaction & Agent Amnesia using the physical mental model: The Workbench Desk Surface Limit.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Hour-Three Security Disappearance\n0:43 The Workbench Desk Surface Limit\n1:38 Signal vs. Noise on the Desk\n2:22 The Fresh-Thread Reset Habit\n3:10 When to Clear Mid-Task\n3:50 The Three-Rule Read-Back Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nStart a clean conversation thread per vertical slice, anchor every turn to repo-stored SPEC.md and AGENTS.md, and run automated regression checks after each edit.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "context window explained",
+        "context engineering",
+        "AI coding amnesia",
+        "LLM compaction",
+        "Cursor Claude Code tips",
+        "non technical builders",
+        "enterprise AI workflow",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep03_context_windows_and_amnesia_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep03_context_windows_and_amnesia.png"
+    },
+    {
+      "ep_num": "04",
+      "slug": "agents_md_and_standing_orders",
+      "title": "S02 Ep 04: Writing AGENTS.md Standing Orders That Stick | AI Building",
+      "description": "A Product team pastes a six-page company engineering wiki into their CLAUDE.md file. Because the file is bloated with generic slogans, the coding agent ignores the one buried line banning unauthenticated endpoints and ships an open admin route to staging.\n\nIn Episode 04 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through Writing AGENTS.md Standing Orders That Stick using the physical mental model: Jobsite Safety Rules Posted on the Wall.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Six-Page Rulebook Nobody Followed\n0:42 Jobsite Safety Rules vs. Corporate Slogans\n1:34 The Four Sections of a High-Signal AGENTS.md\n2:29 Compound Learning: Grow Rules From Real Bugs\n3:16 Keep It Lean: Prune Quarterly\n3:40 The AGENTS.md Audit Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nKeep AGENTS.md under two pages of concrete, testable rules covering stack defaults, forbidden shortcuts, mandatory verification commands, and human approval stops.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "AGENTS.md guide",
+        "CLAUDE.md best practices",
+        "cursorrules enterprise",
+        "AI coding guardrails",
+        "context engineering",
+        "non technical builders",
+        "corporate AI governance",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep04_agents_md_and_standing_orders_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep04_agents_md_and_standing_orders.png"
+    },
+    {
+      "ep_num": "05",
+      "slug": "scoping_thin_vertical_slices",
+      "title": "S02 Ep 05: Thin Vertical Slices vs. Big-Bang AI Prompts | AI Building",
+      "description": "An HR Operations manager asks an AI agent to build an entire performance review portal with dashboards, notifications, calibration workflows, and PDF exports in one prompt. Forty files appear in two minutes, half the buttons connect to mock arrays, and untangling the mess takes nine painful days.\n\nIn Episode 05 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through Thin Vertical Slices vs. Big-Bang Scaffolding using the physical mental model: Framing One Complete Room First.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Forty-File Big-Bang Mess\n0:43 Framing One Complete Room First\n1:32 Why Thin Slices Beat Horizontal Layers\n2:17 Mapping a Five-Slice Build Plan\n2:52 The No-Mock-Fallback Rule\n3:24 The Slice-Planner Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nBuild and verify one thin vertical slice end-to-end (UI, API, database, and test) per commit; never scaffold unrequested screens or mock placeholder data.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "vertical slice architecture",
+        "AI coding scoping",
+        "big bang scaffolding trap",
+        "context engineering",
+        "Cursor Claude Code workflow",
+        "non technical builders",
+        "enterprise software delivery",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep05_scoping_thin_vertical_slices_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep05_scoping_thin_vertical_slices.png"
+    },
+    {
+      "ep_num": "06",
+      "slug": "plan_mode_and_interrogation",
+      "title": "S02 Ep 06: Plan Mode — Make Your AI Interview You First | AI Building",
+      "description": "A Marketing Ops director asks a coding agent to add customer export to a campaign portal. Without pausing to plan, the agent edits nineteen files, rewrites the user table, and breaks SSO login across the entire staging environment.\n\nIn Episode 06 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through Plan Mode: Make the AI Interview You First using the physical mental model: Pre-Construction Permit Sign-Off.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Nineteen-File Export Surprise\n0:39 Pre-Construction Permit Sign-Off\n1:28 Turn the Agent Into an Interviewer\n2:05 Four Red Flags Inside Any AI Plan\n2:44 The Two-Step Approve Gate\n3:20 Your Copy-Paste Plan Mode Wrapper\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nStart every feature or bug fix in read-only Plan Mode; list exact target files, assumptions, and test checks, and wait for explicit builder approval before editing.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "plan mode AI coding",
+        "Cursor plan mode",
+        "Claude Code planning",
+        "AI interrogation workflow",
+        "context engineering",
+        "non technical builders",
+        "enterprise AI coding",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep06_plan_mode_and_interrogation_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep06_plan_mode_and_interrogation.png"
+    },
+    {
+      "ep_num": "07",
+      "slug": "data_first_not_ui_first",
+      "title": "S02 Ep 07: Data Model First, Pretty Screens Second | AI Building",
+      "description": "A Sales Ops team spends four days perfecting a gorgeous deal-desk React dashboard with an AI tool before defining the database tables. When they finally add multi-tier approvals and historical audit snapshots, every single screen breaks and takes two weeks to rewrite.\n\nIn Episode 07 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through Data Model First, Pretty Screens Second using the physical mental model: Pouring Plumbing Before Drywall.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Gorgeous Dashboard Built on Sand\n0:39 Pouring Plumbing Before Drywall\n1:26 Three Questions That Lock Any Data Model\n2:20 Flat Spreadsheet Object vs. Normalized Tables\n2:44 Review the Schema in Plain English\n3:21 The Data-First Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nDefine and obtain builder sign-off on the normalized database schema, foreign keys, and status enum transitions before generating frontend UI components.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "data model first",
+        "database schema AI coding",
+        "Postgres schema design",
+        "non technical builders",
+        "vibe coding database mistakes",
+        "enterprise internal apps",
+        "context engineering",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep07_data_first_not_ui_first_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep07_data_first_not_ui_first.png"
+    },
+    {
+      "ep_num": "08",
+      "slug": "reading_diffs_without_coding",
+      "title": "S02 Ep 08: Read Any AI Code Diff in 60 Seconds (No Syntax) | AI Building",
+      "description": "A Procurement lead hits Accept All on a 400-line AI code diff without glancing at the filenames. Three days later, Finance discovers the agent silently removed the approval cap check and swapped the production database URL for a local test file.\n\nIn Episode 08 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through How to Read an AI Code Diff Without Knowing Syntax using the physical mental model: Inspecting Wiring with a Flashlight.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Accept-All Trap\n0:36 Pass One: Check Only the File List\n1:13 Pass Two: Inspect the Red Deleted Lines\n2:00 Pass Three: Hunt Hardcoded Secrets & Mocks\n2:46 Use a Second Prompt as Your Translator\n3:23 Your Pre-Accept Flashlight Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nAfter every code edit, present a concise plain-English diff summary listing touched files, deleted checks, new packages, and test results before requesting acceptance.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "reading git diff",
+        "reviewing AI code non engineers",
+        "Accept All trap",
+        "AI code review checklist",
+        "Cursor Claude Code diff",
+        "non technical builders",
+        "enterprise code safety",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep08_reading_diffs_without_coding_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep08_reading_diffs_without_coding.png"
+    },
+    {
+      "ep_num": "09",
+      "slug": "stopping_silent_scope_creep",
+      "title": "S02 Ep 09: Stop AI Scope Creep & Risky Packages | AI Building",
+      "description": "A Finance builder asks an AI agent to add one date picker to a budget form. The agent pulls in fourteen unvetted open-source packages, one of which fails the company's legal license scanner and blocks the entire release for three weeks.\n\nIn Episode 09 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through Stopping Silent Scope Creep & Hallucinated Libraries using the physical mental model: Unauthorized Change Orders on Site.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Date Picker That Triggered a Three-Week Legal Hold\n0:43 Unauthorized Change Orders on Site\n1:49 Drive-By Refactors: The Other Half of Scope Creep\n2:25 The Three-Question Package Gate\n3:03 Freeze Your Lockfile Until Approved\n3:35 Your Zero-Bloat Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever install new packages or refactor unrelated files without explicit builder approval; default to existing dependencies and native standard libraries.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "AI scope creep",
+        "hallucinated npm packages",
+        "supply chain security non engineers",
+        "open source license compliance",
+        "AI coding guardrails",
+        "Cursor Claude Code tips",
+        "enterprise software governance",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep09_stopping_silent_scope_creep_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep09_stopping_silent_scope_creep.png"
+    },
+    {
+      "ep_num": "10",
+      "slug": "mcp_and_external_tool_boundaries",
+      "title": "S02 Ep 10: Safe MCP Tool Permissions for AI Agents | AI Building",
+      "description": "A Revenue Ops builder connects an AI coding assistant to production Salesforce and Slack via MCP using their personal admin token. While testing a cleanup prompt, the agent bulk-updates four hundred live customer accounts before anyone can hit cancel.\n\nIn Episode 10 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through Connecting MCP Tools Without Handing Over Master Keys using the physical mental model: Subcontractor Badge Access.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Admin Token That Edited 400 Live Accounts\n0:41 Subcontractor Badge Access\n1:20 The Three Tiers of MCP Tool Safety\n2:00 Watch the Hidden Data Leak Direction Too\n2:45 Dry-Run First, Execute Second\n3:21 Your MCP Hygiene Audit Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nConnect MCP and CLI integrations using read-only or sandbox credentials by default; gate all external writes, deletes, and messages behind explicit human approval.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "MCP model context protocol",
+        "MCP security enterprise",
+        "AI agent tool permissions",
+        "least privilege AI agents",
+        "non technical builders",
+        "Salesforce Slack AI safety",
+        "context engineering",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep10_mcp_and_external_tool_boundaries_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep10_mcp_and_external_tool_boundaries.png"
+    },
+    {
+      "ep_num": "11",
+      "slug": "acceptance_tests_in_plain_english",
+      "title": "S02 Ep 11: Write Automated Tests in Plain English | AI Building",
+      "description": "A Finance Ops team ships a quarterly bonus calculator after manually clicking through two happy examples. On Friday afternoon, a negative adjustment and a zero-commission contractor crash the export and delay payroll for ninety employees.\n\nIn Episode 11 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through Writing Acceptance Tests in Plain English using the physical mental model: The Building Inspector's Punch List.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Manual Click-Test That Missed Payroll\n0:40 The Building Inspector's Punch List\n1:25 The Three Buckets Every Punch List Needs\n2:21 Real Integration Tests vs. Fake Mock Tests\n2:57 Run the Full Punch List After Every Edit\n3:23 Your Given-When-Then Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nWrite and run automated Given-When-Then acceptance tests covering both allowed actions and 403/400 rejection cases before declaring any slice complete.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "acceptance testing non engineers",
+        "AI test driven development",
+        "automated tests without coding",
+        "Given When Then tests",
+        "Cursor Claude Code testing",
+        "enterprise internal tools",
+        "QA for vibe coding",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep11_acceptance_tests_in_plain_english_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep11_acceptance_tests_in_plain_english.png"
+    },
+    {
+      "ep_num": "12",
+      "slug": "golden_datasets_and_edge_cases",
+      "title": "S02 Ep 12: Realistic Seed Data That Exposes AI Demo Lies | AI Building",
+      "description": "A Supply Chain portal looks instant and spotless with the AI's five sample rows named Alice and Bob. On launch morning, uploading four thousand real suppliers with accents, empty tax IDs, and long legal names freezes the browser tab and breaks every table layout.\n\nIn Episode 12 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through Seed Data & Edge Cases That Expose AI Lies using the physical mental model: Stress-Testing Plumbing at Peak Load.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Five-Row Alice-and-Bob Illusion\n0:42 Stress-Testing Plumbing at Peak Load\n1:22 The Five Ugly Inputs Every Seed Script Must Include\n2:04 What Breaks Immediately (And Saves Your Launch)\n2:50 Keep One Repeatable Seed Command in Your Repo\n3:29 Your Synthetic Stress-Seed Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever test against 5 pristine sample rows or copied production PII; maintain a synthetic seed script with >= 1,000 messy, international, boundary-case records.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "seed data testing",
+        "edge case testing non engineers",
+        "realistic test data",
+        "AI coding demo trap",
+        "frontend table performance",
+        "enterprise software QA",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep12_golden_datasets_and_edge_cases_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep12_golden_datasets_and_edge_cases.png"
+    },
+    {
+      "ep_num": "13",
+      "slug": "debugging_loops_and_root_cause",
+      "title": "S02 Ep 13: Escape Infinite AI Bug-Fix Loops Fast | AI Building",
+      "description": "A Strategy manager spends three maddening hours telling an AI coding tool 'that still does not work' while watching it apologize, rewrite the same login file nine times, and leave behind a tangled pile of hacky patches.\n\nIn Episode 13 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through Escaping Infinite AI Bug-Fix Loops using the physical mental model: Stop Patching Drywall Over a Leak.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Three-Hour Apology Spiral\n0:42 Stop Patching Drywall Over a Leak\n1:27 The Two-Strike Reset Rule\n2:03 How to Grab Raw Evidence in Ten Seconds\n2:50 Prove the Bug With a Failing Test First\n3:16 Your Circuit-Breaker Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever apply more than two blind fix attempts to the same bug; stop editing, write a minimal failing reproduction test or inspect raw error traces, confirm root cause, and only then apply one clean fix.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "AI debugging loops",
+        "fix Cursor infinite loop",
+        "Claude Code stuck debugging",
+        "root cause analysis non engineers",
+        "AI coding troubleshooting",
+        "non technical builders",
+        "context engineering",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep13_debugging_loops_and_root_cause_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep13_debugging_loops_and_root_cause.png"
+    },
+    {
+      "ep_num": "14",
+      "slug": "security_prompting_and_red_teaming",
+      "title": "S02 Ep 14: Make Your AI Red-Team Its Own Code Before InfoSec | AI Building",
+      "description": "A Procurement Operations lead finishes building a supplier RFP portal and asks a fresh AI session to attack it like a hostile InfoSec reviewer. In forty seconds, the red-team pass catches an IDOR leak where any logged-in vendor could download a rival vendor's bid PDF by changing one URL number.\n\nIn Episode 14 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through Making Your AI Red-Team Its Own Code using the physical mental model: Hiring an Independent Home Inspector.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Forty-Second Catch That Saved a Supplier Launch\n0:44 Hiring an Independent Home Inspector\n1:25 The Five-Attack Corporate Red-Team Sweep\n2:14 Demand Concrete Exploits, Not Vague Advice\n2:59 Close Every Red-Team Finding With a Guardrail Test\n3:22 Your Hostile Inspector Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nBefore any staging deploy or PR, run a separate read-only adversarial security audit checking IDOR ownership, server-side cap enforcement, zero client secrets, parameterized SQL, and rate limits.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "AI red teaming code",
+        "security audit with AI",
+        "IDOR detection non engineers",
+        "pre InfoSec review checklist",
+        "Cursor Claude Code security",
+        "enterprise app security",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep14_security_prompting_and_red_teaming_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep14_security_prompting_and_red_teaming.png"
+    },
+    {
+      "ep_num": "15",
+      "slug": "git_checkpoints_and_safe_rollbacks",
+      "title": "S02 Ep 15: Git Checkpoints & Instant Rollbacks for Builders | AI Building",
+      "description": "An Operations builder works for two straight days without making a single Git commit. On Thursday afternoon, a bold AI refactor breaks five working screens at once, and with no save point to rewind to, she loses twelve hours of clean work.\n\nIn Episode 15 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through Git Commits as Safe Jobsite Checkpoints using the physical mental model: Photographing Each Inspection Stage.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Twelve Hours Lost to One Unsaved Refactor\n0:40 Photographing Each Inspection Stage\n1:23 The Only Four Git Words You Need\n2:05 One Verified Slice Equals One Small Commit\n2:49 Two Hard Safety Rules on Shared Branches\n3:26 Your Checkpoint Habit Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nVerify git status is clean before starting any risky refactor, commit after every passing vertical slice with a clear message, and never run destructive history rewrites on shared branches.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "Git for non engineers",
+        "Git checkpoints AI coding",
+        "safe rollbacks Cursor Claude Code",
+        "version control basics",
+        "undo AI code mistakes",
+        "non technical builders",
+        "enterprise AI workflow",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep15_git_checkpoints_and_safe_rollbacks_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep15_git_checkpoints_and_safe_rollbacks.png"
+    },
+    {
+      "ep_num": "16",
+      "slug": "throwaway_prototype_vs_durable_app",
+      "title": "S02 Ep 16: Throw Away a Prototype vs. Harden It for Prod | AI Building",
+      "description": "A Strategy team builds a quick weekend AI mockup to test a new customer pricing flow. When leadership loves the demo, the team tries to duct-tape real billing, SSO, and compliance onto the fragile mockup instead of rebuilding cleanly, burning five weeks fighting hidden shortcuts.\n\nIn Episode 16 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through When to Throw a Prototype Away vs. Harden It using the physical mental model: Cardboard Model vs. Steel Frame.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Duct-Taped Weekend Demo\n0:44 Cardboard Model vs. Steel Frame\n1:26 Three Signals That Say Rebuild Cleanly\n2:11 What You Always Keep When You Rebuild\n2:55 When Hardening in Place Actually Works\n3:19 Your Honest Keep-or-Rebuild Audit Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nExplicitly classify every repo as DISCOVERY PROTOTYPE or PRODUCTION APP in README.md; never promote a discovery prototype directly to production without passing the full architecture and security gate.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "throwaway prototype vs production",
+        "AI prototype hardening",
+        "vibe coding technical debt",
+        "enterprise software decisions",
+        "non technical builders",
+        "product management AI prototypes",
+        "corporate software architecture",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep16_throwaway_prototype_vs_durable_app_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep16_throwaway_prototype_vs_durable_app.png"
+    },
+    {
+      "ep_num": "17",
+      "slug": "managing_multi_agent_workflows",
+      "title": "S02 Ep 17: Run Parallel AI Coding Agents Without Merge Chaos | AI Building",
+      "description": "An Ops builder launches three AI coding agents simultaneously in the same folder to finish a dashboard faster. Two agents edit the exact same router and database schema at once, creating a tangled merge mess that takes an afternoon to untangle.\n\nIn Episode 17 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through Parallel Agents Without Merge Chaos using the physical mental model: Separate Crews, Separate Floors.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Three-Agent Traffic Jam\n0:43 Separate Crews, Separate Floors\n1:21 Best Tasks to Run in Parallel vs. Strictly Sequential\n2:02 Lock Shared Contracts First, Merge One by One\n2:55 The Read-Only Verifier Superpower\n3:28 Your Parallel Lane-Check Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever run concurrent edits against overlapping files in one workspace; assign strictly disjoint file ownership zones on separate branches and run the full test suite on every merge.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "parallel AI coding agents",
+        "multi agent workflow",
+        "git worktrees non engineers",
+        "avoiding merge conflicts AI",
+        "Cursor Claude Code parallel",
+        "context engineering",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep17_managing_multi_agent_workflows_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep17_managing_multi_agent_workflows.png"
+    },
+    {
+      "ep_num": "18",
+      "slug": "cost_and_token_budgets_for_builders",
+      "title": "S02 Ep 18: Control AI Token Burn & Pick Model Tiers | AI Building",
+      "description": "A Strategy team burns through their entire monthly corporate AI coding quota in four days because every builder left their tool pinned to the most expensive deep-reasoning model inside 80-turn marathon chats packed with giant CSV files.\n\nIn Episode 18 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through Controlling Token Burn & Model Tier Selection using the physical mental model: Master Carpenter vs. Apprentice Rates.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Four-Day Quota Wipeout\n0:43 Master Carpenter vs. Apprentice Rates\n1:28 The Three Hidden Token Leaks\n2:01 Controlling Runtime AI Costs Inside Apps You Build\n2:58 The Simple Unit-Economics Check\n3:31 Your FinOps Budget-Check Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nRoute complex planning and security reviews to frontier models, route routine boilerplate and formatting to fast models, keep threads short, and enforce per-user token/rate caps in every AI-powered app.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "AI token cost control",
+        "LLM model routing",
+        "FinOps for AI coding",
+        "Cursor Claude Code costs",
+        "context window token burn",
+        "non technical builders",
+        "enterprise AI budgeting",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep18_cost_and_token_budgets_for_builders_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep18_cost_and_token_budgets_for_builders.png"
+    },
+    {
+      "ep_num": "19",
+      "slug": "handing_off_ai_code_to_engineering",
+      "title": "S02 Ep 19: Hand an AI App to Engineering Without Friction | AI Building",
+      "description": "A Product Operations lead dumps a zip file of 140 unformatted AI-generated files into Slack asking Core Engineering to 'just put this in production by Friday.' Engineering pushes back for two months because nobody knows how it runs, what data it touches, or what shortcuts hide inside.\n\nIn Episode 19 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through Handing an AI Prototype to Engineering Cleanly using the physical mental model: Delivering As-Built Blueprints.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Slack Zip-File Handoff That Burned Bridges\n0:40 Delivering As-Built Blueprints\n1:23 The Five-Item Engineering Handoff Packet\n2:07 The Right Framing: Validation, Not '90% Done'\n2:53 The Ten-Minute Clone Test Before You Hand It Over\n3:17 Your As-Built Handoff Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nBefore handing off any repository to engineering, generate HANDOFF.md with local setup steps, schema/auth map, verified test results, .env.example, and an explicit Known Shortcuts section.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "handing AI prototype to engineering",
+        "working with software engineers",
+        "as built documentation",
+        "vibe coding handoff",
+        "non technical builders",
+        "corporate engineering collaboration",
+        "enterprise internal tools",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep19_handing_off_ai_code_to_engineering_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep19_handing_off_ai_code_to_engineering.png"
+    },
+    {
+      "ep_num": "20",
+      "slug": "the_30_minute_production_readiness_audit",
+      "title": "S02 Ep 20: The 30-Minute Pre-Launch Audit for AI Apps | AI Building",
+      "description": "Before rolling an AI-built internal tool out to 250 employees on Monday morning, an Operations director runs one calm 30-minute audit across four gates and catches a missing backup schedule and an un-rate-limited export route before a single user logs in.\n\nIn Episode 20 of AI-Assisted Building & Context Engineering, Clara (Principal Architect) and Sam (Corporate Builder) walk through The 30-Minute Pre-Launch Builder Audit using the physical mental model: Final Certificate of Occupancy.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Calm Friday Audit That Prevented a Monday Outage\n0:44 Gate 1 & Gate 2: Blueprint Integrity and Hostile Security\n1:28 Gate 3 & Gate 4: Real Pressure, Recovery & Cost Caps\n2:03 Go vs. No-Go: Zero Guessing on Launch Day\n2:54 Your Complete Builder Toolkit in One Repo\n3:20 Your Final Launch-Gate Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nBefore every production release, execute the Four-Gate Production Readiness Audit and block launch on any red security, durability, or cost-cap finding.\n\nPart of the free InWithYou Corporate Builder Channel (AI-Assisted Building & Context Engineering).",
+      "tags": [
+        "production readiness checklist",
+        "AI app launch audit",
+        "pre launch security checklist",
+        "non technical builders",
+        "enterprise AI governance",
+        "context engineering course",
+        "InfoSec readiness",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s02_ai_assisted_building/video/ep20_the_30_minute_production_readiness_audit_v3_1080p.mp4",
+      "thumbnail_path": "build/s02_ai_assisted_building/thumbnails/ep20_the_30_minute_production_readiness_audit.png"
+    }
+  ]
+}

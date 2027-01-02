@@ -3,6 +3,7 @@
 > **Series:** Production AI & Agentic Systems Deep Dive (Phase 3 · Cost, Observability, Privacy & Launch Gates)  
 > **Mental Model:** The Supervised Junior Analyst Floor  
 > **Target Runtime:** ~4.0 min
+> **Open-Source Reference & Credit:** Distilled from [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) by **Shubham Saboo**
 
 ---
 
@@ -28,6 +29,12 @@ Add a lightweight ROI telemetry table to our AI app measuring 4 real operational
 ### Drop-In `AGENTS.md` Rule
 
 - **S07-21:** Never justify an enterprise AI app on chat counts or pilot logins: baseline pre-AI cycle time first, track Verified Completion Rate, End-to-End Cycle Time Delta, Cost-Per-Verified-Resolution, and 90-day retention, and sunset or pivot workflows that fail net ROI.
+
+### Open-Source Attribution & Canonical Implementations
+
+Patterns in this episode are adapted from the open-source repository **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** created by **Shubham Saboo**.
+- [ai_legal_agent_team](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team) — Enterprise privacy, Zero Data Retention boundaries, and local-first deployment patterns for sensitive corporate documents
+- [plugins/open-capture](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture) — Two-pass automated privacy redaction and local-first human inspection defaults
 
 ---
 

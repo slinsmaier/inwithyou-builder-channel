@@ -3,6 +3,7 @@
 > **Series:** The Corporate Builder Capstone: Meridian Global End-to-End Build (Phase 3 · Guarded AI Layer, Verified RAG, Blind Panels & Evals)  
 > **Mental Model:** Three Independent External Attorneys Grading A Contract In Separate Rooms Before Cross-Examination  
 > **Target Runtime:** ~5.7 min
+> **Open-Source Reference & Credit:** Distilled from [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) by **Shubham Saboo**
 
 ---
 
@@ -28,6 +29,12 @@ Implement Meridian Global's high-value Legal Clause Panel (`agents/legal_panel.p
 ### Drop-In `AGENTS.md` Rule
 
 - **S15-16:** For high-stakes reviews (high-value contracts, security PRs), run independent models blindly in parallel first, then run an anonymized cross-critique round (`UPHOLD/REJECT/CONCEDE/MISSED`) scoped strictly to high-value thresholds.
+
+### Open-Source Attribution & Canonical Implementations
+
+Patterns in this episode are adapted from the open-source repository **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** created by **Shubham Saboo**.
+- [llm_panel_agent_team](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team) — Blind parallel multi-vendor Round 1 extraction followed by anonymized Round 2 cross-examination
+- [ai_legal_agent_team](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team) — Role-specialized legal clause extraction with explicit human counsel approval gates
 
 ---
 

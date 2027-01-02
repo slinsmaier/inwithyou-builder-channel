@@ -1,0 +1,41 @@
+16 end-to-end corporate app blueprints: Expense Approver, Policy RAG Bot, Vendor Portal, Contract Redliner, RFP Comparer, and more.
+
+Watch all 16 episodes of Build It Right: Corporate App Blueprints back-to-back in one zero-fluff 128-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).
+
+FREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)
+- InWithYou Studio Hub: https://inwithyou.com/
+- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s08_build_it_right
+- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md
+
+OPEN-SOURCE CREDITS & ATTRIBUTION
+Agentic architectures and production invariants in this series draw from Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:
+- Primary Repo: https://github.com/Shubhamsaboo/awesome-llm-apps
+- release_radar_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/release_radar_agent
+- always_on_hn_briefing_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/always_on_hn_briefing_agent
+- financial_claim_verifier: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier
+- multimodal_agentic_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/multimodal_agentic_rag
+- llm_panel_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team
+- earnings_call_analyst_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/earnings_call_analyst_agent
+- agentic_typed_rag_pydanticai: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai
+- local_hybrid_search_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag
+- Full 59-Episode Credit Index: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/series/s07_production_ai_agents/AWESOME_LLM_APPS_ATTRIBUTION.md
+
+FULL COURSE CHAPTERS
+0:00 Ep 01: Blueprint 01: Multi-Tier Expense & Travel Approval Portal
+10:29 Ep 02: Blueprint 02: Internal HR & Finance Policy RAG Copilot
+25:45 Ep 03: Blueprint 03: External Supplier & Vendor Onboarding Portal
+39:13 Ep 04: Blueprint 04: Enterprise Sales Pricing & Deal-Desk Calculator
+49:31 Ep 05: Blueprint 05: Legal Contract & MSA Redline Triage Reviewer
+59:06 Ep 06: Blueprint 06: Always-On Corporate Release Radar & Briefing Agent
+1:07:24 Ep 07: Blueprint 07: Executive QBR Metrics Hub & Single Source of Truth
+1:14:58 Ep 08: Blueprint 08: Headcount & Compensation Band Planning Portal
+1:22:28 Ep 09: Blueprint 09: IT Access Request & Just-In-Time (JIT) Privilege Bot
+1:29:16 Ep 10: Blueprint 10: Customer Escalation & SLA Triage Command Center
+1:35:46 Ep 11: Blueprint 11: Automated SOC2 & ISO 27001 Compliance Evidence Collector
+1:41:08 Ep 12: Blueprint 12: Meeting Transcript-to-Salesforce CRM Sync Copilot
+1:46:15 Ep 13: Blueprint 13: Offline-First Field Ops Inspection & Photo Capture App
+1:52:06 Ep 14: Blueprint 14: Procurement RFP Bid Comparer & Multi-Vendor Scorecard
+1:57:34 Ep 15: Blueprint 15: Customer Renewal Risk Radar & Account Health Engine
+2:02:48 Ep 16: Blueprint 16: Enterprise Knowledge Wiki & Permission-Aware Verified RAG Hub (Capstone)
+
+Part of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).

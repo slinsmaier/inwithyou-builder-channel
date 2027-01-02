@@ -3,6 +3,7 @@
 > **Series:** Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A (Block 4 · AI Security, Cost Blowups & Day-2 Survival)  
 > **Mental Model:** Airport Mail X-Ray Stamping Thick Black Marker Over Account Numbers Before Handing To Analysts  
 > **Target Runtime:** ~4.0 min
+> **Open-Source Reference & Credit:** Distilled from [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) by **Shubham Saboo**
 
 ---
 
@@ -28,6 +29,11 @@ Implement a deterministic Pre-LLM PII Redaction layer (`governance/pii_scrubber.
 ### Drop-In `AGENTS.md` Rule
 
 - **S16-24:** Never ask an LLM to ignore PII after sending it; scrub SSNs, credit cards, IBANs, tokens, and sensitive screenshot regions locally via deterministic two-pass redaction BEFORE any outbound model call.
+
+### Open-Source Attribution & Canonical Implementations
+
+Patterns in this episode are adapted from the open-source repository **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** created by **Shubham Saboo**.
+- [plugins/open-capture](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture) — Two-pass automated privacy redaction masking sensitive text and screenshots before external LLM calls
 
 ---
 

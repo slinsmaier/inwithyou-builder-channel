@@ -40,35 +40,52 @@
 
 ---
 
+## Distribution, Website & Role-Based Learning Kit (`inwithyou.com`)
+
+- **Website JSON Manifest (`16` Series · `322` Eps):** [`catalog/channel_catalog.json`](catalog/channel_catalog.json)
+- **5 Role-Based Corporate Builder Tracks:** [`catalog/LEARNING_PATHS.md`](catalog/LEARNING_PATHS.md) *(PM/Builder, Finance/Procurement, Ops/Data, Legal/InfoSec/DPO, VP/Exec Sponsor)*
+- **YouTube SEO & Cumulative-Chapter Publishing Kits (`S02–S16`):** [`catalog/youtube_publishing_kit/`](catalog/youtube_publishing_kit)
+- **Unified Master Operating System:** [`MASTER_25H_AGENTS.md`](MASTER_25H_AGENTS.md)
+
+---
+
 ## Factory Commands
 
 ```bash
-# 1. Strictly validate scripts + no-ai-slop + <= 20-word Cinema v3 visual ceiling
+# 1. Run full 7-gate offline channel integrity audit (syntax, strict validation, assets, YT limits, links)
+python3 scripts/verify_channel.py
+
+# 2. Strictly validate scripts + no-ai-slop + <= 20-word Cinema v3 visual ceiling
 python3 scripts/validate_series.py --all --strict
 
-# 2. Export Layer-2 Markdown study guides & drop-in AGENTS.md rules
+# 3. Export Layer-2 Markdown study guides & drop-in AGENTS.md rules
 python3 scripts/export_guides.py --series s05_enterprise_integrations
 
-# 3. Synthesize Content Voice audio (Aria + Guy, -16 LUFS) & word cues
+# 4. Synthesize Content Voice audio (Aria + Guy, -16 LUFS) & word cues
 python3 scripts/build_audio.py --series s05_enterprise_integrations --all --skip-existing
 
-# 4. Generate 1280x720 InWithYou PNG thumbnails
-python3 scripts/build_thumbnails.py --series s05_enterprise_integrations
+# 5. Generate 1280x720 InWithYou PNG thumbnails (episodes + Forest Cinema dark full-course covers)
+python3 scripts/build_thumbnails.py --series s05_enterprise_integrations --compilation
+python3 scripts/build_thumbnails.py --all-compilations
 
-# 5. Render 1080p @ 24fps Cinema v3 MP4 episodes (and full stitched cut)
+# 6. Render 1080p @ 24fps Cinema v3 MP4 episodes (and full stitched cut)
 python3 scripts/render_video.py --series s04_data_sql_literacy --all --skip-existing --workers 2
 python3 scripts/render_video.py --series s04_data_sql_literacy --stitch
 
-# 6. Auto-catchup render + stitch + Drive archive for any pending validated scripts
+# 7. Auto-catchup render + stitch + Drive archive for any pending validated scripts
 python3 scripts/render_backlog.py --status
-python3 scripts/render_backlog.py --all --stitch --sync-drive
+python3 scripts/render_backlog.py --all --stitch --sync-drive --workers 2
 
-# 7. Sync rendered MP4s & thumbnails to Google Drive archive
+# 8. Rebuild website catalog, 5 role learning paths & 15 YouTube SEO/chapter publishing kits
+python3 scripts/build_distribution_kit.py
+
+# 9. Sync rendered MP4s & thumbnails to Google Drive archive
 python3 scripts/sync_drive.py --series s04_data_sql_literacy --videos-only --compilations-first
 
-# 8. Upload idempotently to YouTube Studio (resumes across rolling 24h caps)
+# 10. Upload idempotently to YouTube Studio (individual series OR all stitched full-series movie cuts)
 python3 scripts/publish_youtube.py --series s02_ai_assisted_building --privacy unlisted
+python3 scripts/publish_youtube.py --all-compilations --privacy unlisted
 
-# 9. Machine-verified cumulative progress toward 25.0h
-python3 scripts/scoreboard.py
+# 11. Machine-verified cumulative progress toward 25.0h
+python3 scripts/scoreboard.py --by-series
 ```

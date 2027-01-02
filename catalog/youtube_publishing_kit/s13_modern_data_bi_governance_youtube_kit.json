@@ -1,0 +1,427 @@
+{
+  "series_id": "s13",
+  "dir_name": "s13_modern_data_bi_governance",
+  "series_title": "Modern Data Platforms, dbt, Warehouses & BI Governance",
+  "playlist_title": "Modern Data Platforms, dbt, Warehouses & BI Governance (Free Corporate Builder Course)",
+  "playlist_description": "18 punchy data platform briefings covering dbt Bronze/Silver/Gold, data contracts, certified semantic layers, SCD Type 2, and FinOps. Free guides & drop-in AGENTS.md rules at https://github.com/slinsmaier/inwithyou-builder-channel",
+  "compilation": {
+    "title": "S13 FULL COURSE: Modern Data Platforms, dbt, Warehouses & BI Governance (77 Min · 18 Eps)",
+    "description": "18 punchy data platform briefings covering dbt Bronze/Silver/Gold, data contracts, certified semantic layers, SCD Type 2, and FinOps.\n\nWatch all 18 episodes of Modern Data Platforms, dbt, Warehouses & BI Governance back-to-back in one zero-fluff 77-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).\n\nFREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s13_modern_data_bi_governance\n- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nFULL COURSE CHAPTERS\n0:00 Ep 01: Why Finance's Dashboard & Sales's Dashboard Never Match\n4:24 Ep 02: Postgres vs. Cloud Warehouse vs. Lakehouse (When Do You Upgrade?)\n8:38 Ep 03: ELT Pipes, Change Data Capture & Surviving Schema Drift\n12:58 Ep 04: dbt & Medallion Layers In Plain English (Bronze -> Silver -> Gold)\n17:26 Ep 05: Data Contracts & Automated dbt Tests (Catch Bad Numbers Before The CFO)\n21:49 Ep 06: The Semantic Layer & Certified KPIs (Serve BI, Excel & AI Identically)\n26:06 Ep 07: Slowly Changing Dimensions (Why One CRM Edit Rewrites Last Year's Numbers)\n30:20 Ep 08: Clean Product Event Tracking & Schemas (Stop Breaking Funnels)\n34:45 Ep 09: Reverse ETL: Pushing Certified Warehouse Insights Back Into CRM & Ops\n39:01 Ep 10: Killing Dashboard Sprawl: Certify, Deprecate & Archive 400 Zombie Charts\n43:05 Ep 11: Warehouse RBAC, Dynamic PII Masking & Column-Level Security\n47:30 Ep 12: Data Observability, Column Lineage & Executive Freshness SLAs\n51:54 Ep 13: Batch vs. Streaming & The Real-Time Cost Myth\n56:01 Ep 14: A/B Testing & Experimentation Traps (Peeking, SRM & Vanity Wins)\n1:00:10 Ep 15: AI-Ready Data Platforms: Syncing Vector Indexes, Chunks & ACLs\n1:04:23 Ep 16: Picking BI Tools & Embedded Analytics Without Vendor Lock-In\n1:08:44 Ep 17: Warehouse FinOps: Stopping Runaway Query Bills & Attributing Spend\n1:12:52 Ep 18: Series 13 Finale: The 1-Page Modern Data & BI Governance Blueprint\n\nPart of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).",
+    "tags": [
+      "inwithyou",
+      "corporate builders",
+      "non technical builders",
+      "system architecture",
+      "AI coding",
+      "enterprise AI",
+      "full course",
+      "s13",
+      "Modern Data Platforms, dbt, Wa"
+    ],
+    "category_id": "27",
+    "video_path": "build/s13_modern_data_bi_governance/video/s13_modern_data_bi_governance_full_compilation_1080p.mp4",
+    "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/s13_modern_data_bi_governance_full_compilation.png",
+    "duration_sec": 4630.93,
+    "chapter_count": 18,
+    "chapters": [
+      {
+        "timestamp": "0:00",
+        "start_sec": 0,
+        "ep_num": "01",
+        "title": "Why Finance's Dashboard & Sales's Dashboard Never Match"
+      },
+      {
+        "timestamp": "4:24",
+        "start_sec": 264.38,
+        "ep_num": "02",
+        "title": "Postgres vs. Cloud Warehouse vs. Lakehouse (When Do You Upgrade?)"
+      },
+      {
+        "timestamp": "8:38",
+        "start_sec": 517.85,
+        "ep_num": "03",
+        "title": "ELT Pipes, Change Data Capture & Surviving Schema Drift"
+      },
+      {
+        "timestamp": "12:58",
+        "start_sec": 778.21,
+        "ep_num": "04",
+        "title": "dbt & Medallion Layers In Plain English (Bronze -> Silver -> Gold)"
+      },
+      {
+        "timestamp": "17:26",
+        "start_sec": 1045.72,
+        "ep_num": "05",
+        "title": "Data Contracts & Automated dbt Tests (Catch Bad Numbers Before The CFO)"
+      },
+      {
+        "timestamp": "21:49",
+        "start_sec": 1308.84,
+        "ep_num": "06",
+        "title": "The Semantic Layer & Certified KPIs (Serve BI, Excel & AI Identically)"
+      },
+      {
+        "timestamp": "26:06",
+        "start_sec": 1565.84,
+        "ep_num": "07",
+        "title": "Slowly Changing Dimensions (Why One CRM Edit Rewrites Last Year's Numbers)"
+      },
+      {
+        "timestamp": "30:20",
+        "start_sec": 1819.81,
+        "ep_num": "08",
+        "title": "Clean Product Event Tracking & Schemas (Stop Breaking Funnels)"
+      },
+      {
+        "timestamp": "34:45",
+        "start_sec": 2085.36,
+        "ep_num": "09",
+        "title": "Reverse ETL: Pushing Certified Warehouse Insights Back Into CRM & Ops"
+      },
+      {
+        "timestamp": "39:01",
+        "start_sec": 2340.7,
+        "ep_num": "10",
+        "title": "Killing Dashboard Sprawl: Certify, Deprecate & Archive 400 Zombie Charts"
+      },
+      {
+        "timestamp": "43:05",
+        "start_sec": 2585.4,
+        "ep_num": "11",
+        "title": "Warehouse RBAC, Dynamic PII Masking & Column-Level Security"
+      },
+      {
+        "timestamp": "47:30",
+        "start_sec": 2850.38,
+        "ep_num": "12",
+        "title": "Data Observability, Column Lineage & Executive Freshness SLAs"
+      },
+      {
+        "timestamp": "51:54",
+        "start_sec": 3113.76,
+        "ep_num": "13",
+        "title": "Batch vs. Streaming & The Real-Time Cost Myth"
+      },
+      {
+        "timestamp": "56:01",
+        "start_sec": 3360.83,
+        "ep_num": "14",
+        "title": "A/B Testing & Experimentation Traps (Peeking, SRM & Vanity Wins)"
+      },
+      {
+        "timestamp": "1:00:10",
+        "start_sec": 3610.06,
+        "ep_num": "15",
+        "title": "AI-Ready Data Platforms: Syncing Vector Indexes, Chunks & ACLs"
+      },
+      {
+        "timestamp": "1:04:23",
+        "start_sec": 3862.61,
+        "ep_num": "16",
+        "title": "Picking BI Tools & Embedded Analytics Without Vendor Lock-In"
+      },
+      {
+        "timestamp": "1:08:44",
+        "start_sec": 4124.28,
+        "ep_num": "17",
+        "title": "Warehouse FinOps: Stopping Runaway Query Bills & Attributing Spend"
+      },
+      {
+        "timestamp": "1:12:52",
+        "start_sec": 4371.93,
+        "ep_num": "18",
+        "title": "Series 13 Finale: The 1-Page Modern Data & BI Governance Blueprint"
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "ep_num": "01",
+      "slug": "why_two_exec_dashboards_never_match",
+      "title": "Modern Data Platforms Ep 01: Why Two Executive Dashboards Never Show The Same Revenue",
+      "description": "Every Monday QBR starts with twenty wasted minutes arguing over why Finance shows $14.2M ARR in Tableau while Sales shows $15.1M in Salesforce. Clara and Sam launch Series 13 by tracing metric drift to shadow SQL formulas and introducing our Municipal Water Plant mental model.\n\nIn Episode 01 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Why Finance's Dashboard & Sales's Dashboard Never Match using the physical mental model: Municipal Water Plant Supplying Every Tap From One Filtered Main Line.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Monday QBR Meltdown: $14.2M vs. $15.1M On The Same Screen\n1:07 Anatomy Of Metric Drift: Why Smart Teams Still Get Different Answers\n1:49 The Five Stations Of The Modern Data Water Plant\n2:38 The Three Questions That Diagnose Any Broken BI Stack In 5 Minutes\n3:15 How Non-Technical Builders Trigger A Metric Alignment Sprint\n3:51 Takeaway: Filter Once At The Plant, Serve Every Tap Equally\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever embed business-critical KPI formulas inside individual dashboard tiles or LLM system prompts; define every official metric once in version-controlled warehouse models and a Semantic Layer.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "modern data stack for non engineers",
+        "why executive dashboards disagree",
+        "semantic layer metric drift plain english",
+        "bi governance corporate builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep01_why_two_exec_dashboards_never_match_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep01_why_two_exec_dashboards_never_match.png"
+    },
+    {
+      "ep_num": "02",
+      "slug": "warehouse_vs_lakehouse_vs_postgres",
+      "title": "Modern Data Platforms Ep 02: Postgres vs. Snowflake/BigQuery vs. Iceberg Lakehouse Explained",
+      "description": "Vendors pitch $120,000 cloud data warehouses and Databricks lakehouses to 40-person companies whose entire dataset fits on a smartphone, while 500-person firms crash production Postgres by running heavy BI joins on checkout tables. Clara and Sam map exact sizing thresholds across Postgres, Cloud Warehouses, and Open Lakehouses.\n\nIn Episode 02 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Postgres vs. Cloud Warehouse vs. Lakehouse (When Do You Upgrade?) using the physical mental model: Cash Register Drawer vs. Regional Distribution Warehouse vs. Intermodal Cargo Port.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Vendor Pitch Trap vs. The Crashed Checkout Database\n0:36 Why Row Stores (Postgres) & Columnar Warehouses Work Differently\n1:21 The 3-Tier Upgrade Ladder (Exact Triggers In Plain English)\n2:16 FinOps Warehouse Guardrails: Stopping One Bad Query From Costing $4,000\n2:57 Cloud Warehouse Buying Traps Non-Technical Leaders Must Spot\n3:37 Takeaway: Match Storage To Scale & Cap Every Scan\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever point BI tools at a live transactional primary database; match analytical storage to actual volume and source count (Postgres read replica -> columnar warehouse -> Iceberg lakehouse) with hard compute spend caps.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "postgres vs snowflake vs databricks",
+        "oltp vs olap plain english",
+        "when do you need a data warehouse",
+        "apache iceberg lakehouse explained",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep02_warehouse_vs_lakehouse_vs_postgres_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep02_warehouse_vs_lakehouse_vs_postgres.png"
+    },
+    {
+      "ep_num": "03",
+      "slug": "elt_ingestion_cdc_and_schema_drift",
+      "title": "Modern Data Platforms Ep 03: ELT, CDC & Schema Drift Explained For Corporate Builders",
+      "description": "A Salesforce admin renames one picklist field on Friday afternoon, and by Monday morning six executive revenue dashboards show zero pipeline. Clara and Sam demystify ETL vs. ELT, incremental Change Data Capture (CDC), and automated schema-drift alerts.\n\nIn Episode 03 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through ELT Pipes, Change Data Capture & Surviving Schema Drift using the physical mental model: Sealed Intake Tank Receiving Raw Water Untouched Before Any Filtration Begins.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Friday Picklist Rename That Blanked Out Monday's Forecast\n0:43 ETL vs. ELT: Why You Land Raw Water Untouched First\n1:35 Full Reload vs. Incremental Watermarks vs. Change Data Capture (CDC)\n2:22 Surviving Schema Drift & Stale Pipes Before Executives Notice\n3:05 The Re-Ingestion Acid Test: Backfilling 2 Years Safely\n3:50 Takeaway: Land Raw, Sync Incrementally, Alert On Drift\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nLand external source data raw and immutable via incremental ELT or CDC with `_loaded_at` watermarks, never transform destructively in transit, and monitor freshness plus schema drift automatically.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "etl vs elt plain english",
+        "change data capture cdc explained",
+        "schema drift data pipeline failure",
+        "fivetran airbyte enterprise data",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep03_elt_ingestion_cdc_and_schema_drift_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep03_elt_ingestion_cdc_and_schema_drift.png"
+    },
+    {
+      "ep_num": "04",
+      "slug": "dbt_bronze_silver_gold_medallion",
+      "title": "Modern Data Platforms Ep 04: dbt & Bronze Silver Gold Medallion Architecture Explained",
+      "description": "Every modern job posting mentions dbt and Bronze-Silver-Gold medallion layers, yet non-engineers rarely hear what dbt actually does without jargon. Clara and Sam explain how dbt brings Git version control, dependency graphs, and clean 3-stage filtration to corporate SQL.\n\nIn Episode 04 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through dbt & Medallion Layers In Plain English (Bronze -> Silver -> Gold) using the physical mental model: Three-Stage Water Filtration Plant (Coarse Screen -> Sand Filter -> Certified Bottling).\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 What On Earth Is dbt? (Software Engineering Discipline For SQL)\n0:52 Stage 1. Bronze / Staging (`stg_`): Coarse Screening & Naming Hygiene\n1:37 Stage 2 & 3. Silver (Core Entities) & Gold (Executive Marts)\n2:29 The Secret Superpower: Automatic Lineage DAG & Git Code Reviews\n3:10 Views vs. Tables vs. Incremental Models (Keeping Warehouse Bills Tiny)\n3:57 Takeaway: Clean Once In Staging, Join In Silver, Serve From Gold\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nOrganize all analytical SQL into version-controlled dbt Staging, Core, and Mart layers so every cleanup, join, and executive metric has explicit grain, Git code review, and end-to-end lineage.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "dbt explained for non engineers",
+        "bronze silver gold medallion architecture",
+        "analytics engineering data warehouse layers",
+        "dbt models staging intermediate marts",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep04_dbt_bronze_silver_gold_medallion_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep04_dbt_bronze_silver_gold_medallion.png"
+    },
+    {
+      "ep_num": "05",
+      "slug": "data_contracts_and_dbt_tests",
+      "title": "Modern Data Platforms Ep 05: Data Contracts & Automated dbt Tests Explained",
+      "description": "A fan-out join bug quietly doubles every enterprise customer's ARR on Tuesday night, and the CFO spots the impossible jump during a live investor call. Clara and Sam show how 4 basic dbt tests and a simple 1-page Data Contract stop corrupt numbers from ever publishing.\n\nIn Episode 05 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Data Contracts & Automated dbt Tests (Catch Bad Numbers Before The CFO) using the physical mental model: Water Quality Lab Running Chemical Tests Before Opening The Main City Valve.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Fan-Out Join That Quietly Doubled Revenue Overnight\n0:47 The 4 Built-In dbt Tests That Catch 90% Of Data Disasters\n1:38 Write-Audit-Publish (WAP): Keep Yesterday's Good Numbers If Today Fails\n2:25 Data Contracts: Ending Silent Breaking Changes From App Teams\n3:08 Alert Fatigue Killer: Severity Tiers For Data Tests\n3:49 Takeaway: 4 Tests + WAP + 1-Page Contract = Trusted Board Data\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever publish a Gold analytical table without passing automated `unique`, `not_null`, `accepted_values`, referential, and financial reconciliation tests inside a Write-Audit-Publish gate.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "dbt tests not null unique explained",
+        "data contracts plain english",
+        "fan out join duplicate revenue bug",
+        "write audit publish data engineering",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep05_data_contracts_and_dbt_tests_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep05_data_contracts_and_dbt_tests.png"
+    },
+    {
+      "ep_num": "06",
+      "slug": "semantic_layer_and_certified_kpis",
+      "title": "Modern Data Platforms Ep 06: The Semantic Layer & Certified Metrics For BI And AI Agents",
+      "description": "Even with clean Gold tables, non-additive ratios like Gross Margin, Net Dollar Retention, and Churn still break when users slice them by region inside Excel, Looker, or AI chat tools. Clara and Sam explain how a Semantic Layer locks KPI math once for every human and AI consumer.\n\nIn Episode 06 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through The Semantic Layer & Certified KPIs (Serve BI, Excel & AI Identically) using the physical mental model: Master Metric Metering Station Supplying Identical Pressure To Every Building Tap.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Average-Of-Averages Bug That Breaks Even Clean Gold Tables\n0:47 What A Semantic Layer Actually Contains (Just 4 Plain Things)\n1:31 The Secret Weapon For Enterprise AI Analysts (Kill Text-To-SQL Hallucinations)\n2:20 Start Small: Certify Your Top 12 Board KPIs First (Not 400 Metrics)\n3:01 Row-Level Security Inside The Semantic Layer (One Metric, Scoped Access)\n3:46 Takeaway: One Certified Layer Powers Humans & AI Alike\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nGround both BI tools and AI data analysts on a central Semantic Layer for official KPIs; forbid freehand LLM SQL generation over raw operational schemas for executive reporting.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "semantic layer explained plain english",
+        "dbt metricflow cube lookml explained",
+        "text to sql ai semantic layer grounding",
+        "certified corporate kpis bi governance",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep06_semantic_layer_and_certified_kpis_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep06_semantic_layer_and_certified_kpis.png"
+    },
+    {
+      "ep_num": "07",
+      "slug": "slowly_changing_dimensions_and_history",
+      "title": "Modern Data Platforms Ep 07: Slowly Changing Dimensions (SCD Type 2) & dbt Snapshots",
+      "description": "In January Sales reassigns Acme Corp from EMEA to North America, and suddenly last year's closed Q3 regional revenue shifts by $2M overnight. Clara and Sam explain Slowly Changing Dimensions (SCD Type 1 vs. Type 2) and dbt Snapshots in plain English.\n\nIn Episode 07 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Slowly Changing Dimensions (Why One CRM Edit Rewrites Last Year's Numbers) using the physical mental model: Dated Historical Ledger Pages Preserving Yesterday's Map Instead Of Erasing It.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The January Reorg That Quietly Changed Last Year's Q3 Revenue\n0:42 Type 1 Overwrite vs. Type 2 History (`valid_from` & `valid_to`)\n1:42 As-Was vs. As-Is: Why Executives Legitimately Need BOTH Views\n2:26 Which Columns Actually Deserve Type 2 History?\n2:58 Warehouse Time Travel Is Not A Substitute For SCD Type 2\n3:42 Takeaway: Snapshot Mutable Dimensions Before Reorgs Erase History\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever join historical financial facts solely to mutable Type 1 tables; capture territory, plan, and owner changes via SCD Type 2 snapshots and label As-Was vs. As-Is views explicitly.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "slowly changing dimensions scd type 2 plain english",
+        "dbt snapshots historical reporting",
+        "why historical dashboard numbers change",
+        "data modeling corporate builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep07_slowly_changing_dimensions_and_history_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep07_slowly_changing_dimensions_and_history.png"
+    },
+    {
+      "ep_num": "08",
+      "slug": "event_tracking_and_product_analytics",
+      "title": "Modern Data Platforms Ep 08: Product Event Tracking Plans, Naming Conventions & Funnel Integrity",
+      "description": "iOS logs `Checkout_Done`, web logs `clicked_buy_btn_2`, and Android logs `purchase`, turning a simple conversion funnel into a two-week archaeology dig. Clara and Sam teach the Object-Action naming grammar, server-side key events, and automated tracking plans.\n\nIn Episode 08 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Clean Product Event Tracking & Schemas (Stop Breaking Funnels) using the physical mental model: Airport Baggage Barcode Standard Every Airline Reads Identically.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Funnel Archaeology Tax: 3 Platforms, 3 Event Names, 0 Answers\n0:46 One Universal Grammar: Lowercase `object_action` Past Tense\n1:43 Client-Side Pixels vs. Server-Side Truth (Beat Ad Blockers By 30%)\n2:24 The Auto-Capture Privacy Trap: Stopping PII Leaks Into Analytics SaaS\n3:10 Enforcing Your Tracking Plan In CI Before Broken Events Ship\n3:53 Takeaway: Object-Action Grammar, Server Truth, Zero PII\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nStandardize telemetry on a versioned `object_action` Tracking Plan, emit revenue and lifecycle milestones strictly from backend servers with deduplication IDs, and strip raw PII from all analytics payloads.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "product analytics tracking plan plain english",
+        "object action event naming convention",
+        "server side vs client side event tracking",
+        "amplitude mixpanel posthog data governance",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep08_event_tracking_and_product_analytics_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep08_event_tracking_and_product_analytics.png"
+    },
+    {
+      "ep_num": "09",
+      "slug": "reverse_etl_and_operational_sync",
+      "title": "Modern Data Platforms Ep 09: Reverse ETL Explained (Syncing Warehouse Scores Into Salesforce)",
+      "description": "Your data team builds a brilliant churn-risk score inside Snowflake, yet account managers never log into Looker so renewals still slip away. Clara and Sam explain Reverse ETL, diff-based syncing, API rate-limit safety, and preventing infinite sync loops.\n\nIn Episode 09 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Reverse ETL: Pushing Certified Warehouse Insights Back Into CRM & Ops using the physical mental model: Filtered Water Flowing Back Into Sprinklers With Pressure Regulators And Shutoff Valves.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Brilliant Churn Dashboard Nobody Ever Opened\n0:42 The 3 Disasters Of Naive Warehouse-To-CRM Scripts\n1:29 Diff-Only Syncing + Dedicated One-Way Custom Fields\n2:23 The Blast-Radius Circuit Breaker & Sandbox Dry-Run\n3:01 High-ROI Corporate Reverse ETL Use Cases That Ship In One Week\n3:46 Takeaway: Tested Gold -> Diff Sync -> Dedicated Fields -> Circuit Breaker\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nRun Reverse ETL strictly from tested Gold tables using diff-only updates into dedicated non-human-edited fields, guarded by a row-change circuit breaker and sandbox dry-runs.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "reverse etl explained plain english",
+        "census hightouch salesforce sync",
+        "operational analytics warehouse to crm",
+        "prevent infinite crm sync loop",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep09_reverse_etl_and_operational_sync_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep09_reverse_etl_and_operational_sync.png"
+    },
+    {
+      "ep_num": "10",
+      "slug": "bi_governance_and_killing_dashboard_sprawl",
+      "title": "Modern Data Platforms Ep 10: BI Governance & Killing Dashboard Sprawl (Certify vs Sandbox)",
+      "description": "Search 'Revenue' in your company's BI tool and 47 dashboards pop up. `Revenue_v2`, `Revenue_FINAL_Dave`, `Q3_Board_Copy`. and 44 of them are broken or stale. Clara and Sam lay out a 3-tier BI governance system that prunes zombie charts automatically without slowing self-serve exploration.\n\nIn Episode 10 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Killing Dashboard Sprawl: Certify, Deprecate & Archive 400 Zombie Charts using the physical mental model: Well-Curated Public Library With Certified Reference Shelves And Auto-Archived Study Notes.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The 47-Revenue-Dashboard Search Result\n0:46 The 3-Shelf BI System: Certified, Team Ops & Auto-Expiring Sandbox\n1:30 The 4-Field Certified Dashboard Passport\n2:08 Turning Off Zombie Scheduled Refreshes (Instant 40% Warehouse Savings)\n2:53 Design For Decisions, Not Vanity Cockpit Walls\n3:34 Takeaway: 3 Shelves, Named Owners, Auto-Archive At 90 Days\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nStructure BI workspaces into Certified, Team, and Sandbox tiers, disable scheduled refreshes on zero-view charts, and auto-archive unviewed personal dashboards after 90 days.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "bi governance killing dashboard sprawl",
+        "certified vs sandbox dashboards",
+        "looker tableau power bi cleanup",
+        "self serve analytics governance",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep10_bi_governance_and_killing_dashboard_sprawl_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep10_bi_governance_and_killing_dashboard_sprawl.png"
+    },
+    {
+      "ep_num": "11",
+      "slug": "warehouse_rbac_masking_and_pii_tags",
+      "title": "Modern Data Platforms Ep 11: Warehouse RBAC, Column-Level PII Masking & Row Security Explained",
+      "description": "Every employee shares one giant `ANALYST_ROLE` in Snowflake, meaning a marketing intern running `SELECT *` can read executive salaries, customer emails, and SSNs. Clara and Sam break down role-based warehouse access, automated PII tagging, and dynamic column masking.\n\nIn Episode 11 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Warehouse RBAC, Dynamic PII Masking & Column-Level Security using the physical mental model: Redacted Legal Binder Where Clearance Badges Reveal Or Black Out Sensitive Lines Live.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The One Shared `ANALYST_ROLE` That Exposed Every Executive Salary\n0:49 Dynamic Column Masking & Automated PII Policy Tags\n1:38 The 4 Clean Warehouse Roles Mapped Directly To Corporate SSO\n2:24 Row Access Policies + Blocking Shared Service Account Pass-Through\n3:08 Continuous PII Scanning & Audit Trail Verification\n3:52 Takeaway: SSO Roles + PII Tags + Dynamic Masking = Calm Audits\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever share one broad warehouse role across departments; bind SSO-synced least-privilege roles to automated PII policy tags and Dynamic Column Masking so unauthorized queries see masked tokens only.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "snowflake bigquery dynamic data masking",
+        "warehouse rbac column level security",
+        "pii tagging governance data warehouse",
+        "row level access policy bi",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep11_warehouse_rbac_masking_and_pii_tags_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep11_warehouse_rbac_masking_and_pii_tags.png"
+    },
+    {
+      "ep_num": "12",
+      "slug": "data_observability_lineage_and_slas",
+      "title": "Modern Data Platforms Ep 12: Data Observability (5 Pillars), Column Lineage & Freshness SLAs",
+      "description": "Your CEO discovers at 8:30 AM that yesterday's European orders never loaded, and the data team spends four frantic hours tracing twelve upstream tables to find out why. Clara and Sam cover the 5 Pillars of Data Observability, column-level lineage, and clear executive SLAs.\n\nIn Episode 12 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Data Observability, Column Lineage & Executive Freshness SLAs using the physical mental model: Municipal Water Pressure Sensors Detecting Leaks Miles Before Any Tap Runs Dry.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Never Let The CEO Be Your Data Monitoring System\n0:44 The 5 Pillars Of Data Observability In Plain English\n1:44 Column-Level Lineage: Cutting Root-Cause Time From 4 Hours To 4 Minutes\n2:24 Tiered Executive Freshness SLAs (Not Everything Needs Real-Time!)\n3:13 Lightweight Start: Zero-Budget Observability In One Afternoon\n3:48 Takeaway: Watch 5 Pillars, Trace Column Lineage, Publish Tiered SLAs\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nInstrument Tier-1 analytical tables across all 5 Data Observability pillars (Freshness, Volume, Distribution, Schema, Lineage) with explicit delivery SLAs and automated BI staleness banners.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "data observability 5 pillars explained",
+        "column level lineage bi analytics",
+        "data freshness sla tier 1 dashboards",
+        "monte carlo elementary dbt observability",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep12_data_observability_lineage_and_slas_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep12_data_observability_lineage_and_slas.png"
+    },
+    {
+      "ep_num": "13",
+      "slug": "batch_vs_streaming_and_real_time_myths",
+      "title": "Modern Data Platforms Ep 13: Batch vs. Micro-Batch vs. Real-Time Streaming (Save 10x Cost)",
+      "description": "A stakeholder asks for 'real-time dashboards' during kickoff, and engineering spends four months building a Kafka streaming cluster that triples cloud bills for a metric humans only check every Monday morning. Clara and Sam show how to pick cleanly between nightly batch, 15-minute micro-batch, and true sub-second streaming.\n\nIn Episode 13 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Batch vs. Streaming & The Real-Time Cost Myth using the physical mental model: Scheduled Freight Trains vs. Dedicated Helicopter Couriers For Fresh Milk.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Casual 'Make It Real-Time' Request That Tripled The Data Budget\n0:47 The 3 Latency Tiers: Match Refresh Speed To Decision Cadence\n1:33 Why True Streaming Costs 10x More In Operations (Not Just Cloud Bills)\n2:10 The One Discovery Question That Cuts Through Latency Hype\n2:54 Event-Driven Triggers: Smart Freshness Without Polling Waste\n3:37 Takeaway: Default To Batch, Earn Streaming With Real Dollars\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever build sub-second streaming infrastructure without a proven sub-minute business action; default to Nightly Batch or 15-Minute Micro-Batch and document the latency-cost trade-off.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "batch vs streaming data engineering plain english",
+        "kafka vs micro batch cost comparison",
+        "when do you need real time analytics",
+        "modern data stack finops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep13_batch_vs_streaming_and_real_time_myths_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep13_batch_vs_streaming_and_real_time_myths.png"
+    },
+    {
+      "ep_num": "14",
+      "slug": "ab_testing_and_experimentation_traps",
+      "title": "Modern Data Platforms Ep 14: A/B Testing Traps For Non-Engineers (Peeking, SRM & Guardrails)",
+      "description": "A product team celebrates a '+14% conversion win' on day two of an A/B test, rolls it out to 100% of customers, and watches real monthly revenue stay completely flat. Clara and Sam explain peeking bias, Sample Ratio Mismatch, novelty effects, and guardrail metrics in plain English.\n\nIn Episode 14 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through A/B Testing & Experimentation Traps (Peeking, SRM & Vanity Wins) using the physical mental model: Clinical Coin-Toss Trial With Sealed Envelopes Until The Final Whistle Blows.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The '+14% Conversion Win' That Never Showed Up In Monthly Revenue\n0:39 Trap 1 & 2: The Peeking Fallacy & Missing Weekly Business Cycles\n1:20 Trap 3: Sample Ratio Mismatch (The Silent Bug That Ruins 10% Of Tests)\n2:03 Trap 4: Celebrating Clicks While Wrecking Guardrail Metrics\n2:51 When NOT To A/B Test (Low-Traffic Corporate Apps)\n3:35 Takeaway: Pre-Register, Check SRM, Honor Guardrails\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever call an experiment winner early on noisy daily spikes; pre-register sample size, primary KPI, and guardrail vetoes, run full weekly cycles, and invalidate any test failing Sample Ratio Mismatch.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "ab testing mistakes for product managers",
+        "sample ratio mismatch srm plain english",
+        "peeking bias experimentation statistics",
+        "guardrail metrics product analytics",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep14_ab_testing_and_experimentation_traps_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep14_ab_testing_and_experimentation_traps.png"
+    },
+    {
+      "ep_num": "15",
+      "slug": "ai_ready_data_and_vector_sync_pipelines",
+      "title": "Modern Data Platforms Ep 15: AI-Ready Data Pipelines (Incremental Vector Sync, Deletes & ACLs)",
+      "description": "A team embeds 10,000 SharePoint PDFs once during a pilot, then forgets to sync updates. six months later the AI assistant confidently quotes expired pricing and leaks revoked docs. Clara and Sam build incremental AI ingestion pipelines with content hashing, hard delete propagation, and live ACL sync.\n\nIn Episode 15 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through AI-Ready Data Platforms: Syncing Vector Indexes, Chunks & ACLs using the physical mental model: Library Card Catalog Automatically Pulling Every Index Card The Second A Book Is Retired.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The One-Off Pilot Script That Turned Into A Stale Zombie RAG Index\n0:48 The Document Manifest Table: Content Hashing Beats Blind Re-Embedding\n1:32 Atomic Delete Propagation & Zero-Orphan Chunk Replacement\n2:13 Fast-Lane Permission (ACL) Sync Separate From Heavy Re-Embedding\n2:59 Monitoring AI Data Freshness Like A Tier-1 Financial Table\n3:39 Takeaway: Manifest + Hash Diff + Atomic Deletes + Fast ACLs\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever run one-off embedding scripts for production RAG; maintain a manifest-driven incremental sync pipeline propagating content updates, deletions, and ACL revocations on an enforced SLA.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "ai ready data pipeline vector sync",
+        "rag document deletion propagation acl sync",
+        "incremental embedding pipeline content hash",
+        "pgvector data platform architecture",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep15_ai_ready_data_and_vector_sync_pipelines_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep15_ai_ready_data_and_vector_sync_pipelines.png"
+    },
+    {
+      "ep_num": "16",
+      "slug": "bi_tool_selection_and_embedded_analytics",
+      "title": "Modern Data Platforms Ep 16: Looker vs. Tableau vs. Power BI vs. Metabase (Avoid Lock-In)",
+      "description": "Companies spend $250,000 migrating off a legacy BI tool only because five years of business logic were trapped inside proprietary chart formulas instead of dbt. Clara and Sam decode Looker, Tableau, Power BI, Metabase, and customer-facing Embedded BI.\n\nIn Episode 16 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Picking BI Tools & Embedded Analytics Without Vendor Lock-In using the physical mental model: Swappable Kitchen Faucets Connected To Standard Plumbing Pipes Behind The Wall.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The $250K BI Migration Trap: Logic Trapped Inside Proprietary Charts\n0:43 The Honest 4-Tool Landscape (No Vendor Hype)\n1:35 The Thin-BI Rule: Zero Complex Math Inside Chart Layers\n2:07 Customer-Facing Embedded Analytics: Security & Tenant Isolation\n3:02 Negotiating BI Seat Tiers Without Overpaying For Viewers\n3:52 Takeaway: Thick dbt Plumbing, Thin Swappable BI Faucet\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nKeep BI tools strictly as thin presentation faucets over open dbt Gold marts; never bury core business logic in proprietary chart formulas, and enforce server-signed tenant RLS on every embedded chart.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "looker vs tableau vs power bi vs metabase",
+        "avoid bi vendor lock in dbt",
+        "embedded analytics customer facing bi",
+        "bi tool selection enterprise",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep16_bi_tool_selection_and_embedded_analytics_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep16_bi_tool_selection_and_embedded_analytics.png"
+    },
+    {
+      "ep_num": "17",
+      "slug": "warehouse_finops_and_query_cost_control",
+      "title": "Modern Data Platforms Ep 17: Snowflake & BigQuery FinOps (Partitioning, Clustering & Chargebacks)",
+      "description": "Your cloud warehouse bill silently climbs from $4,000 to $28,000 a month because one unpartitioned `SELECT *` runs every 15 minutes inside a forgotten BI tile. Clara and Sam break down the 5 highest-impact FinOps levers that cut analytics cloud bills by 50 to 70 percent without slowing anyone down.\n\nIn Episode 17 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Warehouse FinOps: Stopping Runaway Query Bills & Attributing Spend using the physical mental model: Utility Electric Meters On Every Floor With Automatic Circuit Breakers.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Silent $4K -> $28K Monthly Warehouse Creep\n0:37 Lever 1 & 2: Date Partitioning, Clustering & Banning `SELECT *`\n1:21 Lever 3 & 4: Query Attribution Tags + Auto-Suspend & Scan Breakers\n2:02 Lever 5: The 15-Minute Friday Top-10 Expensive Queries Ritual\n2:48 Watching AI Copilot Query Costs Separately From Human BI\n3:35 Takeaway: Partition, Ban SELECT *, Tag Spend, Review Top 10\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nPartition and cluster large analytical tables, ban `SELECT *` in production models, tag every query with team and surface attribution, and enforce auto-suspend plus hard per-query scan caps.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "snowflake bigquery finops cost optimization",
+        "sql partitioning clustering plain english",
+        "data warehouse cost attribution chargeback",
+        "stop runaway cloud analytics bills",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep17_warehouse_finops_and_query_cost_control_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep17_warehouse_finops_and_query_cost_control.png"
+    },
+    {
+      "ep_num": "18",
+      "slug": "modern_data_platform_blueprint_capstone",
+      "title": "Modern Data Platforms Ep 18 (Finale): The 1-Page Enterprise Data, dbt & BI Blueprint",
+      "description": "In the Series 13 Finale, Clara and Sam snap all 17 lessons into one clean 1-page Modern Data & BI Governance Blueprint. giving non-technical corporate leaders a 90-day roadmap to eliminate conflicting dashboards, lock down PII, ground AI agents, and cut warehouse waste.\n\nIn Episode 18 of Modern Data Platforms, dbt, Warehouses & BI Governance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Series 13 Finale: The 1-Page Modern Data & BI Governance Blueprint using the physical mental model: Master Municipal Water Utility Blueprint Connecting Intake, Filtration, Meters & Safe Taps.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 18 Episodes On One Page: The Complete Municipal Water Utility Map\n0:41 Zones 1 & 2: Right-Sized Storage, Raw ELT & Tested dbt Gold Marts\n1:26 Zones 3 & 4: Certified Semantic Layer, PII Masking & Thin Taps\n2:25 Your Practical 90-Day Corporate Data Upgrade Plan\n3:10 What Changes Inside Your Company Once This Blueprint Is Live\n3:43 Series 13 Complete: Next Up. Enterprise AI Governance & Legal Playbooks\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nGovern every analytics and AI data pipeline from one end-to-end blueprint: immutable ELT intake, tested dbt Gold marts, a Certified Semantic Layer, SSO-driven PII masking, manifest-driven vector sync, and automated FinOps guardrails.\n\nPart of the free InWithYou Corporate Builder Channel (Modern Data Platforms, dbt, Warehouses & BI Governance).",
+      "tags": [
+        "modern data platform architecture blueprint",
+        "90 day bi governance roadmap",
+        "enterprise data stack summary for executives",
+        "dbt semantic layer finops checklist",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s13_modern_data_bi_governance/video/ep18_modern_data_platform_blueprint_capstone_v3_1080p.mp4",
+      "thumbnail_path": "build/s13_modern_data_bi_governance/thumbnails/ep18_modern_data_platform_blueprint_capstone.png"
+    }
+  ]
+}

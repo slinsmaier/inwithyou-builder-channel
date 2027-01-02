@@ -3,6 +3,7 @@
 > **Series:** The Corporate Builder Capstone: Meridian Global End-to-End Build (Phase 3 · Guarded AI Layer, Verified RAG, Blind Panels & Evals)  
 > **Mental Model:** Airport TSA Checkpoint Enforcing Hard Written Laws On Every Passenger Regardless Of What They Ask  
 > **Target Runtime:** ~5.7 min
+> **Open-Source Reference & Credit:** Distilled from [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) by **Shubham Saboo**
 
 ---
 
@@ -28,6 +29,11 @@ Implement Meridian Global's deterministic `agents/policy_gate.py` + `policy.yaml
 ### Drop-In `AGENTS.md` Rule
 
 - **S15-17:** Never rely on system-prompt wording alone to govern AI side effects; intercept every tool call through a deterministic YAML policy gate enforcing Allow/Deny/HITL rules, least-privilege scoping, and hard turn budgets.
+
+### Open-Source Attribution & Canonical Implementations
+
+Patterns in this episode are adapted from the open-source repository **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** created by **Shubham Saboo**.
+- [ai_agent_governance](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance) — Declarative YAML policy engine intercepting every tool call with ALLOW / REQUIRE_HUMAN / HARD_DENY enforcement
 
 ---
 

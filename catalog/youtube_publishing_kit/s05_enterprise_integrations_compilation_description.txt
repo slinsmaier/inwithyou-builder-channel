@@ -1,0 +1,30 @@
+Connect internal apps safely to Salesforce, Workday, NetSuite, SAP, Slack, and webhooks with queues and idempotency.
+
+Watch all 18 episodes of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue back-to-back in one zero-fluff 74-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).
+
+FREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)
+- InWithYou Studio Hub: https://inwithyou.com/
+- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s05_enterprise_integrations
+- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md
+
+FULL COURSE CHAPTERS
+0:00 Ep 01: Why Enterprise Integrations Break Silently At 2 AM
+4:07 Ep 02: REST, GraphQL, SOAP & Bulk APIs in Plain English
+8:20 Ep 03: API Keys, OAuth Apps & Dedicated Service Accounts
+12:20 Ep 04: Rate Limits, HTTP 429 & Exponential Backoff With Jitter
+16:22 Ep 05: Pagination, Cursor Tokens & Why Page 2 Drops Records
+20:27 Ep 06: Webhooks vs. Polling: Choosing Push, Pull, Or Both
+24:21 Ep 07: Inbound Webhooks: HMAC Signatures, Timestamps & Replay Guards
+28:31 Ep 08: Idempotency Keys Across Two Separate Systems
+32:41 Ep 09: The Dual-Write Trap & Outbox Pattern in Plain English
+36:44 Ep 10: Salesforce & CRM Traps: Governors, Custom Fields & Sandboxes
+40:46 Ep 11: ERP & Finance Glue (NetSuite, SAP, Workday): Batch Windows & Tie-Outs
+44:48 Ep 12: Slack/Teams Bots & Transactional Email (SPF/DKIM Without Spam)
+48:53 Ep 13: SFTP Drops, SharePoint & Legacy Enterprise File Bridges
+53:10 Ep 14: iPaaS (Workato, Zapier, n8n) vs. Custom Integration Code
+57:21 Ep 15: Dead-Letter Queues, Partial Failures & Safe Replay Dashboards
+1:01:12 Ep 16: Surviving Schema Drift When a SaaS Vendor Renames a Field
+1:05:16 Ep 17: Testing External Integrations Safely Without Touching Prod
+1:09:25 Ep 18: The Enterprise Integration Contract Checklist (S05 Capstone)
+
+Part of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).

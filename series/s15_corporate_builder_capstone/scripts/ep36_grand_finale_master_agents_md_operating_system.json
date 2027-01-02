@@ -217,5 +217,17 @@
         }
       ]
     }
-  ]
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "awesome-llm-apps (12 Universal Invariants)",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+        "note": "Unified 11 agent archetypes and 12 universal production invariants distilled into MASTER_25H_AGENTS.md"
+      }
+    ]
+  }
 }

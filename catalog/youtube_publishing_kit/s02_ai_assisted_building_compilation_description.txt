@@ -1,0 +1,32 @@
+Master context engineering, AGENTS.md standing orders, thin slices, and AI PR audits without writing fragile vibe-code.
+
+Watch all 20 episodes of AI-Assisted Building & Context Engineering back-to-back in one zero-fluff 81-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).
+
+FREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)
+- InWithYou Studio Hub: https://inwithyou.com/
+- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s02_ai_assisted_building
+- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md
+
+FULL COURSE CHAPTERS
+0:00 Ep 01: Why Vibe-Coding Breaks Inside Real Companies
+5:23 Ep 02: The One-Page Spec Before Prompt One
+10:03 Ep 03: Context Windows, Compaction & Agent Amnesia
+14:21 Ep 04: Writing AGENTS.md Standing Orders That Stick
+18:31 Ep 05: Thin Vertical Slices vs. Big-Bang Scaffolding
+22:32 Ep 06: Plan Mode: Make the AI Interview You First
+26:22 Ep 07: Data Model First, Pretty Screens Second
+30:13 Ep 08: How to Read an AI Code Diff Without Knowing Syntax
+34:05 Ep 09: Stopping Silent Scope Creep & Hallucinated Libraries
+38:10 Ep 10: Connecting MCP Tools Without Handing Over Master Keys
+42:02 Ep 11: Writing Acceptance Tests in Plain English
+45:59 Ep 12: Seed Data & Edge Cases That Expose AI Lies
+50:02 Ep 13: Escaping Infinite AI Bug-Fix Loops
+53:52 Ep 14: Making Your AI Red-Team Its Own Code
+57:50 Ep 15: Git Commits as Safe Jobsite Checkpoints
+1:01:47 Ep 16: When to Throw a Prototype Away vs. Harden It
+1:05:42 Ep 17: Parallel Agents Without Merge Chaos
+1:09:39 Ep 18: Controlling Token Burn & Model Tier Selection
+1:13:41 Ep 19: Handing an AI Prototype to Engineering Cleanly
+1:17:29 Ep 20: The 30-Minute Pre-Launch Builder Audit
+
+Part of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).

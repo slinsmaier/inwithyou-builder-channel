@@ -1,0 +1,39 @@
+14 realistic Architecture Review Board and InfoSec stress-test roleplays showing exact boardroom questions and winning fixes.
+
+Watch all 14 episodes of The ARB Room: Mock InfoSec & Architecture Reviews back-to-back in one zero-fluff 127-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).
+
+FREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)
+- InWithYou Studio Hub: https://inwithyou.com/
+- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s09_the_arb_room
+- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md
+
+OPEN-SOURCE CREDITS & ATTRIBUTION
+Agentic architectures and production invariants in this series draw from Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:
+- Primary Repo: https://github.com/Shubhamsaboo/awesome-llm-apps
+- excaliflow_live: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/excaliflow_live
+- multi_mcp_agent_router: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/multi_mcp_agent_router
+- openai_remote_mcp_bridge: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/openai_remote_mcp_bridge
+- ai_agent_governance: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance
+- financial_claim_verifier: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier
+- ai-dashboard-canvas-agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-dashboard-canvas-agent
+- mcp-apps-generative-ui-showcase: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/mcp-apps-generative-ui-showcase
+- ai-mcp-app-builder: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-mcp-app-builder
+- Full 59-Episode Credit Index: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/series/s07_production_ai_agents/AWESOME_LLM_APPS_ATTRIBUTION.md
+
+FULL COURSE CHAPTERS
+0:00 Ep 01: Pitching an AI-Built Expense Portal to InfoSec
+8:42 Ep 02: Defending an HR Policy RAG Bot at Privacy Review
+23:38 Ep 03: When Two Suppliers Almost Saw Each Other's Bids
+37:50 Ep 04: Surviving Quarter-End Traffic & Cache Staleness at ARB
+49:52 Ep 05: Asking Legal & Finance to Approve Autonomous AI Refunds
+1:00:49 Ep 06: Surviving a FinOps Audit Before Launching an AI App
+1:10:29 Ep 07: Defending a Live Voice + Multi-MCP Agent at Architecture Review
+1:19:04 Ep 08: Surviving an Enterprise Integration Review: NetSuite ERP & Salesforce Sync
+1:26:27 Ep 09: Defending a Global Headcount & Comp App at HR Privacy & RLS Review
+1:33:50 Ep 10: The VP of Engineering Production Readiness & Handoff Review
+1:40:56 Ep 11: The Shadow IT Intervention: Rescuing an Unapproved Team AI App
+1:47:30 Ep 12: Defending a Generative UI & Code-Running App Builder at AppSec Review
+1:54:22 Ep 13: Defending a Multi-Agent M&A Due Diligence Team at Legal & Investment Review
+2:01:03 Ep 14: The Final ARB Gauntlet: Surviving All 6 Reviewers In One Room (Capstone)
+
+Part of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).

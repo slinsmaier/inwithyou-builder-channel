@@ -1,0 +1,59 @@
+36-chapter flagship capstone building Meridian Global's Contract & Spend Intelligence Hub from Day-0 napkin brief to Day-60 CFO board pitch.
+
+All 36 episodes of The Corporate Builder Capstone: Meridian Global End-to-End Build in one 148-minute corporate builder masterclass.
+
+FREE COMPANION PACK
+- Hub: https://inwithyou.com/
+- Series Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s15_corporate_builder_capstone
+- Master 25h OS: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md
+
+OPEN-SOURCE CREDITS & ATTRIBUTION
+Agentic architectures and production invariants in this series draw from Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:
+- Primary Repo: https://github.com/Shubhamsaboo/awesome-llm-apps
+- agentic_typed_rag_pydanticai: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai
+- local_hybrid_search_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag
+- financial_claim_verifier: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier
+- llm_panel_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team
+- ai_legal_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team
+- ai_agent_governance: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance
+- agent_skills/evals: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/evals
+- awesome-llm-apps (12 Universal Invariants): https://github.com/Shubhamsaboo/awesome-llm-apps
+- Full 59-Episode Credit Index: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/series/s07_production_ai_agents/AWESOME_LLM_APPS_ATTRIBUTION.md
+
+CHAPTERS
+0:00 Ep 01: Capstone Ch 01: The CEO Mandate & Napkin Brief (Meridian G
+5:42 Ep 02: Capstone Ch 02: Sizing Trade-Offs & Our Monolith-First Arc
+10:16 Ep 03: Capstone Ch 03: The 1-Page PRD & Non-Functional Requiremen
+14:40 Ep 04: Capstone Ch 04: Data Classification & Threat Modeling Meri
+18:54 Ep 05: Capstone Ch 05: Meridian Global's Complete 5-Layer Archite
+23:19 Ep 06: Capstone Ch 06: Day-1 Repo Setup, Master AGENTS.md & CI Qu
+27:37 Ep 07: Capstone Ch 07: Meridian's Normalized Postgres Schema, Int
+32:00 Ep 08: Capstone Ch 08: Multi-Subsidiary Postgres RLS & Automated 
+36:24 Ep 09: Capstone Ch 09: Okta OIDC SSO, HttpOnly Cookies, RBAC Matr
+40:47 Ep 10: Capstone Ch 10: Async PDF Intake, Encrypted S3 Vault, 202 
+44:58 Ep 11: Capstone Ch 11: NetSuite Invoice Sync, Idempotency Locks &
+49:22 Ep 12: Capstone Ch 12: Meridian's dbt Bronze/Silver/Gold Marts & 
+53:44 Ep 13: Capstone Ch 13: Meridian's Thin Regional ZDR AI Gateway & 
+58:05 Ep 14: Capstone Ch 14: Permissioned Hybrid RAG, Verbatim Page Cit
+1:02:32 Ep 15: Capstone Ch 15: Structured PDF Rate Extraction & Post-Gene
+1:06:40 Ep 16: Capstone Ch 16: Meridian's Blind 3-Model Legal Clause Revi
+1:10:58 Ep 17: Capstone Ch 17: Declarative YAML Policy Gate, Injection Ar
+1:15:21 Ep 18: Capstone Ch 18: Meridian's 5-Tier AI Eval Suite & Golden R
+1:19:32 Ep 19: Capstone Ch 19: Meridian's 1-Page InfoSec & DPO Evidence P
+1:23:20 Ep 20: Capstone Ch 20: Surviving Meridian's Live Architecture Rev
+1:27:07 Ep 21: Capstone Ch 21: 10x Load Tests, Container Chaos & Live PIT
+1:30:50 Ep 22: Capstone Ch 22: Zero-PII Structured Logs, Trace IDs & High
+1:34:37 Ep 23: Capstone Ch 23: Zero-Downtime Expand-And-Contract Migratio
+1:38:26 Ep 24: Capstone Ch 24: Production FinOps Breakers & Our 22-Point 
+1:42:08 Ep 25: Capstone Ch 25: Running Meridian's 2-Week Friendly Pilot W
+1:45:51 Ep 26: Capstone Ch 26: Running Meridian's Half-Day Red-Team Bash 
+1:49:41 Ep 27: Capstone Ch 27: Surviving Meridian's First Live Incident &
+1:53:29 Ep 28: Capstone Ch 28: Driving Real Global Adoption & Killing Cor
+1:57:15 Ep 29: Capstone Ch 29: The Clean Core Engineering Handoff Pack (Z
+2:01:03 Ep 30: Capstone Ch 30: Continuous SOC2 & ISO 42001 Audit Readines
+2:04:52 Ep 31: Capstone Ch 31: The Day-60 CFO Board Pitch (Proving Verifi
+2:08:33 Ep 32: Capstone Ch 32: Unlocking V2 Safely (Duplicate SaaS Radar,
+2:12:15 Ep 33: Capstone Ch 33: Extracting Our Golden Template & Launching
+2:15:57 Ep 34: Capstone Ch 34: M&A Acquisition Onboarding & Climbing One 
+2:19:43 Ep 35: Capstone Ch 35: Your Career Operating Model As An Architec
+2:23:27 Ep 36: Capstone Ch 36 (Grand Finale): The Master InWithYou Corpor

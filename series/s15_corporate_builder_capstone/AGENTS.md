@@ -2,6 +2,8 @@
 
 Drop these rules into your project's `AGENTS.md`, `CLAUDE.md`, or `.cursorrules` so your coding agent probes you on every The Corporate Builder Capstone: Meridian Global End-to-End Build risk before writing code.
 
+> **Open-Source Attribution:** Architectural patterns and canonical reference implementations credited to **Shubham Saboo** and [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps).
+
 ## Mandatory Pre-Flight Checklist
 
 - [ ] **S15-01 (Capstone Ch 01: The CEO Mandate & Napkin Brief (Meridian Global's $4M Spend Leak)):** Never scaffold code directly from an executive napkin brief; lock a hard P&L baseline, 3 frontline workflows, explicit V1 non-goals, and Day-60 success criteria first.

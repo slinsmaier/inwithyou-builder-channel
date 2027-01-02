@@ -1,0 +1,463 @@
+{
+  "series_id": "s06",
+  "dir_name": "s06_cloud_ops_finops",
+  "series_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps",
+  "playlist_title": "Cloud Ops, Git, CI/CD, Deployments & FinOps (Free Corporate Builder Course)",
+  "playlist_description": "Demystify Git, CI/CD, staging vs. prod, zero-downtime releases, incident postmortems, and preventing surprise cloud bills. Free guides & drop-in AGENTS.md rules at https://github.com/slinsmaier/inwithyou-builder-channel",
+  "compilation": {
+    "title": "S06 FULL COURSE: Cloud Ops, Git, CI/CD, Deployments & FinOps (72 Min · 18 Eps)",
+    "description": "Demystify Git, CI/CD, staging vs. prod, zero-downtime releases, incident postmortems, and preventing surprise cloud bills.\n\nWatch all 18 episodes of Cloud Ops, Git, CI/CD, Deployments & FinOps back-to-back in one zero-fluff 72-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).\n\nFREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s06_cloud_ops_finops\n- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nFULL COURSE CHAPTERS\n0:00 Ep 01: Git Branches, Commits & Pull Requests in Plain English\n3:55 Ep 02: Dev vs. Staging vs. Production Environments\n7:55 Ep 03: Environment Variables & Why Config Never Lives in Code\n11:58 Ep 04: CI/CD Pipelines: Automated Gatekeepers Before Deploy\n16:09 Ep 05: Serverless vs. Containers vs. Managed PaaS Trade-Offs\n20:20 Ep 06: Custom Domains, DNS Propagation & TLS Certificates\n24:28 Ep 07: Preview Deployments: Testing Changes Safely With Stakeholders\n28:27 Ep 08: Feature Flags & Gradual Rollouts Without Breaking Everyone\n32:14 Ep 09: One-Click Rollbacks & Database Compatibility Rules\n36:22 Ep 10: Uptime Monitoring, Health Checks & Alert Fatigue\n40:22 Ep 11: Reading Production Logs & Error Traces Without Panic\n44:35 Ep 12: Backups, Point-in-Time Recovery & Disaster Drills\n48:34 Ep 13: Cloud Billing Anatomy: Compute, Storage, Egress & Database\n52:30 Ep 14: Preventing Surprise $15K Cloud & AI API Bills (Hard Caps & Alerts)\n56:17 Ep 15: Right-Sizing Internal Apps: $20/mo vs. $4,000/mo Stacks\n1:00:18 Ep 16: Vendor Lock-In vs. Speed: Pragmatic Cloud Decisions\n1:04:21 Ep 17: Blameless Incident Postmortems for Internal App Owners\n1:08:09 Ep 18: The Go-Live Runbook Every Non-Technical Owner Needs (S06 Capstone)\n\nPart of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).",
+    "tags": [
+      "inwithyou",
+      "corporate builders",
+      "non technical builders",
+      "system architecture",
+      "AI coding",
+      "enterprise AI",
+      "full course",
+      "s06",
+      "Cloud Ops, Git, CI/CD, Deploym"
+    ],
+    "category_id": "27",
+    "video_path": "build/s06_cloud_ops_finops/video/s06_cloud_ops_finops_full_compilation_1080p.mp4",
+    "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/s06_cloud_ops_finops_full_compilation.png",
+    "duration_sec": 4335.22,
+    "chapter_count": 18,
+    "chapters": [
+      {
+        "timestamp": "0:00",
+        "start_sec": 0,
+        "ep_num": "01",
+        "title": "Git Branches, Commits & Pull Requests in Plain English"
+      },
+      {
+        "timestamp": "3:55",
+        "start_sec": 235.32,
+        "ep_num": "02",
+        "title": "Dev vs. Staging vs. Production Environments"
+      },
+      {
+        "timestamp": "7:55",
+        "start_sec": 475.07,
+        "ep_num": "03",
+        "title": "Environment Variables & Why Config Never Lives in Code"
+      },
+      {
+        "timestamp": "11:58",
+        "start_sec": 718.17,
+        "ep_num": "04",
+        "title": "CI/CD Pipelines: Automated Gatekeepers Before Deploy"
+      },
+      {
+        "timestamp": "16:09",
+        "start_sec": 969.06,
+        "ep_num": "05",
+        "title": "Serverless vs. Containers vs. Managed PaaS Trade-Offs"
+      },
+      {
+        "timestamp": "20:20",
+        "start_sec": 1219.55,
+        "ep_num": "06",
+        "title": "Custom Domains, DNS Propagation & TLS Certificates"
+      },
+      {
+        "timestamp": "24:28",
+        "start_sec": 1468.08,
+        "ep_num": "07",
+        "title": "Preview Deployments: Testing Changes Safely With Stakeholders"
+      },
+      {
+        "timestamp": "28:27",
+        "start_sec": 1706.77,
+        "ep_num": "08",
+        "title": "Feature Flags & Gradual Rollouts Without Breaking Everyone"
+      },
+      {
+        "timestamp": "32:14",
+        "start_sec": 1934.18,
+        "ep_num": "09",
+        "title": "One-Click Rollbacks & Database Compatibility Rules"
+      },
+      {
+        "timestamp": "36:22",
+        "start_sec": 2182.44,
+        "ep_num": "10",
+        "title": "Uptime Monitoring, Health Checks & Alert Fatigue"
+      },
+      {
+        "timestamp": "40:22",
+        "start_sec": 2421.56,
+        "ep_num": "11",
+        "title": "Reading Production Logs & Error Traces Without Panic"
+      },
+      {
+        "timestamp": "44:35",
+        "start_sec": 2675.36,
+        "ep_num": "12",
+        "title": "Backups, Point-in-Time Recovery & Disaster Drills"
+      },
+      {
+        "timestamp": "48:34",
+        "start_sec": 2914.01,
+        "ep_num": "13",
+        "title": "Cloud Billing Anatomy: Compute, Storage, Egress & Database"
+      },
+      {
+        "timestamp": "52:30",
+        "start_sec": 3150.03,
+        "ep_num": "14",
+        "title": "Preventing Surprise $15K Cloud & AI API Bills (Hard Caps & Alerts)"
+      },
+      {
+        "timestamp": "56:17",
+        "start_sec": 3376.76,
+        "ep_num": "15",
+        "title": "Right-Sizing Internal Apps: $20/mo vs. $4,000/mo Stacks"
+      },
+      {
+        "timestamp": "1:00:18",
+        "start_sec": 3618.39,
+        "ep_num": "16",
+        "title": "Vendor Lock-In vs. Speed: Pragmatic Cloud Decisions"
+      },
+      {
+        "timestamp": "1:04:21",
+        "start_sec": 3860.55,
+        "ep_num": "17",
+        "title": "Blameless Incident Postmortems for Internal App Owners"
+      },
+      {
+        "timestamp": "1:08:09",
+        "start_sec": 4089.3,
+        "ep_num": "18",
+        "title": "The Go-Live Runbook Every Non-Technical Owner Needs (S06 Capstone)"
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "ep_num": "01",
+      "slug": "git_branches_commits_and_prs",
+      "title": "S06 Ep 01: Git Branches, Commits & Pull Requests Explained for Non-Technical Builders",
+      "description": "A builder lets an AI coding agent rewrite 18 files straight on the main branch without commits or feature branches; when auth breaks five minutes later, there is no undo button and two days of working code vanish.\n\nIn Episode 01 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Git Branches, Commits & Pull Requests in Plain English using the physical mental model: The Cockpit Flight Recorder & Parallel Test Runways.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Two Days Of Clean Code Erased By One Uncommitted AI Prompt\n1:03 Commits, Branches & Pull Requests In 60 Seconds Flat\n1:46 The Two-Minute AI Checkpoint Habit (Never Lose Work Again)\n2:53 AI Default Trap vs. Protected Branch Workflow\n3:35 Turn On Your Flight Recorder From Commit One\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever push AI-generated code directly to main; protect main in GitHub, work on short-lived feature branches, commit small checkpoints before major prompts, and merge exclusively via reviewed Pull Requests.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "Git explained for non engineers",
+        "Git branches commits pull requests",
+        "AI coding agent Git checkpoints",
+        "branch protection main GitHub",
+        "safe rollback Git revert",
+        "non technical builders Cloud Ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep01_git_branches_commits_and_prs_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep01_git_branches_commits_and_prs.png"
+    },
+    {
+      "ep_num": "02",
+      "slug": "dev_staging_and_production_envs",
+      "title": "S06 Ep 02: Dev vs. Staging vs. Production Environments (Why Shared Databases Destroy Data)",
+      "description": "A team saves $40/month by pointing their Staging preview site at the exact same Production Postgres database; during a Friday demo test, a builder runs a database reset seed script and wipes 14,000 real customer records.\n\nIn Episode 02 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Dev vs. Staging vs. Production Environments using the physical mental model: Flight Simulator, Empty Test Runway & Live Passenger Terminal.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The $40/Month Shortcut That Wiped 14,000 Live Customer Records\n0:45 What Each Runway Owns (And Why Zero Pipes May Cross Walls)\n1:45 Visual Environment Banners & Read-Only Production Discipline\n2:55 AI Default Trap vs. Isolated Runways\n3:35 Never Let A Test Pipe Touch Live Passengers\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever share databases, S3 buckets, or live vendor API keys across Dev, Staging, and Production; keep all three isolated with synthetic-only non-prod data and a visible non-prod UI banner.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "dev staging production explained",
+        "why never share staging prod database",
+        "environment isolation cloud ops",
+        "synthetic data in staging GDPR",
+        "production readiness best practices",
+        "non technical builders Cloud Ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep02_dev_staging_and_production_envs_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep02_dev_staging_and_production_envs.png"
+    },
+    {
+      "ep_num": "03",
+      "slug": "environment_variables_and_config",
+      "title": "S06 Ep 03: Environment Variables Explained (Never Commit .env Files or Hardcode URLs)",
+      "description": "A builder accidentally commits a local .env file containing an OpenAI and Postgres password into a GitHub repository; automated scraper bots harvest the key in 40 seconds and rack up $6,800 in crypto/AI abuse before breakfast.\n\nIn Episode 03 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Environment Variables & Why Config Never Lives in Code using the physical mental model: Cockpit Instrument Dials vs. Welded Airplane Wings.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Forty Seconds From 'git push' To $6,800 In Stolen API Charges\n0:50 Four Rules For Clean Environment Variables (.gitignore, .env.example & Vaults)\n1:39 The Sneakiest Frontend Leak: NEXT_PUBLIC_ And VITE_ Prefixes\n2:52 Config vs. Code: Zero Re-Editing When Moving Staging To Prod\n3:38 Weld The Code, Dial The Config\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nKeep 100% of environment-specific URLs and secrets out of source code and Git; gitignore .env, maintain .env.example, validate required env vars at startup, store Prod secrets in a Secrets Manager, and never use NEXT_PUBLIC_/VITE_ on private keys.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "environment variables explained",
+        "never commit .env file gitignore",
+        "NEXT_PUBLIC secret leak bug",
+        "12 factor app config secrets manager",
+        "fail fast env validation startup",
+        "non technical builders security",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep03_environment_variables_and_config_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep03_environment_variables_and_config.png"
+    },
+    {
+      "ep_num": "04",
+      "slug": "cicd_automated_gatekeepers",
+      "title": "S06 Ep 04: CI/CD Pipelines Explained (Automated Security & Test Gates Before Every Deploy)",
+      "description": "A small Friday afternoon text tweak ships straight to Production by hand without running automated checks, silently introducing a missing parenthesis that breaks login for all 1,200 employees until Monday morning.\n\nIn Episode 04 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through CI/CD Pipelines: Automated Gatekeepers Before Deploy using the physical mental model: The Automated Pre-Flight Safety Inspection Checklist.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Innocent Friday Typo That Locked Out 1,200 Staff All Weekend\n0:42 CI vs. CD In 30 Seconds Flat\n1:27 The Five Automated CI Gates Every Corporate App Needs\n2:41 Keep CI Under Three Minutes (Why Slow Pipelines Get Bypassed)\n3:45 Never Deploy Manually From A Laptop Again\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever deploy manually from a local laptop without automated CI/CD; enforce a < 3-minute GitHub Actions pipeline checking lint/types, secrets/CVEs, authorization tests, migrations, and build before any merge to main.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "CI CD explained plain english",
+        "GitHub Actions pre flight checks",
+        "automated security secret scanning CI",
+        "continuous integration continuous deployment",
+        "blocking broken merges CI",
+        "non technical builders Cloud Ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep04_cicd_automated_gatekeepers_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep04_cicd_automated_gatekeepers.png"
+    },
+    {
+      "ep_num": "05",
+      "slug": "serverless_vs_containers_vs_paas",
+      "title": "S06 Ep 05: Serverless vs. Containers vs. Managed PaaS (Pick The Right Hosting Without Kubernetes)",
+      "description": "A team tries running 45-second AI document parsing inside a serverless function with a 10-second timeout while another team spends two months configuring Kubernetes for a 150-user internal app.\n\nIn Episode 05 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Serverless vs. Containers vs. Managed PaaS Trade-Offs using the physical mental model: Hailing A Taxi vs. Standard Cargo Containers vs. Running An Airport.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Two Classic Hosting Mistakes: 10-Second Timeouts vs. Kubernetes Overkill\n0:44 Serverless Functions (AWS Lambda / Vercel): Great For Short Bursts, Tricky For AI\n1:19 Why Managed Containers (Cloud Run / ECS Fargate) Win 95% Of Corporate Apps\n2:45 When Kubernetes Actually Makes Sense (And When To Say No)\n3:45 Pack One Dockerfile, Ride A Managed Port\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nDefault to Managed Containers or corporate PaaS (Cloud Run, ECS Fargate, App Service) for internal corporate apps; reserve Serverless Functions for short (< 10s) stateless webhooks and avoid self-managed Kubernetes unless platform teams mandate it.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "serverless vs containers vs PaaS",
+        "Cloud Run vs AWS Lambda vs Kubernetes",
+        "serverless timeout AI streaming problem",
+        "managed containers for corporate apps",
+        "avoiding Kubernetes overkill",
+        "non technical builders Cloud Ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep05_serverless_vs_containers_vs_paas_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep05_serverless_vs_containers_vs_paas.png"
+    },
+    {
+      "ep_num": "06",
+      "slug": "custom_domains_dns_and_tls",
+      "title": "S06 Ep 06: Custom Domains, DNS Propagation & Auto-Renewing TLS Certificates Explained",
+      "description": "On launch morning, a team switches DNS for their corporate portal using a 24-hour TTL and forgets auto-renewing TLS certificates; half the company sees 'Your Connection Is Not Private' red warnings for a full day.\n\nIn Episode 06 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Custom Domains, DNS Propagation & TLS Certificates using the physical mental model: Airport Radar Call Signs & Sealed Airspace Badges.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Launch Morning Red Browser Warnings & Sketchy Random Cloud URLs\n0:51 The Only Four DNS Words You Need To Speak With IT\n1:35 The 48-Hour TTL Trick For Zero-Drama DNS Cutovers\n2:50 Auto-Renewing Managed TLS Certificates & Strict HTTPS (Never Expire Yearly)\n3:44 Phase One Cleared For Takeoff\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nHost corporate apps on verified company subdomains with auto-renewing managed TLS certificates, strict HTTPS redirects + HSTS headers, and lower DNS TTL 48 hours prior to any production cutover.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "DNS A record CNAME TXT explained",
+        "DNS TTL propagation cutover guide",
+        "auto renewing TLS SSL certificates",
+        "custom corporate subdomain setup",
+        "HTTPS connection not private fix",
+        "non technical builders Cloud Ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep06_custom_domains_dns_and_tls_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep06_custom_domains_dns_and_tls.png"
+    },
+    {
+      "ep_num": "07",
+      "slug": "preview_deployments_for_stakeholders",
+      "title": "S06 Ep 07: Preview Deployments Explained (Let Stakeholders Click Real PR Links Before Merge)",
+      "description": "A builder describes a new Finance approval flow over Slack screenshots, merges straight to Production, and discovers five minutes later that VPs hate the layout and need two extra fields.\n\nIn Episode 07 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Preview Deployments: Testing Changes Safely With Stakeholders using the physical mental model: The Private Test-Flight Cabin Before Boarding Passengers.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Why Static Screenshots Always Miss Real Workflow Bugs\n0:58 How Ephemeral PR Preview Links Transform Stakeholder UAT\n1:48 Three Non-Negotiable InfoSec Locks On Preview URLs\n2:46 AI Default Trap vs. Protected Preview Sign-Off\n3:31 Let Stakeholders Fly Before Merging\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nEnable ephemeral Preview Deployments on Pull Requests for stakeholder sign-off before merge, strictly behind corporate auth, pointed at synthetic non-prod data, and auto-destroyed on PR close.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "preview deployments explained",
+        "PR preview URLs CI CD",
+        "stakeholder UAT testing before merge",
+        "ephemeral review environments security",
+        "Vercel Cloud Run preview URLs",
+        "non technical builders Cloud Ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep07_preview_deployments_for_stakeholders_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep07_preview_deployments_for_stakeholders.png"
+    },
+    {
+      "ep_num": "08",
+      "slug": "feature_flags_and_gradual_rollouts",
+      "title": "S06 Ep 08: Feature Flags & Canary Rollouts Explained (Kill Switches Without Redeploying)",
+      "description": "A team ships a major new AI invoice extractor to all 2,000 employees simultaneously on Monday morning; a hidden PDF parsing bug hits 30% of claims and forces a frantic 40-minute full code rollback instead of a 2-second switch flip.\n\nIn Episode 08 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Feature Flags & Gradual Rollouts Without Breaking Everyone using the physical mental model: Circuit Breakers Inside The Terminal Electrical Panel.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Big-Bang Monday Launch vs. The Two-Second Circuit Breaker\n0:55 The Four-Stage Gradual Rollout Ladder (Dark -> Pilot -> 25% -> 100%)\n1:45 Keep Feature Flags Simple (Start With A Postgres Table, Not Expensive SaaS)\n2:27 The Hidden Trap: Flag Debt (Always Set A 30-Day Expiry Date)\n3:21 Deploy Boring, Release Boldly\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nPut every risky new workflow, AI model swap, or billing change behind a server-evaluated Feature Flag so deployment is decoupled from rollout (pilot -> 25% -> 100%) with an instant kill switch and scheduled flag cleanup.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "feature flags explained plain english",
+        "decouple deploy from release",
+        "canary rollout 5 percent users",
+        "AI feature kill switch pattern",
+        "cleaning up stale feature flags",
+        "non technical builders Cloud Ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep08_feature_flags_and_gradual_rollouts_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep08_feature_flags_and_gradual_rollouts.png"
+    },
+    {
+      "ep_num": "09",
+      "slug": "one_click_rollbacks_and_db_compatibility",
+      "title": "S06 Ep 09: One-Click Rollbacks & Zero-Downtime Expand-and-Contract Migrations Explained",
+      "description": "A broken deploy crashes checkout, so Ops clicks Rollback to yesterday's container image; the rollback crashes too because the new release already ran DROP COLUMN on a column yesterday's code still reads.\n\nIn Episode 09 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through One-Click Rollbacks & Database Compatibility Rules using the physical mental model: The Pilot's Go-Around Maneuver On Approach.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Rollback That Crashed Too Because Someone Dropped A Column\n0:49 Rule 1: Immutable Build Artifacts (Never Overwrite ':latest')\n1:32 Rule 2: Expand-And-Contract Migrations (Zero-Downtime Schema Changes)\n2:29 AI Default Trap vs. Go-Around Ready Releases\n3:42 Always Keep The Go-Around Runway Open\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nKeep every production release safely rollback-ready in under 60 seconds: deploy immutable image tags and enforce Expand-and-Contract backward-compatible SQL migrations so previous app versions never crash on today's schema.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "one click rollback production",
+        "expand and contract database migration",
+        "zero downtime Postgres migrations",
+        "immutable container image tags",
+        "rollback failed database column drop",
+        "non technical builders Cloud Ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep09_one_click_rollbacks_and_db_compatibility_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep09_one_click_rollbacks_and_db_compatibility.png"
+    },
+    {
+      "ep_num": "10",
+      "slug": "uptime_monitoring_health_and_alert_fatigue",
+      "title": "S06 Ep 10: Uptime Monitoring, Deep /health Checks & Stopping Alert Fatigue (Golden Signals)",
+      "description": "An internal app configures 45 noisy CPU and memory Slack alerts that chime all day until everyone mutes the channel, completely missing the real 5xx outage that leaves 800 employees stuck on a blank screen for two hours.\n\nIn Episode 10 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Uptime Monitoring, Health Checks & Alert Fatigue using the physical mental model: The Cockpit Warning Panel That Only Rings For Real Fire.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Muted #alerts Channels & Learning About Outages From Angry DMs\n0:44 The Four Golden Signals: Measure Real User Pain, Not Random Noise\n1:46 Liveness (/healthz) vs. Readiness (/readyz) & External Synthetic Probes\n2:34 The Golden Anti-Fatigue Law: Every Alert Must Link To A Runbook\n3:33 Build A Quiet Cockpit That Catches Real Fires Fast\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nMonitor production apps on the Four Golden Signals with separate /healthz and /readyz endpoints, 60-second external uptime probes, and strictly actionable alerts (5xx spike, p95 latency, DLQ depth, saturation) linked to a runbook.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "four golden signals monitoring",
+        "deep health check endpoint /health",
+        "stopping alert fatigue ops",
+        "synthetic uptime probes explained",
+        "p95 latency 5xx error rate alerts",
+        "non technical builders Cloud Ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep10_uptime_monitoring_health_and_alert_fatigue_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep10_uptime_monitoring_health_and_alert_fatigue.png"
+    },
+    {
+      "ep_num": "11",
+      "slug": "reading_production_logs_and_traces",
+      "title": "S06 Ep 11: Reading Production Logs & Trace IDs Without Leaking PII (90-Second Debugging)",
+      "description": "A CFO reports a blank error trying to approve a vendor bill; on-call digs through 400,000 unstructured console.log lines for three hours while accidentally discovering customer emails and auth headers dumped into Datadog.\n\nIn Episode 11 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Reading Production Logs & Error Traces Without Panic using the physical mental model: Baggage Claim Barcode Tags Across Connecting Flights.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Four Hundred Thousand Messy Log Lines & Leaked Passwords In Datadog\n1:07 Structured JSON Logs + Propagated Trace IDs (90-Second Debugging)\n2:11 Centralized PII & Secret Scrubbing (Never Rely On Human Memory)\n2:52 How A Non-Engineer Reads A Scary Error Stack Trace In 30 Seconds\n3:48 Tag Every Bag, Scrub Every Secret\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever dump raw request bodies, emails, or auth headers into unstructured console.log calls; emit PII-scrubbed structured JSON logs tagged with a propagated trace_id and display trace_id on user error screens.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "structured JSON logging explained",
+        "correlation trace_id debugging",
+        "PII scrubbing production logs GDPR",
+        "how to read stack traces non engineer",
+        "observability Datadog Sentry plain english",
+        "non technical builders Cloud Ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep11_reading_production_logs_and_traces_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep11_reading_production_logs_and_traces.png"
+    },
+    {
+      "ep_num": "12",
+      "slug": "backups_pitr_and_disaster_drills",
+      "title": "S06 Ep 12: Database Backups, Point-in-Time Recovery (PITR), RPO, RTO & Restore Drills",
+      "description": "After a bad SQL update zeroes out 8,000 customer account balances at 2:14 PM, a team tries restoring their nightly backup for the very first time and discovers the backup cron script has been silently failing for four months.\n\nIn Episode 12 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Backups, Point-in-Time Recovery & Disaster Drills using the physical mental model: The Airport Fire Drill & Time-Machine Rewind Dial.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Backup Script That Had Silently Failed For Four Straight Months\n0:46 RPO & RTO In 30 Seconds (The Only Two Numbers Executives Care About)\n1:25 Point-In-Time Recovery (PITR): Rewinding Postgres To 2:13:55 PM\n2:08 The 15-Minute Quarterly Restore Drill (Plus Separate S3 Versioning)\n3:33 Phase Two Cleared: Fearless Releases & Rewindable Data\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nEnable automated encrypted snapshots plus continuous Point-in-Time Recovery (PITR) on every Production database, document explicit RPO and RTO goals, and verify backup integrity with scheduled quarterly restore drills.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "Postgres PITR point in time recovery",
+        "RPO vs RTO explained plain english",
+        "database backup restore drill SOC2",
+        "untested backup is not a backup",
+        "disaster recovery for internal apps",
+        "non technical builders Cloud Ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep12_backups_pitr_and_disaster_drills_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep12_backups_pitr_and_disaster_drills.png"
+    },
+    {
+      "ep_num": "13",
+      "slug": "cloud_billing_anatomy",
+      "title": "S06 Ep 13: Cloud Billing Anatomy Explained (Compute, Database, Storage & Hidden Egress Fees)",
+      "description": "A builder expects a $120/month cloud bill for a small internal document app, then gets hit with a $1,950 invoice driven almost entirely by cross-region S3 data egress and an oversized idle NAT Gateway.\n\nIn Episode 13 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Cloud Billing Anatomy: Compute, Storage, Egress & Database using the physical mental model: Reading An Airline Fuel, Gate, Cargo & Landing Fee Invoice.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The $1,950 Cloud Bill On A Tiny $120 Internal Document App\n0:45 Buckets 1, 2 & 3: Predictable Compute, Managed DB & Log Creep\n1:29 Three Simple Architectural Rules That Slash Hidden Cloud Taxes\n2:44 AI Default Trap vs. FinOps-Clean Cloud Blueprint\n3:32 Master All Four Buckets Before You Scale\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nCo-locate app compute, Postgres, and Object Storage in the same cloud region with free storage VPC endpoints, estimate all four cloud billing buckets (Compute, DB, Storage/Logs, Egress), and tag every resource with app, env, and owner.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "cloud billing explained AWS GCP",
+        "data egress fees NAT gateway trap",
+        "FinOps for non technical builders",
+        "reading AWS GCP cloud invoice",
+        "cloud cost tagging owner department",
+        "non technical builders Cloud Ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep13_cloud_billing_anatomy_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep13_cloud_billing_anatomy.png"
+    },
+    {
+      "ep_num": "14",
+      "slug": "preventing_15k_cloud_and_ai_bills",
+      "title": "S06 Ep 14: Preventing Surprise $15K Cloud & AI API Bills (Hard Caps, Alerts & Kill Switches)",
+      "description": "A recursive webhook loop fires an AI summarization worker 140,000 times over a holiday weekend, running up a $15,200 cloud and LLM bill before anyone checks Slack on Tuesday morning.\n\nIn Episode 14 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Preventing Surprise $15K Cloud & AI API Bills (Hard Caps & Alerts) using the physical mental model: The Prepaid Fuel Card With An Automatic Shutoff Valve.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Holiday Weekend Loop That Burned $15,200 While Everyone Slept\n0:48 Lock 1 & Lock 2: Max-Instances Ceilings & Hard AI Gateway Caps\n1:34 Lock 3: In-App Redis Velocity Breakers & 50/80/100% Budget Alerts\n2:33 AI Default Trap vs. Bounded Blast-Radius Billing\n3:18 Never Ship An Uncapped Credit Card\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever launch cloud compute or AI APIs without hard upper bounds: configure autoscaling max_instances ceilings, per-user daily Redis quotas, hard monthly AI gateway caps, and automated 50/80/100% budget anomaly alerts.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "prevent surprise AWS GCP bill",
+        "LLM API spend cap circuit breaker",
+        "AWS Budgets Slack alerts 50 80 100",
+        "stop infinite cloud loop billing",
+        "FinOps hard budget cap",
+        "non technical builders Cloud Ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep14_preventing_15k_cloud_and_ai_bills_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep14_preventing_15k_cloud_and_ai_bills.png"
+    },
+    {
+      "ep_num": "15",
+      "slug": "right_sizing_internal_apps",
+      "title": "S06 Ep 15: Right-Sizing Internal Corporate Apps ($80/mo Monolith vs. $4,000/mo Overkill)",
+      "description": "A team copies a Big-Tech microservices reference diagram for a 180-user internal intake portal, spending $4,100 a month on Kubernetes, Kafka, Elasticsearch, and multi-AZ clusters when an $85/month Cloud Run plus Postgres stack runs faster.\n\nIn Episode 15 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Right-Sizing Internal Apps: $20/mo vs. $4,000/mo Stacks using the physical mental model: Renting A Sprinter Van Instead Of Buying A 747 For Local Deliveries.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The $4,100/Month Cloud Bill For A 180-Employee Intake Form\n0:45 Three Honest Size Tiers (With Real Monthly Cloud Math)\n1:36 Four Services You Can Almost Always Cut Before Launch\n2:36 Sleep Non-Prod Overnight & Climb Only When Gauges Demand It\n3:39 Drive The Sprinter Van Until You Outgrow It\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nSize every cloud stack strictly to measured user count and risk tier: default internal apps (< 5,000 users) to Managed Containers + single Managed Postgres + Object Storage (~$50-$150/mo) and skip Kafka, Kubernetes, and dedicated search clusters until metrics prove a bottleneck.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "right sizing cloud infrastructure",
+        "monolith vs microservices cost",
+        "internal corporate app cloud budget",
+        "avoiding over engineering cloud",
+        "scale to zero staging FinOps",
+        "non technical builders Cloud Ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep15_right_sizing_internal_apps_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep15_right_sizing_internal_apps.png"
+    },
+    {
+      "ep_num": "16",
+      "slug": "vendor_lock_in_vs_speed",
+      "title": "S06 Ep 16: Cloud Vendor Lock-In vs. Speed (Where Portability Matters & Where It Doesn't)",
+      "description": "A team delays launch by four months building a 'cloud-agnostic' abstraction layer over AWS, GCP, and Azure that nobody ever uses, while another team builds core financial state inside a proprietary no-code database they can never export cleanly.\n\nIn Episode 16 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Vendor Lock-In vs. Speed: Pragmatic Cloud Decisions using the physical mental model: Standard Shipping Containers vs. Custom Plug-In Sockets.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Two Opposite Traps: Four-Month Multi-Cloud Overkill vs. Hotel California Data\n0:43 The Three Universal Portability Anchors (Docker, Postgres & S3)\n1:35 Where Managed Cloud 'Lock-In' Is Actually A Smart Speed Trade\n2:36 The Data Exit Test Every Procurement Review Should Demand\n3:34 Anchor On Standards, Fly Fast On Managed Rails\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nAchieve pragmatic portability without multi-cloud over-engineering: anchor core state on standard PostgreSQL, standard Dockerfiles, and S3-compatible storage, keep LLM and SaaS calls behind thin adapter files, and use your primary cloud's managed ops tools freely.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "cloud vendor lock in explained",
+        "pragmatic portability Docker Postgres",
+        "multi cloud myth enterprise",
+        "exit strategy data portability",
+        "LLM model lock in abstraction",
+        "non technical builders Cloud Ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep16_vendor_lock_in_vs_speed_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep16_vendor_lock_in_vs_speed.png"
+    },
+    {
+      "ep_num": "17",
+      "slug": "blameless_incident_postmortems",
+      "title": "S06 Ep 17: Blameless Incident Postmortems Explained (Turn Outages Into Executive Trust)",
+      "description": "After a 45-minute payroll portal outage, leadership publicly blames the junior ops builder who clicked Deploy; people start hiding bugs instead of fixing them, and the exact same missing migration check causes a second outage six weeks later.\n\nIn Episode 17 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blameless Incident Postmortems for Internal App Owners using the physical mental model: The NTSB Aviation Safety Investigation (Fix Systems, Not Pilots).\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Why 'Be More Careful Next Time' Guarantees The Exact Same Outage Twice\n0:44 During The Fire: Calm 30-Minute Updates Beat Silent Panic\n1:34 The 1-Page Blameless Postmortem Within 48 Hours\n2:28 How Sharing Postmortems Openly Multiplies Executive Credibility\n3:15 Fix The Guardrail, Never Scapegoat The Human\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nRespond to production outages with transparent 30-minute stakeholder updates and publish a 1-page Blameless Postmortem within 48 hours converting human errors into permanent automated guardrails (CI tests, constraints, or alerts).\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "blameless postmortem explained",
+        "incident response communication Slack",
+        "five whys root cause systems",
+        "turning outages into trust",
+        "postmortem template for app owners",
+        "non technical builders Cloud Ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep17_blameless_incident_postmortems_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep17_blameless_incident_postmortems.png"
+    },
+    {
+      "ep_num": "18",
+      "slug": "go_live_runbook_capstone",
+      "title": "S06 Ep 18: The 1-Page Production Go-Live Runbook Checklist (Series 06 Cloud Ops Capstone)",
+      "description": "An app launches smoothly, then suffers its first glitch three months later while the original builder is on vacation in Italy, and nobody on the team knows where logs live, how to roll back, or who owns the cloud budget.\n\nIn Episode 18 of Cloud Ops, Git, CI/CD, Deployments & FinOps, Clara (Principal Architect) and Sam (Corporate Builder) walk through The Go-Live Runbook Every Non-Technical Owner Needs (S06 Capstone) using the physical mental model: The Captain's Pre-Flight Go/No-Go Binder.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Vacation Test: Can Your Teammate Land The Plane Without You?\n0:46 Quadrants 1 & 2: Runways, CI/CD & Fearless Rollbacks Locked\n1:28 Quadrants 3 & 4: Observability, Backups, FinOps Caps & Shared Ownership\n2:28 Walk Into Go-Live Review With Your Captain's Binder Ready\n3:29 Series 06 Complete: Next Stop: Production AI & Agentic Systems Deep Dive\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever launch a corporate app without committing a 1-page RUNBOOK.md in the repo root covering CI/CD gates, isolated environments, 60-second rollback commands, Golden Signal dashboards, PII-safe trace logs, PITR restore steps, hard FinOps caps, and a backup owner.\n\nPart of the free InWithYou Corporate Builder Channel (Cloud Ops, Git, CI/CD, Deployments & FinOps).",
+      "tags": [
+        "production go live runbook template",
+        "Cloud Ops FinOps checklist",
+        "non technical app owner runbook",
+        "pre launch readiness review PRR",
+        "Git CI CD FinOps AGENTS.md",
+        "non technical builders capstone",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s06_cloud_ops_finops/video/ep18_go_live_runbook_capstone_v3_1080p.mp4",
+      "thumbnail_path": "build/s06_cloud_ops_finops/thumbnails/ep18_go_live_runbook_capstone.png"
+    }
+  ]
+}

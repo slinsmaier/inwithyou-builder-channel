@@ -1,0 +1,373 @@
+{
+  "series_id": "s09",
+  "dir_name": "s09_the_arb_room",
+  "series_title": "The ARB Room: Mock InfoSec & Architecture Reviews",
+  "playlist_title": "The ARB Room: Mock InfoSec & Architecture Reviews (Free Corporate Builder Course)",
+  "playlist_description": "14 realistic Architecture Review Board and InfoSec stress-test roleplays showing exact boardroom questions and winning fixes. Free guides & drop-in AGENTS.md rules at https://github.com/slinsmaier/inwithyou-builder-channel",
+  "compilation": {
+    "title": "S09 FULL COURSE: The ARB Room: Mock InfoSec & Architecture Reviews (127 Min · 14 Eps)",
+    "description": "14 realistic Architecture Review Board and InfoSec stress-test roleplays showing exact boardroom questions and winning fixes.\n\nWatch all 14 episodes of The ARB Room: Mock InfoSec & Architecture Reviews back-to-back in one zero-fluff 127-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).\n\nFREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s09_the_arb_room\n- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & ATTRIBUTION\nAgentic architectures and production invariants in this series draw from Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Primary Repo: https://github.com/Shubhamsaboo/awesome-llm-apps\n- excaliflow_live: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/excaliflow_live\n- multi_mcp_agent_router: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/multi_mcp_agent_router\n- openai_remote_mcp_bridge: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/openai_remote_mcp_bridge\n- ai_agent_governance: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance\n- financial_claim_verifier: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier\n- ai-dashboard-canvas-agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-dashboard-canvas-agent\n- mcp-apps-generative-ui-showcase: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/mcp-apps-generative-ui-showcase\n- ai-mcp-app-builder: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-mcp-app-builder\n- Full 59-Episode Credit Index: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/series/s07_production_ai_agents/AWESOME_LLM_APPS_ATTRIBUTION.md\n\nFULL COURSE CHAPTERS\n0:00 Ep 01: Pitching an AI-Built Expense Portal to InfoSec\n8:42 Ep 02: Defending an HR Policy RAG Bot at Privacy Review\n23:38 Ep 03: When Two Suppliers Almost Saw Each Other's Bids\n37:50 Ep 04: Surviving Quarter-End Traffic & Cache Staleness at ARB\n49:52 Ep 05: Asking Legal & Finance to Approve Autonomous AI Refunds\n1:00:49 Ep 06: Surviving a FinOps Audit Before Launching an AI App\n1:10:29 Ep 07: Defending a Live Voice + Multi-MCP Agent at Architecture Review\n1:19:04 Ep 08: Surviving an Enterprise Integration Review: NetSuite ERP & Salesforce Sync\n1:26:27 Ep 09: Defending a Global Headcount & Comp App at HR Privacy & RLS Review\n1:33:50 Ep 10: The VP of Engineering Production Readiness & Handoff Review\n1:40:56 Ep 11: The Shadow IT Intervention: Rescuing an Unapproved Team AI App\n1:47:30 Ep 12: Defending a Generative UI & Code-Running App Builder at AppSec Review\n1:54:22 Ep 13: Defending a Multi-Agent M&A Due Diligence Team at Legal & Investment Review\n2:01:03 Ep 14: The Final ARB Gauntlet: Surviving All 6 Reviewers In One Room (Capstone)\n\nPart of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).",
+    "tags": [
+      "inwithyou",
+      "corporate builders",
+      "non technical builders",
+      "system architecture",
+      "AI coding",
+      "enterprise AI",
+      "full course",
+      "s09",
+      "The ARB Room"
+    ],
+    "category_id": "27",
+    "video_path": "build/s09_the_arb_room/video/s09_the_arb_room_full_compilation_1080p.mp4",
+    "thumbnail_path": "build/s09_the_arb_room/thumbnails/s09_the_arb_room_full_compilation.png",
+    "duration_sec": 7633.74,
+    "chapter_count": 14,
+    "chapters": [
+      {
+        "timestamp": "0:00",
+        "start_sec": 0,
+        "ep_num": "01",
+        "title": "Pitching an AI-Built Expense Portal to InfoSec"
+      },
+      {
+        "timestamp": "8:42",
+        "start_sec": 521.79,
+        "ep_num": "02",
+        "title": "Defending an HR Policy RAG Bot at Privacy Review"
+      },
+      {
+        "timestamp": "23:38",
+        "start_sec": 1418.34,
+        "ep_num": "03",
+        "title": "When Two Suppliers Almost Saw Each Other's Bids"
+      },
+      {
+        "timestamp": "37:50",
+        "start_sec": 2269.63,
+        "ep_num": "04",
+        "title": "Surviving Quarter-End Traffic & Cache Staleness at ARB"
+      },
+      {
+        "timestamp": "49:52",
+        "start_sec": 2992.09,
+        "ep_num": "05",
+        "title": "Asking Legal & Finance to Approve Autonomous AI Refunds"
+      },
+      {
+        "timestamp": "1:00:49",
+        "start_sec": 3649.39,
+        "ep_num": "06",
+        "title": "Surviving a FinOps Audit Before Launching an AI App"
+      },
+      {
+        "timestamp": "1:10:29",
+        "start_sec": 4229.0,
+        "ep_num": "07",
+        "title": "Defending a Live Voice + Multi-MCP Agent at Architecture Review"
+      },
+      {
+        "timestamp": "1:19:04",
+        "start_sec": 4743.92,
+        "ep_num": "08",
+        "title": "Surviving an Enterprise Integration Review: NetSuite ERP & Salesforce Sync"
+      },
+      {
+        "timestamp": "1:26:27",
+        "start_sec": 5186.65,
+        "ep_num": "09",
+        "title": "Defending a Global Headcount & Comp App at HR Privacy & RLS Review"
+      },
+      {
+        "timestamp": "1:33:50",
+        "start_sec": 5629.51,
+        "ep_num": "10",
+        "title": "The VP of Engineering Production Readiness & Handoff Review"
+      },
+      {
+        "timestamp": "1:40:56",
+        "start_sec": 6056.14,
+        "ep_num": "11",
+        "title": "The Shadow IT Intervention: Rescuing an Unapproved Team AI App"
+      },
+      {
+        "timestamp": "1:47:30",
+        "start_sec": 6450.24,
+        "ep_num": "12",
+        "title": "Defending a Generative UI & Code-Running App Builder at AppSec Review"
+      },
+      {
+        "timestamp": "1:54:22",
+        "start_sec": 6862.3,
+        "ep_num": "13",
+        "title": "Defending a Multi-Agent M&A Due Diligence Team at Legal & Investment Review"
+      },
+      {
+        "timestamp": "2:01:03",
+        "start_sec": 7262.69,
+        "ep_num": "14",
+        "title": "The Final ARB Gauntlet: Surviving All 6 Reviewers In One Room (Capstone)"
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "ep_num": "01",
+      "slug": "expense_app_infosec_grilling",
+      "title": "The ARB Room Ep 01: Pitching an AI-Built Expense App to InfoSec (Mock Review)",
+      "description": "Sam walks into the Architecture Review Board confident that his AI-built corporate expense portal is ready for 1,200 employees. In twelve minutes of live questioning, Clara plays the Principal Security Architect who exposes six silent risks across auth, IDOR, race conditions, receipt storage, and audit trails, then coaches Sam through the exact calm answers that clear the gate on Pass Two.\n\nIn Episode 01 of The ARB Room: Mock InfoSec & Architecture Reviews, Clara (Principal Architect) and Sam (Corporate Builder) walk through Pitching an AI-Built Expense Portal to InfoSec using the physical mental model: The Boardroom Stress-Test.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Pass One Begins: The Confident Five-Minute Demo\n1:05 Question 1: Offboarding & Token Storage\n2:12 Question 2 & 3: URL Tampering (IDOR) & Spending Caps\n3:20 Question 4: Double-Click Payouts & Race Conditions\n4:03 Question 5 & 6: Receipt Files & Audit Deletion\n4:47 Coaching Debrief: Fixing All Six in One Afternoon\n6:06 Pass Two: The Calm, Evidence-Backed Defense\n7:41 The Verdict & Your Pre-ARB Rehearsal Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nBefore scheduling any corporate ARB or InfoSec review, verify and document evidence for all six review pillars: SSO revocation, server-side RBAC + IDOR 403 tests, atomic idempotent writes, encrypted object storage, and immutable audit logs.\n\nPart of the free InWithYou Corporate Builder Channel (The ARB Room: Mock InfoSec & Architecture Reviews).",
+      "tags": [
+        "architecture review board mock",
+        "InfoSec review preparation",
+        "AI built internal app security",
+        "non technical builders InfoSec",
+        "IDOR race condition audit",
+        "corporate software review",
+        "enterprise AI governance",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s09_the_arb_room/video/ep01_expense_app_infosec_grilling_v3_1080p.mp4",
+      "thumbnail_path": "build/s09_the_arb_room/thumbnails/ep01_expense_app_infosec_grilling.png"
+    },
+    {
+      "ep_num": "02",
+      "slug": "internal_rag_bot_privacy_review",
+      "title": "The ARB Room Ep 02: Defending an HR Policy RAG Bot to Privacy (Mock DPO Review)",
+      "description": "Sam walks into Privacy Review thrilled with AskHR, an AI-built RAG bot answering employee handbook questions across 3,000 staff in the US and Germany. Over fifteen minutes of calm grilling, Clara plays the Data Privacy Officer who uncovers six silent privacy traps across vector permissions, stray offer letters, EU data residency, hidden health disclosures in chat logs, prompt injection, and hallucinated leave promises, then guides Sam to a clean Pass Two approval.\n\nIn Episode 02 of The ARB Room: Mock InfoSec & Architecture Reviews, Clara (Principal Architect) and Sam (Corporate Builder) walk through Defending an HR Policy RAG Bot at Privacy Review using the physical mental model: The Boardroom Stress-Test.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Pass One Begins: The AskHR Demo Pitch\n1:28 Trap 1: The Shared Vector Table That Leaks Exec Docs\n3:25 Trap 2: Stray PII Hidden Inside 'Policy' Folders\n5:08 Trap 3: Consumer AI Keys & Berlin GDPR Transfers\n6:40 Trap 4: Hidden Health Data Inside Employee Chat Logs\n8:28 Trap 5: Prompt Injection & Unbounded Tool Actions\n9:58 Trap 6: Hallucinated Leave Policy & Legal Liability\n11:28 Pass One Verdict: Conditional Hold With a 48-Hour Fix Plan\n12:15 Pass Two: The Calm Six-Point Defense That Clears Privacy\n14:05 Your DPO Pre-Flight Prompt Before Any Internal RAG Bot\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever index wildcard corporate folders into flat vector tables; enforce pre-search document ACL filters, ingestion PII scanning, Enterprise ZDR with regional pinning, zero raw PII/health prompt logging, and mandatory citations with abstention.\n\nPart of the free InWithYou Corporate Builder Channel (The ARB Room: Mock InfoSec & Architecture Reviews).",
+      "tags": [
+        "RAG privacy review mock",
+        "HR AI chatbot GDPR compliance",
+        "permission aware RAG ACL",
+        "Data Privacy Officer review",
+        "enterprise AI zero data retention",
+        "AI prompt log PHI PII",
+        "non technical builders AI governance",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s09_the_arb_room/video/ep02_internal_rag_bot_privacy_review_v3_1080p.mp4",
+      "thumbnail_path": "build/s09_the_arb_room/thumbnails/ep02_internal_rag_bot_privacy_review.png"
+    },
+    {
+      "ep_num": "03",
+      "slug": "vendor_portal_multitenant_audit",
+      "title": "The ARB Room Ep 03: Multi-Tenant Vendor Portal Isolation Audit (Mock ARB Review)",
+      "description": "During a dry run of BidRoom, an AI-built supplier bidding portal for sixty external contractors, Supplier B refreshes their dashboard and briefly sees Supplier A's confidential pricing bid. Sam walks into The ARB Room thinking he missed one WHERE clause; Clara plays the Staff Database Architect who exposes six hidden multi-tenant leaks across client IDs, missing Postgres RLS, PgBouncer session bleed, Redis cache collisions, S3 paths, and cross-tenant foreign keys.\n\nIn Episode 03 of The ARB Room: Mock InfoSec & Architecture Reviews, Clara (Principal Architect) and Sam (Corporate Builder) walk through When Two Suppliers Almost Saw Each Other's Bids using the physical mental model: The Boardroom Stress-Test.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Pass One Begins: The UAT Refresh That Froze Procurement\n1:26 Wall 1: Never Trust Tenant IDs Sent From the Browser\n2:54 Wall 2: Postgres Row-Level Security & The Superuser Trap\n4:28 Wall 3: PgBouncer Pooling & The Session-Bleed Bug\n5:56 Wall 4: Shared Redis Keys & Edge Caching Collisions\n7:40 Wall 5: Supplier PDF Buckets & Presigned URL Locks\n9:12 Wall 6: Composite Foreign Keys & Automated Red-Team CI Tests\n10:45 Pass One Verdict: Stop-Ship Until All Six Walls Stand\n11:31 Pass Two: Six Steel Walls & Zero-Leak CI Proof\n13:19 Your Multi-Tenant Isolation Pre-Flight Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever rely on manual route-level WHERE filters for multi-tenant isolation; enforce Postgres ENABLE + FORCE ROW LEVEL SECURITY via a NOBYPASSRLS role with transaction-scoped SET LOCAL, tenant-prefixed Redis/S3 keys, and automated cross-tenant zero-leak CI tests.\n\nPart of the free InWithYou Corporate Builder Channel (The ARB Room: Mock InfoSec & Architecture Reviews).",
+      "tags": [
+        "multi tenant isolation audit",
+        "Postgres Row Level Security RLS",
+        "PgBouncer SET LOCAL tenant",
+        "Redis cache tenant prefix",
+        "S3 presigned URL security",
+        "external vendor portal InfoSec",
+        "architecture review board mock",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s09_the_arb_room/video/ep03_vendor_portal_multitenant_audit_v3_1080p.mp4",
+      "thumbnail_path": "build/s09_the_arb_room/thumbnails/ep03_vendor_portal_multitenant_audit.png"
+    },
+    {
+      "ep_num": "04",
+      "slug": "sales_pricing_app_scale_review",
+      "title": "The ARB Room Ep 04: Defending a Sales Pricing App at Scale Review (Cache, N+1 & Pooling)",
+      "description": "Sam walks into the Architecture Review Board pitching an AI-built Deal-Desk Quote & Discount Calculator for 250 sales reps right before Q4 close. Playing Site Reliability Architect, Clara calmly exposes six hidden scale and data-freshness traps that pass on localhost and crash at 4 PM on the last day of the quarter: stale Redis discount caches, N+1 ORM loops, Postgres connection exhaustion, missing composite indexes, synchronous 18-second PDF exports, and stateful in-memory quote drafts.\n\nIn Episode 04 of The ARB Room: Mock InfoSec & Architecture Reviews, Clara (Principal Architect) and Sam (Corporate Builder) walk through Surviving Quarter-End Traffic & Cache Staleness at ARB using the physical mental model: The Quarter-End Rush Hour Stress-Test.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Pass One Begins: The Deal-Desk Quote App Pitch Before Q4 Close\n1:41 Trap 1: Stale 24-Hour Redis Discount Cache Giving Away Expired Promos\n3:12 Trap 2: The Hidden N+1 ORM Query Storm Inside Quote History\n4:25 Trap 3: Missing PgBouncer Pooling Hitting Postgres Connection Limits\n5:25 Trap 4: Unindexed Filter & Sort Columns Failing At 100x Scale\n6:34 Trap 5: Synchronous 18-Second PDF Exports Freezing Web Workers\n7:56 Trap 6: In-Memory Quote Drafts & Missing Load-Balancer Health Checks\n8:53 Pass One Verdict: Conditional Hold: Six Reliability Fixes Required\n9:40 Pass Two Return: Verified Under 250-Rep Synthetic Quarter-End Load\n11:03 Final Verdict: Approved For Q4 Launch & The Reliability Playbook\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nBefore launching high-burst corporate tools, verify write-path Redis invalidation plus live DB price locks, zero N+1 query loops, composite indexes tested via EXPLAIN ANALYZE at 100x scale, PgBouncer pooling, async 202 Accepted queues for >500ms exports, and 100% stateless servers with /health.\n\nPart of the free InWithYou Corporate Builder Channel (The ARB Room: Mock InfoSec & Architecture Reviews).",
+      "tags": [
+        "architecture review board scale",
+        "redis cache staleness pricing bug",
+        "N+1 query storm postgres",
+        "PgBouncer connection pooling explained",
+        "async PDF queue 202 accepted",
+        "stateless app servers health check",
+        "non technical builders reliability",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s09_the_arb_room/video/ep04_sales_pricing_app_scale_review_v3_1080p.mp4",
+      "thumbnail_path": "build/s09_the_arb_room/thumbnails/ep04_sales_pricing_app_scale_review.png"
+    },
+    {
+      "ep_num": "05",
+      "slug": "ai_agent_refund_cap_committee",
+      "title": "The ARB Room Ep 05: Pitching an Autonomous AI Refund Agent to Legal & CISO (Policy Gates)",
+      "description": "Sam walks into an AI Risk Committee pitching an autonomous customer refund agent connected straight to Zendesk emails and Stripe to clear 1,800 monthly billing tickets. Playing CISO and General Counsel, Clara exposes six dangerous agentic shortcuts: un-capped direct Stripe write tools, email prompt injection, eligibility rules written only in English prompts, missing refund idempotency keys, no hourly aggregate spend circuit breaker, and zero adversarial evals or kill switches.\n\nIn Episode 05 of The ARB Room: Mock InfoSec & Architecture Reviews, Clara (Principal Architect) and Sam (Corporate Builder) walk through Asking Legal & Finance to Approve Autonomous AI Refunds using the physical mental model: The Supervised Junior Teller Behind A Glass Cap.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Pass One Begins: Pitching An Autonomous Refund Agent To Legal & CISO\n1:33 Trap 1: Direct Stripe Write Tool With Zero Hard Dollar Cap In Code\n2:39 Trap 2: Indirect Prompt Injection Hidden Inside Customer Support Emails\n3:41 Trap 3: Putting Refund Eligibility Policy In English Instead Of SQL\n4:53 Trap 4: Missing Stripe Idempotency Keys Causing Double Refunds\n5:54 Trap 5: Zero Hourly Circuit Breaker Letting $49 Loops Drain $19,600\n6:55 Trap 6: Zero Adversarial Injection Evals Or Audit Evidence\n7:56 Pass One Verdict: Blocked: High Financial & Legal Risk\n8:45 Pass Two Return: Deterministic Gate + 7-Day Shadow Mode Proof\n10:01 Final Verdict: Approved With $50 Auto-Cap & Rollout Ladder\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever hand an LLM direct unrestricted money-moving write tools; isolate untrusted text, enforce eligibility rules, per-transaction caps, idempotency keys, aggregate spend circuit breakers, and an instant kill switch strictly in deterministic backend code backed by adversarial CI evals.\n\nPart of the free InWithYou Corporate Builder Channel (The ARB Room: Mock InfoSec & Architecture Reviews).",
+      "tags": [
+        "AI agent security review",
+        "autonomous AI refund policy gate",
+        "prompt injection defense enterprise",
+        "deterministic code gate LLM",
+        "AI agent circuit breaker cap",
+        "stripe refund idempotency key",
+        "non technical builders AI governance",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s09_the_arb_room/video/ep05_ai_agent_refund_cap_committee_v3_1080p.mp4",
+      "thumbnail_path": "build/s09_the_arb_room/thumbnails/ep05_ai_agent_refund_cap_committee.png"
+    },
+    {
+      "ep_num": "06",
+      "slug": "finops_cloud_and_llm_bill_shock_review",
+      "title": "The ARB Room Ep 06: Surviving a FinOps Cloud & LLM Bill Shock Audit ($18,400/mo -> $640/mo)",
+      "description": "Sam walks into FinOps Review expecting a rubber-stamp $200/month cloud estimate for an internal AI Document Intelligence Analyzer. Playing VP of FinOps and Cloud Architecture, Clara calmly runs the live token and infrastructure math and reveals six hidden cost bombs projecting an $18,400 monthly bill, then guides Sam to a clean Pass Two architecture cutting spend by 96% to $640/month.\n\nIn Episode 06 of The ARB Room: Mock InfoSec & Architecture Reviews, Clara (Principal Architect) and Sam (Corporate Builder) walk through Surviving a FinOps Audit Before Launching an AI App using the physical mental model: The Fuel Burn Inspection Before Takeoff.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Pass One Begins: The '$200 A Month' AI Document Analyzer Pitch\n1:34 Cost Bomb 1: Using A Frontier Reasoning Model For Simple Classification\n2:32 Cost Bomb 2: Re-Sending A 30,000-Token Policy Prefix Without Caching\n3:37 Cost Bomb 3: Zero Hard Token Budgets Or Per-User Rate Caps\n4:28 Cost Bomb 4: Unbounded Timeout Retries Re-Sending Massive PDFs\n5:16 Cost Bomb 5: Cloud Infrastructure Waste (Oversized Staging & NAT Egress)\n6:18 Cost Bomb 6: Zero Unit-Economics Telemetry (Cost Per Document)\n6:56 Pass One Verdict: Conditional Hold: Fix Six Fuel Leaks First\n7:30 Pass Two Return: From $18,400/Month Down To $640/Month (-96%)\n8:52 Final Verdict: Budget Approved & The Six-Point FinOps Playbook\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever launch an AI or cloud app without explicit model-tier routing, prompt caching on repeated prefixes, hard per-user and monthly spend circuit breakers with 50/80/100% alerts, bounded input/retry limits, and right-sized non-prod auto-sleep.\n\nPart of the free InWithYou Corporate Builder Channel (The ARB Room: Mock InfoSec & Architecture Reviews).",
+      "tags": [
+        "FinOps AI cost optimization",
+        "prevent surprise LLM API bill",
+        "model routing flash vs frontier",
+        "prompt caching token cost savings",
+        "cloud bill shock NAT gateway RDS",
+        "AI token budget circuit breaker",
+        "non technical builders FinOps",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s09_the_arb_room/video/ep06_finops_cloud_and_llm_bill_shock_review_v3_1080p.mp4",
+      "thumbnail_path": "build/s09_the_arb_room/thumbnails/ep06_finops_cloud_and_llm_bill_shock_review.png"
+    },
+    {
+      "ep_num": "07",
+      "slug": "voice_and_mcp_agent_security_review",
+      "title": "The ARB Room Ep 07: Defending a Live Voice + Multi-MCP AI Agent at Security Review",
+      "description": "Sam walks into Architecture Review pitching FieldVoice, a real-time WebRTC voice copilot connected to six corporate MCP servers for field technicians. Playing Principal AI Security Architect, Clara stress-tests the pitch against six production invariants from Shubham Saboo's awesome-llm-apps (browser API key leaks, 120-tool mega-agent blast radius, duplicate live voice mutations, prompt-only security, unverified invoice numbers, and zero offline tests), issues a Conditional Hold, and approves a hardened Pass Two.\n\nIn Episode 07 of The ARB Room: Mock InfoSec & Architecture Reviews, Clara (Principal Architect) and Sam (Corporate Builder) walk through Defending a Live Voice + Multi-MCP Agent at Architecture Review using the physical mental model: The Live Air-Traffic Radio Inside A Locked Vault.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- excaliflow_live: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/excaliflow_live\n- multi_mcp_agent_router: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/multi_mcp_agent_router\n- openai_remote_mcp_bridge: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/openai_remote_mcp_bridge\n- ai_agent_governance: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance\n- financial_claim_verifier: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier\n\nCHAPTERS\n0:00 Pass One Opens: The Flashy FieldVoice Live Copilot Pitch\n1:19 Trap 1: Raw Model API Key Shipped Inside Browser JavaScript\n2:19 Trap 2: The 120-Tool Mega-Agent With All Six MCP Servers\n3:25 Trap 3: Duplicate Live Voice Tool Calls & 40 Micro-Tools\n4:32 Trap 4: Prompt-Only Security Rules Instead Of YAML Policy Governance\n5:27 Trap 5 & 6: Unverified Part Pricing Math & Zero Offline Tests\n6:16 Pass One Verdict: Conditional Hold With Six Crisp Remediations\n6:51 Pass Two Return: Six Invariants Verified & Offline Suite Green\n8:03 Pass Two Approved: Live Voice + MCP Done Right\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever take a live Voice + MCP agent to ARB with browser API keys, an all-MCP mega-agent, un-deduped voice mutations, or prompt-only safety: require server-minted ephemeral tokens, least-privilege MCP routing, 6s tool dedup, YAML policy wrappers, deterministic claim verification, and offline refusal tests.\n\nPart of the free InWithYou Corporate Builder Channel (The ARB Room: Mock InfoSec & Architecture Reviews).",
+      "tags": [
+        "voice AI security architecture review",
+        "MCP agent security audit ARB",
+        "ephemeral tokens WebRTC Gemini Live",
+        "declarative YAML agent governance",
+        "awesome llm apps Shubham Saboo",
+        "multi MCP least privilege router",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s09_the_arb_room/video/ep07_voice_and_mcp_agent_security_review_v3_1080p.mp4",
+      "thumbnail_path": "build/s09_the_arb_room/thumbnails/ep07_voice_and_mcp_agent_security_review.png"
+    },
+    {
+      "ep_num": "08",
+      "slug": "legacy_erp_and_salesforce_sync_review",
+      "title": "The ARB Room Ep 08: Surviving a NetSuite ERP & Salesforce Integration Audit (Outbox + DLQ)",
+      "description": "Sam walks into Enterprise Integration Review pitching OrderBridge, an AI-built portal syncing signed customer orders straight into Salesforce and NetSuite ERP. Playing Principal Integration Architect, Clara uncovers six Pass-1 traps (synchronous ERP calls inside checkout HTTP requests, dual-write drift with no Outbox table, unsigned webhooks, missing cross-system Idempotency-Keys double-invoicing clients, 429 rate-limit crash storms, and testing in a sandbox packed with real customer emails), issues a Conditional Hold, and approves Pass Two.\n\nIn Episode 08 of The ARB Room: Mock InfoSec & Architecture Reviews, Clara (Principal Architect) and Sam (Corporate Builder) walk through Surviving an Enterprise Integration Review: NetSuite ERP & Salesforce Sync using the physical mental model: The Armored Postal Customs Checkpoint Between Two Countries.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Pass One Opens: The 'Simple Three-API Sync' OrderBridge Pitch\n1:05 Traps 1 & 2: Synchronous ERP Calls & The Dual-Write Drift Trap\n2:10 Trap 3: Missing Cross-System Idempotency-Keys (Double Invoicing)\n3:13 Traps 4 & 5: Unsigned Webhooks & 429 Rate-Limit Crash Storms\n4:22 Trap 6: Testing Against Real Customer Emails & Missing Reconciliation\n5:24 Pass One Verdict: Conditional Hold Pending Outbox & DLQ Proof\n5:59 Pass Two Return: Outbox, Idempotency & Reconciliation Verified\n6:55 Pass Two Approved: Zero Double Invoices, Zero Silent Drift\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever call ERP or CRM APIs synchronously inside user write transactions: commit locally with an Outbox row, dispatch via async workers carrying cross-system Idempotency-Keys + exponential backoff + DLQ, verify incoming webhooks via HMAC + dedup, and reconcile totals nightly.\n\nPart of the free InWithYou Corporate Builder Channel (The ARB Room: Mock InfoSec & Architecture Reviews).",
+      "tags": [
+        "NetSuite Salesforce integration architecture review",
+        "dual write trap Outbox pattern",
+        "cross system idempotency ERP invoicing",
+        "Salesforce API 429 backoff DLQ",
+        "webhook signature verification replay",
+        "ARB room mock review",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s09_the_arb_room/video/ep08_legacy_erp_and_salesforce_sync_review_v3_1080p.mp4",
+      "thumbnail_path": "build/s09_the_arb_room/thumbnails/ep08_legacy_erp_and_salesforce_sync_review.png"
+    },
+    {
+      "ep_num": "09",
+      "slug": "hr_headcount_app_gdpr_and_rls_audit",
+      "title": "The ARB Room Ep 09: Defending a Global Headcount & Salary App at GDPR + Postgres RLS Audit",
+      "description": "Sam walks into HR Privacy & Architecture Review pitching CompPlan, an AI-built global headcount and salary planning app covering US, UK, and German teams. Playing Chief Privacy Officer and Staff Data Architect, Clara uncovers six Pass-1 violations (manual WHERE filters instead of Postgres FORCE RLS, caching salaries in shared Redis, raw salary JSON in logs, ON DELETE CASCADE wiping pay-equity history, missing EU/German Works Council scoping, and consumer LLM calls on real employee names), issues a Hold, and approves Pass Two.\n\nIn Episode 09 of The ARB Room: Mock InfoSec & Architecture Reviews, Clara (Principal Architect) and Sam (Corporate Builder) walk through Defending a Global Headcount & Comp App at HR Privacy & RLS Review using the physical mental model: The Diplomatic Pouch Inspection Across Borders.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Pass One Opens: The Global Salary & Headcount App Pitch\n1:09 Trap 1: Manual WHERE Filters & Superuser DB Connection\n2:15 Traps 2 & 3: Shared Redis Salary Caching & Raw JSON Payload Logs\n3:05 Trap 4: ON DELETE CASCADE vs. 7-Year Pay-Equity Retention\n4:09 Traps 5 & 6: German Works Council Rules & Consumer AI Memo Helper\n5:20 Pass One Verdict: Conditional Hold Across All Six Privacy Walls\n5:51 Pass Two Return: Six Privacy Proofs Green In CI\n6:53 Pass Two Approved: Diplomatic-Grade HR Privacy\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever ship a Tier 3 global HR/compensation app without Postgres FORCE RLS via a NOBYPASSRLS role, zero salary caching or raw payload logging, ON DELETE RESTRICT archival, explicit EU/Works Council scoping, and zero unapproved LLM exposure of employee PII.\n\nPart of the free InWithYou Corporate Builder Channel (The ARB Room: Mock InfoSec & Architecture Reviews).",
+      "tags": [
+        "HR privacy review GDPR architecture",
+        "Postgres FORCE RLS compensation app",
+        "German Works Council Betriebsrat SaaS",
+        "prevent salary leak logs Redis",
+        "pay equity audit ON DELETE RESTRICT",
+        "ARB room mock review",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s09_the_arb_room/video/ep09_hr_headcount_app_gdpr_and_rls_audit_v3_1080p.mp4",
+      "thumbnail_path": "build/s09_the_arb_room/thumbnails/ep09_hr_headcount_app_gdpr_and_rls_audit.png"
+    },
+    {
+      "ep_num": "10",
+      "slug": "vp_engineering_handoff_and_production_readiness",
+      "title": "The ARB Room Ep 10: Passing the VP of Engineering Production Readiness Review (Pilot -> 800 Users)",
+      "description": "Sam's AI-built Operations tool became a surprise hit with 30 pilot users, and executives now want to roll it out to 800 employees next Monday. Playing VP of Engineering, Clara walks Sam through a realistic Production Readiness Review uncovering six operational gaps (unprotected main branch, floating unpinned dependencies & mixed secrets, missing /health & p95 alerts, destructive ALTER TABLE migration, untested backup restore, and zero on-call runbook), issues a Hold, and approves a rock-solid Pass Two graduation.\n\nIn Episode 10 of The ARB Room: Mock InfoSec & Architecture Reviews, Clara (Principal Architect) and Sam (Corporate Builder) walk through The VP of Engineering Production Readiness & Handoff Review using the physical mental model: The Commercial Airline Airworthiness Certificate.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Pass One Opens: Scaling A Hit 30-User Pilot To 800 Employees\n1:15 Traps 1 & 2: Unprotected Main Branch & Unpinned Dependencies\n2:11 Trap 3: Zero /health Endpoint, Unstructured Logs & Missing Alerts\n2:57 Trap 4: Destructive Schema Migrations Breaking Rolling Deploys\n3:57 Traps 5 & 6: Untested Backups & Missing On-Call Ownership Runbook\n5:11 Pass One Verdict: Conditional Hold Until Airworthiness Checks Pass\n5:43 Pass Two Return: Timed PITR Drill, Alerts & Runbook Live\n6:40 Pass Two Approved: Commercial Airworthiness Certified\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever graduate an internal pilot to company-wide production without passing all 6 Production Readiness gates: protected main + CI, isolated secrets + pinned lockfiles, /health + traceId logs + p95 alerts, expand-and-contract migrations, a tested PITR restore drill, and a named On-Call Runbook.\n\nPart of the free InWithYou Corporate Builder Channel (The ARB Room: Mock InfoSec & Architecture Reviews).",
+      "tags": [
+        "VP engineering production readiness review",
+        "graduating AI prototype to production",
+        "expand and contract database migration",
+        "tested PITR backup restore drill",
+        "CI CD branch protection runbook",
+        "ARB room mock review",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s09_the_arb_room/video/ep10_vp_engineering_handoff_and_production_readiness_v3_1080p.mp4",
+      "thumbnail_path": "build/s09_the_arb_room/thumbnails/ep10_vp_engineering_handoff_and_production_readiness.png"
+    },
+    {
+      "ep_num": "11",
+      "slug": "shadow_it_ai_app_ciso_intervention",
+      "title": "The ARB Room Ep 11: Rescuing a Shadow IT AI App With the CISO (Amnesty -> Lane 2 Cleared)",
+      "description": "A Regional Sales Director's team secretly built a wildly popular AI Proposal Builder on a personal credit card using consumer Supabase and OpenAI accounts holding 200 real customer PDFs. When the CISO discovers it, instead of firing anyone or shutting down revenue overnight, Clara leads a realistic Shadow IT Amnesty Audit uncovering six critical exposures and guiding Sam through a 10-day rescue into an official Lane-2 corporate app.\n\nIn Episode 11 of The ARB Room: Mock InfoSec & Architecture Reviews, Clara (Principal Architect) and Sam (Corporate Builder) walk through The Shadow IT Intervention: Rescuing an Unapproved Team AI App using the physical mental model: The Unlicensed Food Truck Brought Inside The Inspected Commissary.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Pass One Opens: The Expense Report That Uncovered A Rogue AI App\n1:13 Traps 1 & 2: Personal Cloud Ownership & Public Anon Storage Keys\n2:08 Traps 3 & 4: Shared Password Login & Consumer AI Retention Terms\n2:58 Traps 5 & 6: Zero Audit Logs, Unscanned Code & Lingering Personal Copies\n4:13 Pass One Verdict: 10-Day Amnesty Remediation (No Shutdown Needed)\n4:45 Day 10 Return: Official Lane-2 Launch & Certified Personal Wipe\n5:43 The Cultural Lesson: Amnesty Beats Punishment Every Time\n6:08 Pass Two Approved: From Credit Card Hack To Inspected Corporate App\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever hide or shame Shadow IT AI prototypes; run a crisp 10-day amnesty rescue migrating real business value off personal accounts, public anon keys, and consumer LLM tiers into corporate SSO, private KMS storage, Enterprise ZDR, and audited Lane-2 governance.\n\nPart of the free InWithYou Corporate Builder Channel (The ARB Room: Mock InfoSec & Architecture Reviews).",
+      "tags": [
+        "shadow IT AI app security audit",
+        "CISO amnesty corporate AI governance",
+        "unapproved Supabase OpenAI risk",
+        "migrating shadow AI to enterprise SSO",
+        "public bucket anon key leak fix",
+        "ARB room mock review",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s09_the_arb_room/video/ep11_shadow_it_ai_app_ciso_intervention_v3_1080p.mp4",
+      "thumbnail_path": "build/s09_the_arb_room/thumbnails/ep11_shadow_it_ai_app_ciso_intervention.png"
+    },
+    {
+      "ep_num": "12",
+      "slug": "generative_ui_and_sandboxed_code_security_review",
+      "title": "The ARB Room Ep 12: Defending a Generative UI & E2B Code Sandbox App at Security Review",
+      "description": "Sam pitches DashForge, an internal Generative UI workspace where Ops managers prompt live interactive charts and custom micro-apps. Playing Principal AppSec Architect, Clara audits six security traps distilled from Shubham Saboo's awesome-llm-apps (executing generated code on the host server, missing BUILDER_ACCESS_TOKEN & quota caps, raw dangerouslySetInnerHTML XSS, generating arbitrary code where shared AG-UI state suffices, mutating user docs unasked, and missing sandbox escape tests), issues a Hold, and clears Pass Two.\n\nIn Episode 12 of The ARB Room: Mock InfoSec & Architecture Reviews, Clara (Principal Architect) and Sam (Corporate Builder) walk through Defending a Generative UI & Code-Running App Builder at AppSec Review using the physical mental model: The Glass Chemistry Hood With Remote Robotic Gloves.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- ai-dashboard-canvas-agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-dashboard-canvas-agent\n- mcp-apps-generative-ui-showcase: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/mcp-apps-generative-ui-showcase\n- ai-mcp-app-builder: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-mcp-app-builder\n- needle: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps/needle\n\nCHAPTERS\n0:00 Pass One Opens: The DashForge Live Prompt-To-App Pitch\n1:14 Traps 1 & 2: Host-Side Code Execution & Missing Sandbox Access Token\n2:19 Trap 3: Raw dangerouslySetInnerHTML XSS Inside The Parent Page\n3:19 Traps 4 & 5: Generating Code For Routine Charts & Silent Edits\n4:08 Trap 6: Missing Sandbox Escape & CSP Verification Tests\n4:54 Pass One Verdict: Conditional Hold Pending Glass-Hood Isolation\n5:28 Pass Two Return: Shared State, Sandboxed Iframes & E2B Proofs Green\n6:23 Pass Two Approved: Rich Generative UI With Zero Host Exposure\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever execute LLM-generated code on a production host or inject raw HTML into the parent DOM: use pre-built Shared-State AG-UI components first, isolate custom widgets in sandboxed CSP iframes, run generated code strictly inside E2B micro-VMs behind server access tokens with zero VPC egress, and require explicit user clicks to mutate saved work.\n\nPart of the free InWithYou Corporate Builder Channel (The ARB Room: Mock InfoSec & Architecture Reviews).",
+      "tags": [
+        "generative UI security review AppSec",
+        "E2B sandbox LLM generated code",
+        "MCP Apps SEP 1865 iframe CSP",
+        "CopilotKit AG UI shared state security",
+        "awesome llm apps Shubham Saboo",
+        "ARB room mock review",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s09_the_arb_room/video/ep12_generative_ui_and_sandboxed_code_security_review_v3_1080p.mp4",
+      "thumbnail_path": "build/s09_the_arb_room/thumbnails/ep12_generative_ui_and_sandboxed_code_security_review.png"
+    },
+    {
+      "ep_num": "13",
+      "slug": "blind_multi_agent_due_diligence_committee",
+      "title": "The ARB Room Ep 13: Defending a Multi-Agent M&A Due Diligence Team (Blind Panels + Verifiers)",
+      "description": "Sam pitches DiligenceAI, a multi-agent virtual data-room analyzer for $50M acquisitions. Playing General Counsel and VP of Corporate Development, Clara challenges six high-stakes flaws grounded in Shubham Saboo's awesome-llm-apps (anchored sequential reviewer bias, unverified financial table math, missing verbatim chunk citations, 80 idle deal-room VMs burning compute, external cloud inference on unannounced M&A crown jewels, and autonomous deal-verdict wording), issues a Hold, and approves Pass Two.\n\nIn Episode 13 of The ARB Room: Mock InfoSec & Architecture Reviews, Clara (Principal Architect) and Sam (Corporate Builder) walk through Defending a Multi-Agent M&A Due Diligence Team at Legal & Investment Review using the physical mental model: Three Blind Auditors Locking Independent Reports In Separate Envelopes.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- llm_panel_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team\n- financial_claim_verifier: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier\n- agentic_typed_rag_pydanticai: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai\n- agent_substrate_fleet: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_substrate_fleet\n- ai_legal_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team\n\nCHAPTERS\n0:00 Pass One Opens: Pitching DiligenceAI For $50M Acquisitions\n1:15 Trap 1: Sequential Reviewer Anchoring Bias\n1:59 Traps 2 & 3: Missing Verbatim Citations & Unverified EBITDA Math\n2:56 Traps 4 & 5: 80 Idle Deal-Room VMs & Unannounced M&A Crown Jewels\n4:12 Trap 6: Autonomous 'Buy / Pass' Verdict Liability\n4:48 Pass One Verdict: Conditional Hold Across All Six Deal Walls\n5:16 Pass Two Return: Blind Debate, Verified Math & Zero Cross-Deal Leaks\n6:11 Pass Two Approved: Institutional M&A Multi-Agent Architecture\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nFor high-stakes M&A or investment multi-agent systems, eliminate anchoring bias via blind parallel review + anonymized debate, enforce typed verbatim citations plus deterministic financial post-verification, isolate deal rooms with FORCE RLS + private VPC inference, snapshot idle agents elastically, and keep final go/no-go verdicts strictly human.\n\nPart of the free InWithYou Corporate Builder Channel (The ARB Room: Mock InfoSec & Architecture Reviews).",
+      "tags": [
+        "multi agent M&A due diligence AI",
+        "blind LLM panel anonymized debate",
+        "financial claim verifier due diligence",
+        "elastic snapshot agent fleet",
+        "awesome llm apps Shubham Saboo",
+        "ARB room mock review",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s09_the_arb_room/video/ep13_blind_multi_agent_due_diligence_committee_v3_1080p.mp4",
+      "thumbnail_path": "build/s09_the_arb_room/thumbnails/ep13_blind_multi_agent_due_diligence_committee.png"
+    },
+    {
+      "ep_num": "14",
+      "slug": "the_final_arb_gauntlet_capstone",
+      "title": "The ARB Room Ep 14: The Final ARB Gauntlet (How to Pass All 6 Enterprise Reviewers On Pass One!)",
+      "description": "Across thirteen ARB Room episodes, Sam learned every enterprise lesson the hard way through Pass-1 Conditional Holds. In our Season 1 Finale, Sam walks into a unified six-chair Architecture Review Board pitching a Global Procurement & AI Vendor Intake Platform: and answers Security, Privacy, Data/ERP, FinOps, AI Governance, and VP Engineering with concrete proofs to earn a clean, unanimous Pass-One Approval.\n\nIn Episode 14 of The ARB Room: Mock InfoSec & Architecture Reviews, Clara (Principal Architect) and Sam (Corporate Builder) walk through The Final ARB Gauntlet: Surviving All 6 Reviewers In One Room (Capstone) using the physical mental model: The Full Launch-Control Go/No-Go Poll Before Liftoff.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Season Finale: Six Review Chairs, One Unified Go/No-Go Poll\n1:05 Desk 1 (CISO) & Desk 2 (Data / ERP): Identity, RLS, ACID & Outbox\n2:18 Desk 3 (Privacy / Legal) & Desk 4 (FinOps): ZDR, Retention & Hard Caps\n3:29 Desk 5 (AI Governance) & Desk 6 (VP Eng Ops): Evals, YAML & PITR\n4:51 The Secret Behind Pass-One Approval: Ask The Hard Questions On Day One\n5:42 Season 1 Complete: 14 Boardroom Stress-Tests Mastered\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nTreat Pass-One ARB approval as an engineering habit, not luck: bring automated CI proofs covering all 6 desks (Security/RLS, Data/ACID/Outbox, FinOps Caps, Privacy/ZDR, AI Governance/Evals, and Ops/PITR/Runbook) before booking the review room.\n\nPart of the free InWithYou Corporate Builder Channel (The ARB Room: Mock InfoSec & Architecture Reviews).",
+      "tags": [
+        "enterprise architecture review board pass one",
+        "ARB security privacy FinOps SRE checklist",
+        "how to pass corporate InfoSec review",
+        "non technical corporate builder capstone",
+        "go no go production launch poll",
+        "ARB room finale",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s09_the_arb_room/video/ep14_the_final_arb_gauntlet_capstone_v3_1080p.mp4",
+      "thumbnail_path": "build/s09_the_arb_room/thumbnails/ep14_the_final_arb_gauntlet_capstone.png"
+    }
+  ]
+}

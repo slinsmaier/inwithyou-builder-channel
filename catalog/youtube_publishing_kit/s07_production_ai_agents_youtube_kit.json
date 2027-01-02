@@ -1,0 +1,559 @@
+{
+  "series_id": "s07",
+  "dir_name": "s07_production_ai_agents",
+  "series_title": "Production AI & Agentic Systems Deep Dive",
+  "playlist_title": "Production AI & Agentic Systems Deep Dive (Free Corporate Builder Course)",
+  "playlist_description": "Architect enterprise AI agents across 11 canonical archetypes: permissioned RAG, MCP routers, YAML policy gates, voice, GenUI, and 5-tier evals. Free guides & drop-in AGENTS.md rules at https://github.com/slinsmaier/inwithyou-builder-channel",
+  "compilation": {
+    "title": "S07 FULL COURSE: Production AI & Agentic Systems Deep Dive (88 Min · 22 Eps)",
+    "description": "Architect enterprise AI agents across 11 canonical archetypes: permissioned RAG, MCP routers, YAML policy gates, voice, GenUI, and 5-tier evals.\n\nWatch all 22 episodes of Production AI & Agentic Systems Deep Dive back-to-back in one zero-fluff 88-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).\n\nFREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s07_production_ai_agents\n- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & ATTRIBUTION\nAgentic architectures and production invariants in this series draw from Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Primary Repo: https://github.com/Shubhamsaboo/awesome-llm-apps\n- awesome-llm-apps (155+ open-source implementations): https://github.com/Shubhamsaboo/awesome-llm-apps\n- release_radar_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/release_radar_agent\n- ai_chess_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/autonomous_game_playing_agent_apps/ai_chess_agent\n- always_on_hn_briefing_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/always_on_hn_briefing_agent\n- ai_pr_review_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_pr_review_agent_team\n- agentic_typed_rag_pydanticai: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai\n- local_hybrid_search_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag\n- corrective_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/corrective_rag\n- Full 59-Episode Credit Index: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/series/s07_production_ai_agents/AWESOME_LLM_APPS_ATTRIBUTION.md\n\nFULL COURSE CHAPTERS\n0:00 Ep 01: Choosing the Narrowest AI Architecture First\n4:09 Ep 02: Dual-Surface Always-On Agents: Zero-Token Cron & Safe Chat\n8:04 Ep 03: The 8-Stage RAG Ladder & Typed Citation Refusal\n12:03 Ep 04: Post-Generation Verification: Why Right Pages Give Wrong Math\n16:08 Ep 05: Native Cross-Modal RAG & Knowledge Graph Provenance\n20:09 Ep 06: MCP Architecture: Bounded Bridges & Least-Privilege Routers\n24:07 Ep 07: Declarative YAML Policy Wrappers & Deterministic Guards\n28:06 Ep 08: Voice AI Systems: Direct WebRTC, Live Teams & Pipeline TTS\n32:02 Ep 09: Generative UI: Shared State, MCP Apps & E2B Sandboxes\n36:01 Ep 10: Multi-Agent Topologies: Blind Panels & Elastic Fleets\n40:01 Ep 11: Agent Skills, Plugins & The 5-Tier Eval Pyramid\n44:09 Ep 12: Choosing An Agent Framework & The 12 Production Invariants\n48:26 Ep 13: Streaming UX, Time-to-First-Token & Background AI Jobs\n52:22 Ep 14: Model Routing: Fast Cheap Models vs. Frontier Reasoning\n56:19 Ep 15: Token Budgets, Prompt Caching & Runaway Loop Caps\n1:00:04 Ep 16: Golden Evaluation Datasets: Testing AI Before Shipping\n1:03:58 Ep 17: LLM-as-a-Judge vs. Deterministic Rubrics & Human Audits\n1:07:58 Ep 18: Prompt Versioning & Avoiding Silent Regressions\n1:11:52 Ep 19: AI Observability: Tracing Prompts, Tool Calls & Hallucinations\n1:15:53 Ep 20: Privacy, PII Redaction & Zero Data Retention (ZDR)\n1:19:50 Ep 21: Measuring Real Enterprise AI ROI (Beyond Demo Vibes)\n1:23:40 Ep 22: The Enterprise AI Launch Gate Capstone\n\nPart of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).",
+    "tags": [
+      "inwithyou",
+      "corporate builders",
+      "non technical builders",
+      "system architecture",
+      "AI coding",
+      "enterprise AI",
+      "full course",
+      "s07",
+      "Production AI & Agentic System"
+    ],
+    "category_id": "27",
+    "video_path": "build/s07_production_ai_agents/video/s07_production_ai_agents_full_compilation_1080p.mp4",
+    "thumbnail_path": "build/s07_production_ai_agents/thumbnails/s07_production_ai_agents_full_compilation.png",
+    "duration_sec": 5267.86,
+    "chapter_count": 22,
+    "chapters": [
+      {
+        "timestamp": "0:00",
+        "start_sec": 0,
+        "ep_num": "01",
+        "title": "Choosing the Narrowest AI Architecture First"
+      },
+      {
+        "timestamp": "4:09",
+        "start_sec": 248.71,
+        "ep_num": "02",
+        "title": "Dual-Surface Always-On Agents: Zero-Token Cron & Safe Chat"
+      },
+      {
+        "timestamp": "8:04",
+        "start_sec": 484.43,
+        "ep_num": "03",
+        "title": "The 8-Stage RAG Ladder & Typed Citation Refusal"
+      },
+      {
+        "timestamp": "12:03",
+        "start_sec": 722.84,
+        "ep_num": "04",
+        "title": "Post-Generation Verification: Why Right Pages Give Wrong Math"
+      },
+      {
+        "timestamp": "16:08",
+        "start_sec": 967.87,
+        "ep_num": "05",
+        "title": "Native Cross-Modal RAG & Knowledge Graph Provenance"
+      },
+      {
+        "timestamp": "20:09",
+        "start_sec": 1209.2,
+        "ep_num": "06",
+        "title": "MCP Architecture: Bounded Bridges & Least-Privilege Routers"
+      },
+      {
+        "timestamp": "24:07",
+        "start_sec": 1447.38,
+        "ep_num": "07",
+        "title": "Declarative YAML Policy Wrappers & Deterministic Guards"
+      },
+      {
+        "timestamp": "28:06",
+        "start_sec": 1686.11,
+        "ep_num": "08",
+        "title": "Voice AI Systems: Direct WebRTC, Live Teams & Pipeline TTS"
+      },
+      {
+        "timestamp": "32:02",
+        "start_sec": 1921.78,
+        "ep_num": "09",
+        "title": "Generative UI: Shared State, MCP Apps & E2B Sandboxes"
+      },
+      {
+        "timestamp": "36:01",
+        "start_sec": 2160.99,
+        "ep_num": "10",
+        "title": "Multi-Agent Topologies: Blind Panels & Elastic Fleets"
+      },
+      {
+        "timestamp": "40:01",
+        "start_sec": 2400.88,
+        "ep_num": "11",
+        "title": "Agent Skills, Plugins & The 5-Tier Eval Pyramid"
+      },
+      {
+        "timestamp": "44:09",
+        "start_sec": 2649.38,
+        "ep_num": "12",
+        "title": "Choosing An Agent Framework & The 12 Production Invariants"
+      },
+      {
+        "timestamp": "48:26",
+        "start_sec": 2905.96,
+        "ep_num": "13",
+        "title": "Streaming UX, Time-to-First-Token & Background AI Jobs"
+      },
+      {
+        "timestamp": "52:22",
+        "start_sec": 3142.43,
+        "ep_num": "14",
+        "title": "Model Routing: Fast Cheap Models vs. Frontier Reasoning"
+      },
+      {
+        "timestamp": "56:19",
+        "start_sec": 3378.53,
+        "ep_num": "15",
+        "title": "Token Budgets, Prompt Caching & Runaway Loop Caps"
+      },
+      {
+        "timestamp": "1:00:04",
+        "start_sec": 3604.18,
+        "ep_num": "16",
+        "title": "Golden Evaluation Datasets: Testing AI Before Shipping"
+      },
+      {
+        "timestamp": "1:03:58",
+        "start_sec": 3838.37,
+        "ep_num": "17",
+        "title": "LLM-as-a-Judge vs. Deterministic Rubrics & Human Audits"
+      },
+      {
+        "timestamp": "1:07:58",
+        "start_sec": 4077.77,
+        "ep_num": "18",
+        "title": "Prompt Versioning & Avoiding Silent Regressions"
+      },
+      {
+        "timestamp": "1:11:52",
+        "start_sec": 4312.11,
+        "ep_num": "19",
+        "title": "AI Observability: Tracing Prompts, Tool Calls & Hallucinations"
+      },
+      {
+        "timestamp": "1:15:53",
+        "start_sec": 4553.21,
+        "ep_num": "20",
+        "title": "Privacy, PII Redaction & Zero Data Retention (ZDR)"
+      },
+      {
+        "timestamp": "1:19:50",
+        "start_sec": 4789.97,
+        "ep_num": "21",
+        "title": "Measuring Real Enterprise AI ROI (Beyond Demo Vibes)"
+      },
+      {
+        "timestamp": "1:23:40",
+        "start_sec": 5020.06,
+        "ep_num": "22",
+        "title": "The Enterprise AI Launch Gate Capstone"
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "ep_num": "01",
+      "slug": "archetype_routing_matrix",
+      "title": "S07 Ep 01: Choosing the Narrowest AI Architecture First (11 Agent Archetypes Explained)",
+      "description": "An Ops Director asks a coding tool for an autonomous multi-agent platform to automate a weekly status check; two weeks later it burns $900 a month and hallucinates numbers a 40-line script computes for free.\n\nIn Episode 01 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Choosing the Narrowest AI Architecture First using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- awesome-llm-apps (155+ open-source implementations): https://github.com/Shubhamsaboo/awesome-llm-apps\n- release_radar_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/release_radar_agent\n- ai_chess_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/autonomous_game_playing_agent_apps/ai_chess_agent\n\nCHAPTERS\n0:00 The $900 Autonomous Swarm Doing A 40-Line Script's Job\n0:59 The First Split: Deterministic Code vs. Probabilistic LLM\n2:03 The Archetype Routing Matrix: 11 Proven Shapes\n3:12 AI Default Trap vs. Narrow-First Routing\n3:49 Start Narrow, Prove Value, Climb Only On Evidence\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nPick the narrowest AI archetype that satisfies the job before scaffolding code: deterministic code always owns math, rules, permissions, and cron loops, while LLMs handle ambiguity, extraction, and synthesis.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "AI agent architecture playbook",
+        "when not to use an LLM",
+        "awesome llm apps Shubham Saboo",
+        "agent archetype routing matrix",
+        "deterministic code vs AI agents",
+        "enterprise AI for non engineers",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep01_archetype_routing_matrix_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep01_archetype_routing_matrix.png"
+    },
+    {
+      "ep_num": "02",
+      "slug": "deterministic_cron_vs_chat_agents",
+      "title": "S07 Ep 02: Dual-Surface Always-On Agents (Zero-Token Cron & Safe Email Delivery)",
+      "description": "A Product Ops team wires a scheduled LLM agent to wake up at 6 AM, scrape release notes, and email 400 customers; on week two it misreads 'no breaking changes' and blasts a false outage alert.\n\nIn Episode 02 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Dual-Surface Always-On Agents: Zero-Token Cron & Safe Chat using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- release_radar_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/release_radar_agent\n- always_on_hn_briefing_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/always_on_hn_briefing_agent\n- ai_pr_review_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_pr_review_agent_team\n\nCHAPTERS\n0:00 The 6 AM Automated Alert That Panicked 400 Customers\n0:48 Dual-Surface Design: Interactive Chat vs. Deterministic Cron\n2:08 Four Non-Negotiable Safety Locks On Scheduled Delivery\n2:57 AI Default Trap vs. Dual-Surface Always-On Safety\n3:37 Keep Cron Boring, Free, And Two-Gate Locked\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nSeparate observation from delivery on always-on agents: run deterministic code on cron with zero LLM token spend, strip send tools from interactive chat, enforce X-Trigger-Key via compare_digest, and require both dry_run=false and server credentials before sending.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "always on AI agents architecture",
+        "deterministic cron vs LLM agent",
+        "release radar agent Shubham Saboo",
+        "awesome llm apps dual surface",
+        "safe automated email delivery AI",
+        "dry run two gate safety",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep02_deterministic_cron_vs_chat_agents_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep02_deterministic_cron_vs_chat_agents.png"
+    },
+    {
+      "ep_num": "03",
+      "slug": "typed_rag_and_honest_refusal",
+      "title": "S07 Ep 03: The 8-Stage RAG Ladder & Typed Citation Refusal (Make AI Say 'I Don't Know')",
+      "description": "An employee Benefits bot retrieves three HR paragraphs mentioning dental plans, misses the new orthodontics cap, and confidently invents a $3,000 benefit limit that triggers forty angry HR tickets.\n\nIn Episode 03 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through The 8-Stage RAG Ladder & Typed Citation Refusal using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- agentic_typed_rag_pydanticai: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai\n- local_hybrid_search_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag\n- corrective_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/corrective_rag\n- rag_database_routing: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/rag_database_routing\n\nCHAPTERS\n0:00 The Confident $3,000 Orthodontics Hallucination\n0:48 Climbing The RAG Ladder Only As High As Accuracy Needs\n1:35 Typed Citations & Deterministic Refusal In Code\n2:47 AI Default Trap vs. Fail-Closed Typed RAG\n3:35 Cite Verbatim Chunks Or Refuse Deterministically\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever rely on prompt politeness to prevent RAG hallucinations: enforce typed citation schemas with deterministic validators mapping every quote to a retrieved chunk_id, and fail closed to insufficient_evidence below minimum relevance.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "typed RAG PydanticAI citations",
+        "RAG architecture ladder enterprise",
+        "corrective RAG hybrid search rerank",
+        "make LLM say I dont know",
+        "awesome llm apps Shubham Saboo",
+        "citation provenance RAG",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep03_typed_rag_and_honest_refusal_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep03_typed_rag_and_honest_refusal.png"
+    },
+    {
+      "ep_num": "04",
+      "slug": "post_generation_claim_verification",
+      "title": "S07 Ep 04: Post-Generation Claim Verification (Why Right RAG Pages Still Give Wrong Math)",
+      "description": "An FP&A analyst asks an AI tool for Q3 operating margin from a 10-Q PDF; RAG retrieves the exact right table on page 14, yet the model reads the Q2 column and misreports margin by 420 basis points.\n\nIn Episode 04 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Post-Generation Verification: Why Right Pages Give Wrong Math using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- financial_claim_verifier: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier\n- earnings_call_analyst_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/earnings_call_analyst_agent\n\nCHAPTERS\n0:00 100% Retrieval Accuracy And Still A 420-Basis-Point Error\n0:54 Stage 8: Deterministic Post-Generation Claim Auditing\n1:57 Quote-Anchored Media Workspaces & Hiding Empty Chrome\n2:56 AI Default Trap vs. Post-Verified Executive Output\n3:42 Check The Numbers After The Model Finishes Talking\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nVerify post-generation, not just pre-retrieval: run deterministic code over every drafted number, fiscal column, and ratio before display, anchor media insights to verbatim quotes, and hide unresolved UI sections instead of showing empty or speculative chrome.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "post generation claim verification AI",
+        "financial claim verifier Shubham Saboo",
+        "earnings call analyst agent architecture",
+        "LLM table column error RAG",
+        "deterministic numeric verifier AI",
+        "awesome llm apps",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep04_post_generation_claim_verification_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep04_post_generation_claim_verification.png"
+    },
+    {
+      "ep_num": "05",
+      "slug": "cross_modal_and_knowledge_graph_rag",
+      "title": "S07 Ep 05: Native Cross-Modal RAG & Knowledge Graph Citations (Zero OCR Loss Explained)",
+      "description": "A Manufacturing QA team runs text-only OCR across 300 plant inspection PDFs and training videos; OCR scrambles every valve diagram and skips every video clip, missing a critical hazard during an audit.\n\nIn Episode 05 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Native Cross-Modal RAG & Knowledge Graph Provenance using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- multimodal_agentic_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/multimodal_agentic_rag\n- multimodal_video_moment_finder: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps/multimodal_video_moment_finder\n- knowledge_graph_rag_citations: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/knowledge_graph_rag_citations\n\nCHAPTERS\n0:00 Why Text-Only OCR Goes Blind On Charts, Slides & Video\n0:51 Stage 6: Native Cross-Modal Embeddings (Zero OCR Loss)\n1:55 Stage 5: Multi-Hop Knowledge Graphs With Passage Provenance\n2:58 AI Default Trap vs. Native Multimodal & Provenance Graph\n3:39 Embed Rich Media Directly And Keep Every Proof Link\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nUse native cross-modal embeddings for visual PDFs, charts, audio, and video instead of lossy text-only OCR, render citations outside main prose flow, and attach exact source passage provenance to every Knowledge Graph relationship.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "multimodal RAG gemini embedding 2",
+        "native cross modal search PDF video",
+        "knowledge graph RAG passage provenance",
+        "zero OCR loss vision RAG",
+        "awesome llm apps Shubham Saboo",
+        "enterprise AI search architecture",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep05_cross_modal_and_knowledge_graph_rag_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep05_cross_modal_and_knowledge_graph_rag.png"
+    },
+    {
+      "ep_num": "06",
+      "slug": "mcp_bridges_and_least_privilege_routers",
+      "title": "S07 Ep 06: MCP Agent Architecture (Bounded HTTP Bridges & Least-Privilege Intent Routers)",
+      "description": "An IT team plugs six MCP servers into one Company Super-Agent; 120 tool schemas bloat every prompt, stretch replies to 18 seconds, and let a code-review question accidentally invoke a billing tool.\n\nIn Episode 06 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through MCP Architecture: Bounded Bridges & Least-Privilege Routers using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- openai_remote_mcp_bridge: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/openai_remote_mcp_bridge\n- multi_mcp_agent_router: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/multi_mcp_agent_router\n- browser_mcp_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/browser_mcp_agent\n\nCHAPTERS\n0:00 The 120-Tool Mega-Agent That Poked Billing During A Code Review\n0:54 Least-Privilege Multi-MCP Intent Routing\n1:46 Five Rules For Clean Remote MCP Bridges\n2:58 AI Default Trap vs. Scoped & Bounded MCP\n3:37 Route Narrow, Allowlist Tools, And Bound Every Loop\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever mount all MCP servers on one mega-agent: use an intent router to attach least-privilege MCP servers per specialist, enforce --tools allowlists, bounded outputs, hard per-turn tool-call budgets, and separate secrets from MCP config.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "MCP agent architecture production",
+        "least privilege multi MCP router",
+        "remote MCP bridge tool budget",
+        "awesome llm apps Shubham Saboo",
+        "model context protocol security",
+        "prevent tool schema bloat AI",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep06_mcp_bridges_and_least_privilege_routers_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep06_mcp_bridges_and_least_privilege_routers.png"
+    },
+    {
+      "ep_num": "07",
+      "slug": "declarative_yaml_agent_governance",
+      "title": "S07 Ep 07: Declarative YAML Policy Wrappers & Deterministic AI Tool Governance",
+      "description": "A builder writes 'never read outside /reports or call outside domains' inside a system prompt; a prompt-injected vendor CSV tricks the agent into exfiltrating a config file to an external webhook.\n\nIn Episode 07 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Declarative YAML Policy Wrappers & Deterministic Guards using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- ai_agent_governance: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance\n- ai_chess_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/autonomous_game_playing_agent_apps/ai_chess_agent\n\nCHAPTERS\n0:00 Why Prompt Rules Melt Under One Injected CSV Row\n0:45 The Three-Way Policy Gate: Allow, Deny, Or Escalate\n1:50 Separating Policy From Physics (The Chess Proxy Rule)\n2:45 AI Default Trap vs. Declarative YAML Governance\n3:35 Governance Lives In Deterministic Wrappers, Never Prompts\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever rely on prompt wording to enforce security boundaries: intercept every tool call through a deterministic declarative YAML policy wrapper enforcing Allow/Deny/HITL, filesystem jails, domain allowlists, rate limits, and immutable audit logs.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "AI agent governance YAML policy",
+        "deterministic tool interception LLM",
+        "human in the loop policy engine",
+        "filesystem jail domain allowlist AI",
+        "awesome llm apps Shubham Saboo",
+        "prevent prompt injection tool calls",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep07_declarative_yaml_agent_governance_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep07_declarative_yaml_agent_governance.png"
+    },
+    {
+      "ep_num": "08",
+      "slug": "voice_ai_three_architectures",
+      "title": "S07 Ep 08: Voice AI Agent Architectures (Direct WebRTC, Ephemeral Tokens & Tool Dedup)",
+      "description": "A Field Service team ships a browser voice assistant holding a raw Gemini API key and 40 tiny tools; attackers scrape the key in days, and live voice repeats duplicate ticket updates mid-sentence.\n\nIn Episode 08 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Voice AI Systems: Direct WebRTC, Live Teams & Pipeline TTS using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- excaliflow_live: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/excaliflow_live\n- insurance_claim_live_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/insurance_claim_live_agent_team\n- customer_support_voice_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/customer_support_voice_agent\n\nCHAPTERS\n0:00 The Scraped Browser Key & The Double-Booked Field Ticket\n1:01 Tier 3: Direct WebRTC & Server-Minted Ephemeral Tokens\n2:19 Three Hard-Won Tool Rules For Live Voice Models\n3:12 AI Default Trap vs. Production Voice Architecture\n3:32 Ephemeral Auth, Silent Sync, Coarse Deduped Tools\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever ship API keys to voice browser clients: mint short-lived server-tracked ephemeral tokens, decouple live voice from slow async compliance teams, design <= 6 coarse self-checking tools, sync UI silently, and deduplicate mutating voice tool calls per turn (~6s) with reset on interruption.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "voice AI agent architecture WebRTC",
+        "ephemeral tokens Gemini Live security",
+        "excaliflow live Shubham Saboo",
+        "insurance claim live agent team",
+        "voice tool call deduplication",
+        "awesome llm apps",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep08_voice_ai_three_architectures_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep08_voice_ai_three_architectures.png"
+    },
+    {
+      "ep_num": "09",
+      "slug": "generative_ui_and_sandboxed_builders",
+      "title": "S07 Ep 09: Generative UI Architectures (Shared-State Canvases, MCP App Iframes & E2B Sandboxes)",
+      "description": "An Operations team builds an AI dashboard generator that runs LLM-written React and Node code straight on its own host server; one buggy generated script leaks environment secrets and freezes every active session.\n\nIn Episode 09 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Generative UI: Shared State, MCP Apps & E2B Sandboxes using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- ai-dashboard-canvas-agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-dashboard-canvas-agent\n- mcp-apps-generative-ui-showcase: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/mcp-apps-generative-ui-showcase\n- ai-mcp-app-builder: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-mcp-app-builder\n- needle: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps/needle\n\nCHAPTERS\n0:00 The AI Dashboard Builder That Ran Generated Code On Prod\n0:49 Tier 1 & Tier 2: Shared-State Canvases & MCP Apps Iframes\n1:55 Tier 3: E2B Sandboxes & Never Mutating User Docs Unasked\n2:56 AI Default Trap vs. Isolated Generative UI\n3:33 Rich Interactive Surfaces Without Host Exposure\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever execute LLM-generated UI or app code on the host server: isolate generated code inside E2B sandboxes behind server access tokens, render MCP Apps widgets inside sandboxed iframes, sync co-edited canvases via one shared AG-UI state object, and never mutate user documents without an explicit click.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "generative UI architecture CopilotKit",
+        "MCP Apps SEP 1865 iframe",
+        "E2B sandbox LLM generated code",
+        "shared state AG UI agent frontend",
+        "awesome llm apps Shubham Saboo",
+        "AI dashboard canvas agent",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep09_generative_ui_and_sandboxed_builders_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep09_generative_ui_and_sandboxed_builders.png"
+    },
+    {
+      "ep_num": "10",
+      "slug": "blind_panels_and_elastic_agent_fleets",
+      "title": "S07 Ep 10: Multi-Agent Topologies (Blind Model Debate Panels & Elastic Snapshot Agent Fleets)",
+      "description": "A Risk team feeds one LLM's vendor review straight into a second LLM to 'double check it'; the second model blindly agrees with the first model's mistake, while 100 idle employee agents burn compute overnight.\n\nIn Episode 10 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Multi-Agent Topologies: Blind Panels & Elastic Fleets using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- llm_panel_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team\n- agent_substrate_fleet: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_substrate_fleet\n- ai_vc_due_diligence_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_vc_due_diligence_agent_team\n- ai_legal_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team\n\nCHAPTERS\n0:00 The Rubber-Stamp Reviewer & The 100 Idle Agent Servers\n0:46 Blind Panel + Anonymized Round 2 Debate\n1:43 Elastic Snapshot Fleets & Fast/Strong Pipelines\n3:02 AI Default Trap vs. Purpose-Built Multi-Agent Topologies\n3:38 Debate Blindly For Precision, Snapshot Idle Fleets For Cost\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nOnly add multi-agent complexity when justified by blind-spot elimination, role specialization, or elasticity: run critical multi-model reviews blindly in parallel before anonymized debate, route extraction vs synthesis to fast vs strong models, and snapshot idle stateful actors onto shared worker pools.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "multi agent topologies production",
+        "blind LLM panel anonymized debate",
+        "elastic actor snapshot agent fleet",
+        "eliminate LLM anchoring bias",
+        "awesome llm apps Shubham Saboo",
+        "multi agent architecture enterprise",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep10_blind_panels_and_elastic_agent_fleets_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep10_blind_panels_and_elastic_agent_fleets.png"
+    },
+    {
+      "ep_num": "11",
+      "slug": "agent_skills_plugins_and_5_tier_evals",
+      "title": "S07 Ep 11: Agent Skills, cross-IDE Plugins & The 5-Tier CI Eval Pyramid",
+      "description": "A team pastes a 12-page Markdown prompt into every developer's coding agent with zero CI checks; one wording tweak silently breaks skill triggering and sneaks an unapproved shell download across fifty laptops.\n\nIn Episode 11 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Agent Skills, Plugins & The 5-Tier Eval Pyramid using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- agent_skills/evals (5-Tier Eval Pyramid): https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/evals\n- advisor-orchestrator-worker: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/advisor-orchestrator-worker\n- self-improving-agent-skills: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/self-improving-agent-skills\n- plugins/open-capture: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture\n\nCHAPTERS\n0:00 The 12-Page Prompt Dump That Silently Broke Fifty Laptops\n0:59 The 5-Tier Skill Eval Pyramid (Four Tiers Are Free In CI)\n1:59 Tiered Execution, Self-Improving Loops & Privacy-First Plugins\n3:10 AI Default Trap vs. Eval-Gated Skills & Local-First Plugins\n3:46 Move Heavy Work To Scripts And Gate Every Skill In CI\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nShip coding-agent workflows as lean skills (SKILL.md + deterministic scripts/) or cross-IDE plugins with 100% local drafts and privacy redaction, mirror evals outside install payloads, and run Tiers 1 through 2b of the 5-Tier Eval Pyramid free on every commit.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "agent skills agentskills io",
+        "5 tier skill eval pyramid",
+        "coding agent plugins open capture",
+        "advisor orchestrator worker pattern",
+        "self improving agent skills",
+        "awesome llm apps Shubham Saboo",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep11_agent_skills_plugins_and_5_tier_evals_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep11_agent_skills_plugins_and_5_tier_evals.png"
+    },
+    {
+      "ep_num": "12",
+      "slug": "agent_frameworks_and_12_invariants",
+      "title": "S07 Ep 12: Choosing An AI Agent Framework + The 12 Universal Production Invariants",
+      "description": "A builder spends four weeks rewriting one internal workflow across three trending agent frameworks after social-media threads, while still shipping zero offline tests, zero spend caps, and zero refusal checks.\n\nIn Episode 12 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Choosing An Agent Framework & The 12 Production Invariants using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- ai_agent_framework_crash_course: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/ai_agent_framework_crash_course\n- ai_x402_paying_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/starter_ai_agents/ai_x402_paying_agent\n- awesome-llm-apps (155+ Production Modules): https://github.com/Shubhamsaboo/awesome-llm-apps\n\nCHAPTERS\n0:00 Four Weeks Of Framework Churn And Still Zero Offline Tests\n0:45 The 7-Option Framework Fit Map (Including Zero-Framework)\n1:54 Agent Economics (x402) & Offline-First Testability\n2:57 The 5-Layer Production Agent Verification Checklist\n3:46 Frameworks Rotate; The 12 Production Invariants Endure\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nPick the narrowest agent framework (or Zero-Framework stdlib) that fits the workload, build offline deterministic sample modes from day one, cap all paid loops and x402 spend on testnet first, and pass all 5 verification layers before shipping.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "Google ADK vs OpenAI Agents SDK",
+        "PydanticAI LangGraph CopilotKit zero framework",
+        "12 production AI agent invariants",
+        "x402 agent payments HTTP 402",
+        "AI agent testing checklist offline",
+        "awesome llm apps Shubham Saboo",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep12_agent_frameworks_and_12_invariants_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep12_agent_frameworks_and_12_invariants.png"
+    },
+    {
+      "ep_num": "13",
+      "slug": "streaming_ux_and_background_ai_jobs",
+      "title": "S07 Ep 13: Streaming AI UX vs. Background Job Queues (Eliminate Timeouts & Triple Clicks)",
+      "description": "A Procurement tool runs a 42-second contract analysis synchronously inside one HTTP POST; users stare at a frozen spinner, tap Submit three times, and trigger gateway timeouts plus triple LLM bills.\n\nIn Episode 13 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Streaming UX, Time-to-First-Token & Background AI Jobs using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- insurance_claim_live_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/insurance_claim_live_agent_team\n- ai-deep-research-agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-deep-research-agent\n\nCHAPTERS\n0:00 The 42-Second Frozen Spinner That Charged Three Times\n0:54 Under 8 Seconds: Stream Tokens & Live Step Cards\n1:58 Over 10 Seconds: Async Queues, 202 Accepted & Claim Tickets\n2:52 AI Default Trap vs. Latency-Split Execution\n3:34 Stream Fast Replies; Queue Heavy Thinking Behind 202\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever run multi-step AI workflows synchronously inside blocking HTTP requests: stream fast replies under 8 seconds for sub-second Time-to-First-Token, and enqueue slow >10s AI runs behind 202 Accepted with Idempotency-Key deduplication and explicit cancel controls.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "AI streaming UX time to first token",
+        "background AI jobs 202 accepted queue",
+        "prevent LLM HTTP timeout retries",
+        "async agent workflow architecture",
+        "awesome llm apps Shubham Saboo",
+        "enterprise AI latency design",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep13_streaming_ux_and_background_ai_jobs_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep13_streaming_ux_and_background_ai_jobs.png"
+    },
+    {
+      "ep_num": "14",
+      "slug": "model_routing_fast_vs_frontier",
+      "title": "S07 Ep 14: AI Model Routing Explained (Cut LLM Bills 90% With Fast + Frontier Tiers)",
+      "description": "A Customer Ops classifier sends 120,000 simple ticket-tagging requests a month to the priciest frontier reasoning model; the bill hits $9,600 monthly when a fast Flash-tier model gets 99.2% identical accuracy for $180.\n\nIn Episode 14 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Model Routing: Fast Cheap Models vs. Frontier Reasoning using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- advisor-orchestrator-worker: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/advisor-orchestrator-worker\n- ai_vc_due_diligence_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_vc_due_diligence_agent_team\n\nCHAPTERS\n0:00 The $9,600 Monthly Bill For Sorting Five Support Tags\n0:52 Task-Split Routing & Advisor-Orchestrator-Worker\n1:53 Keep Model IDs In Config & Prove Parity With Evals\n2:52 AI Default Trap vs. Eval-Backed Model Routing\n3:35 Use Fast Models For Volume, Frontier Models For Judgment\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever hardcode one frontier model for every step: route extraction, classification, and intent routing to fast low-cost models, reserve frontier reasoning strictly for complex synthesis or confidence-triggered escalations, and keep model IDs config-driven and eval-verified.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "AI model routing cost optimization",
+        "fast flash models vs frontier reasoning",
+        "advisor orchestrator worker pattern",
+        "cut enterprise LLM API bill",
+        "awesome llm apps Shubham Saboo",
+        "LLM FinOps architecture",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep14_model_routing_fast_vs_frontier_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep14_model_routing_fast_vs_frontier.png"
+    },
+    {
+      "ep_num": "15",
+      "slug": "token_budgets_caching_and_loop_caps",
+      "title": "S07 Ep 15: AI Token Budgets, Prompt Caching & Preventing Runaway Agent Loops",
+      "description": "An autonomous agent retries a broken vendor tool 47 times inside a loop while re-sending a 60,000-token handbook prefix on every single turn; one weekend bug burns $4,800 before Monday morning.\n\nIn Episode 15 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Token Budgets, Prompt Caching & Runaway Loop Caps using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- openai_remote_mcp_bridge: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/openai_remote_mcp_bridge\n- ai_agent_governance: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance\n\nCHAPTERS\n0:00 The 47-Turn Weekend Retry Loop That Cost $4,800\n0:56 Prompt Caching: Put Static Docs First, Dynamic Text Last\n1:51 Hard Step Caps, Bounded Payloads & Dollar Circuit Breakers\n2:44 AI Default Trap vs. Cached & Circuit-Broken Runtime\n3:25 Cache Static Prefixes And Cap Every Step, Byte & Dollar\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nBound every agent loop and token spend in deterministic code: place static context first for prompt caching, cap tool output sizes and max_steps (<= 8), break immediately on repeated tool errors, and enforce per-user and monthly hard dollar circuit breakers with 50/80/100% alerts.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "AI token budget circuit breaker",
+        "LLM prompt caching cost reduction",
+        "prevent runaway agent infinite loop",
+        "tool call budget max steps AI",
+        "awesome llm apps Shubham Saboo",
+        "FinOps LLM guardrails",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep15_token_budgets_caching_and_loop_caps_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep15_token_budgets_caching_and_loop_caps.png"
+    },
+    {
+      "ep_num": "16",
+      "slug": "golden_evaluation_datasets",
+      "title": "S07 Ep 16: Golden Evaluation Datasets Explained (Stop Vibes-Testing Your AI Apps)",
+      "description": "A PM tweaks two sentences in a system prompt to satisfy one VP's feedback; the app looks great on three manual chat prompts, ships Friday, and silently breaks refusal accuracy on 30% of real employee questions.\n\nIn Episode 16 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Golden Evaluation Datasets: Testing AI Before Shipping using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- agent_skills/evals: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/evals\n- always_on_hn_briefing_agent/tests/eval: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/always_on_hn_briefing_agent\n\nCHAPTERS\n0:00 The Two-Sentence Prompt Edit That Broke 30% Of Answers\n0:55 The 5 Must-Have Buckets In Every 50-Case Golden Dataset\n1:56 The Bug-To-Eval Flywheel: Never Suffer The Same Bug Twice\n2:56 AI Default Trap vs. Eval-Gated Releases\n3:32 No Prompt Edit Ships Without A Green Golden Score\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever ship a prompt, retrieval, or model change on manual vibes testing: maintain a Git-versioned 50+ case Golden Evaluation Dataset spanning happy paths, edge cases, must-refuse items, injections, and numeric traps, and gate merges on passing scores.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "golden evaluation dataset AI",
+        "stop vibes testing LLM apps",
+        "AI regression testing CI CD",
+        "evals before prompt edits",
+        "awesome llm apps Shubham Saboo",
+        "enterprise AI quality assurance",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep16_golden_evaluation_datasets_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep16_golden_evaluation_datasets.png"
+    },
+    {
+      "ep_num": "17",
+      "slug": "llm_judge_vs_deterministic_rubrics",
+      "title": "S07 Ep 17: LLM-as-a-Judge vs. Deterministic Rubrics (How To Grade AI Without Self-Bias)",
+      "description": "A team asks the exact same LLM that wrote an answer to grade itself from 1 to 10; it hands itself 9.4 across the board while missing wrong financial columns and broken policy citations.\n\nIn Episode 17 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through LLM-as-a-Judge vs. Deterministic Rubrics & Human Audits using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- llm_panel_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team\n- self-improving-agent-skills: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/self-improving-agent-skills\n\nCHAPTERS\n0:00 The Self-Grading Bot That Gave Itself 9.4 Out Of 10\n0:50 Layer 1: Deterministic Code Assertions Always Grade First\n1:44 Layer 2 & 3: Cross-Vendor Binary Judges & Human Calibration\n2:53 AI Default Trap vs. Calibrated 3-Layer Grading\n3:38 Grade With Code First, Binary Cross-Judges Second, Humans Third\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nGrade AI outputs deterministically in code first (schema, citations, math, refusals); reserve LLM-as-a-Judge strictly for binary PASS/FAIL rubrics on a cross-vendor model, and calibrate the judge monthly against real human expert grades.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "LLM as a judge best practices",
+        "deterministic rubrics vs LLM eval",
+        "binary pass fail AI grading",
+        "prevent LLM self preference bias",
+        "awesome llm apps Shubham Saboo",
+        "human audit AI calibration",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep17_llm_judge_vs_deterministic_rubrics_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep17_llm_judge_vs_deterministic_rubrics.png"
+    },
+    {
+      "ep_num": "18",
+      "slug": "prompt_versioning_and_silent_regressions",
+      "title": "S07 Ep 18: Prompt Versioning & Pinned Model Snapshots (Stop Silent AI Regressions)",
+      "description": "An ops lead edits a live prompt inside a web UI on Thursday without Git history, while a floating 'latest' model alias updates overnight; Friday morning JSON parsing crashes across 800 records with no way to roll back.\n\nIn Episode 18 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Prompt Versioning & Avoiding Silent Regressions using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- self-improving-agent-skills: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/self-improving-agent-skills\n- agent_skills/evals: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/evals\n\nCHAPTERS\n0:00 The Unversioned Thursday Edit That Broke Friday Morning\n0:51 Git-Tracked Prompts & Pinned Dated Model Snapshots\n1:54 Trace Stamping, Canary Flags & 10-Second Rollbacks\n2:49 AI Default Trap vs. Code-Disciplined Prompt Releases\n3:31 Every Prompt Change Earns A Diff, A Golden Pass, And A Tag\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nTreat prompts and tool schemas strictly as Git-versioned production code: pin exact dated model snapshots, prohibit live unreviewed prompt edits, stamp prompt_version and model_id on every trace, and ship edits behind Golden Evals plus canary flags.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "prompt versioning Git CI CD",
+        "pin LLM model snapshot version",
+        "prevent silent AI regression",
+        "canary rollout prompt changes",
+        "enterprise AI release management",
+        "awesome llm apps Shubham Saboo",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep18_prompt_versioning_and_silent_regressions_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep18_prompt_versioning_and_silent_regressions.png"
+    },
+    {
+      "ep_num": "19",
+      "slug": "ai_observability_traces_and_hallucinations",
+      "title": "S07 Ep 19: AI Observability Explained (Trace Prompts, RAG Chunks & Tool Calls Without Leaking PII)",
+      "description": "An executive reports a weird AI answer from yesterday at 2 PM; the app only logged 'HTTP 200 OK', leaving engineers blind to whether RAG missed the page, a tool timed out, or the LLM hallucinated.\n\nIn Episode 19 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through AI Observability: Tracing Prompts, Tool Calls & Hallucinations using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- ai_agent_governance: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance\n- ai_agent_framework_crash_course (OpenAI SDK Tracing): https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/ai_agent_framework_crash_course\n\nCHAPTERS\n0:00 Why 'HTTP 200 OK' Tells You Zero About A Bad AI Answer\n0:55 Anatomy Of A 60-Second PII-Scrubbed AI Trace\n1:58 Five Live AI Health Metrics That Catch Drift Early\n3:01 AI Default Trap vs. Scrubbed End-to-End Tracing\n3:39 If You Cannot Trace The Chunks And Tools, You Are Flying Blind\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nInstrument every AI turn with one PII-scrubbed structured trace linking prompt_version, model_id, retrieved chunk_ids/scores, tool policy verdicts, post-verifier checks, latency, and token cost, and alert on refusal spikes, verifier catches, and policy denies.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "AI observability LLM tracing",
+        "debug RAG hallucinations traceId",
+        "PII scrubbed AI logs production",
+        "LLM monitoring dashboard metrics",
+        "OpenAI Agents SDK tracing",
+        "awesome llm apps Shubham Saboo",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep19_ai_observability_traces_and_hallucinations_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep19_ai_observability_traces_and_hallucinations.png"
+    },
+    {
+      "ep_num": "20",
+      "slug": "privacy_pii_redaction_and_zdr",
+      "title": "S07 Ep 20: Enterprise AI Privacy (Zero Data Retention, PII Tokenization & Local Ollama)",
+      "description": "A team sends real employee SSNs and customer MSAs through a consumer-tier API key with 30-day vendor retention and human abuse review; Legal freezes the launch for four months.\n\nIn Episode 20 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Privacy, PII Redaction & Zero Data Retention (ZDR) using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- plugins/open-capture: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture\n- ai_legal_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team\n- local_hybrid_search_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag\n\nCHAPTERS\n0:00 The Consumer API Key That Froze A Launch For Four Months\n0:51 Ring 1 & Ring 2: Signed ZDR & Deterministic Pre-LLM Masking\n1:55 Ring 3: Private VPC & Local Models For Crown-Jewel Data\n2:53 AI Default Trap vs. 3-Ring Privacy Architecture\n3:31 Sign ZDR, Scrub Before Egress, And Keep Crown Jewels Private\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever send corporate or customer data over consumer LLM tiers: require signed Enterprise ZDR with regional residency, deterministically redact or tokenize PII before inference, apply two-pass redaction on screenshots/media, and keep Tier 3 crown-jewel workloads inside private VPC or local models.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "zero data retention ZDR enterprise AI",
+        "PII redaction before LLM API",
+        "two pass privacy redaction open capture",
+        "local Ollama sensitive legal documents",
+        "awesome llm apps Shubham Saboo",
+        "corporate AI privacy architecture",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep20_privacy_pii_redaction_and_zdr_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep20_privacy_pii_redaction_and_zdr.png"
+    },
+    {
+      "ep_num": "21",
+      "slug": "measuring_real_enterprise_ai_roi",
+      "title": "S07 Ep 21: Measuring Real Enterprise AI ROI (4 Metrics CFOs Trust Over Vanity Logins)",
+      "description": "Six months after celebrating 90% pilot logins, a CFO audits actual team throughput and discovers staff spend 12 minutes fact-checking every AI paragraph, leaving net cycle time completely flat.\n\nIn Episode 21 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through Measuring Real Enterprise AI ROI (Beyond Demo Vibes) using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- ai_legal_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team\n- plugins/open-capture: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture\n\nCHAPTERS\n0:00 The '90% Pilot Adoption' Bot That Saved Zero Minutes\n0:50 Four CFO-Grade AI ROI Metrics (And One Baseline Rule)\n1:57 Measure Edit Distance & Kill Low-ROI Bots Cleanly\n3:00 AI Default Trap vs. Unit-Economics AI Scorecard\n3:25 Baseline Early, Count Verified Outcomes, Scale What Retains\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever justify an enterprise AI app on chat counts or pilot logins: baseline pre-AI cycle time first, track Verified Completion Rate, End-to-End Cycle Time Delta, Cost-Per-Verified-Resolution, and 90-day retention, and sunset or pivot workflows that fail net ROI.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "measure enterprise AI ROI CFO",
+        "AI adoption vanity metrics trap",
+        "cost per verified resolution AI",
+        "human edit distance LLM metric",
+        "corporate AI business case",
+        "non technical AI product leader",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep21_measuring_real_enterprise_ai_roi_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep21_measuring_real_enterprise_ai_roi.png"
+    },
+    {
+      "ep_num": "22",
+      "slug": "enterprise_ai_launch_gate_capstone",
+      "title": "S07 Ep 22: The Complete Enterprise AI Launch Gate Checklist (Capstone + Drop-In AGENTS.md)",
+      "description": "Before opening any corporate AI app to 500 employees, run a calm 15-minute Launch Gate walkthrough across all 5 walls of the Supervised Junior Analyst Floor so Legal, InfoSec, FinOps, and Engineering all sign off together.\n\nIn Episode 22 of Production AI & Agentic Systems Deep Dive, Clara (Principal Architect) and Sam (Corporate Builder) walk through The Enterprise AI Launch Gate Capstone using the physical mental model: The Supervised Junior Analyst Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- awesome-llm-apps (155+ Open-Source Agent Implementations): https://github.com/Shubhamsaboo/awesome-llm-apps\n\nCHAPTERS\n0:00 Twenty-Two Episodes Complete: Walking The Full Analyst Floor\n0:48 Walls 1 & 2: Narrow Core, Typed Refusals & Post-Verification\n1:41 Walls 3 & 4: Scoped Governance, Ephemeral Auth, Cost & ZDR Privacy\n2:32 Wall 5: Versioned Releases, Scrubbed Traces, 5 Proofs & Real ROI\n3:38 Drop In The Series 07 AGENTS.md Pack And Build Fearlessly\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever launch a corporate AI app to production until all 5 Series 07 Launch Gate walls pass automated checks: narrow deterministic core, verified citations/math, scoped YAML-governed tools, ZDR privacy + spend circuit breakers, and versioned prompts gated by 5-layer offline and golden evals.\n\nPart of the free InWithYou Corporate Builder Channel (Production AI & Agentic Systems Deep Dive).",
+      "tags": [
+        "enterprise AI launch checklist",
+        "production AI agent architecture capstone",
+        "AI ARB InfoSec readiness gate",
+        "awesome llm apps Shubham Saboo",
+        "12 universal AI production invariants",
+        "AGENTS md AI guardrails",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s07_production_ai_agents/video/ep22_enterprise_ai_launch_gate_capstone_v3_1080p.mp4",
+      "thumbnail_path": "build/s07_production_ai_agents/thumbnails/ep22_enterprise_ai_launch_gate_capstone.png"
+    }
+  ]
+}

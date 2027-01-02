@@ -1,0 +1,407 @@
+{
+  "series_id": "s12",
+  "dir_name": "s12_build_it_right_s2_agentic",
+  "series_title": "Build It Right S2: Agentic & Vertical AI Apps",
+  "playlist_title": "Build It Right S2: Agentic & Vertical AI Apps (Free Corporate Builder Course)",
+  "playlist_description": "16 vertical agentic AI blueprints (17-32) spanning Voice/Camera Claims, Finance Verifiers, M&A Data Rooms, Multi-MCP DevOps, and HIPAA Triage. Free guides & drop-in AGENTS.md rules at https://github.com/slinsmaier/inwithyou-builder-channel",
+  "compilation": {
+    "title": "S12 FULL COURSE: Build It Right S2: Agentic & Vertical AI Apps (94 Min · 16 Eps)",
+    "description": "16 vertical agentic AI blueprints (17-32) spanning Voice/Camera Claims, Finance Verifiers, M&A Data Rooms, Multi-MCP DevOps, and HIPAA Triage.\n\nWatch all 16 episodes of Build It Right S2: Agentic & Vertical AI Apps back-to-back in one zero-fluff 94-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).\n\nFREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s12_build_it_right_s2_agentic\n- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & ATTRIBUTION\nAgentic architectures and production invariants in this series draw from Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Primary Repo: https://github.com/Shubhamsaboo/awesome-llm-apps\n- insurance_claim_live_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/insurance_claim_live_agent_team\n- excaliflow_live: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/excaliflow_live\n- financial_claim_verifier: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier\n- earnings_call_analyst_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/earnings_call_analyst_agent\n- ai-dashboard-canvas-agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-dashboard-canvas-agent\n- mcp-apps-generative-ui-showcase: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/mcp-apps-generative-ui-showcase\n- ai-mcp-app-builder: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-mcp-app-builder\n- llm_panel_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team\n- Full 59-Episode Credit Index: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/series/s07_production_ai_agents/AWESOME_LLM_APPS_ATTRIBUTION.md\n\nFULL COURSE CHAPTERS\n0:00 Ep 01: Blueprint 17: Live Voice & Camera Insurance / Warranty Intake Desk\n7:15 Ep 02: Blueprint 18: Month-End Finance Close & Earnings Claim Verifier\n13:43 Ep 03: Blueprint 19: Sandboxed Executive Dashboard & Generative UI Canvas\n20:17 Ep 04: Blueprint 20: Blind-Panel M&A & Legal Due Diligence Data Room\n27:09 Ep 05: Blueprint 21: Guarded Customer Support Triage & Auto-Refund Agent\n33:52 Ep 06: Blueprint 22: Least-Privilege Multi-MCP DevOps & On-Call Copilot\n40:19 Ep 07: Blueprint 23: Cross-Modal Supply Chain, Shipping Docs & Video QA Assistant\n46:52 Ep 08: Blueprint 24: Internal Agent Skill Factory, Plugin Hub & 5-Tier Eval CI\n53:29 Ep 09: Blueprint 25: Pay-Per-Call x402 Market & Patent Research Agent\n58:51 Ep 10: Blueprint 26: Inline Browser-Extension Compliance & Writing Evaluator\n1:03:38 Ep 11: Blueprint 27: Autonomous Enterprise Account Dossier & Deep Research Canvas\n1:08:31 Ep 12: Blueprint 28: Local-First Private HR Recruiting & Resume Screening Team\n1:13:30 Ep 13: Blueprint 29: Regulated Healthcare & HIPAA Clinical Intake Triage Desk\n1:18:33 Ep 14: Blueprint 30: Real-Time Treasury Wire & Fraud Anomaly Command Desk\n1:24:00 Ep 15: Blueprint 31: Multi-Hop Knowledge Graph Enterprise Search & Explorer\n1:29:00 Ep 16: Blueprint 32 (Finale): The 12 Universal Production Agent Invariants & 5-Layer Test Gate\n\nPart of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).",
+    "tags": [
+      "inwithyou",
+      "corporate builders",
+      "non technical builders",
+      "system architecture",
+      "AI coding",
+      "enterprise AI",
+      "full course",
+      "s12",
+      "Build It Right S2"
+    ],
+    "category_id": "27",
+    "video_path": "build/s12_build_it_right_s2_agentic/video/s12_build_it_right_s2_agentic_full_compilation_1080p.mp4",
+    "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/s12_build_it_right_s2_agentic_full_compilation.png",
+    "duration_sec": 5658.93,
+    "chapter_count": 16,
+    "chapters": [
+      {
+        "timestamp": "0:00",
+        "start_sec": 0,
+        "ep_num": "01",
+        "title": "Blueprint 17: Live Voice & Camera Insurance / Warranty Intake Desk"
+      },
+      {
+        "timestamp": "7:15",
+        "start_sec": 434.72,
+        "ep_num": "02",
+        "title": "Blueprint 18: Month-End Finance Close & Earnings Claim Verifier"
+      },
+      {
+        "timestamp": "13:43",
+        "start_sec": 822.83,
+        "ep_num": "03",
+        "title": "Blueprint 19: Sandboxed Executive Dashboard & Generative UI Canvas"
+      },
+      {
+        "timestamp": "20:17",
+        "start_sec": 1216.52,
+        "ep_num": "04",
+        "title": "Blueprint 20: Blind-Panel M&A & Legal Due Diligence Data Room"
+      },
+      {
+        "timestamp": "27:09",
+        "start_sec": 1628.93,
+        "ep_num": "05",
+        "title": "Blueprint 21: Guarded Customer Support Triage & Auto-Refund Agent"
+      },
+      {
+        "timestamp": "33:52",
+        "start_sec": 2031.5,
+        "ep_num": "06",
+        "title": "Blueprint 22: Least-Privilege Multi-MCP DevOps & On-Call Copilot"
+      },
+      {
+        "timestamp": "40:19",
+        "start_sec": 2418.88,
+        "ep_num": "07",
+        "title": "Blueprint 23: Cross-Modal Supply Chain, Shipping Docs & Video QA Assistant"
+      },
+      {
+        "timestamp": "46:52",
+        "start_sec": 2812.23,
+        "ep_num": "08",
+        "title": "Blueprint 24: Internal Agent Skill Factory, Plugin Hub & 5-Tier Eval CI"
+      },
+      {
+        "timestamp": "53:29",
+        "start_sec": 3209.14,
+        "ep_num": "09",
+        "title": "Blueprint 25: Pay-Per-Call x402 Market & Patent Research Agent"
+      },
+      {
+        "timestamp": "58:51",
+        "start_sec": 3531.41,
+        "ep_num": "10",
+        "title": "Blueprint 26: Inline Browser-Extension Compliance & Writing Evaluator"
+      },
+      {
+        "timestamp": "1:03:38",
+        "start_sec": 3818.11,
+        "ep_num": "11",
+        "title": "Blueprint 27: Autonomous Enterprise Account Dossier & Deep Research Canvas"
+      },
+      {
+        "timestamp": "1:08:31",
+        "start_sec": 4111.44,
+        "ep_num": "12",
+        "title": "Blueprint 28: Local-First Private HR Recruiting & Resume Screening Team"
+      },
+      {
+        "timestamp": "1:13:30",
+        "start_sec": 4410.24,
+        "ep_num": "13",
+        "title": "Blueprint 29: Regulated Healthcare & HIPAA Clinical Intake Triage Desk"
+      },
+      {
+        "timestamp": "1:18:33",
+        "start_sec": 4713.36,
+        "ep_num": "14",
+        "title": "Blueprint 30: Real-Time Treasury Wire & Fraud Anomaly Command Desk"
+      },
+      {
+        "timestamp": "1:24:00",
+        "start_sec": 5039.64,
+        "ep_num": "15",
+        "title": "Blueprint 31: Multi-Hop Knowledge Graph Enterprise Search & Explorer"
+      },
+      {
+        "timestamp": "1:29:00",
+        "start_sec": 5340.5,
+        "ep_num": "16",
+        "title": "Blueprint 32 (Finale): The 12 Universal Production Agent Invariants & 5-Layer Test Gate"
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "ep_num": "01",
+      "slug": "live_voice_and_camera_claims_desk",
+      "title": "Build It Right S2 Ep 01: Live Voice & Camera Claims Intake Blueprint (WebRTC + Async ADK Team)",
+      "description": "Insurance, warranty, and equipment-rental teams lose millions in slow manual phone intake and blurry emailed photos. Clara and Sam architect a real-time Voice & Camera Intake Desk inspired by Shubham Saboo's awesome-llm-apps (`insurance_claim_live_agent_team` & `excaliflow_live`): thin backend ephemeral WebRTC token minting, live voice + throttled camera frame grounding, per-turn tool deduplication, shared Postgres field notebook, and an async ADK compliance team compiling a human-adjuster packet.\n\nIn Episode 01 of Build It Right S2: Agentic & Vertical AI Apps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 17: Live Voice & Camera Insurance / Warranty Intake Desk using the physical mental model: Emergency Room Triage Nurse Handing a Structured Chart to the Claims Back Office.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- insurance_claim_live_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/insurance_claim_live_agent_team\n- excaliflow_live: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/excaliflow_live\n\nCHAPTERS\n0:00 The Napkin Request: Replacing 45-Minute Hold Queues & Blurry Photos\n1:21 The Core Architecture Split: Real-Time WebRTC vs. Async Background Team\n2:38 Security Gate 1: Never Ship LLM API Keys to the Browser\n3:35 Voice Tool Physics: 5 Coarse Tools + 6-Second Per-Turn Deduplication\n4:34 Data Vault: Postgres Field Notebook + Encrypted Object Storage Photos\n5:19 The Async ADK Back Office & Human Adjuster Authority Gate\n6:09 Blocking Demo Voice Bot vs. Two-Speed Enterprise Claims Desk\n6:41 Blueprint 17 Approved: Live Triage Front Desk, Async Compliance Vault\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nArchitect live voice + camera workflows at Two Speeds: mint ephemeral interaction-scoped WebRTC tokens server-side with coarse deduplicated tools, and decouple all slow policy, fraud, and compliance assembly into an async background team behind a human approval gate.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right S2: Agentic & Vertical AI Apps).",
+      "tags": [
+        "voice ai claims intake architecture",
+        "gemini live webrtc ephemeral tokens",
+        "live voice plus async adk agent team",
+        "awesome llm apps shubham saboo",
+        "multimodal camera insurance ai blueprint",
+        "build it right corporate ai",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s12_build_it_right_s2_agentic/video/ep01_live_voice_and_camera_claims_desk_v3_1080p.mp4",
+      "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/ep01_live_voice_and_camera_claims_desk.png"
+    },
+    {
+      "ep_num": "02",
+      "slug": "autonomous_month_end_finance_verifier",
+      "title": "Build It Right S2 Ep 02: Finance Close & Earnings Narrative Verifier (Deterministic Post-Check)",
+      "description": "Every month-end close, FP&A teams spend four stressful nights explaining budget variances across 25 business units. When a team asks an LLM to draft the CFO board memo, the model pulls the right spreadsheet tab yet picks Q2 instead of Q3 and miscomputes YoY margin by 140 basis points. Inspired by Shubham Saboo's awesome-llm-apps (`financial_claim_verifier` & `earnings_call_analyst_agent`), Clara and Sam build a bullet-proof Finance Close Verifier.\n\nIn Episode 02 of Build It Right S2: Agentic & Vertical AI Apps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 18: Month-End Finance Close & Earnings Claim Verifier using the physical mental model: Forensic CPA Red-Penciling Every Draft Footnote Against the Signed General Ledger.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- financial_claim_verifier: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier\n- earnings_call_analyst_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/earnings_call_analyst_agent\n\nCHAPTERS\n0:00 The Napkin Request: Turning 4 Nights of Variance Memos Into 40 Minutes\n1:15 The Core Discovery: Perfect Retrieval Still Fails Without Post-Verification\n2:10 Layer 1 & 2: Certified Ledger Snapshot + Quote-Anchored Context\n2:55 Layer 3: The Post-Generation Deterministic Financial Claim Verifier\n3:59 Invariant 12 in Action: Hide Unresolved Chrome Instead of Fabricating\n4:40 Vault Schema, SOX Audit Trail & Zero-Data-Retention Security\n5:31 Raw Spreadsheet Chat vs. Verified CPA Close Workbench\n5:54 Blueprint 18 Approved: Compute in SQL, Verify Every Digit in Python\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever trust LLM arithmetic or table column reads in financial reporting. Compute every KPI deterministically in SQL/Python, run a post-generation Financial Claim Verifier over every draft number and period, and hide unresolved explanations for human input.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right S2: Agentic & Vertical AI Apps).",
+      "tags": [
+        "finance close ai verifier architecture",
+        "financial claim verifier deterministic check",
+        "fp and a variance narrative llm",
+        "earnings call analyst quote timestamps",
+        "awesome llm apps shubham saboo",
+        "build it right corporate ai",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s12_build_it_right_s2_agentic/video/ep02_autonomous_month_end_finance_verifier_v3_1080p.mp4",
+      "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/ep02_autonomous_month_end_finance_verifier.png"
+    },
+    {
+      "ep_num": "03",
+      "slug": "sandboxed_exec_bi_dashboard_builder",
+      "title": "Build It Right S2 Ep 03: Generative UI Executive Canvas (AG-UI + MCP Apps + E2B Sandboxes)",
+      "description": "Executives hate waiting three weeks for BI analysts to modify a chart filter, yet letting an LLM generate and execute arbitrary Python/JS visualization code on your host server is an instant Remote Code Execution (RCE) disaster. Inspired by Shubham Saboo's awesome-llm-apps (`ai-dashboard-canvas-agent`, `mcp-apps-generative-ui-showcase`, and `ai-mcp-app-builder`), Clara and Sam build a safe co-edited Generative UI Executive Canvas.\n\nIn Episode 03 of Build It Right S2: Agentic & Vertical AI Apps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 19: Sandboxed Executive Dashboard & Generative UI Canvas using the physical mental model: Architects Co-Drawing on a Glass Whiteboard Behind an Armored Sandbox Wall.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- ai-dashboard-canvas-agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-dashboard-canvas-agent\n- mcp-apps-generative-ui-showcase: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/mcp-apps-generative-ui-showcase\n- ai-mcp-app-builder: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-mcp-app-builder\n\nCHAPTERS\n0:00 The Napkin Request: Killing the 3-Week BI Dashboard Ticket Queue\n1:17 Tier 1 (85% of Needs): Shared-State AG-UI Typed Canvas (Zero Raw Code!)\n2:14 Tier 2 (Rich Tool Widgets): MCP Apps (SEP-1865) Sandboxed Iframes\n3:04 Tier 3 (Ad-Hoc Custom Scripts): Ephemeral E2B Micro-VM Sandboxes\n4:03 The Data Layer: Read-Only Semantic SQL + Tenant RLS (No Raw Table Soup!)\n4:46 Saving, Sharing & Exporting Boards Without Breaking Permissions\n5:22 Host `eval()` Chaos vs. 3-Tier Sandboxed Executive Canvas\n5:57 Blueprint 19 Approved: Typed AG-UI First, Sandboxed Iframes & E2B Only\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever execute LLM-generated code on your app server or inject raw AI HTML into your authenticated DOM. Prefer typed AG-UI shared state, isolate custom widgets in cookie-less MCP Apps iframes, and run dynamic scripts strictly inside ephemeral E2B sandboxes.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right S2: Agentic & Vertical AI Apps).",
+      "tags": [
+        "generative ui executive dashboard architecture",
+        "copilotkit ag ui shared state python adk",
+        "mcp apps sep 1865 sandboxed iframe",
+        "e2b sandbox llm code execution security",
+        "awesome llm apps shubham saboo",
+        "build it right corporate ai",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s12_build_it_right_s2_agentic/video/ep03_sandboxed_exec_bi_dashboard_builder_v3_1080p.mp4",
+      "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/ep03_sandboxed_exec_bi_dashboard_builder.png"
+    },
+    {
+      "ep_num": "04",
+      "slug": "blind_panel_ma_legal_data_room",
+      "title": "Build It Right S2 Ep 04: Blind Multi-Agent M&A Data Room (3-Vendor Debate + Elastic Fleet)",
+      "description": "During a $120M acquisition with a 14-day exclusivity clock, Corp Dev and outside counsel must screen 1,800 vendor contracts, IP assignments, and change-of-control clauses. Relying on one single LLM misses subtle liabilities and exhibits blind spots, while letting models see each other's drafts causes groupthink anchoring. Inspired by Shubham Saboo's awesome-llm-apps (`llm_panel_agent_team`, `ai_legal_agent_team`, and `agent_substrate_fleet`), Clara and Sam build a Blind-Panel Due Diligence Data Room.\n\nIn Episode 04 of Build It Right S2: Agentic & Vertical AI Apps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 20: Blind-Panel M&A & Legal Due Diligence Data Room using the physical mental model: Three Independent Law Firms Reviewing Sealed Binders Before Anonymized Cross-Examination.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- llm_panel_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team\n- ai_legal_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team\n- agent_substrate_fleet: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_substrate_fleet\n\nCHAPTERS\n0:00 The Napkin Request: Screening 1,800 M&A Contracts Inside 14 Days\n1:20 Round 1 & Round 2: Eliminating Both Single-Model Blind Spots & Groupthink\n2:30 Zero-Data-Retention, Local Ollama Tier & Deal-Walled Vaults\n3:25 Compute Economics: Elastic Snapshot Fleets (Don't Pay for Idle Waiters!)\n4:17 Deterministic Routing & Cost Tiering Across 1,800 Documents\n5:02 The Human Counsel Liability Boundary & Clean Deal Destruction\n5:54 Single-Model Skim vs. Blind-Panel Elastic Data Room\n6:19 Blueprint 20 Approved: Blind Fan-Out, Anonymized Debate, Deal Vaults\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nFor high-stakes M&A, legal, and compliance reviews, eliminate single-model blind spots and anchoring bias via Round-1 blind parallel multi-vendor review followed by anonymized Round-2 cross-examination, strictly inside per-deal ZDR/RLS vaults under human counsel sign-off.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right S2: Agentic & Vertical AI Apps).",
+      "tags": [
+        "blind llm panel multi agent review",
+        "m and a due diligence ai architecture",
+        "ai legal data room zero data retention",
+        "elastic agent snapshot fleet architecture",
+        "awesome llm apps shubham saboo",
+        "build it right corporate ai",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s12_build_it_right_s2_agentic/video/ep04_blind_panel_ma_legal_data_room_v3_1080p.mp4",
+      "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/ep04_blind_panel_ma_legal_data_room.png"
+    },
+    {
+      "ep_num": "05",
+      "slug": "guarded_support_triage_and_refund_agent",
+      "title": "Build It Right S2 Ep 05: Guarded Support & Refund Agent Blueprint (YAML Policy + $50 Hard Cap)",
+      "description": "Support teams field thousands of repetitive billing credits, duplicate-charge refunds, and order-status tickets every week. Giving an AI bot direct Stripe refund access without deterministic policy walls invites jailbreaks, double refunds, and hallucinated promises. Inspired by Shubham Saboo's awesome-llm-apps (`ai_agent_governance`, `agentic_typed_rag_pydanticai`, and `ai_chess_agent`), Clara and Sam build a rock-solid Guarded Support & Refund Agent.\n\nIn Episode 05 of Build It Right S2: Agentic & Vertical AI Apps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 21: Guarded Customer Support Triage & Auto-Refund Agent using the physical mental model: Bank Teller Behind Bulletproof Glass With a Hard $50 Counter Limit.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- ai_agent_governance: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance\n- agentic_typed_rag_pydanticai: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai\n- ai_chess_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/autonomous_game_playing_agent_apps/ai_chess_agent\n\nCHAPTERS\n0:00 The Napkin Request: Automating 70% of Support Tickets Without Getting Robbed\n1:07 Policy vs. Physics: The Deterministic Proxy Pattern\n2:22 Declarative YAML Governance Rules (Readable by Finance, Legal & InfoSec!)\n3:15 Zero Hallucinated Policy Promises: Typed Citation RAG & Refusal Floor\n4:02 Idempotency & Concurrency: Stopping Double-Tap & Retry Double Refunds\n4:50 Global Circuit Breaker & 1-Tap Human Escalation Desk\n5:36 Prompt-Only Support Bot vs. Bulletproof YAML Policy Desk\n6:08 Blueprint 21 Approved: LLM Proposes, YAML Enforces, Postgres Locks\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever give an LLM direct money-moving authority governed only by prompt prose. Treat the LLM strictly as an untrusted proposer behind a declarative YAML policy proxy enforcing ownership, hard dollar/velocity caps, daily circuit breakers, and Postgres idempotency.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right S2: Agentic & Vertical AI Apps).",
+      "tags": [
+        "ai customer support refund agent architecture",
+        "declarative yaml agent governance cap",
+        "typed rag refusal pydanticai support bot",
+        "stripe refund idempotency key ai agent",
+        "awesome llm apps shubham saboo",
+        "build it right corporate ai",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s12_build_it_right_s2_agentic/video/ep05_guarded_support_triage_and_refund_agent_v3_1080p.mp4",
+      "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/ep05_guarded_support_triage_and_refund_agent.png"
+    },
+    {
+      "ep_num": "06",
+      "slug": "multi_mcp_devops_and_oncall_copilot",
+      "title": "Build It Right S2 Ep 06: Multi-MCP DevOps & On-Call Copilot (Scoped Routers + Read-Only Bot Team)",
+      "description": "When alerts fire at 2 AM or pull requests pile up before release, engineers waste 40 minutes tab-hopping across Datadog, GitHub, PagerDuty, Jira, and AWS CloudWatch. Connecting all 6 MCP servers to one single mega-agent creates massive schema bloat and catastrophic blast radius if a tool call goes wrong. Inspired by Shubham Saboo's awesome-llm-apps (`multi_mcp_agent_router`, `openai_remote_mcp_bridge`, and `ai_pr_review_agent_team`), Clara and Sam build a Least-Privilege Multi-MCP DevOps Copilot.\n\nIn Episode 06 of Build It Right S2: Agentic & Vertical AI Apps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 22: Least-Privilege Multi-MCP DevOps & On-Call Copilot using the physical mental model: Hospital Specialist Referral Desk Giving Each Doctor Only Their Own Instruments.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- multi_mcp_agent_router: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/multi_mcp_agent_router\n- openai_remote_mcp_bridge: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/openai_remote_mcp_bridge\n- ai_pr_review_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_pr_review_agent_team\n\nCHAPTERS\n0:00 The Napkin Request: Cutting 2 AM On-Call Triage From 40 Minutes to 4\n1:22 Why Mega-Agents Fail on MCP (Schema Bloat + Blast Radius)\n2:20 The Framework-Free Bounded MCP Bridge (Allowlists, Truncation & Budgets)\n3:20 The Read-Only Autonomous QA & PR Review Team + Shared Verdict Store\n4:18 Observability, PII Log Scrubbing & Incident Action Drafts\n5:00 Offline Testing & Keyless CI Tool-Allowlist Audits\n5:34 All-Keys Mega-Agent vs. Least-Privilege Scoped Specialists\n5:54 Blueprint 22 Approved: Route Narrowly, Allowlist Read-Only, Bound Everything\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever attach all corporate MCP servers to one mega-agent. Route intent to least-privilege specialists mounting only read-only allowlisted tools with bounded payload truncation, hard call budgets, and human-approved drafts for any change.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right S2: Agentic & Vertical AI Apps).",
+      "tags": [
+        "multi mcp agent router architecture",
+        "least privilege mcp devops copilot",
+        "openai remote mcp bridge tool budget",
+        "autonomous pr review agent team",
+        "awesome llm apps shubham saboo",
+        "build it right corporate ai",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s12_build_it_right_s2_agentic/video/ep06_multi_mcp_devops_and_oncall_copilot_v3_1080p.mp4",
+      "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/ep06_multi_mcp_devops_and_oncall_copilot.png"
+    },
+    {
+      "ep_num": "07",
+      "slug": "cross_modal_supply_chain_and_factory_qa",
+      "title": "Build It Right S2 Ep 07: Cross-Modal Supply Chain & Factory Video QA (Gemini Embedding 2 + KG RAG)",
+      "description": "Global logistics, manufacturing, and warehouse ops do not live inside clean text documents: truth is scattered across scanned Bills of Lading, pallet damage photos, forklift camera clips, and supplier shift-handoff voice memos. Traditional OCR pipelines strip diagrams, miss damaged seals, and lose multi-hop supplier links. Inspired by Shubham Saboo's awesome-llm-apps (`multimodal_agentic_rag`, `multimodal_video_moment_finder`, and `knowledge_graph_rag_citations`), Clara and Sam build a Cross-Modal Supply Chain QA Hub.\n\nIn Episode 07 of Build It Right S2: Agentic & Vertical AI Apps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 23: Cross-Modal Supply Chain, Shipping Docs & Video QA Assistant using the physical mental model: Customs Inspector Matching Bill of Lading, X-Ray Photo & Dock Camera Timestamp Together.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- multimodal_agentic_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/multimodal_agentic_rag\n- multimodal_video_moment_finder: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps/multimodal_video_moment_finder\n- knowledge_graph_rag_citations: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/knowledge_graph_rag_citations\n\nCHAPTERS\n0:00 The Napkin Request: Tracing One Defective Batch Across 4 Media Types\n1:18 Why OCR Chains Break on Real Physical Operations\n2:22 Video Ingestion Without Blowing Up Compute (1fps Keyframes + S3 Pointers)\n3:13 Multi-Hop Recall Queries: Adding a Provenance Knowledge Graph\n4:14 Clean Operator UX: Separate Citations From Prose & Jump-to-Timestamp\n5:03 Deterministic Recall Verification & Retention Governance\n5:40 Lossy OCR Chains vs. Unified Cross-Modal Graph Hub\n6:01 Blueprint 23 Approved: Native Cross-Modal Embeds + Provenance Graph\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nFor physical operations spanning PDFs, images, audio, and video, embed modalities natively into one shared vector space instead of lossy OCR chains, pair with a provenance-linked entity graph for multi-hop recall queries, and render media citations separately from prose.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right S2: Agentic & Vertical AI Apps).",
+      "tags": [
+        "multimodal agentic rag supply chain",
+        "gemini embedding 2 pdf image video search",
+        "multimodal video moment finder warehouse",
+        "knowledge graph rag passage provenance",
+        "awesome llm apps shubham saboo",
+        "build it right corporate ai",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s12_build_it_right_s2_agentic/video/ep07_cross_modal_supply_chain_and_factory_qa_v3_1080p.mp4",
+      "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/ep07_cross_modal_supply_chain_and_factory_qa.png"
+    },
+    {
+      "ep_num": "08",
+      "slug": "corporate_agent_skill_factory_and_eval_ci",
+      "title": "Build It Right S2 Ep 08: Corporate Agent Skills, Cross-IDE Plugins & 5-Tier Eval CI Blueprint",
+      "description": "Once 200 employees adopt Antigravity, Claude Code, Codex, and Cursor, every team starts pasting stale 400-line prompt docs into Slack with zero version control, zero security review, and zero testing. Inspired by Shubham Saboo's awesome-llm-apps (`agent_skills/evals`, `advisor-orchestrator-worker`, `self-improving-agent-skills`, and `plugins/open-capture`), Clara and Sam build a portable Corporate Skill Factory with a 5-Tier CI Eval Pyramid.\n\nIn Episode 08 of Build It Right S2: Agentic & Vertical AI Apps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 24: Internal Agent Skill Factory, Plugin Hub & 5-Tier Eval CI using the physical mental model: Aviation Flight Simulator Testing Every Autopilot Software Patch Before Fleet Rollout.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- agent_skills/evals: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/evals\n- advisor-orchestrator-worker: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/advisor-orchestrator-worker\n- self-improving-agent-skills: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/self-improving-agent-skills\n- plugins/open-capture: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture\n\nCHAPTERS\n0:00 The Napkin Request: Taming 80 Ad-Hoc Company Prompts Across 4 AI IDEs\n1:21 Packaging Standard: Lean `SKILL.md` + Deterministic `scripts/` + Cross-IDE `plugin.json`\n2:37 The 5-Tier Skill Eval Pyramid Running on Every CI Pull Request\n3:36 Model Tiering Inside Skills: Advisor-Orchestrator-Worker\n4:21 Controlled Self-Improving Skills (Offline Optimization Loop + Human Merge)\n5:01 Governance, Version Pinning & Instant Skill Kill Switch\n5:35 Slack Prompt Chaos vs. Governed Cross-IDE Skill Factory\n6:01 Blueprint 24 Approved: Lean Skills, Bundled Scripts, 5-Tier CI\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nTreat corporate agent skills and plugins like production software: bundle deterministic `scripts/` inside lean cross-IDE `SKILL.md` packages, keep evals out of install payloads, gate merges on a 5-Tier Eval Pyramid (including security scans and negative-trigger tests), and default to local human drafts.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right S2: Agentic & Vertical AI Apps).",
+      "tags": [
+        "agent skills architecture agentskills io",
+        "5 tier agent skill eval pyramid ci",
+        "cross ide coding agent plugin json",
+        "advisor orchestrator worker model tiering",
+        "awesome llm apps shubham saboo",
+        "build it right corporate ai",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s12_build_it_right_s2_agentic/video/ep08_corporate_agent_skill_factory_and_eval_ci_v3_1080p.mp4",
+      "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/ep08_corporate_agent_skill_factory_and_eval_ci.png"
+    },
+    {
+      "ep_num": "09",
+      "slug": "x402_pay_per_call_research_agent",
+      "title": "Build It Right S2 Ep 09: Pay-Per-Call x402 Research Agent & Treasury Cap Blueprint",
+      "description": "Strategy and IP teams pay $180,000 a year for six rigid market-data subscriptions they barely open twice a month. Inspired by Shubham Saboo's awesome-llm-apps (`ai_x402_paying_agent`), Clara and Sam build a pay-per-call HTTP 402 research agent backed by strict testnet mocks, deterministic spend caps, and Finance-ready ledger receipts.\n\nIn Episode 09 of Build It Right S2: Agentic & Vertical AI Apps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 25: Pay-Per-Call x402 Market & Patent Research Agent using the physical mental model: Prepaid Corporate Toll Transponder With a Hard Daily Spending Ceiling.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- ai_x402_paying_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/starter_ai_agents/ai_x402_paying_agent\n\nCHAPTERS\n0:00 The Napkin Request: Killing $180K in Idle Seat Subscriptions\n1:08 How HTTP 402 Negotiation Actually Works Under the Hood\n1:58 The Deterministic Treasury Policy Gate (Zero LLM Trust)\n2:46 Zero-Cost Offline Testing: Local seller.py + Base Sepolia Testnet\n3:33 Handling Price Spikes & Graceful Fallback Without Crashing\n4:08 ARB & Finance Sign-Off: 5 Non-Negotiable x402 Controls\n4:45 Takeaway: Your 30-Second x402 Builder Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nTreat autonomous x402 agent payments like corporate procurement cards: keep private keys strictly server-side, enforce vendor allowlists plus per-call and daily caps in deterministic code, develop against local mocks and testnets, and log every signed receipt.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right S2: Agentic & Vertical AI Apps).",
+      "tags": [
+        "x402 agent payments architecture",
+        "http 402 payment required ai agent",
+        "ai agent spend cap treasury",
+        "awesome llm apps shubham saboo",
+        "build it right corporate ai",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s12_build_it_right_s2_agentic/video/ep09_x402_pay_per_call_research_agent_v3_1080p.mp4",
+      "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/ep09_x402_pay_per_call_research_agent.png"
+    },
+    {
+      "ep_num": "10",
+      "slug": "inline_browser_policy_and_writing_copilot",
+      "title": "Build It Right S2 Ep 10: Inline Browser Extension Policy Evaluator (Highlight First, Zero Auto-Edi",
+      "description": "Sales reps and marketers accidentally paste unapproved ROI guarantees, restricted customer names, or compliance violations into Gmail, LinkedIn, and Google Docs before Legal ever sees them. Inspired by Shubham Saboo's awesome-llm-apps (`needle` and `ripple`), Clara and Sam build a fast, non-intrusive browser evaluator that waits for typing pauses, highlights risky passages first, and never mutates text without an explicit click.\n\nIn Episode 10 of Build It Right S2: Agentic & Vertical AI Apps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 26: Inline Browser-Extension Compliance & Writing Evaluator using the physical mental model: Quiet Copy Editor Leaving Sticky Flags In The Margin Without Touching Your Pen.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- needle: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps/needle\n- ripple: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps/ripple\n\nCHAPTERS\n0:00 The Napkin Request: Stopping Unapproved Claims Before Send\n1:00 Debounced Diff Triggering (Why Keystroke Calls Melt Budgets)\n1:46 Highlight First, Stream Suggestion, Click To Mutate\n2:26 Browser Extension InfoSec: Zero Keys & Narrow Domain Scope\n3:13 Policy Updates Without Re-Publishing Through the Chrome Web Store\n3:44 Metrics That Prove Value Without Spying On Employees\n4:16 Takeaway: Quiet, Scoped, Click-Only Assistance\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nIn embedded browser writing copilots, trigger on debounced diffs via an authenticated server proxy, scope `host_permissions` strictly to approved work domains, highlight affected spans first, and never mutate user text without an explicit click.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right S2: Agentic & Vertical AI Apps).",
+      "tags": [
+        "browser extension ai evaluator architecture",
+        "needle ripple awesome llm apps",
+        "compliance writing copilot chrome extension",
+        "debounced diff evaluation llm",
+        "awesome llm apps shubham saboo",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s12_build_it_right_s2_agentic/video/ep10_inline_browser_policy_and_writing_copilot_v3_1080p.mp4",
+      "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/ep10_inline_browser_policy_and_writing_copilot.png"
+    },
+    {
+      "ep_num": "11",
+      "slug": "deep_research_account_dossier_canvas",
+      "title": "Build It Right S2 Ep 11: Enterprise Account Dossier & Deep Research Canvas Blueprint",
+      "description": "Account executives spend six hours before every major enterprise pitch piecing together 10-K filings, executive interviews, tech-stack signals, and past CRM notes into a messy slide deck. Inspired by Shubham Saboo's awesome-llm-apps (`ai-deep-research-agent` and `ai_vc_due_diligence_agent_team`), Clara and Sam build a shared-state Deep Research Canvas with tiered specialist models, live step streaming, and strict citation pinning.\n\nIn Episode 11 of Build It Right S2: Agentic & Vertical AI Apps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 27: Autonomous Enterprise Account Dossier & Deep Research Canvas using the physical mental model: War-Room Research Desk Pinning Verified Evidence Cards Onto One Shared Glass Wall.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- ai-deep-research-agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-deep-research-agent\n- ai_vc_due_diligence_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_vc_due_diligence_agent_team\n\nCHAPTERS\n0:00 The Napkin Request: Killing 6-Hour Pre-Call Research Fire Drills\n1:04 Shared-State Research Canvas Over AG-UI / CopilotKit\n1:47 Role-Specialized Fan-Out + Smart Model Tiering\n2:27 The Data-Leak Wall: Never Put Private CRM Notes In Web Queries\n3:10 Quote-Pinned Citations & Hiding Unresolved Panels\n3:47 Human Draft Gate Before Exporting To CRM Or Slides\n4:17 Takeaway: Live Co-Edited Evidence Beats Wall-Of-Text Chat\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nStructure deep-research apps around a live co-edited shared-state canvas, separate internal CRM reads from external web search queries to prevent data leakage, tier fast extraction vs. strong synthesis models, and hide unresolved panels rather than inventing filler.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right S2: Agentic & Vertical AI Apps).",
+      "tags": [
+        "deep research agent architecture",
+        "ai deep research canvas copilotkit ag-ui",
+        "enterprise sales account dossier ai",
+        "vc due diligence multi agent team",
+        "awesome llm apps shubham saboo",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s12_build_it_right_s2_agentic/video/ep11_deep_research_account_dossier_canvas_v3_1080p.mp4",
+      "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/ep11_deep_research_account_dossier_canvas.png"
+    },
+    {
+      "ep_num": "12",
+      "slug": "local_first_hr_recruiting_screening_team",
+      "title": "Build It Right S2 Ep 12: Local-First HR Recruiting & Resume Screening AI Team (Zero PII Egress)",
+      "description": "Recruiters drown in 800 resumes per open role, yet uploading candidate PII to public LLM APIs triggers GDPR, NYC Local Law 144, and EU AI Act high-risk employment traps. Inspired by Shubham Saboo's awesome-llm-apps (`ai_recruitment_agent_team` and `local_hybrid_search_rag`), Clara and Sam build a local-first HR screening assistant with blind rubric scoring, zero external PII egress, and strict human-only hiring decisions.\n\nIn Episode 12 of Build It Right S2: Agentic & Vertical AI Apps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 28: Local-First Private HR Recruiting & Resume Screening Team using the physical mental model: Sealed HR Reading Room Where Resumes Never Leave The Building And Only Humans Sign Offers.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- ai_recruitment_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_recruitment_agent_team\n- local_hybrid_search_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag\n\nCHAPTERS\n0:00 The Napkin Request: 800 Resumes Meets EU AI Act High-Risk Law\n1:03 Zero-Egress Local / VPC Runtime + Hybrid Search\n1:41 Deterministic Blind-Redaction Pre-Processor Before Scoring\n2:28 The Human-Only Decision Gate (Invite, Hold, Decline)\n3:06 Bias Audit Logs & Automated GDPR Retention Purge\n3:46 Testing For Bias Drift & Redaction Leaks Offline\n4:21 Takeaway: Local Runtime + Blind Rubric + Human Gate\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nFor regulated HR and employment workflows, run inference inside private VPC/local runtimes with outbound egress blocked, strip demographic proxies deterministically before rubric extraction, forbid automated rejections, and retain immutable human-decision audit logs.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right S2: Agentic & Vertical AI Apps).",
+      "tags": [
+        "local first hr recruiting ai architecture",
+        "ollama private resume screening rag",
+        "eu ai act employment compliance ai",
+        "ai recruitment agent team awesome llm apps",
+        "awesome llm apps shubham saboo",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s12_build_it_right_s2_agentic/video/ep12_local_first_hr_recruiting_screening_team_v3_1080p.mp4",
+      "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/ep12_local_first_hr_recruiting_screening_team.png"
+    },
+    {
+      "ep_num": "13",
+      "slug": "hipaa_clinical_triage_and_intake_desk",
+      "title": "Build It Right S2 Ep 13: HIPAA Clinical Intake & Triage AI Desk (Zero Diagnostic Autonomy)",
+      "description": "Clinics lose twenty minutes per patient copying paper symptom forms into the EHR, yet one unguarded chatbot giving medication advice creates a catastrophic HIPAA and FDA medical-device violation. Inspired by Shubham Saboo's awesome-llm-apps (`insurance_claim_live_agent_team`, `agentic_typed_rag_pydanticai`, and `ai_agent_governance`), Clara and Sam design a strict non-diagnostic clinical intake desk with deterministic emergency bypasses and BAA-bound privacy walls.\n\nIn Episode 13 of Build It Right S2: Agentic & Vertical AI Apps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 29: Regulated Healthcare & HIPAA Clinical Intake Triage Desk using the physical mental model: Hospital Front Desk Clipboards That Trigger Instant Red-Button Nurse Escalation.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- insurance_claim_live_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/insurance_claim_live_agent_team\n- agentic_typed_rag_pydanticai: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai\n- ai_agent_governance: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance\n\nCHAPTERS\n0:00 The Napkin Request: Saving 20 Minutes Per Visit Without Playing Doctor\n1:08 The Pre-LLM Emergency Red-Flag Bypass (50ms Deterministic Code)\n1:51 HIPAA Infrastructure: BAA Endpoint, Zero Retention & Scrubbed Logs\n2:36 Fail-Closed Non-Diagnostic Output Schema (PydanticAI Pattern)\n3:19 Asynchronous Staging Packet -> Licensed Clinician Sign-Off\n3:54 Clinical Safety Evals & Offline Red-Team Regression Pack\n4:30 Takeaway: Deterministic Safety Above Generative Convenience\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nIn healthcare intake apps, enforce BAA-covered zero-retention endpoints, run deterministic red-flag escalation BEFORE any LLM call, forbid diagnostic advice via fail-closed schemas, scrub PHI from all logs, and require licensed clinician sign-off before EHR commit.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right S2: Agentic & Vertical AI Apps).",
+      "tags": [
+        "hipaa ai architecture healthcare intake",
+        "clinical triage non diagnostic ai guardrail",
+        "pydanticai typed refusal healthcare rag",
+        "baa private vpc llm compliance",
+        "awesome llm apps shubham saboo",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s12_build_it_right_s2_agentic/video/ep13_hipaa_clinical_triage_and_intake_desk_v3_1080p.mp4",
+      "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/ep13_hipaa_clinical_triage_and_intake_desk.png"
+    },
+    {
+      "ep_num": "14",
+      "slug": "realtime_treasury_and_fraud_anomaly_desk",
+      "title": "Build It Right S2 Ep 14: Treasury Wire & Fraud Anomaly AI Command Desk Blueprint",
+      "description": "Business-email-compromise scammers spoof vendor bank-change PDFs and trick AP teams into wiring $400,000 before lunch. Inspired by Shubham Saboo's awesome-llm-apps (`always_on_hn_briefing_agent`, `release_radar_agent`, and `ai_chess_agent`), Clara and Sam split deterministic fraud rules from LLM investigation briefs, pairing zero-token scheduled checks with dual-control wire release.\n\nIn Episode 14 of Build It Right S2: Agentic & Vertical AI Apps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 30: Real-Time Treasury Wire & Fraud Anomaly Command Desk using the physical mental model: Bank Vault Interlock Door Controlled By Mechanical Bolts With An Analyst Briefing Screen Beside It.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- ai_chess_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/autonomous_game_playing_agent_apps/ai_chess_agent\n- always_on_hn_briefing_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/always_on_hn_briefing_agent\n- release_radar_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/release_radar_agent\n\nCHAPTERS\n0:00 The Napkin Request: Stopping $400K Vendor Bank-Swap Scams\n1:08 Separate Physics From Policy (The Board Proxy Pattern)\n2:03 Dual-Surface Always-On Architecture: Zero-Token Cron + Interactive Chat\n2:51 Hardening The Scheduler Endpoint: X-Trigger-Key & Two-Gate Alerts\n3:39 Dual-Human Callback Verification & Release Audit Trail\n4:15 Offline Replay Tests Against Real Fraud Scenarios\n4:50 Takeaway: Mechanical Holds, Zero-Token Cron, Dual-Control Release\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nIn financial fraud and monitoring systems, run deterministic rules on the always-on hot path for holds and scoring, invoke read-only LLMs only to explain flagged alerts, guard scheduled endpoints with constant-time trigger auth plus `dry_run` defaults, and require dual human approval to release funds.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right S2: Agentic & Vertical AI Apps).",
+      "tags": [
+        "treasury fraud detection ai architecture",
+        "deterministic rules vs llm anomaly desk",
+        "dual surface cron agent fast api",
+        "x-trigger-key dry run safety gate",
+        "awesome llm apps shubham saboo",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s12_build_it_right_s2_agentic/video/ep14_realtime_treasury_and_fraud_anomaly_desk_v3_1080p.mp4",
+      "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/ep14_realtime_treasury_and_fraud_anomaly_desk.png"
+    },
+    {
+      "ep_num": "15",
+      "slug": "knowledge_graph_enterprise_search_explorer",
+      "title": "Build It Right S2 Ep 15: Multi-Hop Knowledge Graph Search & Corrective RAG Explorer Blueprint",
+      "description": "Plain vector search nails single-document questions, yet collapses completely on multi-hop executive questions like 'Which EMEA customers buy a product that depends on Supplier X whose contract expires before Q3?' Inspired by Shubham Saboo's awesome-llm-apps (`knowledge_graph_rag_citations`, `ai-knowledge-explorer`, and `corrective_rag`), Clara and Sam build a permission-filtered Knowledge Graph Explorer with passage provenance on every hop.\n\nIn Episode 15 of Build It Right S2: Agentic & Vertical AI Apps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 31: Multi-Hop Knowledge Graph Enterprise Search & Explorer using the physical mental model: Museum Investigation Wall Connecting Red Strings Strictly Through Numbered Evidence Folders.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- knowledge_graph_rag_citations: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/knowledge_graph_rag_citations\n- ai-knowledge-explorer: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-knowledge-explorer\n- corrective_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/corrective_rag\n\nCHAPTERS\n0:00 The Napkin Request: Answering 3-Hop Executive Questions Vector Search Fails\n1:04 Climb The RAG Ladder Only When Multi-Hop Truly Demands Graphs\n1:38 Mandatory Passage Provenance On Every Single Graph Edge\n2:23 The Hidden Graph Security Trap: 2-Hop Permission Leakage\n3:07 Corrective RAG Grading + Interactive Knowledge Explorer Canvas\n3:45 Offline Graph Tests: ACL Zero-Leak & Stale-Edge Retirement\n4:21 Takeaway: Provenance + Per-Hop ACLs + Corrective Grading\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nIn Knowledge Graph RAG, bind document ACLs and verbatim passage provenance to every edge, filter graph hops by the caller's SSO permissions BEFORE traversal, grade retrieved subgraphs with Corrective RAG, and fail closed when evidence is weak.\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right S2: Agentic & Vertical AI Apps).",
+      "tags": [
+        "knowledge graph rag architecture",
+        "multi hop enterprise search citations",
+        "corrective rag crag query rewrite",
+        "ai knowledge explorer copilotkit",
+        "awesome llm apps shubham saboo",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s12_build_it_right_s2_agentic/video/ep15_knowledge_graph_enterprise_search_explorer_v3_1080p.mp4",
+      "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/ep15_knowledge_graph_enterprise_search_explorer.png"
+    },
+    {
+      "ep_num": "16",
+      "slug": "twelve_universal_agent_invariants_capstone",
+      "title": "Build It Right S2 Ep 16 (Finale): 12 Universal Production AI Invariants & 5-Layer Testing Gate",
+      "description": "Across 32 total corporate app blueprints and 155+ open-source reference systems in Shubham Saboo's awesome-llm-apps, every production AI failure traces back to breaking the exact same twelve architectural laws. In the Series 12 Finale, Clara and Sam lock all 12 Universal Production Invariants and the 5-Layer Verification Checklist into one pocket audit you can run before any AI app ships.\n\nIn Episode 16 of Build It Right S2: Agentic & Vertical AI Apps, Clara (Principal Architect) and Sam (Corporate Builder) walk through Blueprint 32 (Finale): The 12 Universal Production Agent Invariants & 5-Layer Test Gate using the physical mental model: Commercial Pilot Pre-Takeoff Twelve-Point Flight Deck Walkaround.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nOPEN-SOURCE CREDITS & REFERENCE REPOSITORY\nArchitectural patterns inspired by Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:\n- Repository: https://github.com/Shubhamsaboo/awesome-llm-apps\n- awesome-llm-apps (Full 155+ Module Catalog): https://github.com/Shubhamsaboo/awesome-llm-apps\n\nCHAPTERS\n0:00 32 Blueprints Down: Why Every AI Failure Breaks The Same 12 Laws\n0:51 Invariants 1 To 4: Truth, Math & Side-Effect Walls\n1:43 Invariants 5 To 8: Blast Radius, Bounds & Browser Trust\n2:27 Invariants 9 To 12: Collaboration, Objectivity & Honest Degradation\n3:15 Picking The Narrowest Framework Without Hype\n3:51 The 5-Layer Verification & Testing Gate Before Merge\n4:37 Series 12 Complete: What Comes Next On Our Road To 25 Hours\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever ship an AI agent or LLM app to corporate users until it passes all 12 Universal Production Invariants and all 5 Verification Layers (offline unit tests, refusal/contract tests, side-effect safety tests, skill evals, and bounded live smoke tests).\n\nPart of the free InWithYou Corporate Builder Channel (Build It Right S2: Agentic & Vertical AI Apps).",
+      "tags": [
+        "12 universal ai agent production invariants",
+        "5 layer llm agent testing checklist",
+        "awesome llm apps shubham saboo",
+        "enterprise ai architecture review checklist",
+        "build it right season 2 finale",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s12_build_it_right_s2_agentic/video/ep16_twelve_universal_agent_invariants_capstone_v3_1080p.mp4",
+      "thumbnail_path": "build/s12_build_it_right_s2_agentic/thumbnails/ep16_twelve_universal_agent_invariants_capstone.png"
+    }
+  ]
+}

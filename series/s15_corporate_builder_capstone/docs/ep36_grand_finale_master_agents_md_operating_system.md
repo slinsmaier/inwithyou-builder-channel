@@ -3,6 +3,7 @@
 > **Series:** The Corporate Builder Capstone: Meridian Global End-to-End Build (Phase 6 · Boardroom ROI, V2 Roadmap & Master 25-Hour OS)  
 > **Mental Model:** Skyscraper Ribbon Cutting Handing You The Master Key Ring Opening Every Floor Safely  
 > **Target Runtime:** ~7.0 min
+> **Open-Source Reference & Credit:** Distilled from [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) by **Shubham Saboo**
 
 ---
 
@@ -28,6 +29,11 @@ Install the Master InWithYou Corporate Builder `AGENTS.md` Operating System at t
 ### Drop-In `AGENTS.md` Rule
 
 - **S15-36:** Drop the unified Master InWithYou Corporate Builder `AGENTS.md` Operating System into every repository root so every AI coding tool enforces P&L scoping, 5-layer boundaries, Postgres RLS, corporate SSO, async durability, semantic truth, and deterministic AI policy gates automatically.
+
+### Open-Source Attribution & Canonical Implementations
+
+Patterns in this episode are adapted from the open-source repository **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** created by **Shubham Saboo**.
+- [awesome-llm-apps (12 Universal Invariants)](https://github.com/Shubhamsaboo/awesome-llm-apps) — Unified 11 agent archetypes and 12 universal production invariants distilled into MASTER_25H_AGENTS.md
 
 ---
 

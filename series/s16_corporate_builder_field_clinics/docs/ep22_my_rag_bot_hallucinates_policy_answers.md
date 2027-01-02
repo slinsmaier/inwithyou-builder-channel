@@ -3,6 +3,7 @@
 > **Series:** Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A (Block 4 · AI Security, Cost Blowups & Day-2 Survival)  
 > **Mental Model:** Optometrist Testing Four Exact Lenses Until The Eye Chart Snaps Into Razor Focus  
 > **Target Runtime:** ~4.1 min
+> **Open-Source Reference & Credit:** Distilled from [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) by **Shubham Saboo**
 
 ---
 
@@ -28,6 +29,12 @@ Diagnose our hallucinating policy RAG bot by logging the exact top-6 retrieved c
 ### Drop-In `AGENTS.md` Rule
 
 - **S16-22:** Debug RAG hallucinations by inspecting retrieved chunks first: remove expired docs, chunk by logical sections, upgrade to Hybrid BM25 + vector + reranking, verify verbatim quotes in code, and fail closed when relevance is weak.
+
+### Open-Source Attribution & Canonical Implementations
+
+Patterns in this episode are adapted from the open-source repository **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** created by **Shubham Saboo**.
+- [agentic_typed_rag_pydanticai](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai) — Verbatim citation assertion and strict threshold refusal curing policy RAG hallucinations
+- [local_hybrid_search_rag](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag) — Hybrid BM25 + vector retrieval and reranking for exact policy codes and exceptions
 
 ---
 

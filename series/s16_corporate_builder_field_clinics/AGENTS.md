@@ -2,6 +2,8 @@
 
 Drop these rules into your project's `AGENTS.md`, `CLAUDE.md`, or `.cursorrules` so your coding agent probes you on every Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A risk before writing code.
 
+> **Open-Source Attribution:** Architectural patterns and canonical reference implementations credited to **Shubham Saboo** and [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps).
+
 ## Mandatory Pre-Flight Checklist
 
 - [ ] **S16-01 (Field Clinic 01: 'IT Said No!' Turning Gatekeepers Into Co-Architects):** When corporate IT blocks an internal tool, diagnose their unspoken risk (pager burden, data leak, orphan ownership) and reply with a 1-page bounded pilot architecture rather than louder business pitches.

@@ -1,0 +1,515 @@
+{
+  "series_id": "s14",
+  "dir_name": "s14_enterprise_ai_governance",
+  "series_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks",
+  "playlist_title": "Enterprise AI Governance, Legal, Procurement & Org Playbooks (Free Corporate Builder Course)",
+  "playlist_description": "22 boardroom playbooks covering Green/Amber/Red AI policies, EU AI Act, ZDR contracts, CFO TCO, red-team days, and ISO 42001. Free guides & drop-in AGENTS.md rules at https://github.com/slinsmaier/inwithyou-builder-channel",
+  "compilation": {
+    "title": "S14 FULL COURSE: Enterprise AI Governance, Legal, Procurement & Org Playbooks (92 Min · 22 Eps)",
+    "description": "22 boardroom playbooks covering Green/Amber/Red AI policies, EU AI Act, ZDR contracts, CFO TCO, red-team days, and ISO 42001.\n\nWatch all 22 episodes of Enterprise AI Governance, Legal, Procurement & Org Playbooks back-to-back in one zero-fluff 92-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).\n\nFREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s14_enterprise_ai_governance\n- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nFULL COURSE CHAPTERS\n0:00 Ep 01: Writing A 1-Page AI Acceptable Use Policy People Actually Read\n4:15 Ep 02: The Shadow AI Amnesty Program (Why Bans Backfire & Safe Ramps Win)\n8:19 Ep 03: The EU AI Act & NIST AI RMF In Plain English (4 Risk Tiers)\n12:37 Ep 04: Negotiating AI Vendor Contracts (ZDR, Training Opt-Outs & IP Indemnity)\n16:51 Ep 05: Running A 30-Minute AI Vendor Security & Privacy Diligence Review\n20:53 Ep 06: Copyright, IP Ownership & Open-Source License Traps In AI Code\n25:14 Ep 07: True 3-Year TCO: Build vs. Buy AI SaaS vs. Self-Hosted Open Weights\n29:17 Ep 08: Building An AI Business Case Your CFO Actually Trusts\n33:19 Ep 09: Token Unit Economics, Caching & Defending SaaS Gross Margins\n37:23 Ep 10: Multi-Vendor Model Routing & Avoiding Foundation-Model Lock-In\n41:45 Ep 11: AI Center Of Excellence vs. Federated Builders (Hub-And-Spoke Playbook)\n45:42 Ep 12: Running A Half-Day Corporate AI Red-Team Bash Before Launch\n49:46 Ep 13: The Corporate AI Incident Response Playbook (When An Agent Goes Rogue)\n53:54 Ep 14: Training Non-Technical Builders Safely (The 30-Day Corporate Guild)\n57:52 Ep 15: Running A High-Velocity Executive AI Steering Committee (Zero Theater)\n1:02:01 Ep 16: Measuring Real Org-Wide AI Productivity Without Vanity Metrics\n1:06:10 Ep 17: Global Data Residency, Cross-Border AI Transfers & Sovereign Cloud\n1:10:30 Ep 18: Works Councils, Employee AI Transparency & Change Communication\n1:14:39 Ep 19: Cyber Insurance, AI Liability Exclusions & Customer Disclosures\n1:18:53 Ep 20: Preparing For ISO 42001 & Enterprise AI Audits (Zero Spreadsheet Panic)\n1:23:21 Ep 21: Hiring, Interviewing & Building Career Paths For Hybrid AI Builders\n1:27:34 Ep 22: Series 14 Finale: The 1-Page Enterprise AI Governance Operating Charter\n\nPart of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).",
+    "tags": [
+      "inwithyou",
+      "corporate builders",
+      "non technical builders",
+      "system architecture",
+      "AI coding",
+      "enterprise AI",
+      "full course",
+      "s14",
+      "Enterprise AI Governance, Lega"
+    ],
+    "category_id": "27",
+    "video_path": "build/s14_enterprise_ai_governance/video/s14_enterprise_ai_governance_full_compilation_1080p.mp4",
+    "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/s14_enterprise_ai_governance_full_compilation.png",
+    "duration_sec": 5493.64,
+    "chapter_count": 22,
+    "chapters": [
+      {
+        "timestamp": "0:00",
+        "start_sec": 0,
+        "ep_num": "01",
+        "title": "Writing A 1-Page AI Acceptable Use Policy People Actually Read"
+      },
+      {
+        "timestamp": "4:15",
+        "start_sec": 254.95,
+        "ep_num": "02",
+        "title": "The Shadow AI Amnesty Program (Why Bans Backfire & Safe Ramps Win)"
+      },
+      {
+        "timestamp": "8:19",
+        "start_sec": 498.92,
+        "ep_num": "03",
+        "title": "The EU AI Act & NIST AI RMF In Plain English (4 Risk Tiers)"
+      },
+      {
+        "timestamp": "12:37",
+        "start_sec": 756.89,
+        "ep_num": "04",
+        "title": "Negotiating AI Vendor Contracts (ZDR, Training Opt-Outs & IP Indemnity)"
+      },
+      {
+        "timestamp": "16:51",
+        "start_sec": 1010.71,
+        "ep_num": "05",
+        "title": "Running A 30-Minute AI Vendor Security & Privacy Diligence Review"
+      },
+      {
+        "timestamp": "20:53",
+        "start_sec": 1252.84,
+        "ep_num": "06",
+        "title": "Copyright, IP Ownership & Open-Source License Traps In AI Code"
+      },
+      {
+        "timestamp": "25:14",
+        "start_sec": 1514.12,
+        "ep_num": "07",
+        "title": "True 3-Year TCO: Build vs. Buy AI SaaS vs. Self-Hosted Open Weights"
+      },
+      {
+        "timestamp": "29:17",
+        "start_sec": 1756.83,
+        "ep_num": "08",
+        "title": "Building An AI Business Case Your CFO Actually Trusts"
+      },
+      {
+        "timestamp": "33:19",
+        "start_sec": 1998.79,
+        "ep_num": "09",
+        "title": "Token Unit Economics, Caching & Defending SaaS Gross Margins"
+      },
+      {
+        "timestamp": "37:23",
+        "start_sec": 2242.7,
+        "ep_num": "10",
+        "title": "Multi-Vendor Model Routing & Avoiding Foundation-Model Lock-In"
+      },
+      {
+        "timestamp": "41:45",
+        "start_sec": 2505.01,
+        "ep_num": "11",
+        "title": "AI Center Of Excellence vs. Federated Builders (Hub-And-Spoke Playbook)"
+      },
+      {
+        "timestamp": "45:42",
+        "start_sec": 2741.88,
+        "ep_num": "12",
+        "title": "Running A Half-Day Corporate AI Red-Team Bash Before Launch"
+      },
+      {
+        "timestamp": "49:46",
+        "start_sec": 2986.19,
+        "ep_num": "13",
+        "title": "The Corporate AI Incident Response Playbook (When An Agent Goes Rogue)"
+      },
+      {
+        "timestamp": "53:54",
+        "start_sec": 3234.2,
+        "ep_num": "14",
+        "title": "Training Non-Technical Builders Safely (The 30-Day Corporate Guild)"
+      },
+      {
+        "timestamp": "57:52",
+        "start_sec": 3472.37,
+        "ep_num": "15",
+        "title": "Running A High-Velocity Executive AI Steering Committee (Zero Theater)"
+      },
+      {
+        "timestamp": "1:02:01",
+        "start_sec": 3721.24,
+        "ep_num": "16",
+        "title": "Measuring Real Org-Wide AI Productivity Without Vanity Metrics"
+      },
+      {
+        "timestamp": "1:06:10",
+        "start_sec": 3970.28,
+        "ep_num": "17",
+        "title": "Global Data Residency, Cross-Border AI Transfers & Sovereign Cloud"
+      },
+      {
+        "timestamp": "1:10:30",
+        "start_sec": 4229.52,
+        "ep_num": "18",
+        "title": "Works Councils, Employee AI Transparency & Change Communication"
+      },
+      {
+        "timestamp": "1:14:39",
+        "start_sec": 4478.59,
+        "ep_num": "19",
+        "title": "Cyber Insurance, AI Liability Exclusions & Customer Disclosures"
+      },
+      {
+        "timestamp": "1:18:53",
+        "start_sec": 4732.7,
+        "ep_num": "20",
+        "title": "Preparing For ISO 42001 & Enterprise AI Audits (Zero Spreadsheet Panic)"
+      },
+      {
+        "timestamp": "1:23:21",
+        "start_sec": 5000.97,
+        "ep_num": "21",
+        "title": "Hiring, Interviewing & Building Career Paths For Hybrid AI Builders"
+      },
+      {
+        "timestamp": "1:27:34",
+        "start_sec": 5253.97,
+        "ep_num": "22",
+        "title": "Series 14 Finale: The 1-Page Enterprise AI Governance Operating Charter"
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "ep_num": "01",
+      "slug": "building_an_ai_acceptable_use_policy",
+      "title": "Enterprise AI Governance Ep 01: The 1-Page AI Acceptable Use Policy (Green, Amber, Red Lanes)",
+      "description": "Legal publishes a dense 24-page AI policy written in legalese, nobody reads past page one, and employees quietly paste customer contracts into personal free chatbots anyway. Clara and Sam launch Series 14 with a 1-page Green-Amber-Red AI policy employees follow effortlessly.\n\nIn Episode 01 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Writing A 1-Page AI Acceptable Use Policy People Actually Read using the physical mental model: Three-Lane Highway Traffic System Separating Fast Lanes From Cleared Hazmat Routes.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Why 24-Page Legal AI PDFs Guarantee Invisible Shadow AI\n1:07 The 1-Page Green, Amber, Red AI Lane Matrix\n1:59 Concrete Department Examples Beat Abstract Legal Principles\n2:41 The 48-Hour Fast-Track Exception Lane (Stop Bottleneck Frustration)\n3:14 Rolling It Out With A 10-Minute Team Quiz Instead Of A Threatening Memo\n3:44 Takeaway: One Page, Three Color Lanes, Approved Tools First\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nAnchor corporate AI governance in a 1-page Green-Amber-Red Acceptable Use Policy tied to data classification and approved Zero-Data-Retention tools rather than unreadable legal PDFs.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "corporate ai acceptable use policy template",
+        "enterprise ai governance plain english",
+        "green amber red ai risk tiers",
+        "shadow ai prevention policy",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep01_building_an_ai_acceptable_use_policy_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep01_building_an_ai_acceptable_use_policy.png"
+    },
+    {
+      "ep_num": "02",
+      "slug": "shadow_ai_amnesty_and_safe_ramps",
+      "title": "Enterprise AI Governance Ep 02: Shadow AI Amnesty Program & Turning Rogue Tools Into Approved Wins",
+      "description": "IT discovers 38 different unapproved AI SaaS tools expensed on corporate credit cards across Marketing, Sales, and Ops. Instead of firing off a punitive crackdown that drives usage onto personal laptops, Clara and Sam run a 30-day Shadow AI Amnesty Program that consolidates spend and eliminates data leaks.\n\nIn Episode 02 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through The Shadow AI Amnesty Program (Why Bans Backfire & Safe Ramps Win) using the physical mental model: Municipal Desire-Path Sidewalk Paving Where Employees Already Walk Safely.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The 38 Unapproved AI Tools Hiding On Corporate Credit Cards\n0:45 Paving The Desire Path: The 30-Day No-Blame Amnesty\n1:27 The Silent Danger: Unvetted OAuth Meeting Bots & Browser Extensions\n2:07 Consolidate 38 Tools Into 4 Approved Paved Roads (And Save Cash!)\n2:58 Browser Nudges Beat Harsh Firewalls (Coach At The Moment Of Need)\n3:33 Takeaway: Amnesty First, Pave 4 Safe Roads, Nudge To Compliance\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nSolve Shadow AI by pairing a 30-day no-blame amnesty and OAuth audit with paved enterprise ZDR alternatives before enforcing domain blocks.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "shadow ai amnesty program enterprise",
+        "discover shadow ai corporate spend",
+        "safe ai paved roads enterprise it",
+        "ai governance change management",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep02_shadow_ai_amnesty_and_safe_ramps_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep02_shadow_ai_amnesty_and_safe_ramps.png"
+    },
+    {
+      "ep_num": "03",
+      "slug": "eu_ai_act_and_nist_rmf_plain_english",
+      "title": "Enterprise AI Governance Ep 03: EU AI Act 4 Risk Tiers & NIST AI RMF Explained Simply",
+      "description": "Global customers suddenly ask on RFP questionnaires whether your product complies with the EU AI Act and NIST AI RMF, freezing non-technical teams in terror. Clara and Sam translate both frameworks into 4 plain risk tiers and a practical 1-page AI System Inventory.\n\nIn Episode 03 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through The EU AI Act & NIST AI RMF In Plain English (4 Risk Tiers) using the physical mental model: FDA Drug & Medical Device Classification Scaling Paperwork Strictly To Real-World Harm.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The RFP Questionnaire That Froze A $500K European Deal\n0:40 The EU AI Act's 4 Risk Tiers In 45 Seconds\n1:41 NIST AI RMF: The 4 Practical Verbs Every US Enterprise Buyer Loves\n2:25 The 1-Page Corporate AI System Registry (Your Secret Audit Weapon)\n3:08 Proportional Governance: Fast Lane For Low Risk, Rigor For High Risk\n3:44 Takeaway: Register Every AI App, Classify Risk Tier, Govern Proportionally\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nRegister every production AI app in a central AI System Inventory, classify its EU AI Act risk tier before launch, reserve heavy compliance audits for High-Risk domains, and apply NIST Govern-Map-Measure-Manage proportionally.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "eu ai act 4 risk tiers plain english",
+        "nist ai rmf govern map measure manage",
+        "high risk ai hr credit healthcare compliance",
+        "enterprise ai compliance checklist",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep03_eu_ai_act_and_nist_rmf_plain_english_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep03_eu_ai_act_and_nist_rmf_plain_english.png"
+    },
+    {
+      "ep_num": "04",
+      "slug": "negotiating_ai_vendor_contracts_and_zdr",
+      "title": "Enterprise AI Governance Ep 04: Negotiating AI SaaS Contracts (ZDR, No-Training & Indemnity)",
+      "description": "A shiny AI SaaS vendor swears on Zoom 'We never train on your data,' yet Section 11.4 of their Terms of Service quietly grants them a perpetual license to 'improve services using aggregated outputs' and routes prompts through an unnamed subprocessor. Clara and Sam decode the 5 contract clauses every buyer must lock before signing.\n\nIn Episode 04 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Negotiating AI Vendor Contracts (ZDR, Training Opt-Outs & IP Indemnity) using the physical mental model: Commercial Armored Lease Specifying Zero Copying, Zero Subleasing & Full Liability Cover.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Sales Call Promise vs. Section 11.4 Of The Click-Through Terms\n0:47 Clauses 1 & 2: Hard No-Training + Contractual Zero Data Retention (ZDR)\n1:42 Clause 3: Subprocessor Flow-Down (Who Actually Sees Your Prompts?)\n2:20 Clauses 4 & 5: Output Ownership, IP Indemnity & Verified Exit Deletion\n3:00 Your 3-Step Procurement Fast-Track Without Waiting 4 Months\n3:41 Takeaway: Lock All 5 Clauses In Writing Before Real Data Enters\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever send confidential corporate data to an AI vendor on verbal sales promises or consumer click-through terms; lock No-Training, ZDR, subprocessor notice, IP indemnity, and verified deletion in writing first.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "negotiating ai vendor contracts enterprise",
+        "zero data retention zdr clause ai",
+        "ai training data opt out terms of service",
+        "ai ip indemnification copyright enterprise",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep04_negotiating_ai_vendor_contracts_and_zdr_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep04_negotiating_ai_vendor_contracts_and_zdr.png"
+    },
+    {
+      "ep_num": "05",
+      "slug": "running_a_30_minute_ai_vendor_ddq",
+      "title": "Enterprise AI Governance Ep 05: The 30-Minute AI Vendor Security Review (10 Killer Questions)",
+      "description": "Traditional 300-question security spreadsheets take eight weeks and still miss AI-specific flaws like cross-tenant vector bleed and unguarded prompt logs. Clara and Sam show non-engineers how 10 surgical questions expose weak AI vendors in one 30-minute diligence call.\n\nIn Episode 05 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Running A 30-Minute AI Vendor Security & Privacy Diligence Review using the physical mental model: Used-Car Mechanic Pre-Purchase Inspection Checking The Engine Under The Paint.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Why A 300-Row Security Spreadsheet Still Misses Fatal AI Bugs\n0:37 Questions 1 To 3: Real SOC2 Type II Scope, Pen Tests & Subprocessors\n1:24 Questions 4 To 6: Tenant Isolation Across SQL, Vectors & Caches\n2:10 Questions 7 To 10: Identity, Guardrails, Evals & Exit Speed\n2:55 Scoring Green / Yellow / Red Without Blocking Lean Innovation\n3:33 Takeaway: 10 Sharp Questions Beat 300-Row Bureaucracy\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever rely solely on homepage compliance badges or legacy IT spreadsheets; run a 10-question AI-specific vendor check verifying SOC2 Type II scope, vector tenant isolation, SSO/SCIM, ZDR chain, and deletion proofs.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "ai vendor security questionnaire diligence",
+        "soc2 type 2 trust center review",
+        "ai saas tenant isolation diligence",
+        "third party risk management ai",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep05_running_a_30_minute_ai_vendor_ddq_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep05_running_a_30_minute_ai_vendor_ddq.png"
+    },
+    {
+      "ep_num": "06",
+      "slug": "copyright_ip_and_open_source_licenses",
+      "title": "Enterprise AI Governance Ep 06: Who Owns AI Code & Assets? (Copyright, GPL & M&A Diligence)",
+      "description": "During a $50M acquisition or enterprise deal audit, Legal runs a code scan and discovers an AI coding tool quietly pulled a copyleft GPL library and verbatim third-party snippets into your core product. Clara and Sam demystify AI copyright limits, permissive vs. copyleft licenses, and automated SBOM CI gates.\n\nIn Episode 06 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Copyright, IP Ownership & Open-Source License Traps In AI Code using the physical mental model: Title Insurance Check Ensuring Your New Office Building Has Zero Hidden Land Liens.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The M&A Code Scan That Nearly Froze A $50M Acquisition\n0:44 Permissive vs. Copyleft Open-Source Licenses In 30 Seconds\n1:36 Who Owns AI-Generated Code, Logos & Marketing Copy?\n2:20 Automate Title Checks In CI: License Allowlist + SBOM + Duplication Filter\n3:13 Preventing Trade-Secret Leakage Inside Marketing & Sales AI Assets\n3:45 Takeaway: Allowlist Permissive Licenses, Filter Verbatim Code, Credit Creators\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nEnforce automated CI open-source license allowlists (`MIT`/`Apache-2.0`/`BSD`) blocking viral copyleft packages, enable IDE duplication filters, document human authorship on core IP, and credit open-source work cleanly.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "ai generated code copyright ownership enterprise",
+        "mit apache vs gpl agpl license trap",
+        "sbom license scanning ci github",
+        "ma due diligence ai code ip",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep06_copyright_ip_and_open_source_licenses_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep06_copyright_ip_and_open_source_licenses.png"
+    },
+    {
+      "ep_num": "07",
+      "slug": "build_vs_buy_vs_open_weights_tco",
+      "title": "Enterprise AI Governance Ep 07: AI Build vs. Buy vs. Open-Weights Self-Hosting (3-Year TCO)",
+      "description": "An engineering lead pitches self-hosting an open-weights model to 'save API token fees,' forgetting $180,000 a year in dedicated GPUs and ML ops engineers. Meanwhile Sales wants to buy a $90,000 SaaS wrapper for a workflow you could build on Postgres in two weeks. Clara and Sam run the honest 3-year TCO math.\n\nIn Episode 07 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through True 3-Year TCO: Build vs. Buy AI SaaS vs. Self-Hosted Open Weights using the physical mental model: Renting A Fleet Car vs. Leasing Custom Vans vs. Buying Your Own Repair Garage.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The 'Free Open-Source Model' Proposal That Cost $300K A Year\n0:40 The 3-Lane Decision Matrix: Commodity vs. Core Edge vs. Strict Egress\n1:32 The Hidden Maintenance Iceberg In Custom AI Apps\n2:05 The 4-Row TCO Napkin Table Every CFO Approves In 5 Minutes\n2:52 Avoid Fine-Tuning Too Early (Prompt + RAG Beats Custom Training 95% Of The Time)\n3:34 Takeaway: Buy Commodity, Build On Managed APIs, Price All 3 Years\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nCompare AI Build, Buy, and Self-Host choices strictly on 3-Year Total Cost of Ownership including engineering maintenance and GPU idle burn, defaulting to Buy for commodity tools and managed APIs for custom workflows.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "ai build vs buy tco enterprise",
+        "self hosting llm gpu cost vs api",
+        "open weights vs frontier api economics",
+        "corporate ai procurement strategy",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep07_build_vs_buy_vs_open_weights_tco_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep07_build_vs_buy_vs_open_weights_tco.png"
+    },
+    {
+      "ep_num": "08",
+      "slug": "ai_business_case_cfos_actually_trust",
+      "title": "Enterprise AI Governance Ep 08: CFO-Proof AI Business Cases (Hard Dollars vs. Fantasy Hours Saved)",
+      "description": "Every department pitches 'saves 500 employees 30 minutes a week = $1.2M ROI!' and every CFO quietly rolls their eyes because payroll never drops a single dollar. Clara and Sam show how to tie AI investments to real P&L lines: avoided hires, faster revenue cycles, churn reduction, and hard error-loss prevention.\n\nIn Episode 08 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Building An AI Business Case Your CFO Actually Trusts using the physical mental model: Commercial Factory Upgrade Measured On Shipped Output, Not Walking Steps Saved.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Why 'Saves 30 Minutes A Week = $1.2M ROI' Makes Every CFO Laugh\n0:38 The 4 Hard P&L Buckets Finance Actually Credits\n1:30 Measure A 30-Day Baseline FIRST (Or Nobody Believes Your After-Numbers)\n2:05 Earn Instant Trust With Explicit Day-60 Stop-Or-Scale Gates\n2:47 The 1-Page Executive AI Pitch Structure (5 Clean Boxes)\n3:32 Takeaway: Hard P&L Buckets, FP&A Baselines & Clear Kill Gates\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever justify AI budgets solely on uncaptured 'minutes saved' across broad headcount; anchor every proposal on a measured 30-day baseline, a hard P&L bucket, and explicit Day-60 Stop-or-Scale gates.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "ai business case roi cfo enterprise",
+        "hard dollars vs soft hours saved ai",
+        "measuring enterprise ai value",
+        "ai budget approval finance playbook",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep08_ai_business_case_cfos_actually_trust_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep08_ai_business_case_cfos_actually_trust.png"
+    },
+    {
+      "ep_num": "09",
+      "slug": "token_unit_economics_and_margin_defense",
+      "title": "Enterprise AI Governance Ep 09: AI Token Unit Economics, Prompt Caching & SaaS Margin Defense",
+      "description": "A SaaS company launches an 'unlimited AI assistant' inside its $29/month plan, power users run 400 agent loops a week, and gross margin plunges from 82% to 41% overnight. Clara and Sam break down cost-per-task telemetry, prompt caching, model routing, and usage packaging.\n\nIn Episode 09 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Token Unit Economics, Caching & Defending SaaS Gross Margins using the physical mental model: Restaurant Menu Pricing Controlling Ingredient Cost Per Plate So Busy Nights Make Profit.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The '$29 Unlimited AI' Launch That Cut Gross Margin In Half\n0:44 Measure One North-Star Metric: Cost Per Completed Task (p50 & p99)\n1:26 The 4 Engineering Levers That Slash Token Costs 80% Overnight\n2:12 Pricing & Packaging AI So Customers Love It And Finance Wins\n2:55 Checking Margin Health Every Month Alongside Cloud Hosting\n3:33 Takeaway: Meter Cost Per Task, Cache Prefixes, Route Flash-First\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nInstrument exact USD cost per task and per tenant before shipping AI features, apply prompt caching plus Flash-first model routing, and never promise unbounded heavy agent loops inside flat low-tier pricing.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "ai token unit economics saas gross margin",
+        "prompt caching llm cost reduction",
+        "pricing ai features usage caps",
+        "finops llm cost per task",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep09_token_unit_economics_and_margin_defense_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep09_token_unit_economics_and_margin_defense.png"
+    },
+    {
+      "ep_num": "10",
+      "slug": "multi_vendor_routing_and_model_portability",
+      "title": "Enterprise AI Governance Ep 10: AI Gateway, Multi-Model Routing & Zero Vendor Lock-In",
+      "description": "Your primary LLM provider suffers a 4-hour outage during quarter close. OR deprecates the exact model version powering your support bot with 60 days notice. Clara and Sam show how one thin AI Gateway, vendor-neutral prompts, and golden evals let you switch models cleanly in one afternoon.\n\nIn Episode 10 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Multi-Vendor Model Routing & Avoiding Foundation-Model Lock-In using the physical mental model: Universal Power Grid Transfer Switch Shifting Smoothly Between Generators Without Flickering.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The 4-Hour Model Outage & The 60-Day Deprecation Email\n0:42 Habit 1: Route Every App Through One Thin Corporate AI Gateway\n1:39 Habit 2: Own Your State, Memory & RAG In YOUR Database\n2:16 Habit 3: Quarterly Backup-Model Drills Using Your Golden Eval Suite\n2:59 Don't Over-Abstract Too Early: Keep The Gateway Boring And Thin\n3:50 Takeaway: 1 Thin Gateway + Owned State + Tested Fallbacks\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nRoute all LLM calls through one thin AI Gateway keyed by logical task tier, own conversation state and RAG in your own database, and test backup models quarterly against your golden eval suite.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "ai gateway multi model routing architecture",
+        "avoid llm vendor lock in enterprise",
+        "llm fallback failover reliability",
+        "model deprecation migration evals",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep10_multi_vendor_routing_and_model_portability_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep10_multi_vendor_routing_and_model_portability.png"
+    },
+    {
+      "ep_num": "11",
+      "slug": "ai_center_of_excellence_vs_federated_builders",
+      "title": "Enterprise AI Governance Ep 11: AI Center of Excellence vs. Federated Builders (Hub-and-Spoke)",
+      "description": "Centralized AI Centers of Excellence turn into 6-month ticket queues disconnected from real customer pain, while pure decentralized 'let every team build alone' spawns 40 insecure shadow apps. Clara and Sam lay out the winning Hub-and-Spoke operating model.\n\nIn Episode 11 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through AI Center Of Excellence vs. Federated Builders (Hub-And-Spoke Playbook) using the physical mental model: City Transit Authority Maintaining Safe Subway Tracks While Every Neighborhood Runs Local Shops.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Why Both Pure Central CoEs And Wild-West Decentralization Fail\n0:44 What The Lean Central Hub Owns (Paved Roads, NOT Department Apps)\n1:24 What Federated Domain Builders Own (Real Pain & Business Outcomes)\n2:07 The Graduation Contract: When A Spoke Prototype Hands Off To Core Eng\n2:52 How To Launch Hub-And-Spoke In 30 Days Without New Headcount\n3:28 Takeaway: Tiny Central Hub Owns Rails; Embedded Spokes Ship Value\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nScale corporate AI via a lean Hub-and-Spoke model where a small central Hub builds secure paved roads (`AGENTS.md`, AI Gateway, SSO templates) and federated domain builders ship real business workflows on top.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "ai center of excellence hub and spoke",
+        "federated corporate ai builders",
+        "scaling enterprise ai operating model",
+        "ai enablement paved roads",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep11_ai_center_of_excellence_vs_federated_builders_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep11_ai_center_of_excellence_vs_federated_builders.png"
+    },
+    {
+      "ep_num": "12",
+      "slug": "running_a_corporate_ai_red_team_day",
+      "title": "Enterprise AI Governance Ep 12: How To Run A Corporate AI Red-Team Day (Break It Before Launch)",
+      "description": "Builders test only polite happy-path prompts, then ten minutes after launch a curious employee or angry customer tricks the bot into leaking data or promising free discounts. Clara and Sam lay out a repeatable 2-hour cross-functional Red-Team Bash that turns Legal, Support, and Ops into bug-hunting heroes.\n\nIn Episode 12 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Running A Half-Day Corporate AI Red-Team Bash Before Launch using the physical mental model: Crash-Test Dummy Lab Smashing Prototypes On A Closed Track Before Public Highway Release.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Why Builders Are Terrible At Breaking Their Own Polite AI Demos\n0:40 Invite Non-Engineers! (Legal, Support & Ops Find The Nastiest Bugs)\n1:19 The 5 Structured Attack Lanes (Hand Every Tester Concrete Prompt Cards)\n2:18 The Golden Rule: Turn EVERY Red-Team Break Into A Permanent CI Eval\n2:53 Bonus Culture Payoff: Legal & Support Become Launch Champions\n3:26 Takeaway: 2-Hour Mixed Bash, 5 Attack Lanes, Permanent CI Evals\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever launch a Tier-1 AI app on happy-path tests alone; run a structured 2-hour cross-functional Red-Team Bash across 5 attack lanes and convert every successful break into a permanent automated CI regression eval.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "corporate ai red teaming playbook",
+        "prompt injection adversarial testing workshop",
+        "pre launch llm security bash",
+        "turn red team findings into golden evals",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep12_running_a_corporate_ai_red_team_day_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep12_running_a_corporate_ai_red_team_day.png"
+    },
+    {
+      "ep_num": "13",
+      "slug": "ai_incident_response_playbook",
+      "title": "Enterprise AI Governance Ep 13: AI Incident Response Playbook (Kill Switch, Containment & Comms)",
+      "description": "At 2:14 PM on Tuesday, a prompt regression causes your support agent to promise unauthorized refunds and expose private order notes. Nobody knows who can pull the plug, whether Legal must notify regulators in 72 hours, or how to preserve forensic traces. Clara and Sam build a calm 15-minute AI Incident Response Playbook.\n\nIn Episode 13 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through The Corporate AI Incident Response Playbook (When An Agent Goes Rogue) using the physical mental model: Hospital Code-Blue Crash Cart With One Red Shutoff Valve And Pre-Written Roles.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Tuesday 2:14 PM: The Viral Screenshot Nobody Practiced For\n0:46 Minute 0 To 2: Pull The 30-Second Kill Switch (Zero Code Deploy)\n1:32 Classify Severity In 3 Minutes: Sev-1 vs. Sev-2 vs. Sev-3\n2:22 Preserve Forensic Traces BEFORE Rolling Back Prompts Or Indexes\n3:00 Blameless Postmortem + Locking The Regression Eval + 30-Min Drills\n3:36 Takeaway: 30-Sec Kill Switch, Preserve Traces, Drill Quarterly\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nShip every production AI agent with a tested 30-second kill switch reverting to human fallback, clear Sev-1/2/3 escalation owners, preserved forensic traces, and pre-approved Legal notification triggers.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "ai incident response playbook enterprise",
+        "ai kill switch containment runbook",
+        "gdpr 72 hour breach notification ai",
+        "rogue ai agent rollback forensics",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep13_ai_incident_response_playbook_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep13_ai_incident_response_playbook.png"
+    },
+    {
+      "ep_num": "14",
+      "slug": "training_non_technical_builders_30_day_guild",
+      "title": "Enterprise AI Governance Ep 14: The 30-Day Corporate AI Builder Guild (Zero Boring Webinars)",
+      "description": "Companies buy 500 AI licenses and run one sleepy 60-minute prompt webinar; thirty days later only 12% of employees use AI beyond rewriting emails. Clara and Sam lay out a hands-on 30-Day Builder Guild that trains PMs, Ops, and Finance to ship safe, real workflows.\n\nIn Episode 14 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Training Non-Technical Builders Safely (The 30-Day Corporate Guild) using the physical mental model: Drivers-Ed Closed Course Earning A Real License Before Entering Interstate Traffic.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The $200K Seat License Rollout That Stuck At 12% Usage\n0:43 The 4-Week Guild Syllabus: 60 Minutes A Week, 1 Real Deliverable\n1:32 The 'Cleared Corporate Builder' License (Unlocking Sandbox Access Safely)\n2:10 Graduates Mentor Cohort 2 (Self-Scaling Viral Internal Flywheel)\n2:42 Give Managers Air Cover: Protect 3 Hours A Week During The Cohort\n3:27 Takeaway: 4-Week Cohorts, Real Work, Cleared Builder Licenses\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nReplace passive AI prompt webinars with hands-on 30-day Builder Guild cohorts where non-technical staff earn a Cleared Builder license by shipping one scoped, `AGENTS.md`-checked workflow on synthetic data.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "corporate ai training guild non engineers",
+        "ai enablement cohort 30 day program",
+        "upskilling pm ops finance ai builders",
+        "safe citizen developer certification",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep14_training_non_technical_builders_30_day_guild_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep14_training_non_technical_builders_30_day_guild.png"
+    },
+    {
+      "ep_num": "15",
+      "slug": "executive_ai_steering_committee_charter",
+      "title": "Enterprise AI Governance Ep 15: Executive AI Steering Committee Charter (Fast Decisions, Zero Bloa",
+      "description": "Most corporate AI Steering Committees turn into bloated monthly 20-person status parades reading generic AI news headlines while real teams wait 8 weeks for budget and risk clearance. Clara and Sam design a lean 6-seat Steering Committee that unblocks builds in 45 minutes.\n\nIn Episode 15 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Running A High-Velocity Executive AI Steering Committee (Zero Theater) using the physical mental model: Air Traffic Control Tower Clearing Priority Flights Every 15 Minutes Instead Of Debating Weather.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The 22-Person Monthly AI Status Parade That Shipped Zero Decisions\n0:42 The Exact 6 Accountable Seats (No Spectators Allowed!)\n1:32 Delegate Downward! Only 4 Things Ever Reach The Steering Table\n2:13 The 45-Minute Bi-Weekly Decision Agenda\n2:57 The Healthy Portfolio Rule: Celebrate Killing 30% Of Pilots Cleanly\n3:38 Takeaway: 6 Seats, Written Pre-Reads, Delegate Low Risk, Vote Fast\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nKeep Executive AI Steering Committees small (6 accountable seats), bi-weekly, and decision-only using written pre-reads, delegating low-risk approvals downward so leadership unblocks high-stakes bets fast.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "executive ai steering committee charter",
+        "enterprise ai governance board agenda",
+        "fast ai budget and risk decisions",
+        "corporate ai leadership operating rhythm",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep15_executive_ai_steering_committee_charter_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep15_executive_ai_steering_committee_charter.png"
+    },
+    {
+      "ep_num": "16",
+      "slug": "measuring_real_ai_productivity_without_vanity",
+      "title": "Enterprise AI Governance Ep 16: Measuring Real AI Productivity (Kill Lines-Of-Code & Prompt Counts",
+      "description": "Leaders celebrate '40,000 prompts sent this month!' and '2x more lines of code generated!', yet customer ticket queues, release cycle times, and invoice close speed did not budge an inch. Clara and Sam swap vanity AI counts for 4 outcome-driven productivity scorecards.\n\nIn Episode 16 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Measuring Real Org-Wide AI Productivity Without Vanity Metrics using the physical mental model: Emergency Room Measured On Patient Recovery Speed, Never How Many Forms Nurses Printed.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 40,000 Prompts Sent, 2x Lines Of Code. And Zero Faster Delivery\n0:42 Why 'Lines Of Code' And 'Prompt Counts' Actively Backfire\n1:19 The 4-Quadrant AI Outcomes Scorecard Every Leader Should Track\n2:13 Department-Specific Real Metrics (Sales, Finance, Support & Eng)\n2:55 Using Seat Telemetry Smartly: Reclaim Unused Licenses At Day 60\n3:38 Takeaway: Measure End-To-End Cycle Time, Quality & Repeat Retention\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever judge AI ROI by prompt volume or lines of code generated; track business cycle time, change failure rate, human rework rate, and repeat weekly retention together.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "measuring ai productivity enterprise metrics",
+        "avoid ai vanity metrics lines of code prompts",
+        "dora metrics ai coding productivity",
+        "business cycle time ai roi",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep16_measuring_real_ai_productivity_without_vanity_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep16_measuring_real_ai_productivity_without_vanity.png"
+    },
+    {
+      "ep_num": "17",
+      "slug": "global_data_residency_and_cross_border_ai",
+      "title": "Enterprise AI Governance Ep 17: EU/US Data Residency, Cross-Border LLM Inference & Sovereign AI",
+      "description": "Your database sits neatly inside Frankfurt for GDPR compliance, yet one unpinned LLM API call silently routes German customer prompts to US-East GPU servers. violating your biggest European bank contract. Clara and Sam decode regional inference endpoints, SCCs, and data residency walls.\n\nIn Episode 17 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Global Data Residency, Cross-Border AI Transfers & Sovereign Cloud using the physical mental model: Regional Customs Vaults Processing Local Passports Strictly Inside Their Own Country Borders.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Frankfurt Database That Quietly Leaked Prompts To Virginia\n0:44 Pin All 4 Hops (Storage, Vectors, Inference & Logs)\n1:40 Data Residency vs. Legal Transfers (SCCs, Adequacy & Sovereign Clouds)\n2:21 Routing Residency Automatically Inside Your Thin AI Gateway\n3:02 Watch Out For Global Model Parity Lag When Planning Launches\n3:40 Takeaway: Pin All 4 Hops, Kill Silent Global Fallback, Test In CI\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nFor data-residency tenants, pin storage, embeddings, regional LLM inference endpoints, and logs strictly inside the required geography, and disable global cross-region fallback routing.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "ai data residency gdpr frankfurt eu inference",
+        "cross border data transfer scc llm",
+        "sovereign cloud ai architecture enterprise",
+        "regional model endpoints vertex bedrock azure",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep17_global_data_residency_and_cross_border_ai_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep17_global_data_residency_and_cross_border_ai.png"
+    },
+    {
+      "ep_num": "18",
+      "slug": "works_councils_unions_and_employee_transparency",
+      "title": "Enterprise AI Governance Ep 18: Works Councils, Employee Trust & Transparent AI Rollouts",
+      "description": "A global company silently rolls out AI call-scoring and desktop productivity tracking across its German and French offices without consulting Works Councils, triggering an immediate legal injunction and massive employee distrust. Clara and Sam lay out transparent, worker-first AI rollout rules.\n\nIn Episode 18 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Works Councils, Employee AI Transparency & Change Communication using the physical mental model: Co-Designing New Factory Safety Gear With Workers Before Installing It On The Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Silent Call-Scoring Rollout That Froze European Operations\n0:40 Draw One Bright Line: Zero Covert Individual Surveillance ('No Bossware')\n1:31 How To Win European Works Councils In 30 Days (Not 9 Months)\n2:10 Honest Change Communication: Answer The Unspoken Job-Fear Question\n2:55 Documenting Worker Protections Inside Your Enterprise AI Agreement\n3:39 Takeaway: Co-Design Early, Ban Bossware, Keep Telemetry Aggregate\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever deploy workplace AI silently or enable covert individual surveillance metrics; consult HR and Works Councils early, disable individual scoring features, and keep telemetry strictly aggregate.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "works councils european ai rollout compliance",
+        "employee ai transparency workplace trust",
+        "change management corporate ai adoption",
+        "ban bossware ai surveillance ethics",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep18_works_councils_unions_and_employee_transparency_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep18_works_councils_unions_and_employee_transparency.png"
+    },
+    {
+      "ep_num": "19",
+      "slug": "cyber_insurance_ai_liability_and_disclosures",
+      "title": "Enterprise AI Governance Ep 19: Cyber Insurance AI Exclusions, Liability Caps & Trust Pages",
+      "description": "After a customer-facing AI chatbot gives wrong pricing or leaks tenant data, the CFO files a cyber-insurance claim only to discover an 'Autonomous Software / AI Error Exclusion' buried on page 42 of the policy. Clara and Sam cover cyber + E&O insurance checks, liability caps, and crisp AI trust disclosures.\n\nIn Episode 19 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Cyber Insurance, AI Liability Exclusions & Customer Disclosures using the physical mental model: Checking Your Commercial Flood Policy Rider Before Building Near A River.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Page 42 Of The Cyber Policy: The Hidden AI Exclusion Shock\n0:37 Cyber vs. Tech E&O: Which Policy Actually Covers Which AI Failure?\n1:32 How Your S01-S14 Architecture Directly Lowers Insurance Premiums\n2:12 Customer-Facing AI Disclosures & Clean Trust Center Pages\n2:56 Aligning Customer MSA Liability Caps With Downstream Vendor Caps\n3:41 Takeaway: Audit Exclusions, Align Caps, Publish Honest AI Trust Pages\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nVerify explicit AI coverage across Cyber and Tech E&O policies before shipping autonomous customer workflows, publish honest AI Trust Center disclosures, and keep contractual liability caps aligned.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "cyber insurance ai exclusions enterprise",
+        "tech eo insurance ai hallucination liability",
+        "customer ai transparency trust center",
+        "enterprise ai risk transfer legal",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep19_cyber_insurance_ai_liability_and_disclosures_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep19_cyber_insurance_ai_liability_and_disclosures.png"
+    },
+    {
+      "ep_num": "20",
+      "slug": "preparing_for_iso_42001_and_enterprise_audits",
+      "title": "Enterprise AI Governance Ep 20: ISO 42001 AI Certification & Automated Audit Evidence Explained",
+      "description": "Fortune 500 procurement teams now ask for ISO 42001. the new global AI Management System standard. right beside SOC2. Clara and Sam demystify what auditors actually inspect and how automated Git, CI, and Registry artifacts make audit week effortless.\n\nIn Episode 20 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Preparing For ISO 42001 & Enterprise AI Audits (Zero Spreadsheet Panic) using the physical mental model: Automated Flight Data Recorder Printing Auditor Proof Continuously Instead Of Cramming Before Exams.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Meet ISO 42001: The Fast-Rising 'SOC2 Of Enterprise AI'\n0:47 The 5 Core Artifacts Every AI Auditor Actually Inspects\n1:41 Automate Evidence As Engineering Exhaust (Zero Manual Screenshots!)\n2:29 When Should You Actually Pay For Formal ISO 42001 Certification?\n3:10 The 15-Minute Quarterly Self-Audit That Keeps You Permanently Ready\n3:56 Takeaway: Automate Proof From Git & CI, Certify When Revenue Pulls\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nGenerate AI compliance evidence automatically from Git PRs, CI eval runs, SBOM scans, and your live AI System Registry so ISO 42001 and enterprise buyer audits run smoothly year-round.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "iso 42001 ai management system plain english",
+        "enterprise ai compliance audit evidence",
+        "automate ai governance compliance ci",
+        "soc2 vs iso 42001 enterprise sales",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep20_preparing_for_iso_42001_and_enterprise_audits_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep20_preparing_for_iso_42001_and_enterprise_audits.png"
+    },
+    {
+      "ep_num": "21",
+      "slug": "hiring_and_career_paths_for_ai_builders",
+      "title": "Enterprise AI Governance Ep 21: Hiring & Career Paths For Non-Engineer Corporate AI Builders",
+      "description": "Companies post bizarre job descriptions asking for '10 years of prompt engineering' while overlooking high-agency Finance, Ops, and PM stars who already know the business deeply. Clara and Sam share a practical work-sample interview loop and real career ladder for hybrid AI Builders.\n\nIn Episode 21 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Hiring, Interviewing & Building Career Paths For Hybrid AI Builders using the physical mental model: Hiring Architect-Contractors Who Read Blueprints, Inspect Foundations & Ship Safely.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Stop Hiring 'Prompt Gurus'. Hire High-Agency Systems Thinkers\n0:41 The 4 Signals Of A Great Corporate AI Builder\n1:30 The 45-Minute 'Fix This Broken AI Pitch' Work-Sample Interview\n2:18 Build A Real Career Ladder (Or Your Best Internal Builders Leave)\n2:59 How Non-Engineers Can Position Their Own Corporate Builder Portfolio\n3:42 Takeaway: Test With Broken-Spec Work Samples & Reward Durable Impact\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nHire and promote hybrid AI builders using realistic architecture-and-scoping work samples rather than buzzword resumes, rewarding safe, verified business impact over flashy fragile demos.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "hiring ai product ops builders interview",
+        "career ladder hybrid ai builder enterprise",
+        "work sample interview ai fluency",
+        "upskilling internal talent ai roles",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep21_hiring_and_career_paths_for_ai_builders_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep21_hiring_and_career_paths_for_ai_builders.png"
+    },
+    {
+      "ep_num": "22",
+      "slug": "enterprise_ai_governance_charter_capstone",
+      "title": "Enterprise AI Governance Ep 22 (Finale): The 1-Page Corporate AI Operating Charter",
+      "description": "In the Series 14 Finale, Clara and Sam distill all 21 legal, procurement, economic, and organizational playbooks into ONE executable Enterprise AI Governance Charter. clearing the runway straight into our flagship Series 15 Corporate Builder Capstone.\n\nIn Episode 22 of Enterprise AI Governance, Legal, Procurement & Org Playbooks, Clara (Principal Architect) and Sam (Corporate Builder) walk through Series 14 Finale: The 1-Page Enterprise AI Governance Operating Charter using the physical mental model: Master Boardroom Charter Turning Compliance, Legal & Ops Into One High-Speed Runway.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 22 Playbooks Unified: Governance As An Accelerator, Never A Brake\n0:35 Pillars 1 & 2: Policy, Risk Lanes, Contracts & Clean IP\n1:22 Pillars 3 & 4: CFO Economics, Hub-And-Spoke Org & Human Trust\n2:04 Pillar 5: Red-Team Armor, 30-Sec Kill Switches & Continuous Audits\n2:48 Preview: Our Flagship Series 15 Corporate Builder Capstone Track!\n3:28 Series 14 Complete: Bring Your Charter Into Series 15!\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nUnify executive AI governance on one shared operating charter aligning risk lanes, ZDR contracts, hard P&L pilot gates, Hub-and-Spoke enablement, and automated audit evidence.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise AI Governance, Legal, Procurement & Org Playbooks).",
+      "tags": [
+        "enterprise ai governance operating charter",
+        "1 page corporate ai strategy playbook",
+        "cfo ciso gc ai alignment roadmap",
+        "series 14 finale corporate ai",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s14_enterprise_ai_governance/video/ep22_enterprise_ai_governance_charter_capstone_v3_1080p.mp4",
+      "thumbnail_path": "build/s14_enterprise_ai_governance/thumbnails/ep22_enterprise_ai_governance_charter_capstone.png"
+    }
+  ]
+}

@@ -218,5 +218,22 @@
         }
       ]
     }
-  ]
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "agentic_typed_rag_pydanticai",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai",
+        "note": "Verbatim citation assertion and strict threshold refusal curing policy RAG hallucinations"
+      },
+      {
+        "name": "local_hybrid_search_rag",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag",
+        "note": "Hybrid BM25 + vector retrieval and reranking for exact policy codes and exceptions"
+      }
+    ]
+  }
 }

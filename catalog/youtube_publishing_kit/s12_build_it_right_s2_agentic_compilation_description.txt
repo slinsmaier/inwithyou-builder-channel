@@ -1,0 +1,41 @@
+16 vertical agentic AI blueprints (17-32) spanning Voice/Camera Claims, Finance Verifiers, M&A Data Rooms, Multi-MCP DevOps, and HIPAA Triage.
+
+Watch all 16 episodes of Build It Right S2: Agentic & Vertical AI Apps back-to-back in one zero-fluff 94-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).
+
+FREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)
+- InWithYou Studio Hub: https://inwithyou.com/
+- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s12_build_it_right_s2_agentic
+- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md
+
+OPEN-SOURCE CREDITS & ATTRIBUTION
+Agentic architectures and production invariants in this series draw from Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:
+- Primary Repo: https://github.com/Shubhamsaboo/awesome-llm-apps
+- insurance_claim_live_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/insurance_claim_live_agent_team
+- excaliflow_live: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/excaliflow_live
+- financial_claim_verifier: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier
+- earnings_call_analyst_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/earnings_call_analyst_agent
+- ai-dashboard-canvas-agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-dashboard-canvas-agent
+- mcp-apps-generative-ui-showcase: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/mcp-apps-generative-ui-showcase
+- ai-mcp-app-builder: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-mcp-app-builder
+- llm_panel_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team
+- Full 59-Episode Credit Index: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/series/s07_production_ai_agents/AWESOME_LLM_APPS_ATTRIBUTION.md
+
+FULL COURSE CHAPTERS
+0:00 Ep 01: Blueprint 17: Live Voice & Camera Insurance / Warranty Intake Desk
+7:15 Ep 02: Blueprint 18: Month-End Finance Close & Earnings Claim Verifier
+13:43 Ep 03: Blueprint 19: Sandboxed Executive Dashboard & Generative UI Canvas
+20:17 Ep 04: Blueprint 20: Blind-Panel M&A & Legal Due Diligence Data Room
+27:09 Ep 05: Blueprint 21: Guarded Customer Support Triage & Auto-Refund Agent
+33:52 Ep 06: Blueprint 22: Least-Privilege Multi-MCP DevOps & On-Call Copilot
+40:19 Ep 07: Blueprint 23: Cross-Modal Supply Chain, Shipping Docs & Video QA Assistant
+46:52 Ep 08: Blueprint 24: Internal Agent Skill Factory, Plugin Hub & 5-Tier Eval CI
+53:29 Ep 09: Blueprint 25: Pay-Per-Call x402 Market & Patent Research Agent
+58:51 Ep 10: Blueprint 26: Inline Browser-Extension Compliance & Writing Evaluator
+1:03:38 Ep 11: Blueprint 27: Autonomous Enterprise Account Dossier & Deep Research Canvas
+1:08:31 Ep 12: Blueprint 28: Local-First Private HR Recruiting & Resume Screening Team
+1:13:30 Ep 13: Blueprint 29: Regulated Healthcare & HIPAA Clinical Intake Triage Desk
+1:18:33 Ep 14: Blueprint 30: Real-Time Treasury Wire & Fraud Anomaly Command Desk
+1:24:00 Ep 15: Blueprint 31: Multi-Hop Knowledge Graph Enterprise Search & Explorer
+1:29:00 Ep 16: Blueprint 32 (Finale): The 12 Universal Production Agent Invariants & 5-Layer Test Gate
+
+Part of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).

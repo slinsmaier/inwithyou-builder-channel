@@ -1,0 +1,47 @@
+Architect enterprise AI agents across 11 canonical archetypes: permissioned RAG, MCP routers, YAML policy gates, voice, GenUI, and 5-tier evals.
+
+Watch all 22 episodes of Production AI & Agentic Systems Deep Dive back-to-back in one zero-fluff 88-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).
+
+FREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)
+- InWithYou Studio Hub: https://inwithyou.com/
+- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s07_production_ai_agents
+- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md
+
+OPEN-SOURCE CREDITS & ATTRIBUTION
+Agentic architectures and production invariants in this series draw from Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:
+- Primary Repo: https://github.com/Shubhamsaboo/awesome-llm-apps
+- awesome-llm-apps (155+ open-source implementations): https://github.com/Shubhamsaboo/awesome-llm-apps
+- release_radar_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/release_radar_agent
+- ai_chess_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/autonomous_game_playing_agent_apps/ai_chess_agent
+- always_on_hn_briefing_agent: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/always_on_hn_briefing_agent
+- ai_pr_review_agent_team: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_pr_review_agent_team
+- agentic_typed_rag_pydanticai: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai
+- local_hybrid_search_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag
+- corrective_rag: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/corrective_rag
+- Full 59-Episode Credit Index: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/series/s07_production_ai_agents/AWESOME_LLM_APPS_ATTRIBUTION.md
+
+FULL COURSE CHAPTERS
+0:00 Ep 01: Choosing the Narrowest AI Architecture First
+4:09 Ep 02: Dual-Surface Always-On Agents: Zero-Token Cron & Safe Chat
+8:04 Ep 03: The 8-Stage RAG Ladder & Typed Citation Refusal
+12:03 Ep 04: Post-Generation Verification: Why Right Pages Give Wrong Math
+16:08 Ep 05: Native Cross-Modal RAG & Knowledge Graph Provenance
+20:09 Ep 06: MCP Architecture: Bounded Bridges & Least-Privilege Routers
+24:07 Ep 07: Declarative YAML Policy Wrappers & Deterministic Guards
+28:06 Ep 08: Voice AI Systems: Direct WebRTC, Live Teams & Pipeline TTS
+32:02 Ep 09: Generative UI: Shared State, MCP Apps & E2B Sandboxes
+36:01 Ep 10: Multi-Agent Topologies: Blind Panels & Elastic Fleets
+40:01 Ep 11: Agent Skills, Plugins & The 5-Tier Eval Pyramid
+44:09 Ep 12: Choosing An Agent Framework & The 12 Production Invariants
+48:26 Ep 13: Streaming UX, Time-to-First-Token & Background AI Jobs
+52:22 Ep 14: Model Routing: Fast Cheap Models vs. Frontier Reasoning
+56:19 Ep 15: Token Budgets, Prompt Caching & Runaway Loop Caps
+1:00:04 Ep 16: Golden Evaluation Datasets: Testing AI Before Shipping
+1:03:58 Ep 17: LLM-as-a-Judge vs. Deterministic Rubrics & Human Audits
+1:07:58 Ep 18: Prompt Versioning & Avoiding Silent Regressions
+1:11:52 Ep 19: AI Observability: Tracing Prompts, Tool Calls & Hallucinations
+1:15:53 Ep 20: Privacy, PII Redaction & Zero Data Retention (ZDR)
+1:19:50 Ep 21: Measuring Real Enterprise AI ROI (Beyond Demo Vibes)
+1:23:40 Ep 22: The Enterprise AI Launch Gate Capstone
+
+Part of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).

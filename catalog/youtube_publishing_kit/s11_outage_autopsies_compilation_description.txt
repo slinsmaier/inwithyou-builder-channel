@@ -1,0 +1,39 @@
+16 NTSB-style black-box postmortems dissecting real corporate software and AI meltdowns so you never repeat them.
+
+Watch all 16 episodes of Outage Autopsies: Corporate Software & AI Meltdowns back-to-back in one zero-fluff 74-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).
+
+FREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)
+- InWithYou Studio Hub: https://inwithyou.com/
+- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s11_outage_autopsies
+- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md
+
+OPEN-SOURCE CREDITS & ATTRIBUTION
+Agentic architectures and production invariants in this series draw from Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:
+- Primary Repo: https://github.com/Shubhamsaboo/awesome-llm-apps
+- agentic_typed_rag_pydanticai: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai
+- financial_claim_verifier: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier
+- ai_agent_governance: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance
+- openai_remote_mcp_bridge: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/openai_remote_mcp_bridge
+- multi_mcp_agent_router: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/multi_mcp_agent_router
+- rag_database_routing: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/rag_database_routing
+- Full 59-Episode Credit Index: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/series/s07_production_ai_agents/AWESOME_LLM_APPS_ATTRIBUTION.md
+
+FULL COURSE CHAPTERS
+0:00 Ep 01: The 5-Minute Database Migration Lock That Froze Global Payroll
+4:14 Ep 02: The Retried Webhook That Double-Charged 1,400 Enterprise Accounts
+9:00 Ep 03: The Single CDN Cache Header That Exposed Executive Salaries to Every Employee
+13:49 Ep 04: The AI Support Bot That Invented a 90-Day Refund Policy ($180K Legal Bill)
+18:48 Ep 05: The Runaway Multi-Agent Loop That Burned $48,000 Over a Holiday Weekend
+23:42 Ep 06: The ON DELETE CASCADE Click That Vaporized 5 Years of SOX Audit History
+28:22 Ep 07: The Expired TLS Cert & OAuth Secret That Blacked Out Every Integration at Midnight
+32:50 Ep 08: The Innocent for-Loop That Fired 40,000 SQL Queries and Crashed Quarter Close
+37:04 Ep 09: The 9:00 AM Redis Cache Stampede That Melted Production Postgres in 40 Seconds
+41:29 Ep 10: The Hidden White-Text Prompt Injection Inside a Vendor PDF That Leaked Pricing
+46:12 Ep 11: The Single Missing WHERE Clause That Showed Rival A's Pipeline to Rival B
+50:28 Ep 12: The Daylight Saving Time Bug That Double-Billed Europe and Skipped APAC
+55:25 Ep 13: The Unmonitored Dead-Letter Queue That Hid $340,000 in Uninvoiced Orders
+59:43 Ep 14: The Company Wiki AI Bot That Summarized Confidential Layoff & Executive Pay Docs
+1:04:25 Ep 15: The Nightly Backup That Failed Silently for 9 Months Until Ransomware Hit
+1:08:48 Ep 16: Outage Autopsies Capstone: The 15-Minute Pre-Mortem Ritual Before Launch
+
+Part of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).

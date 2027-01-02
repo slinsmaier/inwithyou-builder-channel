@@ -218,5 +218,17 @@
         }
       ]
     }
-  ]
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "agent_skills/evals",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/evals",
+        "note": "5-tier skill and agent evaluation pyramid separating offline CI structural/security gates from live rubric evals"
+      }
+    ]
+  }
 }

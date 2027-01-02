@@ -220,5 +220,22 @@
         }
       ]
     }
-  ]
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "llm_panel_agent_team",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team",
+        "note": "Blind parallel multi-vendor Round 1 extraction followed by anonymized Round 2 cross-examination"
+      },
+      {
+        "name": "ai_legal_agent_team",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team",
+        "note": "Role-specialized legal clause extraction with explicit human counsel approval gates"
+      }
+    ]
+  }
 }

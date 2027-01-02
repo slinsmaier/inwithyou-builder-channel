@@ -1,0 +1,30 @@
+Demystify Git, CI/CD, staging vs. prod, zero-downtime releases, incident postmortems, and preventing surprise cloud bills.
+
+Watch all 18 episodes of Cloud Ops, Git, CI/CD, Deployments & FinOps back-to-back in one zero-fluff 72-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).
+
+FREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)
+- InWithYou Studio Hub: https://inwithyou.com/
+- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s06_cloud_ops_finops
+- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md
+
+FULL COURSE CHAPTERS
+0:00 Ep 01: Git Branches, Commits & Pull Requests in Plain English
+3:55 Ep 02: Dev vs. Staging vs. Production Environments
+7:55 Ep 03: Environment Variables & Why Config Never Lives in Code
+11:58 Ep 04: CI/CD Pipelines: Automated Gatekeepers Before Deploy
+16:09 Ep 05: Serverless vs. Containers vs. Managed PaaS Trade-Offs
+20:20 Ep 06: Custom Domains, DNS Propagation & TLS Certificates
+24:28 Ep 07: Preview Deployments: Testing Changes Safely With Stakeholders
+28:27 Ep 08: Feature Flags & Gradual Rollouts Without Breaking Everyone
+32:14 Ep 09: One-Click Rollbacks & Database Compatibility Rules
+36:22 Ep 10: Uptime Monitoring, Health Checks & Alert Fatigue
+40:22 Ep 11: Reading Production Logs & Error Traces Without Panic
+44:35 Ep 12: Backups, Point-in-Time Recovery & Disaster Drills
+48:34 Ep 13: Cloud Billing Anatomy: Compute, Storage, Egress & Database
+52:30 Ep 14: Preventing Surprise $15K Cloud & AI API Bills (Hard Caps & Alerts)
+56:17 Ep 15: Right-Sizing Internal Apps: $20/mo vs. $4,000/mo Stacks
+1:00:18 Ep 16: Vendor Lock-In vs. Speed: Pragmatic Cloud Decisions
+1:04:21 Ep 17: Blameless Incident Postmortems for Internal App Owners
+1:08:09 Ep 18: The Go-Live Runbook Every Non-Technical Owner Needs (S06 Capstone)
+
+Part of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).

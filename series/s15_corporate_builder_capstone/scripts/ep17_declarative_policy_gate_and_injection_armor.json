@@ -220,5 +220,17 @@
         }
       ]
     }
-  ]
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "ai_agent_governance",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_agent_governance",
+        "note": "Declarative YAML policy engine intercepting every tool call with ALLOW / REQUIRE_HUMAN / HARD_DENY enforcement"
+      }
+    ]
+  }
 }

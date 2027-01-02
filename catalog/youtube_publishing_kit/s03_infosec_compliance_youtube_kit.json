@@ -1,0 +1,531 @@
+{
+  "series_id": "s03",
+  "dir_name": "s03_infosec_compliance",
+  "series_title": "Corporate InfoSec, Privacy & Compliance",
+  "playlist_title": "Corporate InfoSec, Privacy & Compliance (Free Corporate Builder Course)",
+  "playlist_description": "Pass corporate InfoSec, SOC2, GDPR/CCPA, Okta SSO/SCIM, and vendor security reviews on the first try. Free guides & drop-in AGENTS.md rules at https://github.com/slinsmaier/inwithyou-builder-channel",
+  "compilation": {
+    "title": "S03 FULL COURSE: Corporate InfoSec, Privacy & Compliance (82 Min · 20 Eps)",
+    "description": "Pass corporate InfoSec, SOC2, GDPR/CCPA, Okta SSO/SCIM, and vendor security reviews on the first try.\n\nWatch all 20 episodes of Corporate InfoSec, Privacy & Compliance back-to-back in one zero-fluff 82-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).\n\nFREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s03_infosec_compliance\n- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nFULL COURSE CHAPTERS\n0:00 Ep 01: Why InfoSec Says No First (And How to Flip It)\n4:03 Ep 02: Public, Internal, Confidential, Restricted: Data Passports\n8:05 Ep 03: PII, PHI & PCI Without Legal Jargon\n12:20 Ep 04: Shadow AI: Where Company Data Quietly Leaks\n16:35 Ep 05: The Cheapest Data to Protect Is Data You Never Store\n20:34 Ep 06: Least Privilege & Designing Clean Role Matrices\n24:40 Ep 07: SSO, SCIM & Why HR Offboarding Must Kill Access in Seconds\n28:48 Ep 08: Secrets Vaults, Environment Variables & Key Rotation\n32:53 Ep 09: Encryption in Transit vs. At Rest (What Actually Protects You)\n37:08 Ep 10: VPNs, Firewalls & Zero Trust Explained Simply\n41:10 Ep 11: SOC2 Type I vs. Type II: What Auditors Actually Check\n45:19 Ep 12: GDPR, CCPA & The Right-to-Delete Audit Log Paradox\n49:28 Ep 13: Designing Tamper-Evident Audit Logs Finance Loves\n53:32 Ep 14: Passing Third-Party Vendor Risk & DPA Questionnaires\n57:30 Ep 15: Enterprise AI Contracts: Zero Data Retention & Training Opt-Outs\n1:01:30 Ep 16: The 10-Minute Threat Model Any Builder Can Run\n1:05:42 Ep 17: Open-Source Dependencies & Supply-Chain Attacks\n1:09:47 Ep 18: What to Do in the First 30 Minutes of a Security Incident\n1:13:49 Ep 19: Answering the 15 Classic InfoSec Intake Questions Cleanly\n1:17:57 Ep 20: The 2-Page InfoSec Launch Packet That Gets Fast Sign-Off\n\nPart of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).",
+    "tags": [
+      "inwithyou",
+      "corporate builders",
+      "non technical builders",
+      "system architecture",
+      "AI coding",
+      "enterprise AI",
+      "full course",
+      "s03",
+      "Corporate InfoSec, Privacy & C"
+    ],
+    "category_id": "27",
+    "video_path": "build/s03_infosec_compliance/video/s03_infosec_compliance_full_compilation_1080p.mp4",
+    "thumbnail_path": "build/s03_infosec_compliance/thumbnails/s03_infosec_compliance_full_compilation.png",
+    "duration_sec": 4923.33,
+    "chapter_count": 20,
+    "chapters": [
+      {
+        "timestamp": "0:00",
+        "start_sec": 0,
+        "ep_num": "01",
+        "title": "Why InfoSec Says No First (And How to Flip It)"
+      },
+      {
+        "timestamp": "4:03",
+        "start_sec": 242.59,
+        "ep_num": "02",
+        "title": "Public, Internal, Confidential, Restricted: Data Passports"
+      },
+      {
+        "timestamp": "8:05",
+        "start_sec": 484.82,
+        "ep_num": "03",
+        "title": "PII, PHI & PCI Without Legal Jargon"
+      },
+      {
+        "timestamp": "12:20",
+        "start_sec": 739.95,
+        "ep_num": "04",
+        "title": "Shadow AI: Where Company Data Quietly Leaks"
+      },
+      {
+        "timestamp": "16:35",
+        "start_sec": 994.8,
+        "ep_num": "05",
+        "title": "The Cheapest Data to Protect Is Data You Never Store"
+      },
+      {
+        "timestamp": "20:34",
+        "start_sec": 1234.3,
+        "ep_num": "06",
+        "title": "Least Privilege & Designing Clean Role Matrices"
+      },
+      {
+        "timestamp": "24:40",
+        "start_sec": 1479.52,
+        "ep_num": "07",
+        "title": "SSO, SCIM & Why HR Offboarding Must Kill Access in Seconds"
+      },
+      {
+        "timestamp": "28:48",
+        "start_sec": 1727.73,
+        "ep_num": "08",
+        "title": "Secrets Vaults, Environment Variables & Key Rotation"
+      },
+      {
+        "timestamp": "32:53",
+        "start_sec": 1972.57,
+        "ep_num": "09",
+        "title": "Encryption in Transit vs. At Rest (What Actually Protects You)"
+      },
+      {
+        "timestamp": "37:08",
+        "start_sec": 2227.62,
+        "ep_num": "10",
+        "title": "VPNs, Firewalls & Zero Trust Explained Simply"
+      },
+      {
+        "timestamp": "41:10",
+        "start_sec": 2469.66,
+        "ep_num": "11",
+        "title": "SOC2 Type I vs. Type II: What Auditors Actually Check"
+      },
+      {
+        "timestamp": "45:19",
+        "start_sec": 2718.66,
+        "ep_num": "12",
+        "title": "GDPR, CCPA & The Right-to-Delete Audit Log Paradox"
+      },
+      {
+        "timestamp": "49:28",
+        "start_sec": 2968.08,
+        "ep_num": "13",
+        "title": "Designing Tamper-Evident Audit Logs Finance Loves"
+      },
+      {
+        "timestamp": "53:32",
+        "start_sec": 3211.57,
+        "ep_num": "14",
+        "title": "Passing Third-Party Vendor Risk & DPA Questionnaires"
+      },
+      {
+        "timestamp": "57:30",
+        "start_sec": 3449.69,
+        "ep_num": "15",
+        "title": "Enterprise AI Contracts: Zero Data Retention & Training Opt-Outs"
+      },
+      {
+        "timestamp": "1:01:30",
+        "start_sec": 3689.54,
+        "ep_num": "16",
+        "title": "The 10-Minute Threat Model Any Builder Can Run"
+      },
+      {
+        "timestamp": "1:05:42",
+        "start_sec": 3942.34,
+        "ep_num": "17",
+        "title": "Open-Source Dependencies & Supply-Chain Attacks"
+      },
+      {
+        "timestamp": "1:09:47",
+        "start_sec": 4186.57,
+        "ep_num": "18",
+        "title": "What to Do in the First 30 Minutes of a Security Incident"
+      },
+      {
+        "timestamp": "1:13:49",
+        "start_sec": 4428.76,
+        "ep_num": "19",
+        "title": "Answering the 15 Classic InfoSec Intake Questions Cleanly"
+      },
+      {
+        "timestamp": "1:17:57",
+        "start_sec": 4677.38,
+        "ep_num": "20",
+        "title": "The 2-Page InfoSec Launch Packet That Gets Fast Sign-Off"
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "ep_num": "01",
+      "slug": "why_infosec_says_no_first",
+      "title": "S03 Ep 01: Why Corporate InfoSec Says No First (And How to Flip It)",
+      "description": "A Marketing director asks InfoSec on Thursday afternoon to rubber-stamp an AI-built customer analytics app launching Monday morning. Security immediately rejects the ticket, stalling the launch for six weeks, not because the app was malicious, but because nobody brought a basic customs declaration.\n\nIn Episode 01 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Why InfoSec Says No First (And How to Flip It) using the physical mental model: International Airport Customs & Cleared Checkpoints.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Thursday Ticket That Froze Launch for Six Weeks\n0:44 International Airport Customs & Cleared Checkpoints\n1:27 The Four Questions Every Security Reviewer Asks First\n2:07 Late Surprise vs. Early Partnership\n3:00 The Pre-Approved Shortcut: Use Company Rails\n3:27 Your InfoSec Declaration Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nMaintain a living SECURITY_SUMMARY.md file in every corporate repo documenting data classification tier, SSO/RBAC boundaries, third-party data flows, and audit retention before requesting InfoSec review.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "working with InfoSec",
+        "corporate security review tips",
+        "InfoSec for non engineers",
+        "enterprise AI governance",
+        "security intake checklist",
+        "SOC2 compliance basics",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep01_why_infosec_says_no_first_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep01_why_infosec_says_no_first.png"
+    },
+    {
+      "ep_num": "02",
+      "slug": "four_data_classification_tiers",
+      "title": "S03 Ep 02: The 4 Corporate Data Classification Tiers Explained",
+      "description": "An HR analyst uploads a clean training roster into an internal workshop app, not noticing one trailing column contains employee home addresses and performance ratings. That single column bumps the entire app from Tier 2 Internal up to Tier 4 Restricted and triggers an immediate compliance lockdown.\n\nIn Episode 02 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Public, Internal, Confidential, Restricted: Data Passports using the physical mental model: Four Color-Coded Data Passports.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 One Trailing Column Triggered a Full Lockdown\n0:42 The Four Color-Coded Data Passports\n1:32 How Your Tier Dictates Your Review Speed\n2:02 The CSV Dump Trap vs. Strict Allowlist Import\n2:48 Watch Free-Text Notes Boxes Too\n3:30 Your Schema Classification Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nClassify every schema column and file upload by corporate data tier (Public/Internal/Confidential/Restricted) in SPEC.md and reject unrequested high-tier columns at ingestion.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "data classification tiers",
+        "public internal confidential restricted",
+        "corporate data governance",
+        "InfoSec for non engineers",
+        "data handling policy",
+        "high watermark rule security",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep02_four_data_classification_tiers_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep02_four_data_classification_tiers.png"
+    },
+    {
+      "ep_num": "03",
+      "slug": "pii_phi_pci_plain_english",
+      "title": "S03 Ep 03: PII, PHI & PCI Explained in Plain English | InfoSec",
+      "description": "A Customer Success lead builds an AI support triage helper that reads customer tickets and logs full payloads for debugging. Because three tickets contained customer credit card numbers and one mentioned a medical accommodation, the plain log file suddenly triggered both PCI and PHI incident rules.\n\nIn Episode 03 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through PII, PHI & PCI Without Legal Jargon using the physical mental model: Three Special Diplomatic Seals.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Innocent Debug Log That Triggered Two Audits\n0:43 PII: Direct AND Indirect Personal Clues\n1:26 PHI & PCI: The Two High-Voltage Fences\n2:15 Where PII Quietly Leaks Inside AI-Built Apps\n3:17 Scrub Before You Log or Prompt\n3:41 Your PII/PHI/PCI Scope Check Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever log raw PII payloads, never accept or store raw payment card numbers on application servers (delegate strictly to PCI-certified hosted elements), and explicitly document every personal-data column.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "PII PHI PCI explained",
+        "data privacy for non engineers",
+        "PCI DSS plain english",
+        "HIPAA PHI basics",
+        "corporate compliance AI apps",
+        "PII redaction logging",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep03_pii_phi_pci_plain_english_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep03_pii_phi_pci_plain_english.png"
+    },
+    {
+      "ep_num": "04",
+      "slug": "shadow_ai_and_data_leak_paths",
+      "title": "S03 Ep 04: Shadow AI Risks & Safe Enterprise AI Habits | InfoSec",
+      "description": "A well-meaning Sales director pastes an unreleased enterprise customer list and pricing sheet into a personal free AI coding site on a Sunday night to build a quick quota chart. That personal account had model-training opt-in turned on and zero corporate DPA, triggering a major customer contract breach.\n\nIn Episode 04 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Shadow AI: Where Company Data Quietly Leaks using the physical mental model: Unmarked Courier Vans at the Loading Dock.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Sunday Night Pricing Upload\n0:48 Unmarked Courier Vans at the Loading Dock\n1:35 The Four Quiet Leak Paths Nobody Thinks About\n2:06 How to Build Fast Without Ever Triggering Shadow AI\n3:04 Audit Every Outbound Domain in Your App\n3:40 Your Outbound-Domain Audit Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nRoute all AI API calls strictly through company-approved enterprise endpoints with Zero Data Retention enabled; never paste real corporate data into personal consumer AI accounts.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "shadow AI enterprise risk",
+        "corporate AI data leaks",
+        "zero data retention AI",
+        "safe AI coding at work",
+        "InfoSec AI policy",
+        "DPA enterprise AI",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep04_shadow_ai_and_data_leak_paths_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep04_shadow_ai_and_data_leak_paths.png"
+    },
+    {
+      "ep_num": "05",
+      "slug": "data_minimization_and_retention",
+      "title": "S03 Ep 05: Data Minimization & Retention Policies Made Simple | InfoSec",
+      "description": "A Recruiting Operations tool keeps every rejected candidate's full resume PDF and interview notes forever with zero expiration rule. Three years later, a European privacy audit flags twelve thousand stale applicant profiles stored past the legal retention window, resulting in a painful manual purge.\n\nIn Episode 05 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through The Cheapest Data to Protect Is Data You Never Store using the physical mental model: Empty Customs Warehouse vs. Hoarder Attic.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Three-Year Attic of Twelve Thousand Resumes\n0:39 Empty Customs Warehouse vs. Hoarder Attic\n1:19 Know the Two Opposite Clocks: Keep vs. Expire\n2:06 Automate Expiration, Never Promise Manual Cleanup\n2:55 The Three-Column Retention Table Privacy Officers Love\n3:29 Your Minimization & Retention Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nDocument an explicit purpose and retention window for every table and file bucket in SPEC.md; implement automated expiration or anonymization for temporary personal data while keeping financial audit rows intact.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "data minimization privacy",
+        "data retention policy",
+        "GDPR storage limitation",
+        "InfoSec for non engineers",
+        "corporate compliance database",
+        "TTL auto expiration",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep05_data_minimization_and_retention_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep05_data_minimization_and_retention.png"
+    },
+    {
+      "ep_num": "06",
+      "slug": "least_privilege_and_rbac_design",
+      "title": "S03 Ep 06: Least Privilege & Clean RBAC Role Matrices | InfoSec",
+      "description": "A Procurement tool ships with only two roles, User and Admin, so the team grants Admin to forty regional buyers just so they can approve invoices. One hacked buyer account instantly exports all global vendor contracts and alters bank routing numbers.\n\nIn Episode 06 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Least Privilege & Designing Clean Role Matrices using the physical mental model: Airport Terminal Zone Badges.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Forty-Admin Procurement Disaster\n0:44 Airport Terminal Zone Badges\n1:27 The Four-Role Matrix That Fits 90% of Internal Apps\n2:12 Default Deny Beats Default Allow\n2:58 Quarterly Access Reviews Keep Admins Rare\n3:34 Your RBAC Matrix Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever model enterprise authorization as a single isAdmin boolean; define an explicit role-permission matrix in SPEC.md and verify every route against server-side role and ownership checks.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "least privilege explained",
+        "RBAC role matrix design",
+        "role based access control non engineers",
+        "InfoSec authorization",
+        "enterprise internal app roles",
+        "SOC2 access control",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep06_least_privilege_and_rbac_design_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep06_least_privilege_and_rbac_design.png"
+    },
+    {
+      "ep_num": "07",
+      "slug": "sso_scim_and_offboarding",
+      "title": "S03 Ep 07: SSO, SCIM & Instant HR Offboarding Explained | InfoSec",
+      "description": "A Sales Operations lead builds a commission portal with local email-and-password login because setting up corporate SSO felt slow. Six months later, an audit discovers four ex-employees who joined a competitor still have active logins downloading quarterly territory sheets.\n\nIn Episode 07 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through SSO, SCIM & Why HR Offboarding Must Kill Access in Seconds using the physical mental model: Central Airport Badge Deactivation Desk.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Four Ex-Employees Still Downloading Q3 Pricing\n0:40 Central Airport Badge Deactivation Desk\n1:28 OIDC vs. SAML Without Getting Lost in Acronyms\n2:19 The Session Revocation Catch After SSO Login\n2:59 Sync Roles From SSO Groups Automatically\n3:36 Your SSO-Only Enforcement Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever build local email/password auth for internal corporate apps; wire corporate OIDC/SAML SSO with short-lived revocable sessions and SSO-driven role sync.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "SSO and SCIM explained",
+        "HR offboarding security",
+        "OIDC SAML plain english",
+        "SOC2 termination audit",
+        "orphan accounts risk",
+        "InfoSec for non engineers",
+        "enterprise internal tools",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep07_sso_scim_and_offboarding_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep07_sso_scim_and_offboarding.png"
+    },
+    {
+      "ep_num": "08",
+      "slug": "secrets_management_and_rotation",
+      "title": "S03 Ep 08: Secrets Vaults, Env Vars & API Key Rotation | InfoSec",
+      "description": "A builder pastes a real OpenAI API key inside a script while debugging, commits it to GitHub, realizes the mistake two minutes later, and deletes the line in a second commit. Automated scraper bots had already stolen the key in forty seconds and burned six thousand dollars overnight.\n\nIn Episode 08 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Secrets Vaults, Environment Variables & Key Rotation using the physical mental model: Locked Key Safe vs. Sticky Note on Glass.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Forty-Second GitHub Bot Scrape\n0:46 Locked Key Safe vs. Sticky Note on Glass\n1:31 The Four Places Secrets Quietly Leak\n2:01 Separate Dev, Staging, and Production Keys\n2:44 The Five-Minute Leak Response Drill: Rotate First\n3:33 Your Zero-Secret Audit Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever hardcode secrets in code, logs, or prompts; keep .env strictly gitignored, maintain placeholder-only .env.example, and immediately rotate any secret exposed to Git history or unapproved chats.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "secrets management non engineers",
+        "environment variables explained",
+        "API key leaked GitHub",
+        "key rotation best practices",
+        "secret scanning CI",
+        "InfoSec for AI coding",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep08_secrets_management_and_rotation_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep08_secrets_management_and_rotation.png"
+    },
+    {
+      "ep_num": "09",
+      "slug": "encryption_in_transit_and_at_rest",
+      "title": "S03 Ep 09: Encryption in Transit vs. At Rest Explained Simply | InfoSec",
+      "description": "A builder proudly tells InfoSec 'do not worry, our database is encrypted with AES-256 at rest!' The reviewer smiles and points out that an SQL injection bug or stolen app password still reads every single row in clear text because disk encryption only stops stolen physical hard drives.\n\nIn Episode 09 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Encryption in Transit vs. At Rest (What Actually Protects You) using the physical mental model: Armored Truck vs. Locked Warehouse Safe.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The AES-256 Blanket That Didn't Stop an IDOR Bug\n0:44 Armored Truck vs. Locked Warehouse Safe\n1:32 Don't Forget the Hidden Internal Hop: App to Database\n2:02 When Do You Need Extra Field-Level Encryption?\n2:52 The Three-Line Encryption Checklist\n3:42 Your Encryption Hygiene Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nEnforce HTTPS/HSTS on all public routes, require SSL/TLS on database connections, enable managed AES-256 encryption at rest, and use application-level encryption for stored third-party OAuth tokens.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "encryption in transit vs at rest",
+        "TLS HTTPS AES256 explained",
+        "envelope encryption plain english",
+        "InfoSec for non engineers",
+        "database security myths",
+        "SOC2 encryption requirements",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep09_encryption_in_transit_and_at_rest_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep09_encryption_in_transit_and_at_rest.png"
+    },
+    {
+      "ep_num": "10",
+      "slug": "network_boundaries_vpn_zero_trust",
+      "title": "S03 Ep 10: VPNs, Firewalls & Zero Trust in Plain English | InfoSec",
+      "description": "An Operations team puts an internal inventory app behind the company VPN and skips proper SSO and role checks thinking 'only employees on the VPN can reach it.' When one contractor laptop catches malware inside the VPN, the unauthenticated app gets wiped in minutes.\n\nIn Episode 10 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through VPNs, Firewalls & Zero Trust Explained Simply using the physical mental model: Castle Moat vs. Every-Door Airport Check.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The 'It's Behind the VPN' Trap\n0:47 Castle Moat vs. Every-Door Airport Check\n1:27 Firewalls & Private Subnets: Hide Your Vault From the Street\n1:58 Modern Identity-Aware Proxies Beat Clunky VPNs\n2:48 One Quiet Network Config AI Tools Get Wrong: Wildcard CORS\n3:26 Your Zero-Trust Boundary Audit Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever rely on VPN or IP allowlists as a substitute for app-level SSO and RBAC; isolate databases on private networks with zero public ports and enforce strict CORS origins.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "Zero Trust explained plain english",
+        "VPN vs Zero Trust",
+        "firewalls for non engineers",
+        "internal app security",
+        "Cloudflare Access ZTNA",
+        "InfoSec network boundaries",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep10_network_boundaries_vpn_zero_trust_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep10_network_boundaries_vpn_zero_trust.png"
+    },
+    {
+      "ep_num": "11",
+      "slug": "soc2_type1_vs_type2_for_builders",
+      "title": "S03 Ep 11: SOC2 Type I vs. Type II Explained Simply | InfoSec",
+      "description": "A business unit launches an AI customer portal right before the company's annual SOC2 Type II audit. When the external auditor asks for six months of Git pull request approvals and quarterly access reviews, the team realizes they pushed directly to main with zero PR trail.\n\nIn Episode 11 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through SOC2 Type I vs. Type II: What Auditors Actually Check using the physical mental model: One-Day Photo vs. Six-Month Security Camera.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Five Random Pull Requests That Failed Audit\n0:44 One-Day Photo vs. Six-Month Security Camera\n1:21 The Four Everyday Habits Auditors Actually Sample\n2:07 Automated Receipts vs. End-of-Year Screenshot Panic\n2:55 The One-Time 10-Minute Repo Hardening Setup\n3:32 Your SOC2 Readiness Check Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nEnforce branch protection on main (all changes via peer-reviewed PR with passing CI checks), manage access via corporate SSO groups, and retain automated backup and dependency-scan evidence.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "SOC2 Type 1 vs Type 2",
+        "SOC2 compliance for non engineers",
+        "what SOC2 auditors check",
+        "change management audit",
+        "enterprise AI compliance",
+        "pull request approval SOC2",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep11_soc2_type1_vs_type2_for_builders_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep11_soc2_type1_vs_type2_for_builders.png"
+    },
+    {
+      "ep_num": "12",
+      "slug": "gdpr_ccpa_and_right_to_delete",
+      "title": "S03 Ep 12: GDPR Right to Delete vs. Financial Audit Logs | InfoSec",
+      "description": "A European customer submits a legal GDPR Right-to-Erasure request with a thirty-day statutory deadline. The team discovers their AI-built app copied the customer's full name and email into seven different tables, three log buckets, and twenty CSV exports with zero way to erase them without breaking invoice totals.\n\nIn Episode 12 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through GDPR, CCPA & The Right-to-Delete Audit Log Paradox using the physical mental model: Shredding the Passport While Keeping the Receipt.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Thirty-Day Erasure Clock That Broke Reporting\n0:47 Shredding the Passport While Keeping the Receipt\n1:41 Lawful Basis: Tax Law Actually Overrides Erasure on Legal Invoices\n2:11 The Three Forgotten Places PII Hides During Deletion\n2:50 Build One Tested Erase-User Button Before Launch\n3:36 Your GDPR Architecture Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nStore personal identity fields in one canonical table referenced strictly by opaque UUID elsewhere; implement a single tested anonymization workflow that erases PII while keeping financial ledger integrity.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "GDPR right to delete architecture",
+        "CCPA data deletion non engineers",
+        "anonymization vs hard delete",
+        "GDPR audit log paradox",
+        "crypto shredding plain english",
+        "privacy by design AI apps",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep12_gdpr_ccpa_and_right_to_delete_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep12_gdpr_ccpa_and_right_to_delete.png"
+    },
+    {
+      "ep_num": "13",
+      "slug": "immutable_audit_trails",
+      "title": "S03 Ep 13: Immutable Audit Logs Explained for Builders | InfoSec",
+      "description": "During a quarterly financial review, an auditor asks who raised a vendor's payout cap from ten thousand to fifty thousand dollars last month. The team checks their database and finds only a single `updated_at` timestamp because the AI overwrote the row in place with zero audit trail.\n\nIn Episode 13 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Designing Tamper-Evident Audit Logs Finance Loves using the physical mental model: Numbered Ink Customs Ledger (No Eraser).\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Missing Paper Trail Behind a $50,000 Cap Bump\n0:40 Numbered Ink Customs Ledger (No Eraser)\n1:25 The Six Columns Every Audit Row Must Capture\n1:50 Write the Audit Row Inside the Same Transaction\n2:39 What Events to Log (Without Drowning in Noise)\n3:29 Your Immutable Audit Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nLog every sensitive write, role change, approval, and bulk export into an append-only audit_events table inside the same DB transaction, capturing actor, target, before/after values, and UTC timestamp.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "immutable audit logs explained",
+        "append only audit table",
+        "SOX financial audit trail",
+        "who changed what database",
+        "InfoSec logging for non engineers",
+        "Postgres audit log design",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep13_immutable_audit_trails_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep13_immutable_audit_trails.png"
+    },
+    {
+      "ep_num": "14",
+      "slug": "third_party_vendor_risk_reviews",
+      "title": "S03 Ep 14: Third-Party Vendor Risk & DPA Reviews Made Simple | InfoSec",
+      "description": "A Marketing Ops team wants to connect a clever 49-dollar SaaS PDF extractor into their internal app. Procurement and Legal stall the launch for nine weeks because nobody checked whether the vendor had a SOC2 report, a signed DPA, or a subprocessor list.\n\nIn Episode 14 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Passing Third-Party Vendor Risk & DPA Questionnaires using the physical mental model: Customs Clearance for Sub-Contracted Carriers.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The $49 SaaS API That Stalled Launch for Nine Weeks\n0:43 Customs Clearance for Sub-Contracted Carriers\n1:21 The Five-Minute Trust Center Pre-Check\n1:58 The Zero-Queue Superpower: Reuse Existing Approved Vendors\n2:51 Maintain One Clean Vendor Inventory Table\n3:25 Your Vendor Inventory Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever integrate an unvetted third-party SaaS API or hosted AI service without logging it in the Vendor Inventory and confirming SOC2 Type II + DPA coverage with InfoSec.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "third party risk management TPRM",
+        "DPA data processing agreement",
+        "vendor security review",
+        "subprocessors explained",
+        "InfoSec procurement tips",
+        "SaaS security checklist",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep14_third_party_vendor_risk_reviews_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep14_third_party_vendor_risk_reviews.png"
+    },
+    {
+      "ep_num": "15",
+      "slug": "ai_model_zero_data_retention",
+      "title": "S03 Ep 15: Enterprise AI Zero Data Retention & Training Opt-Outs | InfoSec",
+      "description": "A Legal Ops team switches from consumer AI chat to a paid API key assuming 'paid API means zero retention.' During an enterprise review, Privacy points out the default API tier still caches prompts for thirty days for abuse monitoring unless Zero Data Retention (ZDR) is explicitly contracted.\n\nIn Episode 15 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Enterprise AI Contracts: Zero Data Retention & Training Opt-Outs using the physical mental model: Shred-On-Read Diplomatic Pouch.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Paid API Key That Still Cached Prompts for 30 Days\n0:42 Shred-On-Read Diplomatic Pouch\n1:25 How Big Companies Get ZDR Fast: Cloud Model Hosting\n1:51 Watch Regional Residency & Stateful API Features\n2:45 When Is Standard 30-Day API Fine vs. Strict ZDR Mandatory?\n3:26 Your Enterprise AI Endpoint Audit Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nConfigure all production LLM clients to hit company-approved enterprise ZDR endpoints with explicit data residency and zero optional prompt logging.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "zero data retention ZDR AI",
+        "enterprise LLM privacy",
+        "AI model training opt out",
+        "abuse monitoring logs LLM",
+        "Vertex AI Bedrock Azure OpenAI",
+        "corporate AI governance",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep15_ai_model_zero_data_retention_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep15_ai_model_zero_data_retention.png"
+    },
+    {
+      "ep_num": "16",
+      "slug": "ten_minute_threat_model",
+      "title": "S03 Ep 16: The 10-Minute Threat Model for Non-Engineers | InfoSec",
+      "description": "Before shipping an internal vendor dispute portal, an Ops manager spends ten minutes asking four simple threat-modeling questions with her team and discovers that an unverified email attachment upload could overwrite another vendor's claim file.\n\nIn Episode 16 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through The 10-Minute Threat Model Any Builder Can Run using the physical mental model: Walking the Perimeter Like a Burglar.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Ten Minutes That Caught a File-Overwrite Bug\n0:40 Four Plain-English Questions (No Security PhD Needed)\n1:27 The Five Classic Ways Apps Get Abused\n2:14 The One-Page Five-Row Threat Table\n3:05 When to Re-Run the 10-Minute Check\n3:38 Your 10-Minute Threat Model Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nInclude a concise 5-row Threat Model table inside SECURITY_SUMMARY.md mapping top realistic abuse paths to concrete server controls and automated tests before launch.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "threat modeling for non engineers",
+        "Adam Shostack four questions",
+        "STRIDE plain english",
+        "InfoSec threat model workshop",
+        "AI app security design",
+        "corporate risk assessment",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep16_ten_minute_threat_model_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep16_ten_minute_threat_model.png"
+    },
+    {
+      "ep_num": "17",
+      "slug": "supply_chain_and_dependency_risk",
+      "title": "S03 Ep 17: Open-Source Dependencies & Supply-Chain Safety | InfoSec",
+      "description": "An internal web app pulls in six hundred indirect npm sub-packages from just twelve top-level dependencies. When a critical remote vulnerability hits one buried PDF helper library, nobody notices for four months because automated security alerts were never turned on.\n\nIn Episode 17 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Open-Source Dependencies & Supply-Chain Attacks using the physical mental model: Inspecting Every Crate Entering the Terminal.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Twelve Packages That Quietly Imported Six Hundred\n0:42 Inspecting Every Crate Entering the Terminal\n1:28 Understanding CVEs & Patch SLAs Without Panic\n2:10 The Three Habits That Keep Your Supply Chain Clean\n2:54 Watch License Risk Inside Open-Source Crates Too\n3:34 Your Supply-Chain Hygiene Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nCommit exact dependency lockfiles, run vulnerability audits before release, minimize new libraries, and patch critical CVEs promptly.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "software supply chain security",
+        "open source dependencies explained",
+        "Dependabot lockfile CVE",
+        "SBOM plain english",
+        "InfoSec for non engineers",
+        "AI coding package risk",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep17_supply_chain_and_dependency_risk_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep17_supply_chain_and_dependency_risk.png"
+    },
+    {
+      "ep_num": "18",
+      "slug": "incident_response_for_app_owners",
+      "title": "S03 Ep 18: First 30 Minutes of a Security Incident Playbook | InfoSec",
+      "description": "An Operations app owner notices weird unauthorized CSV downloads in her dashboard at 4 PM on Friday. Panicking, she tries to quietly fix the bug and wipe the server logs before telling InfoSec, destroying the forensic trail Security needed to determine whether customer data leaked.\n\nIn Episode 18 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through What to Do in the First 30 Minutes of a Security Incident using the physical mental model: Airport Fire Pull-Station & Preserve the Scene.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Quiet Cleanup That Destroyed Forensic Proof\n0:46 Airport Fire Pull-Station & Preserve the Scene\n1:35 Three Things NEVER to Do During an Active Incident\n2:16 Build Your Emergency Kill Switches Before Launch Day\n2:49 Blameless Postmortems Turn Scares Into Stronger Steel\n3:29 Your Incident Runbook Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nInclude a 1-page INCIDENT_RUNBOOK.md in every production repo documenting emergency kill switches, key rotation paths, preserved log locations, and corporate InfoSec escalation contacts.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "security incident response non engineers",
+        "first 30 minutes breach playbook",
+        "preserve forensic logs",
+        "corporate InfoSec escalation",
+        "GDPR 72 hour breach notice",
+        "app owner incident checklist",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep18_incident_response_for_app_owners_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep18_incident_response_for_app_owners.png"
+    },
+    {
+      "ep_num": "19",
+      "slug": "passing_security_questionnaires",
+      "title": "S03 Ep 19: Answer Any Corporate InfoSec Questionnaire Cleanly",
+      "description": "A Finance Ops builder opens a forty-row corporate InfoSec intake spreadsheet packed with intimidating terms like authn mechanism, data residency, RBAC granularity, and RPO/RTO. Halfway through guessing answers, she sends back vague replies that trigger three extra weeks of follow-up emails.\n\nIn Episode 19 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through Answering the 15 Classic InfoSec Intake Questions Cleanly using the physical mental model: Pre-Filled Airport Customs Fast-Track Form.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Forty-Row Spreadsheet That Freezes Builders\n0:45 Cluster 1 & 2: Data Passports and Identity Locks\n1:32 Cluster 3 & 4: Infrastructure Recovery and Vendors/AI\n2:23 Never Exaggerate: How 'Honest Gap' Answers Win Faster\n3:08 Save Your Answers Once, Reuse on Every Future Review\n3:35 Your Code-Verified Questionnaire Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever exaggerate or guess security questionnaire responses; derive every answer directly from verified repository code and cloud configs, labeling unimplemented controls explicitly as open gaps.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "InfoSec intake questionnaire",
+        "security review questions answered",
+        "corporate app security form",
+        "RPO RTO RBAC plain english",
+        "passing security review fast",
+        "non technical builders",
+        "enterprise AI apps",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep19_passing_security_questionnaires_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep19_passing_security_questionnaires.png"
+    },
+    {
+      "ep_num": "20",
+      "slug": "the_infosec_ready_launch_packet",
+      "title": "S03 Ep 20: The 2-Page InfoSec Launch Packet (Series Finale)",
+      "description": "Instead of waiting in a six-week InfoSec queue, an Operations director attaches one calm two-page clearance dossier to her intake ticket covering architecture, data passports, threat table, ZDR proofs, and passing 403 tests, earning full launch approval in thirty-six hours.\n\nIn Episode 20 of Corporate InfoSec, Privacy & Compliance, Clara (Principal Architect) and Sam (Corporate Builder) walk through The 2-Page InfoSec Launch Packet That Gets Fast Sign-Off using the physical mental model: Global Entry Diplomatic Clearance Dossier.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Approved in Thirty-Six Hours Flat\n0:39 Page One: Architecture, Data Passports & Access Locks\n1:30 Page Two: Vendors, AI ZDR, Threat Table & Proof Links\n2:08 How to Open Your InfoSec Review Meeting Like a Pro\n2:50 Download All 20 Series 03 Guardrails Free\n3:24 Your Launch Packet Assembly Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nGenerate and verify a complete 2-page SECURITY_SUMMARY.md clearance packet backed by passing automated security tests before submitting any corporate InfoSec review ticket.\n\nPart of the free InWithYou Corporate Builder Channel (Corporate InfoSec, Privacy & Compliance).",
+      "tags": [
+        "InfoSec launch packet template",
+        "fast corporate security approval",
+        "security review checklist",
+        "SOC2 GDPR AI readiness",
+        "Global Entry InfoSec",
+        "non technical builders",
+        "enterprise AI governance",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s03_infosec_compliance/video/ep20_the_infosec_ready_launch_packet_v3_1080p.mp4",
+      "thumbnail_path": "build/s03_infosec_compliance/thumbnails/ep20_the_infosec_ready_launch_packet.png"
+    }
+  ]
+}

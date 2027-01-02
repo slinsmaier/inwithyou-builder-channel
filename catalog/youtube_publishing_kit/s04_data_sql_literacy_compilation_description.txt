@@ -1,0 +1,30 @@
+Design clean relational schemas, speak fluent SQL with engineering, and stop executive dashboards from contradicting each other.
+
+Watch all 18 episodes of Data Modeling, SQL & Analytics Literacy for Builders back-to-back in one zero-fluff 73-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).
+
+FREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)
+- InWithYou Studio Hub: https://inwithyou.com/
+- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s04_data_sql_literacy
+- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md
+
+FULL COURSE CHAPTERS
+0:00 Ep 01: Why Two Executive Dashboards Never Show the Same Number
+4:06 Ep 02: Operational Databases (OLTP) vs. Data Warehouses (OLAP)
+8:16 Ep 03: Grain: The One Concept That Stops Double-Counted Revenue
+12:18 Ep 04: Facts vs. Dimensions Without BI Consultant Jargon
+16:26 Ep 05: Historical Snapshots: What Price Did We Quote in Q2?
+20:32 Ep 06: How to Read Any AI-Generated SQL Query in 60 Seconds
+24:27 Ep 07: Inner vs. Left Joins and the Fan-Out Inflation Bug
+28:19 Ep 08: NULLs, Timezones & Currency Rounding: Silent Math Killers
+32:31 Ep 09: Grouping, Running Totals & Cohorts in Plain English
+36:42 Ep 10: Running Heavy Reports Without Crashing Your Live App
+40:36 Ep 11: ETL, ELT & Why Yesterday's Warehouse Is Always Lagging
+44:34 Ep 12: Surviving Real Corporate Spreadsheets & Dirty CSV Uploads
+48:41 Ep 13: Keyword Search vs. Vector Embeddings vs. Hybrid Search
+52:45 Ep 14: Turning Messy PDFs & Emails Into Clean SQL Rows
+56:53 Ep 15: Semantic Layers & Defining One Metric Source of Truth
+1:01:02 Ep 16: Automated Freshness & Row-Count Alerts Before Executives Notice
+1:04:53 Ep 17: Masking PII When Exporting App Data to BI Tools
+1:08:58 Ep 18: Making Your Internal App Analytics-Ready From Day One
+
+Part of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).

@@ -1,0 +1,463 @@
+{
+  "series_id": "s05",
+  "dir_name": "s05_enterprise_integrations",
+  "series_title": "Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue",
+  "playlist_title": "Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue (Free Corporate Builder Course)",
+  "playlist_description": "Connect internal apps safely to Salesforce, Workday, NetSuite, SAP, Slack, and webhooks with queues and idempotency. Free guides & drop-in AGENTS.md rules at https://github.com/slinsmaier/inwithyou-builder-channel",
+  "compilation": {
+    "title": "S05 FULL COURSE: Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue (74 Min · 18 Eps)",
+    "description": "Connect internal apps safely to Salesforce, Workday, NetSuite, SAP, Slack, and webhooks with queues and idempotency.\n\nWatch all 18 episodes of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue back-to-back in one zero-fluff 74-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).\n\nFREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s05_enterprise_integrations\n- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nFULL COURSE CHAPTERS\n0:00 Ep 01: Why Enterprise Integrations Break Silently At 2 AM\n4:07 Ep 02: REST, GraphQL, SOAP & Bulk APIs in Plain English\n8:20 Ep 03: API Keys, OAuth Apps & Dedicated Service Accounts\n12:20 Ep 04: Rate Limits, HTTP 429 & Exponential Backoff With Jitter\n16:22 Ep 05: Pagination, Cursor Tokens & Why Page 2 Drops Records\n20:27 Ep 06: Webhooks vs. Polling: Choosing Push, Pull, Or Both\n24:21 Ep 07: Inbound Webhooks: HMAC Signatures, Timestamps & Replay Guards\n28:31 Ep 08: Idempotency Keys Across Two Separate Systems\n32:41 Ep 09: The Dual-Write Trap & Outbox Pattern in Plain English\n36:44 Ep 10: Salesforce & CRM Traps: Governors, Custom Fields & Sandboxes\n40:46 Ep 11: ERP & Finance Glue (NetSuite, SAP, Workday): Batch Windows & Tie-Outs\n44:48 Ep 12: Slack/Teams Bots & Transactional Email (SPF/DKIM Without Spam)\n48:53 Ep 13: SFTP Drops, SharePoint & Legacy Enterprise File Bridges\n53:10 Ep 14: iPaaS (Workato, Zapier, n8n) vs. Custom Integration Code\n57:21 Ep 15: Dead-Letter Queues, Partial Failures & Safe Replay Dashboards\n1:01:12 Ep 16: Surviving Schema Drift When a SaaS Vendor Renames a Field\n1:05:16 Ep 17: Testing External Integrations Safely Without Touching Prod\n1:09:25 Ep 18: The Enterprise Integration Contract Checklist (S05 Capstone)\n\nPart of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).",
+    "tags": [
+      "inwithyou",
+      "corporate builders",
+      "non technical builders",
+      "system architecture",
+      "AI coding",
+      "enterprise AI",
+      "full course",
+      "s05",
+      "Enterprise Integrations"
+    ],
+    "category_id": "27",
+    "video_path": "build/s05_enterprise_integrations/video/s05_enterprise_integrations_full_compilation_1080p.mp4",
+    "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/s05_enterprise_integrations_full_compilation.png",
+    "duration_sec": 4424.06,
+    "chapter_count": 18,
+    "chapters": [
+      {
+        "timestamp": "0:00",
+        "start_sec": 0,
+        "ep_num": "01",
+        "title": "Why Enterprise Integrations Break Silently At 2 AM"
+      },
+      {
+        "timestamp": "4:07",
+        "start_sec": 246.63,
+        "ep_num": "02",
+        "title": "REST, GraphQL, SOAP & Bulk APIs in Plain English"
+      },
+      {
+        "timestamp": "8:20",
+        "start_sec": 500.21,
+        "ep_num": "03",
+        "title": "API Keys, OAuth Apps & Dedicated Service Accounts"
+      },
+      {
+        "timestamp": "12:20",
+        "start_sec": 739.68,
+        "ep_num": "04",
+        "title": "Rate Limits, HTTP 429 & Exponential Backoff With Jitter"
+      },
+      {
+        "timestamp": "16:22",
+        "start_sec": 981.75,
+        "ep_num": "05",
+        "title": "Pagination, Cursor Tokens & Why Page 2 Drops Records"
+      },
+      {
+        "timestamp": "20:27",
+        "start_sec": 1226.52,
+        "ep_num": "06",
+        "title": "Webhooks vs. Polling: Choosing Push, Pull, Or Both"
+      },
+      {
+        "timestamp": "24:21",
+        "start_sec": 1460.86,
+        "ep_num": "07",
+        "title": "Inbound Webhooks: HMAC Signatures, Timestamps & Replay Guards"
+      },
+      {
+        "timestamp": "28:31",
+        "start_sec": 1710.91,
+        "ep_num": "08",
+        "title": "Idempotency Keys Across Two Separate Systems"
+      },
+      {
+        "timestamp": "32:41",
+        "start_sec": 1961.15,
+        "ep_num": "09",
+        "title": "The Dual-Write Trap & Outbox Pattern in Plain English"
+      },
+      {
+        "timestamp": "36:44",
+        "start_sec": 2204.42,
+        "ep_num": "10",
+        "title": "Salesforce & CRM Traps: Governors, Custom Fields & Sandboxes"
+      },
+      {
+        "timestamp": "40:46",
+        "start_sec": 2445.7,
+        "ep_num": "11",
+        "title": "ERP & Finance Glue (NetSuite, SAP, Workday): Batch Windows & Tie-Outs"
+      },
+      {
+        "timestamp": "44:48",
+        "start_sec": 2687.77,
+        "ep_num": "12",
+        "title": "Slack/Teams Bots & Transactional Email (SPF/DKIM Without Spam)"
+      },
+      {
+        "timestamp": "48:53",
+        "start_sec": 2933.17,
+        "ep_num": "13",
+        "title": "SFTP Drops, SharePoint & Legacy Enterprise File Bridges"
+      },
+      {
+        "timestamp": "53:10",
+        "start_sec": 3190.27,
+        "ep_num": "14",
+        "title": "iPaaS (Workato, Zapier, n8n) vs. Custom Integration Code"
+      },
+      {
+        "timestamp": "57:21",
+        "start_sec": 3441.07,
+        "ep_num": "15",
+        "title": "Dead-Letter Queues, Partial Failures & Safe Replay Dashboards"
+      },
+      {
+        "timestamp": "1:01:12",
+        "start_sec": 3672.26,
+        "ep_num": "16",
+        "title": "Surviving Schema Drift When a SaaS Vendor Renames a Field"
+      },
+      {
+        "timestamp": "1:05:16",
+        "start_sec": 3916.11,
+        "ep_num": "17",
+        "title": "Testing External Integrations Safely Without Touching Prod"
+      },
+      {
+        "timestamp": "1:09:25",
+        "start_sec": 4164.65,
+        "ep_num": "18",
+        "title": "The Enterprise Integration Contract Checklist (S05 Capstone)"
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "ep_num": "01",
+      "slug": "why_enterprise_integrations_break",
+      "title": "S05 Ep 01: Why Enterprise Integrations Break Silently At 2 AM (Salesforce to NetSuite)",
+      "description": "A quick AI-built sync connecting Salesforce closed-won deals to NetSuite invoices runs smoothly for three weeks, then silently drops 140 customer invoices overnight after a minor field rename, leaving Finance chasing $420,000 in missing billings at month-end.\n\nIn Episode 01 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through Why Enterprise Integrations Break Silently At 2 AM using the physical mental model: The Armored Postal Network & Customs Slips.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Silent $420K Sync Failure Nobody Noticed Until Month-End\n1:01 Four Reasons Point-To-Point Glue Snaps In Real Enterprises\n1:48 The Four Armored Postal Guarantees Every Integration Needs\n2:42 AI Default Trap vs. Loud, Recoverable Integration Design\n3:40 Your Pre-Integration Contract Checklist\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever build fire-and-forget cross-system sync scripts; enforce explicit field ownership, schema validation, durable retry plus dead-letter queues, and automated daily count reconciliation.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "enterprise integration architecture",
+        "why API syncs break silently",
+        "Salesforce NetSuite integration guide",
+        "API contracts webhooks queues",
+        "enterprise software glue plain english",
+        "non technical builders integrations",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep01_why_enterprise_integrations_break_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep01_why_enterprise_integrations_break.png"
+    },
+    {
+      "ep_num": "02",
+      "slug": "rest_graphql_and_soap_plain_english",
+      "title": "S05 Ep 02: REST, GraphQL, SOAP & Bulk APIs Explained in Plain English for Builders",
+      "description": "A RevOps builder connects an AI script to Salesforce's single-record REST API to refresh 80,000 customer accounts overnight, burning the company's entire daily API quota by 3 AM and locking every other sales tool out of Salesforce until noon.\n\nIn Episode 02 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through REST, GraphQL, SOAP & Bulk APIs in Plain English using the physical mental model: Standard Mail, Custom Packing Lists, Registered Seals & Freight Trucks.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 How One Overnight Sync Locked The Whole Sales Org Out Of Salesforce\n0:45 REST & GraphQL: Standard Envelopes vs. Custom Packing Lists\n1:44 SOAP XML & Bulk Freight Trucks: Talking To Legacy ERPs\n2:54 AI Default Trap vs. Quota-Safe Selection\n3:46 Check The Vendor Quota Dashboard First\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever sync >1,000 enterprise records via single-record REST loops; check vendor daily API quotas first and use Bulk/Batch endpoints for high-volume backfills and nightly syncs.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "REST vs GraphQL vs SOAP",
+        "Salesforce Bulk API explained",
+        "enterprise API styles plain english",
+        "API quota exhaustion fix",
+        "SAP NetSuite Workday SOAP XML",
+        "non technical builders APIs",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep02_rest_graphql_and_soap_plain_english_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep02_rest_graphql_and_soap_plain_english.png"
+    },
+    {
+      "ep_num": "03",
+      "slug": "api_keys_oauth_and_service_accounts",
+      "title": "S05 Ep 03: API Keys, OAuth Apps & Service Accounts (Stop Tying Syncs To Personal Logins)",
+      "description": "A senior Finance analyst leaves the company on Friday afternoon. At 5:01 PM, IT suspends her Okta account, instantly killing six automated Salesforce, Slack, and NetSuite integrations that ran under her personal OAuth token.\n\nIn Episode 03 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through API Keys, OAuth Apps & Dedicated Service Accounts using the physical mental model: Personal Employee Badges vs. Scoped Courier Passports.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 5:01 PM Friday: One Employee Resigns And Six Automations Die\n0:45 Three Ways Systems Authenticate: Static Keys, OAuth & Service Accounts\n1:40 Least-Privilege Scopes & Naming Your Integration Clearly\n2:24 Secrets Managers & Zero-Downtime 90-Day Rotation\n3:32 The Offboarding Immunity Test\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever authenticate production integrations under a personal employee account or wildcard admin API key; provision dedicated least-privilege service accounts or OAuth Client Credentials stored in a Secrets Manager with rotation.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "service accounts vs personal login",
+        "OAuth client credentials explained",
+        "API key rotation secrets manager",
+        "least privilege integration scopes",
+        "offboarding breaks automations",
+        "non technical builders security",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep03_api_keys_oauth_and_service_accounts_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep03_api_keys_oauth_and_service_accounts.png"
+    },
+    {
+      "ep_num": "04",
+      "slug": "rate_limits_429_and_backoff",
+      "title": "S05 Ep 04: API Rate Limits, HTTP 429 & Exponential Backoff With Jitter Explained",
+      "description": "A marketing ops sync script uses Promise.all to blast 500 simultaneous contact updates into HubSpot at once, triggering HTTP 429 rate-limit blocks, retrying instantaneously in a tight loop, and getting the company's API token throttled for an hour.\n\nIn Episode 04 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through Rate Limits, HTTP 429 & Exponential Backoff With Jitter using the physical mental model: The Highway Speed Camera & Staggered Toll Lanes.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 How Promise.all Got Our HubSpot Sync Throttled For An Hour\n0:47 Obey Retry-After & Cap Outbound Concurrency First\n1:45 Exponential Backoff With Random Jitter (Stopping The Thundering Herd)\n2:30 Which HTTP Codes To Retry vs. Fail Loudly Immediately\n3:32 The Polite Courier Checklist\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever fire unbounded parallel API calls against SaaS vendors; bound outbound concurrency, obey Retry-After headers, apply capped exponential backoff with random jitter on 429/5xx, and never retry non-transient 4xx errors.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "HTTP 429 rate limit explained",
+        "exponential backoff with jitter",
+        "Retry-After header API",
+        "Promise.all API rate limit bug",
+        "enterprise API throttling fix",
+        "non technical builders integrations",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep04_rate_limits_429_and_backoff_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep04_rate_limits_429_and_backoff.png"
+    },
+    {
+      "ep_num": "05",
+      "slug": "pagination_cursors_and_missing_rows",
+      "title": "S05 Ep 05: API Pagination & Cursor Tokens (Why Naive Page Loops Silently Drop CRM Rows)",
+      "description": "A customer-success sync pulls 'all active accounts' from Salesforce and stops silently at 100 rows because the AI forgot pagination; after adding page=2 OFFSET loops, 14 accounts vanish mid-sync while sales reps create new accounts.\n\nIn Episode 05 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through Pagination, Cursor Tokens & Why Page 2 Drops Records using the physical mental model: Counting A Moving Parade vs. Following A Bookmark Ribbon.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Demo Worked On 60 Accounts: Then Silently Chopped At 100\n0:51 Why Naive OFFSET Page Loops Drop & Duplicate Live Rows\n1:58 Incremental High-Water Marks: Stop Re-Pulling 50,000 Rows Every Hour\n2:56 AI Default Trap vs. Production Cursor Sync\n3:41 Follow Every Ribbon Until Null\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever assume one API GET returns all records or rely on shifting OFFSET page loops on live feeds; loop vendor cursor tokens to exhaustion, track incremental updated_at watermarks with overlap, and upsert idempotently.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "API pagination explained",
+        "cursor pagination vs offset pagination",
+        "missing rows API sync bug",
+        "incremental sync updated_at watermark",
+        "enterprise CRM sync best practices",
+        "non technical builders APIs",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep05_pagination_cursors_and_missing_rows_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep05_pagination_cursors_and_missing_rows.png"
+    },
+    {
+      "ep_num": "06",
+      "slug": "webhooks_vs_polling_architecture",
+      "title": "S05 Ep 06: Webhooks vs. Polling (Why Financial Systems Always Pair Real-Time Push With Nightly Pul",
+      "description": "A team relies 100% on Stripe webhooks to unlock enterprise subscriptions, then suffers a 12-minute deploy outage where 19 payment webhooks time out and fail permanently, leaving paying customers locked out until Support notices.\n\nIn Episode 06 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through Webhooks vs. Polling: Choosing Push, Pull, Or Both using the physical mental model: Checking The Mailbox Every Minute vs. A Smart Doorbell Plus Nightly Audit.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The 12-Minute Deploy Outage That Locked Out 19 Paying Customers\n0:47 When Pure Polling Wins vs. When Push Webhooks Win\n1:37 The Enterprise Gold Standard: Instant Webhooks + Reconciliation Sweep\n3:03 AI Default Trap vs. Self-Healing Event Architecture\n3:30 Your Push vs. Pull Decision Rule\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever rely solely on webhooks for financial or compliance state changes; pair instant signature-verified webhooks with a scheduled incremental reconciliation sweep so dropped push events always self-heal.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "webhooks vs polling architecture",
+        "webhook missed events reconciliation",
+        "hybrid webhook plus nightly poll",
+        "Stripe webhook reliability pattern",
+        "enterprise integration patterns",
+        "non technical builders APIs",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep06_webhooks_vs_polling_architecture_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep06_webhooks_vs_polling_architecture.png"
+    },
+    {
+      "ep_num": "07",
+      "slug": "webhook_signatures_and_replay_guards",
+      "title": "S05 Ep 07: Inbound Webhook Security (HMAC Signatures, Timestamp Windows & Replay Guards)",
+      "description": "A builder exposes an unauthenticated POST /webhooks/stripe URL on the public internet, allowing anyone who guesses the URL to send fake JSON claiming a $50,000 enterprise invoice was paid.\n\nIn Episode 07 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through Inbound Webhooks: HMAC Signatures, Timestamps & Replay Guards using the physical mental model: The Wax Seal, Postmark Date & Stamped Receipt Book.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Fake $50,000 Payment Posted To An Open Webhook URL\n0:57 Lock 1: Verify The Raw-Body HMAC Cryptographic Seal\n1:52 Locks 2 & 3: Five-Minute Freshness Window & Event ID Dedup\n3:02 AI Default Trap vs. Hardened Webhook Handler\n3:47 Never Act On An Unsealed Letter\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever trust inbound webhook JSON blindly; verify HMAC signatures against raw request body bytes in constant time, enforce a 5-minute timestamp window, and deduplicate event_id in Postgres before running business logic.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "webhook HMAC signature verification",
+        "webhook replay attack defense",
+        "Stripe webhook security explained",
+        "raw request body HMAC bug",
+        "event_id deduplication postgres",
+        "non technical builders security",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep07_webhook_signatures_and_replay_guards_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep07_webhook_signatures_and_replay_guards.png"
+    },
+    {
+      "ep_num": "08",
+      "slug": "cross_system_idempotency_keys",
+      "title": "S05 Ep 08: Cross-System Idempotency Keys (Stop Retries From Creating Duplicate ERP Invoices)",
+      "description": "Your app sends a Create Invoice API call to NetSuite, the connection drops right after NetSuite saves the invoice, and your retry worker runs three times, billing an enterprise client $96,000 three times in one minute.\n\nIn Episode 08 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through Idempotency Keys Across Two Separate Systems using the physical mental model: The Numbered Check Stub Shared Between Two Banks.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The $96,000 Triple-Invoice Caused By One 5-Second Network Blip\n0:51 The Numbered Check Stub: Deterministic Keys Saved Before Calling\n1:47 Two Vendor Patterns: Header Keys vs. External ID Upsert\n2:47 AI Default Trap vs. Deterministic Key Architecture\n3:45 Save The Stub Before You Mail The Check\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nPersist a deterministic idempotency or external_id key in Postgres before any outbound external write, pass that identical key across all retries, and use vendor UPSERT endpoints whenever available.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "cross system idempotency keys",
+        "prevent duplicate ERP invoices",
+        "deterministic external_id upsert",
+        "API timeout retry duplicate write",
+        "distributed systems plain english",
+        "non technical builders integrations",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep08_cross_system_idempotency_keys_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep08_cross_system_idempotency_keys.png"
+    },
+    {
+      "ep_num": "09",
+      "slug": "dual_write_trap_and_outbox_pattern",
+      "title": "S05 Ep 09: The Dual-Write Trap & Transactional Outbox Pattern Explained in Plain English",
+      "description": "Your approval app marks an expense Paid in Postgres, then tries to notify Workday and Slack directly in the same route; the container crashes between line 10 and line 12, leaving Postgres saying Paid while Workday never got notified.\n\nIn Episode 09 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through The Dual-Write Trap & Outbox Pattern in Plain English using the physical mental model: The Sealed Outgoing Mail Basket Inside The Vault.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Line 10 Committed, Line 12 Crashed: Two Systems Out Of Sync Forever\n1:04 The Sealed Outbox Basket Inside Your Own Postgres Vault\n2:10 What Happens When Workday Goes Down For Two Hours\n2:58 AI Default Trap vs. Outbox Pattern\n3:41 Commit Locally, Deliver Reliably\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever rely on raw inline dual-writes across Postgres and external APIs or queues for business-critical events; write the domain change and an outbox_events row inside one Postgres transaction and relay asynchronously.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "dual write problem explained",
+        "transactional outbox pattern postgres",
+        "distributed consistency plain english",
+        "prevent split brain database API",
+        "outbox table worker relay",
+        "non technical builders architecture",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep09_dual_write_trap_and_outbox_pattern_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep09_dual_write_trap_and_outbox_pattern.png"
+    },
+    {
+      "ep_num": "10",
+      "slug": "salesforce_and_crm_integration_traps",
+      "title": "S05 Ep 10: Salesforce & CRM Integration Traps (Custom Fields, Validation Rules & Sandboxes)",
+      "description": "A working Salesforce sync pushes straight into Production without testing in a Full Sandbox, hitting a hidden Sales Ops validation rule and firing an Apex Flow loop that emails 1,400 prospects twice.\n\nIn Episode 10 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through Salesforce & CRM Traps: Governors, Custom Fields & Sandboxes using the physical mental model: A Crowded City Hall Where Every Department Adds Signs.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 How One Innocent Sync Triggered 1,400 Duplicate Customer Emails\n0:44 Trap 1 & Trap 2: Custom __c Fields & Hardcoded Environment IDs\n1:54 Trap 3 & Trap 4: Validation Rules, Governors & Infinite Echo Loops\n2:49 AI Default Trap vs. Sandbox-First CRM Integration\n3:39 Respect The Crowded City Hall\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever integrate against Production CRM directly or hardcode environment-specific CRM IDs; map real Sandbox custom field metadata, add bidirectional echo-loop guards, and test every CRM write inside a Sandbox.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "Salesforce integration best practices",
+        "Salesforce validation rule API error",
+        "CRM custom fields __c mapping",
+        "Salesforce sandbox testing guide",
+        "prevent CRM sync infinite loops",
+        "non technical builders Salesforce",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep10_salesforce_and_crm_integration_traps_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep10_salesforce_and_crm_integration_traps.png"
+    },
+    {
+      "ep_num": "11",
+      "slug": "erp_batch_windows_and_reconciliation",
+      "title": "S05 Ep 11: Integrating With NetSuite, SAP & Workday (Accounting Close Locks & Penny Tie-Outs)",
+      "description": "An internal expense app tries to post a backdated March 29 reimbursement into NetSuite on April 5 after Accounting closed March books, throwing a silent period-locked rejection that leaves $18,500 out of balance.\n\nIn Episode 11 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through ERP & Finance Glue (NetSuite, SAP, Workday): Batch Windows & Tie-Outs using the physical mental model: The Armored Brinks Truck & Sealed Ledger Close.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The April 5 Rejection: Why ERPs Hate Backdated Edits\n0:42 Law 1 & Law 2: Never Mutate Posted Entries & Respect Open Periods\n1:21 Law 3: Numbered Batches & Penny-For-Penny Control Totals\n2:28 AI Default Trap vs. Controller-Grade ERP Bridge\n3:20 Win Over The Corporate Controller On Day One\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever mutate or delete posted ERP records or assume closed fiscal periods accept backdated writes; use immutable reversing entries, idempotent numbered batches, and automated count-plus-cent reconciliation tie-outs.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "NetSuite SAP Workday integration",
+        "ERP accounting period locked error",
+        "financial reconciliation tie out automation",
+        "batch export vs real time ERP",
+        "immutable ledger reversing entries",
+        "non technical builders finance ops",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep11_erp_batch_windows_and_reconciliation_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep11_erp_batch_windows_and_reconciliation.png"
+    },
+    {
+      "ep_num": "12",
+      "slug": "slack_teams_bots_and_transactional_email",
+      "title": "S05 Ep 12: Slack & Teams Bots + Transactional Email (SPF, DKIM, DMARC & Anti-Spam)",
+      "description": "A new internal approval app sends 900 noisy alerts into #general Slack in ten minutes during a CSV import and emails vendor invites from a personal Gmail SMTP relay that lands straight in every supplier's spam folder.\n\nIn Episode 12 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through Slack/Teams Bots & Transactional Email (SPF/DKIM Without Spam) using the physical mental model: The Quiet Executive Assistant With Verified Letterhead.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 900 Slack Pings In Ten Minutes & Emails Trapped In Junk Folders\n0:45 SPF, DKIM & DMARC In 60 Seconds (Verified Corporate Letterhead)\n1:39 Slack & Teams Bots: Quiet Digests & 3-Second Signed Buttons\n2:54 Never Leak Secrets Or PII Into Public Slack Channels\n3:41 Be The Quiet Executive Assistant\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever fire unbounded per-row Slack/Teams alerts or send app emails from personal accounts or the root corporate domain; use verified SPF/DKIM/DMARC subdomains, rate-limited digests, and signature-verified interactive bot callbacks.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "Slack bot rate limit best practices",
+        "SPF DKIM DMARC plain english",
+        "transactional email deliverability",
+        "Slack Block Kit approval buttons",
+        "avoiding Slack channel spam",
+        "non technical builders notifications",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep12_slack_teams_bots_and_transactional_email_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep12_slack_teams_bots_and_transactional_email.png"
+    },
+    {
+      "ep_num": "13",
+      "slug": "sftp_drops_sharepoint_and_legacy_bridges",
+      "title": "S05 Ep 13: SFTP File Drops & SharePoint Bridges (Safe Atomic Renames, Checksums & PGP)",
+      "description": "A payroll bank integration polls an SFTP folder every five minutes and reads a half-written CSV while the bank is still uploading it, processing only 110 of 600 employee payroll lines cleanly.\n\nIn Episode 13 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through SFTP Drops, SharePoint & Legacy Enterprise File Bridges using the physical mental model: The Locked Night-Drop Safe With Sealed Envelopes.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Half-Uploaded Bank CSV That Paid Only 110 Of 600 Employees\n0:49 The Atomic Rename Pattern (.tmp -> .csv) & Done Manifests\n2:14 SSH Keys, PGP Encryption & Folder Lifecycle Isolation\n3:02 Bridging Corporate SharePoint & Google Drive Without Fragile Scraping\n3:48 Treat File Bridges Like First-Class APIs\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever read raw SFTP drops without atomic .tmp-to-.csv renames (or .done checksum manifests), SSH key authentication, SHA-256 file deduplication in Postgres, and explicit /incoming, /processed, and /failed folder isolation.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "SFTP integration best practices",
+        "atomic rename temp file SFTP",
+        "SharePoint Graph API integration",
+        "PGP encryption bank file drops",
+        "legacy enterprise file bridge",
+        "non technical builders integrations",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep13_sftp_drops_sharepoint_and_legacy_bridges_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep13_sftp_drops_sharepoint_and_legacy_bridges.png"
+    },
+    {
+      "ep_num": "14",
+      "slug": "ipaas_workato_zapier_vs_custom_code",
+      "title": "S05 Ep 14: Workato, Zapier & n8n vs. Custom Code (The Enterprise Decision Matrix)",
+      "description": "A team builds a 40-step nested financial billing workflow inside Zapier costing $4,200 a month in task overages with zero Git history, while another team spends three weeks coding a custom OAuth connector for a simple Slack-to-Jira alert that Workato solves in ten minutes.\n\nIn Episode 14 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through iPaaS (Workato, Zapier, n8n) vs. Custom Integration Code using the physical mental model: Hiring FedEx Express vs. Operating Your Own Armored Fleet.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The $4,200/Month 40-Step Zap vs. The Three-Week Slack Script\n0:50 When Approved iPaaS (Workato, Zapier, n8n) Wins Hands-Down\n1:36 Four Triggers To Move Out Of iPaaS Into Custom Versioned Code\n2:40 The Hybrid Pattern: Custom Code Core + Thin iPaaS Edge\n3:45 Pick The Tool That Matches The Blast Radius\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nEvaluate iPaaS vs. custom integration code before building: use approved iPaaS for low-volume, standard SaaS connector glue (<= 5 steps); move high-volume, stateful, transactional, or heavily tested business logic into Git-versioned code.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "iPaaS vs custom code",
+        "Workato Zapier n8n enterprise",
+        "when to replace Zapier with code",
+        "enterprise integration decision matrix",
+        "RevOps automation architecture",
+        "non technical builders automation",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep14_ipaas_workato_zapier_vs_custom_code_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep14_ipaas_workato_zapier_vs_custom_code.png"
+    },
+    {
+      "ep_num": "15",
+      "slug": "dead_letter_queues_and_replay_dashboards",
+      "title": "S05 Ep 15: Dead-Letter Queues & Safe Replay Dashboards (Handle Failed Syncs Without Stress)",
+      "description": "After a NetSuite outage, 74 failed integration jobs land in a raw cloud dead-letter queue with zero alerts and zero UI, sitting unread for six weeks until an angry enterprise customer asks why their renewal never provisioned.\n\nIn Episode 15 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through Dead-Letter Queues, Partial Failures & Safe Replay Dashboards using the physical mental model: The Post Office Undeliverable Mail Counter.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Unmonitored Dead-Letter Queue That Became A Six-Week Black Hole\n0:46 Stopping Poison-Pill Messages From Blocking The Whole Conveyor Belt\n1:23 Three Pieces Every Production DLQ Needs: Alert, Diagnose & Replay\n2:21 AI Default Trap vs. Complete DLQ Operations\n3:27 Turn Outages Into Routine Five-Minute Clicks\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever deploy a Dead-Letter Queue without alerting on DLQ depth > 0, storing clear error reasons plus idempotency keys, and exposing an authorized, audited Replay workflow so Ops can recover failed messages safely.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "dead letter queue explained",
+        "DLQ replay dashboard design",
+        "partial batch failure handling",
+        "poison pill message queue fix",
+        "enterprise ops observability",
+        "non technical builders reliability",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep15_dead_letter_queues_and_replay_dashboards_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep15_dead_letter_queues_and_replay_dashboards.png"
+    },
+    {
+      "ep_num": "16",
+      "slug": "surviving_saas_schema_drift",
+      "title": "S05 Ep 16: Surviving API Schema Drift (Adapter Layers, Zod Contracts & Version Pinning)",
+      "description": "A third-party vendor upgrades its webhook payload renaming amount to total_amount_cents, silently breaking 14 separate files inside an internal app because vendor field names were scattered everywhere across business logic.\n\nIn Episode 16 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through Surviving Schema Drift When a SaaS Vendor Renames a Field using the physical mental model: The Universal Travel Plug Adapter Between Two Grids.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 One Field Rename In A Vendor Webhook Broke Fourteen Files At Once\n0:44 The Single-File Adapter Boundary: Keep Vendor Jargon At The Door\n1:44 Strict Border Validation: Ignore Safe Additions, Catch Missing Required Fields\n2:46 AI Default Trap vs. Version-Pinned Adapter Architecture\n3:40 Plug Every Vendor Through One Adapter\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever scatter raw third-party SaaS field names across core business logic; pin explicit vendor API versions and translate all external JSON at the border inside one schema-validated Adapter module.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "API schema drift defense",
+        "anti corruption layer adapter pattern",
+        "Zod JSON schema contract validation",
+        "API version pinning Stripe Salesforce",
+        "enterprise integration maintainability",
+        "non technical builders architecture",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep16_surviving_saas_schema_drift_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep16_surviving_saas_schema_drift.png"
+    },
+    {
+      "ep_num": "17",
+      "slug": "testing_integrations_without_touching_prod",
+      "title": "S05 Ep 17: Testing Enterprise Integrations Safely (Mocks, Contract Fixtures & Sandboxes)",
+      "description": "A builder tests a new billing webhook locally using a copied production Stripe and SendGrid key inside .env, accidentally emailing 320 real enterprise customers 'TEST TEST IGNORE' invoices during lunch.\n\nIn Episode 17 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through Testing External Integrations Safely Without Touching Prod using the physical mental model: The Flight Simulator Before Flying Real Passengers.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Lunchtime Test That Emailed 'TEST IGNORE' To 320 Real Clients\n0:45 Layer 1: Recorded JSON Fixtures In CI (Testing Chaos In 2 Seconds)\n1:37 Layers 2 & 3: Dedicated Sandboxes & Hard Anti-Prod Startup Locks\n2:43 AI Default Trap vs. Three-Layer Safe Testing\n3:44 Practice Emergencies In The Simulator First\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever use production API keys in local or staging environments; enforce startup key-prefix guards, sink all non-prod outbound emails/alerts to safe internal mailboxes, and run CI tests against recorded fixtures simulating 429, 5xx, timeout, and duplicate events.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "testing external API integrations",
+        "mock HTTP responses recorded fixtures",
+        "prevent staging emailing real customers",
+        "API contract testing plain english",
+        "sandbox vs prod environment safety",
+        "non technical builders testing",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep17_testing_integrations_without_touching_prod_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep17_testing_integrations_without_touching_prod.png"
+    },
+    {
+      "ep_num": "18",
+      "slug": "enterprise_integration_contract_checklist",
+      "title": "S05 Ep 18: The 1-Page Enterprise Integration Contract Checklist (Pass Every ARB Review)",
+      "description": "Two corporate teams connect their apps over casual Slack messages with zero written contract, causing months of finger-pointing whenever fields drift, rate limits fire, or month-end totals miss by $12,000.\n\nIn Episode 18 of Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue, Clara (Principal Architect) and Sam (Corporate Builder) walk through The Enterprise Integration Contract Checklist (S05 Capstone) using the physical mental model: The Signed Bilateral Customs Treaty.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Congratulations: You Just Built An Armored Postal Network\n0:43 Pillar 1 & Pillar 2: Ownership, Auth & Pacing Locked On Paper\n1:24 Pillar 3 & Pillar 4: Integrity, Recovery & Daily Proof\n2:20 Drop The 18-Rule Series 05 AGENTS.md Pack Into Your Repo\n3:37 Series 05 Complete: Next Stop: Cloud Ops, CI/CD & FinOps\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nBefore coding any external SaaS, CRM, or ERP integration, commit a 1-page INTEGRATION_CONTRACT.md locking down field ownership, scoped service account auth, pinned adapter schema, pacing/idempotency/outbox controls, DLQ replay, and daily reconciliation.\n\nPart of the free InWithYou Corporate Builder Channel (Enterprise Integrations: APIs, Webhooks, ERP & CRM Glue).",
+      "tags": [
+        "enterprise integration checklist",
+        "API integration contract template",
+        "architecture review board integration",
+        "Salesforce NetSuite Workday glue",
+        "system integration AGENTS.md rules",
+        "non technical builders capstone",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s05_enterprise_integrations/video/ep18_enterprise_integration_contract_checklist_v3_1080p.mp4",
+      "thumbnail_path": "build/s05_enterprise_integrations/thumbnails/ep18_enterprise_integration_contract_checklist.png"
+    }
+  ]
+}

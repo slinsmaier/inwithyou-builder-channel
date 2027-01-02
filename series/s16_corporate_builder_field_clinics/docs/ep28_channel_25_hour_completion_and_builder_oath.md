@@ -3,6 +3,7 @@
 > **Series:** Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A (Block 4 · AI Security, Cost Blowups & Day-2 Survival)  
 > **Mental Model:** Master Library Card Opening All Sixteen Wings Of Enterprise Architecture Whenever You Need A Cure  
 > **Target Runtime:** ~4.6 min
+> **Open-Source Reference & Credit:** Distilled from [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) by **Shubham Saboo**
 
 ---
 
@@ -28,6 +29,11 @@ Map my current corporate initiative to the exact relevant series and `AGENTS.md`
 ### Drop-In `AGENTS.md` Rule
 
 - **S16-28:** Treat the 16-Series InWithYou Channel and `MASTER_25H_AGENTS.md` as a living operational field atlas: start with P&L clarity, enforce boring durable foundations, verify with code and evals, credit open-source peers, and build systems that earn lasting trust.
+
+### Open-Source Attribution & Canonical Implementations
+
+Patterns in this episode are adapted from the open-source repository **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** created by **Shubham Saboo**.
+- [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — 155+ open-source LLM and agent reference implementations credited across 59 channel episodes
 
 ---
 

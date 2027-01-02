@@ -213,5 +213,22 @@
         }
       ]
     }
-  ]
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "ai_legal_agent_team",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team",
+        "note": "Enterprise privacy, Zero Data Retention boundaries, and local-first deployment patterns for sensitive corporate documents"
+      },
+      {
+        "name": "plugins/open-capture",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture",
+        "note": "Two-pass automated privacy redaction and local-first human inspection defaults"
+      }
+    ]
+  }
 }

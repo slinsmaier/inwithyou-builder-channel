@@ -2,6 +2,8 @@
 
 **Mental Model:** Walk-In Clinic Triage Diagnosing The Real Fear Behind Every Corporate 'No'
 
+> **Open-Source Attribution:** Architectural patterns and canonical reference implementations credited to **Shubham Saboo** and [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps).
+
 | Ep | Lesson Guide | Phase | Review Board Check |
 | :---: | :--- | :--- | :--- |
 | `01` | [Field Clinic 01: 'IT Said No!' Turning Gatekeepers Into Co-Architects](docs/ep01_it_says_no_turning_blockers_into_allies.md) | Block 1 · Pitching, Politics & Winning Skeptics | Does this proposal ask IT to inherit 2 AM support overnight, or does it lock a bounded 15-user staging pilot behind existing SSO and clear exit gates? |

@@ -1,0 +1,38 @@
+18 commute-ready executive briefings translating engineering estimates, RFCs, tech debt, SLAs, and prototype handoffs into plain English.
+
+Watch all 18 episodes of Decode Engineering: Executive Tech Fluency back-to-back in one zero-fluff 98-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).
+
+FREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)
+- InWithYou Studio Hub: https://inwithyou.com/
+- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s10_decode_engineering
+- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md
+
+OPEN-SOURCE CREDITS & ATTRIBUTION
+Agentic architectures and production invariants in this series draw from Shubhamsaboo/awesome-llm-apps created by Shubham Saboo:
+- Primary Repo: https://github.com/Shubhamsaboo/awesome-llm-apps
+- awesome-llm-apps (155+ Production Reference Builds): https://github.com/Shubhamsaboo/awesome-llm-apps
+- ai_agent_framework_crash_course: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/ai_agent_framework_crash_course
+- openai_remote_mcp_bridge: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/openai_remote_mcp_bridge
+- Full 59-Episode Credit Index: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/series/s07_production_ai_agents/AWESOME_LLM_APPS_ATTRIBUTION.md
+
+FULL COURSE CHAPTERS
+0:00 Ep 01: Why 'Simple Two-Day Changes' Take Engineering Three Weeks
+6:45 Ep 02: Buy vs. Build vs. AI Prototype: The Executive Decision Matrix
+15:09 Ep 03: How to Read an Engineering RFC & PR Without Coding
+23:53 Ep 04: SLAs, SLOs, 99.9% Uptime & Error Budgets in Plain English
+30:58 Ep 05: Handing Off an AI Prototype to Engineering Without Friction
+37:16 Ep 06: Picking AI Agent Frameworks Without Hype (ADK, OpenAI SDK, LangGraph, PydanticAI or Zero)
+43:06 Ep 07: Technical Debt & Refactoring in Plain English (Without the Eye-Rolls)
+47:59 Ep 08: Running Vendor & SaaS Tech Diligence Without Being an Engineer
+52:53 Ep 09: Why Legacy Migrations Drag On (And The Strangler Fig Escape Hatch)
+57:52 Ep 10: How AI Coding Tools Redraw the Line Between Product, Ops & Engineering
+1:03:19 Ep 11: Why Engineering Estimates Slip (Cone of Uncertainty & Spike Tickets)
+1:07:48 Ep 12: How to Show Up in a Sev-1 War Room (Without Slowing Engineers Down)
+1:12:09 Ep 13: Why 'Just Rename That Field' Breaks 14 Partner Apps (API Versioning)
+1:16:43 Ep 14: The SaaS Customization Trap: When Low-Code Workflows Turn Into Spaghetti
+1:20:54 Ep 15: Cloud & AI Unit Economics: Reading a FinOps Forecast Like a CFO
+1:25:18 Ep 16: Platform Engineering & Golden Paths: Why Engineers Want 'Paved Roads'
+1:29:22 Ep 17: Reading a Pen-Test or SOC2 Audit Report Without Panicking
+1:33:28 Ep 18: Decode Engineering Capstone: The 1-Page Executive Tech Fluency Operating System
+
+Part of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).

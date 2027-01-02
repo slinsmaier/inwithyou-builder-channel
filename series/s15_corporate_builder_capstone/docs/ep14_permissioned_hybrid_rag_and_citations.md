@@ -3,6 +3,7 @@
 > **Series:** The Corporate Builder Capstone: Meridian Global End-to-End Build (Phase 3 · Guarded AI Layer, Verified RAG, Blind Panels & Evals)  
 > **Mental Model:** Cleared Law Librarian Passing Only Your Entity's Folders With Sticky-Noted Exact Page Quotes  
 > **Target Runtime:** ~5.7 min
+> **Open-Source Reference & Credit:** Distilled from [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) by **Shubham Saboo**
 
 ---
 
@@ -28,6 +29,12 @@ Build Meridian Global's Legal Clause Search RAG pipeline (`agents/clause_rag.py`
 ### Drop-In `AGENTS.md` Rule
 
 - **S15-14:** Run enterprise RAG inside database RLS permissions using Hybrid Search (BM25 + vector), enforce typed verbatim citations verified against retrieved chunks, and fail closed with a deterministic refusal when evidence is absent.
+
+### Open-Source Attribution & Canonical Implementations
+
+Patterns in this episode are adapted from the open-source repository **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** created by **Shubham Saboo**.
+- [agentic_typed_rag_pydanticai](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/agentic_typed_rag_pydanticai) — Typed verbatim citation validation and deterministic refusal when retrieval relevance falls below threshold
+- [local_hybrid_search_rag](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/local_hybrid_search_rag) — Hybrid BM25 keyword + dense vector search with reranking for high-recall enterprise retrieval
 
 ---
 

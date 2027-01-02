@@ -3,6 +3,7 @@
 > **Series:** The Corporate Builder Capstone: Meridian Global End-to-End Build (Phase 3 · Guarded AI Layer, Verified RAG, Blind Panels & Evals)  
 > **Mental Model:** Junior Analyst Typing Draft Numbers Followed By A Senior CPA Checking Every Column Against Original Ink  
 > **Target Runtime:** ~5.7 min
+> **Open-Source Reference & Credit:** Distilled from [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) by **Shubham Saboo**
 
 ---
 
@@ -28,6 +29,11 @@ Build Meridian Global's Contract Extraction & Post-Generation Verifier pipeline 
 ### Drop-In `AGENTS.md` Rule
 
 - **S15-15:** Treat LLM PDF extraction strictly as an unverified draft proposer; run a deterministic Post-Generation Claim Verifier checking raw numbers, currencies, units, and date logic before requiring human side-by-side activation.
+
+### Open-Source Attribution & Canonical Implementations
+
+Patterns in this episode are adapted from the open-source repository **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** created by **Shubham Saboo**.
+- [financial_claim_verifier](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier) — Post-generation deterministic numeric and tabular claim verification preventing wrong-column and currency-swap errors
 
 ---
 

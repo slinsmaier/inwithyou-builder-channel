@@ -3,6 +3,7 @@
 > **Series:** The Corporate Builder Capstone: Meridian Global End-to-End Build (Phase 3 · Guarded AI Layer, Verified RAG, Blind Panels & Evals)  
 > **Mental Model:** Crash-Test Proving Ground Scoring Every Car Modification Before It Ever Touches A Public Highway  
 > **Target Runtime:** ~5.7 min
+> **Open-Source Reference & Credit:** Distilled from [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) by **Shubham Saboo**
 
 ---
 
@@ -28,6 +29,11 @@ Create Meridian Global's `evals/` suite modeled on `agent_skills/evals` in `Shub
 ### Drop-In `AGENTS.md` Rule
 
 - **S15-18:** Keep AI evaluation suites cleanly separated under `evals/`, run free deterministic/security tiers on every PR, and gate every prompt or model upgrade behind a golden regression dataset with hard numeric pass thresholds.
+
+### Open-Source Attribution & Canonical Implementations
+
+Patterns in this episode are adapted from the open-source repository **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** created by **Shubham Saboo**.
+- [agent_skills/evals](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/evals) — 5-tier skill and agent evaluation pyramid separating offline CI structural/security gates from live rubric evals
 
 ---
 

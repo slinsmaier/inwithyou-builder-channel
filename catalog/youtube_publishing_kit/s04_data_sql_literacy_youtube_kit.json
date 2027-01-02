@@ -1,0 +1,481 @@
+{
+  "series_id": "s04",
+  "dir_name": "s04_data_sql_literacy",
+  "series_title": "Data Modeling, SQL & Analytics Literacy for Builders",
+  "playlist_title": "Data Modeling, SQL & Analytics Literacy for Builders (Free Corporate Builder Course)",
+  "playlist_description": "Design clean relational schemas, speak fluent SQL with engineering, and stop executive dashboards from contradicting each other. Free guides & drop-in AGENTS.md rules at https://github.com/slinsmaier/inwithyou-builder-channel",
+  "compilation": {
+    "title": "S04 FULL COURSE: Data Modeling, SQL & Analytics Literacy for Builders (73 Min · 18 Eps)",
+    "description": "Design clean relational schemas, speak fluent SQL with engineering, and stop executive dashboards from contradicting each other.\n\nWatch all 18 episodes of Data Modeling, SQL & Analytics Literacy for Builders back-to-back in one zero-fluff 73-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).\n\nFREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s04_data_sql_literacy\n- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nFULL COURSE CHAPTERS\n0:00 Ep 01: Why Two Executive Dashboards Never Show the Same Number\n4:06 Ep 02: Operational Databases (OLTP) vs. Data Warehouses (OLAP)\n8:16 Ep 03: Grain: The One Concept That Stops Double-Counted Revenue\n12:18 Ep 04: Facts vs. Dimensions Without BI Consultant Jargon\n16:26 Ep 05: Historical Snapshots: What Price Did We Quote in Q2?\n20:32 Ep 06: How to Read Any AI-Generated SQL Query in 60 Seconds\n24:27 Ep 07: Inner vs. Left Joins and the Fan-Out Inflation Bug\n28:19 Ep 08: NULLs, Timezones & Currency Rounding: Silent Math Killers\n32:31 Ep 09: Grouping, Running Totals & Cohorts in Plain English\n36:42 Ep 10: Running Heavy Reports Without Crashing Your Live App\n40:36 Ep 11: ETL, ELT & Why Yesterday's Warehouse Is Always Lagging\n44:34 Ep 12: Surviving Real Corporate Spreadsheets & Dirty CSV Uploads\n48:41 Ep 13: Keyword Search vs. Vector Embeddings vs. Hybrid Search\n52:45 Ep 14: Turning Messy PDFs & Emails Into Clean SQL Rows\n56:53 Ep 15: Semantic Layers & Defining One Metric Source of Truth\n1:01:02 Ep 16: Automated Freshness & Row-Count Alerts Before Executives Notice\n1:04:53 Ep 17: Masking PII When Exporting App Data to BI Tools\n1:08:58 Ep 18: Making Your Internal App Analytics-Ready From Day One\n\nPart of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).",
+    "tags": [
+      "inwithyou",
+      "corporate builders",
+      "non technical builders",
+      "system architecture",
+      "AI coding",
+      "enterprise AI",
+      "full course",
+      "s04",
+      "Data Modeling, SQL & Analytics"
+    ],
+    "category_id": "27",
+    "video_path": "build/s04_data_sql_literacy/video/s04_data_sql_literacy_full_compilation_1080p.mp4",
+    "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/s04_data_sql_literacy_full_compilation.png",
+    "duration_sec": 4369.0,
+    "chapter_count": 18,
+    "chapters": [
+      {
+        "timestamp": "0:00",
+        "start_sec": 0,
+        "ep_num": "01",
+        "title": "Why Two Executive Dashboards Never Show the Same Number"
+      },
+      {
+        "timestamp": "4:06",
+        "start_sec": 245.61,
+        "ep_num": "02",
+        "title": "Operational Databases (OLTP) vs. Data Warehouses (OLAP)"
+      },
+      {
+        "timestamp": "8:16",
+        "start_sec": 495.65,
+        "ep_num": "03",
+        "title": "Grain: The One Concept That Stops Double-Counted Revenue"
+      },
+      {
+        "timestamp": "12:18",
+        "start_sec": 738.29,
+        "ep_num": "04",
+        "title": "Facts vs. Dimensions Without BI Consultant Jargon"
+      },
+      {
+        "timestamp": "16:26",
+        "start_sec": 986.42,
+        "ep_num": "05",
+        "title": "Historical Snapshots: What Price Did We Quote in Q2?"
+      },
+      {
+        "timestamp": "20:32",
+        "start_sec": 1232.07,
+        "ep_num": "06",
+        "title": "How to Read Any AI-Generated SQL Query in 60 Seconds"
+      },
+      {
+        "timestamp": "24:27",
+        "start_sec": 1466.56,
+        "ep_num": "07",
+        "title": "Inner vs. Left Joins and the Fan-Out Inflation Bug"
+      },
+      {
+        "timestamp": "28:19",
+        "start_sec": 1698.91,
+        "ep_num": "08",
+        "title": "NULLs, Timezones & Currency Rounding: Silent Math Killers"
+      },
+      {
+        "timestamp": "32:31",
+        "start_sec": 1950.69,
+        "ep_num": "09",
+        "title": "Grouping, Running Totals & Cohorts in Plain English"
+      },
+      {
+        "timestamp": "36:42",
+        "start_sec": 2202.06,
+        "ep_num": "10",
+        "title": "Running Heavy Reports Without Crashing Your Live App"
+      },
+      {
+        "timestamp": "40:36",
+        "start_sec": 2436.37,
+        "ep_num": "11",
+        "title": "ETL, ELT & Why Yesterday's Warehouse Is Always Lagging"
+      },
+      {
+        "timestamp": "44:34",
+        "start_sec": 2674.3,
+        "ep_num": "12",
+        "title": "Surviving Real Corporate Spreadsheets & Dirty CSV Uploads"
+      },
+      {
+        "timestamp": "48:41",
+        "start_sec": 2921.02,
+        "ep_num": "13",
+        "title": "Keyword Search vs. Vector Embeddings vs. Hybrid Search"
+      },
+      {
+        "timestamp": "52:45",
+        "start_sec": 3165.11,
+        "ep_num": "14",
+        "title": "Turning Messy PDFs & Emails Into Clean SQL Rows"
+      },
+      {
+        "timestamp": "56:53",
+        "start_sec": 3412.87,
+        "ep_num": "15",
+        "title": "Semantic Layers & Defining One Metric Source of Truth"
+      },
+      {
+        "timestamp": "1:01:02",
+        "start_sec": 3661.54,
+        "ep_num": "16",
+        "title": "Automated Freshness & Row-Count Alerts Before Executives Notice"
+      },
+      {
+        "timestamp": "1:04:53",
+        "start_sec": 3893.46,
+        "ep_num": "17",
+        "title": "Masking PII When Exporting App Data to BI Tools"
+      },
+      {
+        "timestamp": "1:08:58",
+        "start_sec": 4137.51,
+        "ep_num": "18",
+        "title": "Making Your Internal App Analytics-Ready From Day One"
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "ep_num": "01",
+      "slug": "why_two_dashboards_disagree",
+      "title": "S04 Ep 01: Why Two Executive Dashboards Never Show the Same Number",
+      "description": "At Monday's executive QBR, the Sales VP's dashboard reports $4.2 million in Q3 bookings while Finance's slide reports $3.7 million from the exact same company database. Neither team lied: they counted different timestamps, refund rules, and duplicate line items.\n\nIn Episode 01 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through Why Two Executive Dashboards Never Show the Same Number using the physical mental model: The National Archive & Shipping Manifests.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Two Vice Presidents, One Database, Half a Million Apart\n0:52 The Four Silent Causes of Metric Drift\n1:46 Why Every Internal App Becomes a Reporting Source in 30 Days\n2:16 The Four-Line Metric Card Before Any SQL Runs\n2:54 What You Will Master Across Series Four\n3:29 Your First Metric Audit Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever build a dashboard metric without documenting its source table, timestamp timezone, status filters, and grain in METRICS.md and verifying it reconciles against Finance's numbers.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "why two dashboards disagree",
+        "metric drift corporate analytics",
+        "data literacy for non engineers",
+        "SQL analytics for business builders",
+        "bookings vs revenue definition",
+        "data modeling plain english",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep01_why_two_dashboards_disagree_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep01_why_two_dashboards_disagree.png"
+    },
+    {
+      "ep_num": "02",
+      "slug": "oltp_vs_warehouse_plain_english",
+      "title": "S04 Ep 02: OLTP vs Data Warehouse (OLAP) in Plain English | Data Literacy",
+      "description": "A Strategy analyst connects Tableau straight to the live Postgres database powering an internal ordering portal and triggers a five-year revenue aggregation query. CPU spikes to 100 percent and freezes order entry for three hundred employees during peak afternoon hours.\n\nIn Episode 02 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through Operational Databases (OLTP) vs. Data Warehouses (OLAP) using the physical mental model: Live Intake Counter vs. National Archive Reading Room.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The One Tableau Refresh That Froze Three Hundred Staff\n0:42 Live Intake Counter vs. National Archive Reading Room\n1:40 Row Storage vs. Column Storage in Ten Seconds\n2:22 The Three-Step Analytics Ladder for Internal App Builders\n3:04 Design Your Operational Tables So Warehouse Sync Is Effortless\n3:34 Your OLTP Protection Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever point BI tools or heavy multi-year aggregation scans directly at the primary operational OLTP database; isolate analytics on a read replica or synced data warehouse with strict statement timeouts.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "OLTP vs OLAP plain english",
+        "operational database vs data warehouse",
+        "Postgres vs Snowflake BigQuery",
+        "analytics queries crashing production",
+        "data literacy for non engineers",
+        "internal app reporting architecture",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep02_oltp_vs_warehouse_plain_english_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep02_oltp_vs_warehouse_plain_english.png"
+    },
+    {
+      "ep_num": "03",
+      "slug": "understanding_table_grain",
+      "title": "S04 Ep 03: Table Grain Explained — Stop Double-Counted Revenue | SQL",
+      "description": "An Operations dashboard reports $1.8 million in quarterly shipping fees when actual invoices total $600,000. One table mixed pallet-level shipping totals onto three box-level rows per order, tripling the sum silently.\n\nIn Episode 03 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through Grain: The One Concept That Stops Double-Counted Revenue using the physical mental model: One Manifest Row = One Box, Never Mixed With Pallets.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The $600,000 Shipping Bill Reported as $1.8 Million\n0:44 One Manifest Row = One Box, Never Mixed With Pallets\n1:45 The Three Grain Traps AI Agents Create Silently\n2:20 The 10-Second Grain Sanity Test Anyone Can Run\n3:01 Roll Up Cleanly Instead of Mixing Downward\n3:28 Your Grain Declaration Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nDocument the exact single-sentence grain of every database table in SCHEMA.md, never repeat parent-level dollar amounts on child-grain rows, and assert uniqueness on grain keys before running aggregate SUM queries.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "table grain data modeling",
+        "double counted revenue SQL",
+        "data grain plain english",
+        "avoiding fan out bugs",
+        "SQL analytics for non engineers",
+        "corporate BI accuracy",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep03_understanding_table_grain_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep03_understanding_table_grain.png"
+    },
+    {
+      "ep_num": "04",
+      "slug": "facts_vs_dimensions_for_builders",
+      "title": "S04 Ep 04: Facts vs Dimensions Explained in Plain English | Data Modeling",
+      "description": "When a company renames its 'Enterprise West' sales region to 'North America Strategic', an internal app that typed the region string directly onto fifty thousand invoice rows suddenly splits Q3 history across two mismatched chart bars.\n\nIn Episode 04 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through Facts vs. Dimensions Without BI Consultant Jargon using the physical mental model: Receipts (Events) vs. Reference Cards (Who & What).\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Region Rename That Broke Twelve Q3 Charts\n0:37 Receipts (Events) vs. Reference Cards (Who, What & Where)\n1:25 Why Engineers Call This a Star Schema\n2:06 The Secret Weapon Nobody Builds: A Calendar Date Table\n2:54 Keep Fact Tables Narrow and Dimension Tables Descriptive\n3:31 Your Star Schema Check Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nSeparate numeric event Fact tables from descriptive reference Dimension tables using foreign keys so renaming a region, product, or department updates cleanly in one place.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "facts vs dimensions plain english",
+        "star schema for non engineers",
+        "dimensional modeling explained",
+        "BI data modeling basics",
+        "SQL reporting tables",
+        "data literacy for builders",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep04_facts_vs_dimensions_for_builders_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep04_facts_vs_dimensions_for_builders.png"
+    },
+    {
+      "ep_num": "05",
+      "slug": "slowly_changing_dimensions_history",
+      "title": "S04 Ep 05: Historical Snapshots & Slowly Changing Dimensions Explained",
+      "description": "When Finance raises a software SKU price from $100 to $140 in October, an internal app that only links product_id silently rewrites every Q1 and Q2 historical revenue chart upward by forty percent.\n\nIn Episode 05 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through Historical Snapshots: What Price Did We Quote in Q2? using the physical mental model: Overwrite the Label vs. Stamp a Dated Archive Version.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The October Price Hike That Rewrote Q1 Revenue\n0:46 Type 1 (Overwrite Typo) vs. Type 2 (Dated Archive History)\n1:32 The Easiest App Builder Rule: Freeze Prices on the Receipt\n2:16 How Type Two Effective Dates Actually Look in a Table\n2:58 The Five Fields You Must NEVER Overwrite Silently\n3:30 Your Historical Integrity Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever compute historical invoice totals, taxes, or commissions by joining current mutable prices; snapshot point-in-time prices on transaction rows and use effective-dated version rows when historical dimension states matter.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "slowly changing dimensions plain english",
+        "SCD Type 1 vs Type 2",
+        "historical price snapshot SQL",
+        "data modeling history",
+        "why historical revenue changed",
+        "SQL analytics for non engineers",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep05_slowly_changing_dimensions_history_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep05_slowly_changing_dimensions_history.png"
+    },
+    {
+      "ep_num": "06",
+      "slug": "reading_ai_generated_sql",
+      "title": "S04 Ep 06: Read Any AI-Generated SQL Query in 60 Seconds | Data Literacy",
+      "description": "A Product Manager pastes an AI-generated forty-line SQL query into her retention dashboard without reading the middle WHERE clause. One tiny line quietly filtered out all annual enterprise contracts, reporting 40 percent lower renewal revenue to the board.\n\nIn Episode 06 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through How to Read Any AI-Generated SQL Query in 60 Seconds using the physical mental model: Reading a Shipping Manifest From Bottom Filter to Top Summary.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The One Hidden WHERE Line That Erased Enterprise Renewals\n0:45 Why Reading SQL Top-to-Bottom Confuses Beginners\n1:38 Ban Nested Subqueries: Demand Named CTE Recipes Instead\n2:16 WHERE vs. HAVING: Filtering Before vs. After Grouping\n2:46 Ask Your AI to Narrate Every Filter in Plain English\n3:18 Your 60-Second SQL Audit Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nWrite all analytical SQL queries using readable named CTEs (WITH blocks) with plain-English step comments instead of deeply nested subqueries, and explicitly explain every WHERE filter and JOIN.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "read SQL for non engineers",
+        "audit AI generated SQL",
+        "SQL execution order explained",
+        "SELECT FROM WHERE GROUP BY",
+        "CTE plain english",
+        "corporate analytics literacy",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep06_reading_ai_generated_sql_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep06_reading_ai_generated_sql.png"
+    },
+    {
+      "ep_num": "07",
+      "slug": "joins_and_fanout_bugs",
+      "title": "S04 Ep 07: INNER vs LEFT JOIN & The SQL Fan-Out Bug Explained",
+      "description": "A Customer Success builder writes an INNER JOIN between Accounts and Support Tickets to measure account health, silently deleting 400 happy zero-ticket enterprise customers from the renewal forecast and inflating ticket-rate averages.\n\nIn Episode 07 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through Inner vs. Left Joins and the Fan-Out Inflation Bug using the physical mental model: Stapling Two Clipboards Together — Dropping or Multiplying Pages.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The One INNER JOIN That Erased 400 Happy Customers\n0:41 INNER JOIN vs. LEFT JOIN in Twenty Seconds\n1:19 Disaster Two: The Fan-Out Inflation Bug (1 Row Becomes 5)\n2:02 The Universal Fix: Roll Up Before You Staple\n2:38 The Row-Count Invariant Check on Every Single Join\n3:16 Your Join Safety Audit Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nPrefer LEFT JOIN from the base anchor table to prevent silently dropping zero-match rows, aggregate 1-to-many child tables in a CTE before joining, and verify row counts before and after every join.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "INNER JOIN vs LEFT JOIN plain english",
+        "SQL fan out bug explained",
+        "data inflation join error",
+        "missing rows inner join",
+        "SQL analytics for non engineers",
+        "audit AI SQL joins",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep07_joins_and_fanout_bugs_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep07_joins_and_fanout_bugs.png"
+    },
+    {
+      "ep_num": "08",
+      "slug": "nulls_timezones_and_currency",
+      "title": "S04 Ep 08: SQL NULLs, Timezones & Currency Rounding Bugs Explained",
+      "description": "A global SaaS dashboard reports average customer discount as 20 percent instead of 5 percent because SQL AVG() silently skipped 750 customers whose discount column was NULL instead of zero, while UTC midnight pushed late California deals into next quarter.\n\nIn Episode 08 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through NULLs, Timezones & Currency Rounding: Silent Math Killers using the physical mental model: Empty Blanks, Global Clocks & Penny Ledgers.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 How NULL Turned a 5% Average Discount Into 20%\n0:50 Killer 1: NULLs & The One-Word Shield Called COALESCE\n1:43 Killer 2: The Midnight UTC Quarter-Close Trap\n2:24 Killer 3: Floating-Point Pennies & Currency Conversion Dates\n3:10 Three Quick Checks Before Trusting Any Financial Chart\n3:41 Your Silent Math Killers Audit Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nStore timestamps strictly as TIMESTAMPTZ (UTC), store money strictly as BIGINT cents or exact NUMERIC (never FLOAT), and explicitly handle NULL values with COALESCE in all analytics math.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "SQL NULL AVG bug COALESCE",
+        "UTC vs local timezone SQL",
+        "currency rounding BIGINT cents",
+        "silent SQL math errors",
+        "data literacy for non engineers",
+        "corporate finance SQL accuracy",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep08_nulls_timezones_and_currency_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep08_nulls_timezones_and_currency.png"
+    },
+    {
+      "ep_num": "09",
+      "slug": "aggregations_and_window_functions",
+      "title": "S04 Ep 09: GROUP BY, Running Totals & SQL Window Functions Explained",
+      "description": "A Strategy director asks for a table showing every enterprise customer's monthly spend right beside their cumulative year-to-date total and top-three rank inside their region. Instead of ten brittle Excel macros, one clean SQL window function computes all three reliably in milliseconds.\n\nIn Episode 09 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through Grouping, Running Totals & Cohorts in Plain English using the physical mental model: Collapsing Folders Into Totals vs. Writing Rank & Running Sums in the Margin.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Fragile Excel Sheet Running Ten VLOOKUP Macros\n0:44 GROUP BY (Collapse Stack) vs. Window Function (Margin Note)\n1:37 Three Corporate Jobs Window Functions Solve Effortlessly\n2:21 Cohort Retention Tables Without Spreadsheet Nightmares\n2:56 The Hidden Tie-Breaker Rule Every Builder Must Check\n3:31 Your Clean Window Function Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nUse SQL window functions inside named CTEs for deduplication (`ROW_NUMBER() = 1`), rankings, and running totals, always specifying a deterministic tie-breaker in `ORDER BY`.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "SQL window functions plain english",
+        "GROUP BY vs OVER PARTITION BY",
+        "running totals cohorts SQL",
+        "ROW_NUMBER deduplication SQL",
+        "data literacy for non engineers",
+        "executive retention cohorts",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep09_aggregations_and_window_functions_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep09_aggregations_and_window_functions.png"
+    },
+    {
+      "ep_num": "10",
+      "slug": "read_only_analytics_safety",
+      "title": "S04 Ep 10: Safe Read-Only Analytics & Query Guardrails | SQL Safety",
+      "description": "An eager Finance analyst receives direct database credentials to test an ad-hoc query, accidentally omits a WHERE clause on a write-enabled connection, and triggers a full-table lock while running an unindexed five-way join during peak lunch traffic.\n\nIn Episode 10 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through Running Heavy Reports Without Crashing Your Live App using the physical mental model: Glass Viewing Gallery Over the Vault Floor.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Shared Admin Password That Locked Production at Noon\n0:39 The Four Glass Walls of Safe Corporate Analytics\n1:33 Curated Reporting Views: Protect Analysts From Schema Changes\n2:06 Materialized Views: Instant Dashboards Without Heavy CPU\n2:36 Never Let AI Text-to-SQL Run Unconstrained on Production\n3:13 Your Read-Only Analytics Setup Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever share primary read-write database credentials with analysts or BI tools; issue dedicated read-only roles restricted to non-PII reporting views with strict statement_timeout caps and replica isolation.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "read only Postgres role analytics",
+        "statement_timeout query safety",
+        "prevent heavy reports crashing app",
+        "read replica BI security",
+        "data literacy for non engineers",
+        "database guardrails internal apps",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep10_read_only_analytics_safety_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep10_read_only_analytics_safety.png"
+    },
+    {
+      "ep_num": "11",
+      "slug": "etl_vs_elt_and_sync_cadence",
+      "title": "S04 Ep 11: ETL vs ELT & Data Warehouse Sync Lag Explained | Data Literacy",
+      "description": "A Sales VP closes a $300,000 deal in Salesforce at 9:15 AM, refreshes the executive BI dashboard at 9:16 AM, and panics when the deal is missing. Nothing is broken: the company's ELT warehouse sync runs every six hours.\n\nIn Episode 11 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through ETL, ELT & Why Yesterday's Warehouse Is Always Lagging using the physical mental model: Nightly Armored Mail Truck vs. Live Conveyor Belt.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The 9:15 AM Deal Missing From the 9:16 AM Dashboard\n0:45 ETL vs. ELT in Twenty Seconds (Why Modern Teams Flipped the Order)\n1:37 Picking Your Sync Cadence Without Burning Cloud Budgets\n2:12 Incremental Syncs vs. Full Table Reloads\n2:48 The One UI Badge That Stops 90% of 'Is It Broken?' Slacks\n3:18 Your Sync Architecture Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nDefault to scheduled incremental ELT synced by updated_at rather than complex real-time streaming unless sub-minute operational action requires it, and always display a visible data-freshness timestamp on reporting screens.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "ETL vs ELT plain english",
+        "data warehouse sync lag",
+        "Fivetran dbt Airflow explained",
+        "batch vs streaming data pipelines",
+        "why BI dashboard is behind",
+        "data literacy for non engineers",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep11_etl_vs_elt_and_sync_cadence_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep11_etl_vs_elt_and_sync_cadence.png"
+    },
+    {
+      "ep_num": "12",
+      "slug": "csv_imports_and_dirty_data",
+      "title": "S04 Ep 12: Surviving Dirty Corporate CSV Uploads & Excel Imports | Data",
+      "description": "A regional manager uploads a 5,000-row vendor pricing CSV exported from Excel. Halfway through, row 2,412 crashes on a European comma decimal and trailing space, leaving 2,411 half-imported rows polluting live pricing with zero rollback.\n\nIn Episode 12 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through Surviving Real Corporate Spreadsheets & Dirty CSV Uploads using the physical mental model: Quarantine Inspection Table Before Entering the Vault.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Half-Imported 5,000-Row Pricing CSV That Broke Production\n0:51 The Six Horrors Hidden Inside Real Corporate Excel Files\n1:34 The Two-Phase Safe Importer: Dry-Run Preview Then Atomic Commit\n2:20 The Hidden Security Risk: CSV Formula Injection on Exports\n2:56 Give Users a Downloadable Template With Sample Rows\n3:23 Your Bulletproof CSV Importer Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever stream raw CSV rows directly into production tables row by row; validate the entire upload in dry-run staging first, sanitize Excel formula prefixes (`=`, `+`, `-`, `@`), surface downloadable row-level errors, and commit idempotently inside one ACID transaction.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "CSV upload validation best practices",
+        "dirty corporate spreadsheet imports",
+        "staging table quarantine pattern",
+        "Excel encoding UTF-8 date bugs",
+        "idempotent CSV upsert",
+        "data literacy for non engineers",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep12_csv_imports_and_dirty_data_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep12_csv_imports_and_dirty_data.png"
+    },
+    {
+      "ep_num": "13",
+      "slug": "keyword_vs_vector_hybrid_search",
+      "title": "S04 Ep 13: Keyword vs Vector Embeddings vs Hybrid Search Explained",
+      "description": "A field technician types exact part code 'VALVE-409B' into an AI-built vector-only knowledge base, and the bot ignores the exact manual page while returning five generic valve safety essays instead.\n\nIn Episode 13 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through Keyword Search vs. Vector Embeddings vs. Hybrid Search using the physical mental model: Exact Part-Number Index vs. Librarian Who Understands Meaning.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Vector Search Bar That Could Not Find 'VALVE-409B'\n0:40 Keyword Search vs. Vector Embeddings in Plain English\n1:41 Hybrid Search: Merging Both Rankings With RRF\n2:22 Do You Need a Separate Vector Database? Almost Never.\n2:53 Always Test Your Search Bar With Two Golden Query Buckets\n3:26 Your Postgres Hybrid Search Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nDefault to PostgreSQL Hybrid Search (full-text keyword + pgvector semantic search merged via RRF) with pre-search ACL filters instead of pure vector search or unnecessary standalone vector databases.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "keyword vs vector search plain english",
+        "hybrid search RRF Postgres pgvector",
+        "why vector search fails SKU codes",
+        "BM25 full text search vs embeddings",
+        "enterprise RAG search accuracy",
+        "data literacy for non engineers",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep13_keyword_vs_vector_hybrid_search_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep13_keyword_vs_vector_hybrid_search.png"
+    },
+    {
+      "ep_num": "14",
+      "slug": "unstructured_pdfs_to_structured_rows",
+      "title": "S04 Ep 14: Turning Messy PDFs & Emails Into Clean SQL Rows With AI",
+      "description": "Procurement sits on 1,500 vendor contract PDFs where renewal dates and price-cap clauses hide on random pages. Instead of dumping PDFs into a chat box, an AI structured-extraction pipeline turns every PDF into typed SQL columns with page citations and a human review queue for low-confidence fields.\n\nIn Episode 14 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through Turning Messy PDFs & Emails Into Clean SQL Rows using the physical mental model: Automated Intake Clerk With Strict Form Boxes & Confidence Flags.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Why Asking a RAG Chatbot to Sum 1,500 Contract PDFs Fails\n0:44 The Automated Intake Clerk Pattern: Structured JSON Extraction\n1:37 The Three Provenance Columns That Win Legal & Finance Audits\n2:22 Confidence Triage: Only Ask Humans to Review Uncertain 10%\n2:57 Version Your Extraction Schema So Re-Runs Stay Clean\n3:25 Your Structured Extraction Pipeline Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever use RAG chat to count or sum across unstructured documents; extract strict schema-validated JSON fields with source page quotes and confidence scores into Postgres, route uncertain rows to human review, and run all math in SQL.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "structured outputs PDF to SQL",
+        "extract JSON from PDFs with AI",
+        "unstructured data to Postgres",
+        "human in the loop confidence score",
+        "corporate contract data extraction",
+        "data literacy for non engineers",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep14_unstructured_pdfs_to_structured_rows_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep14_unstructured_pdfs_to_structured_rows.png"
+    },
+    {
+      "ep_num": "15",
+      "slug": "defining_one_metric_source_of_truth",
+      "title": "S04 Ep 15: Semantic Layers & One Metric Source of Truth Explained",
+      "description": "After Finance, Sales, and Product each copy-paste slightly different 'Net Retention' SQL formulas into Looker, Tableau, and an internal React app, leadership spends three quarters arguing over three different churn rates before consolidating one governed metric layer.\n\nIn Episode 15 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through Semantic Layers & Defining One Metric Source of Truth using the physical mental model: One Official Dictionary Shared by Every Tool in the Building.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Three Dashboards, Three Different Net Retention Numbers\n0:44 What a Semantic Layer Actually Is (Without Vendor Buzzwords)\n1:33 The Lightweight Version Inside Your Own Internal App\n2:16 Why Every Official Metric Needs One Named Human Steward\n2:50 Why Semantic Layers Unlock Accurate AI Chat-With-Data\n3:30 Your Single-Source Metric Consolidation Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever duplicate core business KPI formulas across multiple frontend components, API routes, or exports; centralize each official metric in one shared SQL View or semantic layer with a named business owner.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "semantic layer plain english",
+        "single source of truth metrics",
+        "dbt metrics LookML explained",
+        "stop metric drift dashboards",
+        "corporate data governance",
+        "data literacy for non engineers",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep15_defining_one_metric_source_of_truth_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep15_defining_one_metric_source_of_truth.png"
+    },
+    {
+      "ep_num": "16",
+      "slug": "data_quality_contracts_and_alerts",
+      "title": "S04 Ep 16: Data Quality Contracts & Automated Alerts Before Execs Notice",
+      "description": "A Salesforce admin renames one deal-stage column on Tuesday afternoon. The nightly warehouse sync quietly loads zero rows for four straight days until the CEO notices blank regional charts on Friday morning.\n\nIn Episode 16 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through Automated Freshness & Row-Count Alerts Before Executives Notice using the physical mental model: Smoke Detectors in the Archive Room.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The Four-Day Silent Outage Nobody Saw Until Friday's Board Call\n0:43 The Four Smoke Detectors Every Data Pipeline Needs\n1:37 What Is a Data Contract? (A Handshake Between App and BI)\n2:18 Quarantine Bad Loads Instead of Overwriting Good Dashboards\n2:50 Alert Fatigue Kills Quality: Keep Alerts Actionable and Rare\n3:14 Your Four Smoke Detectors Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nAttach four automated post-sync data quality assertions (freshness, row-volume anomaly, key uniqueness, and non-null critical fields) with Slack alerting to every recurring data pipeline.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "data quality contracts plain english",
+        "automated freshness row count alerts",
+        "dbt tests schema drift",
+        "silent data pipeline failures",
+        "data observability for non engineers",
+        "corporate BI reliability",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep16_data_quality_contracts_and_alerts_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep16_data_quality_contracts_and_alerts.png"
+    },
+    {
+      "ep_num": "17",
+      "slug": "pii_masking_in_analytics",
+      "title": "S04 Ep 17: Masking PII Before Exporting App Data to BI & Analytics",
+      "description": "An Operations team syncs its live customer app straight into Looker so analysts can plot regional trends, accidentally copying 40,000 customer home addresses, phone numbers, and personal emails into a BI tool open to 300 employees.\n\nIn Episode 17 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through Masking PII When Exporting App Data to BI Tools using the physical mental model: Redacted Statistical Copy for the Reading Room.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 The One 'SELECT *' Sync That Exposed 40,000 Home Addresses\n0:45 Four Simple PII Masking Moves Every Builder Should Know\n1:47 Allowlist Views Beat Blocklist Syncs Every Single Time\n2:20 Pseudonymized vs. Truly Anonymous (GDPR Reality Check)\n2:54 Keep Your Staging & Dev Databases 100% Free of Real PII Too\n3:25 Your Safe BI Export View Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nNever sync raw operational tables with `SELECT *` to BI tools; expose strictly allowlisted non-PII SQL Views in an `analytics_safe` schema using opaque IDs and generalized attributes.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "PII masking analytics BI",
+        "pseudonymization vs anonymization SQL",
+        "salted hash user_id analytics",
+        "GDPR safe BI exports",
+        "curated reporting views PII",
+        "data literacy for non engineers",
+        "non technical builders",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep17_pii_masking_in_analytics_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep17_pii_masking_in_analytics.png"
+    },
+    {
+      "ep_num": "18",
+      "slug": "the_analytics_ready_app_checklist",
+      "title": "S04 Ep 18: The Analytics-Ready Internal App Checklist (Series Finale)",
+      "description": "Thirty days after launching a new procurement tracker, Finance asks to join it into the executive QBR warehouse. Because the builder included UTC timestamps, BIGINT cents, documented grain, and analytics_safe SQL views on Day One, Data Engineering connects it cleanly in twenty minutes instead of three weeks.\n\nIn Episode 18 of Data Modeling, SQL & Analytics Literacy for Builders, Clara (Principal Architect) and Sam (Corporate Builder) walk through Making Your Internal App Analytics-Ready From Day One using the physical mental model: Pre-Stamped Shipping Containers Ready for the National Archive.\n\nFREE BUILDER RESOURCES\n- InWithYou Studio Hub: https://inwithyou.com/\n- Series Repo, Study Guides & Drop-In AGENTS.md Rules: https://github.com/slinsmaier/inwithyou-builder-channel\n- Master 25-Hour Operating System (MASTER_25H_AGENTS.md): https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md\n\nCHAPTERS\n0:00 Connected to the Executive Warehouse in Twenty Minutes Flat\n0:46 Part 1: Four Schema Habits Baked In Before Screen One\n1:26 Part 2: Four Query, Safety & Governance Habits Before Launch\n2:09 How This Single Checklist Transforms Your Reputation With Execs\n2:38 Download All 18 Series 04 Data Guardrails Free\n3:06 Your Day-One Analytics-Ready Audit Prompt\n\nAI CODING GUARDRAIL FROM THIS EPISODE\nShip every internal app analytics-ready from Day One: single-sentence table grains, BIGINT cents with sale-time snapshots, UTC created_at/updated_at/archived_at columns, curated analytics_safe non-PII views, read-only 5s timeout roles, and automated data quality checks.\n\nPart of the free InWithYou Corporate Builder Channel (Data Modeling, SQL & Analytics Literacy for Builders).",
+      "tags": [
+        "analytics ready app checklist",
+        "data modeling best practices non engineers",
+        "Postgres BI readiness",
+        "METRICS.md SCHEMA.md template",
+        "corporate data literacy finale",
+        "non technical builders",
+        "AI app data architecture",
+        "inwithyou"
+      ],
+      "category_id": "27",
+      "video_path": "build/s04_data_sql_literacy/video/ep18_the_analytics_ready_app_checklist_v3_1080p.mp4",
+      "thumbnail_path": "build/s04_data_sql_literacy/thumbnails/ep18_the_analytics_ready_app_checklist.png"
+    }
+  ]
+}

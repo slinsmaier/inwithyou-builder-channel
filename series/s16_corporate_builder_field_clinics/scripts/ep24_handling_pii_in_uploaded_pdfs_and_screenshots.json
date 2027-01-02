@@ -220,5 +220,17 @@
         }
       ]
     }
-  ]
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "plugins/open-capture",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture",
+        "note": "Two-pass automated privacy redaction masking sensitive text and screenshots before external LLM calls"
+      }
+    ]
+  }
 }

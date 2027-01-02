@@ -1,0 +1,34 @@
+22 boardroom playbooks covering Green/Amber/Red AI policies, EU AI Act, ZDR contracts, CFO TCO, red-team days, and ISO 42001.
+
+Watch all 22 episodes of Enterprise AI Governance, Legal, Procurement & Org Playbooks back-to-back in one zero-fluff 92-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).
+
+FREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)
+- InWithYou Studio Hub: https://inwithyou.com/
+- Series Study Guides & AGENTS.md: https://github.com/slinsmaier/inwithyou-builder-channel/tree/main/series/s14_enterprise_ai_governance
+- Complete 25-Hour Master Operating System: https://github.com/slinsmaier/inwithyou-builder-channel/blob/main/MASTER_25H_AGENTS.md
+
+FULL COURSE CHAPTERS
+0:00 Ep 01: Writing A 1-Page AI Acceptable Use Policy People Actually Read
+4:15 Ep 02: The Shadow AI Amnesty Program (Why Bans Backfire & Safe Ramps Win)
+8:19 Ep 03: The EU AI Act & NIST AI RMF In Plain English (4 Risk Tiers)
+12:37 Ep 04: Negotiating AI Vendor Contracts (ZDR, Training Opt-Outs & IP Indemnity)
+16:51 Ep 05: Running A 30-Minute AI Vendor Security & Privacy Diligence Review
+20:53 Ep 06: Copyright, IP Ownership & Open-Source License Traps In AI Code
+25:14 Ep 07: True 3-Year TCO: Build vs. Buy AI SaaS vs. Self-Hosted Open Weights
+29:17 Ep 08: Building An AI Business Case Your CFO Actually Trusts
+33:19 Ep 09: Token Unit Economics, Caching & Defending SaaS Gross Margins
+37:23 Ep 10: Multi-Vendor Model Routing & Avoiding Foundation-Model Lock-In
+41:45 Ep 11: AI Center Of Excellence vs. Federated Builders (Hub-And-Spoke Playbook)
+45:42 Ep 12: Running A Half-Day Corporate AI Red-Team Bash Before Launch
+49:46 Ep 13: The Corporate AI Incident Response Playbook (When An Agent Goes Rogue)
+53:54 Ep 14: Training Non-Technical Builders Safely (The 30-Day Corporate Guild)
+57:52 Ep 15: Running A High-Velocity Executive AI Steering Committee (Zero Theater)
+1:02:01 Ep 16: Measuring Real Org-Wide AI Productivity Without Vanity Metrics
+1:06:10 Ep 17: Global Data Residency, Cross-Border AI Transfers & Sovereign Cloud
+1:10:30 Ep 18: Works Councils, Employee AI Transparency & Change Communication
+1:14:39 Ep 19: Cyber Insurance, AI Liability Exclusions & Customer Disclosures
+1:18:53 Ep 20: Preparing For ISO 42001 & Enterprise AI Audits (Zero Spreadsheet Panic)
+1:23:21 Ep 21: Hiring, Interviewing & Building Career Paths For Hybrid AI Builders
+1:27:34 Ep 22: Series 14 Finale: The 1-Page Enterprise AI Governance Operating Charter
+
+Part of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).

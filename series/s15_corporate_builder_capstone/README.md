@@ -2,6 +2,8 @@
 
 **Mental Model:** Master Skyscraper Site Survey Checking Bedrock Before Pouring A Single Drop Of Concrete
 
+> **Open-Source Attribution:** Architectural patterns and canonical reference implementations credited to **Shubham Saboo** and [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps).
+
 | Ep | Lesson Guide | Phase | Review Board Check |
 | :---: | :--- | :--- | :--- |
 | `01` | [Capstone Ch 01: The CEO Mandate & Napkin Brief (Meridian Global's $4M Spend Leak)](docs/ep01_the_ceo_mandate_and_napkin_brief.md) | Phase 1 · Discovery, Sizing & Architecture Blueprint | Who owns the business P&L outcome of this system, which exact department workflows change on day one, and what explicit boundaries stop V1 scope from ballooning into an ERP replacement? |

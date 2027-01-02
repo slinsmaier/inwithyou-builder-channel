@@ -216,5 +216,17 @@
         }
       ]
     }
-  ]
+  ],
+  "attribution": {
+    "creator": "Shubham Saboo",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "references": [
+      {
+        "name": "financial_claim_verifier",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/financial_claim_verifier",
+        "note": "Post-generation deterministic numeric and tabular claim verification preventing wrong-column and currency-swap errors"
+      }
+    ]
+  }
 }
