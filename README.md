@@ -42,6 +42,7 @@
 
 ## Distribution, Website & Role-Based Learning Kit (`inwithyou.com`)
 
+- **Interactive 25-Hour Web Hub (`inwithyou.com/channel/`):** [`site/index.html`](site/index.html) *(Zero-dependency InWithYou Editorial portal with 5 persona tracks, instant 322-episode search, AI Builder Lens inspector drawer, personal `localStorage` tracker, and 1-click `MASTER_25H_AGENTS.md` copy/download)*
 - **Website JSON Manifest (`16` Series · `322` Eps):** [`catalog/channel_catalog.json`](catalog/channel_catalog.json)
 - **5 Role-Based Corporate Builder Tracks:** [`catalog/LEARNING_PATHS.md`](catalog/LEARNING_PATHS.md) *(PM/Builder, Finance/Procurement, Ops/Data, Legal/InfoSec/DPO, VP/Exec Sponsor)*
 - **YouTube SEO & Cumulative-Chapter Publishing Kits (`S02–S16`):** [`catalog/youtube_publishing_kit/`](catalog/youtube_publishing_kit)
@@ -52,7 +53,7 @@
 ## Factory Commands
 
 ```bash
-# 1. Run full 7-gate offline channel integrity audit (syntax, strict validation, assets, YT limits, links)
+# 1. Run full 8-gate offline channel integrity audit (syntax, strict validation, assets, YT limits, links, web hub)
 python3 scripts/verify_channel.py
 
 # 2. Strictly validate scripts + no-ai-slop + <= 20-word Cinema v3 visual ceiling
@@ -76,8 +77,9 @@ python3 scripts/render_video.py --series s04_data_sql_literacy --stitch
 python3 scripts/render_backlog.py --status
 python3 scripts/render_backlog.py --all --stitch --sync-drive --workers 2
 
-# 8. Rebuild website catalog, 5 role learning paths & 15 YouTube SEO/chapter publishing kits
+# 8. Rebuild website catalog, 5 role learning paths, 15 YouTube SEO kits & site/index.html web hub
 python3 scripts/build_distribution_kit.py
+python3 scripts/build_site.py
 
 # 9. Sync rendered MP4s & thumbnails to Google Drive archive
 python3 scripts/sync_drive.py --series s04_data_sql_literacy --videos-only --compilations-first

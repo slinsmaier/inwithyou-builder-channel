@@ -140,13 +140,35 @@ def main() -> None:
         failures.extend(check_links(df))
     print(f"[GATE 7] Markdown link audit: {len(doc_files)} core docs checked")
 
+    # Gate 8: Static Web Hub Portal (site/index.html) integrity & catalog parity
+    site_html = ROOT / "site" / "index.html"
+    if not site_html.exists() or site_html.stat().st_size < 100000:
+        failures.append("Gate 8 missing or undersized site/index.html")
+    else:
+        html_txt = site_html.read_text(encoding="utf-8")
+        m = re.search(r'<script id="channel-data" type="application/json">(.*?)</script>', html_txt, re.S)
+        if not m:
+            failures.append("Gate 8 site/index.html missing embedded #channel-data JSON")
+        else:
+            try:
+                site_data = json.loads(m.group(1).replace("<\\/", "</"))
+                n_ser = len(site_data.get("series", []))
+                n_ep = sum(len(s.get("eps", [])) for s in site_data.get("series", []))
+                n_tr = len(site_data.get("tracks", []))
+                if n_ser != 16 or n_ep != 322 or n_tr != 5:
+                    failures.append(f"Gate 8 site payload mismatch: series={n_ser}, eps={n_ep}, tracks={n_tr}")
+                else:
+                    print(f"[GATE 8] Web Hub verified: site/index.html ({site_html.stat().st_size // 1024} KB) | {n_ser} series | {n_ep} eps | {n_tr} role tracks")
+            except Exception as exc:
+                failures.append(f"Gate 8 site embedded JSON parse error: {exc}")
+
     if failures:
         print("\n=== AUDIT FAILED ===")
         for f in failures:
             print(f"  [FAIL] {f}")
         sys.exit(1)
 
-    print("\n=== ALL 7 CHANNEL INTEGRITY GATES PASSED (0 FAILURES) ===")
+    print("\n=== ALL 8 CHANNEL INTEGRITY GATES PASSED (0 FAILURES) ===")
 
 
 if __name__ == "__main__":
