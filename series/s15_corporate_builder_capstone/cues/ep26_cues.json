@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "26",
+  "slug": "corporate_red_team_bash_before_ga",
+  "title": "Capstone Ch 26: Running Meridian's Half-Day Red-Team Bash Before Company-Wide GA",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 252.078,
+  "act_starts": [
+    0.35,
+    38.388,
+    90.49,
+    154.762,
+    185.336,
+    218.262
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Builders Never Catch Their Own Blind Spots Alone",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "4 Focused Attack Missions (Never Turn A Red-Team Into Aimless Clicking)",
+      "start_sec": 38.388
+    },
+    {
+      "act_num": 3,
+      "label": "Real Scoreboard: What Held Rock-Solid vs. The 2 Sneaky P1 Bugs Caught!",
+      "start_sec": 90.49
+    },
+    {
+      "act_num": 4,
+      "label": "Golden Red-Team Rule: Every P0/P1 Becomes A Permanent Automated CI Test",
+      "start_sec": 154.762
+    },
+    {
+      "act_num": 5,
+      "label": "General Availability Green Light Across All 12 Countries & 450 Staff!",
+      "start_sec": 185.336
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 26 Locked: Red-Team Bash Complete, 2 P1s Hardened & GA Live!",
+      "start_sec": 218.262
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 24.662,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "vault",
+      "start": 25.412,
+      "end": 37.988,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "mission",
+      "start": 38.388,
+      "end": 69.516,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "sheet",
+      "start": 69.916,
+      "end": 89.74,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "metadata",
+      "start": 90.49,
+      "end": 132.238,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "priceless",
+      "start": 133.338,
+      "end": 154.362,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "permanent",
+      "start": 154.762,
+      "end": 170.17,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "loudest",
+      "start": 170.57,
+      "end": 184.586,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "monday",
+      "start": 185.336,
+      "end": 204.344,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "incident",
+      "start": 205.094,
+      "end": 217.862,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "hammered",
+      "start": 218.262,
+      "end": 239.634,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 240.734,
+      "end": 251.078,
+      "pause_after_ms": 400
+    }
+  ]
+}

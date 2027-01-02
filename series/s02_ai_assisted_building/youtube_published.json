@@ -30,6 +30,56 @@
       "video_id": "-JohTzuBEqI",
       "title": "S02 Ep 06: Plan Mode \u2014 Make Your AI Interview You First | AI Building",
       "url": "https://www.youtube.com/watch?v=-JohTzuBEqI"
+    },
+    "07": {
+      "video_id": "xKyiBEQ2MOo",
+      "title": "S02 Ep 07: Data Model First, Pretty Screens Second | AI Building",
+      "url": "https://www.youtube.com/watch?v=xKyiBEQ2MOo"
+    },
+    "08": {
+      "video_id": "hgDl-kgwygg",
+      "title": "S02 Ep 08: Read Any AI Code Diff in 60 Seconds (No Syntax) | AI Building",
+      "url": "https://www.youtube.com/watch?v=hgDl-kgwygg"
+    },
+    "09": {
+      "video_id": "EkkSK4R9UAk",
+      "title": "S02 Ep 09: Stop AI Scope Creep & Risky Packages | AI Building",
+      "url": "https://www.youtube.com/watch?v=EkkSK4R9UAk"
+    },
+    "10": {
+      "video_id": "_6MwBpZ2reI",
+      "title": "S02 Ep 10: Safe MCP Tool Permissions for AI Agents | AI Building",
+      "url": "https://www.youtube.com/watch?v=_6MwBpZ2reI"
+    },
+    "11": {
+      "video_id": "iWgPC0TR7GI",
+      "title": "S02 Ep 11: Write Automated Tests in Plain English | AI Building",
+      "url": "https://www.youtube.com/watch?v=iWgPC0TR7GI"
+    },
+    "12": {
+      "video_id": "MPFzEOUOOHU",
+      "title": "S02 Ep 12: Realistic Seed Data That Exposes AI Demo Lies | AI Building",
+      "url": "https://www.youtube.com/watch?v=MPFzEOUOOHU"
+    },
+    "13": {
+      "video_id": "Ao_axKoE4k8",
+      "title": "S02 Ep 13: Escape Infinite AI Bug-Fix Loops Fast | AI Building",
+      "url": "https://www.youtube.com/watch?v=Ao_axKoE4k8"
+    },
+    "14": {
+      "video_id": "kHwG7AoXy2s",
+      "title": "S02 Ep 14: Make Your AI Red-Team Its Own Code Before InfoSec | AI Building",
+      "url": "https://www.youtube.com/watch?v=kHwG7AoXy2s"
+    },
+    "15": {
+      "video_id": "_LFAu6DP1iQ",
+      "title": "S02 Ep 15: Git Checkpoints & Instant Rollbacks for Builders | AI Building",
+      "url": "https://www.youtube.com/watch?v=_LFAu6DP1iQ"
+    },
+    "16": {
+      "video_id": "v-VccadBRLg",
+      "title": "S02 Ep 16: Throw Away a Prototype vs. Harden It for Prod | AI Building",
+      "url": "https://www.youtube.com/watch?v=v-VccadBRLg"
     }
   }
 }

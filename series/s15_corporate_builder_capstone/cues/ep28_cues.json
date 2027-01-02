@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "28",
+  "slug": "driving_adoption_and_killing_shelfware",
+  "title": "Capstone Ch 28: Driving Real Global Adoption & Killing Corporate Shelfware",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 243.366,
+  "act_starts": [
+    0.35,
+    41.028,
+    89.938,
+    130.618,
+    166.736,
+    209.91
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Silent Killer Of Great Internal Apps: 'Build It And They Will Come'",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Zero-Detour Integrations: DocuSign Auto-Intake & 1-Click Slack/Teams Nudges",
+      "start_sec": 41.028
+    },
+    {
+      "act_num": 3,
+      "label": "The 12-Country Peer Champion Network (3-Minute Looms Beat 60-Min Webinars!)",
+      "start_sec": 89.938
+    },
+    {
+      "act_num": 4,
+      "label": "Track Completed Workflows, Never Vanity Logins, And Sunset Old Spreadsheets!",
+      "start_sec": 130.618
+    },
+    {
+      "act_num": 5,
+      "label": "Crossing 50 Daily Active Staff Triggers Our Planned Core Engineering Handoff!",
+      "start_sec": 166.736
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 28 Locked: Zero-Detour Hooks, 89% WAU & Legacy Excel Retired!",
+      "start_sec": 209.91
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 25.79,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "exit",
+      "start": 26.54,
+      "end": 40.628,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "friction",
+      "start": 41.028,
+      "end": 61.572,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "nudges",
+      "start": 61.972,
+      "end": 89.188,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "champion",
+      "start": 89.938,
+      "end": 115.054,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "town",
+      "start": 116.154,
+      "end": 130.218,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "completed",
+      "start": 130.618,
+      "end": 148.618,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "readonly",
+      "start": 149.018,
+      "end": 165.986,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "graduation",
+      "start": 166.736,
+      "end": 187.832,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "handoff",
+      "start": 188.582,
+      "end": 209.51,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "detour",
+      "start": 209.91,
+      "end": 232.41,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 233.51,
+      "end": 242.366,
+      "pause_after_ms": 400
+    }
+  ]
+}

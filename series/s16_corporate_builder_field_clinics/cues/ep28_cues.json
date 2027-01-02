@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "28",
+  "slug": "channel_25_hour_completion_and_builder_oath",
+  "title": "Field Clinic 28 (25-Hour Channel Milestone!): The Corporate Builder Oath & 16-Series Atlas",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 318.51,
+  "act_starts": [
+    0.35,
+    47.292,
+    103.018,
+    162.922,
+    233.144,
+    290.022
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "25.0+ Full Hours! 16 Complete Series & 322 Zero-Fluff Episodes!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Your On-Demand 16-Series Navigation Atlas (Grab The Exact Wing You Need!)",
+      "start_sec": 47.292
+    },
+    {
+      "act_num": 3,
+      "label": "The 7-Line InWithYou Corporate Builder Oath (Part 1: Craft & Integrity)",
+      "start_sec": 103.018
+    },
+    {
+      "act_num": 4,
+      "label": "Your Living Companion Toolkit: GitHub Repo + `MASTER_25H_AGENTS.md`",
+      "start_sec": 162.922
+    },
+    {
+      "act_num": 5,
+      "label": "A New Kind Of Enterprise Leader: Bilingual, Grounded & Unstoppable",
+      "start_sec": 233.144
+    },
+    {
+      "act_num": 6,
+      "label": "25.0+ Hours Complete Across All 16 Series, Thank You From InWithYou!",
+      "start_sec": 290.022
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 31.094,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "atlas",
+      "start": 31.844,
+      "end": 46.892,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "grab",
+      "start": 47.292,
+      "end": 72.9,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "boardroom",
+      "start": 73.3,
+      "end": 102.268,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "oath",
+      "start": 103.018,
+      "end": 141.478,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "trust",
+      "start": 142.578,
+      "end": 162.522,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 162.922,
+      "end": 181.138,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "endure",
+      "start": 181.538,
+      "end": 232.394,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "bridge",
+      "start": 233.144,
+      "end": 278.144,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "monday",
+      "start": 278.894,
+      "end": 289.622,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "library",
+      "start": 290.022,
+      "end": 307.266,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "production",
+      "start": 308.366,
+      "end": 317.51,
+      "pause_after_ms": 400
+    }
+  ]
+}

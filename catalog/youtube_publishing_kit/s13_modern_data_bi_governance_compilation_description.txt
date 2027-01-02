@@ -11,7 +11,7 @@ FULL COURSE CHAPTERS
 0:00 Ep 01: Why Finance's Dashboard & Sales's Dashboard Never Match
 4:24 Ep 02: Postgres vs. Cloud Warehouse vs. Lakehouse (When Do You Upgrade?)
 8:38 Ep 03: ELT Pipes, Change Data Capture & Surviving Schema Drift
-12:58 Ep 04: dbt & Medallion Layers In Plain English (Bronze -> Silver -> Gold)
+12:58 Ep 04: dbt & Medallion Layers In Plain English (Bronze → Silver → Gold)
 17:26 Ep 05: Data Contracts & Automated dbt Tests (Catch Bad Numbers Before The CFO)
 21:49 Ep 06: The Semantic Layer & Certified KPIs (Serve BI, Excel & AI Identically)
 26:06 Ep 07: Slowly Changing Dimensions (Why One CRM Edit Rewrites Last Year's Numbers)

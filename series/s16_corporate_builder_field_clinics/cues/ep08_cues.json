@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "08",
+  "slug": "my_ai_agent_keeps_breaking_working_code",
+  "title": "Field Clinic 08: 'My AI Coding Agent Keeps Breaking Code That Worked Yesterday!'",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 253.518,
+  "act_starts": [
+    0.35,
+    38.148,
+    71.794,
+    113.41,
+    177.272,
+    226.686
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Classic AI IDE Nightmare: Ask For 1 Color Change, Lose 3 Features!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Habit 1: Clip A Tiny Git Commit After EVERY Working Feature (Instant Undo!)",
+      "start_sec": 38.148
+    },
+    {
+      "act_num": 3,
+      "label": "Habit 2: Lock One Automated Smoke Test Per Shipped Feature",
+      "start_sec": 71.794
+    },
+    {
+      "act_num": 4,
+      "label": "Habit 3: Fence The Blast Radius & Inspect `git diff --stat` First!",
+      "start_sec": 113.41
+    },
+    {
+      "act_num": 5,
+      "label": "The Calm 5-Minute Loop That Ships 10x Faster With Zero Drama",
+      "start_sec": 177.272
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 08 Prescribed: Small Commits, Auto Tripwires & File Fences!",
+      "start_sec": 226.686
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 24.23,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "climber",
+      "start": 24.98,
+      "end": 37.748,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "checkpoint",
+      "start": 38.148,
+      "end": 60.084,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "revert",
+      "start": 60.484,
+      "end": 71.044,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "works",
+      "start": 71.794,
+      "end": 100.174,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "syntax",
+      "start": 101.274,
+      "end": 113.01,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "writing",
+      "start": 113.41,
+      "end": 134.746,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "helpful",
+      "start": 135.146,
+      "end": 176.522,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "shipping",
+      "start": 177.272,
+      "end": 216.416,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "forgetting",
+      "start": 217.166,
+      "end": 226.286,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "bolts",
+      "start": 226.686,
+      "end": 244.458,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 245.558,
+      "end": 252.518,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -57,6 +57,18 @@ def fmt_ts(sec: float) -> str:
     return f"{h}:{m:02d}:{sec_i:02d}" if h > 0 else f"{m}:{sec_i:02d}"
 
 
+def sanitize_yt_text(text: str) -> str:
+    """YouTube Data API v3 rejects raw '<' and '>' in titles/descriptions (invalidDescription)."""
+    return (
+        text.replace("->", "→")
+        .replace("<-", "←")
+        .replace("<=", "≤")
+        .replace(">=", "≥")
+        .replace("<", "[")
+        .replace(">", "]")
+    )
+
+
 def build_description(data: dict, cue_data: dict) -> str:
     chapters = []
     for i, act in enumerate(cue_data.get("acts", [])):
@@ -74,7 +86,7 @@ OPEN-SOURCE CREDITS & REFERENCE REPOSITORY
 Architectural patterns inspired by {attr['repo']} created by {attr['creator']}:
 - Repository: {attr['repo_url']}
 {refs}"""
-    return f"""{data['corporate_hook']}
+    raw = f"""{data['corporate_hook']}
 
 In Episode {ep} of {data['series_title']}, Clara (Principal Architect) and Sam (Corporate Builder) walk through {data['title']} using the physical mental model: {data['mental_model']}.
 
@@ -89,6 +101,7 @@ AI CODING GUARDRAIL FROM THIS EPISODE
 {data['ai_builder_lens']['agent_rule']}
 
 Part of the free InWithYou Corporate Builder Channel ({data['series_title']})."""
+    return sanitize_yt_text(raw)[:4900]
 
 
 def upload_compilation(series_name: str, state: dict, state_path: Path, existing_map: dict, privacy: str) -> bool:
@@ -108,7 +121,7 @@ def upload_compilation(series_name: str, state: dict, state_path: Path, existing
 
     kit = json.loads(kit_path.read_text(encoding="utf-8"))
     comp_meta = kit["compilation"]
-    yt_title = comp_meta["title"][:98]
+    yt_title = sanitize_yt_text(comp_meta["title"])[:98]
 
     if yt_title in existing_map:
         vid = existing_map[yt_title]
@@ -118,7 +131,7 @@ def upload_compilation(series_name: str, state: dict, state_path: Path, existing
         return False
 
     desc_file = BUILD_DIR / series_name / f"{series_name}_compilation_desc.txt"
-    desc_file.write_text(comp_meta["description"], encoding="utf-8")
+    desc_file.write_text(sanitize_yt_text(comp_meta["description"])[:4950], encoding="utf-8")
     tags = ",".join(comp_meta.get("tags", ["inwithyou", "corporate builders", "full course"]))
     thumb = BUILD_DIR / series_name / "thumbnails" / f"{series_name}_full_compilation.png"
 
@@ -256,8 +269,7 @@ def main() -> None:
             print(f"[SKIP] {stem}: missing mp4 or cues", flush=True)
             continue
 
-        yt_title = data.get("youtube_title") or f"{data['series_id'].upper()} Ep {ep}: {data['title']}"
-        yt_title = yt_title[:98]
+        yt_title = sanitize_yt_text(data.get("youtube_title") or f"{data['series_id'].upper()} Ep {ep}: {data['title']}")[:98]
         if yt_title in existing_map:
             vid = existing_map[yt_title]
             state["videos"][ep] = {"video_id": vid, "title": yt_title, "url": f"https://www.youtube.com/watch?v={vid}"}

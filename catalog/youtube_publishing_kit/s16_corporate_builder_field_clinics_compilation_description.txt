@@ -1,6 +1,6 @@
 28 rapid-fire 4-minute troubleshooting clinics solving everyday corporate crises: IT pushback, AI regressions, 40-tab Excel monsters, RAG hallucinations, and LLM bill spikes.
 
-Watch all 28 episodes of Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A back-to-back in one zero-fluff 119-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).
+Watch all 28 episodes of Corporate Builder Field Clinics: Rapid-Fire Troubleshooting & Q&A back-to-back in one zero-fluff 126-minute corporate builder masterclass with Clara (Principal Architect) and Sam (Corporate Builder).
 
 FREE COMPANION PACK (STUDY GUIDES + DROP-IN AGENTS.MD)
 - InWithYou Studio Hub: https://inwithyou.com/
@@ -18,32 +18,32 @@ Agentic architectures and production invariants in this series draw from Shubham
 
 FULL COURSE CHAPTERS
 0:00 Ep 01: Field Clinic 01: 'IT Said No!' Turning Gatekeepers Into Co-Architects
-4:22 Ep 02: Field Clinic 02: Pricing Internal AI Projects So Finance Never Cuts Your Budget
-8:50 Ep 03: Field Clinic 03: Knowing Exactly When To Kill Your Own AI Prototype (Sunk-Cost Cure)
-13:13 Ep 04: Field Clinic 04: 7 Questions That Expose Fake AI Vendor Demos In 10 Minutes
-17:40 Ep 05: Field Clinic 05: How To Confess A Shadow AI Tool Or Rogue Macro Without Getting Fired
-22:03 Ep 06: Field Clinic 06: Selling 'Boring Postgres & Monolith' To A Buzzword-Obsessed VP
-26:17 Ep 07: Field Clinic 07: Saying No To A VP's Pet Feature Without Losing Political Capital
-30:36 Ep 08: Field Clinic 08: 'My AI Coding Agent Keeps Breaking Code That Worked Yesterday!'
-34:51 Ep 09: Field Clinic 09: Recognizing Context-Window Rot & Running Clean Session Resets
-39:07 Ep 10: Field Clinic 10: Reviewing An AI Pull Request In 5 Minutes Without Knowing Code
-43:16 Ep 11: Field Clinic 11: Breaking Out Of Infinite AI Debugging Loops In 3 Steps
-47:29 Ep 12: Field Clinic 12: 6 Non-Coder Smoke Tests That Catch 90% Of AI Bugs Locally
-51:44 Ep 13: Field Clinic 13: Graduating A Lovable, Replit Or v0 Prototype Into Corporate Cloud
-55:50 Ep 14: Field Clinic 14: Turning Every Production Bug Into A Surgical 1-Line AGENTS.md Rule
-1:00:11 Ep 15: Field Clinic 15: Solving 'Why Does Finance's Revenue Differ From Sales's Dashboard?'
-1:04:28 Ep 16: Field Clinic 16: Integrating 1990s Mainframes, SFTP CSV Drops & Legacy ERPs Safely
-1:08:48 Ep 17: Field Clinic 17: Migrating A Mission-Critical 40-Tab Excel Monster To Postgres Cleanly
-1:13:02 Ep 18: Field Clinic 18: Cleaning Dirty CRM & Vendor Duplicates Without Losing History
-1:17:10 Ep 19: Field Clinic 19: Diagnosing A Painfully Slow Internal App In 20 Minutes Flat
-1:21:19 Ep 20: Field Clinic 20: Why Bulk CSV Uploads Corrupt Databases (Dry-Run + Atomic Import)
-1:25:41 Ep 21: Field Clinic 21: Exact Break-Even Rules For Zapier / Workato / n8n vs. Python Code
-1:30:03 Ep 22: Field Clinic 22: Fixing A Corporate RAG Bot That Keeps Hallucinating Policy Answers
-1:34:07 Ep 23: Field Clinic 23: Emergency Triage When Your LLM Token Bill Triples Overnight
-1:38:22 Ep 24: Field Clinic 24: Redacting SSNs, IBANs & Sensitive Screenshots Before Any AI Sees Them
-1:42:24 Ep 25: Field Clinic 25: Keeping Your Team Working When OpenAI, Slack Or Salesforce Goes Down
-1:46:29 Ep 26: Field Clinic 26: The 15-Minute Security Self-Audit Before You Ever Call InfoSec
-1:50:42 Ep 27: Field Clinic 27: Killing Bus-Factor-Of-One Before Vacation Or Your Next Promotion
-1:54:45 Ep 28: Field Clinic 28 (25-Hour Channel Milestone!): The Corporate Builder Oath & 16-Series Atlas
+4:24 Ep 02: Field Clinic 02: Pricing Internal AI Projects So Finance Never Cuts Your Budget
+9:04 Ep 03: Field Clinic 03: Knowing Exactly When To Kill Your Own AI Prototype (Sunk-Cost Cure)
+13:25 Ep 04: Field Clinic 04: 7 Questions That Expose Fake AI Vendor Demos In 10 Minutes
+17:59 Ep 05: Field Clinic 05: How To Confess A Shadow AI Tool Or Rogue Macro Without Getting Fired
+22:32 Ep 06: Field Clinic 06: Selling 'Boring Postgres & Monolith' To A Buzzword-Obsessed VP
+27:02 Ep 07: Field Clinic 07: Saying No To A VP's Pet Feature Without Losing Political Capital
+31:14 Ep 08: Field Clinic 08: 'My AI Coding Agent Keeps Breaking Code That Worked Yesterday!'
+35:28 Ep 09: Field Clinic 09: Recognizing Context-Window Rot & Running Clean Session Resets
+39:47 Ep 10: Field Clinic 10: Reviewing An AI Pull Request In 5 Minutes Without Knowing Code
+44:00 Ep 11: Field Clinic 11: Breaking Out Of Infinite AI Debugging Loops In 3 Steps
+48:10 Ep 12: Field Clinic 12: 6 Non-Coder Smoke Tests That Catch 90% Of AI Bugs Locally
+52:27 Ep 13: Field Clinic 13: Graduating A Lovable, Replit Or v0 Prototype Into Corporate Cloud
+56:54 Ep 14: Field Clinic 14: Turning Every Production Bug Into A Surgical 1-Line AGENTS.md Rule
+1:01:43 Ep 15: Field Clinic 15: Solving 'Why Does Finance's Revenue Differ From Sales's Dashboard?'
+1:06:27 Ep 16: Field Clinic 16: Integrating 1990s Mainframes, SFTP CSV Drops & Legacy ERPs Safely
+1:11:13 Ep 17: Field Clinic 17: Migrating A Mission-Critical 40-Tab Excel Monster To Postgres Cleanly
+1:15:49 Ep 18: Field Clinic 18: Cleaning Dirty CRM & Vendor Duplicates Without Losing History
+1:20:14 Ep 19: Field Clinic 19: Diagnosing A Painfully Slow Internal App In 20 Minutes Flat
+1:24:28 Ep 20: Field Clinic 20: Why Bulk CSV Uploads Corrupt Databases (Dry-Run + Atomic Import)
+1:29:19 Ep 21: Field Clinic 21: Exact Break-Even Rules For Zapier / Workato / n8n vs. Python Code
+1:33:55 Ep 22: Field Clinic 22: Fixing A Corporate RAG Bot That Keeps Hallucinating Policy Answers
+1:38:25 Ep 23: Field Clinic 23: Emergency Triage When Your LLM Token Bill Triples Overnight
+1:42:50 Ep 24: Field Clinic 24: Redacting SSNs, IBANs & Sensitive Screenshots Before Any AI Sees Them
+1:47:21 Ep 25: Field Clinic 25: Keeping Your Team Working When OpenAI, Slack Or Salesforce Goes Down
+1:51:39 Ep 26: Field Clinic 26: The 15-Minute Security Self-Audit Before You Ever Call InfoSec
+1:56:16 Ep 27: Field Clinic 27: Killing Bus-Factor-Of-One Before Vacation Or Your Next Promotion
+2:00:30 Ep 28: Field Clinic 28 (25-Hour Channel Milestone!): The Corporate Builder Oath & 16-Series Atlas
 
 Part of the free 25-Hour InWithYou Corporate Builder Channel (16 Series · 322 Episodes).

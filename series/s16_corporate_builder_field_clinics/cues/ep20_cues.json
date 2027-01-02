@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "20",
+  "slug": "building_safe_bulk_csv_importers",
+  "title": "Field Clinic 20: Why Bulk CSV Uploads Corrupt Databases (Dry-Run + Atomic Import)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 290.982,
+  "act_starts": [
+    0.35,
+    42.876,
+    90.804,
+    154.642,
+    219.392,
+    266.91
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Classic Row-412 Meltdown Every Operations Team Has Suffered",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Phase 1: Zero-Write Dry-Run Validation & Downloadable Row-Error Report",
+      "start_sec": 42.876
+    },
+    {
+      "act_num": 3,
+      "label": "Phase 2: All-Or-Nothing Atomic Transaction + `import_batch_id` Undo Handle",
+      "start_sec": 90.804
+    },
+    {
+      "act_num": 4,
+      "label": "Hidden Security Guard: CSV Formula Injection & Async Large-File Limits!",
+      "start_sec": 154.642
+    },
+    {
+      "act_num": 5,
+      "label": "Result: Operations Imports Thousands Of Records Calmly With Zero Panic",
+      "start_sec": 219.392
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 20 Prescribed: Dry-Run Preview, Atomic Commit & Batch IDs!",
+      "start_sec": 266.91
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 30.95,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "manifest",
+      "start": 31.7,
+      "end": 42.476,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "preview",
+      "start": 42.876,
+      "end": 61.74,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "offer",
+      "start": 62.14,
+      "end": 89.704,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "confirm",
+      "start": 90.804,
+      "end": 113.988,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "batch",
+      "start": 114.738,
+      "end": 154.242,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "formula",
+      "start": 154.642,
+      "end": 176.41,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "security",
+      "start": 176.81,
+      "end": 218.642,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "import",
+      "start": 219.392,
+      "end": 255.56,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "zapier",
+      "start": 256.31,
+      "end": 266.51,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "manifest",
+      "start": 266.91,
+      "end": 281.298,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 282.398,
+      "end": 289.982,
+      "pause_after_ms": 400
+    }
+  ]
+}

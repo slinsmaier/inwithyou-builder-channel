@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "26",
+  "slug": "running_your_first_15_minute_security_self_audit",
+  "title": "Field Clinic 26: The 15-Minute Security Self-Audit Before You Ever Call InfoSec",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 277.158,
+  "act_starts": [
+    0.35,
+    32.004,
+    71.818,
+    143.506,
+    202.184,
+    253.782
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Catching Easy Holes Yourself Earns Instant VIP Fast-Track Status!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Checks 1\u20133 (Terminal \u00b7 4 Min): Secrets, Client Bundle & Parameterized SQL",
+      "start_sec": 32.004
+    },
+    {
+      "act_num": 3,
+      "label": "Checks 4\u20136 (Chrome DevTools \u00b7 5 Min): Cookies, Cache Headers & CORS Lock",
+      "start_sec": 71.818
+    },
+    {
+      "act_num": 4,
+      "label": "Checks 7 & 8 (Live Proof \u00b7 6 Min): Cross-User IDOR 403 & Burst Rate Limit 429!",
+      "start_sec": 143.506
+    },
+    {
+      "act_num": 5,
+      "label": "Watch How Fast InfoSec Approves When Zero Basic Holes Exist!",
+      "start_sec": 202.184
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 26 Prescribed: Run All 8 Self-Checks Before Filing Any InfoSec Ticket!",
+      "start_sec": 253.782
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 20.726,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "mirror",
+      "start": 21.476,
+      "end": 31.604,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "terminal",
+      "start": 32.004,
+      "end": 61.188,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "patch",
+      "start": 61.588,
+      "end": 71.068,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "devtools",
+      "start": 71.818,
+      "end": 106.534,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "dangerouslysetinnerhtml",
+      "start": 107.634,
+      "end": 143.106,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "record",
+      "start": 143.506,
+      "end": 168.778,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "ticket",
+      "start": 169.178,
+      "end": 201.434,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "crisp",
+      "start": 202.184,
+      "end": 239.288,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "vacation",
+      "start": 240.038,
+      "end": 253.382,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "mirror",
+      "start": 253.782,
+      "end": 266.466,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 267.566,
+      "end": 276.158,
+      "pause_after_ms": 400
+    }
+  ]
+}

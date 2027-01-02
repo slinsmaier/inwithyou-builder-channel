@@ -36,6 +36,7 @@ DRIVE_FOLDERS = {
     "s13_modern_data_bi_governance": "1cUS68TjObuhNishmYCDPcSmkrgfJyFeh",
     "s14_enterprise_ai_governance": "1hJc358OWPuB5fTtCdVhfCWGhFRUy7GNU",
     "s15_corporate_builder_capstone": "1h0kJlBXNTV5czDiFgriIMWX-uqOgRnyY",
+    "s16_corporate_builder_field_clinics": "1U4iitRv9bRg5yNpJ1-WfiS1ZHtMWFkL8",
 }
 
 SERIES_SHORT_HOOKS = {
@@ -120,6 +121,18 @@ def build_s01_entry() -> dict:
     }
 
 
+def sanitize_yt_text(text: str) -> str:
+    """YouTube Data API v3 rejects raw '<' and '>' in titles/descriptions."""
+    return (
+        text.replace("->", "→")
+        .replace("<-", "←")
+        .replace("<=", "≤")
+        .replace(">=", "≥")
+        .replace("<", "[")
+        .replace(">", "]")
+    )
+
+
 def build_episode_yt_description(data: dict, cue_data: dict | None, dur_sec: float) -> str:
     chapters = []
     if cue_data and cue_data.get("acts"):
@@ -161,7 +174,7 @@ def build_episode_yt_description(data: dict, cue_data: dict | None, dur_sec: flo
         f"{data['ai_builder_lens']['agent_rule']}\n\n"
         f"Part of the free InWithYou Corporate Builder Channel ({data['series_title']})."
     )
-    return desc[:4900]
+    return sanitize_yt_text(desc)[:4900]
 
 
 def build_compilation_yt_metadata(sname: str, sdata: dict, ep_records: list[dict]) -> dict:
@@ -173,7 +186,7 @@ def build_compilation_yt_metadata(sname: str, sdata: dict, ep_records: list[dict
     if len(raw_title) > 98:
         short_name = sdata["series_title"].split(":")[0].strip()
         raw_title = f"{sid} FULL COURSE: {short_name} ({n_eps} Eps · {total_min} Min)"
-    yt_title = raw_title[:98]
+    yt_title = sanitize_yt_text(raw_title)[:98]
 
     chapters = []
     cum = 0.0
@@ -229,6 +242,7 @@ def build_compilation_yt_metadata(sname: str, sdata: dict, ep_records: list[dict
             f"{credit_block}\n\n"
             f"CHAPTERS\n{compact_chaps}"
         )[:4950]
+    desc = sanitize_yt_text(desc)[:4950]
 
     tags = [
         "inwithyou", "corporate builders", "non technical builders", "system architecture",
@@ -408,11 +422,12 @@ def write_learning_paths(series_map: dict[str, dict]) -> None:
         ),
     ]
 
+    tot_catalog_hrs = sum(s["scripted_duration_sec"] for s in series_map.values()) / 3600.0
     lines = [
         "# InWithYou 25-Hour Corporate Builder Channel — Role-Based Learning Paths",
         "",
         "> **Pick your corporate seat, skip the filler, and get production-ready in a single afternoon.**",
-        "> Every path below links directly to strict-validated study guides across our **16-Series / 322-Episode (`25.03 h`)** catalog and pairs with our drop-in [`MASTER_25H_AGENTS.md`](../MASTER_25H_AGENTS.md) guardrail pack.",
+        f"> Every path below links directly to strict-validated study guides across our **16-Series / 322-Episode (`{tot_catalog_hrs:.2f} h`)** catalog and pairs with our drop-in [`MASTER_25H_AGENTS.md`](../MASTER_25H_AGENTS.md) guardrail pack.",
         "",
         "---",
         "",
@@ -509,7 +524,7 @@ def main() -> None:
             }
             ep_records.append(ep_rec)
 
-            yt_title = (d.get("youtube_title") or f"{d['series_id'].upper()} Ep {ep}: {d['title']}")[:98]
+            yt_title = sanitize_yt_text(d.get("youtube_title") or f"{d['series_id'].upper()} Ep {ep}: {d['title']}")[:98]
             ep_yt_kits.append({
                 "ep_num": ep,
                 "slug": slug,

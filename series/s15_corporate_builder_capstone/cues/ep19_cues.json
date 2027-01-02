@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "19",
+  "slug": "infosec_and_dpo_evidence_packet",
+  "title": "Capstone Ch 19: Meridian's 1-Page InfoSec & DPO Evidence Packet (Pass On Round One)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 251.766,
+  "act_starts": [
+    0.35,
+    43.62,
+    96.706,
+    137.674,
+    179.648,
+    219.39
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Welcome To Phase 4: Why Slideware Stalls InfoSec For 8 Weeks",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Evidence Items 1 & 2: Data-Flow Diagram + Live CI Isolation Proof",
+      "start_sec": 43.62
+    },
+    {
+      "act_num": 3,
+      "label": "Evidence Items 3 & 4: Signed ZDR Subprocessor Contracts + Clean SBOM",
+      "start_sec": 96.706
+    },
+    {
+      "act_num": 4,
+      "label": "Evidence Items 5 & 6: YAML Policy Gate + DPO Privacy & Works Council Memo",
+      "start_sec": 137.674
+    },
+    {
+      "act_num": 5,
+      "label": "Live Verdict: Conditional Green Light In 28 Minutes Flat!",
+      "start_sec": 179.648
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 19 Locked: InfoSec & DPO Cleared On Pass One With Live Proof",
+      "start_sec": 219.39
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 25.982,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "dossier",
+      "start": 26.732,
+      "end": 43.22,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "artifacts",
+      "start": 43.62,
+      "end": 74.076,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "dynamic",
+      "start": 74.476,
+      "end": 95.956,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "addendum",
+      "start": 96.706,
+      "end": 127.414,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "history",
+      "start": 128.514,
+      "end": 137.274,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "council",
+      "start": 137.674,
+      "end": 163.57,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "advance",
+      "start": 163.97,
+      "end": 178.898,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "earned",
+      "start": 179.648,
+      "end": 200.912,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "gold",
+      "start": 201.662,
+      "end": 218.99,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "customs",
+      "start": 219.39,
+      "end": 238.986,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 240.086,
+      "end": 250.766,
+      "pause_after_ms": 400
+    }
+  ]
+}

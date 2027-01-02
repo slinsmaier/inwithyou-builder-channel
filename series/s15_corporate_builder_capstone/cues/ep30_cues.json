@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "30",
+  "slug": "soc2_and_iso_42001_continuous_audit_evidence",
+  "title": "Capstone Ch 30: Continuous SOC2 & ISO 42001 Audit Readiness (10-Minute Evidence Export)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 265.11,
+  "act_starts": [
+    0.35,
+    45.516,
+    91.474,
+    147.778,
+    187.352,
+    229.062
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 3-Week Audit Panic Most Companies Suffer, And Why Meridian Skips It!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Evidence Bundles 1 & 2: Change Management & AI Lifecycle Proof Straight From Git",
+      "start_sec": 45.516
+    },
+    {
+      "act_num": 3,
+      "label": "Evidence Bundles 3 & 4: Immutable SQL Audit Logs, Okta Offboarding & PITR Drills",
+      "start_sec": 91.474
+    },
+    {
+      "act_num": 4,
+      "label": "External Auditor Verdict: Zero Exceptions Across SOC2 & ISO 42001!",
+      "start_sec": 147.778
+    },
+    {
+      "act_num": 5,
+      "label": "Phase 5 Complete! Only Phase 6 Remains: CFO ROI Proof, V2 & Master 25h OS!",
+      "start_sec": 187.352
+    },
+    {
+      "act_num": 6,
+      "label": "Phase 5 Complete! Next Up: Phase 6, Boardroom ROI, V2 & Channel Grand Finale",
+      "start_sec": 229.062
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 27.83,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "binders",
+      "start": 28.58,
+      "end": 45.116,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "commit",
+      "start": 45.516,
+      "end": 67.86,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "card",
+      "start": 68.26,
+      "end": 90.724,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "immutable",
+      "start": 91.474,
+      "end": 123.934,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "theater",
+      "start": 125.034,
+      "end": 147.378,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "exceptions",
+      "start": 147.778,
+      "end": 162.298,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "advantage",
+      "start": 162.698,
+      "end": 186.602,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "finale",
+      "start": 187.352,
+      "end": 206.696,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "boardroom",
+      "start": 207.446,
+      "end": 228.662,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "binders",
+      "start": 229.062,
+      "end": 250.986,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 252.086,
+      "end": 264.11,
+      "pause_after_ms": 400
+    }
+  ]
+}

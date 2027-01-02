@@ -80,12 +80,16 @@ def main() -> None:
         else:
             kit = json.loads(kit_p.read_text(encoding="utf-8"))
             comp = kit["compilation"]
-            if len(comp["title"]) > 98:
-                failures.append(f"Gate 5 compilation title > 98c in {sname}")
-            if len(comp["description"]) > 4950 or "0:00 " not in comp["description"]:
+            if len(comp["title"]) > 98 or "<" in comp["title"] or ">" in comp["title"]:
+                failures.append(f"Gate 5 compilation title invalid in {sname}")
+            if len(comp["description"]) > 4950 or "0:00 " not in comp["description"] or "<" in comp["description"] or ">" in comp["description"]:
                 failures.append(f"Gate 5 compilation description invalid in {sname}")
             for ek in kit["episodes"]:
-                if len(ek["title"]) > 98 or len(ek["description"]) > 4950 or "0:00 " not in ek["description"]:
+                if (
+                    len(ek["title"]) > 98 or "<" in ek["title"] or ">" in ek["title"]
+                    or len(ek["description"]) > 4950 or "0:00 " not in ek["description"]
+                    or "<" in ek["description"] or ">" in ek["description"]
+                ):
                     failures.append(f"Gate 5 episode YT metadata invalid: {sname} ep{ek['ep_num']}")
 
         for sp in sorted((sdir / "scripts").glob("ep*.json")):

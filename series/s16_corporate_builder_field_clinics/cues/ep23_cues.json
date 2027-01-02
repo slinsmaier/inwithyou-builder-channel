@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "23",
+  "slug": "our_llm_bill_tripled_overnight_triage",
+  "title": "Field Clinic 23: Emergency Triage When Your LLM Token Bill Triples Overnight",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 264.918,
+  "act_starts": [
+    0.35,
+    34.188,
+    66.226,
+    123.634,
+    189.104,
+    239.238
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Minute 1: Shut Off The Water Valve FIRST, Ask Questions Second!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Minutes 2\u20135: Group Gateway Logs By 3 Columns To Spot The Culprit Instantly",
+      "start_sec": 34.188
+    },
+    {
+      "act_num": 3,
+      "label": "The 5 Classic Token-Spike Culprits (99% Of Sudden Bill Explosions!)",
+      "start_sec": 66.226
+    },
+    {
+      "act_num": 4,
+      "label": "Permanent Surgery: 4 Hard FinOps Guardrails So It Never Happens Again",
+      "start_sec": 123.634
+    },
+    {
+      "act_num": 5,
+      "label": "Report The Exact Fix Calmly To Finance Before Noon",
+      "start_sec": 189.104
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 23 Prescribed: Shut Valve, Query 3 Cols, Fix Cache & Lock Breakers!",
+      "start_sec": 239.238
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 19.838,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "valve",
+      "start": 20.588,
+      "end": 33.788,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "route",
+      "start": 34.188,
+      "end": 52.5,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "cloud",
+      "start": 52.9,
+      "end": 65.476,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "culprits",
+      "start": 66.226,
+      "end": 108.358,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "current",
+      "start": 109.458,
+      "end": 123.234,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "locks",
+      "start": 123.634,
+      "end": 145.978,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "multi",
+      "start": 146.378,
+      "end": 188.354,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "noon",
+      "start": 189.104,
+      "end": 225.32,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "redact",
+      "start": 226.07,
+      "end": 238.838,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "valve",
+      "start": 239.238,
+      "end": 254.394,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 255.494,
+      "end": 263.918,
+      "pause_after_ms": 400
+    }
+  ]
+}

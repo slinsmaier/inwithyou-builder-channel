@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "22",
+  "slug": "my_rag_bot_hallucinates_policy_answers",
+  "title": "Field Clinic 22: Fixing A Corporate RAG Bot That Keeps Hallucinating Policy Answers",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 269.55,
+  "act_starts": [
+    0.35,
+    40.548,
+    85.906,
+    128.746,
+    187.664,
+    242.502
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Stop Tweaking The Prompt! 80% Of RAG Hallucinations Are Retrieval Bugs",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Fixes 1 & 2: Delete Stale 2022 Docs & Upgrade To Section Chunks + Hybrid Search",
+      "start_sec": 40.548
+    },
+    {
+      "act_num": 3,
+      "label": "Fixes 3 & 4: Typed Verbatim Citations & Hard Deterministic Refusal!",
+      "start_sec": 85.906
+    },
+    {
+      "act_num": 4,
+      "label": "Measure Before & After On A 25-Question Golden Policy Sheet",
+      "start_sec": 128.746
+    },
+    {
+      "act_num": 5,
+      "label": "Always Inspect Retrieved Chunks First, Every Single Time!",
+      "start_sec": 187.664
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 22 Prescribed: Prune Stale Docs, Hybrid Search, Verbatim Quotes & Refusal!",
+      "start_sec": 242.502
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.246,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "lenses",
+      "start": 26.996,
+      "end": 40.148,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "contains",
+      "start": 40.548,
+      "end": 64.98,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "upgrade",
+      "start": 65.38,
+      "end": 85.156,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "verbatim",
+      "start": 85.906,
+      "end": 117.502,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "caps",
+      "start": 118.602,
+      "end": 128.346,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "sheet",
+      "start": 128.746,
+      "end": 144.106,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "sync",
+      "start": 144.506,
+      "end": 186.914,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "reflex",
+      "start": 187.664,
+      "end": 228.272,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "emails",
+      "start": 229.022,
+      "end": 242.102,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "lenses",
+      "start": 242.502,
+      "end": 259.41,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 260.51,
+      "end": 268.55,
+      "pause_after_ms": 400
+    }
+  ]
+}

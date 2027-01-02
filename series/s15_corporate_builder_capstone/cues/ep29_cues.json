@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "29",
+  "slug": "clean_core_engineering_handoff_pack",
+  "title": "Capstone Ch 29: The Clean Core Engineering Handoff Pack (Zero Over-The-Wall Resentment)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 248.262,
+  "act_starts": [
+    0.35,
+    37.908,
+    88.476,
+    135.298,
+    180.416,
+    210.846
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why VPs Of Engineering Normally Dread 'Business-Built AI Apps'",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 5-Item Handoff Pack That Makes Senior Engineers Smile On Day 1",
+      "start_sec": 37.908
+    },
+    {
+      "act_num": 3,
+      "label": "The 2-Week Shadow & Reverse-Shadow Transition (Zero Cold Drops!)",
+      "start_sec": 88.476
+    },
+    {
+      "act_num": 4,
+      "label": "Crisp Product-Vs-Platform RACI (Sam Stays Product Owner, Eng Owns Ops!)",
+      "start_sec": 135.298
+    },
+    {
+      "act_num": 5,
+      "label": "Now Sam Has Bandwidth To Scale Meridian's Next High-ROI Workflow!",
+      "start_sec": 180.416
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 29 Locked: 15-Min Onboarding, 5 ADRs & Clean Core Eng Co-Ownership!",
+      "start_sec": 210.846
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.966,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "breaker",
+      "start": 24.716,
+      "end": 37.508,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "local",
+      "start": 37.908,
+      "end": 63.228,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "records",
+      "start": 63.628,
+      "end": 87.376,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "shadow",
+      "start": 88.476,
+      "end": 114.828,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "fresh",
+      "start": 115.578,
+      "end": 134.898,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "raci",
+      "start": 135.298,
+      "end": 161.914,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "velocity",
+      "start": 162.314,
+      "end": 179.666,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "multiplier",
+      "start": 180.416,
+      "end": 195.296,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "auditors",
+      "start": 196.046,
+      "end": 210.446,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "blueprints",
+      "start": 210.846,
+      "end": 236.25,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 237.35,
+      "end": 247.262,
+      "pause_after_ms": 400
+    }
+  ]
+}

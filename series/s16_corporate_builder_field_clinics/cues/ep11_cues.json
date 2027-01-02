@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "11",
+  "slug": "escaping_infinite_ai_debugging_loops",
+  "title": "Field Clinic 11: Breaking Out Of Infinite AI Debugging Loops In 3 Steps",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 250.974,
+  "act_starts": [
+    0.35,
+    43.02,
+    75.154,
+    115.69,
+    175.976,
+    221.502
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The 'Aha! Now I See The Issue!' Loop That Burns Two Whole Hours",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Step 1: After Strike Two, Revert Messy Guesses & Ban Code Edits!",
+      "start_sec": 43.02
+    },
+    {
+      "act_num": 3,
+      "label": "Step 2: Feed Full Raw Evidence & Demand 3 Ranked Root-Cause Hypotheses",
+      "start_sec": 75.154
+    },
+    {
+      "act_num": 4,
+      "label": "Step 3: If Still Stuck, Isolate A 10-Line Minimal Reproducer In A Fresh Model!",
+      "start_sec": 115.69
+    },
+    {
+      "act_num": 5,
+      "label": "Lock Every Escaped Loop Into One Permanent Offline Regression Test",
+      "start_sec": 175.976
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 11 Prescribed: Strike 2 -> Revert, Ban Code, Prove Root Cause!",
+      "start_sec": 221.502
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 28.838,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "alley",
+      "start": 29.588,
+      "end": 42.62,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "revert",
+      "start": 43.02,
+      "end": 63.036,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "rushing",
+      "start": 63.436,
+      "end": 74.404,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "traceback",
+      "start": 75.154,
+      "end": 101.686,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "simple",
+      "start": 102.786,
+      "end": 115.29,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "different",
+      "start": 115.69,
+      "end": 130.282,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "packages",
+      "start": 130.682,
+      "end": 175.226,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "surgical",
+      "start": 175.976,
+      "end": 210.248,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "break",
+      "start": 210.998,
+      "end": 221.102,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "map",
+      "start": 221.502,
+      "end": 241.338,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 242.438,
+      "end": 249.974,
+      "pause_after_ms": 400
+    }
+  ]
+}

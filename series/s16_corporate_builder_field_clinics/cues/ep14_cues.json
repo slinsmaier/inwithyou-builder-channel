@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "14",
+  "slug": "writing_surgical_agents_md_rules_from_bugs",
+  "title": "Field Clinic 14: Turning Every Production Bug Into A Surgical 1-Line AGENTS.md Rule",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 289.422,
+  "act_starts": [
+    0.35,
+    40.788,
+    81.298,
+    151.162,
+    218.24,
+    262.47
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why 600-Line Philosophical AGENTS.md Files Get Silently Ignored By Models",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The Exact Formula That Models Obey: 'NEVER [Exact Trap]; ALWAYS [Exact Pattern]'",
+      "start_sec": 40.788
+    },
+    {
+      "act_num": 3,
+      "label": "Pair High-Stakes Rules With Deterministic CI Linters (Zero Relying On Memory!)",
+      "start_sec": 81.298
+    },
+    {
+      "act_num": 4,
+      "label": "Scope Subfolder Rules Cleanly (`web/AGENTS.md` vs `api/AGENTS.md`)",
+      "start_sec": 151.162
+    },
+    {
+      "act_num": 5,
+      "label": "Block 2 Complete: Your AI Coding Workflow Is Now Calm, Fast & Repeatable!",
+      "start_sec": 218.24
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 14 Prescribed: Short Binary Rules, Monthly Pruning & CI Double Locks!",
+      "start_sec": 262.47
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.87,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "cockpit",
+      "start": 27.62,
+      "end": 40.388,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "binary",
+      "start": 40.788,
+      "end": 60.708,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "forgetting",
+      "start": 61.108,
+      "end": 80.548,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "double",
+      "start": 81.298,
+      "end": 105.886,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "delete",
+      "start": 106.986,
+      "end": 150.762,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "universal",
+      "start": 151.162,
+      "end": 175.114,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "useless",
+      "start": 175.514,
+      "end": 217.49,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "workflow",
+      "start": 218.24,
+      "end": 251.0,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "legacy",
+      "start": 251.75,
+      "end": 262.07,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "cockpit",
+      "start": 262.47,
+      "end": 278.37,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 279.47,
+      "end": 288.422,
+      "pause_after_ms": 400
+    }
+  ]
+}

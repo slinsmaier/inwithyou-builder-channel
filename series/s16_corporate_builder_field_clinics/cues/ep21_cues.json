@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "21",
+  "slug": "choosing_between_zapier_n8n_and_real_code",
+  "title": "Field Clinic 21: Exact Break-Even Rules For Zapier / Workato / n8n vs. Python Code",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 275.958,
+  "act_starts": [
+    0.35,
+    32.076,
+    66.202,
+    140.746,
+    202.76,
+    251.982
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Extension Cord vs. In-Wall Conduit: Both Are Awesome In The Right Spot!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Where Approved iPaaS (Workato / Zapier / n8n) Wins Hands Down!",
+      "start_sec": 32.076
+    },
+    {
+      "act_num": 3,
+      "label": "The 4 Hard Triggers Where You MUST Move To Real Git-Versioned Code!",
+      "start_sec": 66.202
+    },
+    {
+      "act_num": 4,
+      "label": "The Best Hybrid Pattern: iPaaS At The Edge Calling Your Clean Backend Webhook!",
+      "start_sec": 140.746
+    },
+    {
+      "act_num": 5,
+      "label": "Block 3 Complete: Clean Data Truth, Legacy Adapters & Smart Automation!",
+      "start_sec": 202.76
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 21 Prescribed: iPaaS For Simple Glue, Tested Code For Core & Money!",
+      "start_sec": 251.982
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 18.35,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "conduit",
+      "start": 19.1,
+      "end": 31.676,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "sweet",
+      "start": 32.076,
+      "end": 54.708,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "managed",
+      "start": 55.108,
+      "end": 65.452,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "triggers",
+      "start": 66.202,
+      "end": 105.67,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "template",
+      "start": 106.77,
+      "end": 140.346,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "hybrid",
+      "start": 140.746,
+      "end": 159.442,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "bloat",
+      "start": 159.842,
+      "end": 202.01,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "mastered",
+      "start": 202.76,
+      "end": 239.168,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "finish",
+      "start": 239.918,
+      "end": 251.582,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "conduit",
+      "start": 251.982,
+      "end": 265.842,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 266.942,
+      "end": 274.958,
+      "pause_after_ms": 400
+    }
+  ]
+}

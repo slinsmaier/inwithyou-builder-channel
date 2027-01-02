@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "24",
+  "slug": "production_finops_and_22_point_preflight_gate",
+  "title": "Capstone Ch 24: Production FinOps Breakers & Our 22-Point Pre-Flight Launch Gate",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 268.854,
+  "act_starts": [
+    0.35,
+    52.716,
+    103.306,
+    149.842,
+    200.648,
+    232.23
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Zero Surprise $15K Cloud Bills: Meridian's 4-Layer FinOps Fence",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Our Final Pre-Flight Check: Wings 1 & 2 (Boundaries, Contracts, State & Locks)",
+      "start_sec": 52.716
+    },
+    {
+      "act_num": 3,
+      "label": "Pre-Flight Check: Wings 3 & 4 (Postgres Integrity, SSO, FORCE RLS & Web Security)",
+      "start_sec": 103.306
+    },
+    {
+      "act_num": 4,
+      "label": "Pre-Flight Check: Wing 5 (Queues, Scaling, PITR, Migrations & Supervised AI)",
+      "start_sec": 149.842
+    },
+    {
+      "act_num": 5,
+      "label": "Runway Cleared! Ready For Live Pilot Users In Phase 5",
+      "start_sec": 200.648
+    },
+    {
+      "act_num": 6,
+      "label": "Phase 4 Complete! Next Up: Phase 5, Friendly Pilot, Red-Team Bash & Handoff",
+      "start_sec": 232.23
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 22.958,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "ceiling",
+      "start": 23.708,
+      "end": 52.316,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "runway",
+      "start": 52.716,
+      "end": 70.116,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "stateless",
+      "start": 70.516,
+      "end": 102.556,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "integrity",
+      "start": 103.306,
+      "end": 140.71,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "perimeter",
+      "start": 141.81,
+      "end": 149.442,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "verified",
+      "start": 149.842,
+      "end": 185.794,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "commit",
+      "start": 186.194,
+      "end": 199.898,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "cleared",
+      "start": 200.648,
+      "end": 216.584,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "adoption",
+      "start": 217.334,
+      "end": 231.83,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "takeoff",
+      "start": 232.23,
+      "end": 254.322,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 255.422,
+      "end": 267.854,
+      "pause_after_ms": 400
+    }
+  ]
+}

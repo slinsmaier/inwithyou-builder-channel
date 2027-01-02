@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "24",
+  "slug": "handling_pii_in_uploaded_pdfs_and_screenshots",
+  "title": "Field Clinic 24: Redacting SSNs, IBANs & Sensitive Screenshots Before Any AI Sees Them",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 271.23,
+  "act_starts": [
+    0.35,
+    39.996,
+    83.578,
+    131.002,
+    191.912,
+    245.094
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why 'Please Ignore Any SSNs' Inside A Prompt Fails Privacy Law Instantly!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Pass 1: Lightning-Fast Deterministic Regex + Checksum Scrubbing (<2ms!)",
+      "start_sec": 39.996
+    },
+    {
+      "act_num": 3,
+      "label": "Pass 2: Local NER & Two-Pass Screenshot Redaction (Crediting awesome-llm-apps!)",
+      "start_sec": 83.578
+    },
+    {
+      "act_num": 4,
+      "label": "Bonus: Keep The Reversible Vault Map Strictly In Short-Lived Memory If Needed",
+      "start_sec": 131.002
+    },
+    {
+      "act_num": 5,
+      "label": "DPOs & European Works Councils Immediately Love Deterministic Pre-Scrubbing",
+      "start_sec": 191.912
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 24 Prescribed: Two-Pass Local Redaction Before A Single Byte Leaves!",
+      "start_sec": 245.094
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 24.494,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "marker",
+      "start": 25.244,
+      "end": 39.596,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "checksum",
+      "start": 39.996,
+      "end": 62.004,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "numbered",
+      "start": 62.404,
+      "end": 82.828,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "pixels",
+      "start": 83.578,
+      "end": 117.07,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "presidio",
+      "start": 118.17,
+      "end": 130.602,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "clause",
+      "start": 131.002,
+      "end": 145.546,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "outbound",
+      "start": 145.946,
+      "end": 191.162,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "regression",
+      "start": 191.912,
+      "end": 231.536,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "suddenly",
+      "start": 232.286,
+      "end": 244.694,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "marker",
+      "start": 245.094,
+      "end": 258.138,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 259.238,
+      "end": 270.23,
+      "pause_after_ms": 400
+    }
+  ]
+}

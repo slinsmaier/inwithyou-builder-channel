@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "10",
+  "slug": "reviewing_ai_pull_requests_without_knowing_code",
+  "title": "Field Clinic 10: Reviewing An AI Pull Request In 5 Minutes Without Knowing Code",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 252.486,
+  "act_starts": [
+    0.35,
+    37.644,
+    75.61,
+    109.954,
+    178.856,
+    227.046
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Never Click Blind 'Accept All' Just Because The Demo Button Turned Green!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Checks 1 & 2: Inspect The File List & Hunt The 6 Red-Flag Words",
+      "start_sec": 37.644
+    },
+    {
+      "act_num": 3,
+      "label": "Checks 3 & 4: Verify Failure Tests Exist & Read The Plain-English Diff Summary",
+      "start_sec": 75.61
+    },
+    {
+      "act_num": 4,
+      "label": "Check 5 (The Secret Weapon!): Run A Blind Second-Opinion AI Review!",
+      "start_sec": 109.954
+    },
+    {
+      "act_num": 5,
+      "label": "Putting Your 5-Minute PR Audit Into Daily Muscle Memory",
+      "start_sec": 178.856
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 10 Prescribed: Scan Files, Hunt Red Flags & Run Blind Reviews!",
+      "start_sec": 227.046
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.486,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "walkthrough",
+      "start": 24.236,
+      "end": 37.244,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "files",
+      "start": 37.644,
+      "end": 64.956,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "shortcuts",
+      "start": 65.356,
+      "end": 74.86,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "deleted",
+      "start": 75.61,
+      "end": 102.022,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "vague",
+      "start": 103.122,
+      "end": 109.554,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "fresh",
+      "start": 109.954,
+      "end": 134.05,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "ruthlessly",
+      "start": 134.45,
+      "end": 178.106,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "scoped",
+      "start": 178.856,
+      "end": 215.648,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "circles",
+      "start": 216.398,
+      "end": 226.646,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "walkthrough",
+      "start": 227.046,
+      "end": 242.442,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 243.542,
+      "end": 251.486,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "27",
+  "slug": "handling_first_live_incident_and_postmortem",
+  "title": "Capstone Ch 27: Surviving Meridian's First Live Incident & Blameless Postmortem",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 256.062,
+  "act_starts": [
+    0.35,
+    39.756,
+    89.556,
+    132.13,
+    183.704,
+    221.406
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "9:14 AM CET: Alert Three Fires! Frankfurt DLQ Jumps Past 5 Stuck Contracts",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Minutes 1\u20133: Name 1 Commander, Check Trace ID & Flip Containment Flag!",
+      "start_sec": 39.756
+    },
+    {
+      "act_num": 3,
+      "label": "Minutes 4\u201314: Calm User Comms, EU Secondary Failover & Clean Replay!",
+      "start_sec": 89.556
+    },
+    {
+      "act_num": 4,
+      "label": "Within 48 Hours: The 1-Page Blameless Postmortem (Fix Systems, Never People!)",
+      "start_sec": 132.13
+    },
+    {
+      "act_num": 5,
+      "label": "Why Handling Incident One Calmly Multiplies Executive Confidence",
+      "start_sec": 183.704
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 27 Locked: 14-Min Recovery, Zero Data Loss & Blameless Postmortem",
+      "start_sec": 221.406
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 24.878,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "checklist",
+      "start": 25.628,
+      "end": 39.356,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "commander",
+      "start": 39.756,
+      "end": 61.908,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "degradation",
+      "start": 62.308,
+      "end": 88.456,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "transparent",
+      "start": 89.556,
+      "end": 109.212,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "replays",
+      "start": 109.962,
+      "end": 131.73,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "blameless",
+      "start": 132.13,
+      "end": 150.25,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "automated",
+      "start": 150.65,
+      "end": 182.954,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "counterintuitive",
+      "start": 183.704,
+      "end": 201.824,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "adoption",
+      "start": 202.574,
+      "end": 221.006,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "calmly",
+      "start": 221.406,
+      "end": 244.674,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 245.774,
+      "end": 255.062,
+      "pause_after_ms": 400
+    }
+  ]
+}

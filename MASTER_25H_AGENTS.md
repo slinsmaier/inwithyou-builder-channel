@@ -88,4 +88,4 @@ Distilled across **59 credited episodes** incorporating the **12 Universal Produ
 
 ---
 
-*Built with craft for non-technical corporate builders at [InWithYou](https://inwithyou.com/). Full 16-series catalog (`25.03 h`), 322 study guides, and series-specific `AGENTS.md` rule packs live in [README.md](README.md).*
+*Built with craft for non-technical corporate builders at [InWithYou](https://inwithyou.com/). Full 16-series catalog (`25.27 h` rendered), 322 study guides, and series-specific `AGENTS.md` rule packs live in [README.md](README.md).*

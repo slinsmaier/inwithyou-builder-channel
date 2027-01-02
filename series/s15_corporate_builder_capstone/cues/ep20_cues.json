@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "20",
+  "slug": "live_arb_principal_engineer_review",
+  "title": "Capstone Ch 20: Surviving Meridian's Live Architecture Review Board (6 Hard Questions)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 253.316,
+  "act_starts": [
+    0.35,
+    37.836,
+    85.978,
+    137.328,
+    184.126,
+    221.948
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Step Inside The Live ARB Room: Clara Plays Meridian's Principal Engineer",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "ARB Questions 1 & 2: Connection Pooling Storms & The pgvector Ceiling",
+      "start_sec": 37.836
+    },
+    {
+      "act_num": 3,
+      "label": "ARB Questions 3 & 4: NetSuite 6-Hour Outage & Sudden Model Deprecation",
+      "start_sec": 85.978
+    },
+    {
+      "act_num": 4,
+      "label": "ARB Questions 5 & 6: Instant Kill Switch & Day-2 Ownership Handoff",
+      "start_sec": 137.328
+    },
+    {
+      "act_num": 5,
+      "label": "ARB Verdict: Unanimous Approval With Zero Architectural Rework!",
+      "start_sec": 184.126
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 20 Locked: 6/6 ARB Stress Questions Answered With Hard Math",
+      "start_sec": 221.948
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.654,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "ready",
+      "start": 27.404,
+      "end": 37.436,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "exhaust",
+      "start": 37.836,
+      "end": 56.412,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "headroom",
+      "start": 57.162,
+      "end": 85.578,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "outage",
+      "start": 85.978,
+      "end": 105.202,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "watermark",
+      "start": 105.952,
+      "end": 136.228,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "garbled",
+      "start": 137.328,
+      "end": 157.176,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "flag",
+      "start": 157.926,
+      "end": 183.726,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "unanimous",
+      "start": 184.126,
+      "end": 202.822,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "fire",
+      "start": 203.572,
+      "end": 221.548,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "airworthiness",
+      "start": 221.948,
+      "end": 242.72,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 243.82,
+      "end": 252.316,
+      "pause_after_ms": 400
+    }
+  ]
+}

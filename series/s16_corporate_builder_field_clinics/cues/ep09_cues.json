@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "09",
+  "slug": "context_window_rot_and_fresh_session_resets",
+  "title": "Field Clinic 09: Recognizing Context-Window Rot & Running Clean Session Resets",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 259.182,
+  "act_starts": [
+    0.35,
+    38.028,
+    73.594,
+    112.666,
+    176.24,
+    230.358
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Your Brilliant AI Agent Suddenly Starts Acting Confused At Message 50",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 3 Unmistakable Symptoms That It Is Time To Reset Right Now",
+      "start_sec": 38.028
+    },
+    {
+      "act_num": 3,
+      "label": "The 60-Second Clean Reset: Write A 10-Line Handoff Note & Open Fresh!",
+      "start_sec": 73.594
+    },
+    {
+      "act_num": 4,
+      "label": "Rule Of Thumb: Chat History Is Ephemeral; Git Docs Are Permanent Memory!",
+      "start_sec": 112.666
+    },
+    {
+      "act_num": 5,
+      "label": "Pin Strictly The 3\u20134 Relevant Files Instead Of Dumping The Whole Repo",
+      "start_sec": 176.24
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 09 Prescribed: Spot Rot Early, Dump 10-Line Handoff & Start Fresh!",
+      "start_sec": 230.358
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 21.662,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "board",
+      "start": 22.412,
+      "end": 37.628,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "symptoms",
+      "start": 38.028,
+      "end": 62.508,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "tokens",
+      "start": 62.908,
+      "end": 72.844,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "ritual",
+      "start": 73.594,
+      "end": 102.766,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "spotless",
+      "start": 103.866,
+      "end": 112.266,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "durable",
+      "start": 112.666,
+      "end": 135.274,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "discipline",
+      "start": 135.674,
+      "end": 175.49,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "surgical",
+      "start": 176.24,
+      "end": 218.288,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "review",
+      "start": 219.038,
+      "end": 229.958,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "board",
+      "start": 230.358,
+      "end": 249.378,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 250.478,
+      "end": 258.182,
+      "pause_after_ms": 400
+    }
+  ]
+}

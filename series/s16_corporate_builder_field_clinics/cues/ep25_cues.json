@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "25",
+  "slug": "surviving_a_surprise_vendor_api_outage",
+  "title": "Field Clinic 25: Keeping Your Team Working When OpenAI, Slack Or Salesforce Goes Down",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 258.462,
+  "act_starts": [
+    0.35,
+    43.308,
+    81.154,
+    121.186,
+    183.848,
+    233.886
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why One Slow Slack Webhook Should NEVER Crash Your Financial App!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Wall 1: Hard Explicit Timeouts On EVERY External Call (Zero Infinite Waits!)",
+      "start_sec": 43.308
+    },
+    {
+      "act_num": 3,
+      "label": "Wall 2: Decouple Side-Effect Notifications From Core Database Saves",
+      "start_sec": 81.154
+    },
+    {
+      "act_num": 4,
+      "label": "Wall 3: Graceful Degraded Mode & Calm User Banners (Zero Panic Tickets!)",
+      "start_sec": 121.186
+    },
+    {
+      "act_num": 5,
+      "label": "Result: While Rival Tools Melt Down, Your App Stays Calm And Useful",
+      "start_sec": 183.848
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 25 Prescribed: Timeouts, Async Pings, Breakers & Degraded Banners!",
+      "start_sec": 233.886
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 27.926,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "hybrid",
+      "start": 28.676,
+      "end": 42.908,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "meaning",
+      "start": 43.308,
+      "end": 64.092,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "breaker",
+      "start": 64.492,
+      "end": 80.404,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "mandatory",
+      "start": 81.154,
+      "end": 112.63,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "locks",
+      "start": 113.73,
+      "end": 120.786,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "degraded",
+      "start": 121.186,
+      "end": 146.794,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "blackhole",
+      "start": 147.194,
+      "end": 183.098,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "calm",
+      "start": 183.848,
+      "end": 224.312,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "audit",
+      "start": 225.062,
+      "end": 233.486,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "hybrid",
+      "start": 233.886,
+      "end": 247.986,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 249.086,
+      "end": 257.462,
+      "pause_after_ms": 400
+    }
+  ]
+}

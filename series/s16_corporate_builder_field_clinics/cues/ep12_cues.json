@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "12",
+  "slug": "testing_your_app_like_a_ruthless_qa_engineer",
+  "title": "Field Clinic 12: 6 Non-Coder Smoke Tests That Catch 90% Of AI Bugs Locally",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 256.326,
+  "act_starts": [
+    0.35,
+    36.804,
+    75.466,
+    118.09,
+    180.008,
+    227.214
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Happy-Path Clicking Misses Every Bug Your Boss Will Hit In 30 Seconds",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Trucks 1 & 2: The Incognito Refresh Test & The Manic Double-Click Test",
+      "start_sec": 36.804
+    },
+    {
+      "act_num": 3,
+      "label": "Trucks 3 & 4: The Ugly Input Torture Test & The URL-ID Swap (IDOR) Test",
+      "start_sec": 75.466
+    },
+    {
+      "act_num": 4,
+      "label": "Trucks 5 & 6: The Airport Wi-Fi Throttle Test & The Server Restart Test",
+      "start_sec": 118.09
+    },
+    {
+      "act_num": 5,
+      "label": "Turn Every Failed Truck Directly Into An Automated Test Before Demo Day",
+      "start_sec": 180.008
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 12 Prescribed: Drive All 6 QA Trucks Before Every Single Demo!",
+      "start_sec": 227.214
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 22.886,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "trucks",
+      "start": 23.636,
+      "end": 36.404,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "incognito",
+      "start": 36.804,
+      "end": 64.716,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "duplicate",
+      "start": 65.116,
+      "end": 74.716,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "torture",
+      "start": 75.466,
+      "end": 107.95,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "address",
+      "start": 109.05,
+      "end": 117.69,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "checkmark",
+      "start": 118.09,
+      "end": 144.706,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "bonus",
+      "start": 145.106,
+      "end": 179.258,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "poise",
+      "start": 180.008,
+      "end": 215.768,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "graduate",
+      "start": 216.518,
+      "end": 226.814,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "trucks",
+      "start": 227.214,
+      "end": 246.138,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 247.238,
+      "end": 255.326,
+      "pause_after_ms": 400
+    }
+  ]
+}

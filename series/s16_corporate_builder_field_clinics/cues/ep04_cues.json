@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "04",
+  "slug": "fighting_ai_vendor_hype_in_sales_demos",
+  "title": "Field Clinic 04: 7 Questions That Expose Fake AI Vendor Demos In 10 Minutes",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 274.782,
+  "act_starts": [
+    0.35,
+    35.028,
+    74.626,
+    113.314,
+    189.8,
+    242.718
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Every AI Vendor Demo Looks Magical On Pre-Cooked Showroom Data",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Questions 1 & 2: The Messy File Test & The Forced Unanswerable Refusal Test",
+      "start_sec": 35.028
+    },
+    {
+      "act_num": 3,
+      "label": "Questions 3 & 4: Sub-Document Permissions (ACLs) & Subprocessor ZDR Ink",
+      "start_sec": 74.626
+    },
+    {
+      "act_num": 4,
+      "label": "Questions 5, 6 & 7: Math Verification, Exit Portability & Usage Overages",
+      "start_sec": 113.314
+    },
+    {
+      "act_num": 5,
+      "label": "Score Every Vendor Red/Amber/Green On One Shared Procurement Sheet",
+      "start_sec": 189.8
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 04 Prescribed: Bring Ugly Files, Force Refusals, Demand ZDR Ink!",
+      "start_sec": 242.718
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 21.254,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "hood",
+      "start": 22.004,
+      "end": 34.628,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "ugly",
+      "start": 35.028,
+      "end": 61.188,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "detector",
+      "start": 61.588,
+      "end": 73.876,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "retrieval",
+      "start": 74.626,
+      "end": 103.846,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "stammer",
+      "start": 104.946,
+      "end": 112.914,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "overages",
+      "start": 113.314,
+      "end": 142.234,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "smile",
+      "start": 142.634,
+      "end": 189.05,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "vendors",
+      "start": 189.8,
+      "end": 235.136,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "figures",
+      "start": 235.886,
+      "end": 242.318,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "brakes",
+      "start": 242.718,
+      "end": 264.234,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 265.334,
+      "end": 273.782,
+      "pause_after_ms": 400
+    }
+  ]
+}

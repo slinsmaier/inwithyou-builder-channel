@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "05",
+  "slug": "shadow_it_amnesty_conversation_script",
+  "title": "Field Clinic 05: How To Confess A Shadow AI Tool Or Rogue Macro Without Getting Fired",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 272.142,
+  "act_starts": [
+    0.35,
+    44.436,
+    81.25,
+    124.546,
+    187.424,
+    239.694
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Hiding A Working Shadow Tool Is 10x Riskier Than Disclosing It Today",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Step 1: Quietly Stop Adding Sensitive Data & Map Exact Exposure First",
+      "start_sec": 44.436
+    },
+    {
+      "act_num": 3,
+      "label": "Step 2: The Exact 4-Sentence Proactive Disclosure Script",
+      "start_sec": 81.25
+    },
+    {
+      "act_num": 4,
+      "label": "Step 3: Run A Clean 14-Day Parallel Cutover & Close The Old Account",
+      "start_sec": 124.546
+    },
+    {
+      "act_num": 5,
+      "label": "Turn Your Clean Migration Into Your Department's Amnesty Playbook",
+      "start_sec": 187.424
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 05 Prescribed: Pause, Inventory, Self-Disclose & Migrate In 14 Days!",
+      "start_sec": 239.694
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 27.518,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "disclose",
+      "start": 28.268,
+      "end": 44.036,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "inventory",
+      "start": 44.436,
+      "end": 69.18,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "honest",
+      "start": 69.58,
+      "end": 80.5,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "script",
+      "start": 81.25,
+      "end": 112.294,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "proactively",
+      "start": 113.394,
+      "end": 124.146,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "revoke",
+      "start": 124.546,
+      "end": 145.066,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "rotate",
+      "start": 145.466,
+      "end": 186.674,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "ripple",
+      "start": 187.424,
+      "end": 231.344,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "anxiety",
+      "start": 232.094,
+      "end": 239.294,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "aviation",
+      "start": 239.694,
+      "end": 260.514,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 261.614,
+      "end": 271.142,
+      "pause_after_ms": 400
+    }
+  ]
+}

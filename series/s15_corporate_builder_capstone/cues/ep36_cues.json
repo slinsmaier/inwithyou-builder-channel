@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "36",
+  "slug": "grand_finale_master_agents_md_operating_system",
+  "title": "Capstone Ch 36 (Grand Finale): The Master InWithYou Corporate Builder AGENTS.md OS",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 269.286,
+  "act_starts": [
+    0.35,
+    53.82,
+    94.02,
+    158.458,
+    206.696,
+    241.998
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Ribbon Cutting Day! Looking Back At Meridian Global From Bedrock To Boardroom",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Turning 15 Series Into One Active Tool: Your Master `AGENTS.md` OS",
+      "start_sec": 53.82
+    },
+    {
+      "act_num": 3,
+      "label": "Pillars 1\u20133: P&L Scoping, 5-Layer Boundaries & Postgres Vault Integrity",
+      "start_sec": 94.02
+    },
+    {
+      "act_num": 4,
+      "label": "Pillars 6 & 7: Certified Data Truth, Guarded AI Proposers & Governance",
+      "start_sec": 158.458
+    },
+    {
+      "act_num": 5,
+      "label": "Thank You For Building With Craft, Now Go Ship Something Real!",
+      "start_sec": 206.696
+    },
+    {
+      "act_num": 6,
+      "label": "Series 15 Corporate Builder Capstone Complete! (All 36 Chapters Locked!)",
+      "start_sec": 241.998
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 17.918,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "skyscraper",
+      "start": 18.668,
+      "end": 53.42,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "ring",
+      "start": 53.82,
+      "end": 86.328,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "pillars",
+      "start": 87.428,
+      "end": 93.62,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "monolith",
+      "start": 94.02,
+      "end": 123.996,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "offboarding",
+      "start": 124.396,
+      "end": 157.708,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "proposers",
+      "start": 158.458,
+      "end": 192.322,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "peace",
+      "start": 193.072,
+      "end": 206.296,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "courage",
+      "start": 206.696,
+      "end": 220.52,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "proud",
+      "start": 220.92,
+      "end": 241.248,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "key",
+      "start": 241.998,
+      "end": 257.994,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "ship",
+      "start": 259.094,
+      "end": 268.286,
+      "pause_after_ms": 400
+    }
+  ]
+}

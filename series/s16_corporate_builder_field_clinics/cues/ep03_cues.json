@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "03",
+  "slug": "when_to_kill_your_own_prototype",
+  "title": "Field Clinic 03: Knowing Exactly When To Kill Your Own AI Prototype (Sunk-Cost Cure)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 260.934,
+  "act_starts": [
+    0.35,
+    38.244,
+    80.506,
+    120.97,
+    184.832,
+    229.806
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Cardboard Splint Trap: Why Prototypes Are Built To Learn, Not To Last",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Signals 1 & 2: Zero Unprompted User Pull OR Broken Security/Schema Bedrock",
+      "start_sec": 38.244
+    },
+    {
+      "act_num": 3,
+      "label": "Signals 3 & 4: Commodity SaaS Exists OR AI Accuracy Plateaus Below Safe Floor",
+      "start_sec": 80.506
+    },
+    {
+      "act_num": 4,
+      "label": "The 1-Page Sunset Or Clean-Rebuild Memo (Save Every Lesson Permanently!)",
+      "start_sec": 120.97
+    },
+    {
+      "act_num": 5,
+      "label": "Why Killing Your Own Bad Bet Makes Leadership Trust Your Next Pitch 5x More",
+      "start_sec": 184.832
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 03 Prescribed: Keep The Lessons, Kill Broken Code Without Ego!",
+      "start_sec": 229.806
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 21.278,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "splint",
+      "start": 22.028,
+      "end": 37.844,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "fourteen",
+      "start": 38.244,
+      "end": 66.732,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "clean",
+      "start": 67.132,
+      "end": 79.756,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "ships",
+      "start": 80.506,
+      "end": 109.63,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "someone",
+      "start": 110.73,
+      "end": 120.57,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "cleanly",
+      "start": 120.97,
+      "end": 141.97,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "prototype",
+      "start": 142.37,
+      "end": 184.082,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "instantly",
+      "start": 184.832,
+      "end": 223.424,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "disposable",
+      "start": 224.174,
+      "end": 229.406,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "splints",
+      "start": 229.806,
+      "end": 250.05,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 251.15,
+      "end": 259.934,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "07",
+  "slug": "scoping_mvp_against_executive_feature_creep",
+  "title": "Field Clinic 07: Saying No To A VP's Pet Feature Without Losing Political Capital",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 252.27,
+  "act_starts": [
+    0.35,
+    42.084,
+    84.274,
+    120.274,
+    177.464,
+    226.566
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Week-4 Ambush: 'Just One Quick Addition Before Pilot Launch!'",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Never Say 'No', Say 'Great Idea! Let Us Put Both Options On The Table!'",
+      "start_sec": 42.084
+    },
+    {
+      "act_num": 3,
+      "label": "Make The Hidden Security & Testing Tax Visible (It Is Never 'Just 1 Button')",
+      "start_sec": 84.274
+    },
+    {
+      "act_num": 4,
+      "label": "What If The VP Actually Picks Option B? Get The New Date In Writing!",
+      "start_sec": 120.274
+    },
+    {
+      "act_num": 5,
+      "label": "Block 1 Complete: You Now Navigate Enterprise Politics Like A Principal!",
+      "start_sec": 177.464
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 07 Prescribed: Validate, Park In V2, Present Two Clean Options!",
+      "start_sec": 226.566
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.03,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "cargo",
+      "start": 26.78,
+      "end": 41.684,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "menu",
+      "start": 42.084,
+      "end": 69.924,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "option",
+      "start": 70.324,
+      "end": 83.524,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "iceberg",
+      "start": 84.274,
+      "end": 108.142,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "heard",
+      "start": 109.242,
+      "end": 119.874,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "writing",
+      "start": 120.274,
+      "end": 136.714,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "sin",
+      "start": 137.114,
+      "end": 176.714,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "executive",
+      "start": 177.464,
+      "end": 216.104,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "ide",
+      "start": 216.854,
+      "end": 226.166,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "cargo",
+      "start": 226.566,
+      "end": 242.658,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 243.758,
+      "end": 251.27,
+      "pause_after_ms": 400
+    }
+  ]
+}

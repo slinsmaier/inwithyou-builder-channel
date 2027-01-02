@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "15",
+  "slug": "when_two_exec_dashboards_disagree",
+  "title": "Field Clinic 15: Solving 'Why Does Finance's Revenue Differ From Sales's Dashboard?'",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 283.614,
+  "act_starts": [
+    0.35,
+    41.052,
+    74.962,
+    141.034,
+    207.752,
+    255.63
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Welcome To Block 3: The Classic Monday QBR $600K Dashboard Fight",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Checks 1 & 2: Timezone Cutoffs & Status/Refund Inclusion Rules",
+      "start_sec": 41.052
+    },
+    {
+      "act_num": 3,
+      "label": "Checks 3 & 4: The Silent Join Fan-Out Bug & Refresh Sync Lag",
+      "start_sec": 74.962
+    },
+    {
+      "act_num": 4,
+      "label": "The Permanent Cure: Rename Clearly & Lock One Gold Semantic Model",
+      "start_sec": 141.034
+    },
+    {
+      "act_num": 5,
+      "label": "Stamp Every Executive Chart With Metric Name, Definition & Sync Time",
+      "start_sec": 207.752
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 15 Prescribed: Check 4 Axes, Trace 1 Row & Lock 1 Gold Formula!",
+      "start_sec": 255.63
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.798,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "clocks",
+      "start": 27.548,
+      "end": 40.652,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "cutoff",
+      "start": 41.052,
+      "end": 63.276,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "definitions",
+      "start": 63.676,
+      "end": 74.212,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "distinct",
+      "start": 74.962,
+      "end": 102.79,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "customer",
+      "start": 103.89,
+      "end": 140.634,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "cure",
+      "start": 141.034,
+      "end": 166.138,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "drift",
+      "start": 166.538,
+      "end": 207.002,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "tooltip",
+      "start": 207.752,
+      "end": 241.376,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "sftp",
+      "start": 242.126,
+      "end": 255.23,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "clocks",
+      "start": 255.63,
+      "end": 272.85,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 273.95,
+      "end": 282.614,
+      "pause_after_ms": 400
+    }
+  ]
+}

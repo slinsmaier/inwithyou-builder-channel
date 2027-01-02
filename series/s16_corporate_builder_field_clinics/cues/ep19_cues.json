@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "19",
+  "slug": "fixing_slow_internal_apps_in_20_minutes",
+  "title": "Field Clinic 19: Diagnosing A Painfully Slow Internal App In 20 Minutes Flat",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 254.118,
+  "act_starts": [
+    0.35,
+    34.812,
+    72.322,
+    116.41,
+    175.376,
+    228.462
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Don't Buy Bigger Servers! 90% Of Slow Apps Hide Strictly 3 Easy Bugs",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Culprit 1: Unpaginated Payload Bloat (Sending 25,000 Rows To Render 25!)",
+      "start_sec": 34.812
+    },
+    {
+      "act_num": 3,
+      "label": "Culprit 2: The Infamous ORM 'N+1 Query Storm' (501 Trips Instead Of 1!)",
+      "start_sec": 72.322
+    },
+    {
+      "act_num": 4,
+      "label": "Culprit 3: Missing Postgres Indexes (`Seq Scan` On 500K Rows!)",
+      "start_sec": 116.41
+    },
+    {
+      "act_num": 5,
+      "label": "Bonus Culprit 4: Synchronous Slow Work Still Hiding Inside A Web Route!",
+      "start_sec": 175.376
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 19 Prescribed: Paginate, Kill N+1 Loops & Index Concurrently!",
+      "start_sec": 228.462
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 20.894,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "plumber",
+      "start": 21.644,
+      "end": 34.412,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "network",
+      "start": 34.812,
+      "end": 54.876,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "limit",
+      "start": 55.276,
+      "end": 71.572,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "storm",
+      "start": 72.322,
+      "end": 103.198,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "query",
+      "start": 104.298,
+      "end": 116.01,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "scan",
+      "start": 116.41,
+      "end": 135.202,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "concurrently",
+      "start": 135.602,
+      "end": 174.626,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "waterfall",
+      "start": 175.376,
+      "end": 216.368,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "corporate",
+      "start": 217.118,
+      "end": 228.062,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "choke",
+      "start": 228.462,
+      "end": 244.194,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 245.294,
+      "end": 253.118,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "32",
+  "slug": "disciplined_v2_roadmap_and_revisit_triggers",
+  "title": "Capstone Ch 32: Unlocking V2 Safely (Duplicate SaaS Radar, ERP Drafts & Zero Bloat)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 247.134,
+  "act_starts": [
+    0.35,
+    42.684,
+    81.322,
+    137.194,
+    181.016,
+    210.15
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Second-System Trap: How Success Quietly Ruined Great V1 Apps",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "V2 Pillar 1: Catching The Final $1.0M Duplicate SaaS Leak Deterministically",
+      "start_sec": 42.684
+    },
+    {
+      "act_num": 3,
+      "label": "V2 Pillar 2: Safe NetSuite Draft Writebacks (NEVER Live Payouts!)",
+      "start_sec": 81.322
+    },
+    {
+      "act_num": 4,
+      "label": "Checking Our Chapter 02 Numeric Revisit Triggers Before Spending On Infra",
+      "start_sec": 137.194
+    },
+    {
+      "act_num": 5,
+      "label": "Updating Docs, Threat Model & Golden Evals Inside The Exact Same V2 PR",
+      "start_sec": 181.016
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 32 Locked: Sharp V2 Shipped, Draft-Only ERP & Zero Bloat!",
+      "start_sec": 210.15
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 20.75,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "column",
+      "start": 21.5,
+      "end": 42.284,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "bucket",
+      "start": 42.684,
+      "end": 64.26,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "consolidation",
+      "start": 64.66,
+      "end": 80.572,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "writeback",
+      "start": 81.322,
+      "end": 118.702,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "permanently",
+      "start": 119.802,
+      "end": 136.794,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "thresholds",
+      "start": 137.194,
+      "end": 162.322,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "telemetry",
+      "start": 162.722,
+      "end": 180.266,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "delta",
+      "start": 181.016,
+      "end": 200.168,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "weeks",
+      "start": 200.918,
+      "end": 209.75,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "column",
+      "start": 210.15,
+      "end": 235.242,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 236.342,
+      "end": 246.134,
+      "pause_after_ms": 400
+    }
+  ]
+}

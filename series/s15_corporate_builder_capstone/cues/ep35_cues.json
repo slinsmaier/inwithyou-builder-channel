@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "35",
+  "slug": "career_operating_model_for_corporate_builders",
+  "title": "Capstone Ch 35: Your Career Operating Model As An Architecture-Fluent Corporate Builder",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 249.078,
+  "act_starts": [
+    0.35,
+    43.38,
+    78.13,
+    119.026,
+    165.656,
+    215.55
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Big Shift Of 2027: Syntax Got Cheap; Architectural Judgment Got Priceless!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Habits 1 & 2: Anchor Every Idea In Hard P&L + Interrogate AI Before Coding!",
+      "start_sec": 43.38
+    },
+    {
+      "act_num": 3,
+      "label": "Habits 3 & 4: Respect Gatekeepers With Proof + Stay Ruthlessly Pragmatic On Buy vs Build",
+      "start_sec": 78.13
+    },
+    {
+      "act_num": 4,
+      "label": "Habit 5: Build Durable Portfolio Proof (Measured Systems, Not Broken Prototypes)",
+      "start_sec": 119.026
+    },
+    {
+      "act_num": 5,
+      "label": "Your Personal Monday-Morning 90-Day Action Plan",
+      "start_sec": 165.656
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 35 Locked: 5 Builder Habits & Your 90-Day Action Plan!",
+      "start_sec": 215.55
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.966,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "contractor",
+      "start": 27.716,
+      "end": 42.98,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "baseline",
+      "start": 43.38,
+      "end": 66.516,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "rework",
+      "start": 66.916,
+      "end": 77.38,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "sponsors",
+      "start": 78.13,
+      "end": 101.95,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "pragmatic",
+      "start": 103.05,
+      "end": 118.626,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "trajectory",
+      "start": 119.026,
+      "end": 144.466,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "bilingual",
+      "start": 144.866,
+      "end": 164.906,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "monday",
+      "start": 165.656,
+      "end": 196.496,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "finale",
+      "start": 197.246,
+      "end": 215.15,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "contractor",
+      "start": 215.55,
+      "end": 237.426,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 238.526,
+      "end": 248.078,
+      "pause_after_ms": 400
+    }
+  ]
+}

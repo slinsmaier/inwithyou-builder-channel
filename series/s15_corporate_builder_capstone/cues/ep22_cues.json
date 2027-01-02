@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "22",
+  "slug": "zero_pii_observability_and_oncall_alerts",
+  "title": "Capstone Ch 22: Zero-PII Structured Logs, Trace IDs & High-Signal On-Call Alerts",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 262.326,
+  "act_starts": [
+    0.35,
+    40.788,
+    95.988,
+    137.578,
+    195.848,
+    228.222
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Raw console.log() Creates Both Blindness AND Privacy Breaches",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "One Distributed trace_id Linking Browser Click To Background Worker",
+      "start_sec": 40.788
+    },
+    {
+      "act_num": 3,
+      "label": "Automated PII & Secret Scrubbing Middleware (Tested In CI!)",
+      "start_sec": 95.988
+    },
+    {
+      "act_num": 4,
+      "label": "Kill Alert Fatigue: Wire Strictly 5 High-Signal Actionable Alerts",
+      "start_sec": 137.578
+    },
+    {
+      "act_num": 5,
+      "label": "A Live Health Dashboard That Even Non-Engineers Understand At A Glance",
+      "start_sec": 195.848
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 22 Locked: Zero-PII Flight Recorder, Trace IDs & 5 Actionable Alerts",
+      "start_sec": 228.222
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 25.046,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "recorder",
+      "start": 25.796,
+      "end": 40.388,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "generates",
+      "start": 40.788,
+      "end": 64.812,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "pastes",
+      "start": 65.212,
+      "end": 94.888,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "redactor",
+      "start": 95.988,
+      "end": 120.732,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "asserts",
+      "start": 121.482,
+      "end": 137.178,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "fatigue",
+      "start": 137.578,
+      "end": 155.434,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "runbook",
+      "start": 155.834,
+      "end": 195.098,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "cockpit",
+      "start": 195.848,
+      "end": 214.808,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "blind",
+      "start": 215.558,
+      "end": 227.822,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "recorder",
+      "start": 228.222,
+      "end": 250.362,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 251.462,
+      "end": 261.326,
+      "pause_after_ms": 400
+    }
+  ]
+}

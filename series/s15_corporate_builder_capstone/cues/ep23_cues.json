@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "23",
+  "slug": "zero_downtime_migrations_and_rollbacks",
+  "title": "Capstone Ch 23: Zero-Downtime Expand-And-Contract Migrations & One-Click Rollbacks",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 249.63,
+  "act_starts": [
+    0.35,
+    46.572,
+    87.06,
+    133.762,
+    170.024,
+    209.046
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why Naive 'ALTER TABLE RENAME' Crashes Live Production Mid-Deploy",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 3-Step Expand-And-Contract Playbook (Zero Downtime, 100% Rollback-Safe)",
+      "start_sec": 46.572
+    },
+    {
+      "act_num": 3,
+      "label": "CI Gate Five Linter: Automatically Catch Locking Table Changes Pre-Merge",
+      "start_sec": 87.06
+    },
+    {
+      "act_num": 4,
+      "label": "10% Canary Rollouts & One-Click 30-Second Revision Rollbacks",
+      "start_sec": 133.762
+    },
+    {
+      "act_num": 5,
+      "label": "Feature Flags Decouple Shipping Code From Exposing Features To Staff",
+      "start_sec": 170.024
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 23 Locked: Expand-And-Contract SQL, Lock Linting & 30s Rollbacks",
+      "start_sec": 209.046
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 32.726,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "bridge",
+      "start": 33.476,
+      "end": 46.172,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "expand",
+      "start": 46.572,
+      "end": 63.876,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "contract",
+      "start": 64.276,
+      "end": 85.96,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "concurrently",
+      "start": 87.06,
+      "end": 114.036,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "rehearsed",
+      "start": 114.786,
+      "end": 133.362,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "canary",
+      "start": 133.762,
+      "end": 150.37,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "shifts",
+      "start": 150.77,
+      "end": 169.274,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "combine",
+      "start": 170.024,
+      "end": 190.088,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "calm",
+      "start": 190.838,
+      "end": 208.646,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "bridge",
+      "start": 209.046,
+      "end": 238.29,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 239.39,
+      "end": 248.63,
+      "pause_after_ms": 400
+    }
+  ]
+}

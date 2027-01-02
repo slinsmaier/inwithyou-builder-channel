@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "25",
+  "slug": "two_week_friendly_pilot_and_feedback_loops",
+  "title": "Capstone Ch 25: Running Meridian's 2-Week Friendly Pilot With Real Frontline Users",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 246.702,
+  "act_starts": [
+    0.35,
+    39.42,
+    74.458,
+    122.242,
+    167.216,
+    212.262
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Welcome To Phase 5: Why Soft Openings Beat Big-Bang All-Hands Launches",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Selecting Our 15-Person Pilot Cohort Across US & Frankfurt",
+      "start_sec": 39.42
+    },
+    {
+      "act_num": 3,
+      "label": "What Real Users Break In Week 1 (And Why Watching Over Shoulders Is Gold!)",
+      "start_sec": 74.458
+    },
+    {
+      "act_num": 4,
+      "label": "First Hard Dollars Caught On Day 9 (Proving Real Value Early!)",
+      "start_sec": 122.242
+    },
+    {
+      "act_num": 5,
+      "label": "Daily 15-Minute Triage & Day-14 Go/No-Go Gate",
+      "start_sec": 167.216
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 25 Locked: 15-User Soft Open Delivers $142K & 3 New Golden Evals",
+      "start_sec": 212.262
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.822,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "regulars",
+      "start": 24.572,
+      "end": 39.02,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "cohort",
+      "start": 39.42,
+      "end": 58.236,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "kickoff",
+      "start": 58.636,
+      "end": 73.708,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "beside",
+      "start": 74.458,
+      "end": 106.606,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "anonymize",
+      "start": 107.706,
+      "end": 121.842,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "forgotten",
+      "start": 122.242,
+      "end": 144.826,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "vanity",
+      "start": 145.226,
+      "end": 166.466,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "huddle",
+      "start": 167.216,
+      "end": 184.568,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "bash",
+      "start": 185.318,
+      "end": 211.862,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "verified",
+      "start": 212.262,
+      "end": 234.858,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 235.958,
+      "end": 245.702,
+      "pause_after_ms": 400
+    }
+  ]
+}

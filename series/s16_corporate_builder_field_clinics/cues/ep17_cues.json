@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "17",
+  "slug": "excel_is_not_a_database_migration_plan",
+  "title": "Field Clinic 17: Migrating A Mission-Critical 40-Tab Excel Monster To Postgres Cleanly",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 275.142,
+  "act_starts": [
+    0.35,
+    47.652,
+    92.434,
+    130.858,
+    195.2,
+    250.038
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Every Fortune 500 Has 'Master_Pricing_FINAL_v19_DONT_TOUCH.xlsx'",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Step 1: Dissect The 40 Tabs Into Strictly 3 Buckets (Inputs, Lookups, Formulas)",
+      "start_sec": 47.652
+    },
+    {
+      "act_num": 3,
+      "label": "Step 2: Run A 2-Week Penny-For-Penny Parallel Parity Proof!",
+      "start_sec": 92.434
+    },
+    {
+      "act_num": 4,
+      "label": "Step 3 & 4: Ship A 1-Click 'Download Excel' Button & Lock The Old File Read-Only!",
+      "start_sec": 130.858
+    },
+    {
+      "act_num": 5,
+      "label": "What You Just Gained Overnight: Concurrency, Audit Logs & Zero Formula Rot",
+      "start_sec": 195.2
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 17 Prescribed: Dissect Tabs, Prove Penny Parity & Keep Excel Export!",
+      "start_sec": 250.038
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 30.446,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "drawers",
+      "start": 31.196,
+      "end": 47.252,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "deals",
+      "start": 47.652,
+      "end": 77.748,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "clean",
+      "start": 78.148,
+      "end": 91.684,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "parity",
+      "start": 92.434,
+      "end": 118.606,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "controller",
+      "start": 119.706,
+      "end": 130.458,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "button",
+      "start": 130.858,
+      "end": 151.33,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "readonly",
+      "start": 151.73,
+      "end": 194.45,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "simultaneously",
+      "start": 195.2,
+      "end": 236.072,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "sheet",
+      "start": 236.822,
+      "end": 249.638,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "drawers",
+      "start": 250.038,
+      "end": 265.194,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 266.294,
+      "end": 274.142,
+      "pause_after_ms": 400
+    }
+  ]
+}

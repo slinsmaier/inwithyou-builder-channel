@@ -10,12 +10,12 @@
 
 ---
 
-## 25-Hour Multi-Series Slate (ALL 16 Full Series Complete · 322 Eps · 25.03 h / 25.00 h · 100.1%!)
+## 25-Hour Multi-Series Slate (ALL 16 Full Series 100% RENDERED & ARCHIVED · 322 Eps · 25.27 h / 25.00 h · 101.1%!)
 
 | # | Series | Physical Mental Model | Format | Exact Runtime | Status |
 | :---: | :--- | :--- | :--- | :---: | :--- |
 | **S01** | [System Architecture for Non-Engineers](https://github.com/slinsmaier/System-arch-non-eng) | Private Central Bank HQ | Core Visual Course (22 eps) | `1.24 h` | **22/22 + 74.7m Full Cut LIVE PUBLIC on YouTube** (`PLAjQhtx44Yr0`) |
-| **S02** | [AI-Assisted Building & Context Engineering](series/s02_ai_assisted_building/README.md) | Architect's Drafting Table & General Contractor | Core Visual Course (20 eps) | `1.36 h` | **20/20 + 81.4m Cut RENDERED & DRIVE · Ep 01–06 on YouTube** (`PLDX9qEPvnGUU`) |
+| **S02** | [AI-Assisted Building & Context Engineering](series/s02_ai_assisted_building/README.md) | Architect's Drafting Table & General Contractor | Core Visual Course (20 eps) | `1.36 h` | **20/20 + 81.4m Cut RENDERED & DRIVE · Ep 01–16 on YouTube** (`PLDX9qEPvnGUU`) |
 | **S03** | [Corporate InfoSec, Privacy & Compliance](series/s03_infosec_compliance/README.md) | Airport Customs & Cleared Checkpoints | Core Visual Course (20 eps) | `1.37 h` | **20/20 + 82.1m Cut 100% RENDERED & ARCHIVED ON DRIVE** |
 | **S04** | [Data Modeling, SQL & Analytics Literacy](series/s04_data_sql_literacy/README.md) | National Archive & Shipping Manifests | Core Visual Course (18 eps) | `1.21 h` | **18/18 + 72.8m Cut 100% RENDERED & ARCHIVED ON DRIVE** |
 | **S05** | [Enterprise Integrations: APIs, Webhooks, ERP & CRM](series/s05_enterprise_integrations/README.md) | Armored Postal Network & Customs Slips | Core Visual Course (18 eps) | `1.23 h` | **18/18 + 73.7m Cut 100% RENDERED & ARCHIVED ON DRIVE** |
@@ -28,9 +28,9 @@
 | **S12** | ["Build It Right" S2 — Agentic & Vertical AI Apps](series/s12_build_it_right_s2_agentic/README.md) | Live Vertical Agentic Blueprints (17–32) | Applied Deep Dive (16 eps) | `1.57 h` | **16/16 + 94.3m Cut 100% RENDERED & ARCHIVED ON DRIVE** |
 | **S13** | [Modern Data Platforms, dbt, Warehouses & BI Governance](series/s13_modern_data_bi_governance/README.md) | Municipal Water Treatment Plant | Punchy Data Track (18 eps) | `1.29 h` | **18/18 + 77.2m Cut 100% RENDERED & ARCHIVED ON DRIVE** |
 | **S14** | [Enterprise AI Governance, Legal, Procurement & Org Playbooks](series/s14_enterprise_ai_governance/README.md) | Corporate Boardroom & Regulatory Counsel | Punchy Exec Track (22 eps) | `1.53 h` | **22/22 + 91.6m Cut 100% RENDERED & ARCHIVED ON DRIVE** |
-| **S15** | [The Corporate Builder Capstone: Meridian Global End-to-End Build](series/s15_corporate_builder_capstone/README.md) | Skyscraper Build: Bedrock -> Ribbon Cutting | Flagship Capstone (36/36 ch) | `2.46 h` | **36/36 COMPLETE!** (`Ch 01–18` Rendered + Drive · `Ch 19–36` Queued TTS · [`MASTER_25H_AGENTS.md`](MASTER_25H_AGENTS.md)) |
-| **S16** | [Corporate Builder Field Clinics — 28 Rapid-Fire Teardowns](series/s16_corporate_builder_field_clinics/README.md) | Emergency Field Trauma Clinic & Playbook Cards | Rapid-Fire Clinics (28/28 eps) | `1.99 h` | **28/28 COMPLETE!** (Guides + `AGENTS.md` + 28 Thumbs Ready · Queued TTS/Render) |
-| | **TOTAL** | **ALL 16 FULL SERIES COMPLETE (`S01–S16`)!** | **322 Episodes Validated (`0 err/0 warn`)** | **25.03 h / 25.00 h (`100.1%`)** | **276 Rendered & Drive (`21.90 h`) · 46 Final Eps Queued TTS (`S15 P4–P6` + `S16`) · 28 Live YT (`1.68 h`)** |
+| **S15** | [The Corporate Builder Capstone: Meridian Global End-to-End Build](series/s15_corporate_builder_capstone/README.md) | Skyscraper Build: Bedrock -> Ribbon Cutting | Flagship Capstone (36/36 ch) | `2.59 h` | **36/36 + 155.4m Cut 100% RENDERED & ARCHIVED ON DRIVE** ([`MASTER_25H_AGENTS.md`](MASTER_25H_AGENTS.md)) |
+| **S16** | [Corporate Builder Field Clinics — 28 Rapid-Fire Teardowns](series/s16_corporate_builder_field_clinics/README.md) | Emergency Field Trauma Clinic & Playbook Cards | Rapid-Fire Clinics (28/28 eps) | `2.10 h` | **28/28 + 125.8m Cut 100% RENDERED & ARCHIVED ON DRIVE** |
+| | **TOTAL** | **ALL 16 FULL SERIES 100% RENDERED (`S01–S16`)!** | **322 Episodes Validated (`0 err/0 warn`)** | **25.27 h / 25.00 h (`101.1%`)** | **322/322 Rendered & Drive (`25.27 h` · 16 Full Cuts) · 38 Live YT (`2.34 h` · Sequential Rollout)** |
 
 ---
 

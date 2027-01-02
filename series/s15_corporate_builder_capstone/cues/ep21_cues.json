@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "21",
+  "slug": "load_testing_chaos_and_pitr_backup_drills",
+  "title": "Capstone Ch 21: 10x Load Tests, Container Chaos & Live PITR Backup Restore Drills",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 244.254,
+  "act_starts": [
+    0.35,
+    38.508,
+    91.402,
+    132.416,
+    174.104,
+    211.422
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Golden SRE Law: An Untested Backup Is A Wish, NEVER A Backup!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Drill 1: 10x Quarter-End Load Burst (400 Virtual Users + 200 PDFs)",
+      "start_sec": 38.508
+    },
+    {
+      "act_num": 3,
+      "label": "Drill 2: Chaos Container Kill (Prove 100% Stateless Resilience Live!)",
+      "start_sec": 91.402
+    },
+    {
+      "act_num": 4,
+      "label": "Drill 3: Live Timed PITR Postgres Restore (Beat Our 30-Minute RTO Budget!)",
+      "start_sec": 132.416
+    },
+    {
+      "act_num": 5,
+      "label": "Bonus Drill: 45-Second AI Kill Switch & Quarterly Calendar Lock",
+      "start_sec": 174.104
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 21 Locked: 10x Load, Stateless Chaos & 11-Min PITR Proven Live!",
+      "start_sec": 211.422
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.342,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "breaker",
+      "start": 24.092,
+      "end": 38.108,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "traffic",
+      "start": 38.508,
+      "end": 62.028,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "spotted",
+      "start": 62.428,
+      "end": 90.652,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "terminate",
+      "start": 91.402,
+      "end": 106.474,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "untouched",
+      "start": 107.224,
+      "end": 132.016,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "stopwatch",
+      "start": 132.416,
+      "end": 158.66,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "minutes",
+      "start": 159.76,
+      "end": 173.704,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "calendar",
+      "start": 174.104,
+      "end": 194.792,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "closed",
+      "start": 195.542,
+      "end": 211.022,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "generators",
+      "start": 211.422,
+      "end": 233.562,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 234.662,
+      "end": 243.254,
+      "pause_after_ms": 400
+    }
+  ]
+}

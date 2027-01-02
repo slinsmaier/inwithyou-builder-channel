@@ -1,11 +1,11 @@
 # InWithYou 25-Hour Corporate Builder Channel — Role-Based Learning Paths
 
 > **Pick your corporate seat, skip the filler, and get production-ready in a single afternoon.**
-> Every path below links directly to strict-validated study guides across our **16-Series / 322-Episode (`25.03 h`)** catalog and pairs with our drop-in [`MASTER_25H_AGENTS.md`](../MASTER_25H_AGENTS.md) guardrail pack.
+> Every path below links directly to strict-validated study guides across our **16-Series / 322-Episode (`25.27 h`)** catalog and pairs with our drop-in [`MASTER_25H_AGENTS.md`](../MASTER_25H_AGENTS.md) guardrail pack.
 
 ---
 
-## Track 1 · Product Manager & Internal App Builder (Ship Safely In 2 Weeks) (`20 episodes · ~1.67 h`)
+## Track 1 · Product Manager & Internal App Builder (Ship Safely In 2 Weeks) (`20 episodes · ~1.68 h`)
 
 *For PMs, Business Analysts, and Internal Innovators using Cursor, Claude Code, or Antigravity to replace spreadsheets and shadow tools with real production apps.*
 
@@ -21,18 +21,18 @@
 - **S15 Ep 01** ([Guide](../series/s15_corporate_builder_capstone/docs/ep01_the_ceo_mandate_and_napkin_brief.md)) — Capstone Ch 01: The CEO Mandate & Napkin Brief (Meridian Global's $4M Spend Leak) (`5.7m`)
 - **S15 Ep 03** ([Guide](../series/s15_corporate_builder_capstone/docs/ep03_one_page_prd_and_non_functional_spec.md)) — Capstone Ch 03: The 1-Page PRD & Non-Functional Requirements Spec (`4.4m`)
 - **S15 Ep 05** ([Guide](../series/s15_corporate_builder_capstone/docs/ep05_five_layer_architecture_blueprint.md)) — Capstone Ch 05: Meridian Global's Complete 5-Layer Architecture Blueprint (`4.4m`)
-- **S16 Ep 03** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep03_when_to_kill_your_own_prototype.md)) — Field Clinic 03: Knowing Exactly When To Kill Your Own AI Prototype (Sunk-Cost Cure) (`4.4m`)
-- **S16 Ep 07** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep07_scoping_mvp_against_executive_feature_creep.md)) — Field Clinic 07: Saying No To A VP's Pet Feature Without Losing Political Capital (`4.3m`)
+- **S16 Ep 03** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep03_when_to_kill_your_own_prototype.md)) — Field Clinic 03: Knowing Exactly When To Kill Your Own AI Prototype (Sunk-Cost Cure) (`4.3m`)
+- **S16 Ep 07** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep07_scoping_mvp_against_executive_feature_creep.md)) — Field Clinic 07: Saying No To A VP's Pet Feature Without Losing Political Capital (`4.2m`)
 - **S16 Ep 08** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep08_my_ai_agent_keeps_breaking_working_code.md)) — Field Clinic 08: 'My AI Coding Agent Keeps Breaking Code That Worked Yesterday!' (`4.2m`)
 - **S16 Ep 09** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep09_context_window_rot_and_fresh_session_resets.md)) — Field Clinic 09: Recognizing Context-Window Rot & Running Clean Session Resets (`4.3m`)
 - **S16 Ep 10** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep10_reviewing_ai_pull_requests_without_knowing_code.md)) — Field Clinic 10: Reviewing An AI Pull Request In 5 Minutes Without Knowing Code (`4.2m`)
 - **S16 Ep 12** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep12_testing_your_app_like_a_ruthless_qa_engineer.md)) — Field Clinic 12: 6 Non-Coder Smoke Tests That Catch 90% Of AI Bugs Locally (`4.3m`)
-- **S16 Ep 13** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep13_migrating_from_replit_lovable_to_corporate_cloud.md)) — Field Clinic 13: Graduating A Lovable, Replit Or v0 Prototype Into Corporate Cloud (`4.1m`)
-- **S16 Ep 14** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep14_writing_surgical_agents_md_rules_from_bugs.md)) — Field Clinic 14: Turning Every Production Bug Into A Surgical 1-Line AGENTS.md Rule (`4.4m`)
+- **S16 Ep 13** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep13_migrating_from_replit_lovable_to_corporate_cloud.md)) — Field Clinic 13: Graduating A Lovable, Replit Or v0 Prototype Into Corporate Cloud (`4.4m`)
+- **S16 Ep 14** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep14_writing_surgical_agents_md_rules_from_bugs.md)) — Field Clinic 14: Turning Every Production Bug Into A Surgical 1-Line AGENTS.md Rule (`4.8m`)
 
 ---
 
-## Track 2 · Finance, FP&A & Procurement Leader (Bulletproof Money, TCO & Vendor Diligence) (`20 episodes · ~1.44 h`)
+## Track 2 · Finance, FP&A & Procurement Leader (Bulletproof Money, TCO & Vendor Diligence) (`20 episodes · ~1.46 h`)
 
 *For Finance Directors, Controllers, Procurement Leads, and FP&A builders automating invoices, RFP comparisons, ERP syncs, and CFO AI business cases.*
 
@@ -51,15 +51,15 @@
 - **S14 Ep 09** ([Guide](../series/s14_enterprise_ai_governance/docs/ep09_token_unit_economics_and_margin_defense.md)) — Token Unit Economics, Caching & Defending SaaS Gross Margins (`4.1m`)
 - **S15 Ep 11** ([Guide](../series/s15_corporate_builder_capstone/docs/ep11_netsuite_sync_idempotency_and_variance_engine.md)) — Capstone Ch 11: NetSuite Invoice Sync, Idempotency Locks & Deterministic Variance Math (`4.4m`)
 - **S15 Ep 15** ([Guide](../series/s15_corporate_builder_capstone/docs/ep15_contract_extraction_and_deterministic_verifier.md)) — Capstone Ch 15: Structured PDF Rate Extraction & Post-Generation Claim Verifier (`4.1m`)
-- **S15 Ep 31** ([Guide](../series/s15_corporate_builder_capstone/docs/ep31_day_60_cfo_board_pitch_and_verified_roi.md)) — Capstone Ch 31: The Day-60 CFO Board Pitch (Proving Verified P&L ROI With Zero Fluff) (`3.7m`)
-- **S16 Ep 02** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep02_pricing_internal_ai_projects_for_cfos.md)) — Field Clinic 02: Pricing Internal AI Projects So Finance Never Cuts Your Budget (`4.5m`)
-- **S16 Ep 04** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep04_fighting_ai_vendor_hype_in_sales_demos.md)) — Field Clinic 04: 7 Questions That Expose Fake AI Vendor Demos In 10 Minutes (`4.5m`)
-- **S16 Ep 17** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep17_excel_is_not_a_database_migration_plan.md)) — Field Clinic 17: Migrating A Mission-Critical 40-Tab Excel Monster To Postgres Cleanly (`4.2m`)
-- **S16 Ep 23** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep23_our_llm_bill_tripled_overnight_triage.md)) — Field Clinic 23: Emergency Triage When Your LLM Token Bill Triples Overnight (`4.3m`)
+- **S15 Ep 31** ([Guide](../series/s15_corporate_builder_capstone/docs/ep31_day_60_cfo_board_pitch_and_verified_roi.md)) — Capstone Ch 31: The Day-60 CFO Board Pitch (Proving Verified P&L ROI With Zero Fluff) (`4.0m`)
+- **S16 Ep 02** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep02_pricing_internal_ai_projects_for_cfos.md)) — Field Clinic 02: Pricing Internal AI Projects So Finance Never Cuts Your Budget (`4.7m`)
+- **S16 Ep 04** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep04_fighting_ai_vendor_hype_in_sales_demos.md)) — Field Clinic 04: 7 Questions That Expose Fake AI Vendor Demos In 10 Minutes (`4.6m`)
+- **S16 Ep 17** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep17_excel_is_not_a_database_migration_plan.md)) — Field Clinic 17: Migrating A Mission-Critical 40-Tab Excel Monster To Postgres Cleanly (`4.6m`)
+- **S16 Ep 23** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep23_our_llm_bill_tripled_overnight_triage.md)) — Field Clinic 23: Emergency Triage When Your LLM Token Bill Triples Overnight (`4.4m`)
 
 ---
 
-## Track 3 · Operations, RevOps & Data / BI Owner (Single Source Of Truth & ERP Glue) (`20 episodes · ~1.40 h`)
+## Track 3 · Operations, RevOps & Data / BI Owner (Single Source Of Truth & ERP Glue) (`20 episodes · ~1.44 h`)
 
 *For Ops Managers, RevOps leads, and Analytics Engineers fixing broken dashboards, retiring legacy Excel/Zapier debt, and wiring clean ERP/CRM pipelines.*
 
@@ -77,16 +77,16 @@
 - **S13 Ep 18** ([Guide](../series/s13_modern_data_bi_governance/docs/ep18_modern_data_platform_blueprint_capstone.md)) — Series 13 Finale: The 1-Page Modern Data & BI Governance Blueprint (`4.3m`)
 - **S15 Ep 07** ([Guide](../series/s15_corporate_builder_capstone/docs/ep07_postgres_ledger_schema_and_soft_deletes.md)) — Capstone Ch 07: Meridian's Normalized Postgres Schema, Integer Cents & Soft Deletes (`4.4m`)
 - **S15 Ep 12** ([Guide](../series/s15_corporate_builder_capstone/docs/ep12_dbt_gold_marts_and_semantic_layer.md)) — Capstone Ch 12: Meridian's dbt Bronze/Silver/Gold Marts & Certified Semantic Layer (`4.4m`)
-- **S16 Ep 15** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep15_when_two_exec_dashboards_disagree.md)) — Field Clinic 15: Solving 'Why Does Finance's Revenue Differ From Sales's Dashboard?' (`4.3m`)
-- **S16 Ep 16** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep16_connecting_to_legacy_erps_without_apis.md)) — Field Clinic 16: Integrating 1990s Mainframes, SFTP CSV Drops & Legacy ERPs Safely (`4.3m`)
-- **S16 Ep 18** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep18_handling_dirty_human_data_and_missing_ids.md)) — Field Clinic 18: Cleaning Dirty CRM & Vendor Duplicates Without Losing History (`4.1m`)
-- **S16 Ep 19** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep19_fixing_slow_internal_apps_in_20_minutes.md)) — Field Clinic 19: Diagnosing A Painfully Slow Internal App In 20 Minutes Flat (`4.1m`)
-- **S16 Ep 20** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep20_building_safe_bulk_csv_importers.md)) — Field Clinic 20: Why Bulk CSV Uploads Corrupt Databases (Dry-Run + Atomic Import) (`4.4m`)
-- **S16 Ep 21** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep21_choosing_between_zapier_n8n_and_real_code.md)) — Field Clinic 21: Exact Break-Even Rules For Zapier / Workato / n8n vs. Python Code (`4.4m`)
+- **S16 Ep 15** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep15_when_two_exec_dashboards_disagree.md)) — Field Clinic 15: Solving 'Why Does Finance's Revenue Differ From Sales's Dashboard?' (`4.7m`)
+- **S16 Ep 16** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep16_connecting_to_legacy_erps_without_apis.md)) — Field Clinic 16: Integrating 1990s Mainframes, SFTP CSV Drops & Legacy ERPs Safely (`4.8m`)
+- **S16 Ep 18** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep18_handling_dirty_human_data_and_missing_ids.md)) — Field Clinic 18: Cleaning Dirty CRM & Vendor Duplicates Without Losing History (`4.4m`)
+- **S16 Ep 19** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep19_fixing_slow_internal_apps_in_20_minutes.md)) — Field Clinic 19: Diagnosing A Painfully Slow Internal App In 20 Minutes Flat (`4.2m`)
+- **S16 Ep 20** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep20_building_safe_bulk_csv_importers.md)) — Field Clinic 20: Why Bulk CSV Uploads Corrupt Databases (Dry-Run + Atomic Import) (`4.8m`)
+- **S16 Ep 21** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep21_choosing_between_zapier_n8n_and_real_code.md)) — Field Clinic 21: Exact Break-Even Rules For Zapier / Workato / n8n vs. Python Code (`4.6m`)
 
 ---
 
-## Track 4 · Legal, InfoSec, Privacy (DPO) & ARB Reviewer (Zero-Trust & Governed AI) (`23 episodes · ~1.80 h`)
+## Track 4 · Legal, InfoSec, Privacy (DPO) & ARB Reviewer (Zero-Trust & Governed AI) (`23 episodes · ~1.83 h`)
 
 *For CISOs, Security Architects, Data Protection Officers, and Corporate Counsel reviewing AI builders, enforcing RLS/ZDR, and passing SOC2 / ISO 42001 audits.*
 
@@ -109,14 +109,14 @@
 - **S14 Ep 04** ([Guide](../series/s14_enterprise_ai_governance/docs/ep04_negotiating_ai_vendor_contracts_and_zdr.md)) — Negotiating AI Vendor Contracts (ZDR, Training Opt-Outs & IP Indemnity) (`4.2m`)
 - **S14 Ep 20** ([Guide](../series/s14_enterprise_ai_governance/docs/ep20_preparing_for_iso_42001_and_enterprise_audits.md)) — Preparing For ISO 42001 & Enterprise AI Audits (Zero Spreadsheet Panic) (`4.5m`)
 - **S15 Ep 17** ([Guide](../series/s15_corporate_builder_capstone/docs/ep17_declarative_policy_gate_and_injection_armor.md)) — Capstone Ch 17: Declarative YAML Policy Gate, Injection Armor & Tool-Call Caps (`4.4m`)
-- **S15 Ep 19** ([Guide](../series/s15_corporate_builder_capstone/docs/ep19_infosec_and_dpo_evidence_packet.md)) — Capstone Ch 19: Meridian's 1-Page InfoSec & DPO Evidence Packet (Pass On Round One) (`3.8m`)
-- **S16 Ep 22** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep22_my_rag_bot_hallucinates_policy_answers.md)) — Field Clinic 22: Fixing A Corporate RAG Bot That Keeps Hallucinating Policy Answers (`4.1m`)
-- **S16 Ep 24** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep24_handling_pii_in_uploaded_pdfs_and_screenshots.md)) — Field Clinic 24: Redacting SSNs, IBANs & Sensitive Screenshots Before Any AI Sees Them (`4.0m`)
-- **S16 Ep 26** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep26_running_your_first_15_minute_security_self_audit.md)) — Field Clinic 26: The 15-Minute Security Self-Audit Before You Ever Call InfoSec (`4.2m`)
+- **S15 Ep 19** ([Guide](../series/s15_corporate_builder_capstone/docs/ep19_infosec_and_dpo_evidence_packet.md)) — Capstone Ch 19: Meridian's 1-Page InfoSec & DPO Evidence Packet (Pass On Round One) (`4.2m`)
+- **S16 Ep 22** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep22_my_rag_bot_hallucinates_policy_answers.md)) — Field Clinic 22: Fixing A Corporate RAG Bot That Keeps Hallucinating Policy Answers (`4.5m`)
+- **S16 Ep 24** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep24_handling_pii_in_uploaded_pdfs_and_screenshots.md)) — Field Clinic 24: Redacting SSNs, IBANs & Sensitive Screenshots Before Any AI Sees Them (`4.5m`)
+- **S16 Ep 26** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep26_running_your_first_15_minute_security_self_audit.md)) — Field Clinic 26: The 15-Minute Security Self-Audit Before You Ever Call InfoSec (`4.6m`)
 
 ---
 
-## Track 5 · VP / Executive Sponsor & Builder Guild Leader (Scale AI Without Chaos) (`19 episodes · ~1.37 h`)
+## Track 5 · VP / Executive Sponsor & Builder Guild Leader (Scale AI Without Chaos) (`19 episodes · ~1.41 h`)
 
 *For VPs, General Managers, and CoE leaders launching a 30-day Corporate Builder Guild, governing Shadow AI, and turning prototypes into durable P&L wins.*
 
@@ -130,15 +130,15 @@
 - **S14 Ep 11** ([Guide](../series/s14_enterprise_ai_governance/docs/ep11_ai_center_of_excellence_vs_federated_builders.md)) — AI Center Of Excellence vs. Federated Builders (Hub-And-Spoke Playbook) (`3.9m`)
 - **S14 Ep 14** ([Guide](../series/s14_enterprise_ai_governance/docs/ep14_training_non_technical_builders_30_day_guild.md)) — Training Non-Technical Builders Safely (The 30-Day Corporate Guild) (`4.0m`)
 - **S14 Ep 22** ([Guide](../series/s14_enterprise_ai_governance/docs/ep22_enterprise_ai_governance_charter_capstone.md)) — Series 14 Finale: The 1-Page Enterprise AI Governance Operating Charter (`4.0m`)
-- **S15 Ep 29** ([Guide](../series/s15_corporate_builder_capstone/docs/ep29_clean_core_engineering_handoff_pack.md)) — Capstone Ch 29: The Clean Core Engineering Handoff Pack (Zero Over-The-Wall Resentment) (`3.8m`)
-- **S15 Ep 33** ([Guide](../series/s15_corporate_builder_capstone/docs/ep33_cloning_golden_template_and_builder_guild.md)) — Capstone Ch 33: Extracting Our Golden Template & Launching Meridian's 30-Day Builder Guild (`3.7m`)
-- **S15 Ep 36** ([Guide](../series/s15_corporate_builder_capstone/docs/ep36_grand_finale_master_agents_md_operating_system.md)) — Capstone Ch 36 (Grand Finale): The Master InWithYou Corporate Builder AGENTS.md OS (`4.1m`)
+- **S15 Ep 29** ([Guide](../series/s15_corporate_builder_capstone/docs/ep29_clean_core_engineering_handoff_pack.md)) — Capstone Ch 29: The Clean Core Engineering Handoff Pack (Zero Over-The-Wall Resentment) (`4.1m`)
+- **S15 Ep 33** ([Guide](../series/s15_corporate_builder_capstone/docs/ep33_cloning_golden_template_and_builder_guild.md)) — Capstone Ch 33: Extracting Our Golden Template & Launching Meridian's 30-Day Builder Guild (`4.2m`)
+- **S15 Ep 36** ([Guide](../series/s15_corporate_builder_capstone/docs/ep36_grand_finale_master_agents_md_operating_system.md)) — Capstone Ch 36 (Grand Finale): The Master InWithYou Corporate Builder AGENTS.md OS (`4.5m`)
 - **S16 Ep 01** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep01_it_says_no_turning_blockers_into_allies.md)) — Field Clinic 01: 'IT Said No!' Turning Gatekeepers Into Co-Architects (`4.4m`)
-- **S16 Ep 05** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep05_shadow_it_amnesty_conversation_script.md)) — Field Clinic 05: How To Confess A Shadow AI Tool Or Rogue Macro Without Getting Fired (`4.4m`)
-- **S16 Ep 06** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep06_selling_boring_architecture_to_impatient_vps.md)) — Field Clinic 06: Selling 'Boring Postgres & Monolith' To A Buzzword-Obsessed VP (`4.2m`)
-- **S16 Ep 25** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep25_surviving_a_surprise_vendor_api_outage.md)) — Field Clinic 25: Keeping Your Team Working When OpenAI, Slack Or Salesforce Goes Down (`4.1m`)
-- **S16 Ep 27** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep27_avoiding_the_bus_factor_of_one.md)) — Field Clinic 27: Killing Bus-Factor-Of-One Before Vacation Or Your Next Promotion (`4.1m`)
-- **S16 Ep 28** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep28_channel_25_hour_completion_and_builder_oath.md)) — Field Clinic 28 (25-Hour Channel Milestone!): The Corporate Builder Oath & 16-Series Atlas (`4.6m`)
+- **S16 Ep 05** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep05_shadow_it_amnesty_conversation_script.md)) — Field Clinic 05: How To Confess A Shadow AI Tool Or Rogue Macro Without Getting Fired (`4.5m`)
+- **S16 Ep 06** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep06_selling_boring_architecture_to_impatient_vps.md)) — Field Clinic 06: Selling 'Boring Postgres & Monolith' To A Buzzword-Obsessed VP (`4.5m`)
+- **S16 Ep 25** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep25_surviving_a_surprise_vendor_api_outage.md)) — Field Clinic 25: Keeping Your Team Working When OpenAI, Slack Or Salesforce Goes Down (`4.3m`)
+- **S16 Ep 27** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep27_avoiding_the_bus_factor_of_one.md)) — Field Clinic 27: Killing Bus-Factor-Of-One Before Vacation Or Your Next Promotion (`4.2m`)
+- **S16 Ep 28** ([Guide](../series/s16_corporate_builder_field_clinics/docs/ep28_channel_25_hour_completion_and_builder_oath.md)) — Field Clinic 28 (25-Hour Channel Milestone!): The Corporate Builder Oath & 16-Series Atlas (`5.3m`)
 
 ---
 

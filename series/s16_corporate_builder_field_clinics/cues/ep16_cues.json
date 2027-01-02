@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "16",
+  "slug": "connecting_to_legacy_erps_without_apis",
+  "title": "Field Clinic 16: Integrating 1990s Mainframes, SFTP CSV Drops & Legacy ERPs Safely",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 286.734,
+  "act_starts": [
+    0.35,
+    40.644,
+    75.418,
+    126.418,
+    202.496,
+    255.894
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Reality Check: Your Best Enterprise Opportunity Runs On A 1998 SFTP Drop!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Rule Zero: Never Run Direct Live Queries Or AI Agents Against Legacy Production DBs!",
+      "start_sec": 40.644
+    },
+    {
+      "act_num": 3,
+      "label": "The 4-Step Legacy SFTP Guard (Land Raw -> Hash Dedupe -> Validate -> Upsert)",
+      "start_sec": 75.418
+    },
+    {
+      "act_num": 4,
+      "label": "Watch Out For The 3 Classic Legacy File Traps (Windows Encoding, Truncated Drops & Dates)",
+      "start_sec": 126.418
+    },
+    {
+      "act_num": 5,
+      "label": "Bonus Win: When The Company Eventually Replaces That Old ERP, Only 1 Adapter Changes!",
+      "start_sec": 202.496
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 16 Prescribed: Air-Gap To S3 Bronze, Wait For .DONE & Upsert Cleanly!",
+      "start_sec": 255.894
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.318,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "shuttle",
+      "start": 27.068,
+      "end": 40.244,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "fragile",
+      "start": 40.644,
+      "end": 61.404,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "limits",
+      "start": 61.804,
+      "end": 74.668,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "quarantine",
+      "start": 75.418,
+      "end": 109.726,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "upsert",
+      "start": 110.826,
+      "end": 126.018,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "quirks",
+      "start": 126.418,
+      "end": 156.346,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "staging",
+      "start": 156.746,
+      "end": 201.746,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "isolated",
+      "start": 202.496,
+      "end": 243.032,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "excel",
+      "start": 243.782,
+      "end": 255.494,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "shuttle",
+      "start": 255.894,
+      "end": 276.282,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 277.382,
+      "end": 285.734,
+      "pause_after_ms": 400
+    }
+  ]
+}

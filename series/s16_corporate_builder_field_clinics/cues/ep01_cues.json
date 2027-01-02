@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "01",
+  "slug": "it_says_no_turning_blockers_into_allies",
+  "title": "Field Clinic 01: 'IT Said No!' Turning Gatekeepers Into Co-Architects",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 264.486,
+  "act_starts": [
+    0.35,
+    44.964,
+    83.722,
+    117.778,
+    187.136,
+    235.374
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Welcome To Field Clinics: Fast 5-Minute Diagnosis & Prescription",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Diagnosing The 3 Unspoken Fears Behind 95% Of Corporate IT Rejections",
+      "start_sec": 44.964
+    },
+    {
+      "act_num": 3,
+      "label": "The 1-Question Reset That Instantly Changes The Temperature In The Room",
+      "start_sec": 83.722
+    },
+    {
+      "act_num": 4,
+      "label": "The 3-Box Safe-Pilot Compromise That Opens A 'Yes' In One Meeting",
+      "start_sec": 117.778
+    },
+    {
+      "act_num": 5,
+      "label": "Prescription Summary: Ask First, Shrink Blast Radius, Share Credit",
+      "start_sec": 187.136
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 01 Prescribed: Diagnose Scars, Shrink Scope, Credit Your Allies!",
+      "start_sec": 235.374
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.99,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "exact",
+      "start": 27.74,
+      "end": 44.564,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "scars",
+      "start": 44.964,
+      "end": 68.844,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "volume",
+      "start": 69.244,
+      "end": 82.972,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "disarming",
+      "start": 83.722,
+      "end": 106.318,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "twice",
+      "start": 107.418,
+      "end": 117.378,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "approved",
+      "start": 117.778,
+      "end": 144.346,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "sunset",
+      "start": 144.746,
+      "end": 186.386,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "asking",
+      "start": 187.136,
+      "end": 228.272,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "valued",
+      "start": 229.022,
+      "end": 234.974,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "prescription",
+      "start": 235.374,
+      "end": 255.018,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 256.118,
+      "end": 263.486,
+      "pause_after_ms": 400
+    }
+  ]
+}

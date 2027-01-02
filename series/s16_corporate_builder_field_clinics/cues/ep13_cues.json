@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "13",
+  "slug": "migrating_from_replit_lovable_to_corporate_cloud",
+  "title": "Field Clinic 13: Graduating A Lovable, Replit Or v0 Prototype Into Corporate Cloud",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 266.838,
+  "act_starts": [
+    0.35,
+    38.604,
+    77.698,
+    116.938,
+    178.088,
+    235.902
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Pop-Up Food Truck vs. Permitted Corporate Kitchen (Both Have A Job!)",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Steps 1 & 2: Export To Corporate GitHub & Strip Client-Side DB Shortcuts",
+      "start_sec": 38.604
+    },
+    {
+      "act_num": 3,
+      "label": "Steps 3 & 4: Swap Login To Corporate SSO & Move Data To Postgres FORCE RLS",
+      "start_sec": 77.698
+    },
+    {
+      "act_num": 4,
+      "label": "Step 5: Deploy Through Corporate CI To Cloud Run/ECS With Regional ZDR AI",
+      "start_sec": 116.938
+    },
+    {
+      "act_num": 5,
+      "label": "Always Use Synthetic Dummy Data Inside Browser Prototypes, Zero Exceptions!",
+      "start_sec": 178.088
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 13 Prescribed: Keep Validated UI, Export & Swap Core Plumbing!",
+      "start_sec": 235.902
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 22.814,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "kitchen",
+      "start": 23.564,
+      "end": 38.204,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "export",
+      "start": 38.604,
+      "end": 65.244,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "openai",
+      "start": 65.644,
+      "end": 76.948,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "rewire",
+      "start": 77.698,
+      "end": 106.054,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "uploads",
+      "start": 107.154,
+      "end": 116.538,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "pipeline",
+      "start": 116.938,
+      "end": 136.546,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "days",
+      "start": 136.946,
+      "end": 177.338,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "synthetic",
+      "start": 178.088,
+      "end": 223.856,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "block",
+      "start": 224.606,
+      "end": 235.502,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "kitchen",
+      "start": 235.902,
+      "end": 255.306,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 256.406,
+      "end": 265.838,
+      "pause_after_ms": 400
+    }
+  ]
+}

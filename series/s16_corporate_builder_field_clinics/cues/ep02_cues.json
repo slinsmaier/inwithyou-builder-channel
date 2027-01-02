@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "02",
+  "slug": "pricing_internal_ai_projects_for_cfos",
+  "title": "Field Clinic 02: Pricing Internal AI Projects So Finance Never Cuts Your Budget",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 279.198,
+  "act_starts": [
+    0.35,
+    41.772,
+    74.698,
+    132.586,
+    200.984,
+    248.766
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Why '$40 A Month In Tokens!' Destroys CFO Credibility In 10 Seconds",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Lines 1 & 2: One-Time Build Cost + Fixed Cloud Infrastructure Floor",
+      "start_sec": 41.772
+    },
+    {
+      "act_num": 3,
+      "label": "Line 3: Variable Token Unit Economics With A 3x Heavy-User Stress Test",
+      "start_sec": 74.698
+    },
+    {
+      "act_num": 4,
+      "label": "Lines 4 & 5: The 20% Annual Maintenance Rule + Hard Spend Breakers",
+      "start_sec": 132.586
+    },
+    {
+      "act_num": 5,
+      "label": "Pair Your 5-Line Cost Table Directly With Payback Months & Kill Date",
+      "start_sec": 200.984
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 02 Prescribed: 5 Honest Lines, 3x Token Stress & Hard Dollar Caps!",
+      "start_sec": 248.766
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 27.134,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "recipe",
+      "start": 27.884,
+      "end": 41.372,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "floor",
+      "start": 41.772,
+      "end": 65.124,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "fixed",
+      "start": 65.524,
+      "end": 73.948,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "stress",
+      "start": 74.698,
+      "end": 97.798,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "generate",
+      "start": 98.898,
+      "end": 132.186,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "maintenance",
+      "start": 132.586,
+      "end": 151.714,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "ceiling",
+      "start": 152.114,
+      "end": 200.234,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "ninety",
+      "start": 200.984,
+      "end": 240.776,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "lines",
+      "start": 241.526,
+      "end": 248.366,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "recipe",
+      "start": 248.766,
+      "end": 269.01,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 270.11,
+      "end": 278.198,
+      "pause_after_ms": 400
+    }
+  ]
+}

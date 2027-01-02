@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "18",
+  "slug": "handling_dirty_human_data_and_missing_ids",
+  "title": "Field Clinic 18: Cleaning Dirty CRM & Vendor Duplicates Without Losing History",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 265.422,
+  "act_starts": [
+    0.35,
+    40.548,
+    84.274,
+    128.458,
+    190.376,
+    238.854
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Universal Enterprise Data Headache: 5 Spellings For One Exact Supplier!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 2-Table Crosswalk Pattern: Canonical Master + Alias Mapping Table",
+      "start_sec": 40.548
+    },
+    {
+      "act_num": 3,
+      "label": "3-Tier Matching Ladder: Exact Tax/Domain First, Human Review On Fuzzy Matches!",
+      "start_sec": 84.274
+    },
+    {
+      "act_num": 4,
+      "label": "Stop New Dirt At The Front Door With Normalized Autocomplete Dropdowns",
+      "start_sec": 128.458
+    },
+    {
+      "act_num": 5,
+      "label": "Result: Clean Spend Rollups Today + Zero Lost Lineage Forever",
+      "start_sec": 190.376
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 18 Prescribed: Master UUID + Alias Crosswalk + Human Fuzzy Queue!",
+      "start_sec": 238.854
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 27.446,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "forwarding",
+      "start": 28.196,
+      "end": 40.148,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "aliases",
+      "start": 40.548,
+      "end": 64.956,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "unbroken",
+      "start": 65.356,
+      "end": 83.524,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "matching",
+      "start": 84.274,
+      "end": 117.55,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "undo",
+      "start": 118.65,
+      "end": 128.058,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "front",
+      "start": 128.458,
+      "end": 145.018,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "unmapped",
+      "start": 145.418,
+      "end": 189.626,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "downstream",
+      "start": 190.376,
+      "end": 225.464,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "blazingly",
+      "start": 226.214,
+      "end": 238.454,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "forwarding",
+      "start": 238.854,
+      "end": 254.634,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 255.734,
+      "end": 264.422,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "34",
+  "slug": "ma_acquisition_onboarding_and_climbing_scale_ladder",
+  "title": "Capstone Ch 34: M&A Acquisition Onboarding & Climbing One Rung On The Scaling Ladder",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 254.886,
+  "act_starts": [
+    0.35,
+    37.5,
+    76.018,
+    137.842,
+    176.216,
+    220.998
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Ultimate Architecture Test: Meridian Acquires A 600-Person European Firm!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Days 1\u20134: Zero-Rewrite Multi-Subsidiary Isolation In Frankfurt EU-Central",
+      "start_sec": 37.5
+    },
+    {
+      "act_num": 3,
+      "label": "Days 5\u20139: Plugging SAP In Via One Clean Adapter + Throttled Bulk Queue",
+      "start_sec": 76.018
+    },
+    {
+      "act_num": 4,
+      "label": "Days 10\u201314: Telemetry Crosses 62% DB CPU, Climbing Strictly ONE Scaling Rung!",
+      "start_sec": 137.842
+    },
+    {
+      "act_num": 5,
+      "label": "Instant M&A Synergy: $520K In Duplicate Carrier Contracts Spotted Week One!",
+      "start_sec": 176.216
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 34 Locked: 600-Person M&A Onboarded In 14 Days + 1 Clean Read Replica!",
+      "start_sec": 220.998
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 23.414,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "mains",
+      "start": 24.164,
+      "end": 37.1,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "provision",
+      "start": 37.5,
+      "end": 60.78,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "clears",
+      "start": 61.18,
+      "end": 75.268,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "adapter",
+      "start": 76.018,
+      "end": 109.894,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "throttled",
+      "start": 110.994,
+      "end": 137.442,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "trigger",
+      "start": 137.842,
+      "end": 155.866,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "replica",
+      "start": 156.266,
+      "end": 175.466,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "overlapping",
+      "start": 176.216,
+      "end": 198.344,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "fundamentals",
+      "start": 199.094,
+      "end": 220.598,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "mains",
+      "start": 220.998,
+      "end": 243.738,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 244.838,
+      "end": 253.886,
+      "pause_after_ms": 400
+    }
+  ]
+}

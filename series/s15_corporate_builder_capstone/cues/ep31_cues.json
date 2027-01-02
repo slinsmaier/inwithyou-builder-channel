@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "31",
+  "slug": "day_60_cfo_board_pitch_and_verified_roi",
+  "title": "Capstone Ch 31: The Day-60 CFO Board Pitch (Proving Verified P&L ROI With Zero Fluff)",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 242.934,
+  "act_starts": [
+    0.35,
+    40.428,
+    95.316,
+    131.818,
+    162.248,
+    210.342
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Welcome To Phase 6: Walking Back Into The CFO's Office On Day 60",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "The 1-Page Board Scorecard: Pilot Charter Targets vs. Audited Actuals",
+      "start_sec": 40.428
+    },
+    {
+      "act_num": 3,
+      "label": "Separate Hard P&L Dollars From Secondary Operational Wins Cleanly",
+      "start_sec": 95.316
+    },
+    {
+      "act_num": 4,
+      "label": "Reporting Honest Operational Reality (Include Incident One & Lessons Learned!)",
+      "start_sec": 131.818
+    },
+    {
+      "act_num": 5,
+      "label": "Closing With One Crisp Ask: Funding V2 & Scaling Meridian's Builder Guild",
+      "start_sec": 162.248
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 31 Locked: $680K Audited ROI, 28x Payback & V2 Greenlit!",
+      "start_sec": 210.342
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 22.07,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "ledger",
+      "start": 22.82,
+      "end": 40.028,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "scorecard",
+      "start": 40.428,
+      "end": 65.652,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "openly",
+      "start": 66.052,
+      "end": 94.216,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "table",
+      "start": 95.316,
+      "end": 119.028,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "confirms",
+      "start": 119.778,
+      "end": 131.418,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "resilience",
+      "start": 131.818,
+      "end": 151.186,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "mature",
+      "start": 151.586,
+      "end": 161.498,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "decisions",
+      "start": 162.248,
+      "end": 191.648,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "approved",
+      "start": 192.398,
+      "end": 209.942,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "earnings",
+      "start": 210.342,
+      "end": 229.458,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 230.558,
+      "end": 241.934,
+      "pause_after_ms": 400
+    }
+  ]
+}

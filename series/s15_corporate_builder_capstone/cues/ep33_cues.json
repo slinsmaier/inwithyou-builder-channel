@@ -1,0 +1,149 @@
+{
+  "series_id": "s15",
+  "ep_num": "33",
+  "slug": "cloning_golden_template_and_builder_guild",
+  "title": "Capstone Ch 33: Extracting Our Golden Template & Launching Meridian's 30-Day Builder Guild",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 249.75,
+  "act_starts": [
+    0.35,
+    42.06,
+    92.172,
+    136.762,
+    184.256,
+    218.046
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "Moving From One Hero Builder To A Safe Company-Wide Capability",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Inside `meridian-app-starter`: 7 Pre-Cleared Guardrails In One Click",
+      "start_sec": 42.06
+    },
+    {
+      "act_num": 3,
+      "label": "Running Meridian's Hands-On 30-Day Corporate Builder Guild",
+      "start_sec": 92.172
+    },
+    {
+      "act_num": 4,
+      "label": "The Hub-And-Spoke Graduation Pipeline (Keeping Quality High At Scale)",
+      "start_sec": 136.762
+    },
+    {
+      "act_num": 5,
+      "label": "Cohort One Ships 3 Safe High-ROI Tools In 60 Days!",
+      "start_sec": 184.256
+    },
+    {
+      "act_num": 6,
+      "label": "Chapter 33 Locked: Golden Starter Kit & 30-Day Builder Guild Live!",
+      "start_sec": 218.046
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 25.334,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "kit",
+      "start": 26.084,
+      "end": 41.66,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "click",
+      "start": 42.06,
+      "end": 67.908,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "certified",
+      "start": 68.308,
+      "end": 91.072,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "guild",
+      "start": 92.172,
+      "end": 125.772,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "certified",
+      "start": 126.522,
+      "end": 136.362,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "lifecycle",
+      "start": 136.762,
+      "end": 162.514,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "zombie",
+      "start": 162.914,
+      "end": 183.506,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "cohort",
+      "start": 184.256,
+      "end": 206.792,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "acquisition",
+      "start": 207.542,
+      "end": 217.646,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "blueprint",
+      "start": 218.046,
+      "end": 238.074,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 239.174,
+      "end": 248.75,
+      "pause_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "series_id": "s16",
+  "ep_num": "27",
+  "slug": "avoiding_the_bus_factor_of_one",
+  "title": "Field Clinic 27: Killing Bus-Factor-Of-One Before Vacation Or Your Next Promotion",
+  "voices": {
+    "Clara": "en-US-AriaNeural",
+    "Sam": "en-US-GuyNeural"
+  },
+  "duration_sec": 253.374,
+  "act_starts": [
+    0.35,
+    40.764,
+    77.794,
+    114.706,
+    175.16,
+    223.038
+  ],
+  "acts": [
+    {
+      "act_num": 1,
+      "label": "The Hidden Career Trap: Being 'Irreplaceable' Means You Can Never Get Promoted!",
+      "start_sec": 0.35
+    },
+    {
+      "act_num": 2,
+      "label": "Step 1: Evict Every Single Personal Account & Bookmark Into Shared Team Groups!",
+      "start_sec": 40.764
+    },
+    {
+      "act_num": 3,
+      "label": "Step 2: Write One Ruthlessly Scannable `docs/RUNBOOK.md` (Strictly 1 Page!)",
+      "start_sec": 77.794
+    },
+    {
+      "act_num": 4,
+      "label": "Steps 3 & 4: Record One 5-Minute Walkthrough & Run A 30-Minute Deputy Drill!",
+      "start_sec": 114.706
+    },
+    {
+      "act_num": 5,
+      "label": "True Leadership Builds Systems That Thrive Without You In The Room",
+      "start_sec": 175.16
+    },
+    {
+      "act_num": 6,
+      "label": "Clinic 27 Prescribed: Shared Groups, 1-Page Runbook & 30-Min Deputy Drill!",
+      "start_sec": 223.038
+    }
+  ],
+  "turns": [
+    {
+      "act_num": 1,
+      "speaker": "Clara",
+      "trigger_word": "welcome",
+      "start": 0.35,
+      "end": 26.894,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 1,
+      "speaker": "Sam",
+      "trigger_word": "binder",
+      "start": 27.644,
+      "end": 40.364,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Sam",
+      "trigger_word": "personal",
+      "start": 40.764,
+      "end": 63.156,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 2,
+      "speaker": "Clara",
+      "trigger_word": "provider",
+      "start": 63.556,
+      "end": 77.044,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 3,
+      "speaker": "Clara",
+      "trigger_word": "scannable",
+      "start": 77.794,
+      "end": 106.318,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 3,
+      "speaker": "Sam",
+      "trigger_word": "contacts",
+      "start": 107.418,
+      "end": 114.306,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Sam",
+      "trigger_word": "deputy",
+      "start": 114.706,
+      "end": 136.786,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 4,
+      "speaker": "Clara",
+      "trigger_word": "paradox",
+      "start": 137.186,
+      "end": 174.41,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Clara",
+      "trigger_word": "thrive",
+      "start": 175.16,
+      "end": 212.912,
+      "pause_after_ms": 750
+    },
+    {
+      "act_num": 5,
+      "speaker": "Sam",
+      "trigger_word": "milestone",
+      "start": 213.662,
+      "end": 222.638,
+      "pause_after_ms": 400
+    },
+    {
+      "act_num": 6,
+      "speaker": "Clara",
+      "trigger_word": "binder",
+      "start": 223.038,
+      "end": 241.386,
+      "pause_after_ms": 1100
+    },
+    {
+      "act_num": 6,
+      "speaker": "Sam",
+      "trigger_word": "guide",
+      "start": 242.486,
+      "end": 252.374,
+      "pause_after_ms": 400
+    }
+  ]
+}
